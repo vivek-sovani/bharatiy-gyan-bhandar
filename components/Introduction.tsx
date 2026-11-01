@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { Glyph } from './Ornaments';
+import { enterLibrary } from '@/lib/home-mode';
 import { useLanguage } from '@/lib/LanguageContext';
 import { INTRO as INTRO_EN } from '@/lib/intro-data';
 import { INTRO as INTRO_MR } from '@/lib/intro-data_mr';
@@ -15,6 +16,16 @@ export default function Introduction() {
   const { lang, t } = useLanguage();
   const isMr = lang === 'mr';
   const intro = isMr ? INTRO_MR : INTRO_EN;
+
+  // The library sections are hidden until entered, so an in-page link must open it first.
+  const openAnchor = (e: React.MouseEvent) => {
+    const a = (e.target as HTMLElement).closest('a[href^="#"]');
+    const id = a?.getAttribute('href')?.slice(1);
+    if (!id || id === 'hero') return;
+    e.preventDefault();
+    enterLibrary();
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }));
+  };
 
   const [active, setActive] = useState(intro.sections[0].id);
   const idx = intro.sections.findIndex((s) => s.id === active);
@@ -120,7 +131,7 @@ export default function Introduction() {
 
         {/* How to explore — moved here from About; the essay's invitation pays
             off in concrete navigation steps. */}
-        <div className="about-guide intro-guide">
+        <div className="about-guide intro-guide" onClick={openAnchor}>
           <div className="eyebrow"><Glyph /> {intro.guideEyebrow}</div>
           <p className="intro-guide-bridge">{intro.guideBridge}</p>
           <ol className={`about-steps${isMr ? ' about-steps-deva' : ''}`}>

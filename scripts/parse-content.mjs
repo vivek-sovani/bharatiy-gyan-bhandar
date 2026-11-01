@@ -299,13 +299,10 @@ export const SUBHASHITS: Subhashit[] = [
 // ---- run -------------------------------------------------------------------
 
 const mahavakyas = parseMahavakyas(readFileSync(MAHAVAKYA_MD, 'utf8'));
-const subhashitas = parseSubhashitas(readFileSync(SUBHASHIT_MD, 'utf8'));
 
 writeFileSync(join(ROOT, 'lib/mahavakya-data.ts'), emitMahavakyas(mahavakyas));
-writeFileSync(join(ROOT, 'lib/subhashit-data.ts'), emitSubhashitas(subhashitas));
 
 console.log(`Wrote lib/mahavakya-data.ts  (${mahavakyas.length} mahāvākyas)`);
-console.log(`Wrote lib/subhashit-data.ts  (${subhashitas.length} subhāṣitas)`);
 
 // quick sanity warnings
 const warn = (label, arr, fields) => {
