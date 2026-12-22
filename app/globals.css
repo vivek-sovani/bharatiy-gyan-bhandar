@@ -5124,6 +5124,16 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .saints-when { color: var(--ink-soft); font-size: 1rem; }
 .saints-verse { font-size: 1.35rem; line-height: 1.6; color: var(--maroon); margin: 0.7rem 0; }
 @media (max-width: 800px) { .saints-panel { min-height: 0; } }
+.porch-svg { max-width: 28rem; }
+.porch-rain { fill: none; stroke: var(--rule-strong); stroke-width: 2; stroke-linecap: round; }
+.porch-wall { fill: var(--paper-elev); }
+.porch-roof { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.porch-people { color: var(--ink-soft); }
+.porch-light { fill: var(--gold); fill-opacity: 0.3; }
+.porch-lamp { fill: var(--maroon); }
+.porch-panel { min-height: 18rem; }
+.porch-verse { white-space: pre-line; font-size: 1.15rem; line-height: 1.7; color: var(--maroon); margin: 0.7rem 0; }
+@media (max-width: 800px) { .porch-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

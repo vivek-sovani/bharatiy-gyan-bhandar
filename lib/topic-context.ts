@@ -3370,4 +3370,155 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Namdev', href: 'https://en.wikipedia.org/wiki/Namdev' },
     ],
   },
+  'bhakti/alvars': {
+    hook: 'It is pouring. The shelter has room for one person to lie down. Then somebody knocks, and then somebody else. This is how the story of the Āḻvārs begins. Open the door and see how many fit in.',
+    story: [
+      {
+        figure: 'surrounded',
+        label: 'The problem',
+        title: 'Many paths, and a distant God',
+        body: 'In the Tamil country of the sixth century, Buddhists and Jains had many followers, and Vedic rites were conducted in Sanskrit. A farmer or a garland maker might well ask: who will speak to God in my language?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Twelve who were immersed',
+        body: 'Āḻvār is usually explained as “one who is immersed”. Tradition counts twelve. There was a king among them, a chieftain said to have been a robber, a singer from a caste kept outside the temple, a temple gardener, and his daughter Āṇṭāḷ.',
+      },
+      {
+        figure: 'lute',
+        label: 'The new idea',
+        title: 'Love God as a mother, a friend, a bride',
+        body: 'They took the old Tamil love poetry, with its waiting and its messengers, and turned it towards Viṣṇu. One sings to the child Kṛṣṇa like a mother. Another sends a bird with a message. Āṇṭāḷ will marry nobody but him.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Songs that were almost lost',
+        body: 'Tradition says that in the tenth century only a few of the verses were still remembered. Nāthamuni searched, collected some four thousand, and had them set to music. They came to be honoured as the Tamil Veda.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Temples of stone',
+        points: [
+          { text: 'Pallava and Pāṇḍya kings began to build in stone. The Āḻvārs sang of particular temples, and made them famous.', evidence: 'documented' },
+          { text: 'Kulacēkara, one of the twelve, was a king himself, and sang that he would rather be a step at the Lord’s temple.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Land and livelihood',
+        weight: 2,
+        headline: 'The temple as the heart of the town',
+        points: [
+          { text: 'Temples received land, and gave work to gardeners, musicians and cooks. Later gifts also paid for the singing of these hymns.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Carried in on a priest’s shoulders',
+        points: [
+          { text: 'Tiruppāṇ was not allowed into the temple at Śrīraṅgam. In the story, the Lord orders the priest who had hurt him to carry him in on his shoulders.', evidence: 'inferred' },
+          { text: 'Nammāḻvār, the most honoured of all, came from a farming caste. Brahmin teachers bow to his words.', evidence: 'documented' },
+          { text: 'There is one woman, Āṇṭāḷ. Her poems speak of longing with a boldness that still surprises.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language and music',
+        weight: 3,
+        headline: 'Old Tamil love songs, new meaning',
+        points: [
+          { text: 'The poems use the landscapes and moods of classical Tamil poetry, and also folk forms such as lullabies and swing songs.', evidence: 'documented' },
+          { text: 'At Śrīraṅgam and a few other temples, araiyars still perform the hymns with song and gesture.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Two Vedas, one temple',
+        points: [
+          { text: 'In Śrīvaiṣṇava temples the Tamil hymns are recited along with the Sanskrit Veda. In processions the Tamil singers walk in front of the deity.', evidence: 'documented' },
+          { text: 'Rāmānuja and the teachers after him thought through in Sanskrit what the Āḻvārs had felt in Tamil.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A hundred and eight holy places',
+        points: [
+          { text: 'The places that they praised are counted as 108. Śrīraṅgam and Tirupati are among them, and so are Dvārakā and Ayodhyā. Two are not on this earth.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Rites in a language that few could follow',
+        'Lively rivalry with Buddhists and Jains',
+        'A rich Tamil poetry of love and longing',
+      ],
+      idea: 'Sing to God in Tamil, as one sings to someone one loves',
+      changed: [
+        'Hymns in the people’s language were honoured like the Veda',
+        'The ground was laid for Rāmānuja’s philosophy',
+        'A model for singing saints in many regions',
+      ],
+    },
+    timeline: {
+      title: 'From the porch to the philosophers',
+      note: 'Tradition gives far older dates. These are the estimates of modern scholars.',
+      range: [500, 1300],
+      lives: [
+        { name: 'Poykai, Pūtam, Pēy', from: 550, to: 700, dates: 'c. 6th–7th c.', note: 'The three on the porch' },
+        { name: 'Periyāḻvār and Āṇṭāḷ', from: 780, to: 860, dates: 'c. 8th–9th c.', note: 'Father and daughter at Śrīvilliputtūr' },
+        { name: 'Nammāḻvār', from: 800, to: 890, dates: 'c. 8th–9th c.', note: 'Tiruvāymoḻi' },
+        { name: 'Nāthamuni', from: 900, to: 980, dates: 'c. 10th c.', note: 'Collects the four thousand verses' },
+        { name: 'Rāmānuja', from: 1050, to: 1137, dates: 'trad. 1017–1137', note: 'Philosopher of devotion' },
+      ],
+      meanwhile: [
+        { year: 640, when: 'c. 640', text: 'Xuanzang at Kāñcī, with its many monasteries' },
+        { year: 710, when: 'c. 710', text: 'Kailāsanātha temple at Kāñcī' },
+        { year: 1010, when: '1010', text: 'The great temple at Thanjavur is completed' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did the night on the porch really happen?',
+        answer: 'We cannot know. The story comes from later tradition. But the three poems do exist, each a hundred verses long, and two of them do begin by lighting a lamp. The story explains beautifully why they belong together.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Did Āṇṭāḷ wear the god’s garland?',
+        answer: 'So the tradition tells. Her father was horrified and made a fresh garland, but the god wanted the one that she had worn. In her own poems we find a real poet who longs to marry him. The temple at Śrīvilliputtūr honours her as a goddess.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Are there really four thousand verses?',
+        answer: 'Nearly. The usual count comes to four thousand only when one adds a poem in praise of Nammāḻvār and a later one on Rāmānuja, or counts some verses differently. “The Four Thousand” is a name more than a sum.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Nālāyira Divya Prabandham', by: 'the twelve Āḻvārs', note: 'The four thousand: the whole collection.' },
+      { name: 'Tiruvāymoḻi', by: 'Nammāḻvār', note: 'More than 1,100 verses, each beginning with the word that ended the last.' },
+      { name: 'Tiruppāvai', by: 'Āṇṭāḷ', note: 'Thirty verses for thirty winter mornings: girls wake one another and go to Kṛṣṇa.' },
+      { name: 'Periyāḻvār Tirumoḻi', by: 'Periyāḻvār', note: 'The child Kṛṣṇa as seen by a mother.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Alvars', href: 'https://en.wikipedia.org/wiki/Alvars' },
+      { text: 'Wikipedia: Naalayira Divya Prabhandham', href: 'https://en.wikipedia.org/wiki/Naalayira_Divya_Prabhandham' },
+      { text: 'Wikipedia: Poigai Alvar, with the night at Tirukkōvalūr', href: 'https://en.wikipedia.org/wiki/Poigai_Alvar' },
+      { text: 'Wikipedia: Andal', href: 'https://en.wikipedia.org/wiki/Andal' },
+      { text: 'Bhakti (INFLIBNET e-books)', href: 'https://ebooks.inflibnet.ac.in/socp12/chapter/bhakti/' },
+    ],
+  },
 };

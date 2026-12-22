@@ -103,29 +103,50 @@ Did it put an end to caste? No. Cokhāmeḷā, who sang of Viṭṭhal, was not 
   '/bhakti/alvars/': {
     mr: {
       title: 'आळवार',
-      tagline: 'बारा तमिळ संत ज्यांनी विष्णूला आपल्या भाषेत गायलं.',
-      body: `सहाव्या ते नवव्या शतकात बारा संत तमिळ भूमीत मंदिरामागून मंदिर फिरत विष्णूची गाणी गात असत. त्यांना *आळवार* म्हणतात, म्हणजे देवभक्तीत "बुडालेले".
+      tagline: 'एकाची जागा, आणि चौघे.',
+      body: `बाहेर धो धो पाऊस. एका वाटसरूला अरुंद बोळकांडीत आसरा मिळतो.
 
-त्यांची सुमारे चार हजार पदं दहाव्या शतकात *नाथमुनी* यांनी एकत्र केली. हा संग्रह *नालायिर दिव्य प्रबंधम्*. श्रीवैष्णव परंपरा याला तमिळ वेदासारखं पवित्र मानते.
+🛏️ एकाला झोपता येईल एवढीच जागा.
 
-यात एक स्त्री आहे, *आंडाळ*. तिची ३० पदं म्हणजे *तिरुप्पावै*. परंपरा सांगते की ती तुळशीच्या बनात सापडली होती आणि ती देवासाठी केलेली माळ आधी स्वतः घालून पाहत असे. आजही मार्गळी महिन्यात (डिसेंबर-जानेवारी) दक्षिण भारतातल्या मंदिरांत आणि घरांत पहाटे तिरुप्पावै म्हटलं जातं.
+दार वाजतं. पहिला उठून बसतो. "एक झोपू शकतो तिथे *दोघे बसू शकतात*. या!"
 
-पुढे अकराव्या शतकात रामानुजांनी याच भक्तीला तत्त्वज्ञानाचं रूप दिलं.`,
-      thought: 'तुम्ही देवाशी मित्रासारखं बोलता का, की राजासारखा आदर राखता?',
+पुन्हा दार वाजतं. दोघे उभे राहतात. "दोघे बसू शकतात तिथे *तिघे उभे राहू शकतात*. या!"
+
+तिघे देवाबद्दल बोलत राहतात. आणि अचानक दाटी वाटू लागते. *चौथं कोणीतरी आलंय!* पण अंधारात दिसत नाही.
+
+मग एक जण शब्दांचा दिवा लावतो: "पृथ्वी ही पणती, सागर हे तूप."
+दुसरा म्हणतो: "प्रेम ही पणती, ओढ हे तूप."
+आणि तिसरा आनंदाने ओरडतो: *"दिसला!"*
+
+चौथा होता साक्षात विष्णू. 🪔
+
+ही आख्यायिका आहे पहिल्या तीन *आळवारांची*. आळवार म्हणजे तमिळ प्रदेशातले बारा संतकवी. त्यांत राजा होता, माळी होता, आणि माळ्याची मुलगी *आंडाळ* होती. त्यांनी संस्कृतात नाही, आपल्या तमिळमध्ये गाणी गायली. त्या सुमारे चार हजार पदांना आज *तमिळ वेद* म्हणतात.`,
+      thought: 'तुमच्याकडे जागा कमी असताना कोणासाठी दार उघडलं होतं, ते आठवतं का?',
     },
     en: {
-      title: 'The Ālvārs',
-      tagline: 'Twelve Tamil saints who sang Viṣṇu in their own language.',
-      body: `Between the sixth and ninth centuries, twelve poet-saints walked the Tamil country from one Viṣṇu temple to the next, singing as they went. They are the *Ālvārs*, "those immersed" in God.
+      title: 'The Āḻvārs',
+      tagline: 'Room for one, and four came.',
+      body: `It is pouring outside. A traveller finds shelter in a narrow passage.
 
-About four thousand of their verses were gathered in the tenth century by *Nāthamuni* as the *Nālāyira Divya-prabandham*. Śrīvaiṣṇavas honour it as the Tamil counterpart of the Veda.
+🛏️ There is just enough room for one to lie down.
 
-Among the twelve is one woman, *Āṇṭāḷ*. Her thirty verses are the *Tiruppāvai*. Tradition says she was found as a baby among tulasi plants, and that she would wear the garland meant for the Lord before it was offered. Even today, in the month of Mārkaḻi (December to January), her verses are sung at dawn in temples and homes across south India.
+A knock. The first man sits up. “Where one can lie, *two can sit*. Come in!”
 
-In the eleventh century Rāmānuja gave this devotion its philosophical form.`,
-      thought: 'Do you speak to God like a friend, or with the distance you would keep from a king?',
+Another knock. Now both stand. “Where two can sit, *three can stand*. Come in!”
+
+The three go on talking about God. And suddenly it feels crowded. *A fourth has come!* But it is too dark to see.
+
+So one lights a lamp made of words: “The earth is the lamp, the ocean its ghee.”
+The second says: “Love is the lamp, longing its ghee.”
+And the third cries out for joy: *“I see him!”*
+
+The fourth was Viṣṇu himself. 🪔
+
+This is the legend of the first three *Āḻvārs*. The Āḻvārs were twelve poet-saints of the Tamil country. Among them were a king, a gardener, and the gardener’s daughter *Āṇṭāḷ*. They sang not in Sanskrit but in their own Tamil. Their verses, about four thousand, are honoured today as the *Tamil Veda*.`,
+      thought: 'Do you remember opening the door to someone when you had very little room yourself?',
     },
   },
+
 
   '/bhakti/nayanars/': {
     mr: {

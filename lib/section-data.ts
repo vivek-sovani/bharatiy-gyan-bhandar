@@ -1703,20 +1703,20 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     layout: 'tabs',
     items: [
       {
-        id: 'alvars', title: 'Ālvārs', deva: 'आऴ्वार्', epithet: 'Tamil Vaiṣṇava poet-saints',
-        meta: ['6th – 9th c. CE', '12 ālvārs · 4,000 hymns', 'Divya-prabandham'],
-        summary: 'Twelve Tamil poet-saints — including the woman Āṇṭāḷ — whose 4,000-verse Divya-prabandham forms the Tamil counterpart of the Veda for Śrīvaiṣṇavas. Sang Viṣṇu in personal, intimate Tamil; opened the temple to the devotional aesthetics that Rāmānuja would later systematise.',
-        opening: { deva: 'மணிவண்ணா எங்ஙே மறைந்திருந்தாய்', trans: '“Jewel-hued Lord — where do you hide?” (Āṇṭāḷ, Nācciyār Tirumoḻi)', cite: 'Āṇṭāḷ · Tamil source · 9th c.' },
-        facets: ['Tamil śruti', 'Āṇṭāḷ', 'Source of Śrīvaiṣṇavism'],
+        id: 'alvars', title: 'Āḻvārs', deva: 'ஆழ்வார்', epithet: 'Twelve who sang themselves into God',
+        meta: ['c. 6th–9th c. CE', 'Tamil country', 'Nālāyira Divya Prabandham'],
+        summary: 'Twelve Tamil poets went from temple to temple singing to Viṣṇu as mother, friend and bride. Their songs, about four thousand verses, are honoured in the south as the Tamil Veda.',
+        opening: { deva: 'அன்பே தகளியா ஆர்வமே நெய்யாக\nஇன்புருகு சிந்தை இடுதிரியா', trans: '“Love is the lamp, longing is the ghee, and my mind, melting with joy, is the wick.”', cite: 'Pūtattāḻvār · Iraṇṭām Tiruvantāti 1', label: 'A lamp made of words' },
+        facets: ['Songs in Tamil', 'Āṇṭāḷ', 'The Four Thousand'],
         explanation: [
-          'The Ālvārs are the earliest extant voices of the bhakti movement. Twelve poet-saints, active between roughly the sixth and the ninth centuries in the Tamil country, who walked from one Viṣṇu temple to another singing the deity in personal, intimate Tamil. Their compositions were collected in the tenth century as the Nālāyira Divya-prabandham — “the four thousand divine compositions” — and assigned the canonical status of a Tamil counterpart to the Veda among Śrīvaiṣṇavas.',
-          'They include some of the most striking individual voices in any classical literature: Nammāḻvār the contemplative, Periyāḻvār the householder-mystic, and most strikingly Āṇṭāḷ, the only woman among them, whose Tiruppāvai is recited in temples across south India every Mārkaḻi month. Their personal address to a personal Lord became the aesthetic and theological foundation that Rāmānuja systematised in the eleventh century as Viśiṣṭādvaita.',
+          'They came from very different homes, and what joined them was a single love. When they sing of a temple, they see the beach, the groves and the bees around it. When they sing of God, he is as near as the next room, and sometimes he hides, and then they scold him.',
+          'Every winter, in the month of Mārkaḻi, people in the south rise before dawn to sing the thirty verses of Āṇṭāḷ. One girl calls another out of bed: the birds are awake, why are you still asleep? Twelve centuries have passed, and the call still works.',
         ],
         aspects: [
-          { name: 'Divya-prabandham', deva: 'दिव्य-प्रबन्धम्', desc: 'The 4,000-verse Tamil canon, collected by Nāthamuni in the tenth century. Functions as Tamil śruti for the Śrīvaiṣṇava community — recited in temple, taught in schools, commented on across centuries.' },
-          { name: 'Āṇṭāḷ', deva: 'आण्डाल', desc: 'The only woman among the twelve. Her Tiruppāvai (the “sacred vow”) — thirty stanzas a young girl sings to wake Kṛṣṇa for the dawn vrata — is recited across south India every Mārkaḻi (December–January).' },
-          { name: 'Nammāḻvār', deva: 'नम्माऴ्वार्', desc: 'The contemplative centre of the corpus. His Tiruvāymoḻi (“the holy words from the mouth”) is read by Śrīvaiṣṇavas as the Tamil Sāma-veda — the most theologically dense of the Ālvār writings.' },
-          { name: 'Foundation of Śrīvaiṣṇavism', deva: 'श्रीवैष्णवम्', desc: 'Rāmānuja’s eleventh-century philosophy and the ritual tradition of the south-Indian Viṣṇu temples both trace their devotional vocabulary directly to the Ālvārs. The temple’s daily liturgy is built around Divya-prabandham recitation.' },
+          { name: 'The first three', deva: 'முதலாழ்வார்', desc: 'Poykai, Pūtam and Pēy. Each has left a poem of a hundred verses.' },
+          { name: 'Nammāḻvār', deva: 'நம்மாழ்வார்', desc: '“Our own Āḻvār”. His Tiruvāymoḻi is the heart of the collection.' },
+          { name: 'Āṇṭāḷ', deva: 'ஆண்டாள்', desc: 'The gardener’s daughter who would have no husband but Viṣṇu. Poet, and later goddess.' },
+          { name: 'Nāthamuni', deva: 'நாதமுனி', desc: 'He gathered what was left of the songs and gave them back to the temples.' },
         ],
       },
       {

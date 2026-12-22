@@ -23,6 +23,7 @@ import StoryNest from './StoryNest';
 import TwoShakuntalas from './TwoShakuntalas';
 import GitaGovindaNight from './GitaGovindaNight';
 import NoLipsTale from './NoLipsTale';
+import RoomForOneMore from './RoomForOneMore';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -43,6 +44,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya-poets/mahakavya': <WordSquare />,
   'kavya-poets/dandin': <NoLipsTale />,
   'kavya-poets/jayadeva': <GitaGovindaNight />,
+  'bhakti/alvars': <RoomForOneMore />,
 };
 
 export default function ItemDetailView({
