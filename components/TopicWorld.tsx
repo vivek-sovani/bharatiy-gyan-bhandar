@@ -119,8 +119,8 @@ export default function TopicWorld({
           <div className="shell">
             <Heading
               eyebrow={mr ? 'कालरेषा' : 'Timeline'}
-              title={mr ? 'संप्रदाय, आणि त्याच वेळी जगात' : 'The school, and the world meanwhile'}
-              note={mr ? 'बहुतेक जन्म-मृत्यूची वर्षे अंदाजे आहेत.' : 'Most birth and death years are approximate.'}
+              title={ctx.timeline.title}
+              note={ctx.timeline.note}
             />
             <ol className="tw-lives">
               {ctx.timeline.lives.map((l) => (

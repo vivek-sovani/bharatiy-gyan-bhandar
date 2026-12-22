@@ -4921,3 +4921,26 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
   .pi-row { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .lotus-petal { transition: none; } }
+
+.wheel { margin: 0; }
+.wheel figcaption { font-size: 0.9rem; color: var(--ink-soft); margin-top: 1.25rem; max-width: 46rem; }
+.wheel-svg { width: 100%; max-width: 27rem; justify-self: center; }
+.wheel-season { cursor: pointer; }
+.wheel-season text, .wheel-mid { font-family: var(--font-display); font-size: 18px; dominant-baseline: central; fill: var(--ink-soft); }
+.wheel-season text.is-on { fill: var(--maroon); font-weight: 600; }
+.wheel-cell { fill: transparent; stroke: var(--rule); }
+.wheel-cell.is-gathers { fill: currentColor; fill-opacity: 0.28; stroke: currentColor; }
+.wheel-cell.is-rises { fill: currentColor; fill-opacity: 0.88; stroke: currentColor; }
+.wheel-cell.is-settles { stroke: currentColor; stroke-dasharray: 4 3; }
+.wheel-pick { fill: none; stroke: var(--ink); stroke-width: 2.5; pointer-events: none; }
+.wheel-key { --force: var(--maroon); }
+.wheel-panel { margin-top: 1.25rem; min-height: 10.5rem; }
+.wheel-panel h3 span { font-family: var(--font-body); font-size: 0.95rem; font-weight: 400; color: var(--ink-soft); }
+.wheel-panel ul { list-style: none; margin: 0.8rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-size: 1.1rem; }
+.wheel-panel li { display: flex; align-items: center; gap: 0.45rem; }
+.wheel-panel li svg { width: 1.2rem; height: 1.2rem; }
+.wheel-panel p { margin: 0; color: var(--ink-soft); }
+.wheel-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; color: var(--ink-soft); }
+.wheel-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.wheel-legend i { width: 0.8rem; height: 0.8rem; }
+@media (max-width: 800px) { .wheel-svg { max-width: 21rem; } .wheel-panel { min-height: 0; margin-bottom: 1rem; } }

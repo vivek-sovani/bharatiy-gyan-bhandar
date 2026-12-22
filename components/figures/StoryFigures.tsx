@@ -65,9 +65,70 @@ function RediscoveryFigure() {
   );
 }
 
+function CharmFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M62 108 C 60 80, 66 50, 62 16" {...line} />
+      {[[30, -1], [30, 1], [52, -1], [52, 1], [74, -1], [74, 1]].map(([y, s]) => (
+        <path key={`${y}${s}`} d={`M63 ${y + 14} q ${s * 12} ${-18} ${s * 32} ${-12} q ${s * -8} ${18} ${s * -32} ${12}`} fill="var(--gold)" fillOpacity={0.35} stroke="currentColor" />
+      ))}
+      <path d="M104 60 h22 m-7 -6 l7 6 l-7 6" {...line} />
+      <path d="M140 66 h44 q-2 28 -22 28 t-22 -28 z" fill="var(--gold)" fillOpacity={0.35} stroke="currentColor" strokeWidth={1.5} />
+      <line x1={158} y1={64} x2={178} y2={28} {...line} strokeWidth={5} strokeLinecap="round" />
+      <line x1={150} y1={98} x2={174} y2={98} {...line} />
+    </svg>
+  );
+}
+
+function StrataFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {[[82, 160, 0.6], [56, 128, 0.38], [30, 92, 0.18]].map(([y, w, o]) => (
+        <g key={y}>
+          <rect x={100 - w / 2} y={y} width={w} height={24} fill="var(--gold)" fillOpacity={o} stroke="currentColor" strokeWidth={1.5} />
+          <line x1={100 - w / 2 + 12} y1={y + 9} x2={100 + w / 2 - 12} y2={y + 9} {...faint} strokeDasharray="9 3 4 3" />
+          <line x1={100 - w / 2 + 12} y1={y + 16} x2={100 + w / 2 - 26} y2={y + 16} {...faint} strokeDasharray="5 3 11 3" />
+        </g>
+      ))}
+      <path d="M112 26 L136 4 q8 -2 6 6 L116 28 Z" fill="var(--gold)" stroke="currentColor" />
+    </svg>
+  );
+}
+
+function BalanceFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <circle cx={100} cy={42} r={32} fill="var(--ac-ethics)" fillOpacity={0.35} stroke="currentColor" />
+      <circle cx={80} cy={76} r={32} fill="var(--ac-order)" fillOpacity={0.35} stroke="currentColor" />
+      <circle cx={120} cy={76} r={32} fill="var(--ac-liberation)" fillOpacity={0.35} stroke="currentColor" />
+      <circle cx={100} cy={65} r={6} fill="var(--gold)" stroke="currentColor" />
+    </svg>
+  );
+}
+
+function RoutesFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M112 84 Q 122 48 146 24" {...line} strokeDasharray="4 3" />
+      <path d="M112 84 Q 84 52 48 50" {...line} strokeDasharray="4 3" />
+      <path d="M112 84 Q 140 76 168 64" {...line} strokeDasharray="4 3" />
+      <path d="M112 84 Q 54 108 16 22" {...line} strokeDasharray="4 3" />
+      {[[146, 24], [48, 50], [168, 64], [16, 22]].map(([x, y]) => (
+        <circle key={x} cx={x} cy={y} r={6} fill="var(--gold)" stroke="currentColor" strokeWidth={1.5} />
+      ))}
+      <circle cx={112} cy={84} r={14} fill="currentColor" fillOpacity={0.2} />
+      <circle cx={112} cy={84} r={8} fill="currentColor" />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
   polygon: PolygonFigure,
   rediscovery: RediscoveryFigure,
+  charm: CharmFigure,
+  strata: StrataFigure,
+  balance: BalanceFigure,
+  routes: RoutesFigure,
 };

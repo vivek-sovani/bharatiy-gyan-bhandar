@@ -1,5 +1,5 @@
 // "The world behind it" — the depth layers and historical forces behind a topic.
-// Keyed by science id. A topic without an entry keeps the plain layout.
+// Keyed by topic id. A topic without an entry keeps the plain layout.
 // `weight` is an editorial judgement of how strongly a force shaped the topic;
 // `evidence` says how well the claim itself is supported.
 
@@ -14,7 +14,9 @@ export type Force = {
   points: { text: string; evidence: Evidence }[];
 };
 
-export type StoryFigureId = 'eclipse' | 'lineage' | 'polygon' | 'rediscovery';
+export type StoryFigureId = 
+  | 'eclipse' | 'lineage' | 'polygon' | 'rediscovery'
+  | 'charm' | 'strata' | 'balance' | 'routes';
 
 export type TopicContext = {
   hook: string;
@@ -22,6 +24,8 @@ export type TopicContext = {
   forces: Force[];
   chain: { pressures: string[]; idea: string; changed: string[] };
   timeline: {
+    title: string;
+    note: string;
     range: [number, number];
     lives: { name: string; from: number; to: number; dates: string; note: string }[];
     meanwhile: { year: number; when: string; text: string }[];
@@ -139,6 +143,8 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       ],
     },
     timeline: {
+      title: 'The school, and the world meanwhile',
+      note: 'Most birth and death years are approximate.',
       range: [1330, 1700],
       lives: [
         { name: 'Mādhava', from: 1340, to: 1425, dates: 'c. 1340–1425', note: 'Series for π, sine and cosine' },
@@ -190,6 +196,171 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Drigganita', href: 'https://en.wikipedia.org/wiki/Drigganita' },
       { text: 'Wikipedia: Nambudiri', href: 'https://en.wikipedia.org/wiki/Nambudiri' },
       { text: 'Wikipedia: Zamorin', href: 'https://en.wikipedia.org/wiki/Zamorin' },
+    ],
+  },
+  ayurveda: {
+    hook: 'Āyurveda’s classical texts give the body a calendar. Each of the three doṣas gathers in one season, rises in the next and settles in the one after. Turn the wheel to see the year as a physician saw it.',
+    story: [
+      {
+        figure: 'charm',
+        label: 'The problem',
+        title: 'From “who sent this illness?” to “what caused it?”',
+        body: 'The Atharvaveda meets disease with plants and with mantras, and often speaks to the illness as a hostile power. The later medical books still make room for rites, but they mostly ask other questions: what did the patient eat, what season is it, how do they live? How this change came about is one of the great debates in the history of Indian medicine.',
+      },
+      {
+        figure: 'strata',
+        label: 'The people',
+        title: 'Books written by many hands',
+        body: 'The Caraka-saṃhitā names its own layers. Agniveśa wrote down the teaching of Ātreya, Caraka revised it, and centuries later Dṛḍhabala completed the missing part. The Suśruta-saṃhitā also grew over time. Behind the books stood working healers, such as Jīvaka, the physician remembered in Buddhist texts for his cures.',
+      },
+      {
+        figure: 'balance',
+        label: 'The breakthrough',
+        title: 'Health as a balance that can be managed',
+        body: 'The texts explain health through three doṣas: vāta, pitta and kapha. Food, season, conduct and constitution shift them, so all of these become part of treatment. Good care rests on four supports: physician, medicine, attendant and patient. Suśruta adds the surgeon’s side, with 101 blunt and 20 sharp instruments, and the study of the body by dissection.',
+      },
+      {
+        figure: 'routes',
+        label: 'The impact',
+        title: 'A medicine that travelled',
+        body: 'Medical texts in Sanskrit turned up on birch bark near Kucha, on the Silk Road. Indian works were translated in Baghdad around the 8th century, and Vāgbhaṭa’s Aṣṭāṅga-hṛdaya was translated into Tibetan. In 1794 a London magazine described a nose rebuilt by an Indian craftsman, and British surgeons began to copy the method.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Politics',
+        weight: 1,
+        headline: 'Rulers who made care a public matter',
+        points: [
+          { text: 'Aśoka’s second Rock Edict, in the 3rd century BCE, announces medical treatment for people and for animals, and the planting of healing herbs where they were lacking.', evidence: 'documented' },
+          { text: 'A tradition makes Caraka the court physician of the Kuṣāṇa king Kaniṣka. We found no firm evidence that he was.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade & economy',
+        weight: 2,
+        headline: 'Donors in the cities, plants on the move',
+        points: [
+          { text: 'The Chinese pilgrim Faxian, travelling around 400 CE, describes houses in the cities of Magadha, set up by heads of merchant (Vaiśya) families, where the poor and sick received food and medicine.', evidence: 'documented' },
+          { text: 'Indian pepper and spikenard were shipped to the Roman world in bulk.', evidence: 'documented' },
+          { text: 'The same trade routes probably widened the range of drugs a physician could obtain.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Healers looked down on, and their reply',
+        points: [
+          { text: 'The Taittirīya-saṃhitā calls physicians impure because they move among all kinds of people, and says a Brahmin should not practise medicine.', evidence: 'documented' },
+          { text: 'The Caraka-saṃhitā answers with pride in training: completing medical education is a second birth, and that is what earns the title vaidya.', evidence: 'documented' },
+          { text: 'Kenneth Zysk argues that wandering ascetics and Buddhist monasteries, freer from such rules, shaped the new medicine. Others see more continuity with Brahminical learning.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Science & debate',
+        weight: 3,
+        headline: 'Knowledge tested by argument and by hand',
+        points: [
+          { text: 'The Caraka-saṃhitā treats discussion with other experts as a way of gaining knowledge, and gives rules for debating well.', evidence: 'documented' },
+          { text: 'The Suśruta-saṃhitā tells students to study a body softened in flowing water, layer by layer, before they practise surgery.', evidence: 'documented' },
+          { text: 'Its ideas about proof and elements are close to those of the philosophical schools of the period, which suggests a shared world of argument.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Faith & ritual',
+        weight: 2,
+        headline: 'Close to the Veda, but not the same thing',
+        points: [
+          { text: 'Tradition attaches Āyurveda to the Atharvaveda, whose hymns include healing plants and charms.', evidence: 'documented' },
+          { text: 'Rites did not disappear. Bhūtavidyā, which deals with affliction by spirits, is one of the eight branches.', evidence: 'documented' },
+          { text: 'Claiming a Vedic ancestor may also have helped physicians answer those who held them in low regard.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land & seasons',
+        weight: 2,
+        headline: 'Six seasons and the plants of each region',
+        points: [
+          { text: 'The Caraka-saṃhitā gives a whole chapter to living by the six seasons, with food and habits for each.', evidence: 'documented' },
+          { text: 'Some drugs carry the name of their region. Long pepper is called māgadhī, “from Magadha”.', evidence: 'documented' },
+          { text: 'Sharp shifts between heat, rain and cold may have made season an obvious way to think about disease.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Healers with skill but low ritual standing',
+        'Cities and donors who wanted care for the sick',
+        'A climate of six sharply different seasons',
+      ],
+      idea: 'Health is a balance. Food, season and conduct disturb it, and a trained person can restore it',
+      changed: [
+        'A medical profession defined by training',
+        'Surgery and diet written down as teachable systems',
+        'Medical knowledge carried to Central Asia, Baghdad and Tibet',
+      ],
+    },
+    timeline: {
+      title: 'The books, and the world meanwhile',
+      note: 'Dates are scholarly estimates, and several are disputed. A bar shows the period in which a work probably took shape.',
+      range: [-350, 1900],
+      lives: [
+        { name: 'Caraka-saṃhitā', from: -100, to: 200, dates: 'c. 100 BCE–200 CE', note: 'Caraka’s revision of an older work' },
+        { name: 'Suśruta-saṃhitā', from: -250, to: 500, dates: 'c. 250 BCE–500 CE', note: 'Surgery; built up in layers' },
+        { name: 'Dṛḍhabala', from: 300, to: 500, dates: 'c. 300–500 CE', note: 'Completes the Caraka-saṃhitā' },
+        { name: 'Vāgbhaṭa', from: 550, to: 650, dates: 'c. 600 CE', note: 'Aṣṭāṅga-hṛdaya, the great digest' },
+        { name: 'Bhāvamiśra', from: 1500, to: 1600, dates: '16th century', note: 'Bhāvaprakāśa, a later compendium' },
+      ],
+      meanwhile: [
+        { year: -250, when: 'c. 250 BCE', text: 'Aśoka’s edict on medical care' },
+        { year: 400, when: 'c. 400', text: 'Faxian describes charitable medicine in Magadha' },
+        { year: 800, when: 'c. 800', text: 'Indian medical works are translated in Baghdad' },
+        { year: 1025, when: 'c. 1025', text: 'Ibn Sīnā completes his Canon of Medicine' },
+        { year: 1794, when: '1794', text: 'A London magazine reports the Indian nose operation' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is Āyurveda as old as the Vedas?',
+        answer: 'Healing is as old as the Atharvaveda, and tradition links the two. The system we call Āyurveda, with its doṣas and eight branches, is known from books that took shape many centuries later. How much passed directly from one to the other is still argued.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did plastic surgery begin with Suśruta?',
+        answer: 'The Suśruta-saṃhitā describes rebuilding a nose with skin from the cheek. The operation reported in 1794 used skin from the forehead, and was done by a craftsman whose link to the book is unknown. That living Indian practice did reach Europe: Joseph Carpue operated by this method in 1814 and published it in 1816.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Does it work, and is it safe today?',
+        answer: 'This page tells the history; it is not medical advice. The evidence differs from one treatment to another and is limited for many. Quality matters too: a 2008 study found lead, mercury or arsenic in about one in five Āyurvedic products bought online. Speak to a qualified doctor before using them.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Caraka-saṃhitā', by: 'Agniveśa, Caraka, Dṛḍhabala', note: 'General medicine, diet, ethics and method.' },
+      { name: 'Suśruta-saṃhitā', by: 'Suśruta and later editors', note: 'Surgery and anatomy. A palm-leaf copy in Kathmandu is dated 878 CE.' },
+      { name: 'Aṣṭāṅga-hṛdaya', by: 'Vāgbhaṭa, c. 600 CE', note: 'All eight branches condensed into verse.' },
+      { name: 'Bower Manuscript', by: 'Found near Kucha, bought in 1890', note: 'Birch-bark leaves that include early medical recipes.' },
+      { name: 'Bhāvaprakāśa', by: 'Bhāvamiśra, 16th century', note: 'A later compendium of medicine and drugs.' },
+    ],
+    sources: [
+      { text: 'Caraka-saṃhitā, Sūtrasthāna 6: the seasonal regimen (Charak Samhita New Edition)', href: 'https://www.carakasamhitaonline.com/index.php/Tasyashiteeya_Adhyaya' },
+      { text: 'Caraka-saṃhitā, Vimānasthāna 8: debate and diagnosis (Charak Samhita New Edition)', href: 'https://www.carakasamhitaonline.com/index.php/Rogabhishagjitiya_Vimana' },
+      { text: 'Kenneth G. Zysk, Asceticism and Healing in Ancient India (1991)', href: 'https://books.google.com/books/about/Asceticism_and_Healing_in_Ancient_India.html?id=BAFndFpP4oUC' },
+      { text: 'The Suśruta Project: the Nepalese manuscripts', href: 'https://sushrutaproject.org' },
+      { text: 'Suśrutasaṃhitā, Kaiser Library manuscript 699, dated 878 CE (NGMCP catalogue)', href: 'https://ngmcp.fdm.uni-hamburg.de/mediawiki/index.php/C_80-7_Su%C5%9Brutasa%E1%B9%83hit%C4%81' },
+      { text: 'Aśoka’s Rock Edicts (Livius)', href: 'https://www.livius.org/sources/content/ashoka-s-rock-edicts/' },
+      { text: 'Faxian’s journey, English translation (University of Washington)', href: 'https://depts.washington.edu/silkroad/texts/faxian.html' },
+      { text: 'Royal College of Physicians: the history of an Indian rhinoplastic technique', href: 'https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique' },
+      { text: 'Saper and others, metals in Āyurvedic medicines sold online, JAMA (2008)', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2755247' },
+      { text: 'Wikipedia: Bower Manuscript', href: 'https://en.wikipedia.org/wiki/Bower_Manuscript' },
+      { text: 'Wikipedia: Charaka Samhita', href: 'https://en.wikipedia.org/wiki/Charaka_Samhita' },
     ],
   },
 };

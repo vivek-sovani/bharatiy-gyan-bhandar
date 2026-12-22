@@ -4,6 +4,10 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { UPAVEDAS_DETAILS as DETAILS_EN } from '@/lib/upavedas-data';
 import { UPAVEDAS_DETAILS as DETAILS_MR } from '@/lib/upavedas-data_mr';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import SeasonWheel from './SeasonWheel';
+import TopicWorld from './TopicWorld';
 import { useLanguage } from '@/lib/LanguageContext';
 
 export default function UpavedaDetail({ id }: { id: string }) {
@@ -26,105 +30,34 @@ export default function UpavedaDetail({ id }: { id: string }) {
   const allUpavedas = Object.values(DETAILS);
   const otherUpavedas = allUpavedas.filter((u) => u.id !== id);
 
-  return (
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[id];
+
+  const openingVerse = (
+    <aside className="sec-aside">
+      <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
+      <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
+        <CornerOrn className="tl" />
+        <CornerOrn className="tr" />
+        <CornerOrn className="bl" />
+        <CornerOrn className="br" />
+        <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
+          {data.verse.deva}
+        </div>
+        {lang === 'en' && (
+          <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
+            {data.verse.translit}
+          </div>
+        )}
+        <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
+          {data.verse.trans}
+        </p>
+        <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
+      </div>
+    </aside>
+  );
+
+  const working = (
     <>
-      {/* Hero Section */}
-      <section className="sec-hero">
-        <div className="shell sec-hero-inner">
-          <div className="sec-hero-copy">
-            <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
-              <span className="sep">→</span>
-              <Link href="/upavedas/">{lang === 'mr' ? 'चार उपवेद' : 'The Four Upavedas'}</Link>
-              <span className="sep">→</span>
-              <span className="cur">{data.title}</span>
-            </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
-              {data.deva}
-            </span>
-            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
-            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span>{lang === 'mr' ? 'संबंधित मुख्य वेद: ' : 'Paired Principal Veda: '}</span>
-              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaPair}</span>
-            </div>
-            <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
-              {data.focus}
-            </p>
-          </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-upavedas.png`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content & Verse Section */}
-      <section className="frame">
-        <div className="shell">
-          <div className="sec-panel">
-            <div className="sec-panel-l">
-              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'उपवेद परिचय' : 'Upaveda Profile'}
-              </div>
-              
-              <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'मुख्य वेद जोडणी' : 'Paired Veda'}</dt>
-                  <dd style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaPair}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'पायाभूत ग्रंथ' : 'Authority Texts'}</dt>
-                  <dd>{data.texts}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'मुख्य उद्दिष्ट' : 'Core Focus'}</dt>
-                  <dd>{data.focus}</dd>
-                </div>
-              </dl>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                {data.explanation.map((para, idx) => (
-                  <p key={idx} style={{ fontSize: '1.08rem', lineHeight: '1.65', color: 'var(--ink-soft)', margin: 0 }}>
-                    {para}
-                  </p>
-                ))}
-              </div>
-            </div>
-
-            <aside className="sec-aside">
-              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
-              <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
-                <CornerOrn className="tl" />
-                <CornerOrn className="tr" />
-                <CornerOrn className="bl" />
-                <CornerOrn className="br" />
-                <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
-                  {data.verse.deva}
-                </div>
-                {lang === 'en' && (
-                  <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
-                    {data.verse.translit}
-                  </div>
-                )}
-                <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
-                  {data.verse.trans}
-                </p>
-                <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-
       {/* Branches Section */}
       <section className="frame" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
@@ -177,7 +110,94 @@ export default function UpavedaDetail({ id }: { id: string }) {
           </div>
         </div>
       </section>
+    </>
+  );
 
+  return (
+    <>
+      {/* Hero Section */}
+      <section className="sec-hero">
+        <div className="shell sec-hero-inner">
+          <div className="sec-hero-copy">
+            <div className="sec-crumb">
+              <Link href="/">{t('detail.library')}</Link>
+              <span className="sep">→</span>
+              <Link href="/upavedas/">{lang === 'mr' ? 'चार उपवेद' : 'The Four Upavedas'}</Link>
+              <span className="sep">→</span>
+              <span className="cur">{data.title}</span>
+            </div>
+            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+              {data.deva}
+            </span>
+            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
+            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              <span>{lang === 'mr' ? 'संबंधित मुख्य वेद: ' : 'Paired Principal Veda: '}</span>
+              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaPair}</span>
+            </div>
+            <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
+              {data.focus}
+            </p>
+          </div>
+          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
+            <img
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${id === 'ayurveda' ? 'lk-medicine' : 'corpus-upavedas'}.png`}
+              alt={data.title}
+              fetchPriority="high"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: 'center 30%',
+                display: 'block',
+              }}
+            />
+          </div>
+        </div>
+      </section>
+
+      {context ? (
+        <TopicWorld ctx={context} glance={id === 'ayurveda' ? <SeasonWheel /> : undefined} source={openingVerse} working={working} />
+      ) : (
+        <>
+          <section className="frame">
+            <div className="shell">
+              <div className="sec-panel">
+                <div className="sec-panel-l">
+                  <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                    <Glyph /> {lang === 'mr' ? 'उपवेद परिचय' : 'Upaveda Profile'}
+                  </div>
+              
+                  <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'मुख्य वेद जोडणी' : 'Paired Veda'}</dt>
+                      <dd style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaPair}</dd>
+                    </div>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'पायाभूत ग्रंथ' : 'Authority Texts'}</dt>
+                      <dd>{data.texts}</dd>
+                    </div>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'मुख्य उद्दिष्ट' : 'Core Focus'}</dt>
+                      <dd>{data.focus}</dd>
+                    </div>
+                  </dl>
+
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+                    {data.explanation.map((para, idx) => (
+                      <p key={idx} style={{ fontSize: '1.08rem', lineHeight: '1.65', color: 'var(--ink-soft)', margin: 0 }}>
+                        {para}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+
+                {openingVerse}
+              </div>
+            </div>
+          </section>
+          {working}
+        </>
+      )}
 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
