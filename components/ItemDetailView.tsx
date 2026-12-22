@@ -14,6 +14,7 @@ import CantoClimb from './CantoClimb';
 import CityDay from './CityDay';
 import DandaScale from './DandaScale';
 import KingsPurse from './KingsPurse';
+import RasaMasks from './RasaMasks';
 import SecretWriting from './SecretWriting';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -25,6 +26,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kamashastra/kamasutra': <CityDay />,
   'kamashastra/jayamangala': <SecretWriting />,
   'kavya/mahakavya': <CantoClimb />,
+  'kavya/natya': <RasaMasks />,
 };
 
 export default function ItemDetailView({

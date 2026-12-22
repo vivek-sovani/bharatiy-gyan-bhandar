@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb';
+  | 'seed' | 'climb' | 'masks';
 
 export type TopicContext = {
   hook: string;
@@ -1658,6 +1658,165 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Aihole inscription', href: 'https://en.wikipedia.org/wiki/Aihole_inscription' },
       { text: 'Wikipedia: Mallinātha', href: 'https://en.wikipedia.org/wiki/Mallin%C4%81tha_S%C5%ABri' },
       { text: 'The Naiṣadhacarita of Śrīharṣa, translated by Handiqui', href: 'https://www.wisdomlib.org/hinduism/book/the-naishadha-charita-of-shriharsha' },
+    ],
+  },
+  'kavya/natya': {
+    hook: 'You know the hero is only an actor, and still you cry. The Nāṭyaśāstra asked why, and answered with eight flavours of feeling called rasas. Pick one, and see a scene that brings it to life.',
+    story: [
+      {
+        figure: 'stage',
+        label: 'The problem',
+        title: 'Give us something to see and to hear',
+        body: 'The Nāṭyaśāstra tells its own birth as a story. The gods go to Brahmā and ask for a pastime that everyone can see and hear, one that is not closed to the Śūdras as the Vedas were. Brahmā takes words from the Ṛgveda, song from the Sāmaveda, acting from the Yajurveda and feeling from the Atharvaveda. That is drama, the fifth Veda.',
+      },
+      {
+        figure: 'pen',
+        label: 'The people',
+        title: 'Playwrights, each with a different world',
+        body: 'Bhāsa is quick and bold. Śūdraka puts a poor merchant, a courtesan, gamblers and a burglar on one stage. Kālidāsa gives us Śakuntalā. Bhavabhūti makes Rāma weep, and Viśākhadatta writes a spy thriller about Cāṇakya. Behind them stands Bharata, the name given to the author of the handbook.',
+      },
+      {
+        figure: 'masks',
+        label: 'The new idea',
+        title: 'Your grief hurts. Grief on stage can be tasted',
+        body: 'An actor shows the cause of a feeling, its signs in the body and the passing moods around it. When these come together, says Bharata, rasa arises, as a dish gets its taste from many ingredients. It is not the actor’s private sorrow, and not quite ours either. That is why we can enjoy it together.',
+      },
+      {
+        figure: 'roads',
+        label: 'What happened next',
+        title: 'From the temple stage to Marathi theatre',
+        body: 'In Kerala the old plays never quite left the stage. The Kūṭiyāṭṭam tradition still performs them, sometimes giving many nights to a single act. In Maharashtra, Annasaheb Kirloskar brought Śakuntalā into Marathi in 1880 as a musical play, and Marathi sangīt nāṭak found its form.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Power on stage, and a wink at it',
+        points: [
+          { text: 'Mudrārākṣasa is all politics: Cāṇakya wins over an enemy minister with spies, forged letters and patience.', evidence: 'documented' },
+          { text: 'In Mṛcchakaṭika a bad king falls and a herdsman takes the throne. That is a bold thing to show in any age.', evidence: 'documented' },
+          { text: 'The jester may tease the king to his face. Laughter was probably one safe way to tell the truth.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 1,
+        headline: 'A show needs somebody to pay',
+        points: [
+          { text: 'Plays were put on at festivals, weddings and royal occasions, as their own prologues tell us.', evidence: 'documented' },
+          { text: 'The Nāṭyaśāstra gives measurements for theatres, and rules for costume, make-up and ornaments. All of it meant work for craftsmen.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society and language',
+        weight: 3,
+        headline: 'Who speaks what',
+        points: [
+          { text: 'Kings and Brahmins usually speak Sanskrit; most women and humbler characters speak Prakrit. Mṛcchakaṭika uses several Prakrits.', evidence: 'documented' },
+          { text: 'The text promises a Veda for all. But it also has a curse by which actors lost their standing, and law-books often look down on them.', evidence: 'documented' },
+          { text: 'Women acted too. The Nāṭyaśāstra speaks of actresses, and Kūṭiyāṭṭam still has its Naṅṅyārs.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft and theory',
+        weight: 3,
+        headline: 'The body as an instrument',
+        points: [
+          { text: 'The handbook covers movements of the eyes, brows, neck and hands, as well as metre, music and the building of a theatre.', evidence: 'documented' },
+          { text: 'It lists ten kinds of play, from the long nāṭaka to a one-man show called bhāṇa.', evidence: 'documented' },
+          { text: 'It probably grew over several centuries, between about 200 BCE and 200 CE by the usual estimate.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'The stage is worshipped first',
+        points: [
+          { text: 'A performance begins with rites for the stage and a benediction called nāndī.', evidence: 'documented' },
+          { text: 'Buddhists wrote plays too. Parts of plays linked with Aśvaghoṣa, found at Turfan in Central Asia, are among the oldest that survive.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Lost in the north, kept in the south',
+        points: [
+          { text: 'In 1912 T. Ganapati Sastri announced thirteen unknown plays from palm-leaf manuscripts in Kerala, and gave them to Bhāsa.', evidence: 'documented' },
+          { text: 'Not every scholar agrees that all thirteen are by Bhāsa.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Festivals where people of every kind came together',
+        'Epic stories that people wanted to see, not only hear',
+        'Dancers, singers and actors with skills to pass on',
+      ],
+      idea: 'A feeling shown with art becomes rasa, and strangers can share it',
+      changed: [
+        'Dancers and musicians across India still speak of rasa',
+        'Kerala kept a living link with the ancient stage',
+        'Marathi musical theatre grew out of Śakuntalā',
+      ],
+    },
+    timeline: {
+      title: 'Two thousand years on stage',
+      note: 'Most early dates are estimates. The first bar shows the usual range for the Nāṭyaśāstra.',
+      range: [-300, 2050],
+      lives: [
+        { name: 'Nāṭyaśāstra', from: -200, to: 200, dates: 'c. 200 BCE–200 CE', note: 'Bharata’s handbook, built up over time' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Three plays, Śakuntalā the best loved' },
+        { name: 'Bhavabhūti', from: 690, to: 750, dates: 'c. 8th c.', note: 'Uttararāmacarita, Mālatīmādhava' },
+        { name: 'Abhinavagupta', from: 950, to: 1016, dates: 'c. 950–1016', note: 'The great commentary on the Nāṭyaśāstra' },
+        { name: 'Marathi stage', from: 1843, to: 2026, dates: '1843 to today', note: 'From Vishnudas Bhave’s Sītā Svayaṃvar' },
+      ],
+      meanwhile: [
+        { year: 150, when: 'c. 150', text: 'Rudradāman’s Sanskrit inscription at Junagadh' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1789, when: '1789', text: 'Śakuntalā appears in English' },
+        { year: 1880, when: '1880', text: 'Kirloskar stages Saṅgīt Śākuntal' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is it the world’s oldest book on theatre?',
+        answer: 'It is the oldest from India, and one of the fullest from anywhere in the ancient world. But Aristotle’s Poetics, from the fourth century BCE, is probably older. The two differ greatly: Aristotle mainly discusses tragedy and plot, while Bharata also teaches gesture, music, costume and the building of a stage.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Are there no tragedies in Sanskrit?',
+        answer: 'There is plenty of sorrow, but plays normally end well. Even Bhavabhūti reunites Rāma and Sītā, unlike the Rāmāyaṇa. One famous exception is Ūrubhaṅga, given to Bhāsa, where the defeated Duryodhana dies on stage with some dignity.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Eight rasas or nine?',
+        answer: 'The Nāṭyaśāstra, in the form usually accepted, has eight. The ninth, śānta or peace, came in later and was much debated. Abhinavagupta defended it around 1000 CE and treated it as the base of all the others. Today people commonly speak of the nine, the navarasa.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Nāṭyaśāstra', by: 'Bharata', note: 'The handbook. Chapters 6 and 7 deal with rasa and feeling.' },
+      { name: 'Mṛcchakaṭika', by: 'Śūdraka', note: 'City life, love and a revolution. Easy to enjoy even today.' },
+      { name: 'Abhijñānaśākuntala', by: 'Kālidāsa', note: 'Love, a lost ring and forgetting.' },
+      { name: 'Uttararāmacarita', by: 'Bhavabhūti', note: 'Rāma after he has sent Sītā away.' },
+      { name: 'Mudrārākṣasa', by: 'Viśākhadatta', note: 'Cāṇakya’s game of spies. It has almost no women and no love story.' },
+    ],
+    sources: [
+      { text: 'Nāṭyaśāstra in English, chapter 1 (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc202329.html' },
+      { text: 'Nāṭyaśāstra 6: rasas, colours and deities (CSJM University notes)', href: 'https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/Natya-Shastra_Ch.-VI_Rasa.pdf' },
+      { text: 'Śūdraka: Mṛcchakaṭika (INFLIBNET)', href: 'https://ebooks.inflibnet.ac.in/engp09/chapter/sudraka-mrichhakatika' },
+      { text: 'Wikipedia: Mudrārākṣasa', href: 'https://en.wikipedia.org/wiki/Mudrarakshasa' },
+      { text: 'Early Buddhist drama (Ancient Buddhist Texts)', href: 'https://ancient-buddhist-texts.net/Reference/Buddhist-Drama.htm' },
+      { text: 'Sahapedia: Bhāsa', href: 'https://www.sahapedia.org/index.php/bhasa' },
+      { text: 'UNESCO: Kūṭiyāṭṭam, Sanskrit theatre', href: 'https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-of-india-00010' },
+      { text: 'Rasa theory (Brill encyclopaedia article)', href: 'https://wuecampus.uni-wuerzburg.de/moodle/pluginfile.php/3134767/mod_resource/content/1/Rasa%20Theory_Brill.pdf' },
     ],
   },
 };

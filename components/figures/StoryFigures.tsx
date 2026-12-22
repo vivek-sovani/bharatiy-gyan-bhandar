@@ -343,6 +343,17 @@ function ClimbFigure() {
   );
 }
 
+function MasksFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M36 24 C54 14 78 14 96 24 C98 62 88 88 66 98 C44 88 34 62 36 24 Z" fill="var(--gold)" fillOpacity={0.45} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M46 44 q8 -8 16 0 M72 44 q8 -8 16 0 M48 64 q18 20 36 0" {...line} />
+      <path d="M108 32 C126 22 150 22 168 32 C170 70 160 96 138 106 C116 96 106 70 108 32 Z" fill="var(--maroon)" fillOpacity={0.3} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M118 54 q8 6 16 -2 M144 52 q8 8 16 2 M122 84 q16 -16 32 0" {...line} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -368,4 +379,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   stage: StageFigure,
   seed: SeedFigure,
   climb: ClimbFigure,
+  masks: MasksFigure,
 };

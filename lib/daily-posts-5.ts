@@ -438,29 +438,44 @@ One is older than all of these: the *Buddhacarita* of Aśvaghoṣa. Only about h
   '/kavya/natya/': {
     mr: {
       title: 'नाट्य',
-      tagline: 'संस्कृत रंगभूमी आणि रसांचा सिद्धांत.',
-      body: `१७८९ मध्ये सर विल्यम जोन्स यांनी कालिदासाच्या *अभिज्ञानशाकुन्तल*चं इंग्रजीत भाषांतर केलं. पुढे त्याचं जर्मन रूप वाचून गटे प्रभावित झाला, असं प्रसिद्ध आहे. एका संस्कृत नाटकानं युरोपातील साहित्यिक जगात खळबळ उडवली.
+      tagline: 'खोटं आहे हे माहीत असूनही आपण रडतो. का?',
+      body: `नाटक चालू आहे. समोरचा नट खरा राम नाही, हे तुम्हाला पक्कं ठाऊक आहे. तरी डोळ्यांत पाणी येतं. आणि गंमत म्हणजे, रडूनही आपण खूश होऊन बाहेर पडतो!
 
-या सगळ्याच्या मागे आहे भरताचं *नाट्यशास्त्र*, जे नाट्यकलेवरचा जगातला सर्वात जुना उपलब्ध ग्रंथ मानला जातो. इ.स.पू. दुसऱ्या ते इ.स. दुसऱ्या शतकादरम्यान त्याचा काळ मानला जातो. त्यात नाटकाचे दहा प्रकार (दशरूपक), रंगमंच, वेशभूषा, अभिनय आणि सर्वात महत्त्वाचा *रस-सिद्धांत* सांगितला आहे: शृंगार, वीर, करुण, अद्भुत यांसारख्या भावरसांतून प्रेक्षकाला आनंद मिळतो.
+असं का होतं? साधारण दोन हजार वर्षांपूर्वी *नाट्यशास्त्राने* यावर विचार केला.
 
-नाटकं अशी आहेत: भासाची लहान, चटपटीत नाटकं, शूद्रकाचं नागरी, विनोदी *मृच्छकटिक*, भवभूतीचं करुण *उत्तररामचरित*, आणि विशाखदत्ताचं राजकीय थरारनाट्य *मुद्राराक्षस*.
+स्वतःचं दुःख बोचतं. पण कलेने दाखवलेलं दुःख *चाखता* येतं. या चवीला नाव दिलं *रस*. असे आठ रस सांगितले, आणि प्रत्येकाला रंगही दिला:
 
-संस्कृत नाटकात उच्च पात्रं संस्कृत बोलतात, तर स्त्रिया आणि सेवक प्राकृत. त्या काळच्या समाजाचं हे भाषिक चित्रच आहे.`,
-      thought: 'तुम्ही शेवटचं नाटक पाहिलं तेव्हा कोणता रस तुमच्या मनात सर्वात जास्त उरला?',
+💚 शृंगार · 🤍 हास्य · 🩶 करुण · ❤️ रौद्र
+🧡 वीर · 🖤 भयानक · 💙 बीभत्स · 💛 अद्भुत
+
+नववा *शांत* रस नंतर आला, आणि मग झाले *नवरस*.
+
+ही नाटकं फक्त राजाराण्यांची नाहीत. शूद्रकाच्या *मृच्छकटिकात* एक चोर भिंत फोडायला येतो, पण मोजपट्टी घरीच विसरतो. मग काय, जानव्यानेच माप घेतो!
+
+आणि हा धागा थेट आपल्यापर्यंत येतो. १८८० मध्ये अण्णासाहेब किर्लोस्करांनी कालिदासाचं शाकुंतल मराठीत आणलं, आणि संगीत नाटकाचा सुवर्णकाळ सुरू झाला.`,
+      thought: 'कोणतं नाटक किंवा सिनेमा पाहून तुम्ही रडलात, आणि तरी तो पुन्हा पाहावासा वाटला?',
     },
     en: {
       title: 'Nāṭya',
-      tagline: 'Sanskrit theatre and the doctrine of rasa.',
-      body: `In 1789 Sir William Jones published an English translation of Kālidāsa's *Abhijñāna-Śākuntalam*. It is well known that Goethe, reading it in German, was deeply impressed. A single Sanskrit play had stirred the literary world of Europe.
+      tagline: 'We know it is not real. So why do we cry?',
+      body: `You are watching a play. You know very well that the man in front of you is not really Rāma, and still your eyes fill with tears. The odd thing is that you come out happy!
 
-Behind it all lies Bharata's *Nāṭya-śāstra*, regarded as perhaps the oldest surviving treatise on drama anywhere, dated between the second century BCE and the second century CE. It classifies plays into ten forms (daśarūpaka), covers stage, costume and gesture, and sets out the *rasa* doctrine: a play delights the audience by evoking an emotional flavour such as love, heroism, pity or wonder.
+Why? About two thousand years ago the *Nāṭyaśāstra* thought about this.
 
-The plays include Bhāsa's short, vivid dramas, Śūdraka's urban and comic *Mṛcchakaṭika*, Bhavabhūti's tragic *Uttara-rāma-carita*, and Viśākhadatta's political thriller *Mudrārākṣasa*.
+Our own grief hurts. But grief shown with art can be *tasted*. It called that taste *rasa*. It named eight of them, and gave each a colour:
 
-In Sanskrit drama, high-status characters speak Sanskrit, while women and servants speak Prakrit, a linguistic snapshot of the society that produced it.`,
-      thought: 'At the last play you saw, which emotion stayed with you longest?',
+💚 love · 🤍 laughter · 🩶 grief · ❤️ anger
+🧡 courage · 🖤 fear · 💙 disgust · 💛 wonder
+
+A ninth, *peace*, came later. That is how we get the *navarasa*, the nine rasas.
+
+These plays are not only about kings and queens. In Śūdraka’s *Mṛcchakaṭika* a burglar comes to break through a wall and finds that he has left his measuring tape at home. So he uses his sacred thread!
+
+The thread reaches all the way to us. In 1880 Annasaheb Kirloskar brought Kālidāsa’s Śakuntalā to the Marathi stage, and the great age of Marathi musical theatre began.`,
+      thought: 'Which play or film made you cry, and yet you would gladly see it again?',
     },
   },
+
 
   '/kavya/khanda/': {
     mr: {

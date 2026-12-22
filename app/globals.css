@@ -5009,6 +5009,25 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .canto-key.is-pause { border-bottom-color: var(--gold); }
 .canto-key[aria-pressed="true"] { background: var(--maroon); color: var(--paper-elev); }
 .climb-panel { min-height: 10rem; }
+:root { --rasa-shringara: #6f8f6a; --rasa-hasya: #f4f1ea; --rasa-karuna: #a3a4a6; --rasa-raudra: #b5382b; --rasa-vira: #e3b56f; --rasa-bhayanaka: #2c2a2d; --rasa-bibhatsa: #4d6f95; --rasa-adbhuta: #e2c02f; --rasa-dark-line: #2a1a14; --rasa-light-line: #f6eee0; }
+.rasa-mask { max-width: 17rem; justify-self: center; --mask-line: var(--rasa-dark-line); }
+.rasa-skin { fill: var(--mask); stroke: var(--rule-strong); stroke-width: 2; transition: fill 250ms; }
+.rasa-line { fill: none; stroke: var(--mask-line); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.rasa-line.is-thick { stroke-width: 5; }
+.rasa-line.is-mouth { stroke-width: 3.5; }
+.rasa-mark { fill: var(--mask-line); }
+.rasa-mask.is-shringara { --mask: var(--rasa-shringara); }
+.rasa-mask.is-hasya { --mask: var(--rasa-hasya); }
+.rasa-mask.is-karuna { --mask: var(--rasa-karuna); }
+.rasa-mask.is-raudra { --mask: var(--rasa-raudra); --mask-line: var(--rasa-light-line); }
+.rasa-mask.is-vira { --mask: var(--rasa-vira); }
+.rasa-mask.is-bhayanaka { --mask: var(--rasa-bhayanaka); --mask-line: var(--rasa-light-line); }
+.rasa-mask.is-bibhatsa { --mask: var(--rasa-bibhatsa); --mask-line: var(--rasa-light-line); }
+.rasa-mask.is-adbhuta { --mask: var(--rasa-adbhuta); }
+.rasa-panel { min-height: 14rem; }
+.rasa-panel .poem-cite { margin-top: 0.4rem; font-size: 0.95rem; color: var(--ink-soft); }
+@media (max-width: 800px) { .rasa-mask { max-width: 11rem; margin-inline: auto; } .rasa-panel { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .rasa-skin { transition: none; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
