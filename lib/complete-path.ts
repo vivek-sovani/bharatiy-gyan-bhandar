@@ -43,8 +43,8 @@ const EXTRA_STEPS: Record<string, { why: { en: string; mr: string }; minutes: nu
   },
   '/kamashastra/': {
     why: {
-      en: 'Kāma as one of life’s four aims — Vātsyāyana’s treatise on the art of living well.',
-      mr: 'जीवनाच्या चार पुरुषार्थांपैकी काम — वात्स्यायनाचा सुजीवनाच्या कलेवरील ग्रंथ.',
+      en: 'Kāma as one of the aims of life, and the branch of learning that grew around it.',
+      mr: 'काम हाही एक पुरुषार्थ, आणि त्याभोवती वाढलेले एक शास्त्र.',
     },
     minutes: 5,
   },

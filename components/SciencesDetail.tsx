@@ -7,6 +7,10 @@ import { SCIENCES as SCIENCES_MR } from '@/lib/sciences-data_mr';
 import { FIGURES } from './figures/ScienceFigures';
 import KuttakaReveal from './KuttakaReveal';
 import MadhavaConvergence from './MadhavaConvergence';
+import PiDigits from './PiDigits';
+import TopicWorld from './TopicWorld';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { useLanguage } from '@/lib/LanguageContext';
 
 export default function SciencesDetail({ id }: { id: string }) {
@@ -24,6 +28,63 @@ export default function SciencesDetail({ id }: { id: string }) {
 
   const otherItems = SCIENCES.filter((s) => s.id !== item.id);
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[item.id];
+
+  const sourceVerse = (
+    <aside className="sec-aside">
+      <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>
+        {lang === 'mr' ? 'मूळ वचन' : 'The source, quoted'}
+      </div>
+      <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
+        <CornerOrn className="tl" />
+        <CornerOrn className="tr" />
+        <CornerOrn className="bl" />
+        <CornerOrn className="br" />
+        <div className="deva-line deva-only" style={{ fontSize: '1.15rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
+          {item.source.text}
+        </div>
+        <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
+          {item.source.trans}
+        </p>
+        <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{item.source.citation}</div>
+      </div>
+    </aside>
+  );
+
+  const working = (
+    <section className="frame" style={{ background: 'var(--paper-deep)' }}>
+      <div className="shell">
+        <div className="frame-hd">
+          <div className="title-block">
+            <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'गणित' : 'The Mathematics'}</div>
+            <h2>{lang === 'mr' ? 'आकडेमोड करून पाहू' : 'The actual working'}</h2>
+          </div>
+        </div>
+
+        {item.theMath.map((block, i) => {
+          const Figure = block.figure ? FIGURES[block.figure] : undefined;
+          return (
+            <div key={i} className="math-panel">
+              <div className="math-panel-body">
+                <h4>{block.heading}</h4>
+                {block.body.map((p, j) => (
+                  <p key={j}>{p}</p>
+                ))}
+                {item.interactive === 'kuttaka' && i === item.theMath.length - 1 && <KuttakaReveal />}
+                {item.interactive === 'madhava' && i === item.theMath.length - 1 && <MadhavaConvergence />}
+              </div>
+              {Figure && (
+                <div className="math-panel-figure" style={{ color: 'var(--maroon)' }}>
+                  <Figure />
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
 
   return (
     <>
@@ -60,74 +121,37 @@ export default function SciencesDetail({ id }: { id: string }) {
         </div>
       </section>
 
-      <section className="frame">
-        <div className="shell">
-          <div className="sec-panel">
-            <div className="sec-panel-l">
-              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'परिचय' : 'The story'}
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem', marginTop: '1.25rem' }}>
-                {item.narrative.map((p, i) => (
-                  <p key={i} style={{ fontSize: '1.08rem', lineHeight: '1.7', color: 'var(--ink-soft)', margin: 0 }}>{p}</p>
-                ))}
-              </div>
-            </div>
-
-            <aside className="sec-aside">
-              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>
-                {lang === 'mr' ? 'मूळ स्रोत' : 'The source, quoted'}
-              </div>
-              <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
-                <CornerOrn className="tl" />
-                <CornerOrn className="tr" />
-                <CornerOrn className="bl" />
-                <CornerOrn className="br" />
-                <div className="deva-line deva-only" style={{ fontSize: '1.15rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
-                  {item.source.text}
-                </div>
-                <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
-                  {item.source.trans}
-                </p>
-                <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{item.source.citation}</div>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-
-      <section className="frame" style={{ background: 'var(--paper-deep)' }}>
-        <div className="shell">
-          <div className="frame-hd">
-            <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'गणित' : 'The Mathematics'}</div>
-              <h2>{lang === 'mr' ? 'प्रत्यक्ष आकडेमोड' : 'The actual working'}</h2>
-            </div>
-          </div>
-
-          {item.theMath.map((block, i) => {
-            const Figure = block.figure ? FIGURES[block.figure] : undefined;
-            return (
-              <div key={i} className="math-panel">
-                <div className="math-panel-body">
-                  <h4>{block.heading}</h4>
-                  {block.body.map((p, j) => (
-                    <p key={j}>{p}</p>
-                  ))}
-                  {item.interactive === 'kuttaka' && i === item.theMath.length - 1 && <KuttakaReveal />}
-                  {item.interactive === 'madhava' && i === item.theMath.length - 1 && <MadhavaConvergence />}
-                </div>
-                {Figure && (
-                  <div className="math-panel-figure" style={{ color: 'var(--maroon)' }}>
-                    <Figure />
+      {context ? (
+        <TopicWorld
+          ctx={context}
+          glance={item.interactive === 'madhava' ? <PiDigits /> : undefined}
+          source={sourceVerse}
+          working={working}
+          workingLabel={lang === 'mr' ? 'गणित' : 'The mathematics'}
+        />
+      ) : (
+        <>
+          <section className="frame">
+            <div className="shell">
+              <div className="sec-panel">
+                <div className="sec-panel-l">
+                  <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                    <Glyph /> {lang === 'mr' ? 'परिचय' : 'The story'}
                   </div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </section>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem', marginTop: '1.25rem' }}>
+                    {item.narrative.map((p, i) => (
+                      <p key={i} style={{ fontSize: '1.08rem', lineHeight: '1.7', color: 'var(--ink-soft)', margin: 0 }}>{p}</p>
+                    ))}
+                  </div>
+                </div>
 
+                {sourceVerse}
+              </div>
+            </div>
+          </section>
+          {working}
+        </>
+      )}
 
       {otherItems.length > 0 && (
         <section className="see-also">

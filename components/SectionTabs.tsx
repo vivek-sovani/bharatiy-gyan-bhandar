@@ -112,7 +112,7 @@ export default function SectionTabs({ items, sectionId }: { items: SectionItem[]
         <aside className="sec-aside">
           {item.opening ? (
             <>
-              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
+              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{item.opening.label ?? t('detail.the_opening')}</div>
               <div className="sec-shloka">
                 <div className="deva-line deva-only">
                   {item.opening.deva.split('\n').map((l, i) => (

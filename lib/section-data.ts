@@ -1,7 +1,7 @@
 // Detail content for each section page.
 // All copy is original synthesis for an educational platform.
 
-export type Shloka = { deva: string; trans: string; cite: string };
+export type Shloka = { deva: string; trans: string; cite: string; label?: string };
 
 export type SectionAspect = { name: string; deva?: string; desc: string };
 
@@ -999,8 +999,8 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     items: [
       {
         id: 'kautilya', title: 'Kauṭilīya Arthaśāstra', deva: 'कौटिलीयार्थशास्त्र', epithet: 'Kauṭilya’s manual of state',
-        meta: ['15 adhikaraṇas · 150 chapters', '~4th c. BCE (Mauryan)', 'Rediscovered 1905'],
-        summary: 'A manual for the running of a state by a chief minister — almost certainly Kauṭilya (also Cāṇakya), the strategist of the Mauryan empire. Fifteen books cover the training of the prince, the appointment of officers, civil and criminal law, taxation, foreign relations, war, and the management of intelligence networks. Rediscovered in a Mysore library in 1905 after centuries of being known only through citation.',
+        meta: ['15 adhikaraṇas · 150 chapters', 'Traditionally 4th c. BCE; date debated', 'Rediscovered 1905'],
+        summary: 'A manual for the running of a state by a chief minister, credited to Kauṭilya. Tradition identifies him with Cāṇakya, the strategist of the Mauryan empire; many modern scholars place the text later. Fifteen books cover the training of the prince, the appointment of officers, civil and criminal law, taxation, foreign relations, war, and the management of intelligence networks. Rediscovered in a Mysore library in 1905 after centuries of being known only through citation.',
         opening: { deva: 'पृथिव्या लाभे पालने च यावन्त्यर्थशास्त्राणि पूर्वाचार्यैः प्रस्थापितानि प्रायशस्तानि संहृत्यैकमिदमर्थशास्त्रं कृतम् ।', trans: '“This single Arthaśāstra has been composed by drawing together the science as the earlier teachers set it down — for the acquisition and the keeping of the earth.”', cite: 'Arthaśāstra · 1.1' },
         facets: ['15 adhikaraṇas', 'Maṇḍala theory', 'Intelligence-state'],
         explanation: [
@@ -1009,7 +1009,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
         ],
         aspects: [
           { name: 'Saptāṅga theory', deva: 'सप्ताङ्ग', desc: 'The seven limbs of the state — svāmin (the ruler), amātya (the ministry), janapada (territory and people), durga (the fortified capital), kośa (the treasury), daṇḍa (the army), mitra (allies). The text’s organising frame for political analysis.' },
-          { name: 'Maṇḍala of states', deva: 'राज-मण्डल', desc: 'The famous geometric model — your immediate neighbour is naturally a rival; your neighbour’s neighbour is naturally your friend. Four concentric rings of state-actors, with the six policies (saṃdhi, vigraha, yāna, āsana, dvaidhī-bhāva, saṃśraya) plotted across them.' },
+          { name: 'Maṇḍala of states', deva: 'राज-मण्डल', desc: 'The famous geometric model — your immediate neighbour is naturally a rival; your neighbour’s neighbour is naturally your friend. Twelve kings are placed by position, with the six policies (saṃdhi, vigraha, yāna, āsana, dvaidhī-bhāva, saṃśraya) plotted across them.' },
           { name: 'Daṇḍa-nīti', deva: 'दण्ड-नीति', desc: 'The science of coercion — how punishment is calibrated, when it is excessive, when it is too lenient. Kauṭilya’s claim is that the danda alone is the foundation on which all four puruṣārthas finally rest.' },
           { name: 'Intelligence apparatus', deva: 'गुप्त-तन्त्र', desc: 'The thirteen-chapter treatment of espionage, surveillance, deniable operations and counter-intelligence — applied both inward (at the king’s own officers) and outward (at neighbouring states). Unique in the world literature of its period.' },
         ],
@@ -1031,35 +1031,37 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
         ],
       },
       {
-        id: 'shukra', title: 'Śukra-nīti', deva: 'शुक्रनीति', epithet: 'The mythical kingbook',
-        meta: ['Attributed to Śukrācārya', '4 chapters', 'Practical breadth'],
-        summary: 'A late compendium that opens the catalogue beyond Kauṭilya — covers everything from town-planning to the assay of metals, from the duties of physicians to the management of elephants and horses. Its precise date is contested; its practical breadth is not.',
-        facets: ['Late compendium', 'Civic admin', 'Town & guild'],
+        id: 'shukra', title: 'Śukra-nīti', deva: 'शुक्रनीति', epithet: 'The everyday running of a realm',
+        meta: ['Credited to Śukrācārya', '4 chapters and a supplement', 'Date debated; possibly c. 1800'],
+        summary: 'A handbook for the working day of a kingdom: how to divide the income, how wide to build the roads, why every order must be in writing, what a sick servant should be paid. Tradition credits it to Śukrācārya, but the text we have is far later, and several scholars place it around 1800.',
+        opening: { deva: 'स्वभागभृत्या दास्यत्वे प्रजानां च नृपः कृतः ।\nब्रह्मणा स्वामिरूपस्तु पालनार्थं हि सर्वदा ॥', trans: '“Brahmā made the king a servant of the people, with his share of their income as wages. He has the form of a master, but only so that he may always protect them.”', cite: 'Śukranīti · chapter 1 (about verse 187; numbering varies by edition)', label: 'A key verse' },
+        facets: ['Budget', 'Written orders', 'Wages and leave'],
         explanation: [
-          'The Śukra-nīti is attributed to Śukrācārya, the mythical preceptor of the asuras, but its real composition is much later — the surviving recension is probably mediaeval, with much earlier material folded in. The text reads as a working encyclopedia of administrative practice: how a town is laid out, how guilds are regulated, how physicians and metallurgists are licensed, how horses and elephants are bought, examined and maintained.',
-          'Where Kauṭilya is precise about statecraft and Kāmandaka about foreign policy, the Śukra-nīti is broad. Its concerns include the everyday governance that the older texts often skip — the assay of coins, the inspection of wells, the regulation of physicians’ fees, the qualifications of artisans. Its date and authorship remain disputed; its practical reach as a courtly handbook does not.',
+          'The Śukra-nīti carries the name of Śukrācārya, the teacher of the asuras, and says it is a shortened version of his older work. That original is lost. Estimates for the present text run from the Gupta age to the nineteenth century, and studies since 1962 have argued strongly for a late date.',
+          'Where Kauṭilya is best known for strategy and Kāmandaka for policy between kings, the Śukra-nīti stays close to daily government: income and savings, roads and rest-houses, documents and seals, and the pay, leave and pensions of those who serve.',
         ],
         aspects: [
-          { name: 'Civic administration', deva: 'नगर-शासन', desc: 'Town-planning, the layout of roads and markets, the regulation of guilds, the operation of municipal officers. The fullest treatment of urban government in the Indic political corpus.' },
-          { name: 'Technical inspection', deva: 'परीक्षा', desc: 'Detailed protocols for examining the qualifications of physicians, the purity of metals, the soundness of horses and elephants, the workmanship of artisans. The text treats licensure as a state function.' },
-          { name: 'Disputed dating', deva: 'विवादित-काल', desc: 'The text’s composition has been placed anywhere from the seventh to the nineteenth century. Most modern scholars accept a mediaeval core with significant later interpolation.' },
-          { name: 'Ethics of office', deva: 'राज-धर्म', desc: 'The opening chapter is a sustained meditation on the moral qualifications of rulers and officials — bribery, favouritism, abuse of office and their remedies. Closer in tone to dharma-śāstra than Kauṭilya.' },
+          { name: 'Income and savings', deva: 'कोश', desc: 'Half the year’s income goes to the treasury. The army takes a quarter, and the king’s own expenses only one part in twenty-four.' },
+          { name: 'Written orders', deva: 'लेख्य', desc: 'No officer may act without a written order, and the king may not command without one. The best document bears the king’s own hand and seal.' },
+          { name: 'Those who serve', deva: 'भृत्य', desc: 'Three quarters pay during sickness, fifteen days’ leave a year, and half pay for life after forty years of service.' },
+          { name: 'Images of the gods', deva: 'प्रतिमा', desc: 'Calm, adorned or fierce: images are of three kinds, and each limb must follow the measurements laid down in the śāstra.' },
         ],
       },
       {
-        id: 'manu-raja', title: 'Manusmṛti — Rāja-dharma', deva: 'राज-धर्म', epithet: 'Polity within the dharma-code',
-        meta: ['Manu · chs 7 & 8', '~600 verses', 'Polity as dharma'],
-        summary: 'Manu’s seventh and eighth chapters are themselves a complete miniature arthaśāstra. The king as protector, the fourfold expedient (sāma · dāna · bheda · daṇḍa), the law of taxation, the duty of fining the strong before the weak — read as the bridge between dharma-śāstra and polity proper.',
-        facets: ['Sāma–dāna–bheda–daṇḍa', 'Daṇḍa-nīti', 'Mahā-pātakas'],
+        id: 'manu-raja', title: 'Manu’s Rāja-dharma', deva: 'राजधर्म', epithet: 'The king, the rod and the law',
+        meta: ['Manusmṛti, chapters 7 and 8', 'About 650 verses', 'Early centuries CE; debated'],
+        summary: 'Two chapters of the Manusmṛti are written for the king: one on ruling, one on judging. They hold that the power to punish is dharma itself, and that a king who does wrong pays a thousandfold. The same chapters also set different penalties by varṇa, which is why they are still argued over.',
+        opening: { deva: 'दण्डः शास्ति प्रजाः सर्वा दण्ड एवाभिरक्षति ।\nदण्डः सुप्तेषु जागर्ति दण्डं धर्मं विदुर्बुधाः ॥', trans: '“Daṇḍa governs all people, and daṇḍa alone protects them. Daṇḍa stays awake while they sleep. The wise know daṇḍa to be dharma.”', cite: 'Manusmṛti · 7.18', label: 'A key verse' },
+        facets: ['Daṇḍa', 'Taxes', 'Eighteen titles of law'],
         explanation: [
-          'The seventh and eighth chapters of the Manusmṛti together form a free-standing manual of polity inside the larger dharma-code. Chapter seven sets out the king’s origin, his protection-function, the seven limbs of the state (taken into Kauṭilya as well), the duties of ministers, the principles of war and the maṇḍala. Chapter eight is the longest in Manu and is essentially a complete civil and criminal code — eighteen titles of law, evidence rules, punishment-schedules, and the standard for judicial decision.',
-          'These chapters are the bridge between Indic ethical theory and Indic political practice. They argue that polity is not separate from dharma but a branch of it — the king governs because someone must, and his daṇḍa exists to protect the weak rather than to discipline them. The same chapters were taken into the operative law of brahmanical India for two thousand years.',
+          'The seventh chapter of the Manusmṛti covers the king’s origin, his officers, taxes, alliances and war. The eighth, the longest in the book, covers courts, evidence and punishment. Together they show how the authors of dharma texts thought power should be held in check.',
+          'They also show the limits of that thinking. The king is bound by the law, but the law does not weigh everyone alike: for insult and for the gravest crimes it favours the Brāhmaṇa and is harshest on the Śūdra.',
         ],
         aspects: [
-          { name: 'Four expedients', deva: 'सामदानभेददण्ड', desc: 'Sāma (conciliation), dāna (gift), bheda (sowing discord), daṇḍa (coercion). The classical sequence in which a king is to address conflict — escalate only when the prior expedient has failed.' },
-          { name: 'Daṇḍa as dharma', deva: 'दण्ड', desc: 'Manu’s line that daṇḍa itself is dharma — the king’s coercive power exists for the preservation of order, not the assertion of will. The same insight reappears in later rāja-dharma literature.' },
-          { name: 'Taxation principle', deva: 'कर-धर्म', desc: 'The famous image of taxation as the cow that gives milk only when she is fed. The king takes the surplus, never the substance; the schedule of taxes is calibrated to leave the producer better off.' },
-          { name: 'Eighteen titles of law', deva: 'अष्टादश-व्यवहार', desc: 'The chapter-eight enumeration that later jurists (Nārada, Bṛhaspati) inherit — the standard classical taxonomy of civil and criminal cases, from debt to defamation to inheritance.' },
+          { name: 'Four means', deva: 'सामदानभेददण्ड', desc: 'Conciliation, gifts, sowing division, and force. The first three come first; force is for when they fail.' },
+          { name: 'Daṇḍa as dharma', deva: 'दण्ड', desc: 'The power to punish protects people, and it stands above the king. If he strays from dharma, it brings him down.' },
+          { name: 'Gentle taxes', deva: 'कर', desc: 'Little by little, as the leech, the calf and the bee take their food. Taking nothing cuts the king’s own root; greed cuts the people’s.' },
+          { name: 'Eighteen titles of law', deva: 'अष्टादश व्यवहारपद', desc: 'Every dispute has its place, from unpaid debts and deposits to wages, boundaries, inheritance and gambling.' },
         ],
       },
     ],
@@ -1070,7 +1072,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Kāma-śāstra',
     deva: 'कामशास्त्र',
     crumb: ['Collection', 'Applied', 'Kāma-śāstra'],
-    lede: 'The science of kāma — desire, pleasure and the cultivation of a refined life, treated as one of the four legitimate aims of a human being. Vātsyāyana’s Kāma-sūtra is the central text: far less the manual of erotics its modern reputation suggests than a treatise on aesthetic living, companionship and the arts.',
+    lede: 'Kāma, desire and delight, is one of the aims of human life in Indian thought, and it had its own branch of learning. Its best-known book is Vātsyāyana’s Kāmasūtra, which has as much to say about the arts, courtship and city life as about sex.',
     layout: 'tabs',
     items: [
       {

@@ -360,24 +360,24 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'कौ',
     epithet: 'Viṣṇugupta',
     epithetDeva: 'विष्णुगुप्तः',
-    dates: 'c. 4th c. BCE',
-    datesDeva: 'इ.स.पूर्व ४ शतक',
+    dates: 'Traditionally 4th c. BCE; debated',
+    datesDeva: 'परंपरेनुसार इ.स.पूर्व ४ थे शतक; मतभेद',
     era: 'classical',
     tradition: 'Arthaśāstra · statecraft',
     traditionDeva: 'अर्थशास्त्र · राजनीति',
-    blurb: 'Architect of the Mauryan order. The Arthaśāstra reads economics, intelligence, foreign policy and law as a single integrated science of rule.',
+    blurb: 'Remembered as the architect of the Mauryan order. The Arthaśāstra reads economics, intelligence, foreign policy and law as a single integrated science of rule.',
     works: ['Arthaśāstra', 'Cāṇakya-nīti'],
     detail: {
       intro:
-        'Cāṇakya — also called Kauṭilya and Viṣṇugupta — is remembered as the brahmin strategist who toppled the Nanda dynasty and raised Candragupta Maurya to the throne, founding the first great pan-Indian empire. The Arthaśāstra is the manual of the order he built.',
+        'Cāṇakya, whom tradition also calls Kauṭilya and Viṣṇugupta, is remembered as the brahmin strategist who toppled the Nanda dynasty and raised Candragupta Maurya to the throne, founding the first great pan-Indian empire. Tradition also makes him the author of the Arthaśāstra. Many modern scholars disagree: they treat Kauṭilya as a separate, later author and date the text to around the 1st century CE, with later revisions.',
       contributions: [
-        'Authored the Arthaśāstra, a comprehensive science of statecraft covering administration, law, taxation, agriculture, diplomacy, espionage and war.',
+        'Credited with the Arthaśāstra, a comprehensive science of statecraft covering administration, law, taxation, agriculture, diplomacy, espionage and war.',
         'Treated economics (artha) as a discipline in its own right — the material basis of a stable polity.',
-        'Set out a realist theory of inter-state relations, the maṇḍala of allies and enemies, centuries before comparable treatises elsewhere.',
+        'Set out a realist theory of inter-state relations, the maṇḍala of allies and enemies.',
         'Associated with the Cāṇakya-nīti, a popular collection of aphorisms on conduct and prudence.',
       ],
       legacy:
-        'The Arthaśāstra, lost for centuries and rediscovered in 1905, reshaped the modern understanding of ancient Indian political thought. Cāṇakya endures as the subcontinent’s archetype of the shrewd counsellor — India’s answer to Machiavelli, written seventeen centuries earlier.',
+        'The Arthaśāstra, lost for centuries and rediscovered in 1905, reshaped the modern understanding of ancient Indian political thought. Cāṇakya endures as the subcontinent’s archetype of the shrewd counsellor, and the Arthaśāstra is often compared with Machiavelli’s The Prince, which is many centuries younger.',
     },
   },
   {
@@ -615,7 +615,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Integrated surgery with anatomy, requiring direct study of the body — unusual in the ancient world.',
       ],
       legacy:
-        'Suśruta is often called the father of surgery, and of plastic surgery in particular; his nose-reconstruction technique reached Europe and shaped early modern rhinoplasty. The Suśruta-Saṃhitā stands as the earliest systematic surgical treatise of any tradition.',
+        'Suśruta is often called the father of surgery, and of plastic surgery in particular; the Suśruta-Saṃhitā describes rebuilding a nose with skin from the cheek. The Indian operation that reached Europe, reported in London in 1794, used skin from the forehead, and its link to the text is unproven. The Suśruta-Saṃhitā stands as the earliest systematic surgical treatise of any tradition.',
     },
   },
   {

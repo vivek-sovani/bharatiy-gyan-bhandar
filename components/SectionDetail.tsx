@@ -1,5 +1,6 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SECTIONS as SECTIONS_EN } from '@/lib/data';
 import { SECTIONS as SECTIONS_MR } from '@/lib/data_mr';
@@ -7,7 +8,11 @@ import { sectionPath } from '@/lib/routes';
 import type { SectionDetail, SectionItem } from '@/lib/section-data';
 import { SECTION_DETAILS as DETAILS_EN } from '@/lib/section-data';
 import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import SectionTabs from './SectionTabs';
+import ShrinkingBook from './ShrinkingBook';
+import TopicWorld from './TopicWorld';
 import UpanishadExplorer from './UpanishadExplorer';
 import GenericExplorer from './GenericExplorer';
 import SchoolsSection from './SchoolsSection';
@@ -241,10 +246,16 @@ function SeeAlso({ currentId }: { currentId: string }) {
   );
 }
 
+const SECTION_GLANCES: Record<string, ReactNode> = {
+  kamashastra: <ShrinkingBook />,
+};
+
 export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {
   const { lang } = useLanguage();
   const data = lang === 'mr' ? DETAILS_MR[id] : DETAILS_EN[id];
   const finalData = data || fallbackData;
+
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[id];
 
   // Restore scroll position if the user is returning from a detail page
   useScrollRestoration(`section:${id}`);
@@ -253,27 +264,45 @@ export default function SectionDetailView({ id, data: fallbackData }: { id: stri
     <>
       <SecHero data={finalData} id={id} />
 
-      {id === 'upanishads' && <UpanishadExplorer />}
-      {GENERIC_EXPLORERS[id] && <GenericExplorer sectionId={id} />}
-      {id === 'darshanas' && <SchoolsSection />}
-
-      {finalData.layout === 'primer' ? (
-        <section className="frame">
-          <div className="shell"><PrimerLayout /></div>
-        </section>
+      {context && finalData.items ? (
+        <>
+          <TopicWorld
+            ctx={context}
+            glance={SECTION_GLANCES[id]}
+            source={null}
+            workingLabel={lang === 'mr' ? 'मुख्य ग्रंथ' : 'Main texts'}
+            working={(
+              <section className="frame">
+                <div className="shell"><SectionTabs items={finalData.items} sectionId={id} /></div>
+              </section>
+            )}
+          />
+          <SeeAlso currentId={id} />
+        </>
       ) : (
-        <GuidedDeeper>
-          <section className="frame">
-            <div className="shell">
-              {finalData.layout === 'tabs' && finalData.items && <SectionTabs items={finalData.items} sectionId={id} />}
-              {finalData.layout === 'grid' && finalData.items && <GridLayout items={finalData.items} sectionId={id} />}
-            </div>
-          </section>
-        </GuidedDeeper>
+        <>
+          {id === 'upanishads' && <UpanishadExplorer />}
+          {GENERIC_EXPLORERS[id] && <GenericExplorer sectionId={id} />}
+          {id === 'darshanas' && <SchoolsSection />}
+
+          {finalData.layout === 'primer' ? (
+            <section className="frame">
+              <div className="shell"><PrimerLayout /></div>
+            </section>
+          ) : (
+            <GuidedDeeper>
+              <section className="frame">
+                <div className="shell">
+                  {finalData.layout === 'tabs' && finalData.items && <SectionTabs items={finalData.items} sectionId={id} />}
+                  {finalData.layout === 'grid' && finalData.items && <GridLayout items={finalData.items} sectionId={id} />}
+                </div>
+              </section>
+            </GuidedDeeper>
+          )}
+
+          <SeeAlso currentId={id} />
+        </>
       )}
-
-
-      <SeeAlso currentId={id} />
     </>
   );
 }
