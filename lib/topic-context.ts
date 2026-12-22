@@ -1,5 +1,6 @@
 // "The world behind it" — the story and historical forces behind a topic.
-// Keyed by topic id. A topic without an entry keeps the plain layout.
+// Keyed by topic id, or by `section/item` for items shown by ItemDetailView, whose ids
+// can repeat across sections. A topic without an entry keeps the plain layout.
 // `weight` is an editorial judgement of how strongly a force shaped the topic;
 // `evidence` says how well the claim itself is supported.
 
@@ -16,7 +17,8 @@ export type Force = {
 
 export type StoryFigureId = 
   | 'eclipse' | 'lineage' | 'polygon' | 'rediscovery'
-  | 'charm' | 'strata' | 'balance' | 'routes';
+  | 'charm' | 'strata' | 'balance' | 'routes'
+  | 'surrounded' | 'limbs';
 
 export type TopicContext = {
   hook: string;
@@ -361,6 +363,170 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Saper and others, metals in Āyurvedic medicines sold online, JAMA (2008)', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2755247' },
       { text: 'Wikipedia: Bower Manuscript', href: 'https://en.wikipedia.org/wiki/Bower_Manuscript' },
       { text: 'Wikipedia: Charaka Samhita', href: 'https://en.wikipedia.org/wiki/Charaka_Samhita' },
+    ],
+  },
+  'arthashastra/kautilya': {
+    hook: 'Your neighbour is your rival, and your neighbour’s neighbour is your friend. From that one idea the Arthaśāstra builds a circle of twelve kings. Choose one to see whose side they are likely to be on.',
+    story: [
+      {
+        figure: 'surrounded',
+        label: 'The problem',
+        title: 'How does a kingdom survive among rivals?',
+        body: 'The Arthaśāstra speaks to a king who has neighbours on every side, officials who may steal, and a treasury that must be filled every year. It wants him to win, but it starts at home: train the prince, choose and test the ministers, get the fields and mines working. Only then does it turn to war.',
+      },
+      {
+        figure: 'strata',
+        label: 'The people',
+        title: 'One name, many teachers',
+        body: 'The book opens by saying that it gathers the treatises of earlier teachers into one. It quotes them, disagrees with them, and then gives the view of “Kauṭilya”. Tradition knows him as Cāṇakya, the minister who helped Candragupta Maurya to the throne. Many modern scholars see a later author, and editors after him.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The breakthrough',
+        title: 'The state as a system of seven parts',
+        body: 'King, ministers, land and people, fort, treasury, army and ally: the book treats these seven as parts of one whole, where weakness in one harms the rest. Foreign policy becomes a choice among six courses: make peace, wage war, wait, march, seek shelter, or make peace with one king while fighting another. The weaker king should make peace, the stronger may fight, and one who is neither should wait.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'The impact',
+        title: 'Quoted for centuries, lost, then found',
+        body: 'Kāmandaka turned its teaching into verse, and storytellers made Cāṇakya a legend. The full text dropped out of sight. Then a pandit from Tanjore district handed a palm-leaf copy to the Mysore Oriental Library, where the librarian R. Shamasastry recognised it in 1905. He printed the Sanskrit in 1909 and a full English translation in 1915.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Politics',
+        weight: 3,
+        headline: 'Many kings, none of them safe',
+        points: [
+          { text: 'The circle of twelve kings and the six policies assume a world of competing kingdoms, where today’s ally may be tomorrow’s rival.', evidence: 'documented' },
+          { text: 'The book does not mention the Mauryas or their capital Pāṭaliputra. That suggests its model was a regional kingdom rather than an empire.', evidence: 'inferred' },
+          { text: 'It plans for spies inside the state as well as abroad, working as students, recluses, householders and merchants.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade & economy',
+        weight: 3,
+        headline: 'A treasury fed by mines, fields and roads',
+        points: [
+          { text: 'Costly mines are to be leased out for a share or a rent, while those that are cheap to work are run by the state itself.', evidence: 'documented' },
+          { text: 'It prefers land routes to sea routes as safer to defend, and the southern road for its shells, diamonds, gems, pearls and gold.', evidence: 'documented' },
+          { text: 'Coral appears among the treasury’s luxury goods. Trade with the Mediterranean is one of the reasons Patrick Olivelle and others give for a date around the 1st century CE.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'A society ranked by law',
+        points: [
+          { text: 'The laws accept slavery and bondage and set rules for them. They protect Āryas from being made slaves, but not everyone equally.', evidence: 'documented' },
+          { text: 'The king’s day is measured against his people: “In the happiness of his subjects lies his happiness.”', evidence: 'documented' },
+          { text: 'The detailed rules for wages, contracts and disputes suggest towns with busy crafts and markets.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Science & debate',
+        weight: 2,
+        headline: 'Politics argued as a subject of its own',
+        points: [
+          { text: 'It reports a debate over what counts as knowledge. The followers of Bṛhaspati accept two sciences and those of Uśanas only one. Kauṭilya accepts four.', evidence: 'documented' },
+          { text: 'One of the four is critical inquiry (ānvīkṣikī), under which it places Sāṃkhya, Yoga and Lokāyata. It calls this the lamp of all the sciences.', evidence: 'documented' },
+          { text: 'Its habit of stating a rival view and answering it is shared with the philosophical and grammatical works of the time.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Faith & ritual',
+        weight: 1,
+        headline: 'Dharma present, but perhaps added later',
+        points: [
+          { text: 'The text begins by saluting Śukra and Bṛhaspati, the teachers of the demons and of the gods.', evidence: 'documented' },
+          { text: 'Mark McClish argues that the original work was practical and left dharma aside, and that the passages placing the king under sacred law came with a later revision.', evidence: 'debated' },
+          { text: 'It uses religion as cover without embarrassment: some of its spies pose as holy men.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land & seasons',
+        weight: 2,
+        headline: 'Rain, water and the king’s share',
+        points: [
+          { text: 'The chapter on farming lists quantities for different regions: 16 droṇas for dry country, 13½ for Aśmaka, 23 for Avanti. This is usually read as rainfall, though one critic took it as a share of the crop.', evidence: 'debated' },
+          { text: 'Water was charged by how it was raised: a fifth of the crop if lifted by hand, a quarter if carried on the shoulders, a third if raised by a water-lift.', evidence: 'documented' },
+          { text: 'A state that lived on crops had good reason to watch the monsoon closely.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Rival kingdoms on every border',
+        'Armies and officials that cost money every year',
+        'Growing trade, mines and farmland to tax',
+      ],
+      idea: 'A state is a system of parts. A trained ruler can study it, strengthen it and predict how others will act',
+      changed: [
+        'Statecraft became a subject to be taught',
+        'Later works on policy borrowed its seven parts and six policies',
+        'Its discovery in 1905 changed how India’s political past was understood',
+      ],
+    },
+    timeline: {
+      title: 'The book, and the world meanwhile',
+      note: 'The date of the Arthaśāstra is disputed. The bars show the tradition and one leading modern view, that of Patrick Olivelle, side by side.',
+      range: [-350, 1950],
+      lives: [
+        { name: 'Cāṇakya', from: -325, to: -290, dates: 'late 4th c. BCE', note: 'The author, according to tradition' },
+        { name: 'Kauṭilya’s text', from: 0, to: 100, dates: 'c. 50 CE', note: 'Olivelle’s date, using older sources' },
+        { name: 'Later revision', from: 175, to: 300, dates: 'c. 175–300 CE', note: 'The text roughly as we have it' },
+        { name: 'Kāmandaka', from: 600, to: 750, dates: 'c. 600–750 CE', note: 'Nītisāra, the teaching in verse; date disputed' },
+        { name: 'R. Shamasastry', from: 1905, to: 1915, dates: '1905–1915', note: 'Identifies, prints and translates it' },
+      ],
+      meanwhile: [
+        { year: -300, when: 'c. 300 BCE', text: 'Megasthenes, a Greek envoy, describes Mauryan India' },
+        { year: 50, when: 'c. 50 CE', text: 'Roman ships trade with India’s west coast' },
+        { year: 320, when: 'c. 320', text: 'The Gupta empire begins' },
+        { year: 1532, when: '1532', text: 'Machiavelli’s The Prince is printed' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Cāṇakya, Candragupta’s minister, write it?',
+        answer: 'Tradition says so, and the editor R. P. Kangle agreed. A closing verse says the author rescued the land from the Nanda kings. Others, among them Thomas Trautmann and Patrick Olivelle, argue that Kauṭilya and Cāṇakya were first treated as one person in later centuries. Trautmann’s study of word use also points to more than one author.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is this how the Mauryan empire was run?',
+        answer: 'It cannot simply be read that way. The book says what a king should do, not what one king did. It also differs from Megasthenes, who saw Mauryan India: he reports that Indians kept no slaves, while the Arthaśāstra has rules for many kinds. If the text is later than the Mauryas, the gap is easier to explain.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Was Kauṭilya the Indian Machiavelli?',
+        answer: 'Max Weber wrote that beside the Arthaśāstra, Machiavelli’s Prince is harmless. It does discuss assassination, deceit and spying in cool detail. But it is also a manual of administration, with courts, irrigation, weights and wages, and it ties the king’s good to that of his people. The comparison catches only one side of it.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Kauṭilīya Arthaśāstra', by: 'Kauṭilya and later editors', note: 'Fifteen books on government, law, foreign policy and war.' },
+      { name: 'Nītisāra', by: 'Kāmandaka', note: 'Statecraft in verse. The Hitopadeśa quotes it often.' },
+      { name: 'Mudrārākṣasa', by: 'Viśākhadatta', note: 'A Sanskrit play that turns Cāṇakya’s plotting into drama.' },
+      { name: 'Indica', by: 'Megasthenes, c. 300 BCE', note: 'A Greek account of Mauryan India, known only from quotations.' },
+    ],
+    sources: [
+      { text: 'Arthaśāstra, Book 2: departments, mines, farming (Shamasastry’s translation)', href: 'https://franpritchett.com/00litlinks/kautilya/book02.htm' },
+      { text: 'Arthaśāstra, Book 7: the six policies (Shamasastry’s translation)', href: 'https://franpritchett.com/00litlinks/kautilya/book07.htm' },
+      { text: 'Patrick Olivelle, Long-distance trade in ancient India: evidence from the Arthaśāstra (2020)', href: 'https://ideas.repec.org/a/sae/indeco/v57y2020i1p31-47.html' },
+      { text: 'Scroll: Patrick Olivelle on what the Arthaśāstra is', href: 'https://scroll.in/article/829605/the-arthasastra-is-a-manual-of-statecraft-it-is-neither-a-hindu-nor-a-moral-treatise' },
+      { text: 'Mark McClish, The History of the Arthaśāstra (Cambridge, 2019)', href: 'https://www.cambridge.org/core/product/identifier/9781108641586/type/book' },
+      { text: 'Thomas Trautmann, The structure and composition of the Kauṭilīya Arthaśāstra (SOAS thesis, 1968)', href: 'https://eprints.soas.ac.uk/29462' },
+      { text: 'Roger Boesche, Moderate Machiavelli? Contrasting The Prince with the Arthashastra', href: 'https://api.philpapers.org/rec/BOEMMC' },
+      { text: 'Julius Jolly’s edition (1923): slavery in Megasthenes and the Arthaśāstra', href: 'https://digi.ub.uni-heidelberg.de/diglit/jolly1923bd1/0046' },
+      { text: 'Indian Antiquary, vol. 60: a critique of the rainfall reading', href: 'https://jainqq.org/explore/032552/133' },
+      { text: 'Wikipedia: R. Shamasastry', href: 'https://en.wikipedia.org/wiki/R._Shamasastry' },
+      { text: 'Wikipedia: Arthashastra', href: 'https://en.wikipedia.org/wiki/Arthashastra' },
     ],
   },
 };

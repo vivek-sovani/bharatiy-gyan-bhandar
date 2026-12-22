@@ -4925,6 +4925,11 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .wheel-cell.is-rises { fill: currentColor; fill-opacity: 0.88; stroke: currentColor; }
 .wheel-cell.is-settles { stroke: currentColor; stroke-dasharray: 4 3; }
 .wheel-pick { fill: none; stroke: var(--ink); stroke-width: 2.5; pointer-events: none; }
+.wheel-season .circle-num { font-size: 15px; fill: var(--ink); }
+.wheel-season .circle-num.is-dark { fill: var(--paper-elev); }
+.circle-you { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; }
+.circle-group { margin-bottom: 0.9rem; }
+.circle-group > span { display: block; font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 0.35rem; }
 .wheel-key { --force: var(--maroon); }
 .wheel-panel { margin-top: 1.25rem; min-height: 10.5rem; }
 .wheel-panel h3 span { font-family: var(--font-body); font-size: 0.95rem; font-weight: 400; color: var(--ink-soft); }

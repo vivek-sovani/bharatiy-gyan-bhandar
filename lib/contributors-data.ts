@@ -615,7 +615,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Integrated surgery with anatomy, requiring direct study of the body — unusual in the ancient world.',
       ],
       legacy:
-        'Suśruta is often called the father of surgery, and of plastic surgery in particular; his nose-reconstruction technique reached Europe and shaped early modern rhinoplasty. The Suśruta-Saṃhitā stands as the earliest systematic surgical treatise of any tradition.',
+        'Suśruta is often called the father of surgery, and of plastic surgery in particular; the Suśruta-Saṃhitā describes rebuilding a nose with skin from the cheek. The Indian operation that reached Europe, reported in London in 1794, used skin from the forehead, and its link to the text is unproven. The Suśruta-Saṃhitā stands as the earliest systematic surgical treatise of any tradition.',
     },
   },
   {

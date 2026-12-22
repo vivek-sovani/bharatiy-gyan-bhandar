@@ -999,8 +999,8 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     items: [
       {
         id: 'kautilya', title: 'Kauṭilīya Arthaśāstra', deva: 'कौटिलीयार्थशास्त्र', epithet: 'Kauṭilya’s manual of state',
-        meta: ['15 adhikaraṇas · 150 chapters', '~4th c. BCE (Mauryan)', 'Rediscovered 1905'],
-        summary: 'A manual for the running of a state by a chief minister — almost certainly Kauṭilya (also Cāṇakya), the strategist of the Mauryan empire. Fifteen books cover the training of the prince, the appointment of officers, civil and criminal law, taxation, foreign relations, war, and the management of intelligence networks. Rediscovered in a Mysore library in 1905 after centuries of being known only through citation.',
+        meta: ['15 adhikaraṇas · 150 chapters', 'Traditionally 4th c. BCE; date debated', 'Rediscovered 1905'],
+        summary: 'A manual for the running of a state by a chief minister, credited to Kauṭilya. Tradition identifies him with Cāṇakya, the strategist of the Mauryan empire; many modern scholars place the text later. Fifteen books cover the training of the prince, the appointment of officers, civil and criminal law, taxation, foreign relations, war, and the management of intelligence networks. Rediscovered in a Mysore library in 1905 after centuries of being known only through citation.',
         opening: { deva: 'पृथिव्या लाभे पालने च यावन्त्यर्थशास्त्राणि पूर्वाचार्यैः प्रस्थापितानि प्रायशस्तानि संहृत्यैकमिदमर्थशास्त्रं कृतम् ।', trans: '“This single Arthaśāstra has been composed by drawing together the science as the earlier teachers set it down — for the acquisition and the keeping of the earth.”', cite: 'Arthaśāstra · 1.1' },
         facets: ['15 adhikaraṇas', 'Maṇḍala theory', 'Intelligence-state'],
         explanation: [
@@ -1009,7 +1009,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
         ],
         aspects: [
           { name: 'Saptāṅga theory', deva: 'सप्ताङ्ग', desc: 'The seven limbs of the state — svāmin (the ruler), amātya (the ministry), janapada (territory and people), durga (the fortified capital), kośa (the treasury), daṇḍa (the army), mitra (allies). The text’s organising frame for political analysis.' },
-          { name: 'Maṇḍala of states', deva: 'राज-मण्डल', desc: 'The famous geometric model — your immediate neighbour is naturally a rival; your neighbour’s neighbour is naturally your friend. Four concentric rings of state-actors, with the six policies (saṃdhi, vigraha, yāna, āsana, dvaidhī-bhāva, saṃśraya) plotted across them.' },
+          { name: 'Maṇḍala of states', deva: 'राज-मण्डल', desc: 'The famous geometric model — your immediate neighbour is naturally a rival; your neighbour’s neighbour is naturally your friend. Twelve kings are placed by position, with the six policies (saṃdhi, vigraha, yāna, āsana, dvaidhī-bhāva, saṃśraya) plotted across them.' },
           { name: 'Daṇḍa-nīti', deva: 'दण्ड-नीति', desc: 'The science of coercion — how punishment is calibrated, when it is excessive, when it is too lenient. Kauṭilya’s claim is that the danda alone is the foundation on which all four puruṣārthas finally rest.' },
           { name: 'Intelligence apparatus', deva: 'गुप्त-तन्त्र', desc: 'The thirteen-chapter treatment of espionage, surveillance, deniable operations and counter-intelligence — applied both inward (at the king’s own officers) and outward (at neighbouring states). Unique in the world literature of its period.' },
         ],

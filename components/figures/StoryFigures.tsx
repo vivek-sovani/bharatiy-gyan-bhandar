@@ -122,6 +122,37 @@ function RoutesFigure() {
   );
 }
 
+function SurroundedFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {[[34, 28], [100, 14], [166, 28], [34, 92], [100, 106], [166, 92]].map(([x, y]) => (
+        <g key={`${x}${y}`}>
+          <line x1={x} y1={y} x2={x + (100 - x) * 0.55} y2={y + (60 - y) * 0.55} {...line} strokeDasharray="4 3" />
+          <circle cx={x} cy={y} r={8} fill="var(--ac-order)" fillOpacity={0.6} stroke="currentColor" />
+        </g>
+      ))}
+      <path d="M78 78 V46 h9 v7 h9 v-7 h9 v7 h9 v-7 h9 V78 Z" fill="var(--gold)" stroke="currentColor" strokeWidth={1.5} />
+      <path d="M95 78 v-10 q5.5 -7 11 0 v10 Z" fill="currentColor" fillOpacity={0.7} />
+    </svg>
+  );
+}
+
+function LimbsFigure() {
+  const at = (i: number) => {
+    const a = (i / 7) * Math.PI * 2 - Math.PI / 2;
+    return [Number((100 + 44 * Math.cos(a)).toFixed(2)), Number((60 + 44 * Math.sin(a)).toFixed(2))];
+  };
+  const parts = [0, 1, 2, 3, 4, 5, 6].map(at);
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {parts.map(([x, y], i) => parts.slice(i + 1).map(([u, v]) => <line key={`${x}${u}${v}`} x1={x} y1={y} x2={u} y2={v} {...faint} />))}
+      {parts.map(([x, y], i) => (
+        <circle key={x} cx={x} cy={y} r={i ? 10 : 12} fill={i ? 'var(--paper-elev)' : 'var(--gold)'} stroke="currentColor" strokeWidth={1.5} />
+      ))}
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -131,4 +162,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   strata: StrataFigure,
   balance: BalanceFigure,
   routes: RoutesFigure,
+  surrounded: SurroundedFigure,
+  limbs: LimbsFigure,
 };
