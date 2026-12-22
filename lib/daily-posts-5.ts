@@ -304,29 +304,48 @@ Not all of it is admirable. The rules for a wife do not bind her husband. And th
   '/kamashastra/jayamangala/': {
     mr: {
       title: 'जयमंगला',
-      tagline: 'यशोधराची टीका, ज्यातून आपण कामसूत्र वाचतो.',
-      body: `"सूत्र" या शब्दाचा अर्थ "धागा". सूत्रं अगदी थोडक्यात, पाठ करता येतील अशी लिहिली जात. पण गुरूशिवाय ती अनेकदा कळत नाहीत. वात्स्यायनाचं कामसूत्रही असंच काटेकोर आणि सूचक.
+      tagline: 'कामसूत्राच्या टीकेत दडलेली गुप्त लिपी.',
+      body: `*मनल्पे!*
 
-तेराव्या शतकाच्या आसपास यशोधर इंद्रपादानं *जयमंगला* ही टीका लिहिली, आणि कामसूत्र वाचायला सोपं झालं. त्याने सूत्रांचं सविस्तर गद्य स्पष्टीकरण केलं, वात्स्यायनानं फक्त नावानं उल्लेखलेल्या पूर्वाचार्यांना ओळख दिली आणि अनेक संदिग्ध ठिकाणांचा अर्थ लावला.
+काही कळलं? हे आहे "नमस्ते", पण गुप्त लिपीत.
 
-आज आपण जी छापील आवृत्ती किंवा भाषांतर वाचतो, त्यातली बरीचशी पाठ-परंपरा याच टीकेकडून आलेली आहे. एकोणिसाव्या शतकात युरोपीय अभ्यासकांपर्यंत पोहोचलेलं कामसूत्रही याच वाटेनं गेलं.
+कामसूत्रातल्या चौसष्ट कलांमध्ये एक कला आहे *गुप्त लेखन*. वात्स्यायन फक्त नाव सांगतात आणि पुढे जातात. ते करायचं कसं, हे कळतं ते *यशोधरामुळे*. साधारण तेराव्या शतकात त्याने कामसूत्रावर *जयमंगला* ही टीका लिहिली.
 
-म्हणजे कामसूत्र आज आपल्या हातात आहे, ते यशोधराच्या दृष्टीतून. मूळ ग्रंथाइतकंच महत्त्व त्याच्या टीकाकाराचंही असतं, याचं हे सुंदर उदाहरण.`,
-      thought: 'एखादा कठीण विषय कुणा चांगल्या शिक्षकामुळे तुम्हाला पहिल्यांदा कळला, असं कधी झालं आहे का?',
+पद्धत सोपी आहे. अक्षरांच्या जोड्या करायच्या आणि अदलाबदल करायची:
+न ↔ म, स ↔ ल, त ↔ प, र ↔ ष, य ↔ श…
+
+पण ही टीका फक्त गुप्त लिपीपुरती नाही.
+
+▪️ चांगल्या चित्राची *सहा अंगं* सांगणारा प्रसिद्ध श्लोक याच टीकेत आहे.
+▪️ १८८३ मध्ये कामसूत्राचं पहिलं इंग्रजी भाषांतर झालं, तेव्हा पोथ्यांतल्या चुका याच टीकेच्या मदतीने सुधारल्या.
+▪️ एक गंमत: वात्स्यायन म्हणतात, मी ब्रह्मचर्य पाळून लिहिलं. यशोधर मात्र ग्रंथाच्या शेवटी विरहाचं दुःख सांगतो!
+
+आजच्या पानावर तुमचं नाव या गुप्त लिपीत लिहून पाहा, आणि एखाद्या मित्राला पाठवा. बघू, त्याला ओळखता येतं का.`,
+      thought: 'एखादी अवघड गोष्ट तुम्हाला सोपी करून सांगणारा तुमचा ‘यशोधर’ कोण?',
     },
     en: {
       title: 'Jayamaṅgalā',
-      tagline: 'Yaśodhara\'s commentary, the lens through which we read the Kāma-sūtra.',
-      body: `The word *sūtra* means "thread". Sūtras were written in very few words so they could be memorised, but without a teacher they are often hard to follow. Vātsyāyana's Kāma-sūtra is just as compressed and allusive.
+      tagline: 'A secret code hidden in a commentary on the Kāmasūtra.',
+      body: `*मनल्पे!*
 
-Around the thirteenth century Yaśodhara Indrapāda wrote the *Jayamaṅgalā*, and the text became readable. He unpacked the sūtras into flowing prose, gave identities to the earlier teachers Vātsyāyana only names, and settled many ambiguous passages.
+Any idea what that says? It is नमस्ते, *namaste*, in a secret code.
 
-Most printed editions and translations today draw their readings from this commentary. Even the Kāma-sūtra that reached European scholars in the nineteenth century came by this route.
+One of the sixty-four arts in the Kāmasūtra is *secret writing*. Vātsyāyana names it and moves on. We know how it was done because of *Yaśodhara*, who wrote the *Jayamaṅgalā*, a commentary on the Kāmasūtra, in about the thirteenth century.
 
-So the Kāma-sūtra we hold in our hands comes to us through Yaśodhara's eyes. It is a lovely reminder that a commentator can matter almost as much as the author.`,
-      thought: 'Was there a teacher who first made a hard subject click for you?',
+The method is easy. Put letters in pairs, then swap them:
+न ↔ म (na, ma), स ↔ ल (sa, la), त ↔ प (ta, pa)…
+
+There is more in this commentary than codes.
+
+▪️ It gives the famous verse on the *six parts* of a good painting.
+▪️ When the Kāmasūtra was first translated into English in 1883, this commentary was used to correct mistakes in the manuscripts.
+▪️ And a small irony: Vātsyāyana says he wrote in celibacy. Yaśodhara ends his book with the pain of being parted from a woman he loved!
+
+On today’s page, write your name in the secret code and send it to a friend. Can they work it out?`,
+      thought: 'Who is the Yaśodhara in your life, the person who makes hard things simple?',
     },
   },
+
 
   '/kavya/': {
     mr: {

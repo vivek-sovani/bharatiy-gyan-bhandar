@@ -13,6 +13,7 @@ import { CornerOrn, Glyph } from './Ornaments';
 import CityDay from './CityDay';
 import DandaScale from './DandaScale';
 import KingsPurse from './KingsPurse';
+import SecretWriting from './SecretWriting';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
 
@@ -21,6 +22,7 @@ const GLANCES: Record<string, ReactNode> = {
   'arthashastra/shukra': <KingsPurse />,
   'arthashastra/manu-raja': <DandaScale />,
   'kamashastra/kamasutra': <CityDay />,
+  'kamashastra/jayamangala': <SecretWriting />,
 };
 
 export default function ItemDetailView({

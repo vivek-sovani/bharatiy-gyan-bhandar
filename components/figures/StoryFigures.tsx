@@ -281,6 +281,18 @@ function SensesFigure() {
   );
 }
 
+function MarginFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <rect x={24} y={10} width={152} height={100} fill="var(--gold)" fillOpacity={0.14} stroke="currentColor" strokeWidth={1.5} />
+      {[22, 32, 42, 78, 88, 98].map((y) => <path key={y} d={`M36 ${y} H164`} {...faint} />)}
+      <rect x={66} y={51} width={68} height={18} fill="var(--maroon)" fillOpacity={0.75} />
+      <path d="M76 60 H124" stroke="var(--paper-elev)" strokeWidth={3} />
+      <path d="M36 55 H58 M36 65 H58 M142 55 H164 M142 65 H164" {...faint} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -301,4 +313,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   names: PrintedNamesFigure,
   lute: LuteFigure,
   senses: SensesFigure,
+  margin: MarginFigure,
 };

@@ -22,7 +22,7 @@ export type StoryFigureId =
   | 'roads' | 'sealed'
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
-  | 'lute' | 'senses';
+  | 'lute' | 'senses' | 'margin';
 
 export type TopicContext = {
   hook: string;
@@ -1184,6 +1184,162 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Nāgaraka in the Kāmasūtra: masculinity in early India (2021)', href: 'https://hipatiapress.com/hpjournals/index.php/mcs/en/article/download/5933/pdf' },
       { text: 'An outline of the Kama Sutra (Psychology Today)', href: 'https://www.psychologytoday.com/gb/blog/ataraxia/202405/an-outline-of-the-kama-sutra' },
       { text: 'Wikipedia: Kama Sutra', href: 'https://en.wikipedia.org/wiki/Kama_Sutra' },
+    ],
+  },
+  'kamashastra/jayamangala': {
+    hook: 'The Kāmasūtra lists “secret writing” among its sixty-four arts and says no more about it. How was it done? Yaśodhara, its commentator, tells us. Try one of his codes.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'A book too short to understand',
+        body: 'A sūtra is made to be memorised, so it says as little as it can. The teacher was expected to explain the rest. But centuries passed, the older books disappeared and words changed their meaning. A reader who opened the Kāmasūtra alone could learn that an art existed, yet not what it was.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Yaśodhara, a lover and a scholar',
+        body: 'We know his name, the title Indrapāda that his teacher gave him, and little else. In his closing note he speaks of the pain of being parted from a cultured woman. The American scholar Wendy Doniger points out the contrast: Vātsyāyana says he wrote in celibacy, and his commentator says he wrote out of love.',
+      },
+      {
+        figure: 'margin',
+        label: 'The new idea',
+        title: 'Open up every word',
+        body: 'Yaśodhara takes the text one sūtra at a time and says what each word means, often with an example. Where Vātsyāyana says “painting”, he gives a verse on its six parts. Where the text says “secret writing”, he describes two codes, one named after Kauṭilya and the other after Mūladeva.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'The key that opened the text again',
+        body: 'In the 1880s the scholars in Bombay who prepared the first English version had faulty manuscripts. They sent for copies from Benares, Calcutta and Jaipur, and used the Jayamaṅgalā to correct the first five books. Later the commentary was printed with the text, and most readers since have met the two together.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Rulers and power',
+        weight: 2,
+        headline: 'A copy from a king’s library',
+        points: [
+          { text: 'A note in some manuscripts says the text was copied from the library of a king called Viśāladeva.', evidence: 'documented' },
+          { text: 'He is usually identified with Vīsaladeva, who ruled Gujarat from about 1244 to 1262. That is one reason for the usual date.', evidence: 'debated' },
+          { text: 'A royal library that kept such a book tells us that it was respectable reading at court.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 1,
+        headline: 'Every copy was made by hand',
+        points: [
+          { text: 'The commentary is many times longer than the text. Copying it took time, skill and someone to pay for it.', evidence: 'inferred' },
+          { text: 'In the 1880s the known copies were scattered in library collections in several cities.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Readers and society',
+        weight: 2,
+        headline: 'An older world explained to a new one',
+        points: [
+          { text: 'Yaśodhara wrote perhaps a thousand years after Vātsyāyana. City life had changed, so old customs needed explaining.', evidence: 'documented' },
+          { text: 'That distance is also a danger. He may give us his own age’s view and not Vātsyāyana’s.', evidence: 'debated' },
+          { text: 'His book needed readers with good Sanskrit, so it served a small learned circle.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Arts and learning',
+        weight: 3,
+        headline: 'Painting, codes and other lost know-how',
+        points: [
+          { text: 'He gives the six parts of painting: distinct forms, proportion, feeling, grace, likeness and the handling of colour.', evidence: 'documented' },
+          { text: 'He describes secret writing by swapping letters. This is among the best-known accounts of codes from early India.', evidence: 'documented' },
+          { text: 'He quotes other books, which helps scholars work out his date. One of them, the Kāvyaprakāśa, is from about the eleventh century.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 1,
+        headline: 'To explain is also to pass on',
+        points: [
+          { text: 'Sanskrit learning grew through commentaries. New ideas were often presented as the meaning of an old text.', evidence: 'documented' },
+          { text: 'The title has a blessing in it: jaya is victory and maṅgala is good fortune.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'Gujarat in the story, but not for certain',
+        points: [
+          { text: 'The library note points to Gujarat. It tells us where one copy was kept, not where Yaśodhara lived.', evidence: 'debated' },
+          { text: 'Copies travelled far. One manuscript now in Cambridge was bought in Nepal in 1885.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Sūtras too brief to follow without a teacher',
+        'Older works lost and customs changed',
+        'Scholars who learned by explaining old texts',
+      ],
+      idea: 'Take the book word by word, and give the meaning, the example and the method',
+      changed: [
+        'The Kāmasūtra could be read again without a living teacher',
+        'Notes on painting and codes survived inside a book about love',
+        'Modern editions and translations came to depend on it',
+      ],
+    },
+    timeline: {
+      title: 'A thousand years between text and commentary',
+      note: 'The first two bars show ranges of scholarly estimates, not exact dates.',
+      range: [0, 2050],
+      lives: [
+        { name: 'The Kāmasūtra', from: 200, to: 400, dates: 'c. 3rd c.; estimates vary', note: 'Vātsyāyana Mallanāga' },
+        { name: 'The Jayamaṅgalā', from: 950, to: 1300, dates: '10th–13th c.', note: 'Yaśodhara; usually placed in the 13th' },
+        { name: 'Vīsaladeva of Gujarat', from: 1244, to: 1262, dates: 'c. 1244–1262', note: 'His library is thought to have held a copy' },
+        { name: 'In print', from: 1883, to: 1929, dates: '1883–1929', note: 'First translation, then editions with the commentary' },
+      ],
+      meanwhile: [
+        { year: 499, when: '499', text: 'Āryabhaṭa writes the Āryabhaṭīya' },
+        { year: 1030, when: 'c. 1030', text: 'Al-Bīrūnī writes his book on India' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1526, when: '1526', text: 'The Mughal empire begins' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Yaśodhara really write it?',
+        answer: 'Most scholars say yes. But in 1913 Chandradhar Sharma Guleri argued that the commentary was older, and that Yaśodhara only joined it to the text it explains. His argument rests on the wording of the closing note. The usual view has held, though that note is not easy to read.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Can we trust his explanations?',
+        answer: 'Often, but not always. He knew books that we have lost. Yet he lived long after Vātsyāyana, and Doniger warns that he may not have known what was in the older author’s mind. Good translators give his view beside the text and do not mix the two.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is this the only Jayamaṅgalā?',
+        answer: 'No. The name was popular for commentaries. There is a Jayamaṅgalā on Kāmandaka’s Nītisāra, a book on statecraft, and another on the poem Bhaṭṭikāvya. They are the work of other authors, so an old mention of “Jayamaṅgalā” does not always mean this book.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Jayamaṅgalā', by: 'Yaśodhara, c. 13th century', note: 'A Sanskrit prose commentary on the Kāmasūtra.' },
+      { name: 'Kāmasūtra with Jayamaṅgalā', by: 'Edited by Dāmodara Śāstrī, Benares', note: 'A printed Sanskrit edition of both, now scanned online.' },
+      { name: 'Kamasutra', by: 'Wendy Doniger and Sudhir Kakar, 2002', note: 'Includes passages from Yaśodhara in English.' },
+      { name: 'Ṣaḍaṅga, or the Six Limbs of Painting', by: 'Abanindranath Tagore, early 20th century', note: 'An artist’s essay that made Yaśodhara’s verse famous again.' },
+    ],
+    sources: [
+      { text: 'Kāmasūtra with the Jayamaṅgalā, scanned edition (Internet Archive)', href: 'https://archive.org/details/Kamasutra-Jayamangala-Commentary-1900' },
+      { text: 'Introduction to the 1883 translation: the manuscripts and the commentary', href: 'https://sacred-texts.com/sex/kama/kamaint.htm' },
+      { text: 'Wendy Doniger, On the Kamasutra (Daedalus, 2002)', href: 'https://www.amacad.org/publication/on-the-kamasutra' },
+      { text: 'Chandradhar Guleri on the authorship (Indian Antiquary 42, 1913)', href: 'https://jainqq.org/explore/032534/214' },
+      { text: 'Wikipedia: Mlecchita vikalpa, the art of secret writing', href: 'https://en.wikipedia.org/wiki/Mlecchita_vikalpa' },
+      { text: 'Wikipedia: Six limbs of Indian painting', href: 'https://en.wikipedia.org/wiki/Six_limbs_(Indian_painting)' },
+      { text: 'Cambridge University Library: a manuscript of the commentary', href: 'https://cudl.lib.cam.ac.uk/view/MS-ADD-02251-00001' },
     ],
   },
 };
