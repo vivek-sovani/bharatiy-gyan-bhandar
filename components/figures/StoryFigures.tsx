@@ -251,6 +251,36 @@ function PrintedNamesFigure() {
   );
 }
 
+function LuteFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M30 14 H170" {...line} />
+      <path d="M92 14 v8 h10" {...line} />
+      <g transform="rotate(24 100 24)">
+        <path d="M96 24 h8 v46 h-8 Z" fill="var(--gold)" fillOpacity={0.5} stroke="currentColor" strokeWidth={1.5} />
+        <ellipse cx={100} cy={82} rx={19} ry={17} fill="var(--gold)" fillOpacity={0.5} stroke="currentColor" strokeWidth={1.5} />
+        <path d="M98 26 V92 M102 26 V92" {...faint} />
+        <circle cx={100} cy={82} r={4} fill="currentColor" fillOpacity={0.7} />
+      </g>
+      <path d="M126 14 q12 34 30 0" {...line} strokeDasharray="1 6" strokeWidth={6} strokeLinecap="round" />
+      <path d="M24 106 H176" {...line} />
+      <path d="M136 106 v-14 h36 v14" fill="var(--maroon)" fillOpacity={0.35} stroke="currentColor" />
+    </svg>
+  );
+}
+
+function SensesFigure() {
+  const petals = [0, 1, 2, 3, 4].map((i) => (i * 72));
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {petals.map((d) => (
+        <path key={d} d="M100 60 C84 44 86 18 100 8 C114 18 116 44 100 60 Z" transform={`rotate(${d} 100 60)`} fill="var(--gold)" fillOpacity={0.35} stroke="currentColor" strokeWidth={1.5} />
+      ))}
+      <circle cx={100} cy={60} r={11} fill="var(--maroon)" fillOpacity={0.75} stroke="currentColor" />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -269,4 +299,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   aims: FourAimsFigure,
   city: CityFigure,
   names: PrintedNamesFigure,
+  lute: LuteFigure,
+  senses: SensesFigure,
 };

@@ -4962,6 +4962,19 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .shrink-num { font-family: var(--font-display); font-size: 1.35rem; text-align: right; }
 .shrink-panel { max-width: 46rem; min-height: 8rem; }
 @media (max-width: 600px) { .shrink-row { grid-template-columns: 5.5rem 1fr 3.2rem; gap: 0.6rem; } }
+.day-path { fill: none; stroke: var(--gold-deep); stroke-width: 1.5; stroke-dasharray: 3 5; }
+.day-ground { stroke: var(--maroon); stroke-width: 2; }
+.day-house { fill: var(--gold); fill-opacity: 0.22; stroke: var(--maroon); stroke-width: 1.5; }
+.day-window { fill: var(--maroon); fill-opacity: 0.35; transition: fill 250ms; }
+.day-window.is-lit { fill: var(--gold); fill-opacity: 1; }
+.day-sun { fill: var(--paper-elev); stroke: var(--gold-deep); stroke-width: 1.5; }
+.day-sun.is-on { fill: var(--gold); stroke: var(--maroon); stroke-width: 2.5; }
+.day-text { font-family: var(--font-display); font-size: 16px; fill: var(--ink-soft); }
+.day-panel { min-height: 13rem; }
+.wheel-panel .day-behind { margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px solid var(--rule); font-size: 0.95rem; }
+.day-behind strong { display: block; color: var(--ink); }
+@media (max-width: 800px) { .day-panel { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .day-window { transition: none; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

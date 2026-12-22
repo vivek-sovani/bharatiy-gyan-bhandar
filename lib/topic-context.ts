@@ -21,7 +21,8 @@ export type StoryFigureId =
   | 'surrounded' | 'limbs'
   | 'roads' | 'sealed'
   | 'fish' | 'scales'
-  | 'aims' | 'city' | 'names';
+  | 'aims' | 'city' | 'names'
+  | 'lute' | 'senses';
 
 export type TopicContext = {
   hook: string;
@@ -1020,6 +1021,168 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Open magazine: the erotic imagery at Khajuraho', href: 'https://openthemagazine.com/essays/arts-letters/why-sex-is-divine' },
       { text: 'Wikipedia: Kamashastra', href: 'https://en.wikipedia.org/wiki/Kamashastra' },
       { text: 'Wikipedia: Ratirahasya', href: 'https://en.wikipedia.org/wiki/Ratirahasya' },
+      { text: 'Wikipedia: Kama Sutra', href: 'https://en.wikipedia.org/wiki/Kama_Sutra' },
+    ],
+  },
+  'kamashastra/kamasutra': {
+    hook: 'What did a stylish man in an Indian city do all day, some seventeen hundred years ago? The Kāmasūtra tells us, from the morning mirror to the evening lute. Pick a time of day.',
+    story: [
+      {
+        figure: 'lute',
+        label: 'The problem',
+        title: 'You have learned and you have earned. Now what?',
+        body: 'The Kāmasūtra imagines a man who has finished his studies, earned some wealth and set up a home in a town. How should he live well? His house has a garden with a swing, a soft bed, a lute on a peg, something to draw with, books and garlands. The question is not only how to love, but how to have a life worth sharing.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Vātsyāyana, who tells us little about himself',
+        body: 'His full name was Vātsyāyana Mallanāga. He says that he wrote the book while living in celibacy and deep concentration, for the good of the world. When did he live? He mentions the Ābhīra and Āndhra rulers but not the Guptas, so many scholars choose the third century CE. Others have put him earlier or later.',
+      },
+      {
+        figure: 'senses',
+        label: 'The new idea',
+        title: 'Five senses, one mind, and trust first',
+        body: 'Kāma, he says, is what ear, skin, eye, tongue and nose each enjoy, with the mind and the self taking part. So music and scent count as well. He asks for patience too. A newly married man should first win his wife’s trust, because women are like flowers and need a gentle approach. Force and haste drive love away.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Poets read it, scholars explained it, the world misread it',
+        body: 'Sanskrit poets drew on it; scholars find its traces in Kālidāsa. In the thirteenth century Yaśodhara explained its difficult sūtras in the Jayamaṅgalā. After the English version of 1883 it was sold around the world mostly for its second book. Newer translations, such as the one by Wendy Doniger and Sudhir Kakar in 2002, have brought the rest back into view.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Rulers and power',
+        weight: 1,
+        headline: 'Kings appear as a warning',
+        points: [
+          { text: 'It tells of a king of Kuntala, Śātakarṇi, who killed his queen Malayavatī in rough love-play. The story is there to warn the reader.', evidence: 'documented' },
+          { text: 'It mentions Ābhīra and Āndhra rulers, which is the main clue to its date.', evidence: 'documented' },
+          { text: 'How firmly these names fix the date is argued over, since such names were in use for a long time.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 3,
+        headline: 'Pleasure has suppliers',
+        points: [
+          { text: 'Sandal paste, kohl, garlands, betel, lutes, caged birds: the routine is a shopping list from a rich city.', evidence: 'documented' },
+          { text: 'The wife runs the household’s money. She plans spending against the year’s income and sows vegetables in season.', evidence: 'documented' },
+          { text: 'Behind one man’s leisure stood many craftsmen, traders and servants, whose own days the book hardly describes.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Women and men',
+        weight: 3,
+        headline: 'Ahead of its time, and of its time',
+        points: [
+          { text: 'Women should learn this science and the sixty-four arts, it argues. With those arts a woman on her own can earn a living, even in a foreign land.', evidence: 'documented' },
+          { text: 'It treats a woman’s pleasure as something real that matters, and discusses it at length.', evidence: 'documented' },
+          { text: 'It also expects a wife to serve her husband faithfully, while he may have several wives and visit courtesans.', evidence: 'documented' },
+          { text: 'It describes marriage by abduction and force, though it ranks marriage by mutual love highly.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Method and learning',
+        weight: 2,
+        headline: 'A debate on every page',
+        points: [
+          { text: 'It quotes earlier teachers by name, gives their views, and then says “but Vātsyāyana thinks”.', evidence: 'documented' },
+          { text: 'It is tightly organised: seven books, thirty-six chapters and sixty-four topics.', evidence: 'documented' },
+          { text: 'It observes people closely, and sorts them by temperament, region and situation. That suggests a writer who listened as much as he read.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Dharma and belief',
+        weight: 2,
+        headline: 'Pleasure with a conscience',
+        points: [
+          { text: 'It places dharma first and artha second, and tells the reader not to harm either for the sake of kāma.', evidence: 'documented' },
+          { text: 'It ends by saying that the book was not written to feed passion; one who understands it masters the senses.', evidence: 'documented' },
+          { text: 'Some readers take that ending at its word. Others see a polite defence of a daring subject.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Where was it written?',
+        points: [
+          { text: 'It advises living in a city, a market town or wherever good people live.', evidence: 'documented' },
+          { text: 'Yaśodhara, writing much later, places Vātsyāyana in Pāṭaliputra, today’s Patna.', evidence: 'debated' },
+          { text: 'Its notes on many regions suggest an author in a well-connected city, whichever it was.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Townsmen with money and free time',
+        'Older works that were long, scattered or half lost',
+        'The view that pleasure was either sinful or too simple to teach',
+      ],
+      idea: 'Pleasure is a skill of the senses and the mind. It needs learning, patience and another person’s trust',
+      changed: [
+        'The nāgaraka became a model of the cultured townsman in Sanskrit literature',
+        'Later works on kāma were measured against this one',
+        'Historians gained a rare view inside a city home of early India',
+      ],
+    },
+    timeline: {
+      title: 'From one small book to a world-famous name',
+      note: 'The first bar is a range of estimates. Some scholars go outside it in both directions.',
+      range: [0, 2050],
+      lives: [
+        { name: 'The Kāmasūtra', from: 200, to: 400, dates: 'c. 3rd c.; estimates vary', note: 'Vātsyāyana Mallanāga' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'His poems seem to know the kāma tradition' },
+        { name: 'Yaśodhara', from: 1200, to: 1300, dates: 'c. 13th c.', note: 'The Jayamaṅgalā commentary' },
+        { name: 'Life in English', from: 1883, to: 2002, dates: '1883–2002', note: 'From the first translation to Doniger and Kakar' },
+      ],
+      meanwhile: [
+        { year: 100, when: 'c. 100', text: 'Ships sail between India and the Roman world' },
+        { year: 320, when: 'c. 320', text: 'The Gupta empire begins' },
+        { year: 499, when: '499', text: 'Āryabhaṭa writes the Āryabhaṭīya' },
+        { year: 1526, when: '1526', text: 'The Mughal empire begins' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'How much of it is about sex?',
+        answer: 'One book of the seven, which is ten chapters of the thirty-six, is about physical union. The other books cover the good life in town, courtship, wives, other men’s wives, courtesans, and charms and remedies. So most of it is about relationships, and not all of those are ones we would admire.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Was it fair to women?',
+        answer: 'For its age, it gives women unusual space: their learning, their pleasure and their judgement of men all count. But it is written mainly for men with money, and it accepts rules for wives that do not bind husbands. It includes a book on approaching other men’s wives. Both sides belong in an honest picture.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did the same Vātsyāyana write on logic?',
+        answer: 'Probably not. The commentary on the Nyāya-sūtras is also by a Vātsyāyana, called Pakṣilasvāmin. Vātsyāyana is a family name, many people had it, and the two books differ in subject and style. Most scholars treat them as two people.',
+        evidence: 'inferred',
+      },
+    ],
+    texts: [
+      { name: 'Kāmasūtra', by: 'Vātsyāyana Mallanāga', note: 'Prose sūtras, with verses at the end of most chapters.' },
+      { name: 'Jayamaṅgalā', by: 'Yaśodhara, c. 13th century', note: 'The commentary that most later readers have relied on.' },
+      { name: 'The Kama Sutra of Vatsyayana', by: 'Bhagvanlal Indraji, S. P. Bhide, Arbuthnot and Burton, 1883', note: 'The first English version, free to read online.' },
+      { name: 'Kamasutra', by: 'Wendy Doniger and Sudhir Kakar, 2002', note: 'A modern English translation, with parts of the commentaries.' },
+    ],
+    sources: [
+      { text: 'Kāmasūtra 1.4: the life of a citizen (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama104.htm' },
+      { text: 'Kāmasūtra 1.3: the arts, and women’s study (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama103.htm' },
+      { text: 'Kāmasūtra 3.2: winning a bride’s trust (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama302.htm' },
+      { text: 'Kāmasūtra 4.1: how a wife runs the home (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama401.htm' },
+      { text: 'The complete 1883 translation (Project Gutenberg)', href: 'https://www.gutenberg.org/files/27827/27827-h/27827-h.htm' },
+      { text: 'Wendy Doniger, introduction to the Kamasutra', href: 'https://media.wbur.org/wp/2012/02/Introduction_KamaSutra.pdf' },
+      { text: 'Nāgaraka in the Kāmasūtra: masculinity in early India (2021)', href: 'https://hipatiapress.com/hpjournals/index.php/mcs/en/article/download/5933/pdf' },
+      { text: 'An outline of the Kama Sutra (Psychology Today)', href: 'https://www.psychologytoday.com/gb/blog/ataraxia/202405/an-outline-of-the-kama-sutra' },
       { text: 'Wikipedia: Kama Sutra', href: 'https://en.wikipedia.org/wiki/Kama_Sutra' },
     ],
   },
