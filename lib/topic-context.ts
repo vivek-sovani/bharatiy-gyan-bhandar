@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop';
+  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable';
 
 export type TopicContext = {
   hook: string;
@@ -1974,6 +1974,162 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wilson’s translation of 1813 (bibliography entry)', href: 'https://jacksonbibliography.library.utoronto.ca/book/details/the-megha-duta-or-cloud-messenger-a-poem-in-the-sanscrit-language/1578' },
       { text: 'Wikipedia: Bilhaṇa', href: 'https://en.wikipedia.org/wiki/Bilhana' },
       { text: 'On the Marathi Meghadūtas (Music Fundaaz)', href: 'https://music-fundaaz.blogspot.com/2009/04' },
+    ],
+  },
+  'kavya/katha': {
+    hook: 'A story, inside a story, inside another story. That is how the Pañcatantra keeps us listening. Open the boxes one by one, and then find your way back out.',
+    story: [
+      {
+        figure: 'fable',
+        label: 'The problem',
+        title: 'How do you teach someone who will not listen?',
+        body: 'The Pañcatantra opens with a worried king. His three sons run from every lesson, and one day they must rule. Viṣṇuśarman, an old teacher, promises to make them wise in six months. He does it with lions, crows, monkeys and crocodiles.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Storytellers, known and unknown',
+        body: 'Viṣṇuśarman may himself be a character, for we know nothing else about him. Guṇāḍhya is said to have written the vast Bṛhatkathā in Paiśācī, a language now lost. Somadeva retold it in Kashmir for Queen Sūryavatī. Daṇḍin and Bāṇa made prose an art for the court. Behind them all stand people who told tales at home.',
+      },
+      {
+        figure: 'names',
+        label: 'The new idea',
+        title: 'Put one story inside another',
+        body: 'A character in trouble says, “Remember what happened to the heron?” The other asks, “What did happen?” and a new story opens. So every tale has a teller, a listener and a reason. The verse at the end is easy to remember, and prose carries us along in between.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'The jackals learn Persian and Arabic',
+        body: 'In the sixth century the physician Burzōy put the tales into Middle Persian. From there came Syriac, and around 750 Ibn al-Muqaffaʿ’s Arabic Kalīla wa-Dimna, named after our jackals Karaṭaka and Damanaka. Hebrew, Latin, German and Italian followed, and in 1570 Thomas North’s English.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'Politics with a tail and paws',
+        points: [
+          { text: 'The five books deal with splitting friends, winning friends, war and peace, losing what one has gained, and acting in haste.', evidence: 'documented' },
+          { text: 'The text bows to the masters of statecraft at the start, Cāṇakya among them.', evidence: 'documented' },
+          { text: 'A lion can be called a fool where a king cannot. Animals probably made plain speech safer.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 3,
+        headline: 'Merchants are everywhere',
+        points: [
+          { text: 'The first book begins with a merchant on the road, whose bull is left behind in the forest. Many tales are about money, partners and deposits.', evidence: 'documented' },
+          { text: 'Tales moved along the same roads as goods and pilgrims. How each one travelled is hard to trace.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Small people, big wits',
+        points: [
+          { text: 'In story after story the weak win by thinking: a hare drowns a lion, and a crow defeats a snake.', evidence: 'documented' },
+          { text: 'Many tales also mock women and show them as faithless. Those are the prejudices of their time, and worth talking about when we tell the stories today.', evidence: 'documented' },
+          { text: 'Daśakumāracarita shows gamblers, thieves and courtesans that grand poetry prefers to leave out.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft and teaching',
+        weight: 2,
+        headline: 'A teaching method that works',
+        points: [
+          { text: 'Critics separated kathā, an invented tale, from ākhyāyikā, a tale based on real events. Daṇḍin thought that the two were really one kind.', evidence: 'documented' },
+          { text: 'The Hitopadeśa, written by Nārāyaṇa from Pañcatantra material and other books, became a first reader for students of Sanskrit.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 1,
+        headline: 'Many faiths, one stock of tales',
+        points: [
+          { text: 'Some of the same animal stories appear in the Buddhist Jātakas, the heron and the crab among them.', evidence: 'documented' },
+          { text: 'Jain monks copied, retold and carefully edited the Pañcatantra. Pūrṇabhadra’s version is dated 1199.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A tale at home everywhere',
+        points: [
+          { text: 'The Pañcatantra is set in a southern city called Mahilāropya. Where it was really written is unknown.', evidence: 'debated' },
+          { text: 'Guṇāḍhya is linked by legend with the Sātavāhana court at Pratiṣṭhāna, today’s Paithan on the Godāvarī.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Princes who had to learn how power works',
+        'A huge stock of tales told at home and on the road',
+        'Prose that readers wanted to enjoy, not only to use',
+      ],
+      idea: 'Hide the lesson in a story, and hide that story in another',
+      changed: [
+        'Our animal tales reached Persia, Arabia and Europe',
+        'Frame stories became a way of writing across Asia',
+        'Generations of children took their first steps in Sanskrit with a crow and a jackal',
+      ],
+    },
+    timeline: {
+      title: 'The journey of the tales',
+      note: 'The date of the first Pañcatantra is not known. The usual estimate is about 300 CE, with a wide margin.',
+      range: [0, 1900],
+      lives: [
+        { name: 'Pañcatantra', from: 200, to: 500, dates: 'c. 3rd–5th c.', note: 'The Sanskrit original, now lost in its first form' },
+        { name: 'Daṇḍin', from: 660, to: 720, dates: 'c. 7th–8th c.', note: 'Daśakumāracarita' },
+        { name: 'Bāṇa', from: 600, to: 660, dates: '7th c.', note: 'Harṣacarita and Kādambarī' },
+        { name: 'Somadeva', from: 1035, to: 1085, dates: '11th c.', note: 'Kathāsaritsāgara, the ocean of story' },
+      ],
+      meanwhile: [
+        { year: 570, when: '6th c.', text: 'Burzōy’s Middle Persian version' },
+        { year: 750, when: 'c. 750', text: 'Kalīla wa-Dimna in Arabic' },
+        { year: 1270, when: 'c. 1270', text: 'John of Capua’s Latin version' },
+        { year: 1570, when: '1570', text: 'Thomas North’s English version' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is it the most translated book of India?',
+        answer: 'It is often called that, and few Indian books have travelled so far. One scholar counted more than two hundred versions in over fifty languages. But nobody has a full and fair count for the Gītā, for instance. It is safer to say that it is among the most widely translated.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did Aesop borrow from India, or India from Aesop?',
+        answer: 'Some fables are shared, and scholars have argued in both directions for two centuries. Greek fables were being told several hundred years before our Pañcatantra, but Indian tales are old too. Most likely stories went both ways, and some grew up separately.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Are these stories for children?',
+        answer: 'We give them to children today, but the first listeners were princes learning to rule. The tales do not always reward goodness. In the first book the schemer wins. They teach us how the world works, which is not the same as how it should be.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Pañcatantra', by: 'Attributed to Viṣṇuśarman', note: 'Five books of tales within tales.' },
+      { name: 'Hitopadeśa', by: 'Nārāyaṇa', note: 'Shorter and simpler. A good place to begin Sanskrit.' },
+      { name: 'Kathāsaritsāgara', by: 'Somadeva', note: 'Kings, thieves, vampires and voyages, all in verse.' },
+      { name: 'Daśakumāracarita', by: 'Daṇḍin', note: 'Adventures of ten young men.' },
+      { name: 'Kādambarī', by: 'Bāṇa', note: 'A love story across several births. His son finished it.' },
+    ],
+    sources: [
+      { text: 'Encyclopaedia Iranica: Kalīla wa Demna', href: 'https://iranicaonline.org/articles/kalila-demna-i' },
+      { text: 'Encyclopedia.com: Pañcatantra', href: 'https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pancatantra' },
+      { text: 'Ryder’s English Pañcatantra (Frances Pritchett, Columbia)', href: 'https://franpritchett.com/00litlinks/panchatantra_ryder/index.html' },
+      { text: 'The crane, the crab and the fish: parallel tales (D. L. Ashliman)', href: 'https://sites.pitt.edu/~dash/type0231.html' },
+      { text: 'Wikipedia: Borzuya', href: 'https://en.wikipedia.org/wiki/Borzuya' },
+      { text: 'Wikipedia: Kathāsaritsāgara', href: 'https://en.wikipedia.org/wiki/Kathasaritsagara' },
+      { text: 'Pañcopākhyāna: a medieval Marathi Pañcatantra (Translation Today)', href: 'https://www.ntm.org.in/download/ttvol/volume13-2/article6.pdf' },
     ],
   },
 };

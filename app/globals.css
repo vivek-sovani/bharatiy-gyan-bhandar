@@ -5039,6 +5039,15 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .cloud-panel { min-height: 12rem; }
 @media (max-width: 800px) { .cloud-panel { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .cloud-here { transition: none; } }
+.story-nest { max-width: 28rem; }
+.nest-box rect { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-dasharray: 4 4; transition: stroke 250ms; }
+.nest-box.is-open rect { stroke-dasharray: none; stroke: var(--gold); }
+.nest-box.is-here rect { stroke: var(--maroon); stroke-width: 2.5; }
+.story-nest .nest-name { font-size: 16px; fill: var(--ink); }
+.story-nest .is-here .nest-name { fill: var(--maroon); font-weight: 700; }
+.story-nest .nest-voice { font-size: 13px; fill: var(--ink-soft); }
+.nest-panel { min-height: 13rem; }
+@media (max-width: 800px) { .nest-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

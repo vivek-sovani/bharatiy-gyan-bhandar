@@ -17,6 +17,7 @@ import DandaScale from './DandaScale';
 import KingsPurse from './KingsPurse';
 import RasaMasks from './RasaMasks';
 import SecretWriting from './SecretWriting';
+import StoryNest from './StoryNest';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
 
@@ -29,6 +30,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya/mahakavya': <CantoClimb />,
   'kavya/natya': <RasaMasks />,
   'kavya/khanda': <CloudRoute />,
+  'kavya/katha': <StoryNest />,
 };
 
 export default function ItemDetailView({

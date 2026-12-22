@@ -528,33 +528,49 @@ If you read Marathi, look for the Meghadūta by Kusumagraj, B. B. Borkar, Shanta
   '/kavya/katha/': {
     mr: {
       title: 'कथा आणि आख्यायिका',
-      tagline: 'गोष्टींनी जगाचा प्रवास केला.',
-      body: `जगात सर्वाधिक भाषांमध्ये भाषांतरित झालेलं भारतीय पुस्तक कोणतं? *पंचतंत्र*.
+      tagline: 'आपले कोल्हे अरबीत कसे पोहोचले?',
+      body: `एका राजाची तीन मुलं. अभ्यास म्हटलं की तिघंही पळतात. राजा हवालदिल.
 
-परंपरा सांगते की विष्णुशर्मानं तीन अडाणी राजपुत्रांना राज्यकारभार शिकवण्यासाठी, प्राण्यांच्या गोष्टींतून हे पाच तंत्र रचलं. पहिलं तंत्र *मित्रभेद*, म्हणजे मित्रांमध्ये फूट. ग्रंथाची सुरुवातच अशी: "अथेदं प्रथमं तन्त्रं मित्रभेदो नाम."
+विष्णुशर्मा नावाचे म्हातारे गुरुजी येतात आणि म्हणतात, "मला सहा महिने द्या." ते पुस्तक उघडत नाहीत. ते गोष्ट सांगायला लागतात…
 
-सहाव्या शतकात ते मध्य-पर्शियन (पहलवी) भाषेत गेलं (बुर्झोये). तिथून अरबीत इब्न-अल-मुकफ्फाचं *कलिला व दिम्ना*. कलिला आणि दिम्ना म्हणजे ग्रंथातल्या दोन कोल्ह्यांची नावं (करटक आणि दमनक). पुढे सिरियाक, ग्रीक, लॅटिन आणि जवळजवळ सर्व युरोपीय भाषा.
+इथून सुरू होतं *पंचतंत्र*.
 
-गद्य परंपरेत आणखी एक उच्च शिखर आहे: बाणाची *कादंबरी* आणि दण्डीचं *दशकुमारचरित*. हितोपदेश हे पंचतंत्राचंच नारायणाने केलेलं सोपं रूप, जे शतकानुशतकं शाळांत शिकवलं गेलं.
+त्याची गंमत म्हणजे *गोष्टीत गोष्ट*. गुरुजी सिंह आणि बैलाची गोष्ट सांगतात. त्यातला कोल्हा कावळा आणि सापाची गोष्ट सांगतो. त्या गोष्टीत आणखी एक कोल्हा बगळा आणि खेकड्याची गोष्ट सांगतो! ऐकता ऐकता राजपुत्र राजनीती शिकून जातात.
 
-म्हणजे गोष्ट सांगायची तरी राजनीती शिकवायची, हा भारतीय डाव जगानं स्वीकारला.`,
-      thought: 'लहानपणी ऐकलेली कोणती गोष्ट तुम्हाला आजही एखादा धडा देते?',
+मग या गोष्टी प्रवासाला निघाल्या:
+
+🐾 सहावं शतक: इराणमध्ये, मध्य-फारसीत
+🐾 सुमारे ७५०: अरबीत, नाव *कलिला व दिम्ना*. म्हणजे आपलेच दोन कोल्हे, *करटक* आणि *दमनक*!
+🐾 पुढे हिब्रू, लॅटिन, जर्मन, इटालियन
+🐾 १५७०: इंग्रजीत
+
+आणि आणखी एक गंमत. मराठीत novel ला आपण *कादंबरी* म्हणतो. ते नाव आहे बाणभट्टाच्या सातव्या शतकातल्या कथेचं, आणि तिच्या नायिकेचं!`,
+      thought: 'लहानपणी ऐकलेली कोणती गोष्ट तुम्हाला मोठेपणी खऱ्या अर्थानं कळली?',
     },
     en: {
       title: 'Kathā & Ākhyāyikā',
-      tagline: 'Tales that travelled the world.',
-      body: `Which Indian book has been translated into more languages than any other? The *Pañcatantra*.
+      tagline: 'How did our jackals end up in Arabic?',
+      body: `A king has three sons. At the word “lesson” all three run away. The king is in despair.
 
-Tradition says Viṣṇuśarman composed its five books, through animal fables, to teach statecraft to three dull princes. The first book is *Mitra-bheda*, "the splitting of friends", and the text opens: "athedaṃ prathamaṃ tantraṃ mitrabhedo nāma."
+Then an old teacher called Viṣṇuśarman says, “Give me six months.” He does not open a book. He starts to tell a story…
 
-In the sixth century it passed into Middle Persian (by Burzōē). From there it reached Arabic as Ibn al-Muqaffaʿ's *Kalīla wa Dimna*, named for the two jackals of the story (Karaṭaka and Damanaka), and then Syriac, Greek, Latin and nearly every European language.
+That is how the *Pañcatantra* begins.
 
-Sanskrit prose has a high-literary wing too: Bāṇa's *Kādambarī* and Daṇḍin's *Daśakumāracarita*. The *Hitopadeśa* is Nārāyaṇa's smoother retelling of Pañcatantra material, used for centuries to teach Sanskrit prose in schools.
+Its great trick is the *story within a story*. The teacher tells of a lion and a bull. In that tale a jackal tells of some crows and a snake. In that one, another jackal tells of a heron and a crab! While they listen, the princes learn politics.
 
-So the Indian trick of teaching politics through a story was borrowed by the world.`,
-      thought: 'Which story you heard as a child still teaches you something today?',
+Then the stories set out on a journey:
+
+🐾 6th century: to Persia, in Middle Persian
+🐾 around 750: into Arabic as *Kalīla wa-Dimna*. Those are our own two jackals, *Karaṭaka* and *Damanaka*!
+🐾 later: Hebrew, Latin, German, Italian
+🐾 1570: English
+
+One more surprise. The Marathi word for a novel is *kādambarī*. It is the name of Bāṇa’s seventh-century romance, and of its heroine!`,
+      thought: 'Which childhood story did you truly understand only when you grew up?',
     },
   },
+
+
 
   '/kavya-poets/': {
     mr: {

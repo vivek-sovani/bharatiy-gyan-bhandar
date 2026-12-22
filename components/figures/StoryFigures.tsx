@@ -377,6 +377,18 @@ function DropFigure() {
   );
 }
 
+function FableFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M44 96 L52 52 L42 28 L62 40 H80 L100 28 L90 52 L98 96 Z" fill="var(--gold)" fillOpacity={0.4} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M60 58 h4 M78 58 h4 M71 68 l-5 -5 h10 Z" {...line} />
+      <path d="M112 24 H176 V62 H140 L122 78 V62 H112 Z" fill="var(--maroon)" fillOpacity={0.2} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M122 36 H166 M122 49 H152" {...line} />
+      <path d="M24 98 H176" {...faint} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -405,4 +417,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   masks: MasksFigure,
   cloud: CloudFigure,
   drop: DropFigure,
+  fable: FableFigure,
 };
