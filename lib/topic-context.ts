@@ -1,4 +1,4 @@
-// "The world behind it" — the depth layers and historical forces behind a topic.
+// "The world behind it" — the story and historical forces behind a topic.
 // Keyed by topic id. A topic without an entry keeps the plain layout.
 // `weight` is an editorial judgement of how strongly a force shaped the topic;
 // `evidence` says how well the claim itself is supported.

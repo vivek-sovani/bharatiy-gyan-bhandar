@@ -156,7 +156,13 @@ export default function UpavedaDetail({ id }: { id: string }) {
       </section>
 
       {context ? (
-        <TopicWorld ctx={context} glance={id === 'ayurveda' ? <SeasonWheel /> : undefined} source={openingVerse} working={working} />
+        <TopicWorld
+          ctx={context}
+          glance={id === 'ayurveda' ? <SeasonWheel /> : undefined}
+          source={openingVerse}
+          working={working}
+          workingLabel={lang === 'mr' ? 'शाखा व संकल्पना' : 'Branches & concepts'}
+        />
       ) : (
         <>
           <section className="frame">

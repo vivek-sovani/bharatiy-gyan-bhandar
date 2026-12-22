@@ -127,6 +127,7 @@ export default function SciencesDetail({ id }: { id: string }) {
           glance={item.interactive === 'madhava' ? <PiDigits /> : undefined}
           source={sourceVerse}
           working={working}
+          workingLabel={lang === 'mr' ? 'गणित' : 'The mathematics'}
         />
       ) : (
         <>
