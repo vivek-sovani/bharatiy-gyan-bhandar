@@ -11,6 +11,7 @@ import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import SectionTabs from './SectionTabs';
+import KnownByOneImage from './KnownByOneImage';
 import PlainToPoem from './PlainToPoem';
 import ShrinkingBook from './ShrinkingBook';
 import TopicWorld from './TopicWorld';
@@ -250,11 +251,13 @@ function SeeAlso({ currentId }: { currentId: string }) {
 const SECTION_GLANCES: Record<string, ReactNode> = {
   kamashastra: <ShrinkingBook />,
   kavya: <PlainToPoem />,
+  'kavya-poets': <KnownByOneImage />,
 };
 
 const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   kamashastra: { en: 'Main texts', mr: 'मुख्य ग्रंथ' },
   kavya: { en: 'Four forms', mr: 'चार प्रकार' },
+  'kavya-poets': { en: 'The poets', mr: 'कवी' },
 };
 
 export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {

@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable';
+  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable' | 'court';
 
 export type TopicContext = {
   hook: string;
@@ -2130,6 +2130,166 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Borzuya', href: 'https://en.wikipedia.org/wiki/Borzuya' },
       { text: 'Wikipedia: Kathāsaritsāgara', href: 'https://en.wikipedia.org/wiki/Kathasaritsagara' },
       { text: 'Pañcopākhyāna: a medieval Marathi Pañcatantra (Translation Today)', href: 'https://www.ntm.org.in/download/ttvol/volume13-2/article6.pdf' },
+    ],
+  },
+  'kavya-poets': {
+    hook: 'We do not know where Kālidāsa was born, or when. But people remembered him as “the lamp”, for one line of verse. Meet five poets who are known by a single picture.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'Great poems, missing poets',
+        body: 'Sanskrit poets wrote about gods, kings and lovers, and seldom about themselves. So legends filled the gap. Kālidāsa became a simpleton blessed by the goddess Kālī. These stories tell us how much people loved the poet, but not who he was.',
+      },
+      {
+        figure: 'court',
+        label: 'The people',
+        title: 'At court, on the road and at home',
+        body: 'Bāṇa is the happy exception. He tells us that he lost his parents young, wandered with actors, singers and gamblers, and was then called to King Harṣa’s court. Others served kings from Kashmir to Bengal. Women wrote too: Vijjakā and Śīlābhaṭṭārikā are quoted in the anthologies, and Queen Gaṅgādevī wrote of her husband’s campaign.',
+      },
+      {
+        figure: 'pen',
+        label: 'The new idea',
+        title: 'A voice of one’s own',
+        body: 'They shared the same metres, the same stories and the same seasons. That is just why a personal voice mattered so much. Critics could tell a poet by the way of comparing, by depth of meaning or by the music of the words. An old verse gives each one a prize.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Copied, collected and found again',
+        body: 'Readers kept their favourite verses in anthologies, and many poets survive only there. Commentators such as Mallinātha explained the great works line by line. Whole works could still vanish. The plays credited to Bhāsa came to light again only in 1912.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and courts',
+        weight: 3,
+        headline: 'A poet needed a king, and a king a poet',
+        points: [
+          { text: 'Bāṇa wrote a life of his patron, Harṣa. Bilhaṇa did the same for the Chalukya king Vikramāditya VI.', evidence: 'documented' },
+          { text: 'By 634 a poet at Aihole in Karnataka was boasting that his fame equalled that of Kālidāsa and Bhāravi.', evidence: 'documented' },
+          { text: 'Tradition puts Kālidāsa at the court of a King Vikramāditya. Many scholars think of the Guptas, but there is no direct proof.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Gifts and livelihood',
+        weight: 2,
+        headline: 'Living by verse',
+        points: [
+          { text: 'Poets hoped for gold, land and honours, and many verses praise a generous patron or tease a mean one.', evidence: 'documented' },
+          { text: 'Those without a court have left few traces, so our list of “great poets” leans towards those whom kings paid.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Who got to be a poet?',
+        points: [
+          { text: 'Most known poets were men with a Sanskrit education, and most of those were Brahmins.', evidence: 'documented' },
+          { text: 'Rājaśekhara, around 900, wrote that women can be poets just as men can, because talent belongs to the self and not to the sex.', evidence: 'documented' },
+          { text: 'Śūdraka’s play brings gamblers, servants and a burglar on stage. We hear ordinary people, but through a learned pen.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Learning and craft',
+        weight: 3,
+        headline: 'Talent, reading and practice',
+        points: [
+          { text: 'Daṇḍin names what makes a poet: natural gift, wide learning and steady practice.', evidence: 'documented' },
+          { text: 'A poet had to know grammar, metre, drama, law, love, elephants and horses. Critics did catch mistakes.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Sarasvatī’s children',
+        points: [
+          { text: 'Poems begin with a blessing or a bow to a deity. Kālidāsa bows to Pārvatī and Śiva, joined like word and meaning.', evidence: 'documented' },
+          { text: 'Jayadeva’s songs moved from the court to the temple, and are still sung in worship at Puri.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A whole country of poets',
+        points: [
+          { text: 'Bāṇa lived in the north, Daṇḍin at Kāñcī in the south, Māgha in the west and Jayadeva in the east. One language joined them.', evidence: 'documented' },
+          { text: 'Bhavabhūti says that his family came from Padmapura in Vidarbha.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Courts that competed for the best poets',
+        'Old stories that everyone already knew',
+        'Critics and listeners with sharp ears',
+      ],
+      idea: 'When everyone tells the same story, the voice makes the poet',
+      changed: [
+        'Poets were named and compared, and their verses collected',
+        'Kālidāsa’s balance and Bāṇa’s richness became two models for later writers',
+        'Songs by Jayadeva passed into temples, dance and music',
+      ],
+    },
+    timeline: {
+      title: 'The poets of this section',
+      note: 'Most dates are estimates, and Bhāsa’s is the least certain.',
+      range: [100, 1300],
+      lives: [
+        { name: 'Bhāsa', from: 200, to: 350, dates: 'c. 3rd–4th c.', note: 'Early dramatist' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Plays, epics, Meghadūta' },
+        { name: 'Bhāravi', from: 520, to: 600, dates: 'c. 6th c.', note: 'Kirātārjunīya' },
+        { name: 'Bāṇabhaṭṭa', from: 600, to: 660, dates: '7th c.', note: 'Kādambarī, Harṣacarita' },
+        { name: 'Daṇḍin', from: 660, to: 720, dates: 'c. 7th–8th c.', note: 'Prose tales and poetics' },
+        { name: 'Bhavabhūti', from: 690, to: 750, dates: 'c. 8th c.', note: 'Uttararāmacarita' },
+        { name: 'Śrīharṣa', from: 1130, to: 1190, dates: '12th c.', note: 'Naiṣadhīyacarita' },
+        { name: 'Jayadeva', from: 1150, to: 1210, dates: '12th c.', note: 'Gītagovinda' },
+      ],
+      meanwhile: [
+        { year: 473, when: '473', text: 'Mandasor inscription, with echoes of Kālidāsa' },
+        { year: 634, when: '634', text: 'Aihole inscription names Kālidāsa and Bhāravi' },
+        { year: 900, when: 'c. 900', text: 'Rājaśekhara writes on the life and training of poets' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Was Kālidāsa really a fool who became a genius overnight?',
+        answer: 'The story is told all over India: he was cutting the branch he sat on, was tricked into marrying a learned princess, and was blessed by Kālī. It is a legend, and quite a late one. His poems show long study of grammar, scripture, drama and nature.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Who was the greatest?',
+        answer: 'A famous verse says: “Simile is Kālidāsa’s, weight of meaning Bhāravi’s, grace of words Daṇḍin’s, and Māgha has all three.” It is a lively old argument, not a verdict. Other versions of the verse give a different name for grace of words, and most readers have simply loved Kālidāsa best.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Were there no women poets in Sanskrit?',
+        answer: 'There were. Verses by Vijjakā, Śīlābhaṭṭārikā and others are quoted in the medieval anthologies. In the fourteenth century Gaṅgādevī wrote a whole poem about her husband’s conquest of Madurai. Much has been lost, and only a handful of verses remain from most of them.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Raghuvaṃśa', by: 'Kālidāsa', note: 'The best place to meet his similes.' },
+      { name: 'Harṣacarita', by: 'Bāṇabhaṭṭa', note: 'The first chapters tell of his own life.' },
+      { name: 'Kāvyamīmāṃsā', by: 'Rājaśekhara', note: 'A lively guide to the training and daily life of a poet.' },
+      { name: 'Subhāṣitaratnakoṣa', by: 'Collected by Vidyākara', note: 'An eleventh-century anthology with verses by many forgotten poets.' },
+      { name: 'Madhurāvijaya', by: 'Gaṅgādevī', note: 'A queen’s account of a war in the south.' },
+    ],
+    sources: [
+      { text: 'Encyclopedia.com: Kālidāsa', href: 'https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kalidasa' },
+      { text: 'Wikipedia: Kālidāsa, with the inscription evidence', href: 'https://en.wikipedia.org/wiki/Kalidasa' },
+      { text: 'Wikipedia: Vijjakā', href: 'https://en.wikipedia.org/wiki/Vijja' },
+      { text: 'A story for a verse: Vijjikā (Prekshaa)', href: 'https://www.prekshaa.in/node/7914' },
+      { text: 'Wikipedia: Śīlābhaṭṭārikā', href: 'https://en.wikipedia.org/wiki/Shilabhattarika' },
+      { text: 'Wikipedia: Gaṅgādevī', href: 'https://en.wikipedia.org/wiki/Gangadevi' },
+      { text: 'Women poets in Sanskrit (Triveni Journal)', href: 'https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc71234.html' },
     ],
   },
 };

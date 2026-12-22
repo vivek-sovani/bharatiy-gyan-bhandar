@@ -389,6 +389,19 @@ function FableFigure() {
   );
 }
 
+function CourtFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M28 104 H172 M36 104 V36 M164 104 V36 M28 36 H172 L156 18 H44 Z" {...line} />
+      <path d="M116 104 V76 H148 V104 M120 76 V58 H144 V76" fill="var(--gold)" fillOpacity={0.4} stroke="currentColor" strokeWidth={1.5} />
+      <circle cx={132} cy={50} r={6} fill="currentColor" />
+      <circle cx={68} cy={62} r={6} fill="var(--maroon)" />
+      <path d="M68 68 V88 M56 104 L68 88 L80 104 M68 74 L88 64" {...line} />
+      <path d="M92 52 q6 -5 12 0 M92 60 q4 -3 8 0" {...faint} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -418,4 +431,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   cloud: CloudFigure,
   drop: DropFigure,
   fable: FableFigure,
+  court: CourtFigure,
 };

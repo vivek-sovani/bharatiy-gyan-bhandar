@@ -1195,7 +1195,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'The Kāvya Poets',
     deva: 'महाकवयः',
     crumb: ['Collection', 'Literature', 'The Kāvya Poets'],
-    lede: 'Classical Sanskrit poetry has its genres — the mahākāvya, the play, the prose romance — but it lives in its poets. From Kālidāsa, by common consent the supreme voice, through the dramatists, the prose-masters and the great mahākāvya virtuosos to Jayadeva’s song of Rādhā and Kṛṣṇa, these are the makers in whom Indic literary art becomes self-aware: refined, allusive, and built on the ideal of rasa — the distilled emotional flavour a poem leaves in the heart.',
+    lede: 'The people behind the poems. Kālidāsa with his perfect comparisons, Bāṇa with sentences like garlands, Bhavabhūti who makes the stones weep, Jayadeva whose songs are still danced. We know little about their lives, but each has a voice that you can learn to recognise.',
     layout: 'tabs',
     items: [
       {
