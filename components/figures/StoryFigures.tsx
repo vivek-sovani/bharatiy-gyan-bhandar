@@ -319,6 +319,30 @@ function StageFigure() {
   );
 }
 
+function SeedFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M20 98 H180" {...line} />
+      <ellipse cx={44} cy={90} rx={9} ry={6} fill="var(--maroon)" fillOpacity={0.75} stroke="currentColor" />
+      <path d="M66 88 H88 M82 82 L89 88 L82 94" {...line} />
+      <path d="M136 98 V56 M136 78 L118 62 M136 70 L154 54" {...line} strokeWidth={3} />
+      <circle cx={136} cy={38} r={22} fill="var(--gold)" fillOpacity={0.45} stroke="currentColor" />
+      <circle cx={112} cy={52} r={15} fill="var(--gold)" fillOpacity={0.45} stroke="currentColor" />
+      <circle cx={160} cy={48} r={16} fill="var(--gold)" fillOpacity={0.45} stroke="currentColor" />
+    </svg>
+  );
+}
+
+function ClimbFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M16 106 L74 44 L96 66 L138 16 L186 106 Z" fill="var(--gold)" fillOpacity={0.3} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M126 30 L138 16 L146 31 L138 36 Z" fill="var(--paper-elev)" stroke="currentColor" />
+      <path d="M34 104 H64 V90 H92 V76 H110 V56 H130 V40" {...line} strokeWidth={2.5} strokeDasharray="5 4" />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -342,4 +366,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   margin: MarginFigure,
   pen: PenFigure,
   stage: StageFigure,
+  seed: SeedFigure,
+  climb: ClimbFigure,
 };

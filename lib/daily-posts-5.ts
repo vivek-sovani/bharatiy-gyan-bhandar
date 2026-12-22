@@ -396,37 +396,44 @@ Some of these went a long way. The Pañcatantra reached Europe by way of Persian
   '/kavya/mahakavya/': {
     mr: {
       title: 'महाकाव्य',
-      tagline: 'अलंकारांनी मढलेली दरबारी महाकाव्यं.',
-      body: `कालिदासाचं रघुवंश सुरू होतं ते अशा श्लोकानं:
+      tagline: 'गोष्ट माहीत असूनही लोक ऐकत का बसायचे?',
+      body: `विचार करा. सिनेमाचा शेवट तुम्हाला आधीच माहीत आहे. तरी तुम्ही तो पाहायला जाल का?
 
-_वागर्थाविव संपृक्तौ वागर्थप्रतिपत्तये ।_
-_जगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥_
-"शब्द आणि अर्थ जसे एकमेकांत मिसळलेले असतात, तसे जोडलेले जगाचे माता-पिता, पार्वती आणि परमेश्वर, यांना मी वंदन करतो."
+संस्कृत कवींपुढे हाच प्रश्न होता. राम जिंकणार, अर्जुनाला अस्त्र मिळणार, हे श्रोत्यांना लहानपणापासून ठाऊक! मग त्यांनी ठरवलं: *काय* घडलं यापेक्षा *कसं* सांगायचं, यावर जोर द्यायचा.
 
-महाकाव्य म्हणजे अनेक सर्गांचं, एकाच वीरगाथेवर उभं, प्रत्येक ओळ अलंकारांनी भरलेलं दरबारी काव्य. परंपरेनं पाच काव्यं प्रमाण मानली: कालिदासाची दोन (रघुवंश, कुमारसंभव), भारवीचं किरातार्जुनीय, माघाचं शिशुपालवध आणि श्रीहर्षाचं नैषधीयचरित.
+अर्जुन आणि शिव यांच्या युद्धाची गोष्ट घ्या. महाभारतात ती मोजक्या अध्यायांत संपते. *भारवीने* तिचे *अठरा सर्ग* केले! मध्येच हिमालयाचं वर्णन, मध्येच चंद्रोदय. एका सर्गात तर उलटसुलट वाचता येतील असे श्लोक.
 
-माघाच्या काव्यात शब्दांच्या कसरती आहेत. असे श्लोक आहेत जे पुढून आणि मागून सारखे वाचले जातात. श्रीहर्षाचं नैषध इतकं अवघड की त्यावर टीकेशिवाय वाचणं क्वचितच शक्य होतं.
+याला म्हणतात *महाकाव्य*. परंपरेने पाच महाकाव्यांना विशेष मान दिला:
 
-तरीही हे काव्य अठराव्या शतकापर्यंत रचलं जात राहिलं. इतकं टिकलेलं काव्यरूप दुर्मिळ.`,
-      thought: 'अतिशय अवघड भाषेतला एखादा श्लोक वाचण्यातही तुम्हाला मजा येते का?',
+▪️ कालिदासाची रघुवंश आणि कुमारसंभव
+▪️ भारवीचं किरातार्जुनीय
+▪️ माघाचं शिशुपालवध
+▪️ श्रीहर्षाचं नैषधीयचरित
+
+आणि यांच्याही आधीचं एक आहे, अश्वघोषाचं *बुद्धचरित*. त्याचे साधारण निम्मेच सर्ग संस्कृतात उरलेत. बाकीचे आपल्याला कळले ते चिनी आणि तिबेटी भाषांतरांमुळे.`,
+      thought: 'शेवट माहीत असूनही तुम्ही पुन्हा पुन्हा ऐकता किंवा वाचता, अशी गोष्ट कोणती?',
     },
     en: {
       title: 'Mahākāvya',
-      tagline: 'The great court poems, jewelled with figures of speech.',
-      body: `Kālidāsa's Raghuvaṃśa opens with this verse:
+      tagline: 'Why listen to a story when you already know the end?',
+      body: `Imagine that you already know how the film ends. Would you still go to see it?
 
-_vāg-arthāv iva saṃpṛktau vāg-artha-pratipattaye ।_
-_jagataḥ pitarau vande pārvatī-parameśvarau ॥_
-"Joined as speech and meaning are joined, I bow to the parents of the world, Pārvatī and Parameśvara, to gain right understanding of speech and meaning."
+Sanskrit poets faced that very question. Rāma will win and Arjuna will get his weapon; their listeners had known it since childhood. So the poets put their art into *how* it is told, more than *what* happens.
 
-A mahākāvya is a courtly poem in many cantos, built on a single heroic subject, with ornament in every line. Tradition counts five as canonical: Kālidāsa's Raghuvaṃśa and Kumārasambhava, Bhāravi's Kirātārjunīya, Māgha's Śiśupālavadha and Śrīharṣa's Naiṣadhīyacarita.
+Take Arjuna’s fight with Śiva. The Mahābhārata tells it in a few chapters. *Bhāravi* made *eighteen cantos* of it! He stops to describe the Himalaya, then a moonrise. In one canto there are verses that read the same in more than one direction.
 
-Māgha's poem is famous for verbal acrobatics, including verses that read the same forwards and backwards. Śrīharṣa's Naiṣadha is so dense that few readers manage it without a commentary.
+This is a *mahākāvya*, a great poem. Tradition gives a special place to five:
 
-Even so, the form kept being composed into the eighteenth century, a remarkable lifespan for any literary genre.`,
-      thought: 'Do you enjoy a verse more when it is a puzzle to unlock?',
+▪️ Kālidāsa’s Raghuvaṃśa and Kumārasambhava
+▪️ Bhāravi’s Kirātārjunīya
+▪️ Māgha’s Śiśupālavadha
+▪️ Śrīharṣa’s Naiṣadhīyacarita
+
+One is older than all of these: the *Buddhacarita* of Aśvaghoṣa. Only about half of it survives in Sanskrit. We know the rest from Chinese and Tibetan translations.`,
+      thought: 'Which story do you go back to again and again, though you know the end?',
     },
   },
+
 
   '/kavya/natya/': {
     mr: {

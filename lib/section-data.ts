@@ -1120,20 +1120,20 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     layout: 'tabs',
     items: [
       {
-        id: 'mahakavya', title: 'Mahākāvya', deva: 'महाकाव्य', epithet: 'The great court-poems',
-        meta: ['Kālidāsa · Bhāravi · Māgha', 'Śrīharṣa · Aśvaghoṣa', 'Five canonical mahākāvyas'],
-        summary: 'The long courtly epic in elaborately ornamented verse. The five canonical mahākāvyas — Kālidāsa’s Raghuvaṃśa and Kumārasambhava, Bhāravi’s Kirātārjunīya, Māgha’s Śiśupālavadha, Śrīharṣa’s Naiṣadhīyacarita — set the bar that every later Sanskrit poet aimed for.',
-        opening: { deva: 'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये ।\nजगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥', trans: '“Joined as speech and meaning are joined — for the gaining of speech and meaning — I bow to the parents of the world, Pārvatī and Parameśvara.”', cite: 'Kālidāsa · Raghuvaṃśa 1.1' },
-        facets: ['Kālidāsa', 'Five canonical', 'Ornamented verse'],
+        id: 'mahakavya', title: 'Mahākāvya', deva: 'महाकाव्य', epithet: 'The great poem in many cantos',
+        meta: ['Kālidāsa · Bhāravi · Māgha · Śrīharṣa', 'Five honoured poems', 'c. 1st–12th century CE and after'],
+        summary: 'A long poem that takes a story everyone knows and tells it with all the art of the language. It is divided into cantos, called sargas, and it stops often to look at a mountain, a sunset or a face. Five such poems became the measure for all the rest.',
+        opening: { deva: 'वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये ।\nजगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥', trans: '“Pārvatī and Śiva, parents of the world, are joined as a word is joined to its meaning. I bow to them, so that I may understand words and meanings.”', cite: 'Kālidāsa · Raghuvaṃśa 1.1', label: 'How the Raghuvaṃśa begins' },
+        facets: ['Sargas', 'Five great poems', 'Description as art'],
         explanation: [
-          'The mahākāvya is the long courtly epic in elaborately ornamented verse — the form Sanskrit literary theory takes as the peak of the kāvya art. The classical canon recognises five: Kālidāsa’s Raghuvaṃśa and Kumārasambhava, Bhāravi’s Kirātārjunīya, Māgha’s Śiśupālavadha, and Śrīharṣa’s Naiṣadhīyacarita. Each runs to ten or more cantos, takes a single heroic subject (often drawn from the epics), and saturates every line with figures of sense and sound.',
-          'These poems are not casual reading even for native speakers — the Naiṣadhīyacarita is famously dense, and Māgha was said to contain every figure of speech the Alaṅkāra-śāstra recognises. They were written for a courtly audience trained to hear what they were doing, and they set the standard against which every later Sanskrit poet measured their own work. The form continued to be composed actively into the eighteenth century.',
+          'The story usually comes from the Rāmāyaṇa, the Mahābhārata or a Purāṇa. The poet picks one thread of it and gives it space. A few chapters can become eighteen or twenty cantos, each with its own metre and mood, and often a change of metre at the end.',
+          'Later poets tried to outdo earlier ones, and the poems grew denser. Bhāravi is praised for the weight of his meaning and Māgha for his learning and wordplay, while Śrīharṣa is hard even for scholars. Kālidāsa stands a little apart, because he makes the art look easy.',
         ],
         aspects: [
-          { name: 'Kālidāsa', deva: 'कालिदास', desc: 'The single most influential figure in the tradition. The Raghuvaṃśa traces the solar dynasty in nineteen cantos; the Kumārasambhava narrates the birth of Kumāra. The Sanskrit-tradition adage — “upamā Kālidāsasya” — names him the master of the simile.' },
-          { name: 'Bhāravi · Māgha', deva: 'भारवि · माघ', desc: 'The “great two” after Kālidāsa. Bhāravi’s Kirātārjunīya retells the encounter of Arjuna with Śiva-as-hunter; Māgha’s Śiśupālavadha is famous for its formal virtuosity — palindromes, verses readable forward and backward, every alaṃkāra demonstrated.' },
-          { name: 'Naiṣadhīyacarita', deva: 'नैषधीयचरित', desc: 'Śrīharṣa’s twelfth-century poem on Nala and Damayantī. The most demanding mahākāvya — saturated with technical philosophy and abstruse vocabulary; later poets cite its second canto as a benchmark of difficulty.' },
-          { name: 'Aśvaghoṣa', deva: 'अश्वघोष', desc: 'The Buddhist mahākāvya tradition — Aśvaghoṣa’s Buddha-carita (first century CE) is the earliest surviving complete mahākāvya, narrating the life of the Buddha in twenty-eight cantos.' },
+          { name: 'Kālidāsa', deva: 'कालिदास', desc: 'The Raghuvaṃśa follows the kings of Rāma’s line. The Kumārasambhava tells how Pārvatī won Śiva. Tradition says that for similes there is nobody like him.' },
+          { name: 'Bhāravi and Māgha', deva: 'भारवि · माघ', desc: 'Bhāravi tells of Arjuna and Śiva the hunter. Māgha tells of Kṛṣṇa and Śiśupāla, with one eye on Bhāravi, and tries to go one better at every turn.' },
+          { name: 'Śrīharṣa', deva: 'श्रीहर्ष', desc: 'A philosopher as well as a poet. In the Naiṣadhīyacarita the love story of Nala and Damayantī becomes a feast of learning.' },
+          { name: 'Aśvaghoṣa', deva: 'अश्वघोष', desc: 'The Buddhist poet who comes before them all. About half of his Buddhacarita survives in Sanskrit; the rest reached us in Chinese and Tibetan.' },
         ],
       },
       {

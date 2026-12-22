@@ -4998,6 +4998,17 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .poem-stage .poem-how { margin-top: 0.9rem; line-height: 1.65; color: var(--ink-soft); }
 .poem-stage .poem-cite { margin-top: 0.7rem; font-size: 0.95rem; color: var(--ink-soft); }
 @media (max-width: 800px) { .poem-stage { grid-template-columns: minmax(0, 1fr); min-height: 0; } .poem-art { max-width: 15rem; margin-top: 0.8rem; } .poem-verse { padding-left: 1rem; } }
+.climb-hill { fill: var(--gold); fill-opacity: 0.16; stroke: var(--rule-strong); }
+.climb-path { fill: none; stroke: var(--maroon); stroke-width: 2; }
+.climb-story, .climb-dot-story { fill: var(--maroon); background: var(--maroon); }
+.climb-pause { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; }
+.wheel-legend .climb-dot-pause { background: var(--gold); border-radius: 50%; }
+.climb-here { fill: none; stroke: var(--ink); stroke-width: 2.5; }
+.canto-keys { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.4rem; margin-bottom: 1.2rem; }
+.canto-key { min-height: 2.75rem; padding: 0; border: 1px solid var(--rule-strong); border-bottom: 3px solid var(--maroon); background: var(--paper-elev); color: var(--ink); font: inherit; font-size: 1rem; cursor: pointer; }
+.canto-key.is-pause { border-bottom-color: var(--gold); }
+.canto-key[aria-pressed="true"] { background: var(--maroon); color: var(--paper-elev); }
+.climb-panel { min-height: 10rem; }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

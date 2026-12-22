@@ -22,7 +22,8 @@ export type StoryFigureId =
   | 'roads' | 'sealed'
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
-  | 'lute' | 'senses' | 'margin' | 'pen' | 'stage';
+  | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
+  | 'seed' | 'climb';
 
 export type TopicContext = {
   hook: string;
@@ -1497,6 +1498,166 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Junagadh inscription of Rudradāman', href: 'https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman' },
       { text: 'Encyclopedia.com: Pañcatantra', href: 'https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pancatantra' },
       { text: 'Wikipedia: Shakuntala and its translations', href: 'https://en.wikipedia.org/wiki/Shakuntala_(play)' },
+    ],
+  },
+  'kavya/mahakavya': {
+    hook: 'In the Mahābhārata, Arjuna’s fight with Śiva takes a few short chapters. Bhāravi made eighteen cantos of it. Climb with Arjuna, and notice where the poet stops to look around.',
+    story: [
+      {
+        figure: 'seed',
+        label: 'The problem',
+        title: 'Everybody already knows the story',
+        body: 'Rāma wins, Śiva marries Pārvatī, Arjuna gets his weapon. The listeners at court had heard it all since childhood. So a poet could not depend on surprise. He needed another reason for people to listen, and he found it in the telling. The question changed from “what happens next?” to “how will he say it?”',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Five poems that became the measure',
+        body: 'Tradition came to honour five great poems: two by Kālidāsa, and one each by Bhāravi, Māgha and Śrīharṣa. An older one stands behind them, the Buddhacarita of the Buddhist poet Aśvaghoṣa. Later, Mallinātha of the Telugu country wrote commentaries on all five, and students have held his hand ever since.',
+      },
+      {
+        figure: 'climb',
+        label: 'The new idea',
+        title: 'Stop, and look at the mountain',
+        body: 'A mahākāvya is divided into cantos called sargas. The critic Daṇḍin lists what it should hold: cities, seas, mountains, seasons, sunrise and moonrise, love and parting, councils, war and a victory. Many of these do not move the story at all. They give it a world. The pause is not a fault; it is the pleasure.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'From palace to classroom to Marathi song',
+        body: 'Poets went on writing mahākāvyas for well over a thousand years. The five became textbooks for anyone learning Sanskrit seriously. Their stories also found new voices. In Marathi, Raghunāth Paṇḍit told the love of Nala and Damayantī in a poem that generations have recited.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and courts',
+        weight: 3,
+        headline: 'A mirror held up to a king',
+        points: [
+          { text: 'These poems are full of councils, spies, envoys and good and bad rulers. Bhāravi opens with a spy’s report.', evidence: 'documented' },
+          { text: 'In 634 CE the poet Ravikīrti, praising the Chalukya king Pulakeśin II at Aihole, claimed the fame of Kālidāsa and Bhāravi. By then their names meant the highest standard.', evidence: 'documented' },
+          { text: 'Śrīharṣa is linked with the court of Jayacandra of Kannauj, and Māgha’s grandfather was a minister in western India.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 1,
+        headline: 'Leisure costs money',
+        points: [
+          { text: 'It takes years to write twenty cantos, and training to follow them. Both needed patrons with wealth to spare.', evidence: 'inferred' },
+          { text: 'The poems show us markets, jewels, ports and pleasure gardens, though in their most beautiful light.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Listeners and society',
+        weight: 2,
+        headline: 'Strong women, seen by men',
+        points: [
+          { text: 'Draupadī’s speech in Bhāravi is one of the sharpest political speeches in Sanskrit.', evidence: 'documented' },
+          { text: 'Women also appear mainly as beauties to be described, from head to foot. The poets and most of their listeners were men.', evidence: 'documented' },
+          { text: 'The language kept most people out. They met the same heroes in temple stories, plays and songs.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft and learning',
+        weight: 3,
+        headline: 'Engineering with words',
+        points: [
+          { text: 'Bhāravi and Māgha each give one battle canto to word-puzzles, with verses that can be read in more than one direction.', evidence: 'documented' },
+          { text: 'The poets were expected to know grammar, politics, love, music, elephants and philosophy, and they liked to show it.', evidence: 'documented' },
+          { text: 'Critics disagreed about such display. For Ānandavardhana, verse that is only a puzzle is a mere picture of poetry.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Śiva, Viṣṇu and the Buddha',
+        points: [
+          { text: 'Bhāravi honours Śiva, Māgha honours Kṛṣṇa, and Aśvaghoṣa tells the life of the Buddha.', evidence: 'documented' },
+          { text: 'Jain poets wrote many mahākāvyas on their own teachers. The form belonged to no single faith.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and season',
+        weight: 2,
+        headline: 'India as a painted scroll',
+        points: [
+          { text: 'In the Raghuvaṃśa, King Raghu’s conquests lead us right around India, with the crops and trees of each region.', evidence: 'documented' },
+          { text: 'Much of this is poetic custom and not a traveller’s notes, so it needs care as evidence.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Stories that every listener already knew',
+        'Courts that wanted grandeur',
+        'Poets trained in many branches of learning',
+      ],
+      idea: 'Take a small episode, slow it down, and let each canto be a world of its own',
+      changed: [
+        'A standard by which Sanskrit poets were judged for centuries',
+        'Commentaries that taught whole generations to read closely',
+        'Themes and images that passed into Marathi and other languages',
+      ],
+    },
+    timeline: {
+      title: 'The great poems in order',
+      note: 'Most of these dates are scholarly estimates.',
+      range: [0, 2050],
+      lives: [
+        { name: 'Aśvaghoṣa', from: 80, to: 150, dates: 'c. 80–150', note: 'Buddhacarita' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Raghuvaṃśa, Kumārasambhava' },
+        { name: 'Bhāravi', from: 530, to: 600, dates: 'c. 6th c.', note: 'Kirātārjunīya, 18 cantos' },
+        { name: 'Māgha', from: 650, to: 720, dates: 'c. 7th c.', note: 'Śiśupālavadha, 20 cantos' },
+        { name: 'Śrīharṣa', from: 1150, to: 1200, dates: 'c. 12th c.', note: 'Naiṣadhīyacarita, 22 cantos' },
+        { name: 'Mallinātha', from: 1350, to: 1440, dates: 'c. 14th–15th c.', note: 'Commentaries on all five poems' },
+      ],
+      meanwhile: [
+        { year: 634, when: '634', text: 'Aihole inscription names Kālidāsa and Bhāravi' },
+        { year: 1010, when: 'c. 1010', text: 'The great temple of Thanjavur is completed' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1674, when: '1674', text: 'Śivājī is crowned' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Are the Rāmāyaṇa and Mahābhārata mahākāvyas too?',
+        answer: 'They are the source. In everyday Marathi both are called mahākāvya, and nothing is wrong with that. But Sanskrit critics used the word for a later kind of poem, written by one author in cantos and polished line by line. The Rāmāyaṇa was honoured as the first kāvya, and the Mahābhārata usually as itihāsa.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Why were later poems so difficult?',
+        answer: 'Each poet was competing with the ones before, in front of an audience that knew them by heart. Difficulty became a way to win. There is a saying that Śrīharṣa’s poem is “medicine for scholars”, a cure for their pride. Not everyone was pleased, and many readers still return to Kālidāsa for his ease.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Which is the oldest that survives?',
+        answer: 'Aśvaghoṣa’s Buddhacarita and Saundarananda are the oldest we have. The Buddhacarita is not complete in Sanskrit, though. Only about half of its twenty-eight cantos survive in the original. We know the rest from the Chinese and Tibetan translations.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Raghuvaṃśa', by: 'Kālidāsa', note: 'The kings of Rāma’s line, in 19 cantos. The best place to begin.' },
+      { name: 'Kirātārjunīya', by: 'Bhāravi', note: 'Arjuna and Śiva the hunter. Famous for weighty lines.' },
+      { name: 'Śiśupālavadha', by: 'Māgha', note: 'Kṛṣṇa and the killing of Śiśupāla, with dazzling wordplay.' },
+      { name: 'Naiṣadhīyacarita', by: 'Śrīharṣa', note: 'Nala and Damayantī, up to their wedding and after.' },
+      { name: 'Buddhacarita', by: 'Aśvaghoṣa', note: 'The life of the Buddha as a poem.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Mahākāvya, with Daṇḍin’s list', href: 'https://en.wikipedia.org/wiki/Mahakavya' },
+      { text: 'A great poem about great things (Deccan Herald)', href: 'https://www.deccanherald.com/amp/story/features%2Fbooks%2Fa-great-poem-about-great-things-3864225' },
+      { text: 'The Kirātārjunīya, canto by canto (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/kuntakas-evaluation-of-sanskrit-literature/d/doc1145185.html' },
+      { text: 'Hermann Jacobi, On Bhāravi and Māgha (1889)', href: 'https://fid4sa-repository.ub.uni-heidelberg.de/4704/1/1889_On%20Bharavi%20and%20Magha.pdf' },
+      { text: 'Wikipedia: Buddhacarita', href: 'https://en.wikipedia.org/wiki/Buddhacharita' },
+      { text: 'Wikipedia: Aihole inscription', href: 'https://en.wikipedia.org/wiki/Aihole_inscription' },
+      { text: 'Wikipedia: Mallinātha', href: 'https://en.wikipedia.org/wiki/Mallin%C4%81tha_S%C5%ABri' },
+      { text: 'The Naiṣadhacarita of Śrīharṣa, translated by Handiqui', href: 'https://www.wisdomlib.org/hinduism/book/the-naishadha-charita-of-shriharsha' },
     ],
   },
 };
