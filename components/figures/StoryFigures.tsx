@@ -213,6 +213,44 @@ function ScalesFigure() {
   );
 }
 
+function FourAimsFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M20 104 H180" {...line} />
+      {[[36, 70], [78, 70], [120, 70]].map(([x, h], i) => (
+        <rect key={x} x={x - 12} y={104 - h} width={24} height={h} fill={i === 2 ? 'var(--maroon)' : 'var(--gold)'} fillOpacity={i === 2 ? 0.75 : 0.35} stroke="currentColor" />
+      ))}
+      <path d="M20 34 H138" {...line} />
+      <circle cx={164} cy={26} r={13} fill="var(--gold)" fillOpacity={0.35} stroke="currentColor" strokeDasharray="4 3" />
+      <path d="M164 104 V44" {...faint} strokeDasharray="3 4" />
+    </svg>
+  );
+}
+
+function CityFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M22 106 V56 h34 V106 M56 106 V34 h44 V106 M100 106 V64 h38 V106 M138 106 V46 h38 V106 Z" fill="var(--gold)" fillOpacity={0.25} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M52 34 q26 -24 52 0 Z M134 46 q23 -20 46 0 Z" fill="var(--maroon)" fillOpacity={0.5} stroke="currentColor" />
+      {[[66, 48], [82, 48], [66, 68], [82, 68], [32, 68], [110, 76], [148, 58], [160, 58]].map(([x, y]) => (
+        <path key={`${x}${y}`} d={`M${x} ${y + 11} v-7 q4 -5 8 0 v7 Z`} fill="currentColor" fillOpacity={0.55} />
+      ))}
+      <path d="M12 106 H188" {...line} />
+    </svg>
+  );
+}
+
+function PrintedNamesFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <rect x={58} y={10} width={84} height={100} rx={3} fill="var(--gold)" fillOpacity={0.25} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M68 10 V110" {...faint} />
+      <path d="M82 32 H130 M90 42 H122" {...line} />
+      <path d="M86 72 H126 M86 84 H126 M86 96 H126" {...faint} strokeDasharray="4 4" />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -228,4 +266,7 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   sealed: SealedFigure,
   fish: FishFigure,
   scales: ScalesFigure,
+  aims: FourAimsFigure,
+  city: CityFigure,
+  names: PrintedNamesFigure,
 };

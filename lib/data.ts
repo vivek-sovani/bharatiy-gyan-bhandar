@@ -293,7 +293,7 @@ export const SECTIONS: Section[] = [
     type: 'smriti',
     topic: 'applied',
     count: 'Vātsyāyana · 7 books · 36 chapters',
-    blurb: 'The science of kāma — desire, pleasure and the art of cultivated living. Vātsyāyana’s Kāma-sūtra is the central text: far less a manual of sex than a treatise on the refined life of the citizen, relationships and the arts as one of the four legitimate human aims.',
+    blurb: 'Kāma, desire and delight, is one of the aims of life, and it had its own branch of learning. Its best-known book, the Kāmasūtra, says as much about the arts, courtship and city life as about sex.',
     facets: ['Vātsyāyana', 'Nāgaraka life', '~3rd c. CE'],
     href: 'kamashastra.html',
   },

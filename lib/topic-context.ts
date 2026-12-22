@@ -20,7 +20,8 @@ export type StoryFigureId =
   | 'charm' | 'strata' | 'balance' | 'routes'
   | 'surrounded' | 'limbs'
   | 'roads' | 'sealed'
-  | 'fish' | 'scales';
+  | 'fish' | 'scales'
+  | 'aims' | 'city' | 'names';
 
 export type TopicContext = {
   hook: string;
@@ -856,6 +857,170 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Hindu titles of law', href: 'https://en.wikipedia.org/wiki/Hindu_titles_of_law' },
       { text: 'Wikipedia: Anglo-Hindu law', href: 'https://en.wikipedia.org/wiki/Anglo-Hindu_law' },
       { text: 'Wikipedia: Manusmriti', href: 'https://en.wikipedia.org/wiki/Manusmriti' },
+    ],
+  },
+  kamashastra: {
+    hook: 'Tradition says the first book on kāma had a thousand chapters. The one that survives has thirty-six. Tap a name to see how the book grew smaller each time it was told again.',
+    story: [
+      {
+        figure: 'aims',
+        label: 'The problem',
+        title: 'Is pleasure a proper subject for study?',
+        body: 'Indian thought names dharma, artha and kāma as aims of worldly life, with mokṣa beyond them. The first two had their teachers and books. But why study desire, some asked, when even animals manage without lessons? And does pleasure not ruin people? Kāma-śāstra begins by taking these objections seriously.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Teachers, courtesans and a man who made it short',
+        body: 'The Kāmasūtra names a line of teachers before it. One of them, Dattaka, wrote for the courtesans of Pāṭaliputra, at their own request. Then Vātsyāyana gathered it all into one small book, probably between the second and fourth centuries CE. We know almost nothing else about him.',
+      },
+      {
+        figure: 'city',
+        label: 'The new idea',
+        title: 'Desire needs learning, and limits',
+        body: 'Pleasure is as necessary to the body as food, Vātsyāyana answers, and its dangers call for care, not for giving it up. No one stops sowing because deer may eat the crop. But kāma has its place: when the aims pull in different directions, dharma comes before artha, and artha before kāma. Living well, for him, also means arts, friends, conversation and a well-kept home.',
+      },
+      {
+        figure: 'names',
+        label: 'What happened next',
+        title: 'A famous book with missing names',
+        body: 'Writers went on adding to the subject for more than a thousand years. In 1883 the Kāmasūtra appeared in English and became known as Richard Burton’s translation. Much of the work had been done by the Indian scholar Bhagvanlal Indraji, with Shivaram Parshuram Bhide and F. F. Arbuthnot. The West came to know it as a book about sex alone, and that picture travelled back to India.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Courts and kings',
+        weight: 2,
+        headline: 'From the city house to the royal court',
+        points: [
+          { text: 'For the king, the Kāmasūtra changes the usual order: artha comes first, because the life of the people depends on it.', evidence: 'documented' },
+          { text: 'Later works were often written for a patron at court. Kokkoka names such a patron in his Ratirahasya, though copies spell the name differently.', evidence: 'documented' },
+          { text: 'Courts valued polish, poetry and self-control. Daud Ali links the literature of love to this courtly world.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and cities',
+        weight: 3,
+        headline: 'A science that needed a city',
+        points: [
+          { text: 'Its central figure is the nāgaraka, the cultivated man of the city. The word itself comes from nagara, city.', evidence: 'documented' },
+          { text: 'Perfumes, garlands, music, painting and evening gatherings need money, craftsmen and markets.', evidence: 'inferred' },
+          { text: 'The text is generally placed in north India at a time when towns were growing.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Women in the book, and its blind spots',
+        points: [
+          { text: 'Some teachers said women should not study this science. Vātsyāyana disagrees and argues that they should.', evidence: 'documented' },
+          { text: 'One of its seven books is about courtesans, their work and their income, and draws on a text written at their request.', evidence: 'documented' },
+          { text: 'It also has a book on approaching other men’s wives, and describes marriage by trickery and force. These parts should not be hidden or admired.', evidence: 'documented' },
+          { text: 'How many women could really read or use it is not known.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Learning and arts',
+        weight: 2,
+        headline: 'Sort it, name it, teach it',
+        points: [
+          { text: 'It uses the method of other śāstras: short sūtras, lists, earlier opinions and then the author’s own view.', evidence: 'documented' },
+          { text: 'Sixty-four arts are to be learned with it, from singing and painting to cooking and solving riddles.', evidence: 'documented' },
+          { text: 'Its structure is close to that of the Arthaśāstra, so its author probably knew that work or its tradition.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and ritual',
+        weight: 2,
+        headline: 'One of the aims of life',
+        points: [
+          { text: 'The book opens by bowing to dharma, artha and kāma.', evidence: 'documented' },
+          { text: 'Learning belongs to childhood, kāma mainly to youth, and dharma and mokṣa to old age, it says.', evidence: 'documented' },
+          { text: 'Tracing the subject back to Prajāpati and Nandin gave it the same respectable start as other branches of learning.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Regions',
+        weight: 1,
+        headline: 'Many regions, many customs',
+        points: [
+          { text: 'The Kāmasūtra compares the tastes and customs of different regions of India.', evidence: 'documented' },
+          { text: 'It advises following local custom, and not carrying one region’s ways into another.', evidence: 'documented' },
+          { text: 'Notes like these suggest that travellers and traders moved widely between the regions.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Growing cities with money, leisure and skilled arts',
+        'Thinkers who said pleasure was dangerous or needed no study',
+        'Older books that were too long, or covered only one part',
+      ],
+      idea: 'Kāma is one of the aims of life. Study it, enjoy it, and keep it within dharma and artha',
+      changed: [
+        'Desire and relationships became a field with its own teachers and books',
+        'Poets, playwrights and artists drew on its types and moods',
+        'Since 1883 the world has known the subject mostly by one part of one book',
+      ],
+    },
+    timeline: {
+      title: 'More than one book, and more than a thousand years',
+      note: 'Most of these dates are estimates. The bars show the range scholars give, not how long an author lived.',
+      range: [0, 2000],
+      lives: [
+        { name: 'Kāmasūtra', from: 200, to: 400, dates: 'c. 2nd–4th c.', note: 'Vātsyāyana' },
+        { name: 'Nāgarasarvasva', from: 900, to: 1100, dates: 'c. 10th–11th c.', note: 'Padmaśrī, a Buddhist author' },
+        { name: 'Ratirahasya and Jayamaṅgalā', from: 1050, to: 1300, dates: 'c. 11th–13th c.', note: 'Kokkoka’s book, known as the Kokaśāstra; Yaśodhara’s commentary' },
+        { name: 'Anaṅgaraṅga', from: 1450, to: 1550, dates: '15th–16th c.', note: 'Kalyāṇamalla' },
+      ],
+      meanwhile: [
+        { year: 320, when: 'c. 320', text: 'The Gupta empire begins' },
+        { year: 1000, when: 'c. 1000', text: 'Temples rise at Khajuraho' },
+        { year: 1526, when: '1526', text: 'The Mughal empire begins' },
+        { year: 1883, when: '1883', text: 'The first English Kāmasūtra is printed privately' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is kāma-śāstra only about sex?',
+        answer: 'No, but sex is certainly part of it. Of the Kāmasūtra’s seven books, one is about physical union. The others deal with the good life in the city, courtship and marriage, wives, other men’s wives, courtesans, and charms and remedies. Later works such as the Ratirahasya are more narrowly about sex.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Are the Khajuraho sculptures pictures from the Kāmasūtra?',
+        answer: 'It is often said, but the art historian Devangana Desai does not think so. By her estimate, erotic figures cover less than a tenth of the temple walls, and she explains them through religious and tantric ideas, not the Kāmasūtra. The temples are also many centuries younger than the book.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did Richard Burton translate the Kāmasūtra?',
+        answer: 'His name is on it, but he mainly edited, annotated and published it. Bhagvanlal Indraji did much of the translation, with Shivaram Parshuram Bhide and Arbuthnot. The scholar Wendy Doniger has said that all their names should be on the title.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Kāmasūtra', by: 'Vātsyāyana, c. 2nd–4th century', note: 'Seven books in thirty-six chapters. The oldest work on the subject that survives.' },
+      { name: 'Jayamaṅgalā', by: 'Yaśodhara, c. 13th century', note: 'The best-known commentary on the Kāmasūtra.' },
+      { name: 'Nāgarasarvasva', by: 'Padmaśrī, c. 10th–11th century', note: 'On the life of the city-dweller, with much on dress, scents and gestures.' },
+      { name: 'Ratirahasya', by: 'Kokkoka, c. 11th–12th century', note: 'So popular that “Kokaśāstra” became a common name for the whole subject.' },
+      { name: 'Anaṅgaraṅga', by: 'Kalyāṇamalla, 15th–16th century', note: 'Addresses married couples and hopes to keep them together.' },
+    ],
+    sources: [
+      { text: 'Kāmasūtra 1.1: the line of teachers (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama101.htm' },
+      { text: 'Kāmasūtra 1.2: dharma, artha and kāma (1883 translation)', href: 'https://sacred-texts.com/sex/kama/kama102.htm' },
+      { text: 'Preface and history of the science (Wisdom Library study)', href: 'https://www.wisdomlib.org/hinduism/essay/kamashastra-study/d/doc1474518.html' },
+      { text: 'Wendy Doniger, Redeeming the Kamasutra (Literary Hub)', href: 'https://lithub.com/redeeming-the-kamasutra/' },
+      { text: 'Wendy Doniger on dharma and the Kāmasūtra (The Wire)', href: 'https://thewire.in/books/wendy-doniger-beyond-dharma-kamasutra' },
+      { text: 'Daud Ali, Rethinking the History of the Kāma World in Early India (2011)', href: 'https://link.springer.com/article/10.1007/s10781-010-9115-7' },
+      { text: 'Open magazine: the erotic imagery at Khajuraho', href: 'https://openthemagazine.com/essays/arts-letters/why-sex-is-divine' },
+      { text: 'Wikipedia: Kamashastra', href: 'https://en.wikipedia.org/wiki/Kamashastra' },
+      { text: 'Wikipedia: Ratirahasya', href: 'https://en.wikipedia.org/wiki/Ratirahasya' },
+      { text: 'Wikipedia: Kama Sutra', href: 'https://en.wikipedia.org/wiki/Kama_Sutra' },
     ],
   },
 };

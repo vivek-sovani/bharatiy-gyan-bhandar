@@ -1072,7 +1072,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Kāma-śāstra',
     deva: 'कामशास्त्र',
     crumb: ['Collection', 'Applied', 'Kāma-śāstra'],
-    lede: 'The science of kāma — desire, pleasure and the cultivation of a refined life, treated as one of the four legitimate aims of a human being. Vātsyāyana’s Kāma-sūtra is the central text: far less the manual of erotics its modern reputation suggests than a treatise on aesthetic living, companionship and the arts.',
+    lede: 'Kāma, desire and delight, is one of the aims of human life in Indian thought, and it had its own branch of learning. Its best-known book is Vātsyāyana’s Kāmasūtra, which has as much to say about the arts, courtship and city life as about sex.',
     layout: 'tabs',
     items: [
       {
