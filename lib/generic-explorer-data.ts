@@ -258,7 +258,7 @@ export const GENERIC_EXPLORERS: Record<string, GenericConfig> = {
         id: 'all', accent: RED, seal: 'अ',
         items: [
           { id: 'kautilya', a: -350, b: 250 },
-          { id: 'manu-raja', a: -200, b: 200 },
+          { id: 'manu-raja', a: -200, b: 300 },
           { id: 'kamandaka', a: 600, b: 800 },
           { id: 'shukra', a: 1000, b: 1850 },
         ],

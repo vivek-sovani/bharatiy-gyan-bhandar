@@ -182,6 +182,37 @@ function SealedFigure() {
   );
 }
 
+function FishFigure() {
+  const fish = (x: number, y: number, s: number, fill: string) => (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d="M-34 0 Q-6 -26 28 -3 L46 -16 V16 L28 3 Q-6 26 -34 0 Z" fill={fill} fillOpacity={0.55} stroke="currentColor" strokeWidth={1.5 / s} />
+      <circle cx={-18} cy={-4} r={2.6} fill="currentColor" />
+      <path d="M-34 0 L-22 4" stroke="currentColor" strokeWidth={1.5 / s} />
+    </g>
+  );
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {fish(132, 60, 1.25, 'var(--ac-order)')}
+      {fish(58, 58, 0.6, 'var(--gold)')}
+      {fish(19, 62, 0.28, 'var(--gold)')}
+      <path d="M10 108 q12 -8 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" {...faint} />
+    </svg>
+  );
+}
+
+function ScalesFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M100 14 V106 M76 106 H124 M44 30 L156 18" {...line} />
+      <path d="M44 30 L24 76 H64 Z M156 18 L136 60 H176 Z" {...faint} />
+      <path d="M24 76 q20 18 40 0 Z M136 60 q20 18 40 0 Z" fill="var(--gold)" fillOpacity={0.5} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M32 76 V62 l6 6 l6 -10 l6 10 l6 -6 V76 Z" fill="currentColor" fillOpacity={0.75} />
+      <circle cx={156} cy={54} r={6} fill="var(--paper-elev)" stroke="currentColor" />
+      <circle cx={100} cy={24} r={4} fill="var(--gold)" stroke="currentColor" />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -195,4 +226,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   limbs: LimbsFigure,
   roads: RoadsFigure,
   sealed: SealedFigure,
+  fish: FishFigure,
+  scales: ScalesFigure,
 };

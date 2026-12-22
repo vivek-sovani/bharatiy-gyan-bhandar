@@ -10,6 +10,7 @@ import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
 import { CornerOrn, Glyph } from './Ornaments';
+import DandaScale from './DandaScale';
 import KingsPurse from './KingsPurse';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -17,6 +18,7 @@ import TopicWorld from './TopicWorld';
 const GLANCES: Record<string, ReactNode> = {
   'arthashastra/kautilya': <StateCircle />,
   'arthashastra/shukra': <KingsPurse />,
+  'arthashastra/manu-raja': <DandaScale />,
 };
 
 export default function ItemDetailView({

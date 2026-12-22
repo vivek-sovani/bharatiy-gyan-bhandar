@@ -4940,6 +4940,18 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .wheel-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; color: var(--ink-soft); }
 .wheel-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .wheel-legend i { width: 0.8rem; height: 0.8rem; }
+.danda-panel { --force: var(--ac-ethics); margin-top: 1.25rem; padding: 1.4rem 1.5rem; max-width: 52rem; min-height: 19rem; background: var(--paper-elev); border: 1px solid var(--rule); border-top: 3px solid var(--force); }
+.danda-panel[data-heavier="weak"] { --force: var(--ac-order); }
+.danda-panel p { margin: 0; color: var(--ink-soft); }
+.danda-panel .danda-verdict { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.35; color: var(--force); }
+.danda-verdict span { font-family: var(--font-body); font-size: 0.9rem; color: var(--ink-soft); }
+.danda-panel dl { margin: 1rem 0 1.2rem; display: grid; gap: 0.6rem; }
+.danda-panel dl > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; align-items: center; }
+.danda-panel dd { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 0.8rem; align-items: center; }
+.danda-panel dd i { height: 1.3rem; min-width: 3px; background: var(--force); transition: width 250ms; }
+.danda-panel dd i.is-body { background: repeating-linear-gradient(45deg, var(--force) 0 5px, transparent 5px 10px); border: 1px solid var(--force); }
+@media (max-width: 600px) { .danda-panel dl > div { grid-template-columns: 1fr; gap: 0.15rem; } .danda-panel dd { grid-template-columns: minmax(0, 1fr) 8.5rem; } }
+@media (prefers-reduced-motion: reduce) { .danda-panel dd i { transition: none; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

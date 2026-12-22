@@ -19,7 +19,8 @@ export type StoryFigureId =
   | 'eclipse' | 'lineage' | 'polygon' | 'rediscovery'
   | 'charm' | 'strata' | 'balance' | 'routes'
   | 'surrounded' | 'limbs'
-  | 'roads' | 'sealed';
+  | 'roads' | 'sealed'
+  | 'fish' | 'scales';
 
 export type TopicContext = {
   hook: string;
@@ -691,6 +692,170 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Labour relations in the Śukranīti (IGNCA)', href: 'https://ignca.gov.in/PDF_data/Labour_Relation_in_Sukraniti.pdf' },
       { text: 'Ananda Coomaraswamy, The Aims of Indian Art, on the three kinds of image', href: 'https://renaissance.aurosociety.org/the-aims-of-indian-art-part-3/' },
       { text: 'Wikipedia: Shukra-Niti', href: 'https://en.wikipedia.org/wiki/Shukra-Niti' },
+    ],
+  },
+  'arthashastra/manu-raja': {
+    hook: 'Two people commit the same crime. Should the powerful one pay more, or less? The Manusmṛti gives both answers. Choose a case and see which way the scale tips.',
+    story: [
+      {
+        figure: 'fish',
+        label: 'The problem',
+        title: 'Without a king, the big fish eats the small',
+        body: 'What happens when no one can punish? Manu’s picture is a grim one: the strong would roast the weak like fish on a spit. When people without a king scattered in fear, he says, the Creator made a king to protect them. Kingship here does not begin with glory. It begins with frightened people who need someone to stand between them and the strong.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Two chapters inside a larger book',
+        body: 'The Manusmṛti is a book of dharma for every stage of life. Its seventh and eighth chapters, nearly 650 verses, turn to the king: the seventh to ruling, the eighth to judging. The book credits its teaching to Manu, the first man, recited by the sage Bhṛgu. Its real author is unknown. Patrick Olivelle argues that the author drew on an existing tradition of statecraft as well as on dharma texts.',
+      },
+      {
+        figure: 'scales',
+        label: 'The new idea',
+        title: 'The rod stands above the king',
+        body: 'Daṇḍa means a staff, and so also punishment and the power to punish. Manu says it governs all people, protects them, and stays awake while they sleep. Then he goes a step further: daṇḍa is dharma itself. The king only holds it. If he strays from dharma, it destroys him and his family. And if he commits an offence, his fine is a thousand times that of an ordinary person.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Honoured, turned into law, and burned',
+        body: 'Scholars such as Medhātithi and Kullūka wrote long commentaries on it. From 1772 the East India Company’s courts wanted a written “Hindu law”, and in 1794 William Jones translated Manu into English. The text gained a new kind of power. On 25 December 1927 Dr B. R. Ambedkar and his followers burned it at Mahad, in protest at what it says about caste. That argument is still alive.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Politics',
+        weight: 3,
+        headline: 'Win without fighting, if you can',
+        points: [
+          { text: 'A king should try conciliation, gifts and division to overcome an enemy, and not battle, because no one can be sure who will win.', evidence: 'documented' },
+          { text: 'If he must fight, there are limits. Hidden, barbed, poisoned or burning weapons are forbidden.', evidence: 'documented' },
+          { text: 'If the text belongs to the early centuries CE, its author had seen several dynasties rise and fall in north India, some of foreign origin. That may explain the stress on order.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and economy',
+        weight: 2,
+        headline: 'Take like a bee, not like a robber',
+        points: [
+          { text: 'The leech, the calf and the bee feed little by little. A king should collect his yearly taxes in the same way.', evidence: 'documented' },
+          { text: 'The rates are given: a fiftieth part of the gain in cattle and gold, and an eighth, sixth or twelfth of the grain.', evidence: 'documented' },
+          { text: 'A learned Brāhmaṇa is not to be taxed, even if the king is dying of want.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'A scale that does not stay level',
+        points: [
+          { text: 'For theft, the higher the varṇa, the greater the guilt: eightfold for a Śūdra, sixty-fourfold or more for a Brāhmaṇa.', evidence: 'documented' },
+          { text: 'For insult it is the reverse. A Śūdra who abuses a Brāhmaṇa faces bodily punishment; a Brāhmaṇa who abuses a Śūdra pays twelve paṇas.', evidence: 'documented' },
+          { text: 'For crimes that bring death to others, a Brāhmaṇa has his head shaved, or is banished with his property untouched.', evidence: 'documented' },
+          { text: 'Whether the text describes the society of its day, or the one its author wished for, is still argued over.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Law and proof',
+        weight: 3,
+        headline: 'Sorting every quarrel into eighteen kinds',
+        points: [
+          { text: 'Disputes are sorted under eighteen heads, starting with unpaid debts and ending with gambling.', evidence: 'documented' },
+          { text: 'It sets out a table of weights for fines, starting from the tiniest speck of dust seen in a sunbeam.', evidence: 'documented' },
+          { text: 'So orderly a list suggests that judging had become a skilled job, with cases that kept coming back.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and ritual',
+        weight: 2,
+        headline: 'A king made from eight gods',
+        points: [
+          { text: 'The king is made of particles of Indra, Wind, Yama, Sun, Fire, Varuṇa, Moon and Kubera.', evidence: 'documented' },
+          { text: 'Yet this godlike king is told to rise early, honour learned Brāhmaṇas and learn humility from them.', evidence: 'documented' },
+          { text: 'Praise and restraint together suited the text’s Brāhmaṇa authors: a strong king, but one who listens to them.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and villages',
+        weight: 1,
+        headline: 'A ladder of villages',
+        points: [
+          { text: 'Officers are placed over one, ten, twenty, a hundred and a thousand villages.', evidence: 'documented' },
+          { text: 'News of trouble climbs the same ladder, from the head of one village up to the lord of a thousand.', evidence: 'documented' },
+          { text: 'A scheme like this fits a kingdom of scattered farming villages, which no king could watch from his capital.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Fear of a world where the strong prey on the weak',
+        'Kings with armies, and no one above them',
+        'Brāhmaṇa scholars who wanted power to answer to dharma, and their own rank protected',
+      ],
+      idea: 'The power to punish is itself dharma. It binds the king too, but it does not treat everyone alike',
+      changed: [
+        'Statecraft entered the books of dharma, and later codes followed',
+        'Its eighteen heads of law became the standard list',
+        'It became a source of colonial “Hindu law”, and then a symbol to fight against',
+      ],
+    },
+    timeline: {
+      title: 'A long life, and a new one after 1772',
+      note: 'The first two bars are two estimates for the same text, not two stages of it.',
+      range: [-400, 2000],
+      lives: [
+        { name: 'The older estimate', from: -200, to: 200, dates: '2nd c. BCE – 2nd c. CE', note: 'The wide range given in many books' },
+        { name: 'A later estimate', from: 100, to: 300, dates: '2nd–3rd c. CE', note: 'Patrick Olivelle, partly because it mentions gold coins' },
+        { name: 'The commentators', from: 800, to: 1500, dates: 'c. 9th–15th c.', note: 'Medhātithi, Kullūka and others' },
+        { name: 'In British courts', from: 1772, to: 1947, dates: '1772–1947', note: 'One of the sources of Anglo-Hindu law' },
+      ],
+      meanwhile: [
+        { year: -260, when: 'c. 260 BCE', text: 'Aśoka has his edicts on dharma carved in stone' },
+        { year: 78, when: '78 CE', text: 'The Śaka era begins' },
+        { year: 320, when: 'c. 320 CE', text: 'The Gupta empire begins' },
+        { year: 1794, when: '1794', text: 'William Jones’s English translation is printed' },
+        { year: 1950, when: '1950', text: 'India’s Constitution makes all citizens equal before the law' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Was the Manusmṛti the law of India for two thousand years?',
+        answer: 'Not in the way a modern law code is. It was respected and widely quoted, but it was one dharma text among many, and custom counted for a great deal in real disputes. Its place as a law book in court owes much to the British, who from 1772 looked for a written “Hindu law”. How far kings followed it before then is hard to know.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Does daṇḍa really protect the weak?',
+        answer: 'That is the reason the text gives for it, and a king who breaks the law pays a thousandfold. But the same chapter answers a Śūdra’s insult with bodily punishment, and a Brāhmaṇa’s with a small fine. Both are there. Quoting only one of them gives a false picture.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Manu say taxes are like milking a well-fed cow?',
+        answer: 'That is not the image in this chapter. Manu’s three examples are the leech, the calf and the bee, which all take a little at a time (7.129). The calf drinks milk, which may be how the two became mixed. Comparing a kingdom to a cow is familiar from the Mahābhārata.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Manusmṛti, chapters 7 and 8', by: 'Author unknown; credited to Manu', note: 'Chapter 7 has 226 verses on ruling; chapter 8 has 420 on law, and is the longest in the book.' },
+      { name: 'Manubhāṣya', by: 'Medhātithi, c. 9th century', note: 'A detailed commentary that often weighs different readings.' },
+      { name: 'Arthaśāstra', by: 'Kauṭilya', note: 'Covers much of the same ground, with fewer appeals to dharma.' },
+      { name: 'Manu’s Code of Law', by: 'Patrick Olivelle, 2005', note: 'A critical edition based on 53 manuscripts, with an English translation.' },
+    ],
+    sources: [
+      { text: 'Manusmṛti 7.18: daṇḍa as dharma, with Medhātithi’s commentary', href: 'https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi/d/doc200680.html' },
+      { text: 'Manusmṛti 7.121–130: taxes, the leech, the calf and the bee', href: 'https://www.hindubooks.org/scriptures/manusmriti/ch7/ch7_121_130.htm' },
+      { text: 'Manusmṛti 7.191–200: avoid war if you can', href: 'https://www.hindubooks.org/scriptures/manusmriti/ch7/ch7_191_200.htm' },
+      { text: 'Manusmṛti 8.261–270: fines for insult', href: 'https://hindubooks.org/scriptures/manusmriti/ch8/ch8_261_270.htm' },
+      { text: 'Manusmṛti 8.331–340: theft, and the king’s fine', href: 'https://www.hindubooks.org/scriptures/manusmriti/ch8/ch8_331_340.htm' },
+      { text: 'Manusmṛti 8.371–380: punishment of a Brāhmaṇa', href: 'https://hindubooks.org/scriptures/manusmriti/ch8/ch8_371_380.htm' },
+      { text: 'Hindu Nītiśāstra and the rules of war (ICRC)', href: 'https://blogs.icrc.org/religion-humanitarianprinciples/hindu-nitishastra-and-the-rules-of-war/' },
+      { text: 'Wikipedia: Hindu titles of law', href: 'https://en.wikipedia.org/wiki/Hindu_titles_of_law' },
+      { text: 'Wikipedia: Anglo-Hindu law', href: 'https://en.wikipedia.org/wiki/Anglo-Hindu_law' },
+      { text: 'Wikipedia: Manusmriti', href: 'https://en.wikipedia.org/wiki/Manusmriti' },
     ],
   },
 };
