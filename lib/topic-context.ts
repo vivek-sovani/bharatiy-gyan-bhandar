@@ -2447,4 +2447,161 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Kālidāsa’s works in Sanskrit (Sanskrit Documents)', href: 'https://sanskritdocuments.org/sanskrit/kalidasa/' },
     ],
   },
+  'kavya-poets/dramatists': {
+    hook: 'A casket of jewels passes from a courtesan to a poor man, a burglar, a maid, a child and a judge. Follow it, and you have followed the whole of the Mṛcchakaṭika, the liveliest play in Sanskrit.',
+    story: [
+      {
+        figure: 'stage',
+        label: 'The problem',
+        title: 'Rules for everything, and still something new?',
+        body: 'The Nāṭyaśāstra told playwrights how to open a play, which hero suits which plot and how it should end. The stories were mostly old. Under so many rules, a dramatist had to find room to surprise us.',
+      },
+      {
+        figure: 'masks',
+        label: 'The people',
+        title: 'Four writers, four temperaments',
+        body: 'Bhāsa is brief and bold. Śūdraka fills the street with gamblers, policemen and a burglar who loves his art. Viśākhadatta gives us spies and forged letters. Bhavabhūti goes straight for the heart. King Harṣa wrote plays too, among them one about a prince who offers his own body to save a serpent.',
+      },
+      {
+        figure: 'charm',
+        label: 'The new idea',
+        title: 'Let one small thing carry the play',
+        body: 'A casket, a signet ring, a dream, a set of painted pictures. Around such an object these writers build a whole plot. In the Uttararāmacarita Rāma looks at paintings of his exile with Sītā beside him, and does not know that he will lose her that same day.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Lost, found and staged again',
+        body: 'The plays credited to Bhāsa were known only by name until Ganapati Sastri announced thirteen of them in 1912. The clay cart has rolled a long way: to Paris, London and New York, and into Marathi, where Deval’s Mṛcchakaṭik became a favourite of the musical stage.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'Power, seen from close by',
+        points: [
+          { text: 'Mudrārākṣasa shows how a new dynasty wins over its best enemy. No battle is fought on stage.', evidence: 'documented' },
+          { text: 'In Mṛcchakaṭika the king’s brother-in-law does as he likes, until a revolt ends his good fortune.', evidence: 'documented' },
+          { text: 'Harṣa ruled a large kingdom in the seventh century, and three plays bear his name. Some have wondered if his court poets helped.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 3,
+        headline: 'Money makes the plot move',
+        points: [
+          { text: 'Cārudatta is from a family of merchants. He says that poverty hurts most when friends begin to stay away.', evidence: 'documented' },
+          { text: 'A gambler runs from his creditors, and a maid’s freedom has a price. We learn what debt meant in a city.', evidence: 'documented' },
+          { text: 'In Mudrārākṣasa the bravest man is a jeweller, Candanadāsa, who would rather die than betray a friend.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'People from every street',
+        points: [
+          { text: 'A courtesan becomes a lawful wife, and a masseur who gambled becomes a monk and saves her life.', evidence: 'documented' },
+          { text: 'Two executioners refuse to be despised. The ones to be despised, they say, are those who harm a good man.', evidence: 'documented' },
+          { text: 'Bhavabhūti’s Rāma obeys public opinion and suffers for it. The play lets us ask if he was right.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft of theatre',
+        weight: 2,
+        headline: 'Clever stagecraft',
+        points: [
+          { text: 'Bhāsa breaks rules. He lets a hero die on stage in Ūrubhaṅga.', evidence: 'documented' },
+          { text: 'In the third act of Uttararāmacarita Sītā is on stage, but Rāma cannot see her. She hears how he grieves.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 1,
+        headline: 'Many paths on one stage',
+        points: [
+          { text: 'Mṛcchakaṭika opens with Śiva in meditation, and its rescuer is a Buddhist monk.', evidence: 'documented' },
+          { text: 'Harṣa’s Nāgānanda has a Buddhist hero and also honours the goddess Gaurī.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Ujjain, Pāṭaliputra and Vidarbha',
+        points: [
+          { text: 'The clay cart rolls through the streets of Ujjain. The spies of Mudrārākṣasa work in Pāṭaliputra.', evidence: 'documented' },
+          { text: 'Bhavabhūti says that his family came from Padmapura, often placed in the Gondia area of Vidarbha.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Strict rules of drama and well-worn stories',
+        'Audiences that ranged from kings to the city crowd',
+        'Cities full of traders, officials and tricksters',
+      ],
+      idea: 'Keep the frame, and fill it with people whom we could meet on the street',
+      changed: [
+        'Politics, crime and city life found a place in high literature',
+        'Bhavabhūti made grief itself the subject of a play',
+        'Theatres in India and abroad still perform them',
+      ],
+    },
+    timeline: {
+      title: 'Playwrights after and before Kālidāsa',
+      note: 'Bhavabhūti’s and Harṣa’s dates are fairly safe. The others are estimates and still debated.',
+      range: [100, 2000],
+      lives: [
+        { name: 'Bhāsa', from: 200, to: 350, dates: 'c. 3rd–4th c.', note: 'Svapnavāsavadatta' },
+        { name: 'Śūdraka', from: 300, to: 600, dates: 'between c. 3rd and 6th c.', note: 'Mṛcchakaṭika' },
+        { name: 'Viśākhadatta', from: 400, to: 850, dates: 'c. 5th–9th c., disputed', note: 'Mudrārākṣasa' },
+        { name: 'Harṣa', from: 606, to: 647, dates: 'reigned 606–647', note: 'Ratnāvalī, Nāgānanda' },
+        { name: 'Bhavabhūti', from: 690, to: 750, dates: 'c. 8th c.', note: 'Uttararāmacarita' },
+      ],
+      meanwhile: [
+        { year: 640, when: 'c. 640', text: 'Xuanzang visits Harṣa’s court' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1912, when: '1912', text: 'Thirteen “Bhāsa” plays announced in Kerala' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did King Śūdraka write Mṛcchakaṭika?',
+        answer: 'The prologue says so. It also says that he lived a hundred years and ten days and then entered the fire, which he can hardly have written himself. So we do not know who the author was. The first four acts closely follow Cārudatta, a play credited to Bhāsa.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Are the thirteen plays really Bhāsa’s?',
+        answer: 'Kālidāsa and Bāṇa praise Bhāsa, and an old critic mentions his Svapnavāsavadatta by name. The Kerala manuscripts do not name any author. Many scholars accept at least some of the plays as his. Others think that they were adapted for the stage in Kerala.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is Uttararāmacarita a tragedy?',
+        answer: 'It has the saddest scenes in Sanskrit drama, but not a tragic end. Bhavabhūti changes the epic: after a play within the play, Sītā is accepted by the people, and the family is together again.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Mṛcchakaṭika', by: 'Śūdraka', note: 'The best Sanskrit play to begin with, after Śakuntalā.' },
+      { name: 'Svapnavāsavadatta', by: 'Bhāsa', note: 'A king thinks that his queen is dead. She sees him dreaming of her.' },
+      { name: 'Mudrārākṣasa', by: 'Viśākhadatta', note: 'A ring, a letter and a perfect trap.' },
+      { name: 'Uttararāmacarita', by: 'Bhavabhūti', note: 'Rāma after he has sent Sītā away.' },
+      { name: 'Nāgānanda', by: 'Harṣa', note: 'A prince gives himself to save a serpent.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Mṛcchakaṭika', href: 'https://en.wikipedia.org/wiki/M%E1%B9%9Bcchakatika' },
+      { text: 'Śūdraka: Mṛcchakaṭika (INFLIBNET)', href: 'https://ebooks.inflibnet.ac.in/engp09/chapter/sudraka-mrichhakatika' },
+      { text: 'Bhāsa: a critical and historical study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/bhasa-critical-and-historical-study/d/doc1473548.html' },
+      { text: 'Wikipedia: Svapnavāsavadatta', href: 'https://en.wikipedia.org/wiki/Svapnavasavadattam' },
+      { text: 'Mudrārākṣasa: a literary study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/mudrarakshasa-literary-study/d/doc1196456.html' },
+      { text: 'Mālatīmādhava: on Bhavabhūti’s life and date (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/malatimadhava-study/d/doc628877.html' },
+      { text: 'Sahapedia: Bhāsa', href: 'https://www.sahapedia.org/index.php/bhasa' },
+    ],
+  },
 };

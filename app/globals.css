@@ -5058,6 +5058,16 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .twice-panel .is-play { margin-top: 1rem; color: var(--maroon); }
 .twice-play { border-left: 3px solid var(--gold); padding-left: 0.9rem; }
 @media (max-width: 800px) { .twice-panel { min-height: 0; } }
+.jewel-map { max-width: 27rem; }
+.jewel-map text { font-size: 15px; }
+.jewel-map .jewel-name { font-size: 17px; fill: var(--maroon); font-weight: 600; }
+.jewel-arc { fill: none; stroke: var(--rule-strong); stroke-width: 2; stroke-dasharray: 4 6; }
+.jewel-arc.is-past { stroke: var(--gold); stroke-width: 3; stroke-dasharray: none; }
+.jewel-spot { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1.5; }
+.jewel-spot.is-past { stroke: var(--maroon); stroke-width: 2; }
+.jewel-here path { fill: var(--gold); fill-opacity: 1; stroke: var(--maroon); stroke-linejoin: round; }
+.jewel-panel { min-height: 14rem; }
+@media (max-width: 800px) { .jewel-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

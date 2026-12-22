@@ -671,29 +671,58 @@ Nobody knows for certain where Kālidāsa came from or when he lived. It was pro
   '/kavya-poets/dramatists/': {
     mr: {
       title: 'नाटककार',
-      tagline: 'भास, शूद्रक, विशाखदत्त, भवभूती. रंगभूमीवरचे चार वेगळे आवाज.',
-      body: `१९१२ मध्ये दक्षिणेकडे (त्रावणकोर-केरळ भागात) हस्तलिखितांतून तेरा संस्कृत नाटकं सापडली आणि अभ्यासक चकित झाले. ती भासाची होती, संस्कृतातल्या सर्वात जुन्या उपलब्ध नाटककारांपैकी एक. त्यातलं *स्वप्नवासवदत्त* सर्वोत्तम मानलं जातं.
+      tagline: 'एका खेळण्यावरून नाव मिळालेलं नाटक.',
+      body: `एक छोटा मुलगा रडतो आहे. शेजारच्या मुलाची गाडी सोन्याची, आणि आपली मातीची.
 
-शूद्रकाचं *मृच्छकटिक* म्हणजे "मातीची छोटी गाडी". गरीब झालेला व्यापारी, गणिका नायिका, आणि जुगारी-चोरांनी भरलेलं शहर. प्राचीन नाटकांतलं हे सर्वात उबदार आणि जिवंत नाटक मानलं जातं.
+वसंतसेना ते पाहते. ती आपले सगळे दागिने काढून त्या मातीच्या गाडीत भरते आणि म्हणते, *"घे, यातून सोन्याची गाडी करून घे."*
 
-विशाखदत्ताचं *मुद्राराक्षस* हे शुद्ध राजकारणाचं नाट्य आहे: चाणक्य आणि मंत्री राक्षस यांच्यातला डावपेचांचा खेळ, ज्यात जवळजवळ स्त्रीपात्रच नाही.
+याच क्षणावरून नाटकाला नाव मिळालं *मृच्छकटिक*, म्हणजे मातीची गाडी.
 
-भवभूती (आठवं शतक) हा कालिदासानंतरचा सर्वात ताकदवान नाटककार. त्याच्या *उत्तररामचरित*मध्ये रामसीतेच्या वियोगाची करुण कथा आहे. त्याने एके ठिकाणी अभिमानाने म्हटलं, "माझ्यासारखी आवड असलेला कोणीतरी कधीतरी जन्मेल. काळ अमर्याद आहे आणि पृथ्वी विशाल." हा श्लोक आजही आवर्जून उद्धृत केला जातो.`,
-      thought: 'तुमच्यासारख्या आवडी-निवडी असलेली कोणी तरी भविष्यात तुम्हाला भेटावी, अशी तुमची इच्छा आहे का?',
+पण गंमत पुढे आहे. मायेने दिलेले हेच दागिने न्यायालयात *खुनाचा पुरावा* ठरतात! आणि एका निरपराध माणसाला फाशी होणार, इतक्यात…
+
+पुढची गोष्ट पानावर वाचा. 😊
+
+शूद्रकाच्या या नाटकात जुगारी आहेत, शिपाई आहेत, आणि भिंतीला भोकही देखणं पडलं पाहिजे असं मानणारा चोर आहे.
+
+संस्कृत रंगभूमीवर असे अनेक नाटककार होऊन गेले:
+
+🎭 *भास*: थोडक्यात, पण धीट
+🎭 *विशाखदत्त*: चाणक्याच्या हेरांचं थरारनाट्य, मुद्राराक्षस
+🎭 *भवभूती*: रामालाही रडवणारा
+
+भवभूतीला त्याच्या काळात फारशी दाद मिळाली नसावी. तो म्हणाला, *"माझ्यासारखं मन असलेला कोणीतरी कधीतरी जन्मेल. काळाला अंत नाही, आणि पृथ्वी खूप मोठी आहे."*
+
+तेराशे वर्षांनी आपण त्याला वाचतो आहोत.`,
+      thought: 'तुमचं म्हणणं आज कोणाला पटलं नाही, तरी कधीतरी कोणाला तरी पटेल, असं तुम्हाला वाटतं का?',
     },
     en: {
       title: 'The Dramatists',
-      tagline: 'Bhāsa, Śūdraka, Viśākhadatta, Bhavabhūti: four voices of the stage.',
-      body: `In 1912, thirteen Sanskrit plays turned up in manuscripts from the south (the Travancore-Kerala region) and astonished scholars. They were by Bhāsa, one of the earliest Sanskrit dramatists whose work survives. The finest is thought to be the *Svapnavāsavadatta*.
+      tagline: 'A play named after a toy.',
+      body: `A little boy is crying. The neighbour’s son has a golden cart, and his own is only clay.
 
-Śūdraka's *Mṛcchakaṭika* means "the little clay cart". It has an impoverished merchant, a courtesan heroine, and a city full of gamblers and thieves. It is considered the warmest and most lifelike of the ancient plays.
+Vasantasenā sees him. She takes off all her jewels, fills the clay cart with them and says, *“There, now get yourself a golden one.”*
 
-Viśākhadatta's *Mudrārākṣasa* is pure politics: Cāṇakya's contest of strategy with the minister Rākṣasa, with scarcely a woman in it.
+This moment gave the play its name: *Mṛcchakaṭika*, the little clay cart.
 
-Bhavabhūti (eighth century) is the strongest dramatist after Kālidāsa. His *Uttararāmacarita* is a tragedy of the separation of Rāma and Sītā. Elsewhere he proudly declares that someone of kindred taste will one day be born, for time is boundless and the earth is wide. That verse is still quoted today.`,
-      thought: 'Do you hope that someone with your tastes will, someday, find and understand your work?',
+But there is a twist. In court this loving gift becomes *proof of murder!* An innocent man is about to be put to death, and then…
+
+You will find the rest on the page. 😊
+
+Śūdraka’s play has gamblers, policemen, and a burglar who believes that even a hole in a wall should look beautiful.
+
+The Sanskrit stage had many such writers:
+
+🎭 *Bhāsa*: brief and bold
+🎭 *Viśākhadatta*: Mudrārākṣasa, a thriller about Cāṇakya’s spies
+🎭 *Bhavabhūti*: he makes even Rāma weep
+
+It seems that Bhavabhūti was not much applauded in his own day. He wrote: *“Some day someone will be born who feels as I do. For time has no end, and the earth is wide.”*
+
+Thirteen hundred years later, we are reading him.`,
+      thought: 'If nobody agrees with you today, do you believe that somebody will one day?',
     },
   },
+
 
   '/kavya-poets/bana/': {
     mr: {

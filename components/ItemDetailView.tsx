@@ -13,6 +13,7 @@ import { CornerOrn, Glyph } from './Ornaments';
 import CantoClimb from './CantoClimb';
 import CityDay from './CityDay';
 import CloudRoute from './CloudRoute';
+import JewelPath from './JewelPath';
 import DandaScale from './DandaScale';
 import KingsPurse from './KingsPurse';
 import RasaMasks from './RasaMasks';
@@ -33,6 +34,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya/khanda': <CloudRoute />,
   'kavya/katha': <StoryNest />,
   'kavya-poets/kalidasa': <TwoShakuntalas />,
+  'kavya-poets/dramatists': <JewelPath />,
 };
 
 export default function ItemDetailView({
