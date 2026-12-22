@@ -480,37 +480,50 @@ The thread reaches all the way to us. In 1880 Annasaheb Kirloskar brought Kālid
   '/kavya/khanda/': {
     mr: {
       title: 'खंडकाव्य',
-      tagline: 'एक भाव, एक प्रवास. लहान पण खोल काव्य.',
-      body: `एका यक्षाला त्याच्या धन्याने एका वर्षाचा शाप दिला. तो आपल्या प्रियेपासून दूर, रामगिरीच्या डोंगरावर अडकला. पावसाळा आला आणि आकाशात एक मेघ दिसला. यक्ष त्याच्याकडेच संदेश देतो: "तू माझ्या प्रियेकडे हा निरोप घेऊन जा."
+      tagline: 'रामटेकवरून निघालेला ढग आणि एक निरोप.',
+      body: `आषाढाचे दिवस. नागपूरजवळचं रामटेक. डोंगरावर एक यक्ष उभा आहे. धन्याच्या शापामुळे तो वर्षभर पत्नीपासून दूर आहे.
 
-हेच कालिदासाचं *मेघदूत*. निरोपाच्या निमित्ताने कवी त्या मेघाचा मार्गच उत्तर भारताच्या काव्यमय नकाशासारखा रेखतो. इथून एक नवा प्रकार सुरू झाला, *संदेशकाव्य*. पुढे हंस, पोपट आणि मोर, सारे प्रेमाचे निरोप घेऊन फिरले.
+समोर काळा ढग येतो. फोन नाही, पत्र नाही. मग तो ढगालाच म्हणतो, *"माझा एवढा निरोप नेशील का?"*
 
-खंडकाव्य हे महाकाव्याचं छोटं रूप. त्यात एकच मनःस्थिती असते.
+आणि तो त्याला वाट सांगू लागतो. नर्मदा ओलांड. विदिशेत थांब. उज्जयिनी थोडी वाकड्या वाटेवर आहे, पण ती चुकवू नकोस! पुढे कुरुक्षेत्र, हरिद्वार, कैलास, आणि मग अलकानगरी.
 
-1️⃣ कालिदासाचं *ऋतुसंहार*: सहा ऋतूंचं चक्र.
-2️⃣ बिल्हणाचं *चौरपंचाशिका*: मृत्युदंडाच्या आदल्या रात्री एका कवीनं प्रेयसीवर रचली असं मानली जाणारी पन्नास कडवी.
-3️⃣ जयदेवाचं *गीतगोविंद*: राधा-कृष्णाची चोवीस अष्टपदी गीतं.
+हेच कालिदासाचं *मेघदूत*. शंभराहून थोडे अधिक श्लोक. त्यात देशाचा नकाशाही आहे, आणि एका माणसाचं मनही.
 
-लहान काव्यात प्रत्येक कडवं एक संपूर्ण नाट्यमय क्षण असतं.`,
-      thought: 'तुम्ही एखादा निरोप कोणाबरोबर तरी पाठवला होता का, जो पोहोचला नाही?',
+एकाच भावात रंगलेल्या अशा छोट्या काव्याला म्हणतात *खंडकाव्य*. त्यातली आणखी काही:
+
+▪️ *ऋतुसंहार*: सहा ऋतूंचं काव्य
+▪️ *अमरुशतक*: एका श्लोकात प्रेमातला एक प्रसंग
+▪️ *चौरपंचाशिका*: "आजही मला आठवतं…" अशा पन्नास आठवणी
+
+मेघदूत कुसुमाग्रज, बोरकर, शांता शेळके आणि वसंत बापट यांनी मराठीत आणलं आहे. या पावसाळ्यात एखादं नक्की वाचा.
+
+(रामगिरी म्हणजे रामटेकच, यावर सगळ्यांचं एकमत नाही. जुने टीकाकार चित्रकूट म्हणतात.)`,
+      thought: 'आज एखादा ढग तुमचा निरोप न्यायला तयार असेल, तर तो कोणाकडे पाठवाल?',
     },
     en: {
-      title: 'Khaṇḍa-kāvya',
-      tagline: 'One mood, one journey: short poems that run deep.',
-      body: `A yakṣa is cursed by his master to spend a year away from his beloved, stranded on the hills of Rāmagiri. The monsoon arrives, and a cloud drifts overhead. The yakṣa speaks to it: "Carry my message to my wife."
+      title: 'Khaṇḍakāvya',
+      tagline: 'A cloud leaves Ramtek with a message.',
+      body: `The rains have just begun. On the hill of Ramtek, near Nagpur, stands a yakṣa. His master’s curse has kept him away from his wife for months.
 
-This is Kālidāsa's *Meghadūta*. Using the message as a pretext, the poet traces the cloud's route as a poetic map of northern India. It began a whole genre, the *sandeśa-kāvya*, in which later poets sent geese, parrots and peacocks carrying love-notes.
+A dark cloud comes up. There is no phone and no post. So he turns to the cloud: *“Will you carry a message for me?”*
 
-A khaṇḍa-kāvya is the shorter cousin of the mahākāvya, holding a single mood.
+Then he tells it the way. Cross the Narmadā. Stop at Vidiśā. Ujjayinī is a little out of your way, but do not miss it! After that come Kurukṣetra, Haridwar and Kailāsa, and at last the city of Alakā.
 
-1️⃣ Kālidāsa's *Ṛtusaṃhāra* cycles through six seasons.
-2️⃣ Bilhaṇa's *Caurapañcāśikā*, fifty stanzas a condemned poet is said to have composed about his beloved on the night before his execution.
-3️⃣ Jayadeva's *Gītagovinda*, twenty-four eight-line songs on Rādhā and Kṛṣṇa.
+This is Kālidāsa’s *Meghadūta*, a little over a hundred stanzas. It holds the map of a country and the heart of one man.
 
-In such short poems every stanza becomes a complete dramatic moment.`,
-      thought: 'Have you ever sent a message that, for some reason, never arrived?',
+A short poem that stays in one mood like this is called a *khaṇḍakāvya*. A few others:
+
+▪️ *Ṛtusaṃhāra*: a poem of the six seasons
+▪️ *Amaruśataka*: one moment of love in each verse
+▪️ *Caurapañcāśikā*: fifty memories that begin “even now I remember…”
+
+If you read Marathi, look for the Meghadūta by Kusumagraj, B. B. Borkar, Shanta Shelke or Vasant Bapat.
+
+(Not everyone agrees that Rāmagiri is Ramtek. The old commentators say Citrakūṭa.)`,
+      thought: 'If a cloud offered to carry your message today, who would you send it to?',
     },
   },
+
 
   '/kavya/katha/': {
     mr: {

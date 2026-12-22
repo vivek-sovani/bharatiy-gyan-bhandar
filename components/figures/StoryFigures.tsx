@@ -354,6 +354,29 @@ function MasksFigure() {
   );
 }
 
+function CloudFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M70 58 C50 58 50 34 70 34 C74 14 104 12 112 28 C128 16 150 30 144 44 C162 46 160 62 144 58 Z" fill="var(--gold)" fillOpacity={0.4} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M78 68 l-5 12 M98 68 l-5 12 M118 68 l-5 12 M138 68 l-5 12" {...faint} />
+      <path d="M16 106 L46 78 L70 100 L92 88 L124 106 Z" fill="var(--maroon)" fillOpacity={0.3} stroke="currentColor" strokeWidth={1.5} />
+      <circle cx={46} cy={62} r={5} fill="currentColor" />
+      <path d="M46 67 V80 M46 70 L56 60" {...line} />
+    </svg>
+  );
+}
+
+function DropFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M100 10 C84 38 72 52 72 72 A28 28 0 0 0 128 72 C128 52 116 38 100 10 Z" fill="var(--gold)" fillOpacity={0.35} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M80 82 L92 66 L100 76 L110 60 L120 82" {...line} />
+      <circle cx={92} cy={54} r={4} fill="var(--maroon)" />
+      <path d="M52 108 H148 M64 114 H136" {...faint} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -380,4 +403,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   seed: SeedFigure,
   climb: ClimbFigure,
   masks: MasksFigure,
+  cloud: CloudFigure,
+  drop: DropFigure,
 };

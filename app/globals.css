@@ -5028,6 +5028,17 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .rasa-panel .poem-cite { margin-top: 0.4rem; font-size: 0.95rem; color: var(--ink-soft); }
 @media (max-width: 800px) { .rasa-mask { max-width: 11rem; margin-inline: auto; } .rasa-panel { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .rasa-skin { transition: none; } }
+.cloud-map { max-width: 28rem; }
+.cloud-map text { font-size: 14px; }
+.cloud-river { fill: none; stroke: var(--ac-liberation); stroke-opacity: 0.45; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.cloud-peak { fill: var(--gold); fill-opacity: 0.22; stroke: var(--rule-strong); }
+.cloud-stop { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; }
+.cloud-stop.is-past { fill: var(--maroon); }
+.cloud-here { transition: transform 700ms ease-in-out; pointer-events: none; }
+.cloud-here path { fill: var(--ink-soft); fill-opacity: 0.88; stroke: var(--paper-elev); stroke-width: 1.5; }
+.cloud-panel { min-height: 12rem; }
+@media (max-width: 800px) { .cloud-panel { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .cloud-here { transition: none; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

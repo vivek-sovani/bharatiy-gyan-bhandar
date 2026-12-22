@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb' | 'masks';
+  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop';
 
 export type TopicContext = {
   hook: string;
@@ -1817,6 +1817,163 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Sahapedia: Bhāsa', href: 'https://www.sahapedia.org/index.php/bhasa' },
       { text: 'UNESCO: Kūṭiyāṭṭam, Sanskrit theatre', href: 'https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-of-india-00010' },
       { text: 'Rasa theory (Brill encyclopaedia article)', href: 'https://wuecampus.uni-wuerzburg.de/moodle/pluginfile.php/3134767/mod_resource/content/1/Rasa%20Theory_Brill.pdf' },
+    ],
+  },
+  'kavya/khanda': {
+    hook: 'A man far from home asks a rain cloud to carry a message to his wife. Kālidāsa turns the directions he gives into one of the best-loved poems in Sanskrit. Follow the cloud from Rāmagiri to Alakā.',
+    story: [
+      {
+        figure: 'cloud',
+        label: 'The problem',
+        title: 'What do you do with one feeling?',
+        body: 'A great poem needs heroes, battles and twenty cantos. But suppose there is only this: it is raining, and she is not here. Nothing happens, and yet the whole mind is full. Such a feeling needs a small vessel, or it would be lost.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'From village verses to court poets',
+        body: 'Long before the Meghadūta, short love poems were being sung in Prakrit. King Hāla’s collection, the Gāhā Sattasaī, is in Māhārāṣṭrī, an ancestor of Marathi, and is full of village life. In Sanskrit came Kālidāsa, Bhartṛhari and Amaru, and later Bilhaṇa of Kashmir and Jayadeva.',
+      },
+      {
+        figure: 'drop',
+        label: 'The new idea',
+        title: 'One mood, held to the end',
+        body: 'The Meghadūta has a little over a hundred stanzas, all in one slow metre called mandākrāntā, “she who steps gently”. The lover describes the road, and in every river and city he sees what he misses. We learn the map of a country and the state of one heart at the same time.',
+      },
+      {
+        figure: 'roads',
+        label: 'What happened next',
+        title: 'Everybody wanted a messenger',
+        body: 'Poets after Kālidāsa sent the wind, a swan, a parrot, a bee. In one poem Rāma sends a swan to Sītā. The Meghadūta was translated into Tibetan, and in 1813 into English. In Marathi, poets such as Kusumagraj, B. B. Borkar, Shanta Shelke and Vasant Bapat each gave it their own voice.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'Power stands in the background',
+        points: [
+          { text: 'It all begins with a master’s order. The yakṣa neglected his duty to Kubera, and a year of exile was the price.', evidence: 'documented' },
+          { text: 'Some scholars see in the yakṣa the feelings of officials posted far from home.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Travel and trade',
+        weight: 2,
+        headline: 'The rains brought travellers home',
+        points: [
+          { text: 'Roads were hard to use in the monsoon, so men who travelled for trade or service tried to be home before it. Rain and separation became one theme in Indian poetry.', evidence: 'documented' },
+          { text: 'The cloud’s road passes through Vidiśā and Ujjayinī, both famous trading cities.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Love and society',
+        weight: 3,
+        headline: 'Whose longing do we hear?',
+        points: [
+          { text: 'Many poems in the Gāhā Sattasaī speak in a woman’s voice, and they can be teasing, frank or sad.', evidence: 'documented' },
+          { text: 'In most Sanskrit lyrics a male poet imagines what a woman feels. In the Meghadūta we never hear the wife herself.', evidence: 'documented' },
+          { text: 'How far the village scenes come from villagers, and how far from court poets, is not settled.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft and observation',
+        weight: 3,
+        headline: 'Geography set to music',
+        points: [
+          { text: 'The first half of the Meghadūta names rivers, hills and cities in a believable order.', evidence: 'documented' },
+          { text: 'The poet knows what a cloud is made of: “vapour, light, water and wind”. He also asks how such a thing could carry a message, and answers that lovers do not think so far.', evidence: 'documented' },
+          { text: 'Later critics gave a name to the form. In the fourteenth century Viśvanātha describes the khaṇḍakāvya as following only a part of what a great poem has.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Love songs and prayers share a form',
+        points: [
+          { text: 'The cloud is told to stop and pray to Śiva at Ujjayinī and on the mountain.', evidence: 'documented' },
+          { text: 'Hymns to the gods used the same short form. In the Gītagovinda love poetry and devotion can hardly be separated.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and season',
+        weight: 3,
+        headline: 'Six seasons, six moods',
+        points: [
+          { text: 'The Ṛtusaṃhāra goes from summer through rains, autumn, early winter and cold to spring, and watches people, animals and plants in each.', evidence: 'documented' },
+          { text: 'Tradition gives it to Kālidāsa. Some scholars think it is an early work, and others doubt that it is his.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Prakrit songs that said much in two lines',
+        'A monsoon that parted people or brought them home',
+        'Listeners with an ear for the smallest shade of feeling',
+      ],
+      idea: 'Leave out the story. Stay with one feeling, and look at the whole world through it',
+      changed: [
+        'A family of messenger poems in Sanskrit and many other languages',
+        'Rain and longing became partners in Indian song',
+        'Translators everywhere found that small poems travel well',
+      ],
+    },
+    timeline: {
+      title: 'Short poems with long lives',
+      note: 'Dates before the eleventh century are estimates.',
+      range: [0, 2050],
+      lives: [
+        { name: 'Gāhā Sattasaī', from: 50, to: 300, dates: 'c. 1st–3rd c.', note: 'Prakrit verses collected under Hāla’s name' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Meghadūta' },
+        { name: 'Amaru', from: 600, to: 750, dates: 'c. 7th–8th c.', note: 'A hundred moments of love' },
+        { name: 'Bilhaṇa', from: 1040, to: 1100, dates: 'c. 11th c.', note: 'From Kashmir to the Deccan' },
+        { name: 'Jayadeva', from: 1150, to: 1210, dates: 'c. 12th c.', note: 'Gītagovinda' },
+      ],
+      meanwhile: [
+        { year: 499, when: '499', text: 'Āryabhaṭa writes the Āryabhaṭīya' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1813, when: '1813', text: 'H. H. Wilson puts the Meghadūta into English' },
+        { year: 1956, when: '1956', text: 'Kusumagraj’s Marathi Meghadūta' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is Rāmagiri really Ramtek?',
+        answer: 'Most people today think so. Ramtek lies near Nagpur, has an old tradition about Rāma, and fits the cloud’s path towards the Narmadā. But the old commentators Vallabhadeva and Mallinātha took it to be Citrakūṭa. The poem itself does not settle it.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did Bilhaṇa write his poem the night before his execution?',
+        answer: 'It is a wonderful story, and probably only a story. It says that he loved a princess, was caught, and recited fifty verses on his way to death, each beginning “even now I remember”. The king was so moved that he forgave him. The real Bilhaṇa left Kashmir and became a poet at the Chalukya court. Even his authorship of the fifty verses is not certain.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is khaṇḍakāvya simply “lyric poetry”?',
+        answer: 'Nearly. European critics liked the comparison, and it helps. But the word means “part-poem”, a work smaller than a mahākāvya, and critics did not all agree on what belongs there. Hymns, seasonal poems, messenger poems and hundreds of single verses are often placed together under it for convenience.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Meghadūta', by: 'Kālidāsa', note: 'A little over a hundred stanzas. Several Marathi translations exist.' },
+      { name: 'Gāhā Sattasaī', by: 'Collected under the name of Hāla', note: 'Seven hundred Prakrit verses, many from village life.' },
+      { name: 'Amaruśataka', by: 'Amaru', note: 'Lovers’ quarrels and reunions, one scene per verse.' },
+      { name: 'Ṛtusaṃhāra', by: 'Kālidāsa, by tradition', note: 'The six seasons.' },
+      { name: 'Caurapañcāśikā', by: 'Bilhaṇa, by tradition', note: 'Fifty memories, each beginning “even now”.' },
+    ],
+    sources: [
+      { text: 'From Rāmagiri to Daśapura: the cloud’s route as historical geography', href: 'https://www.researchgate.net/publication/342870109_Reconstruction_of_Meghaduta%27s_Journey_from_Ramgiri_to_Dasapura_A_Study_in_Historical_Geograph' },
+      { text: 'Herman Tieken on the Meghadūta’s route (Asian Literature and Translation)', href: 'https://orca.cardiff.ac.uk/id/eprint/118183/1/Tieken.pdf' },
+      { text: 'Kālidāsa’s works in Sanskrit (Sanskrit Documents)', href: 'https://sanskritdocuments.org/sanskrit/kalidasa/' },
+      { text: 'Wikipedia: Meghadūta', href: 'https://en.wikipedia.org/wiki/Meghad%C5%ABta' },
+      { text: 'Wilson’s translation of 1813 (bibliography entry)', href: 'https://jacksonbibliography.library.utoronto.ca/book/details/the-megha-duta-or-cloud-messenger-a-poem-in-the-sanscrit-language/1578' },
+      { text: 'Wikipedia: Bilhaṇa', href: 'https://en.wikipedia.org/wiki/Bilhana' },
+      { text: 'On the Marathi Meghadūtas (Music Fundaaz)', href: 'https://music-fundaaz.blogspot.com/2009/04' },
     ],
   },
 };
