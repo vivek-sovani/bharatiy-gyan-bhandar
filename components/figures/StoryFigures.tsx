@@ -414,6 +414,19 @@ function GarlandFigure() {
   );
 }
 
+function MirrorFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {[62, 138].map((x, i) => (
+        <g key={x}>
+          <ellipse cx={x} cy={46} rx={28} ry={34} fill={i ? 'var(--gold)' : 'var(--maroon)'} fillOpacity={0.3} stroke="currentColor" strokeWidth={2} />
+          <path d={`M${x} 80 V108 M${x - 14} 40 L${x + 2} 24 M${x - 8} 52 L${x + 12} 32`} {...line} />
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -445,4 +458,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   fable: FableFigure,
   court: CourtFigure,
   garland: GarlandFigure,
+  mirror: MirrorFigure,
 };

@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable' | 'court' | 'garland';
+  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable' | 'court' | 'garland' | 'mirror';
 
 export type TopicContext = {
   hook: string;
@@ -2911,6 +2911,158 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Māgha', href: 'https://en.wikipedia.org/wiki/Magha_(poet)' },
       { text: 'Wikipedia: Naishadha Charita', href: 'https://en.wikipedia.org/wiki/Naishadha_Charita' },
       { text: 'Naiṣadhīyacarita in English (K. K. Handiqui, Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/the-naishadha-charita-of-shriharsha/d/doc371795.html' },
+    ],
+  },
+  'kavya-poets/dandin': {
+    hook: 'A young man’s beloved has bitten his lips, and now it hurts to close them. But it is his turn to tell a story. So Daṇḍin writes the entire chapter without a single p, b or m. Can you manage even one line?',
+    story: [
+      {
+        figure: 'fable',
+        label: 'The problem',
+        title: 'Heroes were too perfect',
+        body: 'Court poetry was full of noble kings and faithful queens. But outside the palace there were gamblers, burglars, merchants, cheats and clever women. Hardly anybody wrote about them in polished Sanskrit.',
+      },
+      {
+        figure: 'pen',
+        label: 'The people',
+        title: 'A poet of Kāñcī',
+        body: 'Daṇḍin seems to have lived in the south, at Kāñcī, under the Pallava kings. A work in his name says that he lost his parents early, left the city in a time of war and famine, and came back when peace returned.',
+      },
+      {
+        figure: 'mirror',
+        label: 'The new idea',
+        title: 'Hold up two mirrors',
+        body: 'In one book he told the adventures of ten young men with speed and mischief. In the other, the Kāvyādarśa or “Mirror of Poetry”, he explained calmly how good writing is made. The storyteller and the teacher were the same man.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'The textbook that crossed the Himalaya',
+        body: 'Poets in Kannada, Tamil, Sinhala, Pali and Tibetan learnt from his Mirror and adapted it. In Tibet it was studied for centuries. Few books on writing have had pupils in so many languages.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Princes who have lost everything',
+        points: [
+          { text: 'The tale starts with a defeated king living in the forest. The ten young men must win back a kingdom by their wits.', evidence: 'documented' },
+          { text: 'In the last story a king of Vidarbha laughs at the study of statecraft, trusts a flatterer, and is ruined.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and towns',
+        weight: 3,
+        headline: 'Money changes hands on every page',
+        points: [
+          { text: 'Merchants, sea voyages, gambling halls and pawned goods fill the stories.', evidence: 'documented' },
+          { text: 'One hero, Apahāravarman, burgles the misers of the city of Campā, and the people whom they had ruined get their wealth back.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Nobody is above a joke',
+        points: [
+          { text: 'A courtesan wagers that she can make a famous ascetic fall in love with her, and wins.', evidence: 'documented' },
+          { text: 'The heroes lie, steal and break into palaces. Daṇḍin does not scold them, and readers have argued about that ever since.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'The study of language',
+        weight: 3,
+        headline: 'Sounds sorted by the mouth',
+        points: [
+          { text: 'Indian phonetics had long since grouped sounds by where they are made: throat, palate, teeth, lips. A chapter without lip sounds grows out of that knowledge.', evidence: 'inferred' },
+          { text: 'The Kāvyādarśa compares two styles, the clear Vaidarbha and the heavier Gauḍa, and prefers the first.', evidence: 'documented' },
+          { text: 'It lists many kinds of simile, and hard feats of sound too.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 1,
+        headline: 'Speech as a wishing cow',
+        points: [
+          { text: 'Daṇḍin says that speech used well is a cow that grants every wish. Used badly, it only shows that the speaker is an ox.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A map of India in eight tales',
+        points: [
+          { text: 'The heroes scatter to Campā, Kaliṅga, Vidarbha, Ujjayinī and beyond, then meet again and tell what happened.', evidence: 'documented' },
+          { text: 'The “Vaidarbha” style takes its name from Vidarbha, in today’s Maharashtra.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Busy towns full of stories nobody was writing down',
+        'Centuries of careful thinking about sound and grammar',
+        'Poets in many regions who wanted to learn the craft',
+      ],
+      idea: 'Tell lively stories in clear prose, and write down plainly how it is done',
+      changed: [
+        'City life entered Sanskrit literature with all its rogues',
+        'Regional languages got a first model for their own poetics',
+        'Vidarbha’s name came to stand for clear style',
+      ],
+    },
+    timeline: {
+      title: 'The long life of a mirror',
+      note: 'Daṇḍin’s date is an estimate. Most scholars place him around 700.',
+      range: [540, 1360],
+      lives: [
+        { name: 'Subandhu', from: 550, to: 620, dates: 'c. 6th–7th c.', note: 'Vāsavadattā' },
+        { name: 'Bāṇabhaṭṭa', from: 600, to: 660, dates: '7th c.', note: 'Kādambarī' },
+        { name: 'Daṇḍin', from: 660, to: 720, dates: 'c. 7th–8th c.', note: 'Daśakumāracarita, Kāvyādarśa' },
+        { name: 'Kavirājamārga', from: 830, to: 870, dates: 'c. 850', note: 'Kannada work that draws on the Mirror' },
+        { name: 'Sakya Paṇḍita', from: 1182, to: 1251, dates: '1182–1251', note: 'Brings the Mirror to Tibet' },
+      ],
+      meanwhile: [
+        { year: 640, when: 'c. 640', text: 'Xuanzang visits Kāñcī' },
+        { year: 710, when: 'c. 710', text: 'The Kailāsanātha temple rises at Kāñcī' },
+        { year: 1000, when: 'c. 1000', text: 'Bṛhadīśvara temple begun at Thanjavur' },
+        { year: 1270, when: 'c. 1270', text: 'A full Tibetan translation of the Mirror' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is the seventh chapter really free of lip sounds?',
+        answer: 'Yes. Mantragupta’s story has no pa, pha, ba, bha or ma. It is one of the longest pieces of its kind in Sanskrit, and it still reads as an exciting tale with a sorcerer, a princess and a rescue.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Daṇḍin write the whole book of ten princes?',
+        answer: 'No. What we have from him is the middle: eight stories, the last one unfinished. Others later added a beginning and an end. Another work, the Avantisundarī, may be part of the same plan, but scholars do not agree.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Are the storyteller and the teacher one person?',
+        answer: 'Some scholars doubted it, because the stories break rules that the Mirror lays down. Most now think that it was one man, or at least see no strong reason against it. After all, people who write rules do not always obey them.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Daśakumāracarita', by: 'Daṇḍin', note: 'Adventures of ten young men, told by themselves.' },
+      { name: 'Kāvyādarśa', by: 'Daṇḍin', note: 'The Mirror of Poetry: styles, qualities, figures of speech.' },
+      { name: 'Avantisundarī', by: 'ascribed to Daṇḍin', note: 'Survives in pieces. It contains an account of the poet’s own family.' },
+      { name: 'Vāsavadattā', by: 'Subandhu', note: 'The opposite pole of prose: he boasts of a pun in every syllable.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Dashakumaracharita, with the chapter without labials', href: 'https://en.wikipedia.org/wiki/Dashakumaracharita' },
+      { text: 'Wikipedia: Daṇḍin', href: 'https://en.wikipedia.org/wiki/Da%E1%B9%87%E1%B8%8Din' },
+      { text: 'Wikipedia: Kavyadarsha', href: 'https://en.wikipedia.org/wiki/Kavyadarsha' },
+      { text: 'Kāvyādarśa and its translations (Encyclopedia of Buddhism)', href: 'https://encyclopediaofbuddhism.org/wiki/Kavyadarsha' },
+      { text: 'The Tibetan versions of Daṇḍin’s Kāvyādarśa (University of Virginia)', href: 'https://texts.mandala.library.virginia.edu/book_pubreader/15882' },
     ],
   },
 };

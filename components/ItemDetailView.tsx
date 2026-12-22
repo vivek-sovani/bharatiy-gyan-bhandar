@@ -21,6 +21,7 @@ import RasaMasks from './RasaMasks';
 import SecretWriting from './SecretWriting';
 import StoryNest from './StoryNest';
 import TwoShakuntalas from './TwoShakuntalas';
+import NoLipsTale from './NoLipsTale';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -39,6 +40,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya-poets/dramatists': <JewelPath />,
   'kavya-poets/bana': <BanaCompany />,
   'kavya-poets/mahakavya': <WordSquare />,
+  'kavya-poets/dandin': <NoLipsTale />,
 };
 
 export default function ItemDetailView({
