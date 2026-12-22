@@ -12,6 +12,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 import { CornerOrn, Glyph } from './Ornaments';
 import CantoClimb from './CantoClimb';
 import CityDay from './CityDay';
+import BanaCompany from './BanaCompany';
 import CloudRoute from './CloudRoute';
 import JewelPath from './JewelPath';
 import DandaScale from './DandaScale';
@@ -35,6 +36,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya/katha': <StoryNest />,
   'kavya-poets/kalidasa': <TwoShakuntalas />,
   'kavya-poets/dramatists': <JewelPath />,
+  'kavya-poets/bana': <BanaCompany />,
 };
 
 export default function ItemDetailView({

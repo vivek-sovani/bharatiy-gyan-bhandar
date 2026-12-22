@@ -5068,6 +5068,21 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .jewel-here path { fill: var(--gold); fill-opacity: 1; stroke: var(--maroon); stroke-linejoin: round; }
 .jewel-panel { min-height: 14rem; }
 @media (max-width: 800px) { .jewel-panel { min-height: 0; } }
+.company-map { max-width: 27rem; }
+.company-map text { font-size: 17px; fill: var(--maroon); font-weight: 600; }
+.company-group { color: var(--ink-soft); }
+.company-group line { stroke: var(--rule-strong); }
+.company-disc, .company-centre { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1.5; }
+.company-centre { stroke: var(--gold); stroke-width: 2.5; }
+.company-person { fill: var(--rule-strong); }
+.company-group.is-on { color: var(--maroon); }
+.company-group.is-on line, .company-group.is-on .company-disc { stroke: var(--maroon); stroke-width: 2.5; }
+.company-group.is-on .company-person { fill: var(--gold); }
+.company-panel { min-height: 20rem; }
+.company-panel ul { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; gap: 0.3rem; }
+.company-panel li { color: var(--ink-soft); }
+.company-panel li b { color: var(--maroon); font-weight: 600; margin-right: 0.35rem; }
+@media (max-width: 800px) { .company-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

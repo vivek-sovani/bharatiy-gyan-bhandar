@@ -727,29 +727,56 @@ Thirteen hundred years later, we are reading him.`,
   '/kavya-poets/bana/': {
     mr: {
       title: 'बाणभट्ट',
-      tagline: 'संस्कृत गद्यकाव्याचा सम्राट.',
-      body: `"बाणोच्छिष्टं जगत्सर्वम्", म्हणजे "सारं जग बाणाचं उष्टं आहे." हे परंपरेतलं कौतुक आहे: बाणानं इतक्या विषयांना हात घातला की पुढच्या कवींना काहीच ताजं उरलं नाही.
+      tagline: 'घरातून पळून गेलेला मुलगा, आणि ‘कादंबरी’ हा शब्द.',
+      body: `चौदाव्या वर्षी आईवडील दोघंही गेलेले. हाताशी पैसा, आणि अडवणारं कोणी नाही. मुलगा घर सोडून निघाला.
 
-बाणभट्ट सातव्या शतकात कनौजच्या सम्राट हर्षाच्या दरबारी होता. त्याची *कादंबरी* ही जन्मजन्मांतरीच्या प्रेमिकांची कथा आहे. ती अपूर्ण राहिली आणि त्याच्या मुलानं ती पूर्ण केली, असं सांगितलं जातं. त्यातली वाक्यं इतकी लांब, समासांनी आणि श्लेषांनी भरलेली, की एकच वर्णन अनेक पानं चालतं.
+त्याची टोळी ऐका:
 
-त्याचं दुसरं पुस्तक *हर्षचरित*, हर्षाची कहाणी. जिवंत असलेल्या ऐतिहासिक राजाचं हे संस्कृतातलं पहिलं गद्यचरित्र मानलं जातं. त्याच्या सुरुवातीला बाणाने स्वतःचं गाव, कुटुंब आणि चंचल तारुण्य यांचं वर्णन केलं आहे, तेही आश्चर्यकारक मोकळेपणानं.
+🥁 मृदंग वाजवणारा जीमूत
+🐍 साप चावल्यावर उपाय करणारा मयूरक
+💍 सोनार चामीकर
+💃 नर्तकी हरिणिका
+🎲 जुगारी भीमक
+🙏 जैन मुनी वीरदेव
 
-कालिदास संयमात मोठा, तर बाण भरगच्च अलंकारात. दोन भिन्न सौंदर्यशैली, दोघांनाही परंपरेनं मान दिला.`,
-      thought: 'तुम्हाला संयमी लेखन अधिक आवडतं, की भरगच्च आणि अलंकारिक?',
+आणि जिवलग मित्र होता *ईशान*, लोकभाषेत गाणी रचणारा.
+
+ही नावं कल्पित गोष्टीतली नाहीत. *बाणभट्टाने* आपल्या पुस्तकात स्वतःच दिली आहेत, सातव्या शतकात! लोक मला हसले, हेही त्याने लपवलं नाही.
+
+पुढे सम्राट हर्षाचं बोलावणं आलं. बाणाबद्दल राजाने वाईटच ऐकलं होतं, म्हणून पहिली भेट थंड झाली. पण लवकरच बाण त्याचा लाडका झाला, आणि त्याने राजाचं चरित्र लिहिलं: *हर्षचरित*.
+
+त्याचं दुसरं पुस्तक अर्धवट असतानाच तो गेला. ते त्याच्या मुलाने पूर्ण केलं. नाव, *कादंबरी*.
+
+तेच नाव आज मराठीत प्रत्येक novel ला आहे. *तेराशे वर्षांपूर्वीचं एक पुस्तक, आणि आपण रोज त्याचं नाव घेतो.*`,
+      thought: 'तुमच्या मित्रांच्या यादीत तुमच्यापेक्षा अगदी वेगळं आयुष्य जगणारं कोण आहे?',
     },
     en: {
       title: 'Bāṇabhaṭṭa',
-      tagline: 'The emperor of Sanskrit art-prose.',
-      body: `"Bāṇocchiṣṭaṃ jagat sarvam": "the whole world is Bāṇa's leftovers." It is the tradition's tribute: Bāṇa handled so many themes that nothing fresh was left for later poets.
+      tagline: 'The boy who left home and gave Marathi its word for a novel.',
+      body: `By fourteen he had lost both his parents. He had money, and nobody to stop him. So the boy left home.
 
-Bāṇabhaṭṭa served at the court of Emperor Harṣa of Kanauj in the seventh century. His *Kādambarī* is a romance of lovers across rebirths. It was left unfinished, and tradition says his son completed it. Its sentences are so long, so full of compounds and double meanings, that a single description can run for pages.
+Listen to the company he kept:
 
-His other book, the *Harṣacarita*, tells of Harṣa and is the first Sanskrit prose biography of a living historical king. Its opening gives the poet's own village, family and restless youth, with surprising frankness.
+🥁 Jīmūta, a drummer
+🐍 Mayūraka, who treated snakebites
+💍 Cāmīkara, a goldsmith
+💃 Hariṇikā, a dancer
+🎲 Bhīmaka, a gambler
+🙏 Vīradeva, a Jain monk
 
-Kālidāsa is great in restraint, Bāṇa in lavish ornament. Two opposite beauties, and the tradition honoured both.`,
-      thought: 'Do you prefer writing that is restrained, or lavish and ornate?',
+And his dearest friend was *Īśāna*, who made songs in the people’s language.
+
+These are not names from a made-up tale. *Bāṇabhaṭṭa* lists them himself in his book, in the seventh century! Nor does he hide that people laughed at him.
+
+Then Emperor Harṣa sent for him. The king had heard bad things about Bāṇa, and the first meeting was chilly. But soon Bāṇa was a favourite, and he wrote the king’s life: the *Harṣacarita*.
+
+He died with his other book half finished. His son completed it. Its name is *Kādambarī*.
+
+Today that is the Marathi word for every novel. *A book from thirteen hundred years ago, and people still say its name every day.*`,
+      thought: 'Who among your friends lives a life completely different from yours?',
     },
   },
+
 
   '/kavya-poets/mahakavya/': {
     mr: {

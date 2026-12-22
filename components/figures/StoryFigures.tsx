@@ -402,6 +402,18 @@ function CourtFigure() {
   );
 }
 
+function GarlandFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M16 22 C40 110 160 110 184 22" {...line} />
+      {[[20, 36], [30, 56], [46, 72], [66, 83], [88, 88], [112, 88], [134, 83], [154, 72], [170, 56], [180, 36]].map(([x, y], i) => (
+        <circle key={x} cx={x} cy={y} r={9} fill={i % 2 ? 'var(--maroon)' : 'var(--gold)'} fillOpacity={0.55} stroke="currentColor" strokeWidth={1.5} />
+      ))}
+      <path d="M100 98 V112 M94 112 H106" {...line} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -432,4 +444,5 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   drop: DropFigure,
   fable: FableFigure,
   court: CourtFigure,
+  garland: GarlandFigure,
 };

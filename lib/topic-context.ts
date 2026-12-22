@@ -23,7 +23,7 @@ export type StoryFigureId =
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
   | 'lute' | 'senses' | 'margin' | 'pen' | 'stage'
-  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable' | 'court';
+  | 'seed' | 'climb' | 'masks' | 'cloud' | 'drop' | 'fable' | 'court' | 'garland';
 
 export type TopicContext = {
   hook: string;
@@ -2602,6 +2602,160 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Mudrārākṣasa: a literary study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/mudrarakshasa-literary-study/d/doc1196456.html' },
       { text: 'Mālatīmādhava: on Bhavabhūti’s life and date (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/malatimadhava-study/d/doc628877.html' },
       { text: 'Sahapedia: Bhāsa', href: 'https://www.sahapedia.org/index.php/bhasa' },
+    ],
+  },
+  'kavya-poets/bana': {
+    hook: 'Most Sanskrit poets tell us nothing about themselves. Bāṇa gives us a list of his friends: a goldsmith, a snake doctor, a gambler, a Jain monk, a dancer. Meet the company he kept.',
+    story: [
+      {
+        figure: 'limbs',
+        label: 'The problem',
+        title: 'An orphan at fourteen',
+        body: 'Bāṇa was born into a learned Brahmin family in the village of Prītikūṭa. His mother died when he was small, and his father when he was about fourteen. He had money, no one to stop him, and a great wish to see the world. So he left.',
+      },
+      {
+        figure: 'roads',
+        label: 'The people',
+        title: 'The road was his second school',
+        body: 'For years he wandered with poets, musicians, craftsmen, healers, monks and gamblers. He saw royal courts, places of learning and gatherings of clever men. He says honestly that people laughed at him for it. Then he came home, a wiser man.',
+      },
+      {
+        figure: 'garland',
+        label: 'The new idea',
+        title: 'A sentence as long as a garland',
+        body: 'Poets wrote in verse. Bāṇa showed that prose could be just as beautiful. One of his sentences may run for a page: picture upon picture, word play upon word play, and at the very end the verb that holds it all together. Then, suddenly, comes a sentence of three words.',
+      },
+      {
+        figure: 'lineage',
+        label: 'What happened next',
+        title: 'A son finishes the story',
+        body: 'Bāṇa died with Kādambarī half told. His son completed it, and says that he did so because good people were sad that it had been left unfinished. In Marathi and Kannada the name of the book became the word for a novel.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'A summons from the emperor',
+        points: [
+          { text: 'Harṣa ruled much of north India from 606 to 647. He had heard bad reports about Bāṇa, and at first he received him coldly.', evidence: 'documented' },
+          { text: 'Bāṇa answered with dignity, and soon had the king’s trust. The Harṣacarita stops early in the reign, and nobody knows why.', evidence: 'documented' },
+          { text: 'It is praise written for a patron, so historians use it with care and compare it with inscriptions and with Xuanzang.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and livelihood',
+        weight: 2,
+        headline: 'An army on the move',
+        points: [
+          { text: 'He describes the camp breaking up at dawn, and villagers whose crops are trampled as the army passes.', evidence: 'documented' },
+          { text: 'His family had enough wealth for him to travel for years. Few poets could have done that.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Friends from every rank',
+        points: [
+          { text: 'His list includes two half-brothers whose mother was of a lower caste, women artists and people of many trades.', evidence: 'documented' },
+          { text: 'He condemns widow burning in Kādambarī, and calls it a useless act of ignorance.', evidence: 'documented' },
+          { text: 'He also tells how Harṣa’s mother entered the fire before her husband died, and how Harṣa saved his sister from it.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft of prose',
+        weight: 3,
+        headline: 'Prose, the poet’s touchstone',
+        points: [
+          { text: 'An old saying calls prose the touchstone of poets, because no metre is there to help.', evidence: 'documented' },
+          { text: 'He describes the parrot, the hunters and the forest like someone who has looked for a long time.', evidence: 'inferred' },
+          { text: 'Not everybody was charmed. The nineteenth-century scholar Weber compared his prose to an Indian forest where the traveller must cut his own path.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Śiva, the Buddha and many teachers',
+        points: [
+          { text: 'Bāṇa was devoted to Śiva. In the Harṣacarita he also describes a forest hermitage of the Buddhist Divākaramitra, where people of many schools study side by side.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'A village by the Śoṇa',
+        points: [
+          { text: 'He places his village near the river Śoṇa, in today’s Bihar. The exact spot is not agreed.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Verse had all the honour, and prose very little',
+        'A youth spent among people of every kind',
+        'A king who wanted to be remembered',
+      ],
+      idea: 'Write prose with all the riches of poetry, and put yourself into it',
+      changed: [
+        'Historians got a rare eyewitness of the seventh century',
+        'Later writers had to measure their prose against his',
+        '“Kādambarī” became a word for the novel',
+      ],
+    },
+    timeline: {
+      title: 'Bāṇa’s century and after',
+      note: 'Harṣa’s dates are known. Bāṇa’s are worked out from them.',
+      range: [380, 1300],
+      lives: [
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Bāṇa praises his verses' },
+        { name: 'Subandhu', from: 550, to: 620, dates: 'c. 6th–7th c.', note: 'Vāsavadattā, a romance in prose full of puns' },
+        { name: 'Harṣa', from: 606, to: 647, dates: 'reigned 606–647', note: 'Bāṇa’s patron, and a playwright' },
+        { name: 'Bāṇabhaṭṭa', from: 600, to: 660, dates: '7th c.', note: 'Harṣacarita, then Kādambarī' },
+        { name: 'Daṇḍin', from: 660, to: 720, dates: 'c. 7th–8th c.', note: 'The other master of prose' },
+      ],
+      meanwhile: [
+        { year: 499, when: '499', text: 'Āryabhaṭa writes the Āryabhaṭīya' },
+        { year: 634, when: '634', text: 'Aihole inscription: Pulakeśin II of the Deccan halted Harṣa' },
+        { year: 640, when: 'c. 640', text: 'Xuanzang at Harṣa’s court' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is Kādambarī the first novel in the world?',
+        answer: 'It is a long work of prose fiction with characters whom we get to know, so some do call it one of the earliest novels. But Greek and Latin prose romances are older, and so is Subandhu’s Vāsavadattā. “One of the early novels” is a fair way to put it.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is the Harṣacarita real history?',
+        answer: 'Partly. Harṣa, his sister Rājyaśrī and his murdered brother are historical, and inscriptions bear out the main events. But the book praises its king, includes omens and curses, and leaves much out. It is a poem in prose that has history in it.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'What does “the world is Bāṇa’s leftovers” mean?',
+        answer: 'It is a compliment: he has tasted every subject, and other poets eat what remains. Of course it is an exaggeration. But his descriptions do run from palaces to a parrot’s nest.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Kādambarī', by: 'Bāṇabhaṭṭa and his son', note: 'A parrot tells a king a tale of love over several births.' },
+      { name: 'Harṣacarita', by: 'Bāṇabhaṭṭa', note: 'His own youth, and then the early years of Harṣa.' },
+      { name: 'Vāsavadattā', by: 'Subandhu', note: 'A romance written before Bāṇa’s, with a pun at every step.' },
+      { name: 'Si-yu-ki', by: 'Xuanzang', note: 'What a Chinese pilgrim saw in the same India.' },
+    ],
+    sources: [
+      { text: 'Harṣacarita, chapter 1, in English (Cowell and Thomas, 1897)', href: 'https://franpritchett.com/00litlinks/harshacharita/chapter01.htm' },
+      { text: 'K. Krishnamoorthy: Bāṇabhaṭṭa (Sahitya Akademi)', href: 'https://sahitya-akademi.gov.in/pdf/Banabhatta.pdf' },
+      { text: 'Harṣacarita and life in Harṣa’s time (Live History India)', href: 'https://www.livehistoryindia.com/story/people/harshacharita-banabhatta' },
+      { text: 'Harṣacarita: a socio-cultural study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/harshacharita-socio-cultural-study/d/doc1196362.html' },
+      { text: 'Bāṇa on suicide and widow burning (University of Utah)', href: 'https://ethicsofsuicide.lib.utah.edu/?p=233' },
+      { text: 'Wikipedia: Kādambarī', href: 'https://en.wikipedia.org/wiki/K%C4%81dambar%C4%AB' },
     ],
   },
 };
