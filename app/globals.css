@@ -5103,6 +5103,21 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .lips-letters { font-size: 1.35rem; line-height: 1.8; overflow-wrap: anywhere; }
 .lips-letters mark { background: var(--maroon); color: var(--paper-elev); border-radius: 3px; padding: 0 0.08em; }
 @media (max-width: 800px) { .lips-panel { min-height: 0; } .lips-svg { max-width: 15rem; } }
+.govinda-svg { max-width: 30rem; }
+.govinda-krishna, .govinda-radha { fill: none; stroke-width: 3.5; stroke-linecap: round; }
+.govinda-krishna { stroke: var(--gold); }
+.govinda-radha { stroke: var(--maroon); }
+.govinda-dot-krishna { fill: var(--gold); stroke: var(--paper-elev); stroke-width: 1.5; }
+.govinda-dot-radha { fill: var(--maroon); stroke: var(--paper-elev); stroke-width: 1.5; }
+.govinda-gap { stroke: var(--rule-strong); stroke-width: 2; stroke-dasharray: 4 5; }
+.govinda-svg text { font-size: 14px; fill: var(--ink-soft); }
+.govinda-svg .govinda-krishna-name { font-size: 16px; fill: var(--gold-deep); font-weight: 600; }
+.govinda-svg .govinda-radha-name { font-size: 16px; fill: var(--maroon); font-weight: 600; }
+.govinda-svg .is-on .govinda-number { fill: var(--maroon); font-weight: 700; }
+.govinda-panel { min-height: 17rem; }
+.govinda-voice { color: var(--ink-soft); }
+.govinda-song { font-size: 1.3rem; line-height: 1.6; color: var(--maroon); margin: 0.6rem 0; }
+@media (max-width: 800px) { .govinda-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

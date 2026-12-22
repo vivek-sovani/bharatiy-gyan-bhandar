@@ -5,25 +5,52 @@ export const POSTS_6: DailyPosts = {
   '/kavya-poets/jayadeva/': {
     mr: {
       title: 'जयदेव',
-      tagline: 'जेव्हा संस्कृत काव्य गाणं झालं आणि प्रेम भक्ती झालं.',
-      body: `ढगांनी भरलेलं आभाळ, तमालवृक्षांनी काळवंडलेलं वन, आणि रात्रीला घाबरणारा कान्हा. "राधे, याला घरी घेऊन जा." *गीतगोविंद* या काव्याची सुरुवात अशी एखाद्या चित्रासारखी होते.
+      tagline: 'देवाचाही रुसवा काढावा लागतो.',
+      body: `हे मोठ्याने म्हणून पाहा:
 
-बाराव्या शतकात बंगालच्या राजा लक्ष्मणसेनाच्या दरबारातले कवी *जयदेव* यांनी हे काव्य रचलं. यातली चोवीस गीतं *अष्टपदी* म्हणजे आठ चरणांची, मधुर लयीची आणि पालुपदांची. ती वाचण्यासाठी नाहीत, गाण्यासाठी आहेत. राधा आणि कृष्ण यांचं प्रेम, विरह आणि मीलन यातून आत्म्याचा परमात्म्याकडे जाणारा प्रवास सांगितला आहे.
+*ललित-लवंग-लता*
 
-एक रंजक गोष्ट: जयदेवांची दोन पदं शीख धर्मग्रंथ *गुरु ग्रंथ साहिब* मध्येही आहेत. आणि पुरीच्या जगन्नाथ मंदिरात गीतगोविंद आजही देवाला गाऊन ऐकवलं जातं.`,
-      thought: 'एखादं गाणं ऐकून तुम्हाला देवाची किंवा आपल्या माणसाची आठवण आल्याचा क्षण आठवतो का?',
+जीभ आपोआप डोलायला लागली ना? अर्थ आहे, लवंगाची सुंदर वेल. आणि शब्दही तसेच झुलतात.
+
+ही ओळ आहे *गीतगोविंद* या काव्यातली. आठशे वर्षांपूर्वी *जयदेवाने* रचलेलं.
+
+गोष्ट अगदी घरगुती आहे:
+
+🌸 कृष्ण इतरांबरोबर नाचतो. राधा रुसून निघून जाते.
+🌙 ती रात्रभर वाट पाहते. तो येतच नाही.
+🌅 पहाटे उगवतो! राधा म्हणते, "याहि माधव!" म्हणजे, "जा, चालता हो!"
+🙏 मग तो विनवण्या करतो. साक्षात देव म्हणतो, "तुझं पाऊल माझ्या मस्तकावर ठेव."
+
+ही शेवटची ओळ लिहायला म्हणे जयदेवाचा हातच धजेना. तो अंघोळीला गेला, परत येऊन पाहतो तर ओळ लिहिलेली! *कृष्णानेच येऊन लिहिली*, अशी गोड आख्यायिका आहे.
+
+प्रत्येक गीताला राग आणि तालही दिला आहे. पुरीच्या जगन्नाथ मंदिरात ही गीतं आजही गायली जातात.`,
+      thought: 'तुमच्या घरी रुसवा कोण आधी सोडतं?',
     },
     en: {
       title: 'Jayadeva',
-      tagline: 'When Sanskrit poetry turned into song, and love turned into devotion.',
-      body: `Clouds hang heavy in the sky, the forest is dark with tamāla trees, and the night frightens little Kṛṣṇa. "Rādhā, take him home." The *Gīta-govinda* opens like a painting.
+      tagline: 'Even God has to say sorry.',
+      body: `Say this aloud:
 
-*Jayadeva*, a poet at the court of king Lakṣmaṇasena in twelfth-century Bengal, composed it. Its twenty-four songs are *aṣṭapadīs*, "eight-footed" lyrics in soft, lilting metres with refrains. They were meant to be sung, not just read. Through the love, separation and reunion of Rādhā and Kṛṣṇa, the poem tells of the soul's journey to God.
+*lalita-lavaṅga-latā*
 
-Here is something you may not expect: two hymns of Jayadeva are also included in the Sikh scripture, the *Guru Granth Sāhib*. And at the Jagannātha temple in Puri, the Gīta-govinda is still sung to the deity.`,
-      thought: 'Can you recall a song that suddenly brought God, or someone you love, close to you?',
+Did your tongue begin to sway? It means a lovely clove vine, and the words swing just like one.
+
+The line is from the *Gīta-govinda*, composed eight hundred years ago by *Jayadeva*.
+
+The story could happen in any home:
+
+🌸 Kṛṣṇa dances with the others. Rādhā walks off, hurt.
+🌙 She waits all night. He doesn’t come.
+🌅 At dawn he turns up! “Yāhi mādhava,” she says. “Go away!”
+🙏 Then he pleads. God himself says, “Set your foot upon my head.”
+
+They say that Jayadeva could not bring himself to write that last line. He went off to bathe, and when he came back it was already there! *Kṛṣṇa had come and written it*, says the sweet old legend.
+
+Every song has its rāga and its tāla. In the Jagannātha temple at Puri they are still sung today.`,
+      thought: 'In your home, who is the first to make up after a quarrel?',
     },
   },
+
 
   '/bhakti/': {
     mr: {

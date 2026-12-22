@@ -3065,4 +3065,156 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'The Tibetan versions of Daṇḍin’s Kāvyādarśa (University of Virginia)', href: 'https://texts.mandala.library.virginia.edu/book_pubreader/15882' },
     ],
   },
+  'kavya-poets/jayadeva': {
+    hook: 'Two people love each other, quarrel, and find their way back. One of them is God. Jayadeva told it in twelve cantos and twenty-four songs. Follow the two lines as they part and meet.',
+    story: [
+      {
+        figure: 'margin',
+        label: 'The problem',
+        title: 'Beautiful, but not to be hummed',
+        body: 'By the twelfth century Sanskrit poetry had become very learned. The people meanwhile sang in their own languages, with rhymes and refrains. The two hardly touched.',
+      },
+      {
+        figure: 'court',
+        label: 'The people',
+        title: 'Jayadeva, and Padmāvatī who danced',
+        body: 'Jayadeva is counted among the poets of King Lakṣmaṇasena of Bengal. In the poem he names his village, Kenduli, and also Padmāvatī, who by tradition was his wife and danced while he sang.',
+      },
+      {
+        figure: 'lute',
+        label: 'The new idea',
+        title: 'Write Sanskrit that sings',
+        body: 'He set twenty-four songs inside a classical poem. Each has a refrain, soft rhyming sounds, and a note saying which rāga and tāla to use. Between them stand verses in the old metres. Read aloud, the songs start to swing by themselves.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'All of India took up the songs',
+        body: 'Within about a hundred years a verse of his was carved on stone in Gujarat. The songs are sung in the temple at Puri, before the shrine in Kerala, and in Odissi dance. Painters in the Himalayan hills made whole albums of them.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and courts',
+        weight: 2,
+        headline: 'The last great Hindu court of Bengal',
+        points: [
+          { text: 'King Lakṣmaṇasena ruled from about 1179 and wrote verses himself. Around 1205 his kingdom lost its western part to Bakhtiyār Khaljī.', evidence: 'documented' },
+          { text: 'An anthology made at that court in 1205 already quotes Jayadeva.', evidence: 'documented' },
+          { text: 'At Puri an inscription of King Pratāparudra, from 1499, orders that only the Gīta-govinda be sung at the offerings.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Patrons and livelihood',
+        weight: 1,
+        headline: 'Temples that kept singers',
+        points: [
+          { text: 'Large temples maintained singers and dancers. That gave a song cycle a home that outlived any court.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'A heroine who can say “go away”',
+        points: [
+          { text: 'Rādhā is hardly known in earlier Sanskrit works. Here she is at the centre, with her anger and her pride.', evidence: 'documented' },
+          { text: 'The friend carries messages both ways, and speaks plainly to both. She sings more than one might expect.', evidence: 'documented' },
+          { text: 'Because it was sung and danced, people who could not read Sanskrit also knew it.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Music and metre',
+        weight: 3,
+        headline: 'A poem with performing notes',
+        points: [
+          { text: 'It is one of the earliest works in which every song is given a rāga and a tāla.', evidence: 'documented' },
+          { text: 'The original tunes are lost. What we hear today was set later, and differs from region to region.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Love as a way to God',
+        points: [
+          { text: 'It opens with a song to the ten avatāras of Viṣṇu, and the Buddha is one of them, praised for his pity towards animals.', evidence: 'documented' },
+          { text: 'Devotees read the longing of Rādhā as the longing of the soul. Others read a love poem. Jayadeva invites both in his opening.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Which Kenduli?',
+        points: [
+          { text: 'Bengal has a Kenduli on the river Ajay, with a famous fair of Baul singers. Odisha has one near Puri. Both claim him, and the question is not settled.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Learned Sanskrit on one side, songs in the people’s speech on the other',
+        'A growing love for Kṛṣṇa of Vṛndāvana',
+        'Temples and courts where poetry was performed',
+      ],
+      idea: 'Tell of God’s love as a human quarrel, in Sanskrit that anyone can sing',
+      changed: [
+        'Rādhā took her place beside Kṛṣṇa all over India',
+        'Dance, painting and music got a shared text',
+        'Poets of the regional languages carried the theme on',
+      ],
+    },
+    timeline: {
+      title: 'A song that kept travelling',
+      note: 'Jayadeva’s own dates come from the king with whom he is linked.',
+      range: [1050, 1850],
+      lives: [
+        { name: 'Jayadeva', from: 1150, to: 1210, dates: 'c. 12th c.', note: 'Gīta-govinda' },
+        { name: 'Vidyāpati', from: 1370, to: 1450, dates: 'c. 14th–15th c.', note: 'Sings of Rādhā and Kṛṣṇa in Maithili' },
+        { name: 'Mahārāṇā Kumbhā', from: 1433, to: 1468, dates: 'reigned 1433–1468', note: 'King of Mewar with a commentary to his name' },
+        { name: 'Caitanya', from: 1486, to: 1533, dates: '1486–1533', note: 'Loved to hear the songs at Puri' },
+        { name: 'Mahīpati', from: 1715, to: 1790, dates: '1715–1790', note: 'Tells Jayadeva’s life in Marathi' },
+      ],
+      meanwhile: [
+        { year: 1205, when: '1205', text: 'Anthology of the Sena court quotes him' },
+        { year: 1291, when: '1291', text: 'A verse of his carved on stone in Gujarat' },
+        { year: 1499, when: '1499', text: 'Puri inscription on singing the Gīta-govinda' },
+        { year: 1792, when: '1792', text: 'William Jones’s English translation' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Kṛṣṇa himself write one line of the poem?',
+        answer: 'So the legend says. Jayadeva could not bring himself to write that God asks for Rādhā’s foot upon his head, and went to bathe. When he came back the line was there. It is a loving story that later tellers passed on. It also shows how bold the line felt.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Are his songs in the Guru Granth Sāhib?',
+        answer: 'The Sikh scripture has two hymns under the name Jaidev. Sikh tradition takes him to be the same poet. Some scholars are not certain, because the language and style are very different.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is it a love poem or a prayer?',
+        answer: 'Both, and on purpose. In the opening he says: come to this if your heart wants to remember Hari, and come if you are curious about the arts of love. For him the two did not exclude each other.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Gīta-govinda', by: 'Jayadeva', note: 'Twelve cantos and twenty-four songs, known as aṣṭapadīs.' },
+      { name: 'Rasikapriyā', by: 'ascribed to Mahārāṇā Kumbhā', note: 'A commentary by a king who loved music.' },
+      { name: 'Saduktikarṇāmṛta', by: 'Śrīdharadāsa', note: 'The anthology of 1205, close to the poet’s own time.' },
+      { name: 'Bhaktavijaya', by: 'Mahīpati', note: 'Lives of the saints in Marathi, Jayadeva among them.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Gita Govinda', href: 'https://en.wikipedia.org/wiki/Gita_Govinda' },
+      { text: 'Jayadeva’s world, an introduction (University of Washington)', href: 'https://uw.manifoldapp.org/read/introduction-jayadeva-s-world' },
+      { text: 'Suniti Kumar Chatterji: Jayadeva (Sahitya Akademi)', href: 'https://sahitya-akademi.gov.in/pdf/Jayadeva.pdf' },
+      { text: 'Gīta-govinda: a comparative study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/gita-govinda-of-jayadeva-comparative-study' },
+      { text: 'Wikipedia: Ashtapadi', href: 'https://en.wikipedia.org/wiki/Ashtapadi' },
+    ],
+  },
 };
