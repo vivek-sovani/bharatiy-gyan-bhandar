@@ -22,7 +22,7 @@ export type StoryFigureId =
   | 'roads' | 'sealed'
   | 'fish' | 'scales'
   | 'aims' | 'city' | 'names'
-  | 'lute' | 'senses' | 'margin';
+  | 'lute' | 'senses' | 'margin' | 'pen' | 'stage';
 
 export type TopicContext = {
   hook: string;
@@ -1340,6 +1340,163 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Mlecchita vikalpa, the art of secret writing', href: 'https://en.wikipedia.org/wiki/Mlecchita_vikalpa' },
       { text: 'Wikipedia: Six limbs of Indian painting', href: 'https://en.wikipedia.org/wiki/Six_limbs_(Indian_painting)' },
       { text: 'Cambridge University Library: a manuscript of the commentary', href: 'https://cudl.lib.cam.ac.uk/view/MS-ADD-02251-00001' },
+    ],
+  },
+  kavya: {
+    hook: 'A fact can be stated, or it can be made to stay with you. Sanskrit poets spent centuries on the difference. Here are three plain facts, and what a poet did with each.',
+    story: [
+      {
+        figure: 'pen',
+        label: 'The problem',
+        title: 'Everyone sees the cloud. Who will make us feel it?',
+        body: 'Sanskrit already had hymns, rules and arguments. They told people what to do and what was true. But a parting, a first glance or the smell of the first rain needs another kind of language. Kāvya is writing that takes care over how a thing is said, because that is how it reaches the heart.',
+      },
+      {
+        figure: 'lute',
+        label: 'The people',
+        title: 'Monks, courtiers, wanderers and a listener with a heart',
+        body: 'One of the first great poets we can read is Aśvaghoṣa, a Buddhist. Then come Kālidāsa, Bāṇa, Bhavabhūti and many more, often supported by kings. But the tradition honours one more person: the sahṛdaya, the reader or listener “with a heart”. Without that person, it says, a poem is not complete.',
+      },
+      {
+        figure: 'stage',
+        label: 'The new idea',
+        title: 'Rasa, the taste of a feeling',
+        body: 'You pay to watch a sad play, you weep, and you come out content. Why? The Nāṭyaśāstra says that on stage a feeling becomes rasa, a flavour that we can enjoy. It names eight, among them love, laughter, grief and wonder. Later thinkers added a ninth, peace. The idea went on to shape poetry, music, dance and painting.',
+      },
+      {
+        figure: 'roads',
+        label: 'What happened next',
+        title: 'The stories set out to see the world',
+        body: 'In the sixth century the Pañcatantra was translated into Middle Persian. From there it went into Arabic, and later into Hebrew, Latin and the languages of Europe. In 1789 William Jones translated Kālidāsa’s Śakuntalā into English. Two years later Goethe wrote a verse in praise of it. At home, the same stories lived on in every Indian language.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and courts',
+        weight: 3,
+        headline: 'A king needed a poet',
+        points: [
+          { text: 'Around 150 CE King Rudradāman had his deeds carved on a rock at Junagadh in polished Sanskrit prose. It is among the first royal records of its kind.', evidence: 'documented' },
+          { text: 'Later kings had poets compose their praise in high style. A good poem could outlast a fort.', evidence: 'documented' },
+          { text: 'Poets who lived on a king’s favour probably weighed their words. Criticism often comes sideways, through a jester or a fable.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 2,
+        headline: 'Rich towns, and roads for stories',
+        points: [
+          { text: 'Merchants, caravans and sea voyages fill the story-books, and in the play Mṛcchakaṭika the hero is a merchant who has lost his money.', evidence: 'documented' },
+          { text: 'Stories moved along the same routes as goods, so the Pañcatantra could pass from India to Persia and beyond.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society and language',
+        weight: 3,
+        headline: 'One play, many languages',
+        points: [
+          { text: 'On the Sanskrit stage kings and learned men mostly speak Sanskrit. Most women, servants and the jester speak Prakrit, closer to everyday speech.', evidence: 'documented' },
+          { text: 'So a play shows us rank by ear. It also means that the audience was expected to follow more than one language.', evidence: 'inferred' },
+          { text: 'High kāvya was for trained listeners. Fables and plays reached many more people.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Theory and craft',
+        weight: 3,
+        headline: 'A science of beauty',
+        points: [
+          { text: 'Scholars listed and argued over figures of speech, metres, faults and styles. The study is called alaṅkāraśāstra.', evidence: 'documented' },
+          { text: 'In ninth-century Kashmir, Ānandavardhana argued that the soul of poetry is dhvani: what is suggested and not said.', evidence: 'documented' },
+          { text: 'Abhinavagupta, around 1000 CE, explained how a personal feeling becomes one that everybody can share.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Gods at the door, people inside',
+        points: [
+          { text: 'Many plays and poems open with a prayer. The tradition calls drama a fifth Veda, open to everybody.', evidence: 'documented' },
+          { text: 'Hindu, Buddhist and Jain authors all wrote kāvya. They shared its art while telling different sacred stories.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and season',
+        weight: 2,
+        headline: 'The rains as a character',
+        points: [
+          { text: 'Clouds, mango blossom, geese and the six seasons are part of the poet’s working vocabulary. Each brings a mood with it.', evidence: 'documented' },
+          { text: 'In the Meghadūta a cloud carries a message north, and the poem becomes a journey over real hills, rivers and towns.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Courts that wanted fame in fine words',
+        'Epics full of stories waiting to be told again',
+        'Sanskrit becoming a language shared across regions and faiths',
+      ],
+      idea: 'How a thing is said is part of what is said. Done well, it turns a feeling into rasa',
+      changed: [
+        'A theory of beauty that Indian dance, music and painting still use',
+        'Tales that travelled across Asia and Europe',
+        'Poets in Marathi and other languages who took up its images and made them their own',
+      ],
+    },
+    timeline: {
+      title: 'Two thousand years of poetry and plays',
+      note: 'The dates of early poets are estimates. Kālidāsa’s in particular are argued over.',
+      range: [0, 2050],
+      lives: [
+        { name: 'Aśvaghoṣa', from: 80, to: 150, dates: 'c. 80–150', note: 'The Buddha’s life as a great poem' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Śakuntalā, Meghadūta, Raghuvaṃśa' },
+        { name: 'Bāṇa', from: 600, to: 650, dates: 'c. 600–650', note: 'Prose at the court of King Harṣa' },
+        { name: 'Abhinavagupta', from: 950, to: 1016, dates: 'c. 950–1016', note: 'The great thinker on rasa' },
+      ],
+      meanwhile: [
+        { year: 150, when: 'c. 150', text: 'Rudradāman’s Sanskrit prose at Junagadh' },
+        { year: 570, when: '6th c.', text: 'The Pañcatantra goes into Middle Persian' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+        { year: 1789, when: '1789', text: 'Śakuntalā appears in English' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is kāvya just decoration?',
+        answer: 'Some of it is showy, and Sanskrit critics said so themselves. But the best of them looked for something else. For Ānandavardhana, ornament that does not serve the feeling is wasted. The verse in which Pārvatī counts petals has hardly any ornament, and it is one of his examples.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Were all the poets men of the court?',
+        answer: 'Most of the names we know are. But old anthologies also preserve verses by women such as Vijjakā and Śīlābhaṭṭārikā, and by poets of whom nothing else is known. Much was surely lost, so our list of great poets is a list of those whose work was copied.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Śakuntalā influence Goethe’s Faust?',
+        answer: 'Goethe admired the play, and that is certain from his own verse of 1791. Kālidāsa opens with the director talking to an actress, and Faust also opens with a scene in the theatre. Many scholars think that Goethe took the hint from Kālidāsa. It is likely, but he did not say so plainly.',
+        evidence: 'inferred',
+      },
+    ],
+    texts: [
+      { name: 'Nāṭyaśāstra', by: 'Bharata', note: 'The old handbook of theatre, and the source of the idea of rasa.' },
+      { name: 'Dhvanyāloka', by: 'Ānandavardhana, 9th century', note: 'On suggestion as the soul of poetry.' },
+      { name: 'Abhijñānaśākuntala', by: 'Kālidāsa', note: 'A good first Sanskrit play. Translations exist in most languages.' },
+      { name: 'Pañcatantra', by: 'Viṣṇuśarman, by tradition', note: 'Animal stories that teach how the world works.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Kāvya', href: 'https://en.wikipedia.org/wiki/K%C4%81vya' },
+      { text: 'Rasa theory (Brill encyclopaedia article)', href: 'https://wuecampus.uni-wuerzburg.de/moodle/pluginfile.php/3134767/mod_resource/content/1/Rasa%20Theory_Brill.pdf' },
+      { text: 'Wikipedia: Indian aesthetics', href: 'https://en.wikipedia.org/wiki/Indian_aesthetics' },
+      { text: 'Raghuvaṃśa, canto 6 (Sanskrit text)', href: 'https://sanskritdocuments.org/doc_z_misc_major_works/raghuvansha6.html' },
+      { text: 'Prekshaa: the story of the dry tree', href: 'https://www.prekshaa.in/node/7911' },
+      { text: 'Wikipedia: Junagadh inscription of Rudradāman', href: 'https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman' },
+      { text: 'Encyclopedia.com: Pañcatantra', href: 'https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pancatantra' },
+      { text: 'Wikipedia: Shakuntala and its translations', href: 'https://en.wikipedia.org/wiki/Shakuntala_(play)' },
     ],
   },
 };

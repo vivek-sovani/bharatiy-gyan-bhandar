@@ -11,6 +11,7 @@ import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import SectionTabs from './SectionTabs';
+import PlainToPoem from './PlainToPoem';
 import ShrinkingBook from './ShrinkingBook';
 import TopicWorld from './TopicWorld';
 import UpanishadExplorer from './UpanishadExplorer';
@@ -248,6 +249,12 @@ function SeeAlso({ currentId }: { currentId: string }) {
 
 const SECTION_GLANCES: Record<string, ReactNode> = {
   kamashastra: <ShrinkingBook />,
+  kavya: <PlainToPoem />,
+};
+
+const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
+  kamashastra: { en: 'Main texts', mr: 'मुख्य ग्रंथ' },
+  kavya: { en: 'Four forms', mr: 'चार प्रकार' },
 };
 
 export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {
@@ -270,7 +277,7 @@ export default function SectionDetailView({ id, data: fallbackData }: { id: stri
             ctx={context}
             glance={SECTION_GLANCES[id]}
             source={null}
-            workingLabel={lang === 'mr' ? 'मुख्य ग्रंथ' : 'Main texts'}
+            workingLabel={(SECTION_LABELS[id] ?? SECTION_LABELS.kamashastra)[lang]}
             working={(
               <section className="frame">
                 <div className="shell"><SectionTabs items={finalData.items} sectionId={id} /></div>

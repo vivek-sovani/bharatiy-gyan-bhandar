@@ -293,6 +293,32 @@ function MarginFigure() {
   );
 }
 
+function PenFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M34 88 H166" {...line} />
+      <path d="M44 74 C58 62 66 86 80 74 C92 64 98 82 110 72" {...line} />
+      <path d="M110 72 L118 52 L158 12 L168 22 L128 62 Z" fill="var(--gold)" fillOpacity={0.45} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M118 52 L128 62" {...line} />
+      <path d="M34 100 H120" {...faint} />
+    </svg>
+  );
+}
+
+function StageFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M26 16 H174 V28 H26 Z" fill="var(--gold)" fillOpacity={0.5} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M30 28 C36 60 34 84 30 98 H52 C58 76 60 50 58 28 Z M170 28 C164 60 166 84 170 98 H148 C142 76 140 50 142 28 Z" fill="var(--maroon)" fillOpacity={0.55} stroke="currentColor" strokeWidth={1.5} />
+      <path d="M20 98 H180 V108 H20 Z" fill="var(--gold)" fillOpacity={0.3} stroke="currentColor" strokeWidth={1.5} />
+      <circle cx={88} cy={56} r={7} fill="var(--gold)" stroke="currentColor" strokeWidth={1.5} />
+      <path d="M88 63 L78 98 H98 Z M88 70 L102 60" {...line} />
+      <circle cx={116} cy={62} r={7} fill="var(--gold)" stroke="currentColor" strokeWidth={1.5} />
+      <path d="M116 69 L108 98 H126 Z" {...line} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -314,4 +340,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   lute: LuteFigure,
   senses: SensesFigure,
   margin: MarginFigure,
+  pen: PenFigure,
+  stage: StageFigure,
 };

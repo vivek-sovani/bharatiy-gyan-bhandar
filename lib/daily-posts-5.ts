@@ -350,35 +350,48 @@ On today’s page, write your name in the secret code and send it to a friend. C
   '/kavya/': {
     mr: {
       title: 'काव्य आणि नाट्य',
-      tagline: 'महाकाव्य, नाटक, खंडकाव्य आणि कथा. संस्कृत साहित्याची चार दालनं.',
-      body: `संस्कृत साहित्य म्हणजे फक्त वेद आणि शास्त्रं नाहीत. त्यात कवी, नाटककार आणि कथाकारांचं एक झगमगतं जग आहे, जिथे भाषा स्वतःच्या सौंदर्याचा उत्सव साजरा करते.
+      tagline: 'साधी गोष्ट, आणि कवीने सांगितलेली तीच गोष्ट.',
+      body: `पार्वतीच्या लग्नाची बोलणी चालली आहेत. समोर देवर्षी बसले आहेत, शेजारी वडील. तिला काय वाटत असेल?
 
-या विभागात चार दालनं आहेत:
+"ती लाजली, आणि मनातून खूप आनंदली." झालं, गोष्ट सांगून झाली.
 
-1️⃣ *महाकाव्य*: कालिदास, भारवी, माघ, श्रीहर्ष यांची अलंकारांनी नटलेली दरबारी महाकाव्यं.
-2️⃣ *नाट्य*: भासाची, शूद्रकाची, कालिदासाची नाटकं, आणि भरताचं नाट्यशास्त्र.
-3️⃣ *खंडकाव्य*: मेघदूतासारखी, एका भावावर आणि एका प्रवासावर उभी राहिलेली छोटी काव्यं.
-4️⃣ *कथा आणि आख्यायिका*: पंचतंत्र, हितोपदेश आणि बाणाची कादंबरी, गद्यातल्या गोष्टी.
+पण कालिदास असं सांगत नाही. तो म्हणतो, पार्वती मान खाली घालून *हातातल्या कमळाच्या पाकळ्या मोजत राहिली*. (कुमारसंभव ६.८४)
 
-यातले अनेक ग्रंथ जगभर पोहोचले. पंचतंत्र पर्शियन, अरबी आणि नंतर युरोपीय भाषांमध्ये गेलं, आणि कालिदासाच्या शाकुंतलानं गटेसारख्या कवीलाही भारावून टाकलं. वाचायला सुरुवात केली की कळतं, इथे ज्ञानाइतकीच कलेलाही प्रतिष्ठा आहे.`,
-      thought: 'तुमच्या आयुष्यात कधी एखाद्या कवितेनं किंवा गोष्टीनं तुम्हाला सर्वात जास्त बदललं आहे?',
+लाज नाही, आनंद नाही, यांतला एकही शब्द नाही. तरी आपल्याला सगळं कळतं! हेच *काव्य*.
+
+आजपासून आपण संस्कृत साहित्याच्या जगात शिरतोय. इथे चार दालनं आहेत:
+
+1️⃣ *महाकाव्य*: राजे, वीर आणि देवांच्या मोठ्या कथा
+2️⃣ *नाट्य*: रंगमंचावरचं हसू आणि आसू
+3️⃣ *खंडकाव्य*: मेघदूतासारखी छोटी, एकाच भावात रंगलेली काव्यं
+4️⃣ *कथा*: पंचतंत्र आणि बाणभट्टाची कादंबरी
+
+यातल्या काही गोष्टी फार दूर गेल्या. पंचतंत्र पर्शियन आणि अरबी भाषांतून युरोपात पोहोचलं. शाकुंतल वाचून जर्मन कवी गटे इतका भारावला, की त्याने त्यावर कविताच लिहिली.`,
+      thought: 'न बोलताही कोणाच्या तरी मनातलं तुम्हाला अचूक कळलं, असं शेवटचं कधी झालं?',
     },
     en: {
       title: 'Kāvya & Nāṭya',
-      tagline: 'Epic, drama, lyric and tale: four halls of Sanskrit literature.',
-      body: `Sanskrit literature is not only Vedas and treatises. It also holds a dazzling world of poets, dramatists and storytellers, where language celebrates its own beauty.
+      tagline: 'A plain fact, and the same fact told by a poet.',
+      body: `Pārvatī’s marriage is being arranged. A divine sage is speaking, and her father sits beside her. How does she feel?
 
-This section has four halls:
+“She was shy, and very happy.” There, that is the fact.
 
-1️⃣ *Mahākāvya*: the ornate court epics of Kālidāsa, Bhāravi, Māgha and Śrīharṣa.
-2️⃣ *Nāṭya*: the plays of Bhāsa, Śūdraka and Kālidāsa, and Bharata's Nāṭya-śāstra.
-3️⃣ *Khaṇḍa-kāvya*: short poems like the Meghadūta, built on a single mood and a single journey.
-4️⃣ *Kathā & Ākhyāyikā*: prose tales, from the Pañcatantra and Hitopadeśa to Bāṇa's romance.
+Kālidāsa does not say that. He says that Pārvatī kept her face lowered and *counted the petals of the lotus in her hand* (Kumārasambhava 6.84).
 
-Many of these travelled the world. The Pañcatantra passed into Persian, Arabic and then European languages, and Kālidāsa's Śakuntalā moved even a poet like Goethe. Start reading, and you find that art here is honoured as much as knowledge.`,
-      thought: 'Which poem or story has changed you the most?',
+He uses neither word, shy or happy, and still we know everything. That is *kāvya*.
+
+Today we enter the world of Sanskrit literature. It has four halls:
+
+1️⃣ *Mahākāvya*: long poems of kings, heroes and gods
+2️⃣ *Nāṭya*: laughter and tears on the stage
+3️⃣ *Khaṇḍakāvya*: short poems in a single mood, like the Meghadūta
+4️⃣ *Kathā*: the Pañcatantra, and Bāṇa’s Kādambarī
+
+Some of these went a long way. The Pañcatantra reached Europe by way of Persian and Arabic. And the German poet Goethe was so moved by Śakuntalā that he wrote a poem about it.`,
+      thought: 'When did you last know exactly what someone felt, though they had not said a word?',
     },
   },
+
 
   '/kavya/mahakavya/': {
     mr: {

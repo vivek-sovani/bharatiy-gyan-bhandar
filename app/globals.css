@@ -4987,6 +4987,17 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .cipher-out span { display: block; font-size: 0.95rem; color: var(--ink-soft); }
 .cipher-out strong { font-weight: 500; font-size: 1.9rem; line-height: 1.5; color: var(--ink); overflow-wrap: anywhere; }
 .cipher-back { min-height: 2.75rem; padding: 0; border: 0; background: none; font: inherit; color: var(--maroon); text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
+.poem-stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.5rem 3rem; align-items: start; margin-top: 1.6rem; min-height: 27rem; }
+.poem-stage p { margin: 0; }
+.poem-stage .cipher-cap { margin-bottom: 0.4rem; }
+.poem-plain { font-size: 1.35rem; line-height: 1.5; color: var(--ink); }
+.poem-art { display: block; width: 100%; max-width: 24rem; margin-top: 1.4rem; }
+.poem-verse { border-left: 3px solid var(--maroon); padding-left: 1.5rem; }
+.poem-deva { white-space: pre-line; font-size: clamp(1.35rem, 2.4vw, 1.8rem); line-height: 1.65; color: var(--maroon); }
+.poem-stage .poem-means { margin-top: 0.9rem; font-size: 1.15rem; line-height: 1.65; color: var(--ink); }
+.poem-stage .poem-how { margin-top: 0.9rem; line-height: 1.65; color: var(--ink-soft); }
+.poem-stage .poem-cite { margin-top: 0.7rem; font-size: 0.95rem; color: var(--ink-soft); }
+@media (max-width: 800px) { .poem-stage { grid-template-columns: minmax(0, 1fr); min-height: 0; } .poem-art { max-width: 15rem; margin-top: 0.8rem; } .poem-verse { padding-left: 1rem; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

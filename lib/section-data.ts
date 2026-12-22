@@ -1116,7 +1116,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Kāvya & Nāṭya',
     deva: 'काव्य · नाट्य',
     crumb: ['Collection', 'Literature', 'Kāvya & Nāṭya'],
-    lede: 'Classical Sanskrit literature — the kāvya of the courtly poets and the nāṭya of the dramatic stage, the long mahākāvyas, the wandering messenger-poems, and the prose tale of the fox and the lion. Where Indic literary art reaches its self-aware peak.',
+    lede: 'Sanskrit poems, plays and stories. A court epic, a play that makes you weep, a cloud that carries a love letter, a jackal who gives advice: very different works, with one shared belief, that the way a thing is said can change the person who hears it.',
     layout: 'tabs',
     items: [
       {
