@@ -1699,7 +1699,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Bhakti Traditions',
     deva: 'भक्ति-परम्परा',
     crumb: ['Collection', 'Practice', 'Bhakti Traditions'],
-    lede: 'The devotional turn — a long, plural movement that begins in the Tamil country around the seventh century and rolls northward over the next thousand years. Vernacular poetry, personal address to the Lord, the dignity of every singer regardless of caste, the temple as a community more than a precinct.',
+    lede: 'For more than a thousand years people of every trade have sung to God in the language of their own homes. The songs began in the Tamil country and were later heard all over India. This page introduces the singers, what moved them, and what their songs changed.',
     layout: 'tabs',
     items: [
       {

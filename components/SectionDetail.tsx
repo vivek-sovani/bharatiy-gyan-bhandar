@@ -12,6 +12,7 @@ import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
+import SaintsAtWork from './SaintsAtWork';
 import PlainToPoem from './PlainToPoem';
 import ShrinkingBook from './ShrinkingBook';
 import TopicWorld from './TopicWorld';
@@ -252,12 +253,14 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   kamashastra: <ShrinkingBook />,
   kavya: <PlainToPoem />,
   'kavya-poets': <KnownByOneImage />,
+  bhakti: <SaintsAtWork />,
 };
 
 const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   kamashastra: { en: 'Main texts', mr: 'मुख्य ग्रंथ' },
   kavya: { en: 'Four forms', mr: 'चार प्रकार' },
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
+  bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
 };
 
 export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {

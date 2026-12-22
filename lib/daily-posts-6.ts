@@ -55,29 +55,50 @@ Every song has its rāga and its tāla. In the Jagannātha temple at Puri they a
   '/bhakti/': {
     mr: {
       title: 'भक्ती परंपरा',
-      tagline: 'कथा गाण्यात उतरल्या, आणि देव सगळ्यांच्या भाषेत बोलू लागला.',
-      body: `ग्रंथ संस्कृतमध्ये होते, मंत्र पुरोहितांच्या ओठांवर होते. मग सामान्य माणसाने देवाशी बोलायचं कसं? याचं उत्तर भक्ती चळवळीने दिलं.
+      tagline: 'काम करता करता मारलेली हाक.',
+      body: `देव कुठे भेटतो? प्रत्येकाने आपल्या कामातच त्याला शोधलं.
 
-सुमारे सातव्या शतकात तमिळ प्रदेशात ती सुरू झाली आणि पुढच्या हजार वर्षांत उत्तरेकडे पसरत गेली. तिची वैशिष्ट्यं ठळक आहेत: लोकभाषेतली कविता, देवाशी वैयक्तिक नातं, आणि जात कोणतीही असो, प्रत्येक गायकाचा सन्मान. मंदिर हे फक्त वास्तू राहिलं नाही, ते एक समाज झालं.
+🧅 सावता माळी म्हणाला, *"कांदा मुळा भाजी, अवघी विठाई माझी."*
 
-या वाटेवर तुम्हाला भेटतील तमिळ आळवार आणि नायनार, उत्तरेचे संत, बंगालचे चैतन्य आणि महाराष्ट्रातले वारकरी. प्रत्येकाचा सूर वेगळा, पण एक गोष्ट सारखी: देव ग्रंथात नाही, तो हाकेला ओ देणारा आहे.
+✂️ नामदेव शिंपी म्हणाले, माझं मन हा गज आणि जीभ ही कात्री.
 
-म्हणूनच पुराणातल्या कथा आपण फक्त वाचत नाही, गातो.`,
-      thought: 'तुमच्या मातृभाषेत देवाला हाक मारताना काय वेगळं वाटतं?',
+🌾 जनाबाई दळता दळता गायची, *"दळिता कांडिता, तुज गाईन अनंता."*
+
+💈 सेना न्हावी तर हसत म्हणाला, *"आम्ही वारिक वारिक, करू हजामत बारीक!"* आणि आरसा कोणता? विवेकाचा.
+
+🧵 आणि काशीच्या कबीराला देह म्हणजे तलम विणलेली चादर वाटली.
+
+त्या काळी धर्मग्रंथ संस्कृतात होते. अनेकांना मंदिरात जायलाही बंदी होती. मग या माणसांनी साधा मार्ग शोधला: *आपल्या भाषेत, आपल्या शब्दांत, थेट देवालाच हाक मारायची.*
+
+दीड हजार वर्षांपूर्वी तमिळ प्रदेशात असे गायक गाऊ लागले. पुढे कर्नाटक, महाराष्ट्र, काशी, बंगाल, सगळीकडे असे सूर उमटले.
+
+यामुळे जातिभेद संपला का? नाही. विठ्ठलाचे अभंग गाणाऱ्या चोखामेळ्यालाच मंदिरात प्रवेश नव्हता. पण सगळे समान आहेत, हे म्हणायला लोकांना शब्द मिळाले.`,
+      thought: 'तुमच्या रोजच्या कामातली कोणती वस्तू तुमच्या गाण्यात येईल?',
     },
     en: {
       title: 'Bhakti Traditions',
-      tagline: 'The stories turned into song, and God began to speak every language.',
-      body: `The scriptures were in Sanskrit, the mantras on the lips of priests. So how was an ordinary person to speak to God? The bhakti movement answered that question.
+      tagline: 'Calling to God in the middle of work.',
+      body: `Where do you meet God? Each of them looked in their own work.
 
-It began in the Tamil country around the seventh century and rolled northward over the next thousand years. Its marks are clear: poetry in the people's own languages, a personal relationship with the Lord, and respect for every singer whatever their caste. The temple stopped being only a building and became a community.
+🧅 Sāvatā the gardener said, *“Onion, radish, greens: all of it is my Viṭhāī.”*
 
-On this path you will meet the Tamil Ālvārs and Nāyaṉārs, the Sants of the north, Caitanya in Bengal and the Vārkarīs of Maharashtra. Each has a different tune, but one thing in common: God is not locked inside a book, God answers when called.
+✂️ Nāmdev the tailor said that his mind was the yardstick and his tongue the scissors.
 
-That is why the old stories are not only read. They are sung.`,
-      thought: 'What feels different when you call out to God in your own mother tongue?',
+🌾 Janābāī sang at the grindstone, *“Grinding and pounding, I will sing of you.”*
+
+💈 Senā the barber joked, *“We are barbers, and we shave very close!”* And the mirror he held up? Good sense.
+
+🧵 And to Kabīr, the weaver of Banaras, the body was a finely woven cloth.
+
+In those days the scriptures were in Sanskrit, and many people were not even allowed into the temple. So they found a simple way: *call to God directly, in your own language and your own words.*
+
+Such singers were first heard in the Tamil country, some fifteen hundred years ago. Later there were voices like theirs in Karnataka, Maharashtra, Banaras and Bengal.
+
+Did it put an end to caste? No. Cokhāmeḷā, who sang of Viṭṭhal, was not allowed into his temple. But people now had words with which to say that all are equal.`,
+      thought: 'Which object from your daily work would find a place in your song?',
     },
   },
+
 
   '/bhakti/alvars/': {
     mr: {

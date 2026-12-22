@@ -5118,6 +5118,12 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .govinda-voice { color: var(--ink-soft); }
 .govinda-song { font-size: 1.3rem; line-height: 1.6; color: var(--maroon); margin: 0.6rem 0; }
 @media (max-width: 800px) { .govinda-panel { min-height: 0; } }
+.saints-ring { fill: none; stroke: var(--rule-strong); stroke-width: 1.5; stroke-dasharray: 2 6; }
+.saints-tool { color: var(--maroon); }
+.saints-panel { min-height: 17rem; }
+.saints-when { color: var(--ink-soft); font-size: 1rem; }
+.saints-verse { font-size: 1.35rem; line-height: 1.6; color: var(--maroon); margin: 0.7rem 0; }
+@media (max-width: 800px) { .saints-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

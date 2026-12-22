@@ -3217,4 +3217,157 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Ashtapadi', href: 'https://en.wikipedia.org/wiki/Ashtapadi' },
     ],
   },
+  bhakti: {
+    hook: 'A weaver, a barber, a maid at the grindstone. They sang to God while they worked, and used the words of their work. Choose a tool and hear whose it was.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'God spoke Sanskrit',
+        body: 'The old texts were in Sanskrit, and the rites needed a priest. Many castes were kept out of temples, and women and Śūdras were barred from the Veda. A great many people loved God, and had to stand outside.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Singers from every trade',
+        body: 'From about the sixth century, poets in the Tamil country walked from temple to temple, singing. Later came the Vīraśaivas of Karnataka, the Vārkarīs of Maharashtra, Kabīr and Mīrābāī in the north, Caitanya in Bengal. There were Brahmins among them, and also weavers, tailors, potters and maids.',
+      },
+      {
+        figure: 'lute',
+        label: 'The new idea',
+        title: 'Call God in your own language',
+        body: 'You need no Sanskrit, no fee and no go-between. Speak to God as you would to a mother, a friend or a lover, and you may even scold. What counts is love, not birth.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'The languages of India found their voice',
+        body: 'In Marathi, Hindi, Kannada and many other languages, songs of devotion are among the first great works. They are still sung on the road to Pandharpur, in gurdwaras and at the grindstone. But caste did not vanish. That struggle went on.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Sung under many kinds of rulers',
+        points: [
+          { text: 'Pallava and Cōḻa kings built great temples, and had the hymns of the Tamil saints sung in them.', evidence: 'documented' },
+          { text: 'It is often said that bhakti was a reply to Islamic rule. But the Tamil saints lived centuries before that, so it cannot be the origin.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Work and trade',
+        weight: 3,
+        headline: 'Craftsmen with a voice',
+        points: [
+          { text: 'Growing towns and markets gave weavers, tailors and other craftsmen more room and more income.', evidence: 'inferred' },
+          { text: 'Songs travelled with traders, pilgrims and soldiers. Nāmdev is honoured both in Pandharpur and in Punjab.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Equal before God, but in the village?',
+        points: [
+          { text: 'Cokhāmeḷā, a Mahār saint, sang of God and was not let into the temple at Pandharpur.', evidence: 'documented' },
+          { text: 'Women such as Āṇṭāḷ, Akkā Mahādevī, Janābāī and Mīrābāī are heard here in their own voice.', evidence: 'documented' },
+          { text: 'How far the songs changed daily life is still debated. They gave later reformers words to use.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language and music',
+        weight: 3,
+        headline: 'Easy to remember, easy to sing',
+        points: [
+          { text: 'Abhaṅga, vacana, dohā, pada: short forms in the language of the home, which could be learnt by listening.', evidence: 'documented' },
+          { text: 'Many songs were written down long after the poet’s death. So it is hard to say which are truly by Kabīr or Mīrābāī.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'With form and without',
+        points: [
+          { text: 'Some sang to Viṭṭhal, Kṛṣṇa, Rāma or Śiva. Others, like Kabīr, sang to a God without form or image.', evidence: 'documented' },
+          { text: 'The Gītā and the Bhāgavata Purāṇa had already taught bhakti in Sanskrit.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Walking as worship',
+        points: [
+          { text: 'Pilgrim roads tied the regions together. The walk to Pandharpur is still made every year by hundreds of thousands.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Scripture in a language that few understood',
+        'Temples and rites closed to many',
+        'Craftsmen, women and wanderers with much to say',
+      ],
+      idea: 'God listens to anyone who calls with love, in any language',
+      changed: [
+        'Great literature in the people’s languages',
+        'Saints of every caste, whose songs everyone sings',
+        'Reformers found words with which to ask for equality',
+      ],
+    },
+    timeline: {
+      title: 'A thousand years of songs',
+      note: 'Many dates are traditional, and scholars differ about them.',
+      range: [500, 1700],
+      lives: [
+        { name: 'Āḻvārs and Nāyaṉārs', from: 550, to: 900, dates: 'c. 6th–9th c.', note: 'Tamil hymns to Viṣṇu and Śiva' },
+        { name: 'Basavaṇṇa', from: 1105, to: 1167, dates: '12th c.', note: 'Vacanas in Kannada' },
+        { name: 'Jñāneśvar and Nāmdev', from: 1270, to: 1350, dates: '13th–14th c.', note: 'The Vārkarī path in Marathi' },
+        { name: 'Kabīr', from: 1440, to: 1518, dates: '15th c.', note: 'Weaver of Banaras' },
+        { name: 'Tukārām', from: 1608, to: 1650, dates: '1608–1650', note: 'Abhaṅgas from Dehū' },
+      ],
+      meanwhile: [
+        { year: 1010, when: '1010', text: 'The great temple at Thanjavur is completed' },
+        { year: 1206, when: '1206', text: 'Delhi Sultanate begins' },
+        { year: 1526, when: '1526', text: 'Mughal rule begins' },
+        { year: 1604, when: '1604', text: 'The Ādi Granth is compiled, with hymns by Nāmdev, Kabīr and Ravidās' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Was there one “bhakti movement”?',
+        answer: 'The phrase is convenient, but fairly new. John Stratton Hawley has shown that the idea of one movement rolling from south to north took shape in the early twentieth century. He prefers to speak of a network of singers and communities, and not all of them knew one another.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did bhakti end caste?',
+        answer: 'No. It said with great power that all are equal before God, and people of every caste became saints. But outside the song, the old rules mostly stayed. Cokhāmeḷā’s own verses tell how much that hurt.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is every Kabīr song by Kabīr?',
+        answer: 'Hardly. The oldest collections were made decades after he died, and they differ. Singers went on composing in his name. The same is true of Mīrābāī and others. In these traditions a name can also mean “in the spirit of”.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Divya Prabandham and Tirumuṟai', by: 'the Tamil saints', note: 'Hymns to Viṣṇu and to Śiva, sung in temples to this day.' },
+      { name: 'Vacanas', by: 'Basavaṇṇa, Akkā Mahādevī and others', note: 'Free, direct speech to Śiva in Kannada.' },
+      { name: 'Abhaṅgas', by: 'Nāmdev, Janābāī, Cokhāmeḷā, Tukārām', note: 'Marathi songs of the Vārkarīs.' },
+      { name: 'Ādi Granth', by: 'compiled by Guru Arjan', note: 'The Sikh scripture, with hymns by saints of many regions.' },
+    ],
+    sources: [
+      { text: 'J. S. Hawley: A Storm of Songs (Columbia University)', href: 'https://universityseminars.columbia.edu/books/a-storm-of-songs-india-and-the-idea-of-the-bhakti-movement' },
+      { text: 'Bhakti across the colonial divide (Harvard Divinity Bulletin)', href: 'https://bulletin.hds.harvard.edu/bhakti-across-the-colonial-divide' },
+      { text: 'Seeing the bhakti movement (Oxford Centre for Hindu Studies)', href: 'https://ochs.org.uk/lecture/seeing-the-bhakti-movement/' },
+      { text: 'Bhakti (INFLIBNET e-books)', href: 'https://ebooks.inflibnet.ac.in/socp12/chapter/bhakti/' },
+      { text: 'Wikipedia: Bhakti movement', href: 'https://en.wikipedia.org/wiki/Bhakti_movement' },
+      { text: 'Wikipedia: Namdev', href: 'https://en.wikipedia.org/wiki/Namdev' },
+    ],
+  },
 };
