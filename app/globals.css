@@ -5083,6 +5083,16 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .company-panel li { color: var(--ink-soft); }
 .company-panel li b { color: var(--maroon); font-weight: 600; margin-right: 0.35rem; }
 @media (max-width: 800px) { .company-panel { min-height: 0; } }
+.word-square { max-width: 26rem; }
+.word-square rect { fill: var(--paper-elev); stroke: var(--rule-strong); }
+.word-square text { font-size: 19px; fill: var(--ink-soft); }
+.square-cell.is-on rect { fill: var(--gold); fill-opacity: 0.35; stroke: var(--maroon); }
+.square-cell.is-on text { fill: var(--maroon); font-weight: 700; animation: square-in 260ms both; }
+@keyframes square-in { from { opacity: 0; } to { opacity: 1; } }
+.square-reading { font-size: 1.45rem; line-height: 1.7; color: var(--maroon); }
+.square-panel { min-height: 14rem; }
+@media (max-width: 800px) { .square-panel { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .square-cell.is-on text { animation: none; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

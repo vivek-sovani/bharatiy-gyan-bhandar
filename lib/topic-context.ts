@@ -2758,4 +2758,159 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Kādambarī', href: 'https://en.wikipedia.org/wiki/K%C4%81dambar%C4%AB' },
     ],
   },
+  'kavya-poets/mahakavya': {
+    hook: 'A verse of thirty-two syllables that reads the same from left, right, top and bottom, and still makes sense. Bhāravi wrote it some fourteen centuries ago. Try it in every direction.',
+    story: [
+      {
+        figure: 'climb',
+        label: 'The problem',
+        title: 'What do you do after Kālidāsa?',
+        body: 'Every poet who came later faced the same mountain. Kālidāsa had already told the great stories, and with a light touch. To copy him was pointless. If you wanted to be noticed at court, you had to be able to do something that he had not done.',
+      },
+      {
+        figure: 'court',
+        label: 'The people',
+        title: 'Three poets, three answers',
+        body: 'Bhāravi chose weight: strong arguments and lines that people still quote. Māgha set out to beat him on his own ground. Five hundred years later Śrīharṣa, poet and philosopher, filled the love story of Nala and Damayantī with so much learning that scholars needed help to read it.',
+      },
+      {
+        figure: 'polygon',
+        label: 'The new idea',
+        title: 'Turn language into a feat',
+        body: 'In their battle cantos the words themselves perform. Bhāravi has a verse with almost nothing but the letter n. Māgha gives each quarter of a verse a consonant of its own. Śrīharṣa’s Damayantī meets five men who all look like Nala, and hears verses that fit both the god and the man.',
+      },
+      {
+        figure: 'scales',
+        label: 'What happened next',
+        title: 'Admired, taught and argued about',
+        body: 'Together with Kālidāsa’s two epics, these three became the five great poems that every student had to master. Mallinātha wrote commentaries on them all. But critics have asked ever since whether a poem should make us feel, or make us gasp.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and courts',
+        weight: 3,
+        headline: 'War councils in verse',
+        points: [
+          { text: 'Bhāravi’s first cantos are a debate on policy. Draupadī and Bhīma want war at once, and Yudhiṣṭhira wants to wait.', evidence: 'documented' },
+          { text: 'Māgha says that his grandfather was minister to a king. An inscription of 625 from Vasantgadh in Rajasthan names a King Varmalāta, probably the same one.', evidence: 'debated' },
+          { text: 'Śrīharṣa was at the court of the Gāhaḍavālas of Kanauj in the twelfth century.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Reward and rivalry',
+        weight: 2,
+        headline: 'A contest with prizes',
+        points: [
+          { text: 'Śrīharṣa says proudly that the king of Kanauj gave him two betel leaves and a seat, both marks of high honour.', evidence: 'documented' },
+          { text: 'Such feats probably paid. A verse that nobody else could write was a poet’s best advertisement.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Readers and society',
+        weight: 2,
+        headline: 'Poetry for the trained few',
+        points: [
+          { text: 'These poems assume grammar, logic, myth and the science of love. Most people could never have read them.', evidence: 'documented' },
+          { text: 'Yet single lines became everyday sayings. “Do nothing in haste; thoughtlessness is the root of trouble” is Bhāravi’s.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language as a science',
+        weight: 3,
+        headline: 'Grammar pushed to its limits',
+        points: [
+          { text: 'Sanskrit has many synonyms and old one-syllable words. Only with these could a verse of one consonant mean anything.', evidence: 'documented' },
+          { text: 'Śrīharṣa also wrote a hard book of philosophy, and logic runs all through his poem.', evidence: 'documented' },
+          { text: 'The theorist Daṇḍin explains such patterns, and calls the verse that reads every way sarvatobhadra.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Each god has a poem',
+        points: [
+          { text: 'Bhāravi’s hero wins the favour of Śiva. Māgha answers with a poem in praise of Kṛṣṇa.', evidence: 'documented' },
+          { text: 'It is often suggested that this too was part of Māgha’s rivalry with Bhāravi.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'From the south to Gujarat and Kanauj',
+        points: [
+          { text: 'Bhāravi is linked by tradition with the south. The earliest mention of him is in the Aihole inscription in Karnataka.', evidence: 'debated' },
+          { text: 'Māgha came from the region of Bhīnmāl, on today’s border of Rajasthan and Gujarat.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'The long shadow of Kālidāsa',
+        'Courts where poets competed in public',
+        'A grammar rich enough to play with',
+      ],
+      idea: 'If the story is known, let the language be the adventure',
+      changed: [
+        'Pattern poetry became an art of its own in India',
+        'Three poems joined the course of study for centuries',
+        'Critics had to say clearly what poetry is for',
+      ],
+    },
+    timeline: {
+      title: 'Six centuries of ambition',
+      note: 'Bhāravi lived before 634, when an inscription names him. Māgha’s date is still argued over.',
+      range: [380, 1500],
+      lives: [
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'The one to match' },
+        { name: 'Bhāravi', from: 520, to: 600, dates: 'c. 6th c.', note: 'Kirātārjunīya' },
+        { name: 'Māgha', from: 650, to: 750, dates: 'c. 7th–8th c.', note: 'Śiśupālavadha' },
+        { name: 'Śrīharṣa', from: 1130, to: 1190, dates: '12th c.', note: 'Naiṣadhīyacarita' },
+        { name: 'Mallinātha', from: 1350, to: 1450, dates: 'c. 14th–15th c.', note: 'Commentaries on all five great poems' },
+      ],
+      meanwhile: [
+        { year: 625, when: '625', text: 'Inscription of King Varmalāta at Vasantgadh' },
+        { year: 634, when: '634', text: 'Aihole inscription names Bhāravi' },
+        { year: 850, when: 'c. 850', text: 'Ānandavardhana argues that suggestion is the soul of poetry' },
+        { year: 1290, when: '1290', text: 'Jñāneśvar explains the Gītā in Marathi' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is this real poetry, or only a game?',
+        answer: 'Old critics asked this too. Many of them placed pattern verses low, because they leave little room for feeling. But such verses fill only small parts of these poems. The dawns, the quarrels and the portraits elsewhere are poetry by any measure.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Does Māgha really have all the virtues?',
+        answer: 'So says the famous verse. Another says: “Bhāravi’s light shines until Māgha rises.” It is a pun, for māgha is also a cold month and bhā-ravi is the light of the sun. Then a third adds: “When the Naiṣadha has risen, where is Māgha, and where Bhāravi?” Every poet had his supporters.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Śrīharṣa finish his poem?',
+        answer: 'The Naiṣadhīyacarita ends with Nala and Damayantī happily married. The gambling, the loss and the forest, which are the heart of the story in the Mahābhārata, never come. Some think that part is lost, but many feel that the poet chose to stop at happiness.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Kirātārjunīya', by: 'Bhāravi', note: 'Eighteen cantos. Our Mahākāvya page follows it canto by canto.' },
+      { name: 'Śiśupālavadha', by: 'Māgha', note: 'Twenty cantos. Kṛṣṇa kills Śiśupāla; canto 19 is full of feats.' },
+      { name: 'Naiṣadhīyacarita', by: 'Śrīharṣa', note: 'Twenty-two cantos. A golden swan carries word between two lovers.' },
+      { name: 'Khaṇḍanakhaṇḍakhādya', by: 'Śrīharṣa', note: 'The same man as a philosopher, taking every definition apart.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Kirātārjunīya, with the four-way verse', href: 'https://en.wikipedia.org/wiki/Kir%C4%81t%C4%81rjun%C4%ABya' },
+      { text: 'Wikipedia: Shishupala Vadha', href: 'https://en.wikipedia.org/wiki/Shishupala_Vadha' },
+      { text: 'Śiśupālavadha: a study (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/shishupala-vadha-study/d/doc1150114.html' },
+      { text: 'Wikipedia: Māgha', href: 'https://en.wikipedia.org/wiki/Magha_(poet)' },
+      { text: 'Wikipedia: Naishadha Charita', href: 'https://en.wikipedia.org/wiki/Naishadha_Charita' },
+      { text: 'Naiṣadhīyacarita in English (K. K. Handiqui, Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/the-naishadha-charita-of-shriharsha/d/doc371795.html' },
+    ],
+  },
 };

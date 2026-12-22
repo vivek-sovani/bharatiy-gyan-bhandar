@@ -781,45 +781,50 @@ Today that is the Marathi word for every novel. *A book from thirteen hundred ye
   '/kavya-poets/mahakavya/': {
     mr: {
       title: 'महाकाव्यकार',
-      tagline: 'भारवी, माघ, श्रीहर्ष. कालिदासानंतरची कसोटी.',
-      body: `संस्कृतात एक प्रसिद्ध श्लोक आहे:
+      tagline: 'चारही दिशांनी वाचता येणारा श्लोक.',
+      body: `ही ओळ वाचा:
 
-_उपमा कालिदासस्य भारवेरर्थगौरवम् ।_
-_दण्डिनः पदलालित्यं माघे सन्ति त्रयो गुणाः ॥_
-"उपमेत कालिदास, अर्थाच्या गौरवात भारवी, शब्दांच्या लालित्यात दण्डी. पण माघात हे तिन्ही गुण एकत्र आहेत."
+*दे वा का नि नि का वा दे*
 
-म्हणजे कवींना मोजण्याचा हा एक पारंपरिक गमतीशीर तराजू.
+आता उजवीकडून डावीकडे वाचा. तीच ओळ!
 
-भारवी (सहावं शतक) याच्या *किरातार्जुनीय*मध्ये अर्जुन आणि किरात (शिकारी) वेषातला शिव यांची लढत आहे. त्याचा विशेष म्हणजे अर्थाचं वजन आणि घनता.
+हा सुमारे चौदाशे वर्षांपूर्वीच्या एका श्लोकाचा पहिला चरण आहे. सगळा श्लोक चौकटीत मांडला, तर तो *डावीकडून, उजवीकडून, वरून आणि खालून* सारखाच वाचता येतो. आणि त्याला अर्थही आहे! कवी आहे *भारवी*.
 
-माघ (सातवं शतक) याचं *शिशुपालवध* जाणूनबुजून सर्व काही दाखवणारं काव्य आहे, त्यात शब्द-कसरतींचाही एक प्रसिद्ध सर्ग आहे.
+कालिदासानंतरच्या कवींसमोर एक मोठी अडचण होती. त्याच्यापेक्षा वेगळं करायचं तरी काय? तीन कवींनी तीन उत्तरं शोधली:
 
-श्रीहर्षाचं (बारावं शतक) *नैषधीयचरित* नल आणि दमयंतीच्या प्रेमावर आहे, पण इतकं पांडित्यपूर्ण की टीकेशिवाय वाचणं कठीण. त्याला "विद्वानांचं काव्य" म्हटलं गेलं.
+⚖️ *भारवी*: कमी शब्दांत जास्त अर्थ. "घाईत काही करू नये" ही प्रसिद्ध ओळ त्याचीच.
+📚 *माघ*: शब्दांचा खजिना. त्याचे नऊ सर्ग वाचले की नवा शब्दच उरत नाही, असं म्हणायचे.
+🦢 *श्रीहर्ष*: नल-दमयंतीची प्रेमकथा, पण इतकी पांडित्यपूर्ण की विद्वानांनाही घाम फुटायचा.
 
-हे पाच महाकाव्यांचं मोठं कुटुंब आहे. त्यातून कवीची खरी परीक्षा होत असे.`,
-      thought: 'कसोटीला लावणारं अवघड काम तुम्हाला प्रेरणा देतं, की दमवतं?',
+आणि रसिकांची चेष्टा बघा: "भारवीचं तेज कुठवर? माघ येईपर्यंत!" (माघ म्हणजे कवीही, आणि थंडीचा महिनाही. 😄)
+
+चौकट पानावर आहे. चारही दिशांनी वाचून पाहा.`,
+      thought: 'काव्याने मनाला स्पर्श करावा, की थक्क करावं? तुम्हाला काय जास्त आवडतं?',
     },
     en: {
-      title: 'The Mahākāvya Masters',
-      tagline: 'Bhāravi, Māgha, Śrīharṣa: the test after Kālidāsa.',
-      body: `There is a famous Sanskrit verse:
+      title: 'The Epic Poets',
+      tagline: 'A verse that you can read in four directions.',
+      body: `Read this line:
 
-_upamā kālidāsasya bhāraver artha-gauravam ।_
-_daṇḍinaḥ pada-lālityaṃ māghe santi trayo guṇāḥ ॥_
-"For simile, Kālidāsa; for weight of meaning, Bhāravi; for grace of phrase, Daṇḍin; but in Māgha all three virtues meet."
+*de vā kā ni ni kā vā de*
 
-It is a playful traditional scale for ranking poets.
+Now read it from right to left. It is the same line!
 
-Bhāravi (sixth century) wrote the *Kirātārjunīya*, the combat of Arjuna with Śiva disguised as a hunter. It is prized for the gravity and density of its meaning.
+It is the first quarter of a verse some fourteen centuries old. Set the whole verse out in a square, and it reads the same *from the left, the right, the top and the bottom*. And it has a meaning too! The poet is *Bhāravi*.
 
-Māgha (seventh century) answered with the *Śiśupālavadha*, consciously built to display every excellence, including a famous canto of verbal and metrical acrobatics.
+Poets after Kālidāsa had a real problem. What could they do that he had not done? Three of them found three answers:
 
-Śrīharṣa (twelfth century) wrote the *Naiṣadhīyacarita* on Nala and Damayantī, so learned that few can follow it without a commentary. It was called the "scholar's poem".
+⚖️ *Bhāravi*: few words, much meaning. The famous line “never act in haste” is his.
+📚 *Māgha*: a treasure house of words. After nine of his cantos, people said, no new word is left.
+🦢 *Śrīharṣa*: the love story of Nala and Damayantī, so learned that even scholars had to sweat.
 
-With Kālidāsa's two, these make the five canonical mahākāvyas, the form on which a poet was finally judged.`,
-      thought: 'Does a very demanding task inspire you, or wear you out?',
+And readers had their jokes: “How long does Bhāravi’s light last? Until Māgha comes!” (Māgha is the poet, and also a cold winter month. 😄)
+
+The square is on the page. Try reading it in all four directions.`,
+      thought: 'Should poetry touch us or amaze us? Which do you enjoy more?',
     },
   },
+
 
   '/kavya-poets/dandin/': {
     mr: {
