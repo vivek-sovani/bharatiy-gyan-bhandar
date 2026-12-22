@@ -18,7 +18,8 @@ export type Force = {
 export type StoryFigureId = 
   | 'eclipse' | 'lineage' | 'polygon' | 'rediscovery'
   | 'charm' | 'strata' | 'balance' | 'routes'
-  | 'surrounded' | 'limbs';
+  | 'surrounded' | 'limbs'
+  | 'roads' | 'sealed';
 
 export type TopicContext = {
   hook: string;
@@ -527,6 +528,169 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Indian Antiquary, vol. 60: a critique of the rainfall reading', href: 'https://jainqq.org/explore/032552/133' },
       { text: 'Wikipedia: R. Shamasastry', href: 'https://en.wikipedia.org/wiki/R._Shamasastry' },
       { text: 'Wikipedia: Arthashastra', href: 'https://en.wikipedia.org/wiki/Arthashastra' },
+    ],
+  },
+  'arthashastra/shukra': {
+    hook: 'Divide a kingdom’s yearly income into twenty-four coins. The Śukranīti gives the king just one of them for himself. Tap a coin to see where the rest go.',
+    story: [
+      {
+        figure: 'roads',
+        label: 'The problem',
+        title: 'After the conquest comes the work',
+        body: 'Books on kingship love wars and alliances. The Śukranīti asks what happens on an ordinary day. How wide should the king’s road be? Thirty cubits for the best, twenty for the middling, fifteen for the poorest. Where will travellers sleep? In strong rest-houses with water beside them. Who gets paid, how much, and what happens when a servant falls ill?',
+      },
+      {
+        figure: 'strata',
+        label: 'The people',
+        title: 'An old name on a later book',
+        body: 'Tradition knows Śukra, also called Uśanas, as the teacher of the asuras and a master of statecraft. His school is old: Kauṭilya quotes its views and argues with them. The book we have says it is a shortened version of that ancient teaching. But the original is lost, and many scholars think the text in our hands was put together far later. We do not know who wrote it.',
+      },
+      {
+        figure: 'sealed',
+        label: 'The new idea',
+        title: 'Get it in writing',
+        body: 'People forget and make mistakes, so nothing should rest on spoken orders. An officer must not act without the king’s written order, and the king must not give an order without writing it. The book calls both of them thieves if they do. The best document is the one that carries the king’s own hand and seal. The king too has a job here: Brahmā made him the people’s servant, and taxes are his wages.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Famous as ancient, then questioned',
+        body: 'Gustav Oppert printed the Sanskrit text at Madras in 1882, convinced that it was very old. Benoy Kumar Sarkar translated it in 1914, and the art historian Ananda Coomaraswamy quoted its rules for making images of the gods. Then in 1962 Lallanji Gopal argued that it was a nineteenth-century work. A 2020 study also places it around 1800.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Politics',
+        weight: 3,
+        headline: 'A court that runs on paper',
+        points: [
+          { text: 'The text describes a chain of approval: ministers add their remarks to a document, the king writes that he has seen and accepted it, and seals are placed at the end.', evidence: 'documented' },
+          { text: 'Rules as detailed as these suggest an author who knew the inside of a working government office.', evidence: 'inferred' },
+          { text: 'If the text belongs to about 1800, it was written as Indian kingdoms were weakening and the East India Company was taking over. Satish Deodhar reads it as a book of exactly that moment.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and economy',
+        weight: 3,
+        headline: 'Save half, and count everything',
+        points: [
+          { text: 'Half of the year’s income goes to the treasury. The other half covers the army, village heads, officers, charity, public enjoyment and the king.', evidence: 'documented' },
+          { text: 'It ranks reserves by how long they would last. Enough for twelve years is a low level; enough for thirty is a good one.', evidence: 'documented' },
+          { text: 'Saving on this scale makes sense where war or a failed harvest could wipe out a year’s income.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Rules for those who serve',
+        points: [
+          { text: 'After forty years of service, a person receives half pay for life without working. If they die, it passes to the family.', evidence: 'documented' },
+          { text: 'A sick servant is still paid three quarters of the wage. Regular workers get fifteen days’ leave a year.', evidence: 'documented' },
+          { text: 'No one becomes a Brāhmaṇa, Kṣatriya, Vaiśya or Śūdra by birth alone, it says; qualities and deeds decide.', evidence: 'documented' },
+          { text: 'Gopal found the service rules so close to those of the Company and the British civil service that he used them to argue for a late date.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Technology',
+        weight: 2,
+        headline: 'A recipe for gunpowder',
+        points: [
+          { text: 'It gives a formula: four, five or six parts of saltpetre to one of sulphur and one of charcoal.', evidence: 'documented' },
+          { text: 'It describes two kinds of gun. Small ones are carried by soldiers, and large ones move on wheels.', evidence: 'documented' },
+          { text: 'At least these passages must come from a time when guns were familiar in India.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and ritual',
+        weight: 2,
+        headline: 'Gods with exact proportions',
+        points: [
+          { text: 'Images of the gods are of three kinds: calm and seated in yoga (sāttvika), adorned and riding a mount (rājasika), or fierce and fighting demons (tāmasika).', evidence: 'documented' },
+          { text: 'An image is beautiful when its limbs follow the measurements in the śāstra, it says.', evidence: 'documented' },
+          { text: 'Putting the name of Śukra, teacher of the asuras, on the book gave it the authority of a very old tradition.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and roads',
+        weight: 1,
+        headline: 'Roads that hold a realm together',
+        points: [
+          { text: 'Royal roads come in three widths: thirty, twenty and fifteen cubits. Every village should have roads ten cubits wide.', evidence: 'documented' },
+          { text: 'Rest-houses for travellers should be strongly built and have a tank of water.', evidence: 'documented' },
+          { text: 'Traders, soldiers and tax collectors would all have used the same roads, so their care was in the state’s own interest.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Many officers, and orders that were easily forgotten or denied',
+        'Armies and guns that cost more every year',
+        'Servants who had to be kept loyal and honest',
+      ],
+      idea: 'A kingdom is an office. Write every order down, save half the income, and pay fairly those who serve, the king included',
+      changed: [
+        'Statecraft came to cover wages, leave, roads and records',
+        'From 1882 it became famous as proof of an ancient science of government',
+        'The debate over its date taught historians to test such claims',
+      ],
+    },
+    timeline: {
+      title: 'When was it written? The scholars disagree',
+      note: 'The first three bars show where different scholars have placed the text. Some have gone further back still, to the Gupta age or earlier.',
+      range: [1000, 2000],
+      lives: [
+        { name: 'Early medieval', from: 1000, to: 1200, dates: '11th–12th c.', note: 'How many historians have used the text' },
+        { name: 'After guns arrived', from: 1500, to: 1700, dates: '16th c. or later', note: 'Rajendralal Mitra: not older than the 16th century' },
+        { name: 'A modern text', from: 1780, to: 1860, dates: 'c. 1800 or later', note: 'Lallanji Gopal, 1962; Satish Deodhar, 2020' },
+        { name: 'Printed and translated', from: 1882, to: 1914, dates: '1882–1914', note: 'Oppert’s edition; Sarkar’s English translation' },
+      ],
+      meanwhile: [
+        { year: 1526, when: '1526', text: 'Babur uses cannon at the first battle of Panipat' },
+        { year: 1674, when: '1674', text: 'Shivaji is crowned at Raigad' },
+        { year: 1757, when: '1757', text: 'The East India Company wins at Plassey' },
+        { year: 1818, when: '1818', text: 'Peshwa rule ends; the Company controls most of India' },
+        { year: 1909, when: '1909', text: 'The rediscovered Arthaśāstra is printed' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Śukrācārya write it?',
+        answer: 'Tradition gives him the credit, and there really was an old school of statecraft in his name; Kauṭilya argues with it. But the book itself claims only to be a shortened version, and the original has not survived. Estimates for the present text run from the Gupta age to the nineteenth century, and studies since 1962 have made a strong case for a late date.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Does it prove that ancient India had guns?',
+        answer: 'Oppert thought so in 1880. The passages on guns and gunpowder are certainly in the text. But a text whose date is unknown cannot prove how old guns are. Most historians reason the other way round: because it describes guns, these parts at least must be late.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did workers really get sick pay and pensions?',
+        answer: 'The rules are there, and they are remarkable: three quarters pay in sickness, yearly leave, half pay after forty years. But the text tells a king what he should do. We have not found records showing that a particular kingdom followed these rules.',
+        evidence: 'inferred',
+      },
+    ],
+    texts: [
+      { name: 'Śukranīti', by: 'Author unknown; credited to Śukra', note: 'Also called Śukranītisāra. Four chapters, the last in several parts, and a supplement.' },
+      { name: 'Arthaśāstra', by: 'Kauṭilya', note: 'Quotes the older school of Uśanas, that is Śukra, and disagrees with it.' },
+      { name: 'Śukranītisāra, first printed edition', by: 'Gustav Oppert, Madras, 1882', note: 'The Sanskrit text on which later work is based.' },
+      { name: 'The Śukranīti in English', by: 'Benoy Kumar Sarkar, 1914', note: 'Still the standard translation.' },
+    ],
+    sources: [
+      { text: 'Śukranīti, chapter 1: the king, income and roads (English translation)', href: 'https://www.wisdomlib.org/hinduism/book/shukra-niti-by-shukracharya/d/doc1238849.html' },
+      { text: 'Śukranīti, chapter 2: officers, documents and wages (English translation)', href: 'https://www.wisdomlib.org/hinduism/book/shukra-niti-by-shukracharya/d/doc1238850.html' },
+      { text: 'Śukranīti, chapter 4.7: the army and gunpowder (English translation)', href: 'https://www.wisdomlib.org/hinduism/book/shukra-niti-by-shukracharya/d/doc1238858.html' },
+      { text: 'Satish Deodhar, Shukranitisara: a political economy text at the cusp of Indian kingdoms and colonial rule (IIM Ahmedabad, 2020)', href: 'https://www.iima.ac.in/sites/default/files/rnpfiles/18274807782020-08-02.pdf' },
+      { text: 'Lallanji Gopal, The Śukranīti: a nineteenth-century text (1962)', href: 'https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sukraniti-a-nineteenthcentury-text/653C3801D9D1B90F90525AD31519A69C' },
+      { text: 'Hiram Woodward, Coomaraswamy, Sarkar and the Śukranīti (2023)', href: 'https://arthistoriography.wordpress.com/wp-content/uploads/2023/10/woodward.pdf' },
+      { text: 'Labour relations in the Śukranīti (IGNCA)', href: 'https://ignca.gov.in/PDF_data/Labour_Relation_in_Sukraniti.pdf' },
+      { text: 'Ananda Coomaraswamy, The Aims of Indian Art, on the three kinds of image', href: 'https://renaissance.aurosociety.org/the-aims-of-indian-art-part-3/' },
+      { text: 'Wikipedia: Shukra-Niti', href: 'https://en.wikipedia.org/wiki/Shukra-Niti' },
     ],
   },
 };

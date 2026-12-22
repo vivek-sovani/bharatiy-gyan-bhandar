@@ -135,23 +135,39 @@ Kāmandaka is more openly moral than Kauṭilya. He insists that politics stay w
   '/arthashastra/shukra/': {
     mr: {
       title: 'शुक्रनीती',
-      tagline: 'नगर, नाणी, वैद्य आणि घोडे. राज्यकारभाराचा रोजचा व्यवहार.',
-      body: `शुक्राचार्य म्हणजे असुरांचे गुरू, तेच ज्यांच्याकडे मृतसंजीवनी विद्या असल्याची कथा परंपरेत आहे. त्यांच्या नावावर जो *शुक्रनीती* ग्रंथ आहे, तो मात्र प्रत्यक्षात खूप नंतरचा आहे. सध्याचं स्वरूप बहुधा मध्ययुगीन आहे, त्यात जुनं साहित्यही मिसळलेलं आहे. त्याचा काळ सातव्या शतकापासून एकोणिसाव्या शतकापर्यंत कुठेही मानला गेला आहे, आणि हा वाद आजही मिटलेला नाही.
+      tagline: 'राजाही नोकरच, आणि कर हा त्याचा पगार!',
+      body: `समजा, राज्याचं वर्षाचं उत्पन्न चोवीस रुपये आहे. त्यातले राजाने स्वतःवर किती खर्च करावेत? *शुक्रनीती*चं उत्तर आहे: फक्त एक.
 
-पण त्याची व्याप्ती वादातीत आहे. यात नगराची रचना, रस्ते आणि बाजार, कारागीर संघ, नाण्यांची आणि धातूंची परीक्षा, वैद्यांची पात्रता आणि घोडे-हत्ती विकत घेताना त्यांची तपासणी, असं सगळं येतं.
+बारा रुपये थेट तिजोरीत. सहा सैन्याला. दोन गावच्या प्रमुखांना. एक दानधर्माला, एक लोकांच्या करमणुकीला, एक अधिकाऱ्यांना. आणि उरलेला एक राजाला.
 
-कौटिल्य राज्यनीतीत अचूक आहे, कामंदक परराष्ट्र धोरणात. शुक्रनीती मात्र रोजच्या कारभारातली खडा-न-खडा माहिती देते. पहिल्या अध्यायात अधिकाऱ्यांचा लाचखोरपणा आणि पक्षपात यांवरही सरळ चर्चा आहे.`,
-      thought: 'तुमच्या शहरातलं कोणतं रोजचं काम सरकार नीट करतं, ज्याची आपण फारशी दखलही घेत नाही?',
+नोकरांसाठीचे नियम तर वाचून आश्चर्यच वाटतं:
+
+▪️ आजारी पडला, तर पाऊण पगार.
+▪️ वर्षाला पंधरा दिवसांची रजा.
+▪️ चाळीस वर्षं सेवा झाली, की घरी बसून जन्मभर अर्धा पगार.
+
+आणि हुकूम? तो लेखीच हवा. लेखी आज्ञेशिवाय काम करणारा अधिकारी आणि तोंडी हुकूम सोडणारा राजा, दोघेही *चोर*, असं यात चक्क म्हटलं आहे.
+
+हे खरंच शुक्राचार्यांनी लिहिलं का? श्रेय त्यांनाच दिलं जातं. पण आज हाती असलेला ग्रंथ बराच नंतरचा आहे. काही अभ्यासकांच्या मते तर तो फक्त दोनशे वर्षांपूर्वीचा आहे. म्हणजे कंपनी सरकार येत असताना, चांगलं राज्य कसं असावं हे कोणीतरी जुन्या गुरूंच्या नावाने लिहून ठेवलं असेल का? वाद अजून मिटलेला नाही.`,
+      thought: 'तुमच्या घरच्या चोवीस रुपयांपैकी किती शिलकीत जातात, आणि किती स्वतःवर खर्च होतात?',
     },
     en: {
       title: 'Śukra-nīti',
-      tagline: 'Towns, coins, physicians and horses: the everyday business of rule.',
-      body: `Śukrācārya is the preceptor of the asuras, the figure tradition credits with the life-restoring Mṛtasañjīvanī vidyā. The *Śukra-nīti* that bears his name is in fact much later. The surviving form is probably medieval, with older material folded in. Scholars have placed it anywhere from the seventh to the nineteenth century, and the debate is not settled.
+      tagline: 'The king is a servant too, and taxes are his wages.',
+      body: `Suppose a kingdom earns twenty-four rupees a year. How many may the king spend on himself? The *Śukra-nīti* answers: just one.
 
-Its range, however, is beyond dispute. It covers how a town is laid out, roads and markets, the regulation of guilds, the testing of coins and metals, the qualifications of physicians, and how horses and elephants are bought and examined.
+Twelve go straight into the treasury. Six to the army. Two to the village heads. One to charity, one for the people’s enjoyment, one to the officers. And the last one to the king.
 
-Where Kauṭilya is sharp on statecraft and Kāmandaka on foreign policy, the Śukra-nīti is the book of day-to-day administration. Its opening chapter also speaks plainly about bribery, favouritism and abuse of office, and how to remedy them.`,
-      thought: 'Which everyday service in your city works well enough that nobody notices it?',
+Its rules for those who serve are just as surprising:
+
+▪️ If you fall ill, three quarters of your pay.
+▪️ Fifteen days’ leave every year.
+▪️ After forty years of service, half pay for life.
+
+And orders must be in writing. An officer who acts without a written order, and a king who gives one only by word of mouth, are both called *thieves*.
+
+Did Śukrācārya, teacher of the asuras, really write this? Tradition gives him the credit. But the book we have is much later, and some scholars think it is only about two hundred years old. Could someone, watching the East India Company take over, have set down what good government should look like, in the name of an ancient teacher? The debate is still open.`,
+      thought: 'Out of every twenty-four rupees in your home, how many are saved, and how many do you spend on yourself?',
     },
   },
 

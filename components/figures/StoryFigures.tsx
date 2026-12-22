@@ -153,6 +153,35 @@ function LimbsFigure() {
   );
 }
 
+function RoadsFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      {[[12, 36], [62, 24], [100, 18]].map(([y, h]) => (
+        <g key={y}>
+          <rect x={14} y={y - 6} width={172} height={h} fill="var(--gold)" fillOpacity={0.3} />
+          <line x1={14} y1={y - 6} x2={186} y2={y - 6} {...line} />
+          <line x1={14} y1={y - 6 + h} x2={186} y2={y - 6 + h} {...line} />
+          <line x1={14} y1={y - 6 + h / 2} x2={186} y2={y - 6 + h / 2} {...faint} strokeDasharray="8 6" />
+        </g>
+      ))}
+      <path d="M140 34 v-13 l13 -9 l13 9 v13 Z" fill="var(--paper-elev)" stroke="currentColor" strokeWidth={1.5} />
+      <path d="M150 34 v-8 h6 v8 Z" fill="currentColor" fillOpacity={0.7} />
+    </svg>
+  );
+}
+
+function SealedFigure() {
+  return (
+    <svg viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M48 10 h104 v92 q-26 10 -52 0 t-52 0 Z" fill="var(--gold)" fillOpacity={0.2} stroke="currentColor" strokeWidth={1.5} />
+      {[26, 38, 50, 62].map((y, i) => <line key={y} x1={62} y1={y} x2={i === 3 ? 104 : 138} y2={y} {...faint} />)}
+      <circle cx={126} cy={80} r={15} fill="currentColor" fillOpacity={0.75} stroke="currentColor" />
+      <circle cx={126} cy={80} r={9} fill="none" stroke="var(--paper-elev)" strokeWidth={1.5} strokeDasharray="3 2" />
+      <path d="M62 84 q8 -12 13 0 t13 -2 t10 0" {...line} />
+    </svg>
+  );
+}
+
 export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   eclipse: EclipseFigure,
   lineage: LineageFigure,
@@ -164,4 +193,6 @@ export const STORY_FIGURES: Record<StoryFigureId, React.ComponentType> = {
   routes: RoutesFigure,
   surrounded: SurroundedFigure,
   limbs: LimbsFigure,
+  roads: RoadsFigure,
+  sealed: SealedFigure,
 };

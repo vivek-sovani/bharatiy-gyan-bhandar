@@ -1,7 +1,7 @@
 // Detail content for each section page.
 // All copy is original synthesis for an educational platform.
 
-export type Shloka = { deva: string; trans: string; cite: string };
+export type Shloka = { deva: string; trans: string; cite: string; label?: string };
 
 export type SectionAspect = { name: string; deva?: string; desc: string };
 
@@ -1031,19 +1031,20 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
         ],
       },
       {
-        id: 'shukra', title: 'Śukra-nīti', deva: 'शुक्रनीति', epithet: 'The mythical kingbook',
-        meta: ['Attributed to Śukrācārya', '4 chapters', 'Practical breadth'],
-        summary: 'A late compendium that opens the catalogue beyond Kauṭilya — covers everything from town-planning to the assay of metals, from the duties of physicians to the management of elephants and horses. Its precise date is contested; its practical breadth is not.',
-        facets: ['Late compendium', 'Civic admin', 'Town & guild'],
+        id: 'shukra', title: 'Śukra-nīti', deva: 'शुक्रनीति', epithet: 'The everyday running of a realm',
+        meta: ['Credited to Śukrācārya', '4 chapters and a supplement', 'Date debated; possibly c. 1800'],
+        summary: 'A handbook for the working day of a kingdom: how to divide the income, how wide to build the roads, why every order must be in writing, what a sick servant should be paid. Tradition credits it to Śukrācārya, but the text we have is far later, and several scholars place it around 1800.',
+        opening: { deva: 'स्वभागभृत्या दास्यत्वे प्रजानां च नृपः कृतः ।\nब्रह्मणा स्वामिरूपस्तु पालनार्थं हि सर्वदा ॥', trans: '“Brahmā made the king a servant of the people, with his share of their income as wages. He has the form of a master, but only so that he may always protect them.”', cite: 'Śukranīti · chapter 1 (about verse 187; numbering varies by edition)', label: 'A key verse' },
+        facets: ['Budget', 'Written orders', 'Wages and leave'],
         explanation: [
-          'The Śukra-nīti is attributed to Śukrācārya, the mythical preceptor of the asuras, but its real composition is much later — the surviving recension is probably mediaeval, with much earlier material folded in. The text reads as a working encyclopedia of administrative practice: how a town is laid out, how guilds are regulated, how physicians and metallurgists are licensed, how horses and elephants are bought, examined and maintained.',
-          'Where Kauṭilya is precise about statecraft and Kāmandaka about foreign policy, the Śukra-nīti is broad. Its concerns include the everyday governance that the older texts often skip — the assay of coins, the inspection of wells, the regulation of physicians’ fees, the qualifications of artisans. Its date and authorship remain disputed; its practical reach as a courtly handbook does not.',
+          'The Śukra-nīti carries the name of Śukrācārya, the teacher of the asuras, and says it is a shortened version of his older work. That original is lost. Estimates for the present text run from the Gupta age to the nineteenth century, and studies since 1962 have argued strongly for a late date.',
+          'Where Kauṭilya is best known for strategy and Kāmandaka for policy between kings, the Śukra-nīti stays close to daily government: income and savings, roads and rest-houses, documents and seals, and the pay, leave and pensions of those who serve.',
         ],
         aspects: [
-          { name: 'Civic administration', deva: 'नगर-शासन', desc: 'Town-planning, the layout of roads and markets, the regulation of guilds, the operation of municipal officers. The fullest treatment of urban government in the Indic political corpus.' },
-          { name: 'Technical inspection', deva: 'परीक्षा', desc: 'Detailed protocols for examining the qualifications of physicians, the purity of metals, the soundness of horses and elephants, the workmanship of artisans. The text treats licensure as a state function.' },
-          { name: 'Disputed dating', deva: 'विवादित-काल', desc: 'The text’s composition has been placed anywhere from the seventh to the nineteenth century. Most modern scholars accept a mediaeval core with significant later interpolation.' },
-          { name: 'Ethics of office', deva: 'राज-धर्म', desc: 'The opening chapter is a sustained meditation on the moral qualifications of rulers and officials — bribery, favouritism, abuse of office and their remedies. Closer in tone to dharma-śāstra than Kauṭilya.' },
+          { name: 'Income and savings', deva: 'कोश', desc: 'Half the year’s income goes to the treasury. The army takes a quarter, and the king’s own expenses only one part in twenty-four.' },
+          { name: 'Written orders', deva: 'लेख्य', desc: 'No officer may act without a written order, and the king may not command without one. The best document bears the king’s own hand and seal.' },
+          { name: 'Those who serve', deva: 'भृत्य', desc: 'Three quarters pay during sickness, fifteen days’ leave a year, and half pay for life after forty years of service.' },
+          { name: 'Images of the gods', deva: 'प्रतिमा', desc: 'Calm, adorned or fierce: images are of three kinds, and each limb must follow the measurements laid down in the śāstra.' },
         ],
       },
       {

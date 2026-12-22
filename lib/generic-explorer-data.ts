@@ -260,7 +260,7 @@ export const GENERIC_EXPLORERS: Record<string, GenericConfig> = {
           { id: 'kautilya', a: -350, b: 250 },
           { id: 'manu-raja', a: -200, b: 200 },
           { id: 'kamandaka', a: 600, b: 800 },
-          { id: 'shukra', a: 1000, b: 1600 },
+          { id: 'shukra', a: 1000, b: 1850 },
         ],
         seers: [seer('kautilya', -320)],
       },

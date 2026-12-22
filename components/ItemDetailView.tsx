@@ -1,5 +1,6 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import type { SectionDetail, SectionItem } from '@/lib/section-data';
 import { SECTION_DETAILS as DETAILS_EN } from '@/lib/section-data';
@@ -9,8 +10,14 @@ import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
 import { CornerOrn, Glyph } from './Ornaments';
+import KingsPurse from './KingsPurse';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
+
+const GLANCES: Record<string, ReactNode> = {
+  'arthashastra/kautilya': <StateCircle />,
+  'arthashastra/shukra': <KingsPurse />,
+};
 
 export default function ItemDetailView({
   slug,
@@ -49,7 +56,7 @@ export default function ItemDetailView({
       {item.opening ? (
         <>
           <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>
-            {t('detail.the_opening')}
+            {item.opening.label ?? t('detail.the_opening')}
           </div>
           <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
             <CornerOrn className="tl" />
@@ -122,7 +129,7 @@ export default function ItemDetailView({
               </div>
               <h2>
                 {lang === 'mr'
-                  ? `${item.title} चे प्रमुख घटक`
+                  ? `${item.title}: ठळक गोष्टी`
                   : `Inside ${item.title}`}
               </h2>
             </div>
@@ -260,7 +267,7 @@ export default function ItemDetailView({
       {context ? (
         <TopicWorld
           ctx={context}
-          glance={topic === 'arthashastra/kautilya' ? <StateCircle /> : undefined}
+          glance={GLANCES[topic]}
           source={openingVerse}
           working={working}
           workingLabel={lang === 'mr' ? 'मुख्य पैलू' : 'Key aspects'}

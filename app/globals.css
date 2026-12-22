@@ -4940,4 +4940,10 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .wheel-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; color: var(--ink-soft); }
 .wheel-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .wheel-legend i { width: 0.8rem; height: 0.8rem; }
+.purse-svg { max-width: 24rem; }
+.purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
+.purse-coin.is-on { fill-opacity: 0.95; }
+.purse-rim { fill: none; stroke: var(--paper-elev); stroke-opacity: 0.7; stroke-dasharray: 2 3; }
+.wheel-panel .purse-sum { font-family: var(--font-display); font-size: 1.9rem; line-height: 1.3; color: var(--maroon); margin: 0.3rem 0 0.4rem; }
+.purse-panel { min-height: 9rem; }
 @media (max-width: 800px) { .wheel-svg { max-width: 21rem; } .wheel-panel { min-height: 0; margin-bottom: 1rem; } }
