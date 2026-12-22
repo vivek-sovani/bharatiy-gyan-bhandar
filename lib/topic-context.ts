@@ -2292,4 +2292,159 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Women poets in Sanskrit (Triveni Journal)', href: 'https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc71234.html' },
     ],
   },
+  'kavya-poets/kalidasa': {
+    hook: 'Kālidāsa took an old story that everyone knew and changed only a few things: a bee, a ring, a curse, a fish. See the same five moments in the Mahābhārata and in his play.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'A name, seven works and nothing else',
+        body: 'He names himself in the prologues of his plays and stops there. No birthplace, no parents, no dates. Ujjain, Kashmir, Vidarbha and Bengal have all claimed him. What we can say with some safety comes from inscriptions, which show that he was already famous by 634.',
+      },
+      {
+        figure: 'court',
+        label: 'The people',
+        title: 'A shy poet among giants',
+        body: 'In his first play he asks why anyone should watch a new poet when there is Bhāsa. His answer is that everything old is not good, and everything new is not bad. His listeners were probably at a Gupta court of the fourth or fifth century, though he never names his king.',
+      },
+      {
+        figure: 'scales',
+        label: 'The new idea',
+        title: 'Leave a little unsaid',
+        body: 'Others pile up ornaments. He finds one comparison that fits exactly, and stops. When Śakuntalā leaves the forest, a fawn holds on to her dress and the creepers shed their leaves like tears. We are not told how sad it is. We simply see it.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'From palm leaf to Goethe',
+        body: 'Later poets imitated him and commentators explained him. In 1789 William Jones published Śakuntalā in English. Georg Forster turned that into German, and Goethe praised it in a famous short poem. In 1880 she sang in Marathi, in Kirloskar’s Saṅgīt Śākuntal.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'He praises kings, and shows them failing',
+        points: [
+          { text: 'The Raghuvaṃśa gives us ideal rulers. It ends with Agnivarṇa, who puts his foot out of a window for his people to see because he is too busy with pleasure to come out.', evidence: 'documented' },
+          { text: 'Many scholars place him under the Guptas, perhaps Candragupta II, who used the title Vikramāditya. There is no direct proof.', evidence: 'debated' },
+          { text: 'The curse makes the king innocent. A court poet may have wished to protect a royal hero.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Trade and wealth',
+        weight: 1,
+        headline: 'A rich age in the background',
+        points: [
+          { text: 'He describes busy city streets, jewels and imported silk, “cloth from China”, as familiar things.', evidence: 'documented' },
+          { text: 'In Śakuntalā the king refuses to seize the goods of a merchant lost at sea, and waits to see if there is an heir.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'What happened to her voice?',
+        points: [
+          { text: 'The Śakuntalā of the epic bargains and argues. The Śakuntalā of the play is gentler, though in court she does call the king a cheat.', evidence: 'documented' },
+          { text: 'Some modern readers see here a change in the ideal of womanhood. Romila Thapar has written a whole book on it.', evidence: 'debated' },
+          { text: 'The fisherman and the policemen speak their own Prakrit, and the police take a share of his reward for drink.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Craft and observation',
+        weight: 3,
+        headline: 'A poet who looks closely',
+        points: [
+          { text: 'Mountains seen from a flying chariot, a deer looking back as it runs, clouds over a river: his pictures come from careful watching.', evidence: 'documented' },
+          { text: 'He gives each mood its own metre. The Meghadūta uses only one, slow and swaying.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 2,
+        headline: 'Śiva at the threshold',
+        points: [
+          { text: 'All three plays begin with a prayer to Śiva, and Kumārasambhava tells of his marriage to Pārvatī.', evidence: 'documented' },
+          { text: 'He honours other gods too. In the Raghuvaṃśa the gods praise Viṣṇu at length.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Land and nature',
+        weight: 3,
+        headline: 'Forest and city',
+        points: [
+          { text: 'He writes about the Himalaya and about Ujjain with special love. Many think he lived in Ujjain for a time.', evidence: 'inferred' },
+          { text: 'Trees, deer and creepers are almost members of the family. Kaṇva asks the trees for leave before his daughter goes.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Old epics full of stories waiting to be told afresh',
+        'A learned court that loved plays and poems',
+        'Great poets before him, and a wish to be different',
+      ],
+      idea: 'Change a few things in an old tale, choose the exact image, and trust the listener',
+      changed: [
+        'He became the measure for every later Sanskrit poet',
+        'The ring and the curse are now part of the story for most Indians',
+        'Europe began to take Indian literature seriously',
+      ],
+    },
+    timeline: {
+      title: 'Kālidāsa through time',
+      note: 'His dates are an estimate. The inscriptions and the translations are dated.',
+      range: [100, 2000],
+      lives: [
+        { name: 'Bhāsa', from: 200, to: 350, dates: 'c. 3rd–4th c.', note: 'Kālidāsa names him as a famous elder' },
+        { name: 'Kālidāsa', from: 380, to: 460, dates: 'c. 4th–5th c.', note: 'Three plays, two epics and the Meghadūta' },
+        { name: 'Bāṇabhaṭṭa', from: 600, to: 660, dates: '7th c.', note: 'Praises his verses as sweet as honey-filled blossoms' },
+        { name: 'Mallinātha', from: 1350, to: 1450, dates: 'c. 14th–15th c.', note: 'The best-loved commentary on his poems' },
+      ],
+      meanwhile: [
+        { year: 473, when: '473', text: 'Mandasor inscription seems to echo his verses' },
+        { year: 634, when: '634', text: 'Aihole inscription names him' },
+        { year: 1789, when: '1789', text: 'William Jones’s Śakuntalā in English' },
+        { year: 1880, when: '1880', text: 'Saṅgīt Śākuntal on the Marathi stage' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Was Kālidāsa from Maharashtra?',
+        answer: 'Nobody knows. His Meghadūta begins on Rāmagiri, usually taken as Ramtek near Nagpur, and a lost work of his is said to have dealt with Kuntala in the Deccan. From this some scholars conclude that he visited or served the Vākāṭaka court of Vidarbha. Ujjain has at least as good a claim.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did he write exactly seven works?',
+        answer: 'Six are accepted by almost everyone: three plays, two epics and the Meghadūta. The seventh, Ṛtusaṃhāra, is disputed. Dozens of other works carry his name, and there may have been later poets called Kālidāsa. Many also think that he wrote only the first eight cantos of Kumārasambhava.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is he “the Shakespeare of India”?',
+        answer: 'William Jones used this comparison to introduce him to English readers, and it stuck. It tells us how highly he is regarded. But the two are very different, and Kālidāsa lived about eleven hundred years earlier.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Abhijñānaśākuntala', by: 'Kālidāsa', note: 'Begin here. The fourth act, her farewell, is the best loved.' },
+      { name: 'Meghadūta', by: 'Kālidāsa', note: 'A cloud, a map and a message.' },
+      { name: 'Raghuvaṃśa', by: 'Kālidāsa', note: 'Rāma’s family, from noble beginnings to a sorry end.' },
+      { name: 'Kumārasambhava', by: 'Kālidāsa', note: 'Pārvatī wins Śiva by her own effort.' },
+      { name: 'Vikramorvaśīya and Mālavikāgnimitra', by: 'Kālidāsa', note: 'A king and a nymph; a king and a dancer.' },
+    ],
+    sources: [
+      { text: 'Encyclopedia.com: Kālidāsa', href: 'https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kalidasa' },
+      { text: 'Wikipedia: Kālidāsa', href: 'https://en.wikipedia.org/wiki/Kalidasa' },
+      { text: 'Wikipedia: Shakuntala (play)', href: 'https://en.wikipedia.org/wiki/Shakuntala_(play)' },
+      { text: 'Śakuntalā from Vyāsa to Kālidāsa (Aarti Johri)', href: 'https://medium.com/@aarti.johri/the-unfolding-of-shakuntala-from-vyasa-to-kalidasa-3eeda3c8a427' },
+      { text: 'Abhijñānaśākuntala, course notes (NIOS)', href: 'https://www.nios.ac.in/media/documents/385-Natyakala/English/Th/Ch-10.pdf' },
+      { text: 'Kālidāsa’s works in Sanskrit (Sanskrit Documents)', href: 'https://sanskritdocuments.org/sanskrit/kalidasa/' },
+    ],
+  },
 };

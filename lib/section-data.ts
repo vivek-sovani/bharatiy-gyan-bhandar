@@ -1199,20 +1199,20 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     layout: 'tabs',
     items: [
       {
-        id: 'kalidasa', title: 'Kālidāsa', deva: 'कालिदास', epithet: 'The supreme poet',
-        meta: ['c. 4th–5th c. CE', 'Śakuntalā · Meghadūta · Raghuvaṃśa', 'Drama, epic & lyric'],
-        summary: 'By long consensus the greatest of all Sanskrit poets. Kālidāsa mastered every form — the play (Abhijñānaśākuntala), the lyric (Meghadūta), the courtly epic (Raghuvaṃśa, Kumārasambhava) — with a clarity and tenderness that became the standard against which all later poetry was measured. Of his life almost nothing certain is known; of his art, everything.',
-        opening: { deva: 'वागर्थाविव संपृक्तौ वागर्थप्रतिपत्तये ।\nजगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥', trans: '“To win the right understanding of word and meaning, I bow to the parents of the world — Pārvatī and the Supreme Lord — joined together as word and meaning are.”', cite: 'Raghuvaṃśa · 1.1' },
-        facets: ['Abhijñānaśākuntala', 'Meghadūta', 'Raghuvaṃśa'],
+        id: 'kalidasa', title: 'Kālidāsa', deva: 'कालिदास', epithet: 'The poet of the perfect comparison',
+        meta: ['c. 4th–5th c. CE', 'Śakuntalā · Meghadūta · Raghuvaṃśa'],
+        summary: 'For fifteen hundred years readers of Sanskrit have loved him best. He wrote plays, epics and the Meghadūta, and in all of them he says a great deal in a few quiet words. About the man himself we know almost nothing.',
+        opening: { deva: 'वागर्थाविव संपृक्तौ वागर्थप्रतिपत्तये ।\nजगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥', trans: '“I bow to Pārvatī and Śiva, the parents of the world, who are joined as closely as a word and its meaning. May they help me to understand both.”', cite: 'Raghuvaṃśa 1.1', label: 'How the Raghuvaṃśa begins' },
+        facets: ['Śakuntalā', 'Meghadūta', 'Similes'],
         explanation: [
-          'Kālidāsa (c. fourth–fifth century CE) is, by a consensus that has lasted fifteen hundred years, the supreme poet of the Sanskrit language. Almost nothing certain is known of his life — tradition places him at the court of a king Vikramāditya, probably the Gupta emperor Candragupta II — but his seven surviving works define the classical ideal. He wrote three plays (the Abhijñānaśākuntala, the Vikramorvaśīya and the Mālavikāgnimitra), two great courtly epics (the Raghuvaṃśa and the Kumārasambhava), and two lyric poems (the Meghadūta and the Ṛtusaṃhāra).',
-          'His Abhijñānaśākuntala — the recognition of Śakuntalā — is the most celebrated play in the language and the work that, in translation, astonished Goethe and the European Romantics. The Meghadūta (“cloud-messenger”), in which an exiled spirit asks a passing cloud to carry word to his beloved, founded a whole genre of messenger-poems. What sets Kālidāsa apart is not display but balance: an unforced perfection of simile (upamā), a deep feeling for nature and the seasons, and an emotional restraint that later poets admired but rarely matched.',
+          'His stories are old ones, taken from the epics and Purāṇas. What is new is the way he looks. A king hunting, a girl watering trees, a mother hearing that her daughter wants to marry an ascetic: he stops at the moment where feeling shows itself in a small gesture.',
+          'Nature is never mere scenery. Clouds, creepers and rivers take part in what people feel. His language is clear, so a beginner can enjoy him, and yet scholars have not finished with him. That is rare in Sanskrit court poetry, where being difficult was often a matter of pride.',
         ],
         aspects: [
-          { name: 'Abhijñānaśākuntala', deva: 'अभिज्ञानशाकुन्तल', desc: 'The recognition of Śakuntalā — the supreme Sanskrit play, on the love, loss and reunion of the king Duṣyanta and the hermitage-girl Śakuntalā.' },
-          { name: 'Meghadūta', deva: 'मेघदूत', desc: 'The “cloud-messenger” — an exiled yakṣa entrusts his love-message to a monsoon cloud, founding the dūta-kāvya genre of messenger-poems.' },
-          { name: 'The courtly epics', deva: 'रघुवंश · कुमारसंभव', desc: 'The Raghuvaṃśa (the dynasty of Raghu) and the Kumārasambhava (the birth of Kumāra) — the model mahākāvyas of the classical tradition.' },
-          { name: 'Upamā Kālidāsasya', deva: 'उपमा', desc: 'His simile became proverbial — “Kālidāsa for upamā” — shorthand for an aptness of comparison no later poet was thought to equal.' },
+          { name: 'Śakuntalā', deva: 'अभिज्ञानशाकुन्तल', desc: 'A girl of the forest, a king, a lost ring. The title means “Śakuntalā and the token of recognition”.' },
+          { name: 'Meghadūta', deva: 'मेघदूत', desc: 'A lonely yakṣa sends a cloud across India with a message for his wife.' },
+          { name: 'The two epics', deva: 'रघुवंश · कुमारसंभव', desc: 'One follows the kings of Rāma’s family. The other tells how Pārvatī won Śiva.' },
+          { name: 'His comparisons', deva: 'उपमा', desc: '“For simile, Kālidāsa,” says the old verse. They are short, exact and drawn from things that anyone can see.' },
         ],
       },
       {

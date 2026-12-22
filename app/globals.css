@@ -5053,6 +5053,11 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .known-deva { white-space: pre-line; margin-top: 0.75rem; font-size: 1.2rem; line-height: 1.6; color: var(--maroon); }
 .known-panel .poem-cite { margin-top: 0.35rem; font-size: 0.95rem; color: var(--ink-soft); }
 @media (max-width: 800px) { .known-panel { min-height: 0; } }
+.ring-seal { font-size: 15px; fill: var(--maroon); }
+.twice-panel { min-height: 19rem; }
+.twice-panel .is-play { margin-top: 1rem; color: var(--maroon); }
+.twice-play { border-left: 3px solid var(--gold); padding-left: 0.9rem; }
+@media (max-width: 800px) { .twice-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

@@ -18,6 +18,7 @@ import KingsPurse from './KingsPurse';
 import RasaMasks from './RasaMasks';
 import SecretWriting from './SecretWriting';
 import StoryNest from './StoryNest';
+import TwoShakuntalas from './TwoShakuntalas';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
 
@@ -31,6 +32,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya/natya': <RasaMasks />,
   'kavya/khanda': <CloudRoute />,
   'kavya/katha': <StoryNest />,
+  'kavya-poets/kalidasa': <TwoShakuntalas />,
 };
 
 export default function ItemDetailView({
