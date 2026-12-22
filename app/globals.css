@@ -5134,6 +5134,18 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .porch-panel { min-height: 18rem; }
 .porch-verse { white-space: pre-line; font-size: 1.15rem; line-height: 1.7; color: var(--maroon); margin: 0.7rem 0; }
 @media (max-width: 800px) { .porch-panel { min-height: 0; } }
+.temples-svg { max-width: 30rem; }
+.temples-svg text { font-size: 15px; fill: var(--ink-soft); }
+.temples-ground { stroke: var(--rule-strong); stroke-width: 2; }
+.temples-stone rect, .temples-stone path { fill: var(--paper-elev); stroke: var(--ink-soft); stroke-width: 2; stroke-linejoin: round; }
+.temples-mind rect, .temples-mind path { fill: none; stroke: var(--maroon); stroke-width: 2.5; stroke-dasharray: 5 4; stroke-linejoin: round; }
+.temples-thought { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1.5; }
+.temples-thought.is-on { fill: var(--gold); fill-opacity: 0.35; stroke: var(--gold); }
+.temples-moon { fill: var(--maroon); }
+.temples-man { fill: var(--maroon); }
+.temples-king { fill: var(--ink-soft); }
+.temples-panel { min-height: 14rem; }
+@media (max-width: 800px) { .temples-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

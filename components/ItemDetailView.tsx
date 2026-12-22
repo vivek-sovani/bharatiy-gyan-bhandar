@@ -21,6 +21,7 @@ import RasaMasks from './RasaMasks';
 import SecretWriting from './SecretWriting';
 import StoryNest from './StoryNest';
 import TwoShakuntalas from './TwoShakuntalas';
+import TwoTemples from './TwoTemples';
 import GitaGovindaNight from './GitaGovindaNight';
 import NoLipsTale from './NoLipsTale';
 import RoomForOneMore from './RoomForOneMore';
@@ -45,6 +46,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya-poets/dandin': <NoLipsTale />,
   'kavya-poets/jayadeva': <GitaGovindaNight />,
   'bhakti/alvars': <RoomForOneMore />,
+  'bhakti/nayanars': <TwoTemples />,
 };
 
 export default function ItemDetailView({

@@ -3521,4 +3521,156 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Bhakti (INFLIBNET e-books)', href: 'https://ebooks.inflibnet.ac.in/socp12/chapter/bhakti/' },
     ],
   },
+  'bhakti/nayanars': {
+    hook: 'A king builds a temple of stone. A poor man builds one in his mind. Both are ready on the same day. Which one does Śiva visit? Build them side by side and see.',
+    story: [
+      {
+        figure: 'scales',
+        label: 'The problem',
+        title: 'Who can afford a god?',
+        body: 'Kings showed their devotion in stone and gold. Learned men showed it in Sanskrit. What could a hunter offer, or a potter, a washerman, a fisherman?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Sixty-three, and hardly two alike',
+        body: 'Among the sixty-three Nāyaṉārs there are kings, Brahmins and merchants, and also a hunter, a potter, a washerman, a fisherman and a farm labourer. Three of them, Appar, Campantar and Cuntarar, wrote the hymns called the Tēvāram.',
+      },
+      {
+        figure: 'lute',
+        label: 'The new idea',
+        title: 'Serve with whatever you have',
+        body: '“My duty is only to serve,” sang Appar, and he went about with a small hoe, clearing weeds from temple courtyards. In these stories Śiva counts the love in a gift and never its price.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Sung every day by order of a king',
+        body: 'Around the year 1000 the hymns were collected. The Cōḻa king Rājarāja appointed forty-eight singers for them at his great temple in Thanjavur. In the twelfth century Cēkkiḻār told all the lives in one long poem, the Periya Purāṇam. Temple singers called ōtuvārs still sing the hymns.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'Royal temples and royal converts',
+        points: [
+          { text: 'Tradition says that Appar won a Pallava king over to Śiva, and that Campantar won over a Pāṇḍya king.', evidence: 'inferred' },
+          { text: 'Cōḻa kings made the hymns part of daily worship, and paid for it with land and grain.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Land and livelihood',
+        weight: 2,
+        headline: 'Every trade has its saint',
+        points: [
+          { text: 'The lives name occupations all the time: oil presser, weaver, toddy tapper, shepherd. Each serves Śiva through his own work.', evidence: 'documented' },
+          { text: 'Many hymns praise the watered rice fields of the Kāvēri, where the temples stood thickest.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Honoured in the story, stopped at the gate',
+        points: [
+          { text: 'Nantaṉār, a labourer from a caste treated as untouchable, longed to see Śiva and could not enter. At Tiruppuṅkūr, they say, the stone bull moved aside so that he could look in from outside.', evidence: 'inferred' },
+          { text: 'At Cidambaram he had to pass through fire before he was let in. Many readers today ask why the fire was needed at all.', evidence: 'debated' },
+          { text: 'Three of the sixty-three are women. The poet Kāraikkāl Ammaiyār gave up her beauty and sang as one of Śiva’s ghosts.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language and music',
+        weight: 2,
+        headline: 'Hymns with their own melodies',
+        points: [
+          { text: 'The Tēvāram hymns are arranged by paṇ, the old Tamil melody types. They are among the oldest sung music that India has kept.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and rivalry',
+        weight: 3,
+        headline: 'Hard words for Jains and Buddhists',
+        points: [
+          { text: 'Appar had been a Jain teacher before he turned to Śiva. The hymns attack Jains and Buddhists sharply.', evidence: 'documented' },
+          { text: 'A later legend says that thousands of Jains were impaled at Madurai. No inscription or Jain record of the time mentions it, and many historians doubt it.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Songs that made a map',
+        points: [
+          { text: 'The poets sang of more than 270 places. Those temples are still known as “places that have received a song”.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Costly temples, and many who were kept outside them',
+        'Rivalry with well-established Jains and Buddhists',
+        'A love of song in the Tamil country',
+      ],
+      idea: 'Śiva belongs to whoever loves him, and any honest gift will do',
+      changed: [
+        'Tamil hymns entered the daily worship of great temples',
+        'Ordinary trades got saints of their own',
+        'Tamil Śaivism had its scripture, and later its philosophy',
+      ],
+    },
+    timeline: {
+      title: 'From songs on the road to a scripture',
+      note: 'The dates of the saints are estimates, and scholars differ.',
+      range: [500, 1300],
+      lives: [
+        { name: 'Kāraikkāl Ammaiyār', from: 550, to: 610, dates: 'c. 6th c.', note: 'One of the earliest voices' },
+        { name: 'Appar and Campantar', from: 600, to: 680, dates: 'c. 7th c.', note: 'An old man and a boy who travelled together' },
+        { name: 'Cuntarar', from: 780, to: 840, dates: 'c. 8th–9th c.', note: 'First to list the saints' },
+        { name: 'Nampi Āṇṭār Nampi', from: 970, to: 1040, dates: 'c. 1000', note: 'Collects the hymns' },
+        { name: 'Cēkkiḻār', from: 1100, to: 1160, dates: '12th c.', note: 'Periya Purāṇam' },
+      ],
+      meanwhile: [
+        { year: 640, when: 'c. 640', text: 'Xuanzang in the Tamil country reports many Jains' },
+        { year: 700, when: 'c. 700', text: 'The Kailāsanātha temple at Kāñcī' },
+        { year: 1010, when: '1010', text: 'Rājarāja’s great temple at Thanjavur' },
+        { year: 1167, when: 'c. 1167', text: 'Basavaṇṇa, who honoured these saints, dies in Karnataka' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did the king really see Pūcalār?',
+        answer: 'The story was written down some four hundred years after the event it tells. What we do have is the king’s magnificent temple at Kāñcī, and at Tiruniṉṟavūr a temple to Śiva as “Lord of the heart”. The point of the story does not depend on dates.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Did Kaṇṇappar offer his own eyes?',
+        answer: 'In the legend the hunter sees blood flowing from the eye of the liṅga and gives his own eye to heal it. When the other eye bleeds, he puts his foot there to mark the spot and reaches for his second eye, and Śiva stops him. It is a story about love without limits. Nobody is meant to imitate it.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Is Māṇikkavācakar one of the sixty-three?',
+        answer: 'No, though many people think so. His Tiruvācakam is loved as much as any of the hymns, but his name is not on the list. Perhaps he lived after it was made. His date is still argued over.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Tēvāram', by: 'Appar, Campantar, Cuntarar', note: 'Nearly eight hundred hymns, in the first seven books of the canon.' },
+      { name: 'Tiruvācakam', by: 'Māṇikkavācakar', note: '“If this does not melt you, nothing will,” people say.' },
+      { name: 'Periya Purāṇam', by: 'Cēkkiḻār', note: 'The lives of the sixty-three.' },
+      { name: 'Tirumuṟai', by: 'many authors', note: 'The whole canon of Tamil Śaivism in twelve books.' },
+    ],
+    sources: [
+      { text: 'The history of Pūcalār (Shaivam.org)', href: 'https://shaivam.org/devotees/the-history-of-pusalar-nayanar' },
+      { text: 'Wikipedia: Pusalar', href: 'https://en.wikipedia.org/wiki/Pusalar' },
+      { text: 'Wikipedia: Kailasanathar Temple, Kanchipuram', href: 'https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram' },
+      { text: 'Wikipedia: Nayanars', href: 'https://en.wikipedia.org/wiki/Nayanars' },
+      { text: 'Wikipedia: Tirumurai', href: 'https://en.wikipedia.org/wiki/Tirumurai' },
+      { text: 'The religion and philosophy of Tēvāram (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/tevaram-religion-and-philosophy/d/doc421364.html' },
+    ],
+  },
 };

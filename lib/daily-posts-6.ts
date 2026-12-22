@@ -151,29 +151,50 @@ This is the legend of the first three *Āḻvārs*. The Āḻvārs were twelve p
   '/bhakti/nayanars/': {
     mr: {
       title: 'नायनार',
-      tagline: 'शिवाचे तिरसष्ठ तमिळ भक्त, आणि त्यांची गाणारी पावलं.',
-      body: `ज्या शतकांत आळवार विष्णूची गाणी गात फिरत होते, त्याच वाटांवर शिवभक्त संतही फिरत होते. त्यांना *नायनार* म्हणतात, आणि ते *तिरसष्ठ* आहेत.
+      tagline: 'मनात बांधलेलं मंदिर.',
+      body: `*पूसलार* नावाच्या एका गरीब माणसाला शिवाचं मंदिर बांधायचं होतं. पण पैसेच नव्हते. कोणी दिलेही नाहीत.
 
-त्यांची पदं *तिरुमुऱै* या बारा खंडांत संग्रहित आहेत. पहिले सात खंड म्हणजे *तेवारम्*. त्यात तीन कवी आहेत: *अप्पर*, जे आधी जैन होते आणि नंतर शिवभक्त झाले; *संबंदर*, बालसंत; आणि *सुंदरर*, ज्यांना शिवाचा सखा मानलं जातं.
+मग त्याने ठरवलं, *मनातच बांधू!*
 
-*माणिक्कवाचकर* यांचं *तिरुवाचकम्* या सगळ्यात हृदयस्पर्शी मानलं जातं. तमिळ परंपरेत म्हण आहे की ज्याचं मन तिरुवाचकमने हलत नाही, त्याला काहीच हलवू शकत नाही.
+🧱 मुहूर्त पाहून पाया घातला.
+🪨 रोज दगडावर दगड चढवला. एकेक खांब कोरला.
+🛕 शेवटी कळस चढवला, आणि प्रतिष्ठेचा दिवस ठरवला.
 
-बाराव्या शतकात *शेक्किऴार* यांनी सर्व तिरसष्ठ संतांची चरित्रं *पेरिय पुराणम्* मध्ये काव्यात लिहिली, आणि त्यांच्या कथा घराघरांत पोहोचल्या.`,
-      thought: 'भक्तीसाठी माणसाला आपला मार्ग बदलावा लागतो, असं अप्पर यांच्या उदाहरणातून तुम्हाला काय वाटतं?',
+नेमक्या त्याच दिवशी कांचीच्या राजाच्या भव्य दगडी मंदिराचीही प्रतिष्ठा होती.
+
+आदल्या रात्री शिव राजाच्या स्वप्नात आला. *"तुझा कार्यक्रम पुढे ढकल. उद्या मी पूसलारच्या मंदिरात जाणार आहे."*
+
+राजा ते मंदिर शोधत निघाला. गावात कोणालाच माहीत नव्हतं. शेवटी सापडला तो झाडाखाली डोळे मिटून बसलेला पूसलार. राजा त्याच्या पाया पडला.
+
+ही आख्यायिका आहे *नायनारांपैकी* एकाची. नायनार म्हणजे तमिळ प्रदेशातले त्रेसष्ट शिवभक्त. त्यांत राजे होते, तसे कुंभार, धोबी, कोळी आणि शेतमजूरही होते. त्यांच्यातले अप्पर म्हणायचे, *"सेवा करणं एवढंच माझं काम."* आणि खुरपं घेऊन मंदिराच्या अंगणातलं तण काढायचे.
+
+राजाचं म्हणून ओळखलं जाणारं मंदिर कांचीत आजही उभं आहे. पण गोष्ट सांगितली जाते ती पूसलारची.`,
+      thought: 'पैसे नसतानाही तुम्ही मनापासून काय देऊ शकता?',
     },
     en: {
       title: 'The Nāyaṉārs',
-      tagline: 'Sixty-three Tamil devotees of Śiva, and their singing feet.',
-      body: `In the very centuries when the Ālvārs wandered singing of Viṣṇu, devotees of Śiva were walking the same roads. They are the *Nāyaṉārs*, and there are *sixty-three* of them.
+      tagline: 'The temple built in the mind.',
+      body: `A poor man called *Pūcalār* wanted to build a temple for Śiva. But he had no money, and nobody would give him any.
 
-Their hymns fill the twelve books of the *Tirumuṟai*. The first seven are the *Tēvāram*, by three poets: *Appar*, who began as a Jain and became a devotee of Śiva; *Sambandar*, the boy-saint; and *Sundarar*, remembered as the friend of the Lord.
+So he decided: *I will build it in my mind!*
 
-*Māṇikkavācakar's* *Tiruvācakam* is held to be the most heart-melting of all. A Tamil saying goes that one who is not moved by it can be moved by nothing.
+🧱 He chose a lucky day and laid the foundation.
+🪨 Day after day he set stone upon stone, and carved each pillar.
+🛕 At last he put the pinnacle in place, and fixed a day for the consecration.
 
-In the twelfth century *Cēkkiḻār* told the lives of all sixty-three in verse, the *Periya-purāṇam*, and carried their stories into every Tamil home.`,
-      thought: 'Appar changed his path and found a new home. When has changing direction changed you?',
+On that very day the king of Kāñcī was to consecrate his own grand temple of stone.
+
+The night before, Śiva came to the king in a dream. *“Put yours off. Tomorrow I am going to Pūcalār’s temple.”*
+
+The king set out to look for it. Nobody in the village had heard of any temple. In the end he found only Pūcalār, sitting under a tree with his eyes closed. The king bowed at his feet.
+
+This is the legend of one of the *Nāyaṉārs*, the sixty-three devotees of Śiva in the Tamil country. There were kings among them, and also a potter, a washerman, a fisherman and a farm labourer. *“My duty is only to serve,”* said Appar, another of them, and he went about with a hoe, weeding temple courtyards.
+
+The temple that is taken to be the king’s still stands at Kāñcī. But the story people tell is Pūcalār’s.`,
+      thought: 'What can you give with all your heart, even when you have no money?',
     },
   },
+
 
   '/bhakti/sants/': {
     mr: {
