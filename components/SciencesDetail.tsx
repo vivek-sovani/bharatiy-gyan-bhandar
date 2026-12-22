@@ -34,7 +34,7 @@ export default function SciencesDetail({ id }: { id: string }) {
   const sourceVerse = (
     <aside className="sec-aside">
       <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>
-        {lang === 'mr' ? 'मूळ स्रोत' : 'The source, quoted'}
+        {lang === 'mr' ? 'मूळ वचन' : 'The source, quoted'}
       </div>
       <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
         <CornerOrn className="tl" />
@@ -58,7 +58,7 @@ export default function SciencesDetail({ id }: { id: string }) {
         <div className="frame-hd">
           <div className="title-block">
             <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'गणित' : 'The Mathematics'}</div>
-            <h2>{lang === 'mr' ? 'प्रत्यक्ष आकडेमोड' : 'The actual working'}</h2>
+            <h2>{lang === 'mr' ? 'आकडेमोड करून पाहू' : 'The actual working'}</h2>
           </div>
         </div>
 

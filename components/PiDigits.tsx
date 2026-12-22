@@ -32,9 +32,9 @@ export default function PiDigits() {
   const mr = lang === 'mr';
   const { plain, corrected } = sums();
   const rows = [
-    { label: mr ? 'केवळ २० पदे' : '20 terms alone', value: plain },
+    { label: mr ? 'नुसती २० पदे' : '20 terms alone', value: plain },
     { label: mr ? '२० पदे + दुरुस्ती' : '20 terms + correction', value: corrected },
-    { label: mr ? 'π चे खरे मूल्य' : 'True value of π', value: PI },
+    { label: mr ? 'π ची खरी किंमत' : 'True value of π', value: PI },
   ];
   return (
     <figure className="pi-fig">
@@ -44,7 +44,7 @@ export default function PiDigits() {
           <Digits value={r.value} />
         </div>
       ))}
-      <figcaption>{mr ? 'ठळक रंगातील अंक अचूक आहेत.' : 'Highlighted digits are correct.'}</figcaption>
+      <figcaption>{mr ? 'ठळक रंगातले अंक बरोबर आहेत.' : 'Highlighted digits are correct.'}</figcaption>
     </figure>
   );
 }

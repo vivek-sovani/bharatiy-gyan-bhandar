@@ -19,8 +19,8 @@ const petal = (len: number) =>
   `M0 -26 C ${len * 0.36} ${-26 - len * 0.35}, ${len * 0.26} ${-26 - len * 0.78}, 0 ${-26 - len} C ${-len * 0.26} ${-26 - len * 0.78}, ${-len * 0.36} ${-26 - len * 0.35}, 0 -26 Z`;
 
 const EVIDENCE: Record<Evidence, { en: string; mr: string }> = {
-  documented: { en: 'Documented', mr: 'नोंदीत आधार' },
-  inferred: { en: 'Inferred', mr: 'अनुमान' },
+  documented: { en: 'Documented', mr: 'पुरावा आहे' },
+  inferred: { en: 'Inferred', mr: 'अंदाज' },
   debated: { en: 'Debated', mr: 'मतभेद' },
 };
 
@@ -35,7 +35,7 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
   const strongest = forces.reduce((a, b) => (b.weight > a.weight ? b : a));
   const [selected, setSelected] = useState<ForceId>(strongest.id);
   const active = forces.find((f) => f.id === selected) ?? strongest;
-  const strength = mr ? ['', 'सौम्य', 'मध्यम', 'प्रबळ'] : ['', 'Light', 'Moderate', 'Strong'];
+  const strength = mr ? ['', 'थोडा', 'मध्यम', 'मोठा'] : ['', 'Light', 'Moderate', 'Strong'];
 
   return (
     <div className="lotus">
@@ -57,7 +57,7 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
       </svg>
 
       <div className="lotus-side">
-        <div className="lotus-keys" role="group" aria-label={mr ? 'प्रभाव निवडा' : 'Choose a force'}>
+        <div className="lotus-keys" role="group" aria-label={mr ? 'एक घटक निवडा' : 'Choose a force'}>
           {forces.map((f) => (
             <button
               key={f.id}

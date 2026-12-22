@@ -80,22 +80,22 @@ export default function TopicWorld({
       <section id="influences" className="frame tw-deep tw-anchor">
         <div className="shell">
           <Heading
-            eyebrow={mr ? 'त्यामागचे जग' : 'The world behind it'}
+            eyebrow={mr ? 'पार्श्वभूमी' : 'The world behind it'}
             title={mr ? 'हे तेव्हाच आणि तिथेच का घडले?' : 'Why then, and why there?'}
             note={mr
-              ? 'पाकळी जितकी लांब, तितका प्रभाव अधिक. ही लांबी आमचे संपादकीय मत आहे, मोजमाप नाही. प्रत्येक विधानाला किती आधार आहे, ते त्याच्या खुणेवरून कळेल.'
+              ? 'पाकळी जितकी लांब, तितका त्या गोष्टीचा प्रभाव मोठा. ही लांबी मोजून काढलेली नाही, आमच्या अंदाजाने ठरवली आहे. कोणते विधान कितपत पक्के आहे, ते सोबतच्या खुणेवरून कळेल.'
               : 'The longer the petal, the stronger the influence. Lengths are our editorial judgement, not a measurement. The tag on each statement shows how well it is supported.'}
           />
           <InfluenceLotus forces={ctx.forces} />
 
           <div className="tw-chain">
             <div>
-              <div className="eyebrow">{mr ? 'गरजा आणि परिस्थिती' : 'What pushed'}</div>
+              <div className="eyebrow">{mr ? 'परिस्थिती काय होती' : 'What pushed'}</div>
               <ul>{ctx.chain.pressures.map((p) => <li key={p}>{p}</li>)}</ul>
             </div>
             <span className="tw-arrow" aria-hidden="true">→</span>
             <div className="tw-chain-idea">
-              <div className="eyebrow">{mr ? 'कल्पना' : 'The idea'}</div>
+              <div className="eyebrow">{mr ? 'सुचलेली कल्पना' : 'The idea'}</div>
               <p>{ctx.chain.idea}</p>
             </div>
             <span className="tw-arrow" aria-hidden="true">→</span>
@@ -153,7 +153,7 @@ export default function TopicWorld({
 
       <section id="questions" className="frame tw-deep tw-anchor">
         <div className="shell">
-          <Heading eyebrow={mr ? 'नेमके काय खरे?' : 'What is really known'} title={mr ? 'नेहमी विचारले जाणारे तीन प्रश्न' : 'Three questions people ask'} />
+          <Heading eyebrow={mr ? 'खरे किती, समज किती?' : 'What is really known'} title={mr ? 'नेहमी पडणारे तीन प्रश्न' : 'Three questions people ask'} />
           <div className="tw-claims">
             {ctx.claims.map((c) => (
               <article key={c.claim}>
@@ -180,7 +180,7 @@ export default function TopicWorld({
             </dl>
             {source}
           </div>
-          <h3 className="tw-src-hd">{mr ? 'संदर्भ आणि पुढील वाचन' : 'Sources and further reading'}</h3>
+          <h3 className="tw-src-hd">{mr ? 'संदर्भ आणि अधिक वाचनासाठी' : 'Sources and further reading'}</h3>
           <ul className="tw-sources">
             {ctx.sources.map((s) => (
               <li key={s.text}>

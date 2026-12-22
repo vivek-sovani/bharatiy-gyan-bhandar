@@ -8,15 +8,15 @@ type Text = { en: string; mr: string };
 type King = { id: string; name: Text; sense: Text; side: Side; group: 'front' | 'rear' | 'apart'; band: [number, number, number, number]; why: Text };
 
 const SIDES: Record<Side, { label: Text; color: string }> = {
-  enemy: { label: { en: 'Likely against you', mr: 'बहुधा तुमच्या विरोधात' }, color: 'var(--ac-order)' },
+  enemy: { label: { en: 'Likely against you', mr: 'बहुधा विरोधात' }, color: 'var(--ac-order)' },
   friend: { label: { en: 'Likely with you', mr: 'बहुधा तुमच्या बाजूने' }, color: 'var(--ac-liberation)' },
-  apart: { label: { en: 'Can tip the balance', mr: 'पारडे फिरवू शकतो' }, color: 'var(--ac-ethics)' },
+  apart: { label: { en: 'Can tip the balance', mr: 'पारडे कुठेही झुकवू शकतो' }, color: 'var(--ac-ethics)' },
 };
 
 const GROUPS: { id: King['group']; label: Text }[] = [
   { id: 'front', label: { en: 'In front', mr: 'समोर' } },
   { id: 'rear', label: { en: 'Behind', mr: 'मागे' } },
-  { id: 'apart', label: { en: 'Stronger powers', mr: 'अधिक बलाढ्य राजे' } },
+  { id: 'apart', label: { en: 'Stronger powers', mr: 'दोघांहून बलाढ्य' } },
 ];
 
 const ring = (n: number): [number, number] => [34 + n * 27, 61 + n * 27];
@@ -27,47 +27,47 @@ const rear = (n: number): King['band'] => [...ring(n), 204, 336];
 const KINGS: King[] = [
   {
     id: 'ari', name: { en: 'Ari', mr: 'अरी' }, sense: { en: 'The enemy', mr: 'शत्रू' }, side: 'enemy', group: 'front', band: front(0),
-    why: { en: 'Shares your border, so what you gain is likely to be what this king loses.', mr: 'तुमची सीमा याला लागून आहे. म्हणून तुमचा लाभ हा बहुधा याचा तोटा असतो.' },
+    why: { en: 'Shares your border, so what you gain is likely to be what this king loses.', mr: 'सीमेला सीमा लागलेली. तुमचे फावले की याचे बिनसते, म्हणून बहुधा वैरच.' },
   },
   {
     id: 'mitra', name: { en: 'Mitra', mr: 'मित्र' }, sense: { en: 'The friend', mr: 'मित्र राजा' }, side: 'friend', group: 'front', band: front(1),
-    why: { en: 'Borders your enemy on the far side. You share a rival, which makes you natural allies.', mr: 'शत्रूच्या पलीकडच्या सीमेवर आहे. दोघांचा प्रतिस्पर्धी एकच, म्हणून तुम्ही स्वाभाविक मित्र.' },
+    why: { en: 'Borders your enemy on the far side. You share a rival, which makes you natural allies.', mr: 'शत्रूच्या पलीकडे याचे राज्य. शत्रू दोघांचाही एकच, म्हणून आपोआप मैत्री.' },
   },
   {
     id: 'arimitra', name: { en: 'Ari-mitra', mr: 'अरिमित्र' }, sense: { en: 'The enemy’s friend', mr: 'शत्रूचा मित्र' }, side: 'enemy', group: 'front', band: front(2),
-    why: { en: 'Borders your friend, and so leans towards your enemy.', mr: 'तुमच्या मित्राला लागून आहे, म्हणून तुमच्या शत्रूकडे झुकतो.' },
+    why: { en: 'Borders your friend, and so leans towards your enemy.', mr: 'तुमच्या मित्राचा हा शेजारी, म्हणून त्याचे वैरी तेच याचे मित्र. कल तुमच्या शत्रूकडे.' },
   },
   {
     id: 'mitramitra', name: { en: 'Mitra-mitra', mr: 'मित्रमित्र' }, sense: { en: 'The friend’s friend', mr: 'मित्राचा मित्र' }, side: 'friend', group: 'front', band: front(3),
-    why: { en: 'One more step out, the pattern turns again and favours you.', mr: 'आणखी एक पाऊल पुढे गेले की चित्र पुन्हा पालटते आणि तुमच्या बाजूचे होते.' },
+    why: { en: 'One more step out, the pattern turns again and favours you.', mr: 'आणखी एक राज्य ओलांडले, की पुन्हा तुमच्या बाजूचा राजा भेटतो.' },
   },
   {
     id: 'arimitramitra', name: { en: 'Ari-mitra-mitra', mr: 'अरिमित्रमित्र' }, sense: { en: 'The friend of the enemy’s friend', mr: 'शत्रूच्या मित्राचा मित्र' }, side: 'enemy', group: 'front', band: front(4),
-    why: { en: 'The furthest king in front. Far away, but still counted on the enemy’s side.', mr: 'समोरचा सर्वांत दूरचा राजा. दूर असला तरी शत्रूच्या बाजूचाच धरला जातो.' },
+    why: { en: 'The furthest king in front. Far away, but still counted on the enemy’s side.', mr: 'समोरच्या रांगेतला शेवटचा. लांब असला, तरी शत्रूचाच माणूस समजायचा.' },
   },
   {
-    id: 'parshnigraha', name: { en: 'Pārṣṇi-grāha', mr: 'पार्ष्णिग्राह' }, sense: { en: 'The heel-catcher', mr: 'टाच पकडणारा' }, side: 'enemy', group: 'rear', band: rear(0),
-    why: { en: 'The neighbour behind you, who may attack while you march forward.', mr: 'तुमच्या मागचा शेजारी. तुम्ही पुढे चाल केलीत की हा मागून हल्ला करू शकतो.' },
+    id: 'parshnigraha', name: { en: 'Pārṣṇi-grāha', mr: 'पार्ष्णिग्राह' }, sense: { en: 'The heel-catcher', mr: 'मागून टाच धरणारा' }, side: 'enemy', group: 'rear', band: rear(0),
+    why: { en: 'The neighbour behind you, who may attack while you march forward.', mr: 'पाठीमागचा शेजारी. तुम्ही पुढे मोहिमेवर निघालात, की हा मागून हल्ला करायचा.' },
   },
   {
-    id: 'akranda', name: { en: 'Ākranda', mr: 'आक्रंद' }, sense: { en: 'The friend you call on behind', mr: 'मागचा, हाकेला धावणारा मित्र' }, side: 'friend', group: 'rear', band: rear(1),
-    why: { en: 'Borders the heel-catcher, and can hold that king back for you.', mr: 'पार्ष्णिग्राहाला लागून आहे, आणि तुमच्यासाठी त्याला रोखून धरू शकतो.' },
+    id: 'akranda', name: { en: 'Ākranda', mr: 'आक्रंद' }, sense: { en: 'The friend you call on behind', mr: 'पाठीमागचा, हाकेला धावणारा मित्र' }, side: 'friend', group: 'rear', band: rear(1),
+    why: { en: 'Borders the heel-catcher, and can hold that king back for you.', mr: 'पार्ष्णिग्राहाच्या पलीकडचा राजा. तुम्ही मोहिमेवर असताना त्याला हा थोपवून धरतो.' },
   },
   {
     id: 'parshni-asara', name: { en: 'Pārṣṇi-grāhāsāra', mr: 'पार्ष्णिग्राहासार' }, sense: { en: 'The heel-catcher’s ally', mr: 'पार्ष्णिग्राहाचा मित्र' }, side: 'enemy', group: 'rear', band: rear(2),
-    why: { en: 'The same alternation runs behind you: this king supports the heel-catcher.', mr: 'मागच्या बाजूलाही तोच क्रम चालतो: हा पार्ष्णिग्राहाला साथ देतो.' },
+    why: { en: 'The same alternation runs behind you: this king supports the heel-catcher.', mr: 'पाठीमागेही तोच खेळ. हा पार्ष्णिग्राहाच्या मदतीला येतो.' },
   },
   {
     id: 'akranda-asara', name: { en: 'Ākrandāsāra', mr: 'आक्रंदासार' }, sense: { en: 'The rear friend’s ally', mr: 'मागच्या मित्राचा मित्र' }, side: 'friend', group: 'rear', band: rear(3),
-    why: { en: 'Supports your friend in the rear, and so supports you.', mr: 'तुमच्या मागच्या मित्राला साथ देतो, म्हणजेच तुम्हालाही.' },
+    why: { en: 'Supports your friend in the rear, and so supports you.', mr: 'आक्रंदाच्या पाठीशी उभा राहतो, म्हणजे पर्यायाने तुमच्याच.' },
   },
   {
     id: 'madhyama', name: { en: 'Madhyama', mr: 'मध्यम' }, sense: { en: 'The middle king', mr: 'मधला राजा' }, side: 'apart', group: 'apart', band: [34, 88, -24, 24],
-    why: { en: 'Borders both you and your enemy, and is strong enough to help or resist either of you.', mr: 'तुमच्या आणि शत्रूच्या, दोघांच्याही सीमेला लागून आहे. दोघांपैकी कोणालाही मदत किंवा विरोध करण्याइतका बलवान.' },
+    why: { en: 'Borders both you and your enemy, and is strong enough to help or resist either of you.', mr: 'तुमची आणि शत्रूची, दोघांचीही सीमा याला लागते. ज्याच्या बाजूने उभा राहील त्याचे पारडे जड, इतका हा बलवान.' },
   },
   {
     id: 'udasina', name: { en: 'Udāsīna', mr: 'उदासीन' }, sense: { en: 'The king who stands apart', mr: 'अलिप्त राजा' }, side: 'apart', group: 'apart', band: [115, 169, -24, 24],
-    why: { en: 'Lies outside these quarrels and is stronger than all the others. Best not made an enemy.', mr: 'या भांडणांच्या बाहेर, आणि इतर सर्वांपेक्षा बलवान. याला शत्रू न केलेलेच बरे.' },
+    why: { en: 'Lies outside these quarrels and is stronger than all the others. Best not made an enemy.', mr: 'या भांडणांत न पडणारा, पण सर्वांत बलवान. याच्याशी वैर नको.' },
   },
 ];
 
@@ -135,7 +135,7 @@ export default function StateCircle() {
       </div>
       <figcaption>
         {mr
-          ? 'अर्थशास्त्र ६.२ मधील बारा राजे: तुम्ही (विजिगीषू) आणि इतर अकरा. हे सोपे करून काढलेले चित्र आहे, नकाशा नाही. राजे प्रत्यक्षात कसे वागतील हे त्यांचे हेतू आणि बळ यांवरही अवलंबून असते.'
+          ? 'अर्थशास्त्र ६.२ मधले बारा राजे: एक तुम्ही, म्हणजे विजयाची आस धरणारा ‘विजिगीषू’, आणि बाकीचे अकरा. कल्पना यावी म्हणून हे सोपे करून काढले आहे; खरा नकाशा नव्हे. राजा कोणाची बाजू घेईल, हे त्याच्या मनसुब्यांवर आणि ताकदीवरही ठरते.'
           : 'The twelve kings of Arthaśāstra 6.2: you, the would-be conqueror (vijigīṣu), and eleven others. This is a simplified diagram, not a map. How a king really acts also depends on his aims and strength.'}
       </figcaption>
     </figure>

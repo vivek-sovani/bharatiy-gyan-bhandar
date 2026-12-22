@@ -16,41 +16,41 @@ const DOSHAS: { id: Dosha; name: Text; color: string }[] = [
 const STATE: Record<State, Text> = {
   gathers: { en: 'gathers', mr: 'साचतो' },
   rises: { en: 'rises', mr: 'वाढतो' },
-  settles: { en: 'settles', mr: 'शांत होतो' },
+  settles: { en: 'settles', mr: 'शमतो' },
 };
 
 // Doṣa phases follow the scheme of Aṣṭāṅga-hṛdaya, Sūtrasthāna 12; the regimen lines
 // summarise Caraka-saṃhitā, Sūtrasthāna 6.
 const SEASONS: { id: string; name: Text; when: Text; phases: Partial<Record<Dosha, State>>; advice: Text }[] = [
   {
-    id: 'shishira', name: { en: 'Śiśira', mr: 'शिशिर' }, when: { en: 'Late winter', mr: 'थंडीचा उत्तरार्ध' },
+    id: 'shishira', name: { en: 'Śiśira', mr: 'शिशिर' }, when: { en: 'Late winter', mr: 'थंडीचा शेवट' },
     phases: { kapha: 'gathers' },
-    advice: { en: 'Digestion is strong in the cold: nourishing, warm food.', mr: 'थंडीत पचनशक्ती चांगली असते: पौष्टिक, गरम आहार घ्यावा.' },
+    advice: { en: 'Digestion is strong in the cold: nourishing, warm food.', mr: 'थंडीत भूक चांगली लागते. गरमागरम, पौष्टिक जेवावे.' },
   },
   {
-    id: 'vasanta', name: { en: 'Vasanta', mr: 'वसंत' }, when: { en: 'Spring', mr: 'वसंत ऋतू' },
+    id: 'vasanta', name: { en: 'Vasanta', mr: 'वसंत' }, when: { en: 'Spring', mr: 'थंडी सरते, ऊन वाढते' },
     phases: { kapha: 'rises' },
-    advice: { en: 'Avoid heavy, oily and sweet food, and do not sleep by day.', mr: 'जड, तेलकट आणि गोड पदार्थ टाळावेत; दिवसा झोपू नये.' },
+    advice: { en: 'Avoid heavy, oily and sweet food, and do not sleep by day.', mr: 'जड, तेलकट, गोडधोड टाळावे. दुपारची झोप नको.' },
   },
   {
     id: 'grishma', name: { en: 'Grīṣma', mr: 'ग्रीष्म' }, when: { en: 'Summer', mr: 'उन्हाळा' },
     phases: { kapha: 'settles', vata: 'gathers' },
-    advice: { en: 'Cool, sweet and liquid food; little exertion.', mr: 'थंड, गोड आणि द्रव आहार घ्यावा; श्रम कमी करावेत.' },
+    advice: { en: 'Cool, sweet and liquid food; little exertion.', mr: 'थंड, गोड आणि पातळ पदार्थ घ्यावेत. अंगमेहनत बेताची ठेवावी.' },
   },
   {
     id: 'varsha', name: { en: 'Varṣā', mr: 'वर्षा' }, when: { en: 'The rains', mr: 'पावसाळा' },
     phases: { vata: 'rises', pitta: 'gathers' },
-    advice: { en: 'Digestion is weak: eat in moderation and take care with water.', mr: 'पचनशक्ती मंद असते: बेताने खावे आणि पाण्याची काळजी घ्यावी.' },
+    advice: { en: 'Digestion is weak: eat in moderation and take care with water.', mr: 'पावसाळ्यात अन्न लवकर पचत नाही. बेताने जेवावे, पाणी जपून प्यावे.' },
   },
   {
-    id: 'sharad', name: { en: 'Śarad', mr: 'शरद' }, when: { en: 'Autumn', mr: 'पावसाळ्यानंतरचे ऊन' },
+    id: 'sharad', name: { en: 'Śarad', mr: 'शरद' }, when: { en: 'Autumn', mr: 'पावसाळ्यानंतरची उन्हे' },
     phases: { vata: 'settles', pitta: 'rises' },
-    advice: { en: 'Light, cooling and bitter food; stay out of strong sun.', mr: 'हलका, थंडावा देणारा आणि कडू चवीचा आहार घ्यावा; कडक ऊन टाळावे.' },
+    advice: { en: 'Light, cooling and bitter food; stay out of strong sun.', mr: 'हलके, थंडावा देणारे, थोडे कडू पदार्थ खावेत. कडक उन्हात फिरू नये.' },
   },
   {
     id: 'hemanta', name: { en: 'Hemanta', mr: 'हेमंत' }, when: { en: 'Early winter', mr: 'थंडीची सुरुवात' },
     phases: { pitta: 'settles' },
-    advice: { en: 'Appetite is strong: rich food, warm clothes and warm rooms.', mr: 'भूक चांगली लागते: सकस आहार, उबदार कपडे आणि उबदार घर असावे.' },
+    advice: { en: 'Appetite is strong: rich food, warm clothes and warm rooms.', mr: 'भूक खवळते. सकस जेवावे, उबदार कपडे घालावेत, घरही उबदार ठेवावे.' },
   },
 ];
 
@@ -128,7 +128,7 @@ export default function SeasonWheel() {
       </div>
       <figcaption>
         {mr
-          ? 'गडद रंग म्हणजे दोष वाढतो, फिकट म्हणजे साचतो, आणि तुटक रेषा म्हणजे शांत होतो. आतून बाहेर वात, पित्त, कफ. अभिजात ग्रंथांतील ही ऐतिहासिक मांडणी आहे, वैद्यकीय सल्ला नाही.'
+          ? 'गडद रंग असेल तिथे दोष वाढलेला, फिकट असेल तिथे साचत असलेला, आणि तुटक रेषा असेल तिथे शमत असलेला. आतले कडे वाताचे, मधले पित्ताचे, बाहेरचे कफाचे. जुन्या ग्रंथांत असे सांगितले आहे; हा वैद्यकीय सल्ला नव्हे.'
           : 'Dark means the doṣa rises, pale means it gathers, a dashed outline means it settles. Rings from the centre: vāta, pitta, kapha. This is the scheme of the classical texts, not medical advice.'}
       </figcaption>
     </figure>
