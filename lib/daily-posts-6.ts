@@ -383,56 +383,86 @@ The Śiva-sūtra opens with just two words: *caitanyam ātmā.* Awareness is the
   '/agamas/vaishnava/': {
     mr: {
       title: 'वैष्णव आगम',
-      tagline: 'विष्णूपूजेचं नियमपुस्तक: मूर्ती, मंत्र आणि मंदिराची रचना.',
-      body: `तुम्ही कधी तिरुपतीला गेला असाल, किंवा श्रीरंगम्‌ला. दोन्ही विष्णूची मंदिरं, पण दोघांची पूजेची पद्धत वेगळी आहे. कारण वैष्णव आगमाच्या दोन परंपरा आहेत: *वैखानस* आणि *पांचरात्र*.
+      tagline: 'पाच ठिकाणचं पाणी, आणि तहान.',
+      body: `तुम्हाला तहान लागलीय. पाणी पाच ठिकाणी आहे. कुठलं प्याल?
 
-तिरुपतीची पूजा वैखानस पद्धतीने चालते, तर श्रीरंगम्‌ची पांचरात्र पद्धतीने, असं सर्वमान्य आहे. बहुतेक विष्णू आणि कृष्ण मंदिरं पांचरात्राच्या नियमांनी चालतात.
+🌌 ब्रह्मांडाच्या कडेचं पाणी. *वैकुंठातला देव.* तिथे जायचं कसं?
+🌊 क्षीरसागराचं पाणी. तिथे फक्त देव जातात.
+🌧️ पुराचं पाणी. *राम, कृष्ण* यांचे अवतार. पण पूर ओसरला, आपण उशिरा जन्मलो.
+🕳️ जमिनीखालचं पाणी. *हृदयातला देव.* प्यायचं तर खणावं लागतं.
+🪷 आणि पुराने मागे ठेवलेलं तळं. *मूर्तीतला देव.* वाका, ओंजळ भरा आणि प्या!
 
-या ग्रंथांत मूर्ती कशी घडवायची, रोजची पूजा कशी करायची, मंत्र आणि मुद्रा कोणत्या, विमान आणि गोपुराची रचना कशी असावी, हे सविस्तर सांगितलं आहे. या परंपरेत सुमारे १०८ संहिता सांगितल्या जातात.
+हा सुंदर दृष्टांत तमिळ आचार्य *पिळ्ळै लोकाचार्य* यांचा, सातशे वर्षांपूर्वीचा.
 
-यांचा सर्वात प्रसिद्ध मंत्र आहे आठ अक्षरांचा: *ॐ नमो नारायणाय*, "नारायणाला नमस्कार."`,
-      thought: 'एकाच देवाची पूजा दोन ठिकाणी वेगळ्या पद्धतीने होते, यातून तुम्हाला परंपरेबद्दल काय जाणवतं?',
+म्हणून मंदिरात देवाला उठवतात, अंघोळ घालतात, भरवतात. जो सर्वांत मोठा, तो आपल्यासाठी सर्वांत लहान होतो.
+
+हे कसं करायचं, ते *वैष्णव आगम* सांगतात. त्यांच्या दोन परंपरा आहेत. तिरुपतीला *वैखानस*, श्रीरंगमला *पाञ्चरात्र*.
+
+आणि एक नवल: इ.स.पू. दुसऱ्या शतकात एका *ग्रीक राजदूताने* वासुदेवासाठी गरुडस्तंभ उभारला! मध्य प्रदेशात विदिशाजवळ तो आजही उभा आहे.`,
+      thought: 'देव कुठे सर्वांत जवळ वाटतो? मंदिरात, घरी की आत?',
     },
     en: {
       title: 'Vaiṣṇava-āgama',
-      tagline: "The rulebook of Viṣṇu's worship: image, mantra and temple design.",
-      body: `If you have visited Tirupati and also Śrīraṅgam, you have seen two great Viṣṇu temples whose worship is conducted differently. The reason is that the Vaiṣṇava Āgamas have two traditions: *Vaikhānasa* and *Pāñcarātra*.
+      tagline: 'Water in five places, and a thirst.',
+      body: `You are thirsty. There is water in five places. Which will you drink?
 
-Tirupati is widely known to follow the Vaikhānasa way and Śrīraṅgam the Pāñcarātra way. Most surviving Viṣṇu and Kṛṣṇa temples are run on Pāñcarātra lines.
+🌌 Water at the edge of the universe. *God in Vaikuṇṭha.* But how do you get there?
+🌊 The ocean of milk. Only the gods go there.
+🌧️ Water in a flood. *Rāma, Kṛṣṇa* and the other descents. But the flood went down, and we were born too late.
+🕳️ Water under the ground. *God in the heart.* To drink it you must dig.
+🪷 And the pool that the flood left behind. *God in the image.* Bend down, cup your hands and drink!
 
-These texts explain how an image is made, how daily worship is done, which mantras and mudrās are used, and how the vimāna and gopura are shaped. Tradition speaks of about 108 Pāñcarātra saṃhitās.
+This lovely comparison was made seven hundred years ago by a Tamil teacher, *Piḷḷai Lokācārya*.
 
-Their best-known mantra has eight syllables: *Oṃ namo nārāyaṇāya*, "Salutation to Nārāyaṇa."`,
-      thought: 'One God worshipped in two different ways. What does that tell you about tradition?',
+So in the temple God is woken, bathed and fed. The greatest makes himself the smallest for our sake.
+
+The *Vaiṣṇava Āgamas* tell how to do it. They have two traditions: *Vaikhānasa* at Tirupati, and *Pāñcarātra* at Śrīraṅgam.
+
+And here is a surprise: in the second century BCE a *Greek ambassador* set up a Garuḍa pillar for Vāsudeva! It still stands near Vidisha in Madhya Pradesh.`,
+      thought: 'Where does God feel closest to you: in a temple, at home or within?',
     },
   },
+
 
   '/agamas/shakta/': {
     mr: {
       title: 'शाक्त तंत्र',
-      tagline: 'शक्तीशिवाय शिवही हलू शकत नाही.',
-      body: `एक प्रसिद्ध श्लोक सांगतो: शक्तीशी जोडलेला असेल तरच शिव निर्माण करू शकतो. तिच्याशिवाय तो हालचालही करू शकत नाही. (सौंदर्यलहरी १)
+      tagline: 'भीतीदायक चित्र, आणि आतली आई.',
+      body: `कालीचं चित्र पाहून कधी भीती वाटलीय? 😨 चला, आज ते *वाचू या.*
 
-शाक्त परंपरेचा हाच गाभा आहे. परमतत्त्व म्हणजे शक्ती, चैतन्याचा गतिमान पाया. देवी ही मूळ सत्ता आहे, कोणाची सहकारी नाही.
+⚫ *काळा रंग:* सगळे रंग काळ्यात मिसळतात, तसे सगळे जीव तिच्यात.
+📿 *मुंडक्यांची माळ:* पन्नास मुंडकी म्हणजे वर्णमालेची पन्नास अक्षरं! सगळं जग तिच्या गळ्यात.
+⚔️ *तलवार:* ती कापते तो आपला ‘मी’पणा.
+👅 *जीभ:* बंगालमध्ये सांगतात, चुकून नवऱ्यावर पाय पडला, म्हणून लाजून जीभ चावली!
+✋ *उजवे हात:* एक म्हणतो "भिऊ नकोस", दुसरा देतो.
 
-या परंपरेचं मध्यवर्ती *यंत्र* आहे *श्रीचक्र*. मुख्य ग्रंथांत *सौंदर्यलहरी* आणि *देवीमाहात्म्य* येतात. देवीमाहात्म्य, ज्याला दुर्गासप्तशती किंवा चंडीपाठ म्हणतात, नवरात्रात घरोघरी वाचलं जातं. म्हणजे शाक्त परंपरा तुमच्या घरापर्यंत आधीच आलेली आहे.
+आणि पायाखाली निश्चल शिव. इथे एक गंमत आहे. *शिव* या शब्दातला इकार म्हणजे शक्ती. तो काढा, उरतं *शव*!
 
-मंत्र, यंत्र आणि मुद्रा यांच्या साधनेबरोबर यात दहा महाविद्यांची उपासनाही आहे.`,
-      thought: 'तुमच्या घरात नवरात्रातली देवीची उपासना कोणत्या रूपात केली जाते?',
+शाक्तांचं म्हणणं हेच. सगळं जिच्यामुळे हलतं, ती शक्ती म्हणजे *देवी*. आणि जग हे तिचंच शरीर.
+
+म्हणून तर अठराव्या शतकातले बंगाली कवी *रामप्रसाद* कालीशी रुसलेल्या मुलासारखे भांडायचे. कारण ती कोण? *मा.*`,
+      thought: 'तुमच्या घराण्याची कुलदेवी कोणती? तिची एक गोष्ट माहीत आहे का?',
     },
     en: {
       title: 'Śākta-tantra',
-      tagline: 'Without Śakti, even Śiva cannot stir.',
-      body: `A famous verse says: only when joined with Śakti does Śiva have the power to create. Without her he cannot so much as stir. (Saundarya-laharī 1)
+      tagline: 'A frightening picture, with a mother inside.',
+      body: `Has a picture of Kālī ever frightened you? 😨 Let us *read* it today.
 
-That is the heart of the Śākta tradition. Ultimate reality is Śakti, the dynamic ground of consciousness. The Goddess is the original power, not anyone's helper.
+⚫ *The black:* all colours vanish in black, and so do all beings in her.
+📿 *The garland of heads:* fifty heads for the fifty letters of the alphabet! She wears the whole world.
+⚔️ *The sword:* what it cuts off is our “I”.
+👅 *The tongue:* in Bengal they say that she stepped on her husband by mistake, and bit her tongue!
+✋ *The right hands:* one says “do not be afraid”, and the other gives.
 
-The central *yantra* is the *Śrī-cakra*. The main texts include the *Saundarya-laharī* and the *Devī-māhātmya*. The Devī-māhātmya, also called the Durgā-saptaśatī or Caṇḍī-pāṭha, is read in countless homes during Navarātri. So the Śākta tradition has already reached your doorstep.
+And below her lies Śiva, quite still. Here is a play on words. The i in *śiva* is Śakti. Take it away, and what is left is *śava*, a corpse!
 
-Alongside practice of mantra, yantra and mudrā, the tradition honours the ten Mahāvidyās.`,
-      thought: 'In what form is the Goddess worshipped in your home during Navarātri?',
+That is just what the Śāktas say. The power by which everything moves is the *Goddess*, and the world is her body.
+
+So the poet *Rāmprasād*, in eighteenth-century Bengal, could quarrel with Kālī like a cross child. For who is she? *Mā.*`,
+      thought: 'Which goddess does your family honour? Do you know a story about her?',
     },
   },
+
 
   '/tantra-texts/': {
     mr: {

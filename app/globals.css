@@ -5210,6 +5210,34 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .pashu-blade, .pashu-small, .pashu-laugh { fill: var(--maroon); stroke: var(--maroon); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .pashu-panel { min-height: 19rem; }
 @media (max-width: 800px) { .pashu-panel { min-height: 0; } }
+.jal-svg { max-width: 30rem; }
+.jal-part { fill: var(--gold); fill-opacity: 0.22; stroke: var(--gold); stroke-width: 1.5; stroke-linejoin: round; }
+.jal-part.is-on { fill-opacity: 0.85; stroke: var(--maroon); stroke-width: 3; }
+.jal-line { fill: none; stroke-width: 4; stroke-linecap: round; }
+.jal-shrine { fill: var(--paper-elev); fill-opacity: 1; stroke: var(--maroon); stroke-width: 2; }
+.jal-stars { stroke: var(--ink-soft); stroke-width: 3; stroke-linecap: round; }
+.jal-earth { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 2; }
+.jal-person { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.jal-person circle { fill: var(--ink); }
+.jal-dig { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-dasharray: 4 6; stroke-linecap: round; }
+.jal-panel { min-height: 14rem; }
+@media (max-width: 800px) { .jal-panel { min-height: 0; } }
+.kali-svg { max-width: 30rem; }
+.kali-part { fill: var(--ink-soft); stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.kali-part.is-on { stroke: var(--gold); stroke-width: 4; }
+.kali-hair { fill: var(--ink); }
+.kali-svg .kali-arm { fill: none; stroke: var(--ink-soft); stroke-width: 11; }
+.kali-svg .is-on .kali-arm { stroke: var(--gold); }
+.kali-shiva { fill: var(--paper-elev); }
+.kali-svg text { fill: var(--maroon); stroke: none; font-size: 13px; }
+.kali-shiva text { font-size: 19px; }
+.kali-line { fill: none; stroke: var(--ink); stroke-width: 2; }
+.kali-tongue { fill: var(--maroon); }
+.kali-garland circle { fill: var(--paper-elev); }
+.kali-face { fill: var(--paper-elev); }
+.kali-crown { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; stroke-linejoin: round; }
+.kali-panel { min-height: 14rem; }
+@media (max-width: 800px) { .kali-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

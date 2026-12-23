@@ -4284,4 +4284,309 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Lingayatism', href: 'https://en.wikipedia.org/wiki/Lingayatism' },
     ],
   },
+  'agamas/vaishnava': {
+    hook: 'You are thirsty. There is water in five places: at the edge of the universe, in an ocean, in a flood, under the ground, and in a pool at your feet. This is how a Tamil teacher explained why God lives in an image.',
+    story: [
+      {
+        figure: 'climb',
+        label: 'The problem',
+        title: 'A God too great to reach',
+        body: 'The Upaniṣads spoke of the infinite. But can you put a garland on the infinite, or tell it what happened at home today? The devotees of Viṣṇu wanted both, a God without limits and one within reach.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Two families of priests',
+        body: 'The Vaikhānasas are priests by birth, and keep close to Vedic mantras. The followers of the Pāñcarātra receive initiation. Yāmuna and Rāmānuja defended the Pāñcarātra as true revelation. Between them the two traditions look after most of the great Viṣṇu temples of the south.',
+      },
+      {
+        figure: 'seed',
+        label: 'The new idea',
+        title: 'The greatest makes himself small',
+        body: 'God comes down by steps, and the last step is the image. It is no mere symbol. It counts as a descent like Rāma or Kṛṣṇa, called arcā-avatāra. And he stays on, in spite of heat, dust and our forgetfulness.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'A day of care, a year of festivals',
+        body: 'From waking song to bedtime every hour of the temple was given a shape. Outside, the metal images go visiting on Garuḍa, on an elephant or in a boat. In many homes too the day is still arranged around feeding the deity first.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'A Greek ambassador’s pillar',
+        points: [
+          { text: 'At Besnagar in central India Heliodorus, an envoy of a Greek king, set up a Garuḍa pillar for Vāsudeva in the second century BCE. On it he calls himself a Bhāgavata.', evidence: 'documented' },
+          { text: 'The Gupta kings put Garuḍa on their coins and called themselves great devotees of Viṣṇu.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 3,
+        headline: 'The god who owns the land',
+        points: [
+          { text: 'In law the deity could own fields, jewels and tanks. Inscriptions at Tirupati record gifts invested in irrigation, with the yield used for food offerings.', evidence: 'documented' },
+          { text: 'The food that had been offered was shared out afterwards, and shares in it could be given and even sold.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Who may come close?',
+        points: [
+          { text: 'Pāñcarātra texts offer initiation to all four varṇas and to women.', evidence: 'documented' },
+          { text: 'Tamil hymns of the Āḻvārs, some of them of humble birth, are recited in the temple alongside the Veda.', evidence: 'documented' },
+          { text: 'Even so, many communities had to stay outside the gates until the temple entry movements of the twentieth century.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Science and craft',
+        weight: 2,
+        headline: 'Architecture as theology',
+        points: [
+          { text: 'A temple may have three storeys, with Viṣṇu standing, sitting and lying down, as at Uttiramērūr and Kāñcī.', evidence: 'documented' },
+          { text: 'The texts give detailed measures for images, halls and pavilions.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'The day in five parts',
+        points: [
+          { text: 'Go to God in the morning, gather what is needed, worship, study, and end the day in yoga. This is how the Pāñcarātra divides the day.', evidence: 'documented' },
+          { text: 'The meaning of the name, “five nights”, is explained in many ways. Nobody knows for certain.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'An island and seven hills',
+        points: [
+          { text: 'Śrīraṅgam lies on an island in the Kāverī and follows the Pāñcarātra. Tirumala stands on seven hills and follows the Vaikhānasa.', evidence: 'documented' },
+          { text: 'One of the oldest inscriptions with the names Saṃkarṣaṇa and Vāsudeva is in the Nāṇeghāṭ cave near Junnar in Maharashtra.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Longing for a God who is near',
+        'Kings and towns with great temples to run',
+        'Critics who asked whether these texts agreed with the Veda',
+      ],
+      idea: 'God himself chooses to live in the image, and lets us take care of him',
+      changed: [
+        'A temple day arranged like the day of a king',
+        'Festivals that take the god out to the people',
+        'A place for Tamil hymns beside Sanskrit mantras',
+      ],
+    },
+    timeline: {
+      title: 'From a pillar to a temple city',
+      note: 'The dates of the saṃhitās are uncertain and much discussed.',
+      range: [-200, 1500],
+      lives: [
+        { name: 'Early Bhāgavatas', from: -150, to: 300, dates: 'c. 2nd c. BCE–3rd c. CE', note: 'Inscriptions to Vāsudeva' },
+        { name: 'The older saṃhitās', from: 600, to: 1000, dates: 'c. 7th–10th c.', note: 'Sātvata, Pauṣkara, Jayākhya' },
+        { name: 'Yāmuna', from: 960, to: 1038, dates: '10th–11th c.', note: 'Defended the Pāñcarātra' },
+        { name: 'Rāmānuja', from: 1077, to: 1157, dates: '11th–12th c.', note: 'Organised the worship at Śrīraṅgam' },
+        { name: 'Piḷḷai Lokācārya', from: 1205, to: 1311, dates: '13th–14th c.', note: 'The comparison with water' },
+      ],
+      meanwhile: [
+        { year: -110, when: 'c. 110 BCE', text: 'Heliodorus sets up his Garuḍa pillar' },
+        { year: 400, when: 'c. 400', text: 'The Udayagiri caves are carved, with the great Varāha' },
+        { year: 966, when: '966', text: 'A silver image is given at Tirumala for processions' },
+        { year: 1323, when: 'c. 1323', text: 'Śrīraṅgam is attacked, and the image is carried away to safety' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Do Tirupati and Śrīraṅgam worship differently?',
+        answer: 'Yes. Tirupati follows the Vaikhānasa and Śrīraṅgam the Pāñcarātra. Mantras, gestures and the training of the priests differ. A visitor would hardly notice, for the main thing is the same: the god is received as a living person.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Rāmānuja change the worship at Śrīraṅgam?',
+        answer: 'The temple chronicle says that he replaced the Vaikhānasa way with the Pāñcarātra, and gave many groups a part in the service. It was written down later, and grew over time. That he reorganised the temple is widely accepted.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Is the image only for beginners?',
+        answer: 'Many Indian thinkers have said so: first the image, later the formless. Piḷḷai Lokācārya turns this round. The image is where God’s kindness is greatest, since here he depends on us. That is not the lowest step. It is the last and the deepest.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Jayākhya- and Sātvata-saṃhitā', by: 'Pāñcarātra', note: 'Initiation, mantra and worship.' },
+      { name: 'Vimānārcana-kalpa', by: 'Marīci', note: 'A handbook of the Vaikhānasas, on building and worship.' },
+      { name: 'Āgama-prāmāṇya', by: 'Yāmuna', note: 'Why the Pāñcarātra may be trusted.' },
+      { name: 'Śrīvacana-bhūṣaṇam', by: 'Piḷḷai Lokācārya', note: 'Short sūtras on grace. The five waters are in sūtra 39.' },
+    ],
+    sources: [
+      { text: 'Śrīvacana-bhūṣaṇam, sūtra 39: the five waters', href: 'https://granthams.koyil.org/2021/01/24/srivachana-bhushanam-suthram-39-english/' },
+      { text: 'Wikipedia: Vaikhanasas', href: 'https://en.wikipedia.org/wiki/Vaikhanasas' },
+      { text: 'Wikipedia: Pancharatra', href: 'https://en.wikipedia.org/wiki/Pancharatra' },
+      { text: 'Wikipedia: Heliodorus pillar', href: 'https://en.wikipedia.org/wiki/Heliodorus_pillar' },
+      { text: 'Wikipedia: Pillai Lokacharya', href: 'https://en.wikipedia.org/wiki/Pillai_Lokacharya' },
+    ],
+  },
+  'agamas/shakta': {
+    hook: 'At first sight she is terrifying. A sword, a garland of heads, a tongue hanging out. But to her worshippers this picture is a page of writing. Touch the signs and read it.',
+    story: [
+      {
+        figure: 'seed',
+        label: 'The problem',
+        title: 'A still God and a moving world',
+        body: 'If the highest reality is calm and unchanging, where does all this movement come from? Seeds sprout, hearts beat, stars burn. Something must be at work. And why do most descriptions of that something sound male?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Village goddesses, yogis and scholars',
+        body: 'Every village had its own mother, who protected it and who could be angry. Yogis at cremation grounds and scholars in Kashmir, Bengal, Assam and the south found the one behind the many. Kings chose her as the guardian of their house.',
+      },
+      {
+        figure: 'eclipse',
+        label: 'The new idea',
+        title: 'She is the power, and power is everything',
+        body: 'Śakti means the ability to do. Fire and its heat cannot be separated, and it is the same with Śiva and Śakti. The world, then, is no trap and no illusion. It is her body. So the body, the senses and ordinary life can also become a way to freedom.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'From the cremation ground to the living room',
+        body: 'Fierce rites became a meditation, and the goddess became Mā. In eighteenth-century Bengal Rāmprasād scolded her in his songs like a cross child. Durgā Pūjā and Navarātra became festivals for everybody.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'The sword from the goddess',
+        points: [
+          { text: 'Royal houses had their own goddess, and on Vijayādaśamī weapons were worshipped. The Marathas looked to Bhavānī of Tuljāpūr.', evidence: 'documented' },
+          { text: 'In the struggle for freedom the motherland herself was sung to as a goddess, in “Vande Mātaram”.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Land and livelihood',
+        weight: 2,
+        headline: 'Sprouting seeds, spreading disease',
+        points: [
+          { text: 'Navarātra falls around harvest time. In Maharashtra grain is sown beside the pot and sprouts in nine days.', evidence: 'documented' },
+          { text: 'Goddesses such as Śītalā were asked to protect people from smallpox.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Every woman is her form',
+        points: [
+          { text: 'Tantras say that all women are forms of the Goddess, that they must not be harmed, and that they may be gurus.', evidence: 'documented' },
+          { text: 'How far that changed the lives of ordinary women is another matter. The texts were mostly written by men, for men.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Body and sound',
+        weight: 3,
+        headline: 'A map of the inner body',
+        points: [
+          { text: 'Letters, breath and points in the body were joined into one map for meditation. Different texts draw the map differently.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Two families',
+        points: [
+          { text: 'The Śrīkula worships the gentle Lalitā or Tripurasundarī, chiefly in the south. The Kālīkula worships Kālī and Tārā, chiefly in Bengal and Assam.', evidence: 'documented' },
+          { text: 'Some streams used wine and meat in secret rites, and others replaced them with milk, ginger and flowers.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 3,
+        headline: 'The whole country is her body',
+        points: [
+          { text: 'The story goes that Satī’s body fell in pieces all over the land, and each spot became a pīṭha. The usual number is fifty-one, but the lists differ.', evidence: 'documented' },
+          { text: 'At Kāmākhyā in Assam there is no image, only a cleft in the rock with a spring.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Old mothers of villages, forests and rivers',
+        'Kings who needed a strong protector',
+        'Yogis who were looking for power within the body',
+      ],
+      idea: 'The power that moves everything is one, and she is the Goddess',
+      changed: [
+        'The world and the body were seen as divine',
+        'Songs in Bengali in which God is a mother',
+        'Navarātra and Durgā Pūjā, shared by whole towns',
+      ],
+    },
+    timeline: {
+      title: 'The Goddess through the ages',
+      note: 'Clay figures of women are far older, but nobody can be sure how they were worshipped.',
+      range: [400, 1950],
+      lives: [
+        { name: 'Devī-māhātmya', from: 450, to: 650, dates: 'c. 5th–6th c.', note: 'All gods lend her their power' },
+        { name: 'The Kula and Krama Tantras', from: 800, to: 1100, dates: 'c. 9th–11th c.', note: 'Kālī and Kubjikā' },
+        { name: 'Pūrṇānanda', from: 1520, to: 1590, dates: '16th c.', note: 'The description of six cakras' },
+        { name: 'Rāmprasād Sen', from: 1720, to: 1781, dates: '18th c.', note: 'Songs to Kālī in Bengali' },
+        { name: 'John Woodroffe', from: 1865, to: 1936, dates: '1865–1936', note: 'A judge in Calcutta who made the Tantras known in English' },
+      ],
+      meanwhile: [
+        { year: 640, when: 'c. 640', text: 'The Durgā panel is carved at Mahābalipuram' },
+        { year: 1565, when: '1565', text: 'The Kāmākhyā temple is rebuilt' },
+        { year: 1757, when: '1757', text: 'The Battle of Plassey' },
+        { year: 1855, when: '1855', text: 'The Kālī temple at Dakshineswar opens' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Have there always been seven cakras in rainbow colours?',
+        answer: 'No. The texts speak of five, six, nine, twelve or more. The set we know, six and one above, spread mainly through Pūrṇānanda’s work of 1577, and through Woodroffe’s English version in The Serpent Power. The colours in that text are not those of the rainbow.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is Kālī an evil goddess?',
+        answer: 'Colonial writers often said so, and films still do. For her devotees she destroys what is false: demons, fear and pride. She is asked for protection just as a child runs to its mother, even to one with a temper.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is the goddess older than the Veda?',
+        answer: 'Perhaps some of her forms are. Female figures from Harappa have often been called “mother goddesses”, but nothing is written on them. In the Ṛgveda there is a strong hymn in which Vāc, speech, says of herself: “I move with the Rudras, I hold up heaven and earth.”',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Devī-māhātmya', by: 'part of the Mārkaṇḍeya Purāṇa', note: 'Also called Durgā Saptaśatī. Recited at Navarātra.' },
+      { name: 'Saundarya-laharī', by: 'attributed to Śaṅkarācārya', note: 'A hundred verses on the beauty and power of the Goddess.' },
+      { name: 'Tantrasāra', by: 'Kṛṣṇānanda Āgamavāgīśa', note: 'A great handbook of worship from Bengal.' },
+      { name: 'Ṣaṭ-cakra-nirūpaṇa', by: 'Pūrṇānanda, 1577', note: 'A description of the six cakras.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Mundamala, the garland of fifty letters', href: 'https://en.wikipedia.org/wiki/Mundamala' },
+      { text: 'Woodroffe on the garland of letters (Sacred Texts)', href: 'https://sacred-texts.com/tantra/sas/sas25.htm' },
+      { text: 'Ṣaṭ-cakra-nirūpaṇa in English (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/shat-cakra-nirupana-english' },
+      { text: 'Wikipedia: Chakra', href: 'https://en.wikipedia.org/wiki/Chakra' },
+      { text: 'Wikipedia: Krishnananda Agamavagisha', href: 'https://en.wikipedia.org/wiki/Krishnananda_Agamavagisha' },
+      { text: 'Wikipedia: Ramprasad Sen', href: 'https://en.wikipedia.org/wiki/Ramprasad_Sen' },
+    ],
+  },
 };

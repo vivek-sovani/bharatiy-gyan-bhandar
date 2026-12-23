@@ -9,10 +9,14 @@ import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import CowRopeOwner from './CowRopeOwner';
 import TopicWorld from './TopicWorld';
+import ReadingKali from './ReadingKali';
+import WaterNearby from './WaterNearby';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const GLANCES: Record<string, ReactNode> = {
   shaiva: <CowRopeOwner />,
+  vaishnava: <WaterNearby />,
+  shakta: <ReadingKali />,
 };
 
 export default function AgamaDetail({ id }: { id: string }) {
