@@ -2061,30 +2061,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya/katha': {
     hook: 'A story, inside a story, inside another story. That is how the Pañcatantra keeps us listening. Open the boxes one by one, and then find your way back out.',
+    intro: {
+      title: 'What is the story literature of Sanskrit?',
+      paras: [
+        'Besides poems and plays, Sanskrit has a great tradition of stories. It includes short animal fables, enormous collections of tales, and long narratives in beautiful prose written for royal courts. The Pañcatantra, the Hitopadeśa, the Kathāsaritsāgara, the Daśakumāracarita and Kādambarī are some of its famous names.',
+        'Most Indians have known the Pañcatantra since childhood. Our grandparents told us its stories about the lion, the hare and the jackal. They were not written for children at first, however. The book itself says that they were composed to teach young princes how to rule.',
+        'These stories travelled from India to Persia, Arabia and Europe. On this page we look at what gave such simple tales so much power.',
+      ],
+    },
     story: [
       {
         figure: 'fable',
         label: 'The problem',
         title: 'How do you teach someone who will not listen?',
-        body: 'The Pañcatantra opens with a worried king. His three sons run from every lesson, and one day they must rule. Viṣṇuśarman, an old teacher, promises to make them wise in six months. He does it with lions, crows, monkeys and crocodiles.',
+        body: 'The Pañcatantra begins with a worried king. He had three sons, and all of them hated their lessons. The king was uneasy, because one day these boys would have to rule. Then an old teacher named Viṣṇuśarman promised to make them wise within six months. He did not make them memorise heavy books. He told them stories about lions, crows, monkeys and crocodiles, and through these stories he taught them to understand people.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Storytellers, known and unknown',
-        body: 'Viṣṇuśarman may himself be a character, for we know nothing else about him. Guṇāḍhya is said to have written the vast Bṛhatkathā in Paiśācī, a language now lost. Somadeva retold it in Kashmir for Queen Sūryavatī. Daṇḍin and Bāṇa made prose an art for the court. Behind them all stand people who told tales at home.',
+        body: 'We cannot say whether Viṣṇuśarman really lived, because nothing is known about him outside the Pañcatantra. Guṇāḍhya is said to have written a vast collection called the Bṛhatkathā in a language named Paiśācī, but that work has been lost. In the eleventh century Somadeva of Kashmir told its stories again for Queen Sūryavatī in his Kathāsaritsāgara, “The Ocean of the Streams of Story”. Daṇḍin and Bāṇa, for their part, made prose as beautiful as poetry. Behind all of them stood countless people who told stories at home and whose names we do not know.',
       },
       {
         figure: 'names',
         label: 'The new idea',
         title: 'Put one story inside another',
-        body: 'A character in trouble says, “Remember what happened to the heron?” The other asks, “What did happen?” and a new story opens. So every tale has a teller, a listener and a reason. The verse at the end is easy to remember, and prose carries us along in between.',
+        body: 'The real charm of the Pañcatantra lies in the way it is built. When one character is in trouble, another says, “You will end up like that heron.” The first one asks, “What happened to the heron?”, and a new story begins. Inside that story there may be yet another. Every tale is therefore told for a reason, and the listener remains curious. At the end comes a verse. It is easy to learn by heart, and so the lesson is remembered too.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'The jackals learn Persian and Arabic',
-        body: 'In the sixth century the physician Burzōy put the tales into Middle Persian. From there came Syriac, and around 750 Ibn al-Muqaffaʿ’s Arabic Kalīla wa-Dimna, named after our jackals Karaṭaka and Damanaka. Hebrew, Latin, German and Italian followed, and in 1570 Thomas North’s English.',
+        body: 'In the sixth century the Persian physician Burzōy took these stories into Middle Persian. From there they passed into Syriac. In about 750 Ibn al-Muqaffaʿ wrote them down in Arabic and called his book Kalīla wa-Dimna. The title is a changed form of Karaṭaka and Damanaka, the names of two jackals in the Pañcatantra. The stories later reached Hebrew, Latin, German and Italian, and in 1570 Thomas North brought them into English.',
       },
     ],
     forces: [
@@ -2092,7 +2100,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'Politics with a tail and paws',
+        headline: 'Politics with a tail and paws', prose: ['The Pañcatantra is a book of statecraft in five parts. It shows how friends are divided, how friends are won, when to make war or peace, how people lose what they have gained, and what happens when they act in haste. At the beginning the book pays its respects to the masters of politics, and Cāṇakya is one of them.', 'Why are animals the ones who tell us all this? It was dangerous to call a king a fool, but nobody minded if a lion was called one. A king who was listening could understand what he was meant to understand, and the storyteller stayed safe. This is our own inference, but it seems a reasonable one.'],
         points: [
           { text: 'The five books deal with splitting friends, winning friends, war and peace, losing what one has gained, and acting in haste.', evidence: 'documented' },
           { text: 'The text bows to the masters of statecraft at the start, Cāṇakya among them.', evidence: 'documented' },
@@ -2103,7 +2111,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 3,
-        headline: 'Merchants are everywhere',
+        headline: 'Merchants are everywhere', prose: ['The very first book of the Pañcatantra begins with a merchant on a journey. His bull is injured on the way and is left behind in the forest, and the rest of the story grows out of this. Money, partnership and deposits left with a friend are subjects that return again and again. Merchants must have felt that these stories were about their own lives.', 'The stories probably travelled along the same roads as merchants and pilgrims. When a caravan stopped for the night, there would have been time to tell them. It is very difficult, however, to find out by which route a particular story travelled.'],
         points: [
           { text: 'The first book begins with a merchant on the road, whose bull is left behind in the forest. Many tales are about money, partners and deposits.', evidence: 'documented' },
           { text: 'Tales moved along the same roads as goods and pilgrims. How each one travelled is hard to trace.', evidence: 'inferred' },
@@ -2113,7 +2121,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Small people, big wits',
+        headline: 'Small people, big wits', prose: ['In these stories small and weak creatures win by using their minds. A little hare tricks a mighty lion into jumping into a well, and a crow brings about the end of a snake. This is probably one of the main reasons why ordinary people have loved them.', 'Many of the tales, however, also mock women and present them as unfaithful. These are the prejudices of that age, and we should talk about them when we tell the stories to children today. In Daṇḍin’s Daśakumāracarita we meet gamblers, thieves and courtesans. Prose stories showed a part of society that the grand poems preferred to leave out.'],
         points: [
           { text: 'In story after story the weak win by thinking: a hare drowns a lion, and a crow defeats a snake.', evidence: 'documented' },
           { text: 'Many tales also mock women and show them as faithless. Those are the prejudices of their time, and worth talking about when we tell the stories today.', evidence: 'documented' },
@@ -2124,7 +2132,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft and teaching',
         weight: 2,
-        headline: 'A teaching method that works',
+        headline: 'A teaching method that works', prose: ['Teaching through stories was a method that had been carefully thought out. Nārāyaṇa selected tales from the Pañcatantra and other books and wrote the Hitopadeśa, whose name means “good advice”. It became a favourite first book for students of Sanskrit.', 'Scholars also studied prose stories as a form of literature. Some critics called an invented story kathā and a story based on real events ākhyāyikā. Daṇḍin did not find this distinction convincing. In his opinion the two were really of the same kind.'],
         points: [
           { text: 'Critics separated kathā, an invented tale, from ākhyāyikā, a tale based on real events. Daṇḍin thought that the two were really one kind.', evidence: 'documented' },
           { text: 'The Hitopadeśa, written by Nārāyaṇa from Pañcatantra material and other books, became a first reader for students of Sanskrit.', evidence: 'documented' },
@@ -2134,7 +2142,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 1,
-        headline: 'Many faiths, one stock of tales',
+        headline: 'Many faiths, one stock of tales', prose: ['Stories did not stop at the borders of religion. Some tales in the Pañcatantra also appear among the Jātakas, the Buddhist stories about the earlier lives of the Buddha. The tale of the deceitful heron and the clever crab is one of them. There was evidently a large stock of stories that everyone knew, and each tradition took from it what it needed.', 'We owe a great deal to Jain monks. They copied the Pañcatantra, told its stories anew and edited them with care. The version prepared by Pūrṇabhadra is dated 1199.'],
         points: [
           { text: 'Some of the same animal stories appear in the Buddhist Jātakas, the heron and the crab among them.', evidence: 'documented' },
           { text: 'Jain monks copied, retold and carefully edited the Pañcatantra. Pūrṇabhadra’s version is dated 1199.', evidence: 'documented' },
@@ -2144,7 +2152,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A tale at home everywhere',
+        headline: 'A tale at home everywhere', prose: ['The story of the Pañcatantra is set in a southern city called Mahilāropya, but nobody knows where the book was really written. Perhaps this is one reason why every region has felt that it belongs to them.', 'Maharashtra, too, is connected with this tradition by a thread. According to legend, Guṇāḍhya, the author of the Bṛhatkathā, lived at the court of a Sātavāhana king at Pratiṣṭhāna, which is today’s Paithan on the Godāvarī. There is no firm evidence for it.'],
         points: [
           { text: 'The Pañcatantra is set in a southern city called Mahilāropya. Where it was really written is unknown.', evidence: 'debated' },
           { text: 'Guṇāḍhya is linked by legend with the Sātavāhana court at Pratiṣṭhāna, today’s Paithan on the Godāvarī.', evidence: 'debated' },
@@ -2152,6 +2160,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Future rulers had to learn how to judge people, and the people themselves had a great store of tales. Somebody brought these two things together. The trick was to hide a lesson in a story, and then to place that story inside another one. As a result listeners hardly notice that they are being taught. Goodness does not always win in these tales. They tell us less about how the world should be and more about how it works. This is why people in so many countries and so many languages have felt at home in them.',
       pressures: [
         'Princes who had to learn how power works',
         'A huge stock of tales told at home and on the road',
@@ -2217,30 +2226,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets': {
     hook: 'We do not know where Kālidāsa was born, or when. But people remembered him as “the lamp”, for one line of verse. Meet five poets who are known by a single picture.',
+    intro: {
+      title: 'Who were the Sanskrit poets?',
+      paras: [
+        'Many of us have heard the names of Kālidāsa, Bāṇabhaṭṭa, Bhavabhūti and Jayadeva. Their poems and plays are still read today. But if somebody asks what kind of people they were, where they lived or how they lived, it is difficult to answer.',
+        'The reason is that most Sanskrit poets wrote very little about themselves. They wrote about gods, kings and lovers, and stayed in the background. We have to look for them in history, in inscriptions and in legends.',
+        'This section introduces the important poets from Bhāsa to Jayadeva. It describes the life of each one, his style and the times in which he lived. The present page shows that all of them shared one tradition, and that each of them still had a voice of his own.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'Great poems, missing poets',
-        body: 'Sanskrit poets wrote about gods, kings and lovers, and seldom about themselves. So legends filled the gap. Kālidāsa became a simpleton blessed by the goddess Kālī. These stories tell us how much people loved the poet, but not who he was.',
+        body: 'It is surprising how little we know about poets whose words have lasted for so many centuries. We do not even know where Kālidāsa was born. Where there was no information, people made up stories. One of them says that Kālidāsa was a simpleton who became a poet through the grace of the goddess Kālī. That is not history. But it does tell us how much people loved him.',
       },
       {
         figure: 'court',
         label: 'The people',
         title: 'At court, on the road and at home',
-        body: 'Bāṇa is the happy exception. He tells us that he lost his parents young, wandered with actors, singers and gamblers, and was then called to King Harṣa’s court. Others served kings from Kashmir to Bengal. Women wrote too: Vijjakā and Śīlābhaṭṭārikā are quoted in the anthologies, and Queen Gaṅgādevī wrote of her husband’s campaign.',
+        body: 'Bāṇabhaṭṭa is a happy exception, for he wrote openly about himself. He lost his parents when he was young. He then wandered about with friends who were actors, singers and gamblers, and finally came to the court of King Harṣa. Many other poets, from Kashmir to Bengal, were also supported by kings. Women wrote as well. Verses by Vijjakā and Śīlābhaṭṭārikā are found in old collections, and Queen Gaṅgādevī wrote a poem about her husband’s military campaign.',
       },
       {
         figure: 'pen',
         label: 'The new idea',
         title: 'A voice of one’s own',
-        body: 'They shared the same metres, the same stories and the same seasons. That is just why a personal voice mattered so much. Critics could tell a poet by the way of comparing, by depth of meaning or by the music of the words. An old verse gives each one a prize.',
+        body: 'All the poets used the same metres, the same stories and the same six seasons. How could one poet stand out from another? This is why a personal style became so important. A trained listener could hear a line and tell who had written it. One poet was loved for his comparisons, another for his depth of meaning, and a third for the music of his words. One old verse almost seems to give each poet a prize for his special gift.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Copied, collected and found again',
-        body: 'Readers kept their favourite verses in anthologies, and many poets survive only there. Commentators such as Mallinātha explained the great works line by line. Whole works could still vanish. The plays credited to Bhāsa came to light again only in 1912.',
+        body: 'Readers made collections of the verses they liked best. Of some poets only one or two verses are left today, and we have them only because of these collections. Commentators such as Mallinātha explained the great poems line by line, so that later generations could read them. Many works were lost all the same. The plays that are thought to be by Bhāsa came to light again only in 1912.',
       },
     ],
     forces: [
@@ -2248,7 +2265,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and courts',
         weight: 3,
-        headline: 'A poet needed a king, and a king a poet',
+        headline: 'A poet needed a king, and a king a poet', prose: ['A poet needed support, and a king wanted fame. Each of them needed the other. Bāṇabhaṭṭa wrote the life of King Harṣa, and Bilhaṇa wrote that of the Chalukya king Vikramāditya VI. It is partly because of these books that we still know about these kings.', 'Tradition says that Kālidāsa lived at the court of a king named Vikramāditya. Many scholars think that this king belonged to the Gupta dynasty, but there is no direct proof. One thing is certain. By 634 CE Kālidāsa’s name had reached Karnataka, because it is carved in an inscription there.'],
         points: [
           { text: 'Bāṇa wrote a life of his patron, Harṣa. Bilhaṇa did the same for the Chalukya king Vikramāditya VI.', evidence: 'documented' },
           { text: 'By 634 a poet at Aihole in Karnataka was boasting that his fame equalled that of Kālidāsa and Bhāravi.', evidence: 'documented' },
@@ -2259,7 +2276,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Gifts and livelihood',
         weight: 2,
-        headline: 'Living by verse',
+        headline: 'Living by verse', prose: ['Could anyone earn a living by writing poetry? Some people could. A king might give gold, land and honours. For this reason many verses praise a generous king, and a few make fun of a mean one.', 'This had a consequence that we should keep in mind. The works of poets who had royal support were copied again and again, and so they survived. The words of those without it were probably lost. The list of “great poets” that we have today is therefore not complete.'],
         points: [
           { text: 'Poets hoped for gold, land and honours, and many verses praise a generous patron or tease a mean one.', evidence: 'documented' },
           { text: 'Those without a court have left few traces, so our list of “great poets” leans towards those whom kings paid.', evidence: 'inferred' },
@@ -2269,7 +2286,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Who got to be a poet?',
+        headline: 'Who got to be a poet?', prose: ['Most of the poets we know were men who had been educated in Sanskrit, and many of them were Brahmins. Only those to whom education was open could make a name for themselves in this tradition.', 'Yet there were also people who thought differently. In about 900 CE Rājaśekhara wrote that women can be poets just as men can, because talent belongs to the self and not to being a man or a woman. In Śūdraka’s play we also hear the voices of gamblers, servants and a thief. We should not forget, however, that a learned author wrote their words for them.'],
         points: [
           { text: 'Most known poets were men with a Sanskrit education, and most of those were Brahmins.', evidence: 'documented' },
           { text: 'Rājaśekhara, around 900, wrote that women can be poets just as men can, because talent belongs to the self and not to the sex.', evidence: 'documented' },
@@ -2280,7 +2297,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Learning and craft',
         weight: 3,
-        headline: 'Talent, reading and practice',
+        headline: 'Talent, reading and practice', prose: ['Is a poet born, or can a poet be made? Daṇḍin gave a balanced answer. He said that a poet is formed when three things come together: natural talent, wide reading and constant practice.', 'A poet was also expected to know a great deal. He had to be familiar with grammar, metre, drama, law and the study of love, and even with elephants and horses. If he made a mistake, the critics pointed it out at once. Becoming a poet therefore required hard training as well as inspiration.'],
         points: [
           { text: 'Daṇḍin names what makes a poet: natural gift, wide learning and steady practice.', evidence: 'documented' },
           { text: 'A poet had to know grammar, metre, drama, law, love, elephants and horses. Critics did catch mistakes.', evidence: 'documented' },
@@ -2290,7 +2307,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Sarasvatī’s children',
+        headline: 'Sarasvatī’s children', prose: ['A poem usually began with a bow to a deity. At the beginning of the Raghuvaṃśa Kālidāsa bows to Pārvatī and Śiva. He says that they belong together as a word and its meaning do, which can never be separated. While he praises the gods, the poet also tells us the secret of his own art.', 'Some poems went from the royal court straight into the temple. The songs of Jayadeva’s Gītagovinda are still sung as part of the worship in the Jagannātha temple at Puri. There was no wall between poetry and devotion.'],
         points: [
           { text: 'Poems begin with a blessing or a bow to a deity. Kālidāsa bows to Pārvatī and Śiva, joined like word and meaning.', evidence: 'documented' },
           { text: 'Jayadeva’s songs moved from the court to the temple, and are still sung in worship at Puri.', evidence: 'documented' },
@@ -2300,7 +2317,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A whole country of poets',
+        headline: 'A whole country of poets', prose: ['These poets came from different corners of India. Bāṇa lived in the north, Daṇḍin at Kāñcī in the south, Māgha in the west and Jayadeva in the east. At home they must have spoken different languages, but Sanskrit allowed them to read one another’s work.', 'Vidarbha, in today’s Maharashtra, also has an important place in this story. Bhavabhūti himself tells us that his family came from Padmapura in Vidarbha. He was a master of plays about sorrow and compassion.'],
         points: [
           { text: 'Bāṇa lived in the north, Daṇḍin at Kāñcī in the south, Māgha in the west and Jayadeva in the east. One language joined them.', evidence: 'documented' },
           { text: 'Bhavabhūti says that his family came from Padmapura in Vidarbha.', evidence: 'documented' },
@@ -2308,6 +2325,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Royal courts competed with one another for the best poets. Everybody knew the stories, and the listeners had very sharp ears. In such surroundings it was not enough to write well. The poets who were remembered were those with a voice of their own. This is why we can recognise their style today even though we do not know where they were born. The most reliable account of their lives is to be found in their own words.',
       pressures: [
         'Courts that competed for the best poets',
         'Old stories that everyone already knew',
@@ -2377,30 +2395,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/kalidasa': {
     hook: 'Kālidāsa took an old story that everyone knew and changed only a few things: a bee, a ring, a curse, a fish. See the same five moments in the Mahābhārata and in his play.',
+    intro: {
+      title: 'Who was Kālidāsa?',
+      paras: [
+        'Kālidāsa is regarded as the most famous poet and playwright in Sanskrit. His best-known works are the play Abhijñānaśākuntala, often simply called Śakuntalā, the poem Meghadūta and the epic Raghuvaṃśa. He probably lived in the fourth or fifth century CE.',
+        'His greatness does not depend on difficult words. In fact his Sanskrit is simpler and flows more easily than that of many others. To express a feeling he chooses exactly one picture, and then he stops. He leaves the rest to the mind of the reader.',
+        'He also shows how an old story can be given a new meaning with only a few changes. The story of Śakuntalā was already told in the Mahābhārata. But the Śakuntalā whom most of us remember today is Kālidāsa’s.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'A name, seven works and nothing else',
-        body: 'He names himself in the prologues of his plays and stops there. No birthplace, no parents, no dates. Ujjain, Kashmir, Vidarbha and Bengal have all claimed him. What we can say with some safety comes from inscriptions, which show that he was already famous by 634.',
+        body: 'Kālidāsa gives his name in the prologues of his plays, but he tells us nothing more. He mentions neither his birthplace nor his parents, and he gives no date. As a result Ujjain, Kashmir, Vidarbha and Bengal have all claimed him as their own. The most reliable information comes from inscriptions. The Aihole inscription of 634 CE names him as a famous poet, and so he must have lived before that time.',
       },
       {
         figure: 'court',
         label: 'The people',
         title: 'A shy poet among giants',
-        body: 'In his first play he asks why anyone should watch a new poet when there is Bhāsa. His answer is that everything old is not good, and everything new is not bad. His listeners were probably at a Gupta court of the fourth or fifth century, though he never names his king.',
+        body: 'In his first play Kālidāsa asks a question that is modest and confident at the same time. Why should people watch the play of a new poet when there are great playwrights such as Bhāsa? He then answers it himself. A thing is not good just because it is old, he says, and it is not bad just because it is new. His audience was probably made up of educated people at the court of the Gupta kings. He never tells us the name of his own king, however.',
       },
       {
         figure: 'scales',
         label: 'The new idea',
         title: 'Leave a little unsaid',
-        body: 'Others pile up ornaments. He finds one comparison that fits exactly, and stops. When Śakuntalā leaves the forest, a fawn holds on to her dress and the creepers shed their leaves like tears. We are not told how sad it is. We simply see it.',
+        body: 'Other poets pile one ornament on top of another, while Kālidāsa gives a single comparison that fits exactly. Think of the scene in which Śakuntalā leaves for her husband’s house. A young deer holds on to her dress, and the creepers drop their leaves like tears. The poet does not tell us that everyone was very sad. He only shows us this picture, and our own eyes fill with tears. The art of suggesting a feeling without naming it is at the heart of his writing.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'From palm leaf to Goethe',
-        body: 'Later poets imitated him and commentators explained him. In 1789 William Jones published Śakuntalā in English. Georg Forster turned that into German, and Goethe praised it in a famous short poem. In 1880 she sang in Marathi, in Kirloskar’s Saṅgīt Śākuntal.',
+        body: 'Later poets imitated Kālidāsa, and commentators explained the meaning of his poems. In 1789 William Jones published an English translation of Śakuntalā, and Georg Forster translated that into German. The great poet Goethe was so moved by it that he wrote a short poem in its praise. In 1880 Annasaheb Kirloskar’s Saṅgīt Śākuntal, a play with songs, brought Śakuntalā to the Marathi stage.',
       },
     ],
     forces: [
@@ -2408,7 +2434,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'He praises kings, and shows them failing',
+        headline: 'He praises kings, and shows them failing', prose: ['Kālidāsa praises kings, but he also shows their failings. The Raghuvaṃśa has ideal rulers such as Dilīpa, Raghu and Rāma. At the end of the same poem, however, we meet Agnivarṇa, a king who thinks only of pleasure. He has no time to appear before his people, and so he merely puts his foot out of a window for them to see. There can be few more telling pictures of what a king should not be.', 'Many scholars believe that Kālidāsa lived under the Guptas, perhaps at the court of Candragupta II, who used the title Vikramāditya. There is no direct proof of this. In Śakuntalā the king forgets his wife because of a curse and not through any fault of his own. We may wonder whether a court poet made this change in order to protect the image of the king.'],
         points: [
           { text: 'The Raghuvaṃśa gives us ideal rulers. It ends with Agnivarṇa, who puts his foot out of a window for his people to see because he is too busy with pleasure to come out.', evidence: 'documented' },
           { text: 'Many scholars place him under the Guptas, perhaps Candragupta II, who used the title Vikramāditya. There is no direct proof.', evidence: 'debated' },
@@ -2419,7 +2445,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 1,
-        headline: 'A rich age in the background',
+        headline: 'A rich age in the background', prose: ['A wealthy society appears in the writings of Kālidāsa. He mentions crowded streets, jewels and silk from China quite naturally, so his listeners must have been familiar with such things.', 'Śakuntalā contains a small but important scene. A merchant has drowned at sea and has left no child. The officials explain that his property can now go to the king. The king does not take it at once. He first asks them to find out whether one of the merchant’s wives is expecting a child. This single scene tells us about trade by sea and about the rules of inheritance.'],
         points: [
           { text: 'He describes busy city streets, jewels and imported silk, “cloth from China”, as familiar things.', evidence: 'documented' },
           { text: 'In Śakuntalā the king refuses to seize the goods of a merchant lost at sea, and waits to see if there is an heir.', evidence: 'documented' },
@@ -2429,7 +2455,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'What happened to her voice?',
+        headline: 'What happened to her voice?', prose: ['The Śakuntalā of the Mahābhārata is a determined woman. She sets a condition before she marries, and when the king rejects her, she argues with him in front of his whole court. Kālidāsa’s Śakuntalā is gentler and more shy, although in court she too calls the king a deceiver. Had society changed its idea of what a woman should be? The historian Romila Thapar has written a whole book about this question.', 'Ordinary people also appear in the play, and they speak their own Prakrit. When a fisherman finds the lost ring, the policemen take him for a thief and beat him. Later he receives a reward, and the same policemen take a share of it and go off to drink with him. Kālidāsa wrote this scene in a playful way, but it says a great deal.'],
         points: [
           { text: 'The Śakuntalā of the epic bargains and argues. The Śakuntalā of the play is gentler, though in court she does call the king a cheat.', evidence: 'documented' },
           { text: 'Some modern readers see here a change in the ideal of womanhood. Romila Thapar has written a whole book on it.', evidence: 'debated' },
@@ -2440,7 +2466,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft and observation',
         weight: 3,
-        headline: 'A poet who looks closely',
+        headline: 'A poet who looks closely', prose: ['Kālidāsa was a very close observer. He describes exactly how things look from a fast chariot, how a deer looks back while it is running, and how mountains seem to rise when one comes down from the sky. Nobody can write such lively descriptions without watching the world carefully.', 'He was just as careful in his choice of metre, the fixed rhythm of a verse. When the mood changes, he often changes the metre as well. In the Meghadūta, however, he keeps to one slow metre from beginning to end. It suits both the movement of the cloud and the mood of the lonely husband.'],
         points: [
           { text: 'Mountains seen from a flying chariot, a deer looking back as it runs, clouds over a river: his pictures come from careful watching.', evidence: 'documented' },
           { text: 'He gives each mood its own metre. The Meghadūta uses only one, slow and swaying.', evidence: 'documented' },
@@ -2450,7 +2476,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Śiva at the threshold',
+        headline: 'Śiva at the threshold', prose: ['All three of Kālidāsa’s plays begin with a prayer to Śiva, and the Kumārasambhava tells the story of Śiva’s marriage to Pārvatī. For this reason he is generally thought to have been especially devoted to Śiva.', 'His devotion was not narrow, however. In the Raghuvaṃśa the gods praise Viṣṇu at length, and Kālidāsa wrote this hymn with the same respect. In his poetry it seems quite natural to love one god and honour another.'],
         points: [
           { text: 'All three plays begin with a prayer to Śiva, and Kumārasambhava tells of his marriage to Pārvatī.', evidence: 'documented' },
           { text: 'He honours other gods too. In the Raghuvaṃśa the gods praise Viṣṇu at length.', evidence: 'documented' },
@@ -2460,7 +2486,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and nature',
         weight: 3,
-        headline: 'Forest and city',
+        headline: 'Forest and city', prose: ['Kālidāsa seems to have had a special love for the Himalaya and for Ujjayinī. In the Meghadūta the yakṣa tells the cloud not to miss Ujjayinī, even if it has to leave the straight path to see the city. Many people therefore think that the poet lived there for some time.', 'In his work nature is a part of the family. When Śakuntalā leaves the hermitage, her foster father, the sage Kaṇva, asks the trees to give her leave to go. Every day she used to water these trees before she drank anything herself.'],
         points: [
           { text: 'He writes about the Himalaya and about Ujjain with special love. Many think he lived in Ujjain for a time.', evidence: 'inferred' },
           { text: 'Trees, deer and creepers are almost members of the family. Kaṇva asks the trees for leave before his daughter goes.', evidence: 'documented' },
@@ -2468,6 +2494,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The epics were full of stories, the court had listeners who understood art, and great poets such as Bhāsa had already lived. Kālidāsa wanted to do something different. He did not change the whole story for this. He added only a curse, a ring and a fish. He believed in choosing one exact picture and trusting the listener with the rest. This is why his Śakuntalā still feels close to us, even though we do not know for certain where he came from or when he lived.',
       pressures: [
         'Old epics full of stories waiting to be told afresh',
         'A learned court that loved plays and poems',
