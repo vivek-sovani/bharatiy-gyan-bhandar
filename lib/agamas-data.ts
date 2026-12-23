@@ -35,27 +35,28 @@ export const AGAMAS_DETAILS: Record<string, AgamaDetails> = {
     title: 'Śaiva-āgama',
     deva: 'शैव आगम',
     deity: 'Śiva',
-    texts: '28 Siddhānta Āgamas, Śiva-sūtras, Spanda-kārikā',
-    focus: 'Temple ritual, non-dual yoga, mantra practice, and the nature of consciousness',
+    texts: '28 Siddhānta Āgamas, the Bhairava Tantras, Śiva-sūtra',
+    focus: 'The books of those who worship Śiva. They speak of temples and of ash, of kings’ rites and of silence between two breaths. All of them ask one thing: how does the bound soul become free?',
     subdivisions: [
-      { name: 'Śaiva-siddhānta', desc: 'The dualistic, ritual-heavy school dominant in Southern India, focusing on temple worship and the relationship of soul to Lord.' },
-      { name: 'Kashmir Śaivism (Trika)', desc: 'The absolute monistic philosophy of Northern India, teaching that the entire universe is the play of Śiva\'s consciousness.' },
-      { name: 'Vīra-śaivism', desc: 'An egalitarian, bhakti-centered movement focused on carrying the personal Linga as an emblem of identity and devotion.' }
+      { name: 'Pāśupata', desc: 'The oldest known Śaiva order. Its ascetics wore ash and went looking for insults.' },
+      { name: 'Śaiva-siddhānta', desc: 'The path of initiation and temple worship. God and soul are alike, yet two.' },
+      { name: 'Trika of Kashmir', desc: 'There is only one consciousness, and you are it. Vasugupta, Utpaladeva and Abhinavagupta are its teachers.' },
+      { name: 'Vīraśaiva', desc: 'A liṅga on every body, songs in Kannada, and little patience with caste and show.' }
     ],
     concepts: [
-      { name: 'Pati-Paśu-Pāśa', deva: 'पति-पशु-पाश', desc: 'The three realities: the Lord (Pati), the bound individual soul (Paśu), and the fetters of ignorance, karma, and ego (Pāśa).' },
-      { name: 'Spanda (Divine Pulsation)', deva: 'स्पन्द', desc: 'The dynamic, creative vibration of divine consciousness that brings the universe into manifestation.' },
-      { name: 'Pratyabhijñā (Recognition)', deva: 'प्रत्यभिज्ञा', desc: 'The instantaneous recognition of one\'s true self as identical with the supreme consciousness of Śiva.' }
+      { name: 'Owner, animal, rope', deva: 'पति · पशु · पाश', desc: 'Śiva, the soul, and that which ties it. The whole teaching in three words.' },
+      { name: 'Thirty-six levels', deva: 'षट्त्रिंशत् तत्त्व', desc: 'The steps from earth up to Śiva. Worship climbs them one by one.' },
+      { name: 'The descent of grace', deva: 'शक्तिपात', desc: 'Nobody can force freedom. It falls upon you, gently or like lightning.' }
     ],
     explanation: [
-      'The Śaiva Āgamas are the sacred manuals governing the worship of Śiva and the philosophy of his non-dual nature. They are traditionally divided into four pādas (chapters): Jñāna (knowledge), Yoga (meditation), Kriyā (ritual actions), and Caryā (conduct/observances).',
-      'The system ranges from the dualistic Śaiva-siddhānta (the theological foundation of South Indian temple liturgy) to Kashmir Śaivism—a highly sophisticated, monistic idealism developed by Abhinavagupta. According to Kashmir Śaivism, liberation is not a state to be manufactured, but the sudden recognition (Pratyabhijñā) of one\'s inherent identity as Śiva himself, the singular light of consciousness.'
+      'A complete Śaiva Āgama has four “feet”: knowledge, yoga, rites and conduct. In most of those that have come down to us the part on rites is by far the longest, since that is what a priest needs every day.',
+      'Alongside temple worship there were always people who went inward. The masters of Kashmir took the same rites and read them as movements of the mind.'
     ],
     verse: {
       deva: 'चैतन्यमात्मा ॥\nज्ञानं बन्धः ॥',
-      translit: 'caitanyamātmā ||\njñānaṃ bandhaḥ ||',
-      trans: 'Consciousness is the self. Limited relative knowledge is the cause of bondage.',
-      cite: 'Śiva-sūtras · 1.1 – 1.2'
+      translit: 'caitanyam ātmā ||\njñānaṃ bandhaḥ ||',
+      trans: 'Consciousness is the self. Limited knowledge is the bond.',
+      cite: 'Śiva-sūtra · 1.1–1.2'
     }
   },
   vaishnava: {

@@ -335,33 +335,50 @@ And there is one beautiful rule: *first know yourself to be divine, then worship
   '/agamas/shaiva/': {
     mr: {
       title: 'शैव आगम',
-      tagline: 'शिवाचा प्रवाह: दक्षिणेचं मंदिर आणि काश्मीरचं तत्त्वज्ञान.',
-      body: `तीन प्रवाहांपैकी शैव आगम सर्वात जुने आणि सर्वात सुसंघटित मानले जातात. याचे दोन मुख्य उपप्रवाह आहेत.
+      tagline: 'दोरी सोडवतो कोण?',
+      body: `डोळ्यांसमोर आणा: दावणीला बांधलेली एक गाय. 🐄
 
-पहिला *शैव सिद्धांत*, दक्षिणेतला. यात देव आणि जीव वेगळे मानले आहेत. यांचे अठ्ठावीस आगम आजही दक्षिण भारतातील अनेक शिवमंदिरांच्या पूजेचा पाया आहेत.
+शैव म्हणतात, हे आपलंच चित्र आहे. जीव म्हणजे *पशू*, बंधन म्हणजे *पाश*, आणि मालक म्हणजे *पती*, शिव.
 
-दुसरा काश्मीरचा *त्रिक*. यात जीव आणि शिव एकच आहेत. यातली *स्पंद* आणि *प्रत्यभिज्ञा* ही दर्शनं भारतातल्या सर्वात सूक्ष्म तत्त्वज्ञानांपैकी गणली जातात.
+मग गाठ सोडवणार कोण? इथे प्रत्येकाचं उत्तर वेगळं!
 
-*शिवसूत्रा*चं पहिलं सूत्र फक्त दोन शब्दांचं आहे: *चैतन्यमात्मा*, "आत्मा म्हणजे चैतन्य." तुम्ही जे जाणता, तुमच्यातला तो जाणणारा, तोच शिव, असं हे सांगतं.
+🪵 *पाशुपत:* अंगाला भस्म फासा, लंगडत चाला, लोकांना हसू द्या. ते अपमान करतील, आणि तुमचं पापही घेऊन जातील!
 
-एकाच शिवाकडे दोन वाटा: एक देवळातून जाते, दुसरी मनातून.`,
-      thought: 'तुम्ही कोण आहात, हे जाणणारा "तुम्ही" नक्की कोण आहे?',
+✂️ *सिद्धांत:* बंधन मोतीबिंदूसारखं आहे. ते कळून जात नाही, वैद्य लागतो. दीक्षा देताना शिवच दोरी कापतो.
+
+🪞 *काश्मीरचं त्रिक:* मालक तर तूच होतास! फक्त स्वतःला ओळख.
+
+🤲 *वीरशैव:* मंदिर कशाला? त्याला तळहातावर घ्या, सोबतच ठेवा.
+
+गंमत अशी, की सिद्धांत आणि त्रिक यांची मतं इतकी वेगळी, तरी दोघे बरेचसे आगम तेच वाचतात.
+
+शिवसूत्राची सुरुवात फक्त दोन शब्दांची आहे: *चैतन्यम् आत्मा.* जाणीव हाच आत्मा.`,
+      thought: 'तुमची सर्वांत घट्ट दोरी कोणती? सवय, भीती की इच्छा?',
     },
     en: {
       title: 'Śaiva-āgama',
-      tagline: "Śiva's stream: the temple of the south and the philosophy of Kashmir.",
-      body: `Of the three streams, the Śaiva Āgamas are the oldest and best organised. They run in two main channels.
+      tagline: 'Who unties the rope?',
+      body: `Picture a cow tied to a post. 🐄
 
-The first is *Śaiva-siddhānta* of the Tamil south. It holds God and soul to be distinct. Its twenty-eight Āgamas still underlie worship in many Śiva temples of south India.
+That is us, say the Śaivas. The soul is *paśu*, the animal. The rope is *pāśa*. The owner is *pati*, Śiva.
 
-The second is the *Trika* of Kashmir, which holds the soul and Śiva to be one. Its *Spanda* and *Pratyabhijñā* schools rank among the subtlest philosophy in the Indian record.
+So who unties the knot? Each school has its own answer!
 
-The first aphorism of the *Śiva-sūtra* is just two words: *caitanyam ātmā*, "the Self is consciousness." The one in you who knows, it says, is Śiva.
+🪵 *Pāśupata:* cover yourself with ash, limp, and let people laugh. When they insult you, they carry off your sins!
 
-Two roads to the same Śiva: one goes through the temple, the other through the mind.`,
-      thought: 'Who exactly is the "you" that knows who you are?',
+✂️ *Siddhānta:* the bond is like a cataract. Knowing about it does not cure it, you need a doctor. In initiation Śiva himself cuts the rope.
+
+🪞 *Trika of Kashmir:* you were the owner all along! Only recognise yourself.
+
+🤲 *Vīraśaiva:* why a temple? Hold him in the palm of your hand, and take him with you.
+
+The curious thing is that Siddhānta and Trika differ so much, and yet they read many of the same Āgamas.
+
+The Śiva-sūtra opens with just two words: *caitanyam ātmā.* Awareness is the self.`,
+      thought: 'Which is your strongest rope: habit, fear or desire?',
     },
   },
+
 
   '/agamas/vaishnava/': {
     mr: {

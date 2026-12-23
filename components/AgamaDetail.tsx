@@ -1,10 +1,19 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { AGAMAS_DETAILS as DETAILS_EN } from '@/lib/agamas-data';
 import { AGAMAS_DETAILS as DETAILS_MR } from '@/lib/agamas-data_mr';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import CowRopeOwner from './CowRopeOwner';
+import TopicWorld from './TopicWorld';
 import { useLanguage } from '@/lib/LanguageContext';
+
+const GLANCES: Record<string, ReactNode> = {
+  shaiva: <CowRopeOwner />,
+};
 
 export default function AgamaDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -26,105 +35,34 @@ export default function AgamaDetail({ id }: { id: string }) {
   const allAgamas = Object.values(DETAILS);
   const otherAgamas = allAgamas.filter((a) => a.id !== id);
 
-  return (
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`agamas/${id}`];
+
+  const openingVerse = (
+    <aside className="sec-aside">
+      <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
+      <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
+        <CornerOrn className="tl" />
+        <CornerOrn className="tr" />
+        <CornerOrn className="bl" />
+        <CornerOrn className="br" />
+        <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
+          {data.verse.deva}
+        </div>
+        {lang === 'en' && (
+          <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
+            {data.verse.translit}
+          </div>
+        )}
+        <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
+          {data.verse.trans}
+        </p>
+        <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
+      </div>
+    </aside>
+  );
+
+  const working = (
     <>
-      {/* Hero Section */}
-      <section className="sec-hero">
-        <div className="shell sec-hero-inner">
-          <div className="sec-hero-copy">
-            <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
-              <span className="sep">→</span>
-              <Link href="/agamas/">{lang === 'mr' ? 'आगम व तन्त्र' : 'Āgamas & Tantra'}</Link>
-              <span className="sep">→</span>
-              <span className="cur">{data.title}</span>
-            </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
-              {data.deva}
-            </span>
-            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
-            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span>{lang === 'mr' ? 'आराध्य दैवत: ' : 'Primary Deity: '}</span>
-              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.deity}</span>
-            </div>
-            <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
-              {data.focus}
-            </p>
-          </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-agamas.png`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content & Verse Section */}
-      <section className="frame">
-        <div className="shell">
-          <div className="sec-panel">
-            <div className="sec-panel-l">
-              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'आगम प्रवाह परिचय' : 'Āgama Stream Profile'}
-              </div>
-              
-              <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'प्रमुख दैवत' : 'Primary Deity'}</dt>
-                  <dd>{data.deity}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Canonical Literature'}</dt>
-                  <dd>{data.texts}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'उपासना गाभा' : 'Core Focus'}</dt>
-                  <dd>{data.focus}</dd>
-                </div>
-              </dl>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                {data.explanation.map((para, idx) => (
-                  <p key={idx} style={{ fontSize: '1.08rem', lineHeight: '1.65', color: 'var(--ink-soft)', margin: 0 }}>
-                    {para}
-                  </p>
-                ))}
-              </div>
-            </div>
-
-            <aside className="sec-aside">
-              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
-              <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
-                <CornerOrn className="tl" />
-                <CornerOrn className="tr" />
-                <CornerOrn className="bl" />
-                <CornerOrn className="br" />
-                <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
-                  {data.verse.deva}
-                </div>
-                {lang === 'en' && (
-                  <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
-                    {data.verse.translit}
-                  </div>
-                )}
-                <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
-                  {data.verse.trans}
-                </p>
-                <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-
       {/* Subdivisions Section */}
       <section className="frame" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
@@ -177,7 +115,99 @@ export default function AgamaDetail({ id }: { id: string }) {
           </div>
         </div>
       </section>
+    </>
+  );
 
+  return (
+    <>
+      {/* Hero Section */}
+      <section className="sec-hero">
+        <div className="shell sec-hero-inner">
+          <div className="sec-hero-copy">
+            <div className="sec-crumb">
+              <Link href="/">{t('detail.library')}</Link>
+              <span className="sep">→</span>
+              <Link href="/agamas/">{lang === 'mr' ? 'आगम व तन्त्र' : 'Āgamas & Tantra'}</Link>
+              <span className="sep">→</span>
+              <span className="cur">{data.title}</span>
+            </div>
+            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+              {data.deva}
+            </span>
+            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
+            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              <span>{lang === 'mr' ? 'आराध्य दैवत: ' : 'Primary Deity: '}</span>
+              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.deity}</span>
+            </div>
+            <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
+              {data.focus}
+            </p>
+          </div>
+          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
+            <img
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-agamas.png`}
+              alt={data.title}
+              fetchPriority="high"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                display: 'block',
+              }}
+            />
+          </div>
+        </div>
+      </section>
+
+      {context ? (
+        <TopicWorld
+          ctx={context}
+          glance={GLANCES[id]}
+          source={openingVerse}
+          working={working}
+          workingLabel={lang === 'mr' ? 'शाखा व संकल्पना' : 'Schools & concepts'}
+        />
+      ) : (
+        <>
+          <section className="frame">
+            <div className="shell">
+              <div className="sec-panel">
+                <div className="sec-panel-l">
+                  <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                    <Glyph /> {lang === 'mr' ? 'आगम प्रवाह परिचय' : 'Āgama Stream Profile'}
+                  </div>
+              
+                  <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'प्रमुख दैवत' : 'Primary Deity'}</dt>
+                      <dd>{data.deity}</dd>
+                    </div>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Canonical Literature'}</dt>
+                      <dd>{data.texts}</dd>
+                    </div>
+                    <div className="sec-kv-row">
+                      <dt>{lang === 'mr' ? 'उपासना गाभा' : 'Core Focus'}</dt>
+                      <dd>{data.focus}</dd>
+                    </div>
+                  </dl>
+
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+                    {data.explanation.map((para, idx) => (
+                      <p key={idx} style={{ fontSize: '1.08rem', lineHeight: '1.65', color: 'var(--ink-soft)', margin: 0 }}>
+                        {para}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+
+                {openingVerse}
+              </div>
+            </div>
+          </section>
+          {working}
+        </>
+      )}
 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>

@@ -4132,4 +4132,156 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Prana pratishtha', href: 'https://en.wikipedia.org/wiki/Prana_pratishtha' },
     ],
   },
+  'agamas/shaiva': {
+    hook: 'A cow is tied to a post. To the Śaivas this is a picture of us all. They agreed on the picture, and argued for a thousand years about who unties the rope. Hear five of their voices.',
+    story: [
+      {
+        figure: 'surrounded',
+        label: 'The problem',
+        title: 'Tied, without knowing it',
+        body: 'We think that we are free, yet we run where habit, fear and desire pull us. The Śaivas call this state paśu, an animal on a rope. Good deeds only bring a longer rope.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Ash-covered men, temple priests, a king’s minister',
+        body: 'Lakulīśa in Gujarat gathered pupils who smeared themselves with ash. Temple priests in the south wrote handbooks of worship. In Kashmir householders such as Abhinavagupta wrote philosophy, music and poetry together. Basavaṇṇa was a minister at a royal court.',
+      },
+      {
+        figure: 'climb',
+        label: 'The new idea',
+        title: 'Thirty-six steps, not twenty-five',
+        body: 'The Sāṃkhya philosophers had counted twenty-five levels of reality, from earth up to pure spirit. The Śaivas added eleven more above them, up to Śiva. What had been the summit became a landing on the stairs.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'From Kashmir to Java',
+        body: 'Śaiva teachers were gurus to kings in India, Cambodia and Java. Later the houses in the north declined, while in the Tamil country the temple rites went on without a break. In the twentieth century the Kashmir texts were printed, and found new readers across the world.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'The king kneels before the teacher',
+        points: [
+          { text: 'Between the fifth and thirteenth centuries many kings call themselves “supreme devotees of Śiva” in their inscriptions.', evidence: 'documented' },
+          { text: 'The initiation offered to a king was a short one. He had no time for daily rites, so he gave gifts instead.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 2,
+        headline: 'Monasteries with land',
+        points: [
+          { text: 'Śaiva monasteries, or maṭhas, received whole villages. They ran schools, kitchens and hospitals.', evidence: 'documented' },
+          { text: 'The Vīraśaivas had many traders and craftsmen, and taught that honest work is worship.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'A caste of Śiva’s own',
+        points: [
+          { text: 'Texts of the Siddhānta give initiation to all four varṇas and to women, though often of a lesser kind.', evidence: 'documented' },
+          { text: 'Basavaṇṇa’s circle supported a marriage between a tanner’s son and a Brahmin’s daughter. Tradition tells that their fathers were put to death for it.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Thought and practice',
+        weight: 3,
+        headline: 'A close look at awareness',
+        points: [
+          { text: 'The Kashmir teachers asked how we recognise anything at all, and answered the Buddhist philosophers in detail.', evidence: 'documented' },
+          { text: 'They observed the gap between two breaths and two thoughts, and the moment of a sneeze or of wonder.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Outside in, inside out',
+        points: [
+          { text: 'In every Śaiva pūjā the priest first burns up his own body in thought, and builds a new one from mantras.', evidence: 'documented' },
+          { text: 'Older groups lived in cremation grounds and carried a skull. Later teachers turned this into an inner rite.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A valley and a delta',
+        points: [
+          { text: 'Kashmir, with its schools and its trade routes, gave the philosophy. The rich Kāverī delta kept the temples.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'A wish for freedom in this very life',
+        'Kings in search of powerful rites',
+        'Sharp debate with Buddhists and Vedāntins',
+      ],
+      idea: 'The soul is of the same nature as Śiva, and only the rope hides it',
+      changed: [
+        'A daily temple liturgy that is still in use',
+        'A philosophy of recognition, and a theory of rasa along with it',
+        'A movement in Kannada that spoke up for equality',
+      ],
+    },
+    timeline: {
+      title: 'Śaivas through the ages',
+      note: 'Early dates are approximate. The dates of Lakulīśa in particular are uncertain.',
+      range: [100, 1300],
+      lives: [
+        { name: 'Pāśupatas', from: 150, to: 1000, dates: 'c. 2nd–10th c.', note: 'Lakulīśa and his followers' },
+        { name: 'Early Siddhānta texts', from: 450, to: 900, dates: 'c. 5th–9th c.', note: 'Niśvāsa, Kiraṇa, Kāmika and others' },
+        { name: 'Vasugupta to Kṣemarāja', from: 850, to: 1050, dates: 'c. 850–1050', note: 'The Kashmir masters' },
+        { name: 'Basavaṇṇa', from: 1131, to: 1167, dates: '12th c.', note: 'Kalyāṇa in Karnataka' },
+        { name: 'Meykaṇṭār', from: 1200, to: 1280, dates: '13th c.', note: 'Siddhānta in Tamil verse' },
+      ],
+      meanwhile: [
+        { year: 380, when: '380', text: 'A pillar at Mathurā names a line of Śaiva teachers' },
+        { year: 630, when: 'c. 630', text: 'Xuanzang meets ash-smeared ascetics' },
+        { year: 802, when: '802', text: 'The kingdom of Angkor begins, with Śaiva rites' },
+        { year: 1010, when: '1010', text: 'The great temple of Thanjavur' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Were the Śiva-sūtras found on a rock?',
+        answer: 'So tradition says. Śiva appeared to Vasugupta in a dream and told him of a rock with the sūtras on it. Another early account says that he received them in the dream itself. Historians regard Vasugupta, in the ninth century, as their author or first teacher.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is there one Śaiva teaching about the world?',
+        answer: 'No, and that is what makes it interesting. For the Siddhānta, God, souls and world are three real things. For the Trika there is only consciousness, and the world is its play. Both read many of the same Āgamas!',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Are Vīraśaivas and Liṅgāyats the same?',
+        answer: 'Opinions differ. Many use the two words for one community. Others say that Liṅgāyats follow Basavaṇṇa and are separate from an older Vīraśaiva tradition. The question has also been a political one in Karnataka in recent years.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Pāśupata-sūtra', by: 'tradition: Lakulīśa', note: 'With Kauṇḍinya’s commentary. The strange observances are here.' },
+      { name: 'Kiraṇa and Kāmika Āgamas', by: 'Siddhānta', note: 'Two of the twenty-eight.' },
+      { name: 'Śiva-sūtra', by: 'Vasugupta', note: 'It opens with two words: caitanyam ātmā.' },
+      { name: 'Tantrāloka', by: 'Abhinavagupta', note: 'Light on the Tantras: the great synthesis of Kashmir.' },
+    ],
+    sources: [
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+      { text: 'Wikipedia: Shaiva Siddhanta', href: 'https://en.wikipedia.org/wiki/Shaiva_Siddhanta' },
+      { text: 'Wikipedia: Pashupata Shaivism', href: 'https://en.wikipedia.org/wiki/Pashupata_Shaivism' },
+      { text: 'Wikipedia: Lakulisa Mathura Pillar Inscription', href: 'https://en.wikipedia.org/wiki/Lakulisa_Mathura_Pillar_Inscription' },
+      { text: 'Wikipedia: Kashmir Shaivism', href: 'https://en.wikipedia.org/wiki/Kashmir_Shaivism' },
+      { text: 'Wikipedia: Lingayatism', href: 'https://en.wikipedia.org/wiki/Lingayatism' },
+    ],
+  },
 };
