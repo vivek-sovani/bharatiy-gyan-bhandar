@@ -883,30 +883,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   kamashastra: {
     hook: 'Tradition says the first book on kāma had a thousand chapters. The one that survives has thirty-six. Tap a name to see how the book grew smaller each time it was told again.',
+    intro: {
+      title: 'What is kāmaśāstra?',
+      paras: [
+        'Kāma means desire and pleasure, and kāmaśāstra is the field of learning that thinks carefully about it. Love and physical union are part of the subject, but they are not all of it. It also discusses how to furnish a home, how to be a good friend, how a marriage comes about, and how to enjoy music and painting.',
+        'Indian tradition recognises four aims in human life. Dharma is right conduct, artha is livelihood and wealth, kāma is pleasure, and mokṣa is final freedom. Since pleasure was accepted as one of these aims, scholars did not find it shameful to write books about it.',
+        'The oldest book on the subject that survives is the Kāmasūtra of Vātsyāyana. It was neither the first nor the last. Many earlier works have been lost, and new ones were written for more than a thousand years after it. This page introduces that whole tradition.',
+      ],
+    },
     story: [
       {
         figure: 'aims',
         label: 'The problem',
         title: 'Is pleasure a proper subject for study?',
-        body: 'Indian thought names dharma, artha and kāma as aims of worldly life, with mokṣa beyond them. The first two had their teachers and books. But why study desire, some asked, when even animals manage without lessons? And does pleasure not ruin people? Kāma-śāstra begins by taking these objections seriously.',
+        body: 'There were teachers and books on how to follow dharma and on how to earn wealth. But some people asked why anyone should study pleasure, since animals find their mates without any lessons. Others feared that people who chase after pleasure end by ruining themselves. Kāmaśāstra did not avoid these objections. It set them out at the very beginning and tried to answer them.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Teachers, courtesans and a man who made it short',
-        body: 'The Kāmasūtra names a line of teachers before it. One of them, Dattaka, wrote for the courtesans of Pāṭaliputra, at their own request. Then Vātsyāyana gathered it all into one small book, probably between the second and fourth centuries CE. We know almost nothing else about him.',
+        body: 'The Kāmasūtra names several teachers who came before it. One of them, Dattaka, wrote a book for the courtesans of Pāṭaliputra, today’s Patna, because they had asked him to. A courtesan was a woman trained in the arts and in conversation who earned her own living. Later Vātsyāyana brought this scattered knowledge together in one small book, probably between the second and the fourth century CE. We know almost nothing else about his life.',
       },
       {
         figure: 'city',
         label: 'The new idea',
         title: 'Desire needs learning, and limits',
-        body: 'Pleasure is as necessary to the body as food, Vātsyāyana answers, and its dangers call for care, not for giving it up. No one stops sowing because deer may eat the crop. But kāma has its place: when the aims pull in different directions, dharma comes before artha, and artha before kāma. Living well, for him, also means arts, friends, conversation and a well-kept home.',
+        body: 'Vātsyāyana argues that the body needs pleasure just as it needs food. He agrees that pleasure has its dangers, but he says that they call for care and not for giving it up. He offers a good comparison: nobody stops sowing a field because deer might eat the crop. Pleasure also has its limits. If the aims of life conflict with one another, dharma should come first, then artha, and only then kāma.',
       },
       {
         figure: 'names',
         label: 'What happened next',
         title: 'A famous book with missing names',
-        body: 'Writers went on adding to the subject for more than a thousand years. In 1883 the Kāmasūtra appeared in English and became known as Richard Burton’s translation. Much of the work had been done by the Indian scholar Bhagvanlal Indraji, with Shivaram Parshuram Bhide and F. F. Arbuthnot. The West came to know it as a book about sex alone, and that picture travelled back to India.',
+        body: 'New books on the subject continued to be written for more than a thousand years. In 1883 the Kāmasūtra appeared in English for the first time, and it became known all over the world as Richard Burton’s translation. In fact much of the work had been done by the Indian scholars Bhagvanlal Indraji and Shivaram Parshuram Bhide, whose names were forgotten. Western readers took it for a book about sex alone, and that idea later came back to India as well.',
       },
     ],
     forces: [
@@ -914,7 +922,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Courts and kings',
         weight: 2,
-        headline: 'From the city house to the royal court',
+        headline: 'From the city house to the royal court', prose: ['For ordinary people the Kāmasūtra gives dharma the highest place. For a king the order changes. He should think first of artha, the prosperity of his kingdom, because the lives of all his people depend on it. This shows that the subject was not kept apart from questions of government.', 'In later centuries many books of this kind were written with the support of royal courts. At court people valued good conversation, a feeling for poetry and self-control. The historian Daud Ali has linked the literature on love to this courtly culture.'],
         points: [
           { text: 'For the king, the Kāmasūtra changes the usual order: artha comes first, because the life of the people depends on it.', evidence: 'documented' },
           { text: 'Later works were often written for a patron at court. Kokkoka names such a patron in his Ratirahasya, though copies spell the name differently.', evidence: 'documented' },
@@ -925,7 +933,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and cities',
         weight: 3,
-        headline: 'A science that needed a city',
+        headline: 'A science that needed a city', prose: ['The hero of this literature is the nāgaraka, the cultivated man of the city. The word comes from nagara, which means city. His life is filled with perfumes, garlands, music, pictures and evenings with friends.', 'A life like this needs money. It also needs craftsmen who make these things and markets that sell them. For this reason the Kāmasūtra is generally thought to come from northern India at a time when towns were growing. The life of people who worked hard in the villages hardly appears in it.'],
         points: [
           { text: 'Its central figure is the nāgaraka, the cultivated man of the city. The word itself comes from nagara, city.', evidence: 'documented' },
           { text: 'Perfumes, garlands, music, painting and evening gatherings need money, craftsmen and markets.', evidence: 'inferred' },
@@ -936,7 +944,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Women in the book, and its blind spots',
+        headline: 'Women in the book, and its blind spots', prose: ['Some teachers of the time believed that women should not study this subject. Vātsyāyana did not agree, and he argued clearly that they should. One of the seven parts of his book is about courtesans, their work and their income. It was rare for anyone to write about them so seriously.', 'The book also has another side, and we should say so. One part deals with approaching other men’s wives, and it describes marriages brought about by trickery or by force. None of this would be acceptable today. It should neither be hidden nor admired. We also do not know how many women of that time were able to read the book.'],
         points: [
           { text: 'Some teachers said women should not study this science. Vātsyāyana disagrees and argues that they should.', evidence: 'documented' },
           { text: 'One of its seven books is about courtesans, their work and their income, and draws on a text written at their request.', evidence: 'documented' },
@@ -948,7 +956,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Learning and arts',
         weight: 2,
-        headline: 'Sort it, name it, teach it',
+        headline: 'Sort it, name it, teach it', prose: ['Kāmaśāstra is organised like other branches of learning. The author first divides the subject into parts, then reports the views of earlier teachers, and finally gives his own opinion. The structure of the Kāmasūtra is very similar to that of Kauṭilya’s Arthaśāstra. Vātsyāyana therefore probably knew that book or the tradition behind it.', 'Readers are also advised to learn sixty-four arts. These include singing, painting, cooking and even solving riddles. The thought behind this seems to be that attraction alone is not enough for a happy life together, and that people should also be imaginative and able to enjoy beauty.'],
         points: [
           { text: 'It uses the method of other śāstras: short sūtras, lists, earlier opinions and then the author’s own view.', evidence: 'documented' },
           { text: 'Sixty-four arts are to be learned with it, from singing and painting to cooking and solving riddles.', evidence: 'documented' },
@@ -959,7 +967,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and ritual',
         weight: 2,
-        headline: 'One of the aims of life',
+        headline: 'One of the aims of life', prose: ['The book begins by bowing to dharma, artha and kāma. It also explains what belongs to each stage of life. Childhood is for learning, youth is mainly for pleasure, and old age is for thinking about dharma and mokṣa.', 'According to tradition, the subject began with Prajāpati, the lord of creatures, and with Nandin, the attendant of Śiva. Other branches of learning were also given a divine beginning of this kind. It probably helped to make the study of pleasure just as respectable.'],
         points: [
           { text: 'The book opens by bowing to dharma, artha and kāma.', evidence: 'documented' },
           { text: 'Learning belongs to childhood, kāma mainly to youth, and dharma and mokṣa to old age, it says.', evidence: 'documented' },
@@ -970,7 +978,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Regions',
         weight: 1,
-        headline: 'Many regions, many customs',
+        headline: 'Many regions, many customs', prose: ['India is a large country, and each region has its own tastes and customs. The Kāmasūtra compares the customs of many of them. It advises people to follow the ways of the place where they live and not to impose the habits of one region on another.', 'How could one author know so much about different regions? Merchants and travellers must have moved widely across the country, and through them such information probably reached the cities.'],
         points: [
           { text: 'The Kāmasūtra compares the tastes and customs of different regions of India.', evidence: 'documented' },
           { text: 'It advises following local custom, and not carrying one region’s ways into another.', evidence: 'documented' },
@@ -979,6 +987,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Towns were growing, and some people had money and free time, but it was not clear how they should think about pleasure. Some considered it dangerous, while others thought it needed no study at all. Kāmaśāstra found a middle way. Pleasure is a proper aim of life, but it should be understood and kept within the limits of dharma and artha. This idea influenced poets, playwrights and artists. Today, however, most of the world knows only one part of one book from the whole tradition.',
       pressures: [
         'Growing cities with money, leisure and skilled arts',
         'Thinkers who said pleasure was dangerous or needed no study',
@@ -1047,30 +1056,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kamashastra/kamasutra': {
     hook: 'What did a stylish man in an Indian city do all day, some seventeen hundred years ago? The Kāmasūtra tells us, from the morning mirror to the evening lute. Pick a time of day.',
+    intro: {
+      title: 'What is the Kāmasūtra?',
+      paras: [
+        'The Kāmasūtra is a Sanskrit book written by Vātsyāyana about seventeen hundred years ago. A sūtra is a very short sentence that is easy to remember. In sentences of this kind he describes love, marriage, the home and the life of cultivated people in a city.',
+        'Almost everybody has heard the name of this book, but few people have read it. It has seven parts and thirty-six chapters, and only one of the seven parts is about physical union. The others deal with city life, choosing a partner, marriage, the duties of a wife and the lives of courtesans.',
+        'For a reader today the book is like a window into a city home of ancient India. Some of what we see through it is surprisingly modern, and some of it is not acceptable any more.',
+      ],
+    },
     story: [
       {
         figure: 'lute',
         label: 'The problem',
         title: 'You have learned and you have earned. Now what?',
-        body: 'The Kāmasūtra imagines a man who has finished his studies, earned some wealth and set up a home in a town. How should he live well? His house has a garden with a swing, a soft bed, a lute on a peg, something to draw with, books and garlands. The question is not only how to love, but how to have a life worth sharing.',
+        body: 'The Kāmasūtra imagines a young man who has finished his studies, earned some money and is now setting up a home in a town. He wants to know how to live well from here on. His house has a garden with a swing. A lute hangs on a peg, there are things to draw with, and there are books. The question is therefore not only how to love. It is how to build a life that another person would want to share.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Vātsyāyana, who tells us little about himself',
-        body: 'His full name was Vātsyāyana Mallanāga. He says that he wrote the book while living in celibacy and deep concentration, for the good of the world. When did he live? He mentions the Ābhīra and Āndhra rulers but not the Guptas, so many scholars choose the third century CE. Others have put him earlier or later.',
+        body: 'The author’s full name was Vātsyāyana Mallanāga. He tells us that he wrote the book for the good of the world, while living in celibacy and deep concentration. To find out when he lived, scholars have looked for clues in the text. It mentions the Ābhīra and Āndhra kings but not the Guptas. Many scholars therefore think that it was written before the Guptas came to power, in about the third century CE, although not everyone agrees.',
       },
       {
         figure: 'senses',
         label: 'The new idea',
         title: 'Five senses, one mind, and trust first',
-        body: 'Kāma, he says, is what ear, skin, eye, tongue and nose each enjoy, with the mind and the self taking part. So music and scent count as well. He asks for patience too. A newly married man should first win his wife’s trust, because women are like flowers and need a gentle approach. Force and haste drive love away.',
+        body: 'Vātsyāyana explains that kāma is more than physical attraction. It is the joy we feel when the ear, the skin, the eye, the tongue and the nose enjoy something and the mind takes part. Listening to a song or smelling a flower is included as well. He also attaches great importance to patience. A newly married man should first win his wife’s trust and should never hurry or force her. Haste does not bring love, he says, but drives it away.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Poets read it, scholars explained it, the world misread it',
-        body: 'Sanskrit poets drew on it; scholars find its traces in Kālidāsa. In the thirteenth century Yaśodhara explained its difficult sūtras in the Jayamaṅgalā. After the English version of 1883 it was sold around the world mostly for its second book. Newer translations, such as the one by Wendy Doniger and Sudhir Kakar in 2002, have brought the rest back into view.',
+        body: 'Sanskrit poets knew this book, and scholars find traces of it even in the poems of Kālidāsa. In about the thirteenth century Yaśodhara explained its difficult sentences in a commentary called the Jayamaṅgalā. After the English translation of 1883, however, it was mainly the second part that was sold around the world, and the rest of the book was forgotten. In 2002 Wendy Doniger and Sudhir Kakar published a new translation, which has brought the whole work back to readers.',
       },
     ],
     forces: [
@@ -1078,7 +1095,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Rulers and power',
         weight: 1,
-        headline: 'Kings appear as a warning',
+        headline: 'Kings appear as a warning', prose: ['Kings appear in the Kāmasūtra as a warning and not as models. It tells of Śātakarṇi, a king of Kuntala, who caused the death of his queen Malayavatī in rough love-play. The story is there to show how terrible the results of careless behaviour can be.', 'The names of kings also help to date the book. Because it mentions the Ābhīra and Āndhra rulers, scholars have suggested the third century. Such names remained in use for a long time, however, and other scholars therefore say that they cannot settle the date on their own.'],
         points: [
           { text: 'It tells of a king of Kuntala, Śātakarṇi, who killed his queen Malayavatī in rough love-play. The story is there to warn the reader.', evidence: 'documented' },
           { text: 'It mentions Ābhīra and Āndhra rulers, which is the main clue to its date.', evidence: 'documented' },
@@ -1089,7 +1106,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 3,
-        headline: 'Pleasure has suppliers',
+        headline: 'Pleasure has suppliers', prose: ['When we read about the day of the cultivated townsman, we can almost see the market of a rich city. Every day he needs sandalwood paste, kohl for his eyes, garlands, betel leaves, a lute and birds in cages. Behind each of these things stood a craftsman who made it and a merchant who sold it.', 'The wife is in charge of the household’s money. She should plan the spending according to the yearly income and plant vegetables in the right season. The leisure of one man rested on the work of many people. The book says very little about how those servants and craftsmen spent their own days.'],
         points: [
           { text: 'Sandal paste, kohl, garlands, betel, lutes, caged birds: the routine is a shopping list from a rich city.', evidence: 'documented' },
           { text: 'The wife runs the household’s money. She plans spending against the year’s income and sows vegetables in season.', evidence: 'documented' },
@@ -1100,7 +1117,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Women and men',
         weight: 3,
-        headline: 'Ahead of its time, and of its time',
+        headline: 'Ahead of its time, and of its time', prose: ['Vātsyāyana insists that women should learn the sixty-four arts, and he gives an important reason. With these arts, he says, a woman who is alone can earn her living even in a foreign country. He also explains at length that a woman’s pleasure is real and that it matters.', 'Yet the same book expects a wife to serve her husband faithfully and has no objection to a husband with several wives. It respects a marriage that grows out of mutual love, but it also describes marriage by force. In some ways the book was ahead of its time, and in others it belonged entirely to its own age.'],
         points: [
           { text: 'Women should learn this science and the sixty-four arts, it argues. With those arts a woman on her own can earn a living, even in a foreign land.', evidence: 'documented' },
           { text: 'It treats a woman’s pleasure as something real that matters, and discusses it at length.', evidence: 'documented' },
@@ -1112,7 +1129,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Method and learning',
         weight: 2,
-        headline: 'A debate on every page',
+        headline: 'A debate on every page', prose: ['Vātsyāyana does not simply impose his opinion on the reader. He first names earlier teachers and reports what they thought, and then he gives his own view with words such as “but Vātsyāyana thinks”. Reading the book therefore feels a little like listening to a discussion.', 'It is also arranged very carefully, in seven parts, thirty-six chapters and sixty-four topics. The author describes people according to their temperament, their region and their situation. This suggests that he did not only read books, but also observed the people around him.'],
         points: [
           { text: 'It quotes earlier teachers by name, gives their views, and then says “but Vātsyāyana thinks”.', evidence: 'documented' },
           { text: 'It is tightly organised: seven books, thirty-six chapters and sixty-four topics.', evidence: 'documented' },
@@ -1123,7 +1140,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Dharma and belief',
         weight: 2,
-        headline: 'Pleasure with a conscience',
+        headline: 'Pleasure with a conscience', prose: ['The book states clearly that nobody should harm dharma or artha for the sake of pleasure. In other words, our enjoyment should not be paid for by somebody else, and it should not make us forget our duties.', 'At the end Vātsyāyana says that he did not write the book to increase passion, and that a person who truly understands it will be able to master the senses. Some readers believe that he meant this sincerely. Others see it as a polite way of protecting a daring subject.'],
         points: [
           { text: 'It places dharma first and artha second, and tells the reader not to harm either for the sake of kāma.', evidence: 'documented' },
           { text: 'It ends by saying that the book was not written to feed passion; one who understands it masters the senses.', evidence: 'documented' },
@@ -1134,7 +1151,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Where was it written?',
+        headline: 'Where was it written?', prose: ['The book advises a cultivated person to live in a city, in a market town, or in any place where good people live. Vātsyāyana does not tell us where he himself lived.', 'Yaśodhara, who wrote much later, says that Vātsyāyana lived in Pāṭaliputra, today’s Patna. This may or may not be true. The book does contain information about many regions, however, so its author probably lived in a city to which people came from far away.'],
         points: [
           { text: 'It advises living in a city, a market town or wherever good people live.', evidence: 'documented' },
           { text: 'Yaśodhara, writing much later, places Vātsyāyana in Pāṭaliputra, today’s Patna.', evidence: 'debated' },
@@ -1143,6 +1160,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'In the cities of that time some people had money and free time. Some thinkers held that pleasure was sinful, while others thought there was nothing to learn about it. Vātsyāyana offered a third view. Enjoying life is a skill that needs learning, patience and another person’s trust. The book has the limits of its age, and we should not overlook them. But its lesson that trust comes before love is as true today as it was then.',
       pressures: [
         'Townsmen with money and free time',
         'Older works that were long, scattered or half lost',
@@ -1209,30 +1227,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kamashastra/jayamangala': {
     hook: 'The Kāmasūtra lists “secret writing” among its sixty-four arts and says no more about it. How was it done? Yaśodhara, its commentator, tells us. Try one of his codes.',
+    intro: {
+      title: 'What is the Jayamaṅgalā?',
+      paras: [
+        'The Jayamaṅgalā is the best-known commentary on the Kāmasūtra. A commentary is a book that explains another, more difficult book. This one was written by a scholar named Yaśodhara, probably in the thirteenth century.',
+        'About a thousand years lie between the Kāmasūtra and this commentary. In that time words had changed their meaning, old customs had disappeared, and the short sentences of the original had become hard to understand. Yaśodhara explained them word by word, and so the book could be read again.',
+        'The commentary is important for another reason too. It tells us what the six parts of painting are and how a secret message was written. Many other old books have been lost, which makes this information especially valuable.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'A book too short to understand',
-        body: 'A sūtra is made to be memorised, so it says as little as it can. The teacher was expected to explain the rest. But centuries passed, the older books disappeared and words changed their meaning. A reader who opened the Kāmasūtra alone could learn that an art existed, yet not what it was.',
+        body: 'A sūtra was meant to be learned by heart, and so it was kept as short as possible. A teacher would explain the full meaning to his pupils. After some centuries this chain was broken. Older books disappeared, and words no longer meant quite the same thing. A person who opened the Kāmasūtra alone could learn that there was an art called “secret writing”, but could not find out what it was.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Yaśodhara, a lover and a scholar',
-        body: 'We know his name, the title Indrapāda that his teacher gave him, and little else. In his closing note he speaks of the pain of being parted from a cultured woman. The American scholar Wendy Doniger points out the contrast: Vātsyāyana says he wrote in celibacy, and his commentator says he wrote out of love.',
+        body: 'We know very little about Yaśodhara. His teacher had given him the title Indrapāda. At the end of his book he tells us something personal, namely that he was suffering because he was parted from a cultured woman. The American scholar Wendy Doniger has pointed out the contrast. Vātsyāyana, who wrote the original, says that he worked in celibacy, while the man who explained his book says that he wrote out of love.',
       },
       {
         figure: 'margin',
         label: 'The new idea',
         title: 'Open up every word',
-        body: 'Yaśodhara takes the text one sūtra at a time and says what each word means, often with an example. Where Vātsyāyana says “painting”, he gives a verse on its six parts. Where the text says “secret writing”, he describes two codes, one named after Kauṭilya and the other after Mūladeva.',
+        body: 'Yaśodhara’s method was simple, but it demanded a great deal of work. He takes one sūtra at a time, explains the meaning of each word and gives an example wherever he can. Vātsyāyana had written only the word “painting”. Yaśodhara adds a verse that names the six parts of a good picture. The original mentions only “secret writing”. Yaśodhara describes two ways of doing it by exchanging one letter for another.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'The key that opened the text again',
-        body: 'In the 1880s the scholars in Bombay who prepared the first English version had faulty manuscripts. They sent for copies from Benares, Calcutta and Jaipur, and used the Jayamaṅgalā to correct the first five books. Later the commentary was printed with the text, and most readers since have met the two together.',
+        body: 'In the 1880s the first English translation of the Kāmasūtra was being prepared in Bombay. The manuscripts that the translators had were full of mistakes. They therefore sent for copies from Benares, Calcutta and Jaipur, and corrected the first five parts with the help of the Jayamaṅgalā. Later the commentary was printed together with the original text, and most readers since then have read the two side by side.',
       },
     ],
     forces: [
@@ -1240,7 +1266,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Rulers and power',
         weight: 2,
-        headline: 'A copy from a king’s library',
+        headline: 'A copy from a king’s library', prose: ['Some manuscripts of the commentary contain a note. It says that the text was copied from a book in the library of a king named Viśāladeva. He is usually thought to be Vīsaladeva, who ruled Gujarat in the thirteenth century. The note is one of the reasons for the date that is generally given, but it does not settle the question.', 'The note also tells us something else. If a royal library owned such a book, then it was not something to be hidden. Educated people at court probably regarded kāmaśāstra as a respectable subject.'],
         points: [
           { text: 'A note in some manuscripts says the text was copied from the library of a king called Viśāladeva.', evidence: 'documented' },
           { text: 'He is usually identified with Vīsaladeva, who ruled Gujarat from about 1244 to 1262. That is one reason for the usual date.', evidence: 'debated' },
@@ -1251,7 +1277,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 1,
-        headline: 'Every copy was made by hand',
+        headline: 'Every copy was made by hand', prose: ['There was no printing in those days, and every copy of a book had to be written out by hand. The Jayamaṅgalā is many times longer than the Kāmasūtra itself. A copy must have taken a skilled scribe a long time, and somebody had to pay for the work.', 'As a result there were never many copies. When the translators searched for them in the 1880s, they found them scattered among libraries in several cities. If a few of these manuscripts had been destroyed, this knowledge might have been lost for ever.'],
         points: [
           { text: 'The commentary is many times longer than the text. Copying it took time, skill and someone to pay for it.', evidence: 'inferred' },
           { text: 'In the 1880s the known copies were scattered in library collections in several cities.', evidence: 'documented' },
@@ -1261,7 +1287,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Readers and society',
         weight: 2,
-        headline: 'An older world explained to a new one',
+        headline: 'An older world explained to a new one', prose: ['The city that Vātsyāyana knew was very different from the city of Yaśodhara’s time. Clothes, games and customs had all changed. Yaśodhara had to explain an older world to his own readers, much as we need help today with the words of a book written several centuries ago.', 'This distance also brings a danger. Yaśodhara may sometimes have read the customs of his own time into the old book. We therefore cannot assume that his view is always the same as Vātsyāyana’s. Because the commentary required good Sanskrit, it must also have had only a small circle of readers.'],
         points: [
           { text: 'Yaśodhara wrote perhaps a thousand years after Vātsyāyana. City life had changed, so old customs needed explaining.', evidence: 'documented' },
           { text: 'That distance is also a danger. He may give us his own age’s view and not Vātsyāyana’s.', evidence: 'debated' },
@@ -1272,7 +1298,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Arts and learning',
         weight: 3,
-        headline: 'Painting, codes and other lost know-how',
+        headline: 'Painting, codes and other lost know-how', prose: ['What makes a painting good? Yaśodhara names six things: clearly distinct forms, correct proportion, feeling, grace, likeness and the right use of colour. Together they are called ṣaḍaṅga, the six limbs. In the twentieth century the painter Abanindranath Tagore wrote an essay about them, which made the verse famous once more.', 'He also explains how secret writing works. Certain letters are replaced by others according to a rule, so that only a person who knows the rule can read the message. This is one of the best-known descriptions of codes from early India.'],
         points: [
           { text: 'He gives the six parts of painting: distinct forms, proportion, feeling, grace, likeness and the handling of colour.', evidence: 'documented' },
           { text: 'He describes secret writing by swapping letters. This is among the best-known accounts of codes from early India.', evidence: 'documented' },
@@ -1283,7 +1309,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 1,
-        headline: 'To explain is also to pass on',
+        headline: 'To explain is also to pass on', prose: ['In the tradition of Sanskrit learning it was an honour to write a commentary on an old book. Even when scholars had a new idea, they often presented it as the meaning of an older text. In this way the tradition was preserved, and at the same time it slowly changed.', 'The title of the commentary contains a good wish. Jaya means victory, and maṅgala means good fortune. The name was so popular that commentaries on several other books were given it as well.'],
         points: [
           { text: 'Sanskrit learning grew through commentaries. New ideas were often presented as the meaning of an old text.', evidence: 'documented' },
           { text: 'The title has a blessing in it: jaya is victory and maṅgala is good fortune.', evidence: 'documented' },
@@ -1293,7 +1319,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'Gujarat in the story, but not for certain',
+        headline: 'Gujarat in the story, but not for certain', prose: ['Because of the note about King Viśāladeva’s library, some people think that the commentary was written in Gujarat. The note proves only that a copy was kept there. It does not tell us where Yaśodhara himself lived.', 'Manuscripts often travelled a long way. One copy, which is now in Cambridge, was bought in Nepal in 1885. The Kāmasūtra and its commentary had therefore reached the Himalayan region as well.'],
         points: [
           { text: 'The library note points to Gujarat. It tells us where one copy was kept, not where Yaśodhara lived.', evidence: 'debated' },
           { text: 'Copies travelled far. One manuscript now in Cambridge was bought in Nepal in 1885.', evidence: 'documented' },
@@ -1301,6 +1327,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The original sentences were very short, older books had been lost, and there were no teachers left who could explain them. Yaśodhara’s answer was simple. He took one word after another, gave its meaning and added an example. As a result the Kāmasūtra could be understood again, and knowledge about painting and secret writing survived with it. This is a fine example of how a good teacher carries old knowledge to a new generation. It also reminds us that what the teacher understands and what the first author meant are not always the same.',
       pressures: [
         'Sūtras too brief to follow without a teacher',
         'Older works lost and customs changed',
@@ -1365,30 +1392,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   kavya: {
     hook: 'A fact can be stated, or it can be made to stay with you. Sanskrit poets spent centuries on the difference. Here are three plain facts, and what a poet did with each.',
+    intro: {
+      title: 'What is kāvya?',
+      paras: [
+        'In modern Indian languages kāvya usually means poetry. In the Sanskrit tradition the word covered much more. Poems, plays and artistic prose were all called kāvya. It is writing in which the author has thought not only about what to say, but also about how to say it.',
+        'We quickly forget most pieces of information, but a single line of poetry can stay with us for a lifetime. Sanskrit poets and scholars spent many centuries asking why this is so. One of their answers was the idea of rasa, on which Indian theatre, music, dance and painting still draw today.',
+        'This section introduces many poets and books, from Kālidāsa to the Pañcatantra. The present page gives the background. It explains how this literature came about, who supported it, and how it travelled around the world.',
+      ],
+    },
     story: [
       {
         figure: 'pen',
         label: 'The problem',
         title: 'Everyone sees the cloud. Who will make us feel it?',
-        body: 'Sanskrit already had hymns, rules and arguments. They told people what to do and what was true. But a parting, a first glance or the smell of the first rain needs another kind of language. Kāvya is writing that takes care over how a thing is said, because that is how it reaches the heart.',
+        body: 'Sanskrit already had hymns, books of rules and philosophical debates. They told people what to do and what was true. But another kind of language is needed to say what we feel when we part from someone we love, or what the first rain smells like. Everyone can see a cloud. It is much harder to put into words the feeling that rises in us when we look at it, and this is the task that poets took up.',
       },
       {
         figure: 'lute',
         label: 'The people',
         title: 'Monks, courtiers, wanderers and a listener with a heart',
-        body: 'One of the first great poets we can read is Aśvaghoṣa, a Buddhist. Then come Kālidāsa, Bāṇa, Bhavabhūti and many more, often supported by kings. But the tradition honours one more person: the sahṛdaya, the reader or listener “with a heart”. Without that person, it says, a poem is not complete.',
+        body: 'Aśvaghoṣa is one of the first great poets whose work we can still read. He was a Buddhist, and he told the life of the Buddha in verse. After him came Kālidāsa, Bāṇa, Bhavabhūti and many others, and several of them were supported by kings. The tradition gave equal honour to one more person, the sahṛdaya. This is a reader or listener who has a sensitive heart. Without such a person, it was believed, a poem remains incomplete.',
       },
       {
         figure: 'stage',
         label: 'The new idea',
         title: 'Rasa, the taste of a feeling',
-        body: 'You pay to watch a sad play, you weep, and you come out content. Why? The Nāṭyaśāstra says that on stage a feeling becomes rasa, a flavour that we can enjoy. It names eight, among them love, laughter, grief and wonder. Later thinkers added a ninth, peace. The idea went on to shape poetry, music, dance and painting.',
+        body: 'We pay to see a sad play, we cry, and yet we go home content. Nobody wants sorrow in real life, so why do we enjoy it on the stage? The Nāṭyaśāstra, an old handbook of theatre, answers with the word rasa, which means taste or flavour. On the stage a feeling no longer belongs to one person alone. It becomes something that all of us can taste. The book names eight such flavours, including love, laughter, grief and wonder, and later thinkers added peace as the ninth.',
       },
       {
         figure: 'roads',
         label: 'What happened next',
         title: 'The stories set out to see the world',
-        body: 'In the sixth century the Pañcatantra was translated into Middle Persian. From there it went into Arabic, and later into Hebrew, Latin and the languages of Europe. In 1789 William Jones translated Kālidāsa’s Śakuntalā into English. Two years later Goethe wrote a verse in praise of it. At home, the same stories lived on in every Indian language.',
+        body: 'Indian stories travelled a long way. In the sixth century the Pañcatantra was translated into Middle Persian, an old language of Iran. From there it went into Arabic, and later into Hebrew, Latin and other European languages. In 1789 William Jones translated Kālidāsa’s play Śakuntalā into English, and only two years later the German poet Goethe wrote a verse in praise of it. In India itself these stories never stopped. They were told again and again in every language.',
       },
     ],
     forces: [
@@ -1396,7 +1431,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and courts',
         weight: 3,
-        headline: 'A king needed a poet',
+        headline: 'A king needed a poet', prose: ['In about 150 CE King Rudradāman had an account of his deeds carved on a rock at Junagadh in Gujarat. It is written in polished Sanskrit prose, and it is one of the earliest royal records of this kind. Kings had understood that a fort may fall one day, while a good poem lives on.', 'Later kings gave poets a place at their courts. This gave the poets time to write, but it also set limits. How could they openly criticise the man on whose favour they lived? This is probably why criticism often comes indirectly, through the jokes of a jester or through a story about animals.'],
         points: [
           { text: 'Around 150 CE King Rudradāman had his deeds carved on a rock at Junagadh in polished Sanskrit prose. It is among the first royal records of its kind.', evidence: 'documented' },
           { text: 'Later kings had poets compose their praise in high style. A good poem could outlast a fort.', evidence: 'documented' },
@@ -1407,7 +1442,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 2,
-        headline: 'Rich towns, and roads for stories',
+        headline: 'Rich towns, and roads for stories', prose: ['Merchants, caravans and sea voyages appear again and again in the old stories. The hero of the famous play Mṛcchakaṭika is himself a merchant who has lost all his wealth. Literature was therefore not only about kings and gods. It was also about people in the city who earned money and lost it.', 'Stories travelled along the same roads as goods. We can easily imagine merchants telling them to one another at the places where they stopped for the night. Contacts of this kind probably played a large part in carrying the Pañcatantra from India to Persia and beyond.'],
         points: [
           { text: 'Merchants, caravans and sea voyages fill the story-books, and in the play Mṛcchakaṭika the hero is a merchant who has lost his money.', evidence: 'documented' },
           { text: 'Stories moved along the same routes as goods, so the Pañcatantra could pass from India to Persia and beyond.', evidence: 'inferred' },
@@ -1417,7 +1452,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society and language',
         weight: 3,
-        headline: 'One play, many languages',
+        headline: 'One play, many languages', prose: ['In a Sanskrit play we can tell the social position of a character by listening to the language. Kings and learned men mostly speak Sanskrit. Most women, the servants and the jester speak Prakrit, which was closer to everyday speech. The audience must therefore have been able to follow more than one language.', 'Poetry in the high style required a good education, and so its audience was limited. Plays and animal stories probably reached many more people. Scholars still disagree about how large that wider audience really was.'],
         points: [
           { text: 'On the Sanskrit stage kings and learned men mostly speak Sanskrit. Most women, servants and the jester speak Prakrit, closer to everyday speech.', evidence: 'documented' },
           { text: 'So a play shows us rank by ear. It also means that the audience was expected to follow more than one language.', evidence: 'inferred' },
@@ -1428,7 +1463,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Theory and craft',
         weight: 3,
-        headline: 'A science of beauty',
+        headline: 'A science of beauty', prose: ['The question of what makes language beautiful was studied as a subject of its own, called alaṅkāraśāstra. Scholars made lists of comparisons, metres, faults and styles, and they argued about them.', 'In the ninth century Ānandavardhana of Kashmir put forward a basic idea. He said that the soul of poetry is dhvani, which means that something is suggested and not openly stated. Around the year 1000 Abhinavagupta dealt with another question. He explained how the feeling of one person can be shared by a whole audience. His ideas are still helpful when we ask why a film can bring tears to our eyes.'],
         points: [
           { text: 'Scholars listed and argued over figures of speech, metres, faults and styles. The study is called alaṅkāraśāstra.', evidence: 'documented' },
           { text: 'In ninth-century Kashmir, Ānandavardhana argued that the soul of poetry is dhvani: what is suggested and not said.', evidence: 'documented' },
@@ -1439,7 +1474,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Gods at the door, people inside',
+        headline: 'Gods at the door, people inside', prose: ['Many plays and poems begin with a prayer. Drama was even called the fifth Veda. The study of the four Vedas was not open to everybody, but a play was meant for all, and this is what the name expresses.', 'Kāvya did not belong to one religion only. Hindu, Buddhist and Jain authors all wrote it. Their sacred stories were different, but they learned the art of telling them from one another.'],
         points: [
           { text: 'Many plays and poems open with a prayer. The tradition calls drama a fifth Veda, open to everybody.', evidence: 'documented' },
           { text: 'Hindu, Buddhist and Jain authors all wrote kāvya. They shared its art while telling different sacred stories.', evidence: 'documented' },
@@ -1449,7 +1484,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and season',
         weight: 2,
-        headline: 'The rains as a character',
+        headline: 'The rains as a character', prose: ['The Indian landscape and its six seasons are always present in this poetry. Clouds, mango blossom and geese are not there merely as description. The rainy season calls up the longing of separated lovers, and spring calls up love. In this way a single word can awaken a mood in the reader.', 'In Kālidāsa’s Meghadūta a lonely yakṣa, a kind of nature spirit, asks a cloud to carry a message to his wife. On its way north the cloud passes over real mountains, rivers and cities. When we read this love poem, we therefore also travel through central India.'],
         points: [
           { text: 'Clouds, mango blossom, geese and the six seasons are part of the poet’s working vocabulary. Each brings a mood with it.', evidence: 'documented' },
           { text: 'In the Meghadūta a cloud carries a message north, and the poem becomes a journey over real hills, rivers and towns.', evidence: 'documented' },
@@ -1457,6 +1492,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Kings wanted their fame to be recorded in beautiful words. The great epics were full of stories that were waiting to be told in a new way, and Sanskrit had become a language that connected distant regions. In these conditions an important idea took shape. How we say something matters as much as what we say. If it is said well, the sorrow of one person can be felt by thousands. This is what rasa means. The idea spread into Marathi and all the other Indian languages, and it is still alive in our plays and songs.',
       pressures: [
         'Courts that wanted fame in fine words',
         'Epics full of stories waiting to be told again',
@@ -1522,30 +1558,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya/mahakavya': {
     hook: 'In the Mahābhārata, Arjuna’s fight with Śiva takes a few short chapters. Bhāravi made eighteen cantos of it. Climb with Arjuna, and notice where the poet stops to look around.',
+    intro: {
+      title: 'What is a mahākāvya?',
+      paras: [
+        'Mahākāvya means “great poem”. In everyday Marathi the word is used for the Rāmāyaṇa and the Mahābhārata. In Sanskrit literature it also has a more special meaning. It is a long poem by a single author, divided into cantos called sargas, in which every line has been carefully polished.',
+        'The stories in these poems are usually not new. They come from the Rāmāyaṇa, the Mahābhārata or the Purāṇas. Why did the poems become so famous, then? The poet would take one small event and build a whole world around it. Readers stayed for the way the story was told, and not for the story itself.',
+        'This page introduces the five most famous great poems. It explains who wrote them, why they are so richly decorated, and how their stories found their way into Marathi.',
+      ],
+    },
     story: [
       {
         figure: 'seed',
         label: 'The problem',
         title: 'Everybody already knows the story',
-        body: 'Rāma wins, Śiva marries Pārvatī, Arjuna gets his weapon. The listeners at court had heard it all since childhood. So a poet could not depend on surprise. He needed another reason for people to listen, and he found it in the telling. The question changed from “what happens next?” to “how will he say it?”',
+        body: 'Rāma defeats Rāvaṇa, Śiva marries Pārvatī, and Arjuna receives his divine weapon. The listeners at court had known these stories since they were children. A poet could therefore not hope to make them wonder what would happen next. He had to offer them something else, and he found it in the art of telling. Now the listeners asked a new question: how will this poet tell the story that we already know?',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Five poems that became the measure',
-        body: 'Tradition came to honour five great poems: two by Kālidāsa, and one each by Bhāravi, Māgha and Śrīharṣa. An older one stands behind them, the Buddhacarita of the Buddhist poet Aśvaghoṣa. Later, Mallinātha of the Telugu country wrote commentaries on all five, and students have held his hand ever since.',
+        body: 'Tradition gave special honour to five great poems. Two of them, the Raghuvaṃśa and the Kumārasambhava, are by Kālidāsa. The other three are by Bhāravi, Māgha and Śrīharṣa. Even before them, the Buddhist poet Aśvaghoṣa had written the Buddhacarita about the life of the Buddha. Later Mallinātha, a scholar from the Telugu country, wrote clear commentaries on all five poems. Students of Sanskrit still rely on them today.',
       },
       {
         figure: 'climb',
         label: 'The new idea',
         title: 'Stop, and look at the mountain',
-        body: 'A mahākāvya is divided into cantos called sargas. The critic Daṇḍin lists what it should hold: cities, seas, mountains, seasons, sunrise and moonrise, love and parting, councils, war and a victory. Many of these do not move the story at all. They give it a world. The pause is not a fault; it is the pleasure.',
+        body: 'The critic Daṇḍin made a list of what a great poem should contain. It includes cities, the sea, mountains, the seasons, sunrise, moonrise, love, separation, war and finally victory. Many of these descriptions do not move the story forward at all. A modern reader may feel that the poet has wandered away from his subject, but listeners of that time enjoyed exactly this. When we climb a mountain, we stop now and then to look around. These poems offer the same pleasure.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From palace to classroom to Marathi song',
-        body: 'Poets went on writing mahākāvyas for well over a thousand years. The five became textbooks for anyone learning Sanskrit seriously. Their stories also found new voices. In Marathi, Raghunāth Paṇḍit told the love of Nala and Damayantī in a poem that generations have recited.',
+        body: 'Poets continued to write great poems for more than a thousand years. The famous five became textbooks for every serious student of Sanskrit, and their stories passed into other Indian languages. Śrīharṣa had told the love story of Nala and Damayantī in Sanskrit. Raghunāth Paṇḍit told it again in Marathi, and many generations have recited his poem.',
       },
     ],
     forces: [
@@ -1553,7 +1597,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and courts',
         weight: 3,
-        headline: 'A mirror held up to a king',
+        headline: 'A mirror held up to a king', prose: ['Politics is discussed again and again in these poems. They contain councils of ministers, spies, envoys, and good and bad rulers. Bhāravi’s poem, the Kirātārjunīya, even begins with the report of a spy. A king who listened to it at court must have recognised his own world.', 'A fine poet also brought honour to a king. In 634 CE an inscription in praise of the Chalukya king Pulakeśin II was carved at Aihole in Karnataka. Its author, Ravikīrti, claims that his fame equals that of Kālidāsa and Bhāravi. By that time, then, these two names had become the standard of excellence.'],
         points: [
           { text: 'These poems are full of councils, spies, envoys and good and bad rulers. Bhāravi opens with a spy’s report.', evidence: 'documented' },
           { text: 'In 634 CE the poet Ravikīrti, praising the Chalukya king Pulakeśin II at Aihole, claimed the fame of Kālidāsa and Bhāravi. By then their names meant the highest standard.', evidence: 'documented' },
@@ -1564,7 +1608,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 1,
-        headline: 'Leisure costs money',
+        headline: 'Leisure costs money', prose: ['It must have taken years to write a poem of twenty cantos. A good education was also needed to understand it. This was possible only when neither the poet nor the listener had to worry about the next meal. We may therefore assume that wealthy patrons stood behind these poems.', 'The poems describe markets, jewels, harbours and gardens, and so they give us an idea of the wealth of the time. But a poet shows everything in its most beautiful form. We should not conclude from this that everybody lived in such comfort.'],
         points: [
           { text: 'It takes years to write twenty cantos, and training to follow them. Both needed patrons with wealth to spare.', evidence: 'inferred' },
           { text: 'The poems show us markets, jewels, ports and pleasure gardens, though in their most beautiful light.', evidence: 'documented' },
@@ -1574,7 +1618,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Listeners and society',
         weight: 2,
-        headline: 'Strong women, seen by men',
+        headline: 'Strong women, seen by men', prose: ['In Bhāravi’s poem Draupadī speaks very sharply to Yudhiṣṭhira. She urges him to fight instead of sitting in the forest and accepting injustice. It is considered one of the most powerful political speeches in Sanskrit literature, and it shows that a female character could be given intelligence and firm opinions.', 'In many other places, however, women are described only for their beauty, from head to foot. The poets were men, and so were most of their listeners. Ordinary people could not understand such difficult Sanskrit. They probably met the same stories in temple recitals, in plays and in songs.'],
         points: [
           { text: 'Draupadī’s speech in Bhāravi is one of the sharpest political speeches in Sanskrit.', evidence: 'documented' },
           { text: 'Women also appear mainly as beauties to be described, from head to foot. The poets and most of their listeners were men.', evidence: 'documented' },
@@ -1585,7 +1629,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft and learning',
         weight: 3,
-        headline: 'Engineering with words',
+        headline: 'Engineering with words', prose: ['Some of the poets quite literally played with words. Bhāravi and Māgha each kept one canto about battle for such puzzles. Certain verses make sense whether they are read forwards or backwards. This requires an extraordinary command of grammar.', 'A poet was expected to know grammar, politics, music, philosophy and even the care of elephants. Not everyone enjoyed a mere display of cleverness, though. The critic Ānandavardhana said that a poem with a puzzle in it but no feeling is not a poem at all. It is only the picture of one.'],
         points: [
           { text: 'Bhāravi and Māgha each give one battle canto to word-puzzles, with verses that can be read in more than one direction.', evidence: 'documented' },
           { text: 'The poets were expected to know grammar, politics, love, music, elephants and philosophy, and they liked to show it.', evidence: 'documented' },
@@ -1596,7 +1640,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Śiva, Viṣṇu and the Buddha',
+        headline: 'Śiva, Viṣṇu and the Buddha', prose: ['The great poem did not belong to any single faith. Bhāravi honoured Śiva, Māgha honoured Kṛṣṇa, and Aśvaghoṣa told the life of the Buddha. Jain poets also wrote many great poems about their own teachers, the Tīrthaṅkaras.', 'Their beliefs were different, but the form of the poem and the rules of beauty were the same for all of them. Scholars of different traditions were therefore able to enjoy one another’s poetry.'],
         points: [
           { text: 'Bhāravi honours Śiva, Māgha honours Kṛṣṇa, and Aśvaghoṣa tells the life of the Buddha.', evidence: 'documented' },
           { text: 'Jain poets wrote many mahākāvyas on their own teachers. The form belonged to no single faith.', evidence: 'documented' },
@@ -1606,7 +1650,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and season',
         weight: 2,
-        headline: 'India as a painted scroll',
+        headline: 'India as a painted scroll', prose: ['In Kālidāsa’s Raghuvaṃśa King Raghu sets out to conquer the four quarters. As we follow him, we travel around the whole of India. The poet describes which crops are grown and which trees are found in each region.', 'We need to be careful before we treat all this as fact. Poets had fixed conventions about how a particular region should be described. We therefore cannot be sure that Kālidāsa had seen all of these places with his own eyes.'],
         points: [
           { text: 'In the Raghuvaṃśa, King Raghu’s conquests lead us right around India, with the crops and trees of each region.', evidence: 'documented' },
           { text: 'Much of this is poetic custom and not a traveller’s notes, so it needs care as evidence.', evidence: 'debated' },
@@ -1614,6 +1658,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The stories were already known to everyone, the courts wanted splendour, and the poets had been trained in many branches of learning. The great poem was born when these three things came together. The poet took a small event, told it without hurry, and created a new world in every canto. Sometimes the decoration did become too heavy. Yet these poems show us why we want to hear a story again and again, even when we know how it ends.',
       pressures: [
         'Stories that every listener already knew',
         'Courts that wanted grandeur',
@@ -1682,30 +1727,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya/natya': {
     hook: 'You know the hero is only an actor, and still you cry. The Nāṭyaśāstra asked why, and answered with eight flavours of feeling called rasas. Pick one, and see a scene that brings it to life.',
+    intro: {
+      title: 'What is nāṭya?',
+      paras: [
+        'Nāṭya is the art of the stage. It brings together speech, acting, song, dance, costume and the theatre itself. The oldest surviving Indian book that describes all of this in detail is the Nāṭyaśāstra. Tradition names the sage Bharata as its author.',
+        'The book thinks about a question that is simple and deep at the same time. We know that the person in front of us is only an actor. Why do we cry when we see his sorrow? And why do we enjoy the evening even though we have cried? The answer lies in the idea of rasa.',
+        'Playwrights such as Bhāsa, Śūdraka, Kālidāsa and Bhavabhūti later made this art richer. The same story leads on to the Kūṭiyāṭṭam theatre of Kerala and to the musical plays of the Marathi stage.',
+      ],
+    },
     story: [
       {
         figure: 'stage',
         label: 'The problem',
         title: 'Give us something to see and to hear',
-        body: 'The Nāṭyaśāstra tells its own birth as a story. The gods go to Brahmā and ask for a pastime that everyone can see and hear, one that is not closed to the Śūdras as the Vedas were. Brahmā takes words from the Ṛgveda, song from the Sāmaveda, acting from the Yajurveda and feeling from the Atharvaveda. That is drama, the fifth Veda.',
+        body: 'The Nāṭyaśāstra tells a beautiful story about how drama was born. The gods went to Brahmā and asked him for a pastime that could be both seen and heard. Śūdras were not allowed to study the Vedas, and so the gods wanted this new creation to be open to everyone. Brahmā took words from the Ṛgveda, song from the Sāmaveda, acting from the Yajurveda and rasa from the Atharvaveda. From these he created drama, which is called the fifth Veda.',
       },
       {
         figure: 'pen',
         label: 'The people',
         title: 'Playwrights, each with a different world',
-        body: 'Bhāsa is quick and bold. Śūdraka puts a poor merchant, a courtesan, gamblers and a burglar on one stage. Kālidāsa gives us Śakuntalā. Bhavabhūti makes Rāma weep, and Viśākhadatta writes a spy thriller about Cāṇakya. Behind them stands Bharata, the name given to the author of the handbook.',
+        body: 'Each playwright has a world of his own. Bhāsa’s plays are quick and daring. In Śūdraka’s Mṛcchakaṭika a merchant who has become poor, a courtesan, some gamblers and a burglar all meet on the same stage. Kālidāsa tells the love story of Śakuntalā, while Bhavabhūti shows us a Rāma who weeps because he has lost Sītā. Viśākhadatta’s Mudrārākṣasa, a play about the minister Cāṇakya, almost feels like a spy story.',
       },
       {
         figure: 'masks',
         label: 'The new idea',
         title: 'Your grief hurts. Grief on stage can be tasted',
-        body: 'An actor shows the cause of a feeling, its signs in the body and the passing moods around it. When these come together, says Bharata, rasa arises, as a dish gets its taste from many ingredients. It is not the actor’s private sorrow, and not quite ours either. That is why we can enjoy it together.',
+        body: 'Sorrow in real life hurts us, but we are able to savour sorrow on the stage. Bharata explains how this happens. The actor first shows the cause of a feeling, then its signs in the body, and along with them the small moods that come and go. When many ingredients are cooked together, a dish gets its own flavour. In the same way rasa arises from all these things. The sorrow does not belong only to the actor, and it does not belong only to us. That is why we can all experience it together.',
       },
       {
         figure: 'roads',
         label: 'What happened next',
         title: 'From the temple stage to Marathi theatre',
-        body: 'In Kerala the old plays never quite left the stage. The Kūṭiyāṭṭam tradition still performs them, sometimes giving many nights to a single act. In Maharashtra, Annasaheb Kirloskar brought Śakuntalā into Marathi in 1880 as a musical play, and Marathi sangīt nāṭak found its form.',
+        body: 'In Kerala Sanskrit plays never disappeared from the stage completely. They are still performed there in the tradition called Kūṭiyāṭṭam, in which a single act may take many nights. In Maharashtra, Vishnudas Bhave staged his Sītā Svayaṃvar in 1843. In 1880 Annasaheb Kirloskar brought Śakuntalā to the Marathi stage as a play with songs, and the rich tradition of Marathi musical theatre grew out of it.',
       },
     ],
     forces: [
@@ -1713,7 +1766,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Power on stage, and a wink at it',
+        headline: 'Power on stage, and a wink at it', prose: ['Politics was a favourite subject for plays. In the Mudrārākṣasa, Cāṇakya wins over the minister of his enemy. He does this without an army, by means of spies, forged letters and patience. In the Mṛcchakaṭika a cruel king loses his power and a herdsman takes the throne. It was a bold thing to show in an age of kings.', 'The jester is a special character in Sanskrit plays. He is the king’s friend, and he may make fun of the king to his face. Things that others could not say openly were probably expressed through his jokes.'],
         points: [
           { text: 'Mudrārākṣasa is all politics: Cāṇakya wins over an enemy minister with spies, forged letters and patience.', evidence: 'documented' },
           { text: 'In Mṛcchakaṭika a bad king falls and a herdsman takes the throne. That is a bold thing to show in any age.', evidence: 'documented' },
@@ -1724,7 +1777,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 1,
-        headline: 'A show needs somebody to pay',
+        headline: 'A show needs somebody to pay', prose: ['It costs money to put on a play. In the prologues of many plays the director announces that the performance is part of a certain festival or celebration. From this we learn that plays were mainly performed at festivals, at weddings and on royal occasions.', 'The Nāṭyaśāstra gives the measurements of a theatre and describes costumes, make-up and ornaments in detail. A single performance must therefore have given work to many craftsmen, such as carpenters, tailors, painters and goldsmiths.'],
         points: [
           { text: 'Plays were put on at festivals, weddings and royal occasions, as their own prologues tell us.', evidence: 'documented' },
           { text: 'The Nāṭyaśāstra gives measurements for theatres, and rules for costume, make-up and ornaments. All of it meant work for craftsmen.', evidence: 'documented' },
@@ -1734,7 +1787,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society and language',
         weight: 3,
-        headline: 'Who speaks what',
+        headline: 'Who speaks what', prose: ['Not everyone speaks the same language in a Sanskrit play. Kings and Brahmins usually speak Sanskrit, while most women and ordinary characters speak Prakrit, the language closer to daily speech. In the Mṛcchakaṭika we even hear several kinds of Prakrit. As soon as a character began to speak, the audience could tell what place he or she had in society.', 'The book says that drama is meant for all. But it also contains a story in which actors are cursed and lose their social standing, and books of law often look down on them. People loved the theatre, it seems, but they did not always respect the artists. Women acted as well, and the Naṅṅyār women of Kūṭiyāṭṭam still do.'],
         points: [
           { text: 'Kings and Brahmins usually speak Sanskrit; most women and humbler characters speak Prakrit. Mṛcchakaṭika uses several Prakrits.', evidence: 'documented' },
           { text: 'The text promises a Veda for all. But it also has a curse by which actors lost their standing, and law-books often look down on them.', evidence: 'documented' },
@@ -1745,7 +1798,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft and theory',
         weight: 3,
-        headline: 'The body as an instrument',
+        headline: 'The body as an instrument', prose: ['The Nāṭyaśāstra describes acting in very great detail. It explains what can be expressed by moving the eyes, the eyebrows, the neck and the hands. It also deals with metre, music and the building of a theatre. It lists ten kinds of play, and one of them, the bhāṇa, is performed by a single actor.', 'It seems unlikely that one person wrote such a large work all at once. The usual estimate is that it grew gradually between about 200 BCE and 200 CE. Scholars do not all agree about this.'],
         points: [
           { text: 'The handbook covers movements of the eyes, brows, neck and hands, as well as metre, music and the building of a theatre.', evidence: 'documented' },
           { text: 'It lists ten kinds of play, from the long nāṭaka to a one-man show called bhāṇa.', evidence: 'documented' },
@@ -1756,7 +1809,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'The stage is worshipped first',
+        headline: 'The stage is worshipped first', prose: ['Before a performance begins, the stage is worshipped, and then a prayer of blessing called the nāndī is recited. Marathi musical plays also open with a nāndī, which shows how long this custom has lasted.', 'Buddhist authors wrote plays too. Fragments of plays connected with Aśvaghoṣa were found at Turfan in Central Asia, and they are among the oldest Indian plays that we have. They also show us how far Indian drama had travelled.'],
         points: [
           { text: 'A performance begins with rites for the stage and a benediction called nāndī.', evidence: 'documented' },
           { text: 'Buddhists wrote plays too. Parts of plays linked with Aśvaghoṣa, found at Turfan in Central Asia, are among the oldest that survive.', evidence: 'documented' },
@@ -1766,7 +1819,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Lost in the north, kept in the south',
+        headline: 'Lost in the north, kept in the south', prose: ['Kālidāsa himself mentions Bhāsa with respect, but Bhāsa’s plays had been lost. In 1912 the scholar T. Ganapati Sastri announced that he had found thirteen unknown plays on palm-leaf manuscripts in Kerala, and that Bhāsa had written them. The news caused great excitement among lovers of literature.', 'People still disagree about whether all thirteen are really by Bhāsa. One thing is clear, however. What had been lost elsewhere survived in Kerala, where such plays continued to be read and performed.'],
         points: [
           { text: 'In 1912 T. Ganapati Sastri announced thirteen unknown plays from palm-leaf manuscripts in Kerala, and gave them to Bhāsa.', evidence: 'documented' },
           { text: 'Not every scholar agrees that all thirteen are by Bhāsa.', evidence: 'debated' },
@@ -1774,6 +1827,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'People from every part of society came together at festivals, and they wanted not only to hear the stories of the epics but also to see them. Singers, dancers and actors had skills that had been handed down for generations. Indian theatre grew out of all this. Its great gift is the understanding that a feeling shown through art no longer belongs to one person, but to everyone. Even today we sit beside strangers and laugh or cry with them at the same scene. This is the rasa that Bharata described.',
       pressures: [
         'Festivals where people of every kind came together',
         'Epic stories that people wanted to see, not only hear',
@@ -1841,30 +1895,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya/khanda': {
     hook: 'A man far from home asks a rain cloud to carry a message to his wife. Kālidāsa turns the directions he gives into one of the best-loved poems in Sanskrit. Follow the cloud from Rāmagiri to Alakā.',
+    intro: {
+      title: 'What is a khaṇḍakāvya?',
+      paras: [
+        'Khaṇḍa means a part. A poem that is smaller than a great poem, or mahākāvya, is called a khaṇḍakāvya. It has no long story, few characters and no battles. There is often only a single feeling, and the poet stays with it until the end.',
+        'The most famous poem of this kind is Kālidāsa’s Meghadūta, “The Cloud Messenger”. A yakṣa, one of the spirits who serve Kubera, the god of wealth, is far away from home. He asks a rain cloud to carry a message to his wife. That is the whole story, and yet people have loved it for more than fifteen hundred years.',
+        'The tradition of short poems began even before Kālidāsa. One of its oldest collections is written in a language from which Marathi later developed. This page introduces that collection as well.',
+      ],
+    },
     story: [
       {
         figure: 'cloud',
         label: 'The problem',
         title: 'What do you do with one feeling?',
-        body: 'A great poem needs heroes, battles and twenty cantos. But suppose there is only this: it is raining, and she is not here. Nothing happens, and yet the whole mind is full. Such a feeling needs a small vessel, or it would be lost.',
+        body: 'A great poem needs heroes, battles and twenty cantos. But suppose there is only this to say: it is raining, and she is not here. Nothing happens outside, and yet the heart is full. Such a feeling would be lost inside a long story. It needs a form that is small and delicate, and the khaṇḍakāvya gave it one.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'From village verses to court poets',
-        body: 'Long before the Meghadūta, short love poems were being sung in Prakrit. King Hāla’s collection, the Gāhā Sattasaī, is in Māhārāṣṭrī, an ancestor of Marathi, and is full of village life. In Sanskrit came Kālidāsa, Bhartṛhari and Amaru, and later Bilhaṇa of Kashmir and Jayadeva.',
+        body: 'Short love poems were written in Prakrit long before the Meghadūta. One collection, the Gāhā Sattasaī, is known under the name of King Hāla. It is written in Māhārāṣṭrī Prakrit, which is regarded as an ancestor of Marathi, and its poems show us life in the villages. Later Kālidāsa, Bhartṛhari and Amaru wrote short poems in Sanskrit. After them came Bilhaṇa of Kashmir, and Jayadeva, the poet of the Gītagovinda.',
       },
       {
         figure: 'drop',
         label: 'The new idea',
         title: 'One mood, held to the end',
-        body: 'The Meghadūta has a little over a hundred stanzas, all in one slow metre called mandākrāntā, “she who steps gently”. The lover describes the road, and in every river and city he sees what he misses. We learn the map of a country and the state of one heart at the same time.',
+        body: 'The Meghadūta has a little over a hundred stanzas, all of them in one metre called mandākrāntā. The name means “she who steps gently”, and the metre does move slowly, like a cloud. The yakṣa explains the way to the cloud, but every river and every city reminds him of his wife. As we read, we learn the map of a country and come to know the heart of one person at the same time.',
       },
       {
         figure: 'roads',
         label: 'What happened next',
         title: 'Everybody wanted a messenger',
-        body: 'Poets after Kālidāsa sent the wind, a swan, a parrot, a bee. In one poem Rāma sends a swan to Sītā. The Meghadūta was translated into Tibetan, and in 1813 into English. In Marathi, poets such as Kusumagraj, B. B. Borkar, Shanta Shelke and Vasant Bapat each gave it their own voice.',
+        body: 'After Kālidāsa many poets sent out messengers of their own. Some chose the wind or a swan, others a parrot or a bee. In one poem Rāma sends a swan to Sītā. The Meghadūta was translated into Tibetan, and in 1813 it appeared in English. In Marathi, Kusumagraj, B. B. Borkar, Shanta Shelke and Vasant Bapat each translated it in their own style. The greatness of the poem lies in this, that every generation has wanted to write it again in its own language.',
       },
     ],
     forces: [
@@ -1872,7 +1934,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'Power stands in the background',
+        headline: 'Power stands in the background', prose: ['The Meghadūta begins with a punishment. The yakṣa was careless in his work for his master Kubera, and so he has to live away from home for a year. Power therefore stands behind this love poem. Two people have been separated because of somebody’s order.', 'In those days a king’s officers could also be posted to distant regions. Some scholars believe that Kālidāsa used the yakṣa to express how much such men longed for home. The poet himself does not say so. This is one way of reading the poem, and it has not been proved.'],
         points: [
           { text: 'It all begins with a master’s order. The yakṣa neglected his duty to Kubera, and a year of exile was the price.', evidence: 'documented' },
           { text: 'Some scholars see in the yakṣa the feelings of officials posted far from home.', evidence: 'debated' },
@@ -1882,7 +1944,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Travel and trade',
         weight: 2,
-        headline: 'The rains brought travellers home',
+        headline: 'The rains brought travellers home', prose: ['In the rainy season the roads turned to mud and the rivers flooded. Men who had travelled for trade or for service therefore tried to reach home before the rains. For those who could not return, and for their wives, it was a very hard time. This is why rain and separation became a lasting pair in Indian poetry.', 'The route of the cloud is interesting too. It passes over Vidiśā and Ujjayinī, two cities that were famous for their trade. This trade lay behind the rich markets that the poet describes.'],
         points: [
           { text: 'Roads were hard to use in the monsoon, so men who travelled for trade or service tried to be home before it. Rain and separation became one theme in Indian poetry.', evidence: 'documented' },
           { text: 'The cloud’s road passes through Vidiśā and Ujjayinī, both famous trading cities.', evidence: 'documented' },
@@ -1892,7 +1954,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Love and society',
         weight: 3,
-        headline: 'Whose longing do we hear?',
+        headline: 'Whose longing do we hear?', prose: ['In many poems of the Gāhā Sattasaī the speaker is a woman. Sometimes she teases, sometimes she speaks very openly, and sometimes she is sad. In most Sanskrit love poems, on the other hand, a male poet imagines what a woman feels. In the Meghadūta, too, we never hear the wife’s own voice. We know only what the yakṣa tells us about her.', 'Did the village scenes in the Gāhā Sattasaī really come from villagers, or did poets in the city imagine them? There is still no certain answer to this question.'],
         points: [
           { text: 'Many poems in the Gāhā Sattasaī speak in a woman’s voice, and they can be teasing, frank or sad.', evidence: 'documented' },
           { text: 'In most Sanskrit lyrics a male poet imagines what a woman feels. In the Meghadūta we never hear the wife herself.', evidence: 'documented' },
@@ -1903,7 +1965,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft and observation',
         weight: 3,
-        headline: 'Geography set to music',
+        headline: 'Geography set to music', prose: ['In the first part of the Meghadūta the rivers, hills and cities appear in a believable order, and so the path of the cloud can be drawn on a map. This shows that the poet knew the geography of his time well.', 'Kālidāsa also tells us what a cloud is made of: vapour, light, water and wind. He himself then asks how such a lifeless thing could carry a message. His answer is beautiful. A person who is sick with love does not think about such matters. In the fourteenth century the critic Viśvanātha defined the khaṇḍakāvya as a poem that follows only some of the features of a great poem.'],
         points: [
           { text: 'The first half of the Meghadūta names rivers, hills and cities in a believable order.', evidence: 'documented' },
           { text: 'The poet knows what a cloud is made of: “vapour, light, water and wind”. He also asks how such a thing could carry a message, and answers that lovers do not think so far.', evidence: 'documented' },
@@ -1914,7 +1976,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Love songs and prayers share a form',
+        headline: 'Love songs and prayers share a form', prose: ['The yakṣa asks the cloud to stop at the Mahākāla temple in Ujjayinī and to join in the evening worship. The poet imagines that its thunder will serve as the temple drum. Here the path of love runs along the path of devotion.', 'Hymns to the gods were also written in this short form. The Gītagovinda, which Jayadeva wrote in the twelfth century, is about the love of Rādhā and Kṛṣṇa. It is almost impossible to say whether it is a love poem or a song of devotion.'],
         points: [
           { text: 'The cloud is told to stop and pray to Śiva at Ujjayinī and on the mountain.', evidence: 'documented' },
           { text: 'Hymns to the gods used the same short form. In the Gītagovinda love poetry and devotion can hardly be separated.', evidence: 'documented' },
@@ -1924,7 +1986,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and season',
         weight: 3,
-        headline: 'Six seasons, six moods',
+        headline: 'Six seasons, six moods', prose: ['The Indian year is divided into six seasons, and people feel differently in each of them. The poem called Ṛtusaṃhāra describes all six, from summer to spring. The poet has observed closely how people, animals and trees behave in every season.', 'Tradition gives this poem to Kālidāsa as well. Some scholars think that he wrote it when he was young, while others doubt that it is his work at all.'],
         points: [
           { text: 'The Ṛtusaṃhāra goes from summer through rains, autumn, early winter and cold to spring, and watches people, animals and plants in each.', evidence: 'documented' },
           { text: 'Tradition gives it to Kālidāsa. Some scholars think it is an early work, and others doubt that it is his.', evidence: 'debated' },
@@ -1932,6 +1994,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The songs in Prakrit had shown how much can be said in two lines. Every year the monsoon brought people together or kept them apart. There were also listeners who could recognise the finest shades of feeling. Out of all this the short poem flourished. It leaves out the long story, stays with one feeling and looks at the whole world through it. Even today, when the first rain falls, we think of someone who is far away. That thought is not very different from the Meghadūta.',
       pressures: [
         'Prakrit songs that said much in two lines',
         'A monsoon that parted people or brought them home',
