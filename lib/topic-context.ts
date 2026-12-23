@@ -3536,30 +3536,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'bhakti/alvars': {
     hook: 'It is pouring. The shelter has room for one person to lie down. Then somebody knocks, and then somebody else. This is how the story of the Āḻvārs begins. Open the door and see how many fit in.',
+    intro: {
+      title: 'Who were the Āḻvārs?',
+      paras: [
+        'The Āḻvārs were poet-saints of the Tamil country who were devoted to Viṣṇu. They lived between about the sixth and the ninth century. The word āḻvār is explained as “one who is immersed”, that is, immersed in devotion. Tradition counts twelve of them.',
+        'They called on God in their own language, Tamil, and not in Sanskrit. Their songs, about four thousand verses in all, are known today as the Divya Prabandham, the “Divine Collection”. In the Vaiṣṇava temples of the south they are recited with the same honour as the Vedas.',
+        'These saints lived several centuries before the Vārkarī saints of Maharashtra. In their songs we already find the thought that people can speak to God in their everyday language, and that God does not care about the caste of a devotee.',
+      ],
+    },
     story: [
       {
         figure: 'surrounded',
         label: 'The problem',
         title: 'Many paths, and a distant God',
-        body: 'In the Tamil country of the sixth century, Buddhists and Jains had many followers, and Vedic rites were conducted in Sanskrit. A farmer or a garland maker might well ask: who will speak to God in my language?',
+        body: 'In the Tamil country of the sixth century many paths existed side by side. Buddhism and Jainism had strong support. Vedic rites were also performed, but they were in Sanskrit. A person who worked in the fields or made garlands of flowers did not understand that language, and may well have wondered who would speak to God in Tamil. The Āḻvārs answered with their songs.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Twelve who were immersed',
-        body: 'Āḻvār is usually explained as “one who is immersed”. Tradition counts twelve. There was a king among them, a chieftain said to have been a robber, a singer from a caste kept outside the temple, a temple gardener, and his daughter Āṇṭāḷ.',
+        body: 'The twelve Āḻvārs came from very different levels of society. One was a king, and another is said to have been a chieftain who had once lived as a robber. The singer Tiruppāṇ belonged to a caste that was not allowed into the temple. Periyāḻvār looked after a temple garden, and his daughter Āṇṭāḷ is the only woman among the twelve. Such different people came to stand on the same list because one thing connected them all, their love for Viṣṇu.',
       },
       {
         figure: 'lute',
         label: 'The new idea',
         title: 'Love God as a mother, a friend, a bride',
-        body: 'They took the old Tamil love poetry, with its waiting and its messengers, and turned it towards Viṣṇu. One sings to the child Kṛṣṇa like a mother. Another sends a bird with a message. Āṇṭāḷ will marry nobody but him.',
+        body: 'Tamil already had a rich tradition of love poetry. Its poems spoke of waiting for the beloved and of sending him messages by a bird. The Āḻvārs used this same language for God. Periyāḻvār sings lullabies to the child Kṛṣṇa like a mother. Another poet sends a bird to Viṣṇu as a messenger. Āṇṭāḷ declares firmly that she will marry nobody but him. God was no longer a distant king. He had become a member of the family.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Songs that were almost lost',
-        body: 'Tradition says that in the tenth century only a few of the verses were still remembered. Nāthamuni searched, collected some four thousand, and had them set to music. They came to be honoured as the Tamil Veda.',
+        body: 'According to tradition these songs were later almost lost. In the tenth century a teacher named Nāthamuni happened to hear a few of the verses and was deeply moved. He searched for the rest, collected about four thousand, and had them set to music. These songs in the language of the people were later honoured as the “Tamil Veda”. The effort of one man had saved a great treasure.',
       },
     ],
     forces: [
@@ -3567,7 +3575,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Temples of stone',
+        headline: 'Temples of stone', prose: ['At this time the Pallava and Pāṇḍya kings were beginning to build temples of stone. The Āḻvārs composed songs about particular temples, which became famous as a result, and pilgrims began to visit them. The kings gave the temples their buildings, and the poets gave them a voice.', 'Kulacēkara, one of the twelve, was a king himself. Yet he sings that he would rather be a step in the Lord’s temple than rule a kingdom. In some Viṣṇu temples the step in front of the shrine is still called “Kulacēkara’s step”. The wish to be a stone at the threshold of the temple is one that we also meet in the songs of the Marathi saints.'],
         points: [
           { text: 'Pallava and Pāṇḍya kings began to build in stone. The Āḻvārs sang of particular temples, and made them famous.', evidence: 'documented' },
           { text: 'Kulacēkara, one of the twelve, was a king himself, and sang that he would rather be a step at the Lord’s temple.', evidence: 'documented' },
@@ -3577,7 +3585,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Land and livelihood',
         weight: 2,
-        headline: 'The temple as the heart of the town',
+        headline: 'The temple as the heart of the town', prose: ['A temple was not only a place of worship. It was also the centre of economic life in a town. Kings and wealthy people gave it land, and the income provided work for gardeners, musicians, cooks and many others.', 'Inscriptions tell us that in later times special gifts were also made for the singing of the Āḻvārs’ hymns. The songs therefore did not depend only on the memory of devotees. They became a part of the temple’s daily work.'],
         points: [
           { text: 'Temples received land, and gave work to gardeners, musicians and cooks. Later gifts also paid for the singing of these hymns.', evidence: 'documented' },
         ],
@@ -3586,7 +3594,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Carried in on a priest’s shoulders',
+        headline: 'Carried in on a priest’s shoulders', prose: ['The story of Tiruppāṇ says a great deal. Because of his caste he could not enter the temple at Śrīraṅgam, and so he used to stand on the river bank and sing. A priest threw a stone at him to make him move aside. The Lord then ordered this same priest to carry the devotee to him on his own shoulders. The story comes from tradition, but its meaning is perfectly clear.', 'Nammāḻvār, who is regarded as the greatest of them all, came from a farming community, and even Brahmin teachers bow before his words. The poems of Āṇṭāḷ still surprise their readers. It was rare in those days for a woman to express her longing so boldly.'],
         points: [
           { text: 'Tiruppāṇ was not allowed into the temple at Śrīraṅgam. In the story, the Lord orders the priest who had hurt him to carry him in on his shoulders.', evidence: 'inferred' },
           { text: 'Nammāḻvār, the most honoured of all, came from a farming caste. Brahmin teachers bow to his words.', evidence: 'documented' },
@@ -3597,7 +3605,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language and music',
         weight: 3,
-        headline: 'Old Tamil love songs, new meaning',
+        headline: 'Old Tamil love songs, new meaning', prose: ['In old Tamil poetry certain landscapes were connected with certain feelings. The mountains stood for lovers who meet, and the seashore for the pain of separation. The Āḻvārs used this system, and they also took up forms of folk song such as lullabies and swing songs. In this way people received a new idea in a form that they already knew.', 'In Śrīraṅgam and a few other temples, performers called araiyars still present these hymns with song and gesture. The tradition has therefore survived in a living art, and not only in books.'],
         points: [
           { text: 'The poems use the landscapes and moods of classical Tamil poetry, and also folk forms such as lullabies and swing songs.', evidence: 'documented' },
           { text: 'At Śrīraṅgam and a few other temples, araiyars still perform the hymns with song and gesture.', evidence: 'documented' },
@@ -3607,7 +3615,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Two Vedas, one temple',
+        headline: 'Two Vedas, one temple', prose: ['In Śrīvaiṣṇava temples both the Sanskrit Veda and the Tamil hymns of the Āḻvārs are recited. When the deity is carried in procession, those who sing the Tamil hymns walk in front. It was no small matter for the language of the people to receive such an honour.', 'Later Rāmānuja and the teachers who followed him set out the philosophy of devotion in Sanskrit. We might say that they explained by reasoning what the Āḻvārs had experienced in their hearts. Feeling and thought supported each other.'],
         points: [
           { text: 'In Śrīvaiṣṇava temples the Tamil hymns are recited along with the Sanskrit Veda. In processions the Tamil singers walk in front of the deity.', evidence: 'documented' },
           { text: 'Rāmānuja and the teachers after him thought through in Sanskrit what the Āḻvārs had felt in Tamil.', evidence: 'documented' },
@@ -3617,13 +3625,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A hundred and eight holy places',
+        headline: 'A hundred and eight holy places', prose: ['The places that the Āḻvārs praised are counted as 108, and they are called divyadeśams, “divine places”. Śrīraṅgam and Tirupati in the south are among them, and so are distant Dvārakā and Ayodhyā. Two of them are not on this earth at all, but are heavenly homes of Viṣṇu.', 'Many devotees still make it their aim to visit as many of these places as they can. A map that was drawn by songs more than a thousand years ago still sends people on their way.'],
         points: [
           { text: 'The places that they praised are counted as 108. Śrīraṅgam and Tirupati are among them, and so are Dvārakā and Ayodhyā. Two are not on this earth.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Few people understood the language of the rites, there was rivalry with Buddhist and Jain teachers, and Tamil had a rich heritage of love poetry. Out of all this the Āḻvārs found a simple path. They sang to God in their own language, just as we sing to someone we love. Because of them songs in the language of the people were honoured like the Veda, and the ground was prepared for the philosophy of Rāmānuja. Saints all over India later sang in the languages of the people. Here that path had begun long before.',
       pressures: [
         'Rites in a language that few could follow',
         'Lively rivalry with Buddhists and Jains',
@@ -3687,30 +3696,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'bhakti/nayanars': {
     hook: 'A king builds a temple of stone. A poor man builds one in his mind. Both are ready on the same day. Which one does Śiva visit? Build them side by side and see.',
+    intro: {
+      title: 'Who were the Nāyaṉārs?',
+      paras: [
+        'The Nāyaṉārs were saints of the Tamil country who were devoted to Śiva. Tradition counts sixty-three of them. The Āḻvārs were devotees of Viṣṇu, and the Nāyaṉārs were devotees of Śiva. Both lived at about the same time, between the sixth and the ninth century.',
+        'Among the sixty-three there are kings and Brahmins, but there are also a hunter, a potter, a washerman and a fisherman. Their stories make the same point again and again. Śiva does not look at the price of a gift. He looks at the love behind it.',
+        'Three of them, Appar, Campantar and Cuntarar, composed the hymns known as the Tēvāram. They are still sung every day in the Śiva temples of Tamil Nadu.',
+      ],
+    },
     story: [
       {
         figure: 'scales',
         label: 'The problem',
         title: 'Who can afford a god?',
-        body: 'Kings showed their devotion in stone and gold. Learned men showed it in Sanskrit. What could a hunter offer, or a potter, a washerman, a fisherman?',
+        body: 'Kings of that time showed their devotion by building stone temples and giving gold, and scholars showed it in Sanskrit hymns. But what could people do who had none of this? What could a hunter, a potter or a washerman give to God? The question was whether one has to be rich in order to love God. The stories of the Nāyaṉārs are an answer to it.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Sixty-three, and hardly two alike',
-        body: 'Among the sixty-three Nāyaṉārs there are kings, Brahmins and merchants, and also a hunter, a potter, a washerman, a fisherman and a farm labourer. Three of them, Appar, Campantar and Cuntarar, wrote the hymns called the Tēvāram.',
+        body: 'Hardly any two of the sixty-three are alike. Some are kings and merchants, while others are farm labourers and fishermen, and three are women. Three of the poets became the most famous. Appar was an old man, while Campantar was a boy who had begun to sing at a very early age. The two are said to have travelled together. Cuntarar, who came later, put the first list of these saints into one of his songs.',
       },
       {
         figure: 'lute',
         label: 'The new idea',
         title: 'Serve with whatever you have',
-        body: '“My duty is only to serve,” sang Appar, and he went about with a small hoe, clearing weeds from temple courtyards. In these stories Śiva counts the love in a gift and never its price.',
+        body: '“My duty is only to serve,” sang Appar. He went about with a small hoe and cleared the weeds from temple courtyards. For him this work was as sacred as singing a hymn. The story of Pūcalār at the top of this page says the same thing. A king built a great temple of stone, while a poor devotee built one in his mind. In the story Śiva goes first to the temple of the poor man.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Sung every day by order of a king',
-        body: 'Around the year 1000 the hymns were collected. The Cōḻa king Rājarāja appointed forty-eight singers for them at his great temple in Thanjavur. In the twelfth century Cēkkiḻār told all the lives in one long poem, the Periya Purāṇam. Temple singers called ōtuvārs still sing the hymns.',
+        body: 'In about the year 1000 the hymns were collected. The Cōḻa king Rājarāja appointed forty-eight singers to sing them every day in his magnificent temple at Thanjavur. In the twelfth century the poet Cēkkiḻār told the lives of all the saints in a long poem called the Periya Purāṇam. The singers of these hymns are known as ōtuvārs, and their voices can still be heard in the temples.',
       },
     ],
     forces: [
@@ -3718,7 +3735,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'Royal temples and royal converts',
+        headline: 'Royal temples and royal converts', prose: ['Tradition says that Appar converted a Pallava king to the worship of Śiva, and that Campantar did the same with a Pāṇḍya king. It is hard to tell how much history lies behind these accounts. They do show us, however, that the saints and royal power were closely connected.', 'This connection became even stronger under the Cōḻa kings. They made the singing of the hymns a part of daily worship, and they gave land and grain to support the singers. Songs that had come out of the devotion of poor people now sounded in the temple of a king.'],
         points: [
           { text: 'Tradition says that Appar won a Pallava king over to Śiva, and that Campantar won over a Pāṇḍya king.', evidence: 'inferred' },
           { text: 'Cōḻa kings made the hymns part of daily worship, and paid for it with land and grain.', evidence: 'documented' },
@@ -3728,7 +3745,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Land and livelihood',
         weight: 2,
-        headline: 'Every trade has its saint',
+        headline: 'Every trade has its saint', prose: ['The stories of the Nāyaṉārs always take care to mention what each saint did for a living. One presses oil, another weaves cloth, one taps palm trees for toddy, and another looks after sheep. Each of them serves Śiva through his own work. Ordinary people who listened to these stories must have felt that their work was worth something too.', 'The hymns contain beautiful descriptions of rice fields watered by the river Kāvēri. This fertile region also had the largest number of temples. The wealth that came from farming probably made it possible to build and maintain so many of them.'],
         points: [
           { text: 'The lives name occupations all the time: oil presser, weaver, toddy tapper, shepherd. Each serves Śiva through his own work.', evidence: 'documented' },
           { text: 'Many hymns praise the watered rice fields of the Kāvēri, where the temples stood thickest.', evidence: 'documented' },
@@ -3738,7 +3755,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Honoured in the story, stopped at the gate',
+        headline: 'Honoured in the story, stopped at the gate', prose: ['Nantaṉār was a farm labourer from a caste that was treated as untouchable. He longed to see Śiva, but he was not allowed to enter the temple. At Tiruppuṅkūr, the story says, the stone bull in front of the god moved aside, so that he could see Śiva from outside. At Cidambaram, however, he is said to have passed through fire before he could go in.', 'Many readers today ask why the fire was necessary at all, if his devotion was so pure. The story honours the devotee, but it does not break the rule of caste. There are also three women among the sixty-three. One of them, Kāraikkāl Ammaiyār, gave up her beauty and sang as one of the ghostly beings who attend on Śiva.'],
         points: [
           { text: 'Nantaṉār, a labourer from a caste treated as untouchable, longed to see Śiva and could not enter. At Tiruppuṅkūr, they say, the stone bull moved aside so that he could look in from outside.', evidence: 'inferred' },
           { text: 'At Cidambaram he had to pass through fire before he was let in. Many readers today ask why the fire was needed at all.', evidence: 'debated' },
@@ -3749,7 +3766,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language and music',
         weight: 2,
-        headline: 'Hymns with their own melodies',
+        headline: 'Hymns with their own melodies', prose: ['The Tēvāram hymns are arranged according to the old Tamil melody types, which are called paṇ. They are considered to be one of the oldest traditions of singing that have survived in India.', 'The ōtuvārs preserved them by listening. The teacher sang, and the pupil repeated what he heard. Over so many centuries the melodies must have changed to some extent. Even so, it is remarkable that this chain of song and devotion was never broken.'],
         points: [
           { text: 'The Tēvāram hymns are arranged by paṇ, the old Tamil melody types. They are among the oldest sung music that India has kept.', evidence: 'documented' },
         ],
@@ -3758,7 +3775,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and rivalry',
         weight: 3,
-        headline: 'Hard words for Jains and Buddhists',
+        headline: 'Hard words for Jains and Buddhists', prose: ['Appar is said to have been a Jain teacher before he became a devotee of Śiva. His hymns contain sharp attacks on Jains and Buddhists. There is bitterness in these songs as well as love, and we should not hide it. At that time the different paths were competing for the support of the kings and of the people.', 'A later legend says that thousands of Jains were impaled at Madurai. But no inscription and no Jain text of the time mentions it. Many historians therefore doubt that it really happened.'],
         points: [
           { text: 'Appar had been a Jain teacher before he turned to Śiva. The hymns attack Jains and Buddhists sharply.', evidence: 'documented' },
           { text: 'A later legend says that thousands of Jains were impaled at Madurai. No inscription or Jain record of the time mentions it, and many historians doubt it.', evidence: 'debated' },
@@ -3768,13 +3785,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Songs that made a map',
+        headline: 'Songs that made a map', prose: ['The poets praised more than 270 places. The temples about which they composed a song are still known in Tamil as “places that have received a song”.', 'The song made the village known, and the village kept the song alive. Because these poets travelled on foot, their hymns together form a beautiful map of the rivers, fields and villages of the Tamil country.'],
         points: [
           { text: 'The poets sang of more than 270 places. Those temples are still known as “places that have received a song”.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Temples were expensive, and many people had to stand outside them. There was rivalry with Jains and Buddhists as well. In this situation the Nāyaṉārs said that Śiva belongs to whoever loves him, and that he accepts any gift that comes from the heart. People in ordinary trades now had saints of their own, and their Tamil songs reached the great temples. The wall of caste, however, did not fall completely. The story of Nantaṉār reminds us of that.',
       pressures: [
         'Costly temples, and many who were kept outside them',
         'Rivalry with well-established Jains and Buddhists',
@@ -3839,30 +3857,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'bhakti/sants': {
     hook: 'What would a city without sorrow look like? A leather-worker of Banaras described one five hundred years ago. It is mostly a list of things that are not there. Take them away one by one.',
+    intro: {
+      title: 'Who were Kabīr and the Sants of the north?',
+      paras: [
+        'In the fifteenth and sixteenth centuries there lived in northern India a number of saints who were devoted to a God without any form. Kabīr was a weaver, Ravidās worked with leather, and Dādū Dayāl is said to have carded cotton. Nānak, the first Guru of the Sikhs, lived in the same period.',
+        'They told people not to look for God in a temple or a mosque, because he is within us. In simple but sharp words they criticised caste, empty ritual and hypocrisy. Kabīr’s couplets are still quoted in everyday conversation.',
+        'These saints also have a close link with Maharashtra. Nāmdev, the tailor-saint of Pandharpur, is said to have travelled to the north, and both Kabīr and Ravidās mention his name with respect.',
+      ],
+    },
     story: [
       {
         figure: 'surrounded',
         label: 'The problem',
         title: 'Two sets of rules, and no room for some',
-        body: 'In the Banaras of the fifteenth century, paṇḍits and qāzīs each had their rules. A low-born worker was unwelcome in the temple, and might be looked down on after conversion too. Where was such a person to find God?',
+        body: 'In the Banaras of the fifteenth century the paṇḍits had their rules and the qāzīs, the Muslim judges, had theirs. Both were sure that their own path was the right one. But a person born into a labouring caste could not enter the temple, and might be looked down on even after a change of religion. Where should such a person look for God? The Sants gave a very simple answer. Even if both of these doors are closed, the door within is open.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'A weaver, a leather-worker, a cotton carder',
-        body: 'Kabīr wove cloth, Ravidās worked with leather, and Dādū is said to have carded cotton. Nānak, who kept accounts in a storehouse, became the first Sikh Guru. Nāmdev the tailor from Maharashtra was honoured by all of them.',
+        body: 'Kabīr wove cloth on a handloom. Ravidās, who also lived in Banaras, made shoes. According to tradition Dādū Dayāl carded cotton. Nānak kept accounts in a storehouse, and later he became the first Guru of the Sikhs. All of them worked for their living, and they brought the words of their work into their poetry. They regarded Nāmdev, the tailor-saint from Maharashtra, as an elder of their own family.',
       },
       {
         figure: 'eclipse',
         label: 'The new idea',
         title: 'Look inside',
-        body: 'God has no form, no birthplace and no caste. You need no pilgrimage, no fasting and no go-between. Remember the Name, listen to the true teacher, earn your bread honestly, and look within.',
+        body: 'The God of these saints is nirguṇa, which means that he has no form, no birthplace and no caste. Nobody needs a pilgrimage, a fast or a go-between to meet him. They taught that we should remember his Name, listen to a true teacher, earn our living honestly and look into our own hearts. Ravidās dreamed of a city called Begampurā, the “city without sorrow”. In it there is no suffering, no tax and no fear, and nobody is a second-class citizen.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From lips to books',
-        body: 'Singers carried the songs from village to village. In 1604 many of them were placed in the Sikh scripture beside the hymns of the Gurus. Later followers formed communities around Kabīr, Dādū and Ravidās. Millions still live by them.',
+        body: 'At first these songs were not written down. Singers carried them from village to village, and people learned them by heart. In 1604 hymns by Kabīr, Ravidās and Nāmdev were included in the Ādi Granth, the scripture of the Sikhs, beside the hymns of the Gurus. It was a great step for the holy book of one religion to give a place to poets from many castes and traditions. Later, communities formed around the names of Kabīr, Dādū and Ravidās, and millions of people still follow them.',
       },
     ],
     forces: [
@@ -3870,7 +3896,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Under the sultans of Delhi and Jaunpur',
+        headline: 'Under the sultans of Delhi and Jaunpur', prose: ['At that time sultans ruled at Delhi and Jaunpur. Persian words used in government, such as those for tax, kingship and tribute, had entered the speech of ordinary people. Ravidās used these very words in his song, but he turned their meaning round. In his Begampurā no tax is collected at all.', 'A well-known legend says that Sultan Sikandar Lodī tried three times to have Kabīr killed and failed each time. There is no firm evidence that the two ever met. The story does show, however, that people saw Kabīr as a man who would not bow to power.'],
         points: [
           { text: 'Persian words of government such as tax, kingship and tribute come easily to Ravidās, and he turns them round in his song.', evidence: 'documented' },
           { text: 'Legend says that Sultan Sikandar Lodī tried to have Kabīr killed three times, and failed. There is no firm evidence of a meeting.', evidence: 'debated' },
@@ -3880,7 +3906,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Work and trade',
         weight: 3,
-        headline: 'Honest work is no shame',
+        headline: 'Honest work is no shame', prose: ['We can see the daily work of Kabīr and Ravidās in their poems. The loom, thread, dye, leather and the market appear again and again. For Kabīr even God is a weaver, who has woven this whole world. He calls the human body a finely woven sheet. He was not ashamed of his work. On the contrary, it gave him the words in which he could speak the truth.', 'Cities such as Banaras, which lived from the cloth trade, were growing at that time. Merchants took their cloth to distant places, and the songs probably travelled with them.'],
         points: [
           { text: 'Loom, thread, dye, leather and market fill the poems. God himself is called a weaver.', evidence: 'documented' },
           { text: 'Weaving towns such as Banaras were growing, and songs moved along with the cloth.', evidence: 'inferred' },
@@ -3890,7 +3916,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'If you are a Brahmin, why were you born like me?',
+        headline: 'If you are a Brahmin, why were you born like me?', prose: ['Kabīr asks a Brahmin directly: if you are different from me, why did you not come into this world by a different way? The thought behind the question is that all people are born alike, and so nobody can be high or low by birth. His family were Julāhās, who were Muslim weavers. It is thought that this community had changed its religion not very long before.', 'Some of Kabīr’s couplets, however, also contain harsh words about women. He saw the injustice of caste clearly, but he did not see the inequality between men and women as clearly. This reminds us that even great people can be limited by the age in which they live.'],
         points: [
           { text: 'Kabīr asks a Brahmin just that: if you are different, why did you not come into the world by some other way?', evidence: 'documented' },
           { text: 'His family were Julāhās, Muslim weavers, probably converted not long before.', evidence: 'inferred' },
@@ -3901,7 +3927,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language',
         weight: 3,
-        headline: 'A couplet that fits in the pocket',
+        headline: 'A couplet that fits in the pocket', prose: ['A dohā is a poem of two lines. We remember it even after hearing it only once. This is why people who never went to school can recite Kabīr’s couplets with ease. It is not easy to express a great thought in two lines, but Kabīr was able to do it.', 'He also used an unusual kind of poem known as ulaṭbāṃsī, or “upside-down speech”. Everything in it happens the wrong way round. The cow, for example, drinks the milk of the calf. The listener is puzzled and begins to think. This was exactly the purpose, namely to wake up a mind that is moving along by habit.'],
         points: [
           { text: 'A dohā has two lines, and one hearing is enough to remember it. That is why Kabīr is quoted in every bazaar.', evidence: 'documented' },
           { text: 'He also made “upside-down” verses, in which the cow drinks the calf’s milk. They shake the mind awake.', evidence: 'documented' },
@@ -3911,7 +3937,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Yogis, Sufis and Vaiṣṇavas',
+        headline: 'Yogis, Sufis and Vaiṣṇavas', prose: ['The ideas of these saints did not come from one tradition alone. From the Nāth yogis they took the language of breath and of a sound that is heard within. The Sufis were their neighbours. And they received the name of Rām from the devotees of Viṣṇu.', 'Kabīr’s Rām, however, is not the prince of Ayodhyā. He uses this name for the highest reality, which cannot be named. Hindus and Muslims could both feel that Kabīr belonged to them, and he put difficult questions to both.'],
         points: [
           { text: 'The Nāth yogis gave them the language of breath and inner sound. The Sufis were their neighbours. From the Vaiṣṇavas came the name of Rām.', evidence: 'documented' },
           { text: 'Kabīr’s Rām is not the prince of Ayodhyā, but a name for what cannot be named.', evidence: 'documented' },
@@ -3921,13 +3947,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Banaras and Maghar',
+        headline: 'Banaras and Maghar', prose: ['People believed that whoever died in Banaras would find release, and that whoever died in Maghar would not. Kabīr had lived in Banaras all his life. In his old age, it is said, he went to Maghar on purpose.', 'He wanted to know how the place of a person’s death could matter more than the way that person had lived. What he had said in words throughout his life, he showed at the end by what he did.'],
         points: [
           { text: 'People believed that whoever died in Banaras was saved, and whoever died in Maghar was not. Kabīr ended his life in Maghar.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'The rules of caste followed people wherever they went, and two religions lived side by side, each of them sure that it was right. At this time some people who sat at a loom or stitched shoes said something very simple. A God without form lives in everyone, and so nobody is high and nobody is low. Their words gave Hindi poetry some of its best-loved lines. The dream of Begampurā, the city without sorrow, still gives strength to those who struggle for equality. That city has not been built yet, but these saints have left us its address.',
       pressures: [
         'Caste rules that followed people everywhere',
         'Two religions side by side, each sure of itself',
