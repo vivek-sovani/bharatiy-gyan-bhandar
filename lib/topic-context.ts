@@ -5603,4 +5603,437 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Panchamakara', href: 'https://en.wikipedia.org/wiki/Panchamakara' },
     ],
   },
+  yantra: {
+    hook: 'Draw a centre, a border and four openings. Three centimetres wide, it hangs round your neck. A hundred metres wide, you walk through it. The same drawing works in every size. Choose one.',
+    story: [
+      {
+        figure: 'polygon',
+        label: 'The problem',
+        title: 'Where is the centre?',
+        body: 'The world has no edges and no middle. Whoever wants to worship, to build or simply to collect their thoughts needs a place to begin. The Vedic priests already solved it with a peg and a cord: here is the centre, and here the boundary.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Women, masons, priests, monks',
+        body: 'No single profession owns this art. A woman draws at her doorstep, a mason lays out the plan with a cord, a priest engraves copper, a monk trickles sand. They seldom read one another’s books, but their hands know the same shapes.',
+      },
+      {
+        figure: 'stage',
+        label: 'The new idea',
+        title: 'Not a picture of something',
+        body: 'A portrait shows a person who is elsewhere. A yantra does not want to show anything. For the worshipper the deity is in it, as sound is in a mantra. That is why the measurements matter so much.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'From temple to T-shirt',
+        body: 'The forms travelled with Buddhism to Tibet, China and Japan, and with traders and builders to Southeast Asia. In the twentieth century the psychologist Jung drew maṇḍalas, and painters such as S. H. Raza put the bindu on canvas. Today it is found on yoga mats as well.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'The kingdom as a maṇḍala',
+        points: [
+          { text: 'In the Arthaśāstra the circle of kings, friend and foe by turns, is also called a maṇḍala.', evidence: 'documented' },
+          { text: 'Kings had temples and towns laid out round a centre, and so placed themselves near it.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and craft',
+        weight: 2,
+        headline: 'Copper, crystal, rice flour',
+        points: [
+          { text: 'There is a yantra for every purse, from gold and crystal down to flour and coloured earth.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'High art and doorstep art',
+        points: [
+          { text: 'Initiation is needed for some diagrams, and nobody’s permission for others. The rangoli is open to all.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Geometry',
+        weight: 3,
+        headline: 'Cord, peg and patience',
+        points: [
+          { text: 'The Śulba-sūtras taught how to make exact squares and circles with a cord, centuries before the Tantras.', evidence: 'documented' },
+          { text: 'Whether the yantras descend directly from the Vedic altars cannot be proved.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Hindu, Buddhist, Jain',
+        points: [
+          { text: 'All three draw sacred diagrams. Among the Jains the Siddha-cakra is worshipped to this day.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Four directions',
+        points: [
+          { text: 'The openings face the four directions. East, where the sun rises, usually comes first.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'A world without a visible centre',
+        'A mind that keeps running away',
+        'Rites that had to be repeated exactly',
+      ],
+      idea: 'Draw a centre and a boundary, and any place can become the middle of the world',
+      changed: [
+        'Diagrams that are worshipped like images',
+        'Temples and towns with a plan',
+        'A language of form shared by half of Asia',
+      ],
+    },
+    timeline: {
+      title: 'A line through three thousand years',
+      note: 'The early bars are rough estimates.',
+      range: [-800, 2000],
+      lives: [
+        { name: 'Vedic altars and Śulba-sūtras', from: -800, to: -200, dates: 'c. 800–200 BCE', note: 'Cord geometry' },
+        { name: 'Plans on a grid', from: 400, to: 900, dates: 'from c. 5th–6th c.', note: 'Bṛhat-saṃhitā and temple building' },
+        { name: 'Tantric yantras and maṇḍalas', from: 500, to: 1300, dates: 'c. 6th–13th c.', note: 'Hindu, Buddhist and Jain' },
+        { name: 'In Tibet, still alive', from: 800, to: 2000, dates: 'from c. 8th c.', note: 'Maṇḍalas in paint and sand' },
+      ],
+      meanwhile: [
+        { year: 550, when: 'c. 550', text: 'Varāhamihira writes the Bṛhat-saṃhitā' },
+        { year: 800, when: 'c. 800', text: 'Borobudur, a maṇḍala of stone in Java' },
+        { year: 1916, when: '1916', text: 'Jung paints his first maṇḍala' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Yantra and maṇḍala: are they the same?',
+        answer: 'The words overlap. Roughly speaking, a yantra belongs to one deity, has few lines and lasts. A maṇḍala is larger, has colours and many inhabitants, and is often destroyed after the rite.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Does a yantra radiate energy that can be measured?',
+        answer: 'No such measurement is known that has stood up to examination. What can be observed is that looking calmly at a symmetrical figure helps many people to collect their thoughts. For the believer it works through consecration, and that is not a matter for instruments.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Are they as old as the Indus cities?',
+        answer: 'On Indus seals we find crosses, grids and swastikas. But nobody can read what they meant there. Diagrams with a deity and a mantra are only attested in the first millennium CE.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Śulba-sūtras', by: 'Baudhāyana and others', note: 'How to lay out an altar with a cord.' },
+      { name: 'Bṛhat-saṃhitā', by: 'Varāhamihira', note: 'The grid under house and temple.' },
+      { name: 'Prapañcasāra', by: 'attributed to Śaṅkara', note: 'Many yantras and how to draw them.' },
+      { name: 'Śāradā-tilaka', by: 'Lakṣmaṇa Deśika', note: 'A classic handbook of mantras and yantras.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Yantra', href: 'https://en.wikipedia.org/wiki/Yantra' },
+      { text: 'Wikipedia: Mandala', href: 'https://en.wikipedia.org/wiki/Mandala' },
+      { text: 'The concept of yantra in the Samarāṅgaṇa-sūtradhāra (Indian Journal of History of Science)', href: 'https://insa.ndl.gov.in/items/1c9c4374-8d98-40c3-9dec-80929c25ed4f/full' },
+      { text: 'Architectural data in the Purāṇas (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/architectural-data-in-the-puranas/d/doc1460130.html' },
+    ],
+  },
+  'yantra/yantra': {
+    hook: '“Bring my yantra!” The surgeon wants his forceps, the astronomer his sundial, and the priest a sheet of copper with lines on it. One word served them all. What did the five things have in common? Choose who is speaking.',
+    story: [
+      {
+        figure: 'climb',
+        label: 'The problem',
+        title: 'What cannot be held',
+        body: 'A splinter can be held with forceps, and water with a dam. But how do you hold the mind? In the Gītā Arjuna complains that it is as hard to catch as the wind. And how could one possibly hold a god?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Engineers and worshippers',
+        body: 'The word is older with the engineers. Suśruta uses it for the surgeon’s tools, the Arthaśāstra for engines of war. Then Tantric teachers took it over. They too wanted a device which really does something.',
+      },
+      {
+        figure: 'polygon',
+        label: 'The new idea',
+        title: 'A machine without moving parts',
+        body: 'Lines, triangles, petals, a square. The eye enters by the gate, is led inwards from ring to ring, and arrives at the point. The Kulārṇava Tantra explains the name: it is called yantra because it restrains the suffering that comes from desire and anger.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'The word divided',
+        body: 'In modern Indian languages yantra again means a machine, and a mechanic’s workshop is a yantraśālā. But in the shrine at home a small copper plate still stands beside the images. It bears the same name.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Engines of war and protection',
+        points: [
+          { text: 'The Arthaśāstra knows fixed and mobile yantras for defence.', evidence: 'documented' },
+          { text: 'Kings also had protective diagrams made, for a fort needed both.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Craft and trade',
+        weight: 2,
+        headline: 'A plate that lasts',
+        points: [
+          { text: 'The handbooks grade by material: gold for a lifetime, silver for many years, copper for twelve, birch bark for a short time. The numbers differ from book to book.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'A god for a small room',
+        points: [
+          { text: 'A copper plate takes up little space and can be taken along on a journey. So it suited householders and travellers.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Technology',
+        weight: 3,
+        headline: 'Pulleys, pumps and automata',
+        points: [
+          { text: 'A work ascribed to King Bhoja (11th century) describes devices driven by water, air and counterweights.', evidence: 'documented' },
+          { text: 'Which of them were really built, the text does not tell us.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'First the breath',
+        points: [
+          { text: 'A finished drawing is only a drawing. It becomes fit for worship when breath is installed in it by a rite.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'Bark from the mountains',
+        points: [
+          { text: 'Birch bark comes from the Himalaya. Even far to the south it is prescribed for certain yantras.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'A mind that cannot be held by force',
+        'Images that needed space and money',
+        'A familiar word for “a thing that holds”',
+      ],
+      idea: 'A diagram too can be a machine, one that holds the attention and the deity',
+      changed: [
+        'Worship without an image in human form',
+        'Exact rules for lines and proportions',
+        'A sacred object that fits into a pocket',
+      ],
+    },
+    timeline: {
+      title: 'The word’s career',
+      note: 'The bars show when each use is well attested.',
+      range: [-300, 2000],
+      lives: [
+        { name: 'War machines', from: -100, to: 300, dates: 'c. 1st c. BCE–3rd c. CE', note: 'Arthaśāstra' },
+        { name: 'Surgical tools', from: 100, to: 600, dates: 'early centuries CE', note: 'Suśruta-saṃhitā' },
+        { name: 'Ritual diagrams', from: 600, to: 2000, dates: 'from c. 7th c.', note: 'Tantras and handbooks' },
+        { name: 'Automata', from: 1000, to: 1060, dates: '11th c.', note: 'Samarāṅgaṇa-sūtradhāra' },
+        { name: 'Observatories', from: 1724, to: 1740, dates: '1720s–1730s', note: 'Jai Singh' },
+      ],
+      meanwhile: [
+        { year: 1206, when: '1206', text: 'Al-Jazarī’s book of machines' },
+        { year: 1734, when: 'c. 1734', text: 'The great sundial of Jaipur is complete' },
+        { year: 1853, when: '1853', text: 'The first passenger train from Bombay' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is a yantra harmful if it is drawn wrongly?',
+        answer: 'The texts say so, just as a manual warns against careless assembly. This makes people careful with the measurements. But nobody need be afraid of a crooked line in an exercise book.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did ancient India have robots and aeroplanes?',
+        answer: 'It had ingenious toys, fountains and doors, or at least good descriptions of them. The Samarāṅgaṇa also speaks of a flying wooden bird with fire and mercury in its belly. It adds no plan by which one could build it, and there is no proof that anything ever flew.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Why mantra, yantra and deity together?',
+        answer: 'For the worshipper they are one and the same in three forms: for the ear, for the eye and for the heart. In the same way you know a friend by voice, by face and by feeling.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Suśruta-saṃhitā, Sūtrasthāna 7', by: 'Suśruta', note: 'The hundred and one yantras of the surgeon.' },
+      { name: 'Kulārṇava Tantra', by: 'no author named', note: 'Explains the word yantra from the root for “restrain”.' },
+      { name: 'Samarāṅgaṇa-sūtradhāra', by: 'attributed to King Bhoja', note: 'On building, with a chapter on machines.' },
+    ],
+    sources: [
+      { text: 'Yantra (Dharmawiki)', href: 'https://dharmawiki.org/index.php/Yantra_(यन्त्रम्)' },
+      { text: 'Wikipedia: Samarangana Sutradhara', href: 'https://en.wikipedia.org/wiki/Samarangana_Sutradhara' },
+      { text: 'The concept of yantra in the Samarāṅgaṇa-sūtradhāra (Indian Journal of History of Science)', href: 'https://insa.ndl.gov.in/items/1c9c4374-8d98-40c3-9dec-80929c25ed4f/full' },
+      { text: 'Wikipedia: Jantar Mantar, Jaipur', href: 'https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur' },
+    ],
+  },
+  'yantra/sri-yantra': {
+    hook: 'Nine big triangles cut across one another, and out come forty-three small ones. Only one of these lies inside all nine. You can get there in nine steps. Start at the gate.',
+    story: [
+      {
+        figure: 'strata',
+        label: 'The problem',
+        title: 'How does the many come out of the one?',
+        body: 'Every philosophy has to face this question. The followers of Śrī-vidyā answered with a drawing instead of a treatise. If you begin at the point, you see how the world unfolds. If you begin at the edge, you see how to go home.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Worshippers of Lalitā',
+        body: 'The Goddess is called Lalitā, “the playful one”, or Tripura-sundarī. Her tradition had teachers in Kashmir and in the south. Bhāskararāya, who was born in the Deccan in the seventeenth century, explained it so clearly that people still learn from his books.',
+      },
+      {
+        figure: 'polygon',
+        label: 'The new idea',
+        title: 'Nine triangles that need one another',
+        body: 'Four point one way and stand for Śiva, five point the other way and stand for Śakti. Move a single one, and dozens of crossings no longer meet. That is what makes it so hard to draw, and what makes it such a good image. Nothing in it exists for itself.',
+      },
+      {
+        figure: 'climb',
+        label: 'What happened next',
+        title: 'Mathematicians get curious',
+        body: 'The figure also exists as a mountain, called Meru, with the point on top. In the twentieth century mathematicians asked how to construct it exactly. That turned out to be a real problem, which is solved today by computer. The figure on this page too was calculated.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'The Goddess as empress',
+        points: [
+          { text: 'Lalitā is praised as Rājarājeśvarī, queen over the kings of kings. She sits on a throne in the city of Śrīpura, and has ministers and an army.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and craft',
+        weight: 2,
+        headline: 'Gold, crystal, copper',
+        points: [
+          { text: 'Engraving a correct Śrī-cakra calls for a master’s hand. In many temples of the south it lies before the image or beneath it.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'In the maṭha and in the kitchen',
+        points: [
+          { text: 'It is worshipped in the maṭhas of the Śaṅkara tradition as well as by married couples at home. In stories Agastya learns it together with his wife Lopāmudrā.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Geometry',
+        weight: 3,
+        headline: 'Rigid like a bridge',
+        points: [
+          { text: 'The old construction divides the diameter into 48 parts and gives the place of each line. It comes very close, and the last bit is left to the hand.', evidence: 'documented' },
+          { text: 'Each of the 43 triangles lies inside one, three, five, seven or all nine of the big ones. You can count it yourself.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Nine enclosures',
+        points: [
+          { text: 'In the great worship every petal and every triangle is honoured by name, from the outside to the centre. It takes hours.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Śṛṅgerī, Kāñcī, Kāmākhyā',
+        points: [
+          { text: 'At Kāñcī a Śrī-cakra is worshipped in front of Kāmākṣī. Tradition says that Śaṅkara placed it there.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'The riddle of the one and the many',
+        'A Goddess who is both queen and mother',
+        'Delight in exact form',
+      ],
+      idea: 'Nine triangles can hold the whole world, if each of them holds the others',
+      changed: [
+        'A worship that goes from the edge to the centre',
+        'A drawing which still keeps mathematicians busy',
+        'The best-known sacred diagram of India',
+      ],
+    },
+    timeline: {
+      title: 'The figure through time',
+      note: 'Nobody knows when it was first drawn.',
+      range: [700, 2000],
+      lives: [
+        { name: 'First texts of the tradition', from: 750, to: 1000, dates: 'by c. 10th c.', note: 'Among them the Nityā-ṣoḍaśikārṇava' },
+        { name: 'Saundarya-laharī', from: 900, to: 1100, dates: 'c. 10th–11th c., or earlier', note: 'Verse 11 describes it' },
+        { name: 'Amṛtānanda', from: 1300, to: 1380, dates: 'c. 14th c.', note: 'Explains its inner meaning' },
+        { name: 'Bhāskararāya', from: 1690, to: 1785, dates: 'c. 1690–1785', note: 'The great commentator' },
+      ],
+      meanwhile: [
+        { year: 1010, when: '1010', text: 'The great temple of Thanjavur' },
+        { year: 1336, when: '1336', text: 'Vijayanagara is founded' },
+        { year: 1990, when: '1990', text: 'Gérard Huet studies its geometry by computer' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Can sand on a vibrating plate form a Śrī Yantra when one chants Om?',
+        answer: 'This is often said on the internet. Sand on a vibrating plate makes regular patterns, and lovely ones too. But no careful experiment is known in which the nine triangles have appeared.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Which triangles point up?',
+        answer: 'That depends on the tradition and on the manner of worship. In one arrangement Śiva’s four point upwards, and in another the figure is turned round. In both cases the five of the Goddess point the other way.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is it already in the Vedas?',
+        answer: 'Some see it in an old hymn, or in the Śvetāśvatara Upaniṣad with its riddle of numbers. Most historians are not convinced, because the clear descriptions come only in the Tantras.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Nityā-ṣoḍaśikārṇava', by: 'no author named', note: 'An early basic text of the tradition.' },
+      { name: 'Saundarya-laharī, verse 11', by: 'attributed to Śaṅkara', note: 'The whole construction in four lines.' },
+      { name: 'Bhāvanopaniṣad', by: 'no author named', note: 'The body itself as Śrī-cakra.' },
+      { name: 'Varivasyā-rahasya', by: 'Bhāskararāya', note: 'The secret of worship.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Sri Yantra', href: 'https://en.wikipedia.org/wiki/Sri_Yantra' },
+      { text: 'Sri Yantra: mathematical construction (TeXample)', href: 'https://texample.net/sri-yantra/' },
+      { text: 'S. Kak: Time, space and structure in ancient India', href: 'https://arxiv.org/pdf/0903.3252' },
+    ],
+  },
 };

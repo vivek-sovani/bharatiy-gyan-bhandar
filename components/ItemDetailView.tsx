@@ -33,6 +33,8 @@ import DoorsOfADay from './DoorsOfADay';
 import SeeItAgain from './SeeItAgain';
 import EightGlances from './EightGlances';
 import WhoIsAYogi from './WhoIsAYogi';
+import OneWordFiveMachines from './OneWordFiveMachines';
+import NineStepsInward from './NineStepsInward';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -62,6 +64,8 @@ const GLANCES: Record<string, ReactNode> = {
   'tantra-texts/pratyabhijna': <SeeItAgain />,
   'tantra-texts/saundarya-lahari': <EightGlances />,
   'tantra-texts/kaula-tantras': <WhoIsAYogi />,
+  'yantra/yantra': <OneWordFiveMachines />,
+  'yantra/sri-yantra': <NineStepsInward />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

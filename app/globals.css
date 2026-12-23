@@ -5309,6 +5309,32 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .yogi-dust { fill: var(--ink-soft); }
 .yogi-panel { min-height: 10rem; }
 @media (max-width: 800px) { .yogi-panel { min-height: 0; } }
+.chauk-svg { max-width: 28rem; }
+.chauk-ring { fill: none; stroke: var(--rule-strong); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.chauk-ring.is-in { stroke: var(--gold); }
+.chauk-ring.is-on { fill: var(--gold); fill-opacity: 0.28; stroke: var(--maroon); stroke-width: 3.5; }
+.chauk-star { fill: none; stroke: var(--maroon); stroke-width: 1.5; }
+.chauk-dot { fill: var(--maroon); }
+.chauk-panel { min-height: 14rem; }
+@media (max-width: 800px) { .chauk-panel { min-height: 0; } }
+.kal-svg { max-width: 30rem; }
+.kal-line { fill: none; stroke: var(--maroon); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.kal-body { fill: var(--gold); fill-opacity: 0.45; stroke: var(--maroon); stroke-width: 3; stroke-linejoin: round; }
+.kal-sun { fill: var(--gold); }
+.kal-dot { fill: var(--maroon); }
+.kal-panel { min-height: 14rem; }
+@media (max-width: 800px) { .kal-panel { min-height: 0; } }
+.srichakra-svg { max-width: 32rem; }
+.srichakra-ring { fill: var(--paper-elev); fill-opacity: 0.4; stroke: none; }
+.srichakra-ring.is-past { fill: var(--gold); fill-opacity: 0.25; }
+.srichakra-ring.is-on { fill: var(--maroon); fill-opacity: 0.85; }
+.srichakra-ring:first-child, .srichakra-ring:nth-child(2), .srichakra-ring:nth-child(3) { stroke: var(--maroon); stroke-width: 1.2; stroke-linejoin: round; }
+.srichakra-line { fill: none; stroke: var(--maroon); stroke-width: 1; stroke-linejoin: round; }
+.srichakra-glow { fill: var(--gold); fill-opacity: 0.7; }
+.srichakra-bindu { fill: var(--ink); }
+.srichakra-bindu.is-on { fill: var(--maroon); }
+.srichakra-panel { min-height: 13rem; }
+@media (max-width: 800px) { .srichakra-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
