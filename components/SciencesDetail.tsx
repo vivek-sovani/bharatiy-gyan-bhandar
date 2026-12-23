@@ -9,9 +9,25 @@ import KuttakaReveal from './KuttakaReveal';
 import MadhavaConvergence from './MadhavaConvergence';
 import PiDigits from './PiDigits';
 import TopicWorld from './TopicWorld';
+import StackOfRhythms from './StackOfRhythms';
+import HowManyBees from './HowManyBees';
+import FortuneAndDebt from './FortuneAndDebt';
+import WhoIsMoving from './WhoIsMoving';
+import CircleFromSquare from './CircleFromSquare';
+import KnottedRope from './KnottedRope';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { useLanguage } from '@/lib/LanguageContext';
+
+const GLANCE: Record<string, React.ReactNode> = {
+  kerala: <PiDigits />,
+  pingala: <StackOfRhythms />,
+  bhaskara: <HowManyBees />,
+  brahmagupta: <FortuneAndDebt />,
+  aryabhata: <WhoIsMoving />,
+  'altar-geometry': <CircleFromSquare />,
+  shulba: <KnottedRope />,
+};
 
 export default function SciencesDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -29,7 +45,8 @@ export default function SciencesDetail({ id }: { id: string }) {
   const otherItems = SCIENCES.filter((s) => s.id !== item.id);
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[item.id];
+  const contexts = lang === 'mr' ? CONTEXT_MR : CONTEXT_EN;
+  const context = contexts[`sciences/${item.id}`] || contexts[item.id];
 
   const sourceVerse = (
     <aside className="sec-aside">
@@ -124,7 +141,7 @@ export default function SciencesDetail({ id }: { id: string }) {
       {context ? (
         <TopicWorld
           ctx={context}
-          glance={item.interactive === 'madhava' ? <PiDigits /> : undefined}
+          glance={GLANCE[item.id]}
           source={sourceVerse}
           working={working}
           workingLabel={lang === 'mr' ? 'गणित' : 'The mathematics'}

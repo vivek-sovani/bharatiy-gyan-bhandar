@@ -5454,6 +5454,88 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .umbar-label { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 13px; }
 .umbar-panel { min-height: 12rem; }
 @media (max-width: 800px) { .umbar-panel { min-height: 0; } }
+.sawal-svg { max-width: 22rem; }
+.sawal-line, .sawal-warm-line, .sawal-gold-line, .sawal-heavy, .sawal-light, .sawal-hole { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.sawal-warm { fill: var(--maroon); }
+.sawal-gold { fill: var(--gold); }
+.sawal-warm-line { stroke: var(--maroon); }
+.sawal-gold-line { stroke: var(--gold); }
+.sawal-heavy { stroke: var(--maroon); stroke-width: 9; }
+.sawal-light { stroke: var(--gold); stroke-width: 9; }
+.sawal-hole { stroke: var(--maroon); stroke-dasharray: 3 4; }
+.sawal-panel { min-height: 14rem; }
+@media (max-width: 800px) { .sawal-panel { min-height: 0; } }
+.dori-svg { max-width: 30rem; }
+.dori-field { fill: var(--gold); fill-opacity: 0.16; }
+.dori-rope { fill: none; stroke: var(--gold); stroke-width: 4; stroke-linecap: round; }
+.dori-rope.is-long { stroke: var(--maroon); }
+.dori-knot { fill: var(--ink); }
+.dori-peg { fill: var(--maroon); stroke: var(--paper); stroke-width: 1.5; }
+.dori-corner { fill: none; stroke: var(--ac-medieval); stroke-width: 2.5; }
+.dori-num { fill: var(--ink); font-family: var(--font-deva); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.dori-panel { min-height: 12rem; }
+@media (max-width: 800px) { .dori-panel { min-height: 0; } }
+.vedi-svg { max-width: 26rem; }
+.vedi-square { fill: var(--gold); fill-opacity: 0.25; stroke: var(--gold); stroke-width: 2.5; }
+.vedi-circle { fill: var(--maroon); fill-opacity: 0.18; stroke: var(--maroon); stroke-width: 2.5; }
+.vedi-rope { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.vedi-swing { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 3 4; }
+.vedi-drop { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.vedi-tick { stroke: var(--maroon); stroke-width: 1.8; }
+.vedi-peg { fill: var(--maroon); }
+.vedi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vedi-panel { min-height: 0; } }
+.naav-svg { max-width: 30rem; border-radius: 12px; overflow: hidden; }
+.naav-sky { fill: var(--gold); fill-opacity: 0.14; }
+.naav-river { fill: var(--ac-classical); fill-opacity: 0.45; }
+.naav-trunk { stroke: var(--gold-deep); stroke-width: 5; }
+.naav-leaf { fill: var(--ac-medieval); }
+.naav-boat { fill: var(--maroon); }
+.naav-mast { stroke: var(--ink); stroke-width: 3; }
+.naav-sail { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.naav-head { fill: var(--gold); }
+.naav-night { fill: #14182b; }
+.naav-star { fill: #f4e6b8; }
+.naav-ground { fill: #4a2a22; }
+.naav-person { stroke: #d9a441; stroke-width: 7; stroke-linecap: round; }
+.naav-earth { fill: #2f5d8a; }
+.naav-land { fill: #6f9a5b; }
+.naav-arrow { fill: none; stroke: #f4e6b8; stroke-width: 2; stroke-linecap: round; }
+.naav-ahead { animation: naav-ahead 6s linear infinite; }
+.naav-back { animation: naav-back 4s linear infinite; }
+.naav-west { animation: naav-west 24s linear infinite; }
+.naav-turn { animation: naav-turn 14s linear infinite; }
+@keyframes naav-ahead { from { transform: translateX(-190px); } to { transform: translateX(190px); } }
+@keyframes naav-back { from { transform: translateX(0); } to { transform: translateX(-70px); } }
+@keyframes naav-west { from { transform: translateX(0); } to { transform: translateX(-260px); } }
+@keyframes naav-turn { to { transform: rotate(-360deg); } }
+@media (prefers-reduced-motion: reduce) { .naav-ahead, .naav-back, .naav-west, .naav-turn { animation: none; } }
+.naav-panel { min-height: 11rem; }
+@media (max-width: 800px) { .naav-panel { min-height: 0; } }
+.dhan-svg { max-width: 28rem; }
+.dhan-ground { fill: var(--gold); fill-opacity: 0.22; }
+.dhan-hole { fill: var(--ink); fill-opacity: 0.75; stroke: var(--maroon); stroke-width: 2; }
+.dhan-coin { fill: var(--gold); stroke: var(--gold-deep); stroke-width: 2; }
+.dhan-ring { fill: none; stroke: var(--gold-deep); stroke-width: 1; }
+.dhan-falls { animation: dhan-fall 0.7s ease-in both; }
+@keyframes dhan-fall { from { transform: translateY(-100px); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dhan-falls { animation: none; } }
+.dhan-panel { min-height: 11rem; }
+@media (max-width: 800px) { .dhan-panel { min-height: 0; } }
+.bhunga-svg { max-width: 26rem; }
+.bhunga-bee.is-pair { fill: var(--maroon); }
+.bhunga-bee.is-root { fill: var(--ac-medieval); }
+.bhunga-bee.is-most { fill: var(--gold); }
+.bhunga-bee.is-left { fill: var(--ink); fill-opacity: 0.35; }
+.bhunga-bee.is-missing { fill: none; stroke: var(--maroon); stroke-width: 1; stroke-dasharray: 2 2; }
+.bhunga-panel { min-height: 8rem; }
+@media (max-width: 800px) { .bhunga-panel { min-height: 0; } }
+.taal-svg { max-width: 30rem; max-height: 24rem; }
+.taal-heavy { stroke: var(--maroon); stroke-width: 4; }
+.taal-light { stroke: var(--gold); stroke-width: 4; stroke-linecap: round; }
+.taal-num { fill: var(--ink); font-family: var(--font-deva); font-size: 9px; font-weight: 600; text-anchor: middle; }
+.taal-panel { min-height: 10rem; }
+@media (max-width: 800px) { .taal-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
