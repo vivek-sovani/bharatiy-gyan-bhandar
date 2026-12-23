@@ -5536,6 +5536,54 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .taal-num { fill: var(--ink); font-family: var(--font-deva); font-size: 9px; font-weight: 600; text-anchor: middle; }
 .taal-panel { min-height: 10rem; }
 @media (max-width: 800px) { .taal-panel { min-height: 0; } }
+.rikami-svg { max-width: 28rem; }
+.rikami-column { fill: var(--gold); fill-opacity: 0.16; stroke: var(--rule-strong); stroke-width: 1; }
+.rikami-pebble { fill: var(--gold); stroke: var(--gold-deep); stroke-width: 1.5; }
+.rikami-dot { fill: var(--maroon); }
+.rikami-num { fill: var(--ink); font-family: var(--font-deva); font-size: 34px; font-weight: 600; text-anchor: middle; }
+.rikami-panel { min-height: 11rem; }
+@media (max-width: 800px) { .rikami-panel { min-height: 0; } }
+.chhaya-svg { max-width: 30rem; border-radius: 12px; overflow: hidden; }
+.chhaya-sky { fill: #14182b; }
+.chhaya-sun { fill: #f0b43c; }
+.chhaya-earth { fill: #3f78ad; }
+.chhaya-moon { fill: #e8e2cf; }
+.chhaya-moon.is-red { fill: #b0492f; }
+.chhaya-black { fill: #05060d; }
+.chhaya-corona { fill: #f6e7b4; stroke: #f6e7b4; stroke-width: 5; stroke-opacity: 0.35; }
+.chhaya-shade { fill: #000; fill-opacity: 0.6; }
+.chhaya-frame { stroke: #5a5f7a; stroke-width: 1; stroke-dasharray: 3 4; }
+.chhaya-label { fill: #e8e2cf; font-family: var(--font-deva); font-size: 12px; }
+.chhaya-panel { min-height: 12rem; }
+@media (max-width: 800px) { .chhaya-panel { min-height: 0; } }
+.anga-svg { max-width: 26rem; }
+.anga-body { fill: var(--gold); fill-opacity: 0.28; stroke: var(--gold-deep); stroke-width: 1.5; }
+.anga-line { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.anga-spot { fill: var(--maroon); fill-opacity: 0.3; stroke: var(--maroon); stroke-width: 2.5; }
+.anga-panel { min-height: 9rem; }
+@media (max-width: 800px) { .anga-panel { min-height: 0; } }
+.mahina-svg { max-width: 30rem; }
+.mahina-sun, .mahina-year { fill: var(--gold); }
+.mahina-moon, .mahina-lunar { fill: var(--ac-classical); }
+.mahina-extra { fill: var(--maroon); }
+.mahina-mark { stroke: var(--paper); stroke-width: 2; }
+.mahina-gap { fill: none; stroke: var(--maroon); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.mahina-num { fill: var(--maroon); font-family: var(--font-deva); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.mahina-panel { min-height: 11rem; }
+@media (max-width: 800px) { .mahina-panel { min-height: 0; } }
+.vin-cloth { flex: 1 1 18rem; min-width: 0; min-height: 13rem; display: flex; align-items: center; justify-content: center; }
+.vin-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; justify-content: center; }
+.vin-row.is-joined { gap: 0; }
+.vin-word { padding: 0.45rem 0.8rem; border-radius: 6px; color: var(--paper); font-family: var(--font-deva); font-size: 1rem; font-weight: 600; animation: vin-in 0.35s ease-out both; }
+.vin-row.is-joined .vin-word { border-radius: 0; }
+.vin-word.is-1 { background: var(--maroon); }
+.vin-word.is-2 { background: var(--gold-deep); }
+.vin-word.is-3 { background: var(--ac-classical); }
+.vin-pause { color: var(--ink-faint); font-weight: 600; padding: 0 0.2rem; }
+@keyframes vin-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .vin-word { animation: none; } }
+.vin-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vin-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

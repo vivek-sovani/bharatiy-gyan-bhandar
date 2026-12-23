@@ -36,34 +36,29 @@ export const VEDANGAS_DETAILS: Record<string, VedangaDetails> = {
     id: 'shiksha',
     title: 'Śikṣā',
     deva: 'शिक्षा',
-    limb: 'Mouth (मुखम्)',
-    metaphor: 'The organ of pronunciation and articulation',
-    authorityText: 'Pāṇinīya Śikṣā, Yājñavalkya Śikṣā',
-    keyAuthor: 'Pāṇini, Yājñavalkya',
-    scope: 'Phonetics, accentuation, articulation, and correct recitation rules.',
+    limb: 'The nose (घ्राणम्)',
+    metaphor: 'Sound and breath',
+    authorityText: 'Pāṇinīya Śikṣā, Yājñavalkya Śikṣā and others',
+    keyAuthor: 'Teachers of the Vedic schools',
+    scope: 'Which part of the mouth makes a “k”? How long is a long “a”? Śikṣā asks such questions, because in the Veda every sound was meant to stay as it was.',
     explanation: [
-      'Śikṣā is the science of vocal pronunciation and phonetics. It is described as the "mouth" of the Veda because the Vedic hymns are meant to be heard and recited, not silently read. Precision in accentuation is considered crucial; a single mispronounced vowel or shifted accent could alter the entire meaning of a mantra and ruin the efficacy of a ritual.',
-      'Historically, Śikṣā texts created the most rigorous phonetic classifications of any ancient civilization. They mapped the exact places of articulation in the vocal tract and the types of effort required to produce consonants and vowels. This rigid preservation is the sole reason why the Vedas have survived in their original acoustic form for over three millennia without any dialectal drift.'
+      'Śikṣā is the science of pronunciation: sound, pitch, length and flow.',
+      'To protect the text, the schools invented patterns in which words are recited forwards and backwards. A mistake shows itself.',
     ],
     subdivisions: [
-      { name: 'Varna (Letters)', desc: 'The study of individual sounds, categorized into vowels (svara) and consonants (vyañjana).' },
-      { name: 'Svara (Accents)', desc: 'The three Vedic accents: Udātta (high-pitched), Anudātta (low-pitched), and Svarita (circumflex).' },
-      { name: 'Mātrā (Quantity)', desc: 'The duration of a sound, measured in Kalās or moments: short (hrasva), long (dīrgha), or prolated (pluta).' },
-      { name: 'Bala (Articulation)', desc: 'The force or effort of pronunciation, divided into internal and external articulatory efforts.' },
-      { name: 'Sāma (Recitation)', desc: 'The melody, rhythm, and uniformity of continuous chanting.' },
-      { name: 'Santāna (Sandhi)', desc: 'The phonetic rules governing the combination of words and syllables in continuous speech.' }
+      { name: 'Sound (varṇa)', desc: 'Which sound is it? k and kh are not the same.' },
+      { name: 'Pitch (svara)', desc: 'High, low or falling: the voice moves up and down.' },
+      { name: 'Length (mātrā)', desc: 'Short, long or drawn out: one, two or three beats.' },
+      { name: 'Force (bala)', desc: 'How firmly does the tongue touch?' },
+      { name: 'Evenness (sāma)', desc: 'Neither too fast nor too slow, and not in a sing-song.' },
+      { name: 'Flow (santāna)', desc: 'How do words join when they are spoken together?' },
     ],
     keyConcepts: [
-      { name: 'Sthāna (Articulation Points)', deva: 'स्थान', desc: 'The eight places where sounds are formed in the mouth and throat (Kanṭha, Tālu, Mūrdhā, Danta, Oṣṭha, Nāsikā, Urash, and Jihvāmūla).' },
-      { name: 'Pratna (Effort)', deva: 'प्रयत्न', desc: 'The muscular effort required for articulation: internal (ābhyantara) like contact, and external (bāhya) like aspiration.' },
-      { name: 'Uccāraṇa (Recitation Rules)', deva: 'उच्चारण', desc: 'Prescriptions for avoiding defects in chanting, such as reciting too fast, murmuring, or swallowing syllables.' }
+      { name: 'Place', deva: 'स्थान', desc: 'Where does the sound arise? In the throat, at the palate, at the teeth, at the lips. Say ka, ca, ṭa, ta, pa slowly, and feel it travel forward.' },
+      { name: 'Effort', deva: 'प्रयत्न', desc: 'Does the tongue touch, or only come close? Does breath come with it?' },
+      { name: 'Bad reciters', deva: 'पाठकाधम', desc: 'The Pāṇinīya Śikṣā lists six of them: the one who sings it, the one who hurries, the one who nods his head, the one who reads from a page, the one who does not know the meaning, and the one with a weak voice.' },
     ],
-    verse: {
-      deva: 'व्याघ्री यथा हरेत्पुत्रान्दंष्ट्राभ्यां न च पीडयेत् ।\nभीता पतनभेदाभ्यां तद्वद्वर्णान्प्रयोजयेत् ॥',
-      translit: 'vyāghrī yathā haret putrān daṃṣṭrābhyāṃ na ca pīḍayet |\nbhītā patana-bhedābhyāṃ tadvad varṇān prayojayet ||',
-      trans: 'Just as a tigress carries her cubs in her mouth, holding them firmly with her teeth but never biting or hurting them, and ever fearful of dropping them, so should a chanter articulate every single syllable of the Veda — neither holding too tightly nor letting go too loosely.',
-      cite: 'Pāṇinīya Śikṣā · 25'
-    }
+    verse: { deva: 'व्याघ्री यथा हरेत्पुत्रान्दंष्ट्राभ्यां न च पीडयेत् ।\nभीता पतनभेदाभ्यां तद्वद्वर्णान्प्रयोजयेत् ॥', translit: 'vyāghrī yathā haret putrān daṃṣṭrābhyāṃ na ca pīḍayet |\nbhītā patana-bhedābhyāṃ tadvad varṇān prayojayet ||', trans: 'As a tigress carries her cubs between her teeth without hurting them, afraid both of dropping and of biting them, so should one handle the sounds.', cite: 'Pāṇinīya Śikṣā 25' },
   },
   kalpa: {
     id: 'kalpa',
@@ -191,30 +186,26 @@ export const VEDANGAS_DETAILS: Record<string, VedangaDetails> = {
     id: 'jyotisha',
     title: 'Jyotiṣa',
     deva: 'ज्योतिष',
-    limb: 'Eyes (नेत्रम्)',
-    metaphor: 'The organ of vision and cosmic alignment',
-    authorityText: 'Vedāṅga-jyotiṣa of Lagadha',
-    keyAuthor: 'Lagadha',
-    scope: 'Astronomy, calendar systems, movements of the sun and moon, and auspicious timing.',
+    limb: 'The eye (चक्षुः)',
+    metaphor: 'It sees when the time has come',
+    authorityText: 'Vedāṅga-jyotiṣa, in two versions',
+    keyAuthor: 'Lagadha, by tradition',
+    scope: 'Moon and sun do not keep the same time. Whoever wants to hold a feast or a rite on the right day has to bring the two together. That is how astronomy began in India.',
     explanation: [
-      'Jyotiṣa is the science of astronomy and celestial timing. It represents the "eyes" of the Veda because it allows the tradition to see the cosmic time and perform sacrifices in alignment with celestial movements. Vedic rituals are tied strictly to solar and lunar cycles, solstices, and lunar mansions.',
-      'The earliest text, the Vedāṅga-jyotiṣa of sage Lagadha, lays out a luni-solar calendar of a five-year cycle (Yuga). It details the positions of the sun and moon relative to the twenty-seven Nakṣatras (lunar mansions). This mathematical discipline later evolved into the classical Indian astronomy of Aryabhata and Varahamihira.'
+      'The Vedāṅga-jyotiṣa is a slim book about days, months and stars. It counts five years as one round and adds two months in the course of it.',
+      'Out of this came the later astronomy of Āryabhaṭa and Varāhamihira, and in the end the almanac we still use.',
     ],
     subdivisions: [
-      { name: 'Siddhānta (Mathematical Astronomy)', desc: 'Calculations of planetary positions, eclipses, and orbits.' },
-      { name: 'Saṃhitā (Mundane Astrology)', desc: 'The study of celestial events, earthquakes, and omen patterns on a collective scale.' },
-      { name: 'Horā (Natal Astrology)', desc: 'The study of natal charts and individual timings, which developed extensively in the classical post-Vedic period.' }
+      { name: 'Siddhānta', desc: 'The calculating part: where do sun, moon and planets stand?' },
+      { name: 'Saṃhitā', desc: 'Signs for the whole country: weather, comets, earthquakes, harvest.' },
+      { name: 'Horā', desc: 'Horoscopes for a single person. This part came later, and its name goes back to the Greek hōra, “hour”.' },
     ],
     keyConcepts: [
-      { name: 'Nakṣatra (Lunar Mansions)', deva: 'नक्षत्र', desc: 'The twenty-seven segments of the ecliptic through which the moon passes during its sidereal orbit.' },
-      { name: 'Ayana (Solstices)', deva: 'अयन', desc: 'The six-month paths of the sun: Uttarāyaṇa (northward journey) and Dakṣiṇāyana (southward journey).' },
-      { name: 'Muhūrta (Auspicious Moment)', deva: 'मुहूर्त', desc: 'A unit of time (approximately 48 minutes) utilized to find the perfect moment to initiate any ritual or task.' }
+      { name: 'Lunar mansion', deva: 'नक्षत्र', desc: 'Twenty-seven groups of stars along the moon’s path. The moon spends about a night in each.' },
+      { name: 'Lunar day', deva: 'तिथि', desc: 'A thirtieth part of a moon month. A little shorter than a day, which is why the almanac sometimes drops one.' },
+      { name: 'Turning of the sun', deva: 'अयन', desc: 'For half the year the sunrise moves north, and for half the year south.' },
+      { name: 'Extra month', deva: 'अधिक मास', desc: 'The month put in so that moon and sun walk in step again.' },
     ],
-    verse: {
-      deva: 'यथा शिखा मयूराणां नागानां मणयो यथा ।\nतद्वद्वेदाङ्गशास्त्राणां गणितं मूर्धनि स्थितम् ॥',
-      translit: 'yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā |\ntadvad vedāṅgaśāstrāṇāṃ gaṇitaṃ mūrdhani sthitam ||',
-      trans: 'Just as the crest stands on the head of a peacock, and the jewel on the hood of a cobra, so does the science of mathematics (astronomy) stand at the very head of all the Vedāṅga auxiliary sciences.',
-      cite: 'Lagadha · Vedāṅga-jyotiṣa · 35'
-    }
+    verse: { deva: 'यथा शिखा मयूराणां नागानां मणयो यथा ।\nतद्वद्वेदाङ्गशास्त्राणां गणितं मूर्धनि स्थितम् ॥', translit: 'yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā |\ntadvad vedāṅgaśāstrāṇāṃ gaṇitaṃ mūrdhani sthitam ||', trans: 'As the crest of the peacock, as the jewel of the serpent, so calculation stands at the head of all the Vedāṅga sciences.', cite: 'Vedāṅga-jyotiṣa' },
   }
 };

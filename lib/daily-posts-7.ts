@@ -822,32 +822,41 @@ Those who came after him also found the series 1, 2, 3, 5, 8, 13 in this. Today 
 
   '/living-knowledge/zero/': {
     mr: {
-      title: 'शून्य: एक संख्या म्हणून',
-      tagline: 'रिकाम्या जागेचा ठिपका संख्या कसा झाला.',
-      body: `सगळ्या संगणकांच्या मुळाशी दोनच अंक आहेत, ० आणि १. आणि त्यात ० ला १ इतकाच दर्जा आहे. शून्य नसतं तर स्थानपद्धती, बीजगणित, कलन आणि संगणक यांपैकी काहीही आजच्या रूपात नसतं.
+      title: 'शून्य: एक संख्या',
+      tagline: '३०५ आणि ३५. फरक फक्त एका ठिपक्याचा!',
+      body: `मित्राला तुम्ही *३०५* रुपये दिलेत. वहीत लिहिलं: *३ ५*, मधे थोडी जागा सोडून.
 
-शून्य कल्पनेचा जन्म भारतीय *शून्य* (रिकामेपणा) या तात्त्विक संकल्पनेतून झाला, असं मानलं जातं. सुरुवातीला तो फक्त एक ठिपका होता, रिकामी जागा दाखवणारा. असा ठिपका पिंगलांच्या छन्दःशास्त्रात (सुमारे इ.स.पू. २००) आणि बख्शाली हस्तलिखितात (इ.स.च्या तिसऱ्या-चौथ्या शतकात) दिसतो. ग्वाल्हेरच्या शिलालेखात (इ.स. ८७६) अंक म्हणून कोरलेलं सर्वात जुनं शून्य सापडतं.
+महिन्याने तो ३५ रुपये आणून देतो. 😳 "वहीत तेवढेच आहेत की!"
 
-पण *ब्रह्मगुप्तांनी* (इ.स. ६२८) शून्याला प्रथम संख्या म्हणून हाताळलं: कोणत्याही संख्येत शून्य मिळवलं तर संख्या तीच राहते, कोणत्याही संख्येला शून्याने गुणलं तर शून्य येतं.
+आता काय करणार? त्या रिकाम्या जागी *काहीतरी* लिहायला हवं होतं. म्हणून कोणीतरी तिथे एक ठिपका ठेवला. त्याचा अर्थ: *"इथे काही नाही, पण जागा सोडा."* ⚫
 
-अरब विद्वानांमार्फत, अल-ख्वारिझ्मीच्या नवव्या शतकातल्या ग्रंथांतून, ही कल्पना युरोपात पोहोचली. तिथे तिला स्वीकारायला बराच वेळ लागला. मध्ययुगात शून्याकडे संशयाने पाहिलं गेलं.
+तेच आपलं शून्य!
 
-बँकांचे हिशोब, भौतिकशास्त्रातले निर्देशांक, प्रत्येक आलेखाचं मूळ बिंदू, सगळे शून्यावर उभे आहेत.`,
-      thought: 'ज्या गोष्टीला "काहीच नाही" म्हणतो तिनेच सगळ्यात मोठं काम केलं, हे तुम्हाला विचित्र वाटतं का?',
+पण खरी उडी पुढची आहे. सन ६२८ मध्ये *ब्रह्मगुप्त* म्हणाला: हा ठिपका नुसता राखणदार नाही, ही *संख्या* आहे. ५ मधून ५ गेले, की उरतं ते शून्य. त्याची बेरीज करा, गुणाकार करा!
+
+पुढे हे अंक अरबांकडून युरोपात गेले. १२९९ मध्ये फ्लॉरेन्सने सावकारांना ते वापरायला बंदी घातली. कारण? ० चा सहज ६ किंवा ९ करता येतो! 😄 म्हणून आपण आजही चेकवर रक्कम *अक्षरांत* लिहितो.
+
+आणि आज? तुमच्या फोनमध्ये ० आणि १ सोडून दुसरं काहीच नाही.`,
+      thought: 'तुमच्या दिवसात अशी कोणती रिकामी जागा आहे, जी भरण्यापेक्षा राखणं महत्त्वाचं आहे?',
     },
     en: {
-      title: 'Zero (śūnya) as a Number',
-      tagline: 'How a dot for an empty place became a number.',
-      body: `At the root of every digital computer are two digits, 0 and 1, and zero holds exactly the same standing as one. Without zero there would be no place-value notation, no algebra, no calculus and no computing as we know them.
+      title: 'Zero as a Number',
+      tagline: '305 or 35? The whole difference is one dot!',
+      body: `You lent a friend *305* rupees. In your notebook you wrote *3 5*, with a little gap in between.
 
-The idea of zero is said to have grown from the Indian philosophical concept of *śūnya*, the void. At first it was only a dot marking an empty position. Such a dot appears in Piṅgala's text on metre (c. 200 BCE) and in the Bakhshali manuscript (3rd to 4th century CE). The Gwalior inscription (876 CE) holds the earliest carved zero as a digit.
+A month later your friend brings you 35. 😳 “But that’s what it says here!”
 
-But it was *Brahmagupta* (628 CE) who first treated zero as a quantity to be worked with: a number added to zero stays itself, and zero times any number is zero.
+Now what? You should have written *something* in that gap. So one day somebody put a dot there. It means: *“Nothing here, but keep the place.”* ⚫
 
-Through Arab scholars, and al-Khwārizmī's ninth-century works, the idea reached Europe. Acceptance was slow; zero was viewed with suspicion well into the medieval period.
+And that is our zero!
 
-Bank accounts, coordinates in physics, the origin of every graph all stand on zero.`,
-      thought: 'Does it strike you as odd that the idea of "nothing" did some of the greatest work of all?',
+But the real leap came later. In 628 *Brahmagupta* said: this dot is not just a placeholder, it is a *number*. Take 5 from 5, and what remains is zero. Add it, multiply with it!
+
+Through the Arabs the digits came to Europe. In 1299 Florence forbade its bankers to use them. Why? Because a 0 is so easily turned into a 6 or a 9! 😄 That is why we still write the amount on a cheque *in words*.
+
+And today? Inside your phone there is nothing but 0 and 1.`,
+      thought: 'Which empty space in your day is better kept than filled?',
     },
   },
+
 };

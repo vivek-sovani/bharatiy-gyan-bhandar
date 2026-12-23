@@ -4,8 +4,18 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { VEDANGAS_DETAILS as DETAILS_EN } from '@/lib/vedangas-data';
 import { VEDANGAS_DETAILS as DETAILS_MR } from '@/lib/vedangas-data_mr';
+import TopicWorld from './TopicWorld';
+import WeaveTheWords from './WeaveTheWords';
+import MonthThatSlips from './MonthThatSlips';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { useLanguage } from '@/lib/LanguageContext';
 import { transliterate } from '@/lib/transliterate';
+
+const GLANCE: Record<string, React.ReactNode> = {
+  shiksha: <WeaveTheWords />,
+  jyotisha: <MonthThatSlips />,
+};
 
 export default function VedangaDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -26,6 +36,87 @@ export default function VedangaDetail({ id }: { id: string }) {
   // Get other Vedangas for cross-navigation
   const allVedangas = Object.values(DETAILS);
   const otherVedangas = allVedangas.filter((v) => v.id !== id);
+
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`vedangas/${id}`];
+
+  const openingVerse = (
+    <aside className="sec-aside">
+      <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
+      <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
+        <CornerOrn className="tl" />
+        <CornerOrn className="tr" />
+        <CornerOrn className="bl" />
+        <CornerOrn className="br" />
+        <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
+          {data.verse.deva}
+        </div>
+        {lang === 'en' && (
+          <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
+            {data.verse.translit}
+          </div>
+        )}
+        <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
+          {data.verse.trans}
+        </p>
+        <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
+      </div>
+    </aside>
+  );
+
+  const working = (
+    <>
+      <section className="frame" style={{ background: 'var(--paper-deep)' }}>
+        <div className="shell">
+          <div className="frame-hd">
+            <div className="title-block">
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'विभाग' : 'Parts'}</div>
+              <h2>{lang === 'mr' ? `${data.title}: मुख्य भाग` : `The parts of ${data.title}`}</h2>
+            </div>
+          </div>
+          <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
+            {data.subdivisions.map((sub, i) => (
+              <article key={i} className="sec-grid-item" style={{ minHeight: 'auto', padding: '1.5rem' }}>
+                <div className="ord" style={{ marginBottom: '0.5rem' }}>
+                  <span>№ {String(i + 1).padStart(2, '0')}</span>
+                </div>
+                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
+                  {sub.name}
+                </h4>
+                <p style={{ fontSize: '0.94rem', color: 'var(--ink-soft)', marginTop: '0.5rem', marginBottom: 0, flex: 1 }}>
+                  {sub.desc}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="frame">
+        <div className="shell">
+          <div className="frame-hd">
+            <div className="title-block">
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'मूलभूत संकल्पना' : 'Key Concepts'}</div>
+              <h2>{lang === 'mr' ? 'माहीत असावेत असे शब्द' : 'Words worth knowing'}</h2>
+            </div>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '1.5rem' }}>
+            {data.keyConcepts.map((concept, i) => (
+              <div key={i} style={{ borderLeft: '3px solid var(--gold-deep)', paddingLeft: '1.25rem' }}>
+                <div className="eyebrow" style={{ color: 'var(--gold-deep)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
+                  <span className="deva-only" style={{ fontSize: '0.9rem', color: 'var(--maroon)' }}>{concept.deva}</span>
+                  <span>{concept.name}</span>
+                </div>
+                <p style={{ marginTop: '0.5rem', color: 'var(--ink-soft)', fontSize: '0.96rem', lineHeight: '1.5', marginBottom: 0 }}>
+                  {concept.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
 
   return (
     <>
@@ -69,7 +160,10 @@ export default function VedangaDetail({ id }: { id: string }) {
         </div>
       </section>
 
-      {/* Main Content & Verse Section */}
+      {context ? (
+        <TopicWorld ctx={context} glance={GLANCE[id]} source={openingVerse} working={working} workingLabel={lang === 'mr' ? 'विभाग व संकल्पना' : 'Parts & ideas'} />
+      ) : (
+        <>
       <section className="frame">
         <div className="shell">
           <div className="sec-panel">
@@ -102,84 +196,13 @@ export default function VedangaDetail({ id }: { id: string }) {
               </div>
             </div>
 
-            <aside className="sec-aside">
-              <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
-              <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
-                <CornerOrn className="tl" />
-                <CornerOrn className="tr" />
-                <CornerOrn className="bl" />
-                <CornerOrn className="br" />
-                <div className="deva-line deva-only" style={{ fontSize: '1.35rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>
-                  {data.verse.deva}
-                </div>
-                {lang === 'en' && (
-                  <div className="translit-line" style={{ marginTop: '0.8rem', whiteSpace: 'pre-line' }}>
-                    {data.verse.translit}
-                  </div>
-                )}
-                <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>
-                  {data.verse.trans}
-                </p>
-                <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
-              </div>
-            </aside>
+            {openingVerse}
           </div>
         </div>
       </section>
-
-      {/* Subdivisions / Aspects Section */}
-      <section className="frame" style={{ background: 'var(--paper-deep)' }}>
-        <div className="shell">
-          <div className="frame-hd">
-            <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'शाखा व विभाग' : 'Subdivisions & Strata'}</div>
-              <h2>{lang === 'mr' ? `${data.title} चे मुख्य पैलू` : `Key Aspects of ${data.title}`}</h2>
-            </div>
-          </div>
-          <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
-            {data.subdivisions.map((sub, i) => (
-              <article key={i} className="sec-grid-item" style={{ minHeight: 'auto', padding: '1.5rem' }}>
-                <div className="ord" style={{ marginBottom: '0.5rem' }}>
-                  <span>№ {String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
-                  {sub.name}
-                </h4>
-                <p style={{ fontSize: '0.94rem', color: 'var(--ink-soft)', marginTop: '0.5rem', marginBottom: 0, flex: 1 }}>
-                  {sub.desc}
-                </p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Key Concepts Section */}
-      <section className="frame">
-        <div className="shell">
-          <div className="frame-hd">
-            <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'मूलभूत संकल्पना' : 'Key Concepts'}</div>
-              <h2>{lang === 'mr' ? 'महत्त्वाच्या संकल्पना' : 'Core Philosophical & Technical Concepts'}</h2>
-            </div>
-          </div>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '1.5rem' }}>
-            {data.keyConcepts.map((concept, i) => (
-              <div key={i} style={{ borderLeft: '3px solid var(--gold-deep)', paddingLeft: '1.25rem' }}>
-                <div className="eyebrow" style={{ color: 'var(--gold-deep)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <span className="deva-only" style={{ fontSize: '0.9rem', color: 'var(--maroon)' }}>{concept.deva}</span>
-                  <span>{concept.name}</span>
-                </div>
-                <p style={{ marginTop: '0.5rem', color: 'var(--ink-soft)', fontSize: '0.96rem', lineHeight: '1.5', marginBottom: 0 }}>
-                  {concept.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
+          {working}
+        </>
+      )}
 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>

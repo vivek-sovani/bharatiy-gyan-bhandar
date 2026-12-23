@@ -24,6 +24,7 @@ export type Gift = {
   what: string;
   when: string;
   how: string;
+  source?: { deva: string; trans: string; cite: string };
 };
 
 export type DomainMeta = {
@@ -125,10 +126,11 @@ export const LIVING_KNOWLEDGE: Gift[] = [
     deva: 'शून्य',
     seal: '०',
     domain: 'math',
-    blurb: 'Not merely a placeholder but a true quantity with its own arithmetic — the single most consequential idea for modern computing, banking, and science.',
-    what: `Zero is not merely a positional placeholder but a number in its own right, with its own arithmetic. The idea grew from the Indian philosophical concept of śūnya (void) and was crystallised by Brahmagupta (628 CE), who stated formal rules: a number added to zero equals itself; zero multiplied by any number is zero. Earlier texts use a dot for an empty position; Brahmagupta was the first to treat zero as a quantity to be manipulated arithmetically.`,
-    when: `A dot marking an empty position appears in Piṅgala's Chandaḥśāstra (c. 200 BCE) and in the Bakhshali manuscript (3rd–4th c. CE). The Gwalior inscription (876 CE) has the earliest carved zero-as-digit. Brahmagupta's Brāhmasphuṭasiddhānta (628 CE) gives the first explicit arithmetic rules. The concept reached Arab scholars via translations and entered Europe through al-Khwārizmī's 9th-century works, though European acceptance was slow; zero was viewed with suspicion well into the medieval period.`,
-    how: `Every digital computer operates in binary — a system in which zero is a value equal in status to one. Without zero there is no positional notation, no algebra, no calculus, and no computing as we know it. Financial accounts, coordinate systems in physics, the null set in mathematics, the origin in every graph — all depend on zero as a true number. Few ideas have reshaped civilisation as quietly and as completely.`,
+    blurb: 'A dot that keeps an empty place, and later becomes a number you can calculate with.',
+    what: 'Zero does two jobs. Between other digits it says: nothing here, but keep the place. On its own it is a number, the one that remains when equal amounts are taken away.',
+    when: 'Piṅgala already uses the word śūnya in a rule, but not as a digit. A dated dot is found in Cambodia in 683 and a round zero at Gwalior in 876. In 628 Brahmagupta gives rules for calculating with it.',
+    how: 'Every prescription, every bank balance and every telephone number depends on it. Inside a computer there is nothing but 0 and 1.',
+    source: { deva: 'यथैका रेखा शतस्थाने शतं दशस्थाने दशैका चैकस्थाने।', trans: '“One and the same stroke means a hundred in the hundreds’ place, ten in the tens’ place and one in the ones’ place.”', cite: 'Vyāsa’s commentary on Yoga-sūtra 3.13' },
   },
   {
     id: 'decimal-system',
@@ -293,14 +295,15 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'eclipses',
     n: 15,
-    name: 'Eclipses by shadow, not myth',
+    name: 'Eclipses: shadow, not demon',
     deva: 'ग्रहण',
     seal: 'ग्',
     domain: 'astronomy',
-    blurb: 'A correct geometric cause for solar and lunar eclipses.',
-    what: `Indian astronomers gave a correct geometric explanation of eclipses: a lunar eclipse occurs when the Earth's shadow falls on the Moon, and a solar eclipse occurs when the Moon passes between the Earth and the Sun. This displaced mythological explanations — such as the demon Rāhu swallowing the Sun or Moon — with a model based on the relative positions and shadows of celestial bodies. From this geometry they could predict the timing, duration, and extent of eclipses in advance.`,
-    when: `Āryabhaṭa (499 CE) clearly stated the shadow theory of eclipses in the Āryabhaṭīya, and Brahmagupta (628 CE) and later astronomers refined the calculations. Remarkably, the astronomers retained the names Rāhu and Ketu for the lunar nodes — the two points where the Moon's orbit crosses the Sun's apparent path — where eclipses can occur, thus reconciling the older vocabulary with the new geometric understanding. These methods were so reliable that the pañchāṅga calendars listed eclipses years in advance.`,
-    how: `The geometric understanding of eclipses is exactly what modern astronomy uses, refined with precise orbital mechanics. NASA can now predict eclipses thousands of years into the future and past using the same fundamental geometry. The ability to predict eclipses was, historically, one of the clearest demonstrations that the cosmos follows discoverable mathematical laws rather than the whims of deities — a turning point in the human relationship with nature.`,
+    blurb: 'Why the sun goes dark at noon, and how one can know it years ahead.',
+    what: 'In an eclipse of the moon the earth’s shadow falls on the moon. In an eclipse of the sun the moon stands in front of the sun. Both happen only when all three are almost in one line.',
+    when: 'The Ṛgveda tells of the demon Svarbhānu. In 499 Āryabhaṭa names the shadow as the cause. The names Rāhu and Ketu stayed, for the two crossing points of the paths.',
+    how: 'The almanac on the kitchen wall still gives the time of the next eclipse to the minute. The geometry is the same as in the big observatories, only the measurements have become finer.',
+    source: { deva: 'छादयति शशी सूर्यं शशिनं महती च भूच्छाया।', trans: '“The moon covers the sun, and the great shadow of the earth covers the moon.”', cite: 'Āryabhaṭīya, Golapāda 37' },
   },
   {
     id: 'solar-year',

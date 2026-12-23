@@ -4,8 +4,18 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { LIVING_KNOWLEDGE, LK_DOMAIN_META, type Gift } from '@/lib/living-knowledge-data';
 import { LIVING_KNOWLEDGE as LIVING_KNOWLEDGE_MR, LK_DOMAIN_META as LK_DOMAIN_META_MR } from '@/lib/living-knowledge-data_mr';
+import TopicWorld from './TopicWorld';
+import ShadowPlay from './ShadowPlay';
+import DotInTheGap from './DotInTheGap';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { useLanguage } from '@/lib/LanguageContext';
 import { enterLibrary } from '@/lib/home-mode';
+
+const GLANCE: Record<string, React.ReactNode> = {
+  eclipses: <ShadowPlay />,
+  zero: <DotInTheGap />,
+};
 
 export default function LivingKnowledgeDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -19,6 +29,42 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
   const domain = domainMeta.find((d) => d.id === gift.domain);
   const domainHref = `/#lk-domain-${gift.domain}`;
   const isPlaceholder = gift.what.includes('Phase II') || gift.what.includes('लवकरच');
+
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`living-knowledge/${id}`];
+  const working = (
+    <section className="frame" style={{ background: 'var(--paper-deep)' }}>
+      <div className="shell">
+        <div className="frame-hd">
+          <div className="title-block">
+            <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'थोडक्यात' : 'In short'}</div>
+            <h2>{gift.name}</h2>
+          </div>
+        </div>
+        <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
+          {[[t('lk.what'), gift.what], [t('lk.when'), gift.when], [t('lk.how'), gift.how]].map(([label, text]) => (
+            <article key={label} className="sec-grid-item" style={{ minHeight: 'auto', padding: '1.5rem' }}>
+              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>{label}</h4>
+              <p style={{ fontSize: '0.98rem', color: 'var(--ink-soft)', marginTop: '0.5rem', marginBottom: 0, flex: 1 }}>{text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+  const sourceVerse = gift.source && (
+    <aside className="sec-aside">
+      <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{lang === 'mr' ? 'मूळ वचन' : 'The source, quoted'}</div>
+      <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
+        <CornerOrn className="tl" />
+        <CornerOrn className="tr" />
+        <CornerOrn className="bl" />
+        <CornerOrn className="br" />
+        <div className="deva-line deva-only" style={{ fontSize: '1.2rem', lineHeight: '1.7', whiteSpace: 'pre-line' }}>{gift.source.deva}</div>
+        <p className="trans" style={{ marginTop: '1rem', fontStyle: 'italic', fontSize: '0.98rem' }}>{gift.source.trans}</p>
+        <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{gift.source.cite}</div>
+      </div>
+    </aside>
+  );
 
   return (
     <>
@@ -90,7 +136,9 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
         </div>
       </section>
 
-      {/* ── Three-panel main ─────────────────────────── */}
+      {context ? (
+        <TopicWorld ctx={context} glance={GLANCE[id]} source={sourceVerse} working={working} workingLabel={lang === 'mr' ? 'थोडक्यात' : 'In short'} />
+      ) : (
       <section className="frame">
         <div className="shell">
           <div className="sec-panel">
@@ -170,6 +218,7 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
           </div>
         </div>
       </section>
+      )}
 
       {/* ── Back link ────────────────────────────────── */}
       <section className="see-also">

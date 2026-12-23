@@ -4,121 +4,173 @@ import type { DailyPosts } from './daily-post-types';
 export const POSTS_8: DailyPosts = {
   '/living-knowledge/eclipses/': {
     mr: {
-      title: 'ग्रहण: सावलीचं गणित',
-      tagline: 'राहू गिळतो, की सावली पडते? आर्यभटाने उत्तर गणिताने दिलं.',
-      body: `ग्रहण लागलं की "राहूने सूर्य गिळला" ही कथा अनेकांनी ऐकली आहे. पण इसवी सन ४९९ मध्ये *आर्यभट* यांनी आपल्या *आर्यभटीय* ग्रंथात स्पष्ट सांगितलं: चंद्रग्रहण म्हणजे पृथ्वीची सावली चंद्रावर पडणं, आणि सूर्यग्रहण म्हणजे चंद्र पृथ्वी आणि सूर्य यांच्यामधून जाणं.
+      title: 'ग्रहण: असुर नव्हे, सावली',
+      tagline: 'दर अमावास्येला सूर्यग्रहण का लागत नाही?',
+      body: `एक प्रश्न. दर अमावास्येला चंद्र आपल्या आणि सूर्याच्या *मधे* असतो. मग दर महिन्याला सूर्यग्रहण का लागत नाही? 🤔
 
-हे फक्त मत नव्हतं. या भूमितीतून ग्रहण केव्हा लागेल, किती वेळ टिकेल आणि सूर्य किंवा चंद्राचा किती भाग झाकला जाईल, हे आधीच काढता येई. पुढे *ब्रह्मगुप्त* (इ.स. ६२८) आणि इतर ज्योतिष्यांनी ही गणितं अधिक अचूक केली. त्यामुळे पंचांगात ग्रहणं अनेक वर्षं आधीच छापली जाऊ लागली.
+आधी जुनी गोष्ट. ऋग्वेद सांगतो, *स्वर्भानू* या असुराने सूर्याला अंधाराने झाकलं, आणि अत्री ऋषींनी त्याला परत आणलं. पुढे *राहू* आला, सूर्याला गिळणारा. 👹
 
-गंमत अशी की जुनी नावं टाकली नाहीत. *राहू* आणि *केतू* ही नावं चंद्राच्या कक्षेचे दोन छेदबिंदू (ज्या ठिकाणी ग्रहण घडू शकतं) म्हणून ठेवली गेली. जुनी भाषा राहिली, अर्थ गणिताचा झाला.
+मग सन ४९९ मध्ये आर्यभटाने अर्ध्या श्लोकात सांगून टाकलं:
+*"चंद्र सूर्याला झाकतो, आणि पृथ्वीची सावली चंद्राला."* 🌑
 
-आजही नासा याच भूमितीवर हजारो वर्षांची ग्रहणं काढते.`,
-      thought: 'जेव्हा एखादी गोष्ट आधीच सांगता येते, तेव्हा तिची भीती कमी का होते?',
+आणि आपल्या प्रश्नाचं उत्तर? चंद्राची वाट थोडी *कललेली* आहे. बहुतेक वेळा तो सूर्याच्या जरा वरून किंवा खालून निघून जातो. तिघे अगदी एका रेषेत आले, तरच ग्रहण!
+
+गंमत म्हणजे ज्योतिष्यांनी राहूला हाकललं नाही. त्यांनी त्याला *नवं काम* दिलं. दोन वाटा जिथे छेदतात, त्या जागांची नावं आजही राहू आणि केतू. 😄
+
+⚠️ चंद्रग्रहण खुशाल बघा. सूर्यग्रहण मात्र *खास चष्म्याशिवाय कधीही नाही!*`,
+      thought: 'तुमची अशी कोणती भीती होती, जी कारण कळल्यावर पळून गेली?',
     },
     en: {
-      title: 'Eclipses: The Geometry of Shadow',
-      tagline: 'Does Rāhu swallow the Sun, or does a shadow fall? Āryabhaṭa answered with geometry.',
-      body: `Many of us grew up hearing that the demon Rāhu swallows the Sun at an eclipse. But in 499 CE *Āryabhaṭa* wrote plainly in his *Āryabhaṭīya*: a lunar eclipse is the Earth’s shadow falling on the Moon, and a solar eclipse is the Moon passing between the Earth and the Sun.
+      title: 'Eclipses: Shadow, Not Demon',
+      tagline: 'Why isn’t there an eclipse at every new moon?',
+      body: `A question. At every new moon the moon is *between* us and the sun. So why is there no eclipse of the sun each month? 🤔
 
-This was not just an opinion. The geometry let astronomers work out in advance when an eclipse would begin, how long it would last and how much of the disc would be covered. *Brahmagupta* (628 CE) and later astronomers sharpened the arithmetic, until almanacs (*pañchāṅga*) could list eclipses years ahead.
+First the old story. The Ṛgveda tells how the demon *Svarbhānu* covered the sun with darkness, and the seer Atri brought it back. Later came *Rāhu*, who swallows the sun. 👹
 
-Here is the charming part: the old names were not thrown out. *Rāhu* and *Ketu* were kept as the names of the two points where the Moon’s path crosses the Sun’s apparent path, the only places where an eclipse can happen. The old vocabulary stayed; its meaning became mathematics.
+Then in 499 Āryabhaṭa said it all in half a verse:
+*“The moon covers the sun, and the shadow of the earth covers the moon.”* 🌑
 
-Today NASA predicts eclipses thousands of years into the past and future using the same basic geometry.`,
-      thought: 'Why does something feel less frightening once we can predict it?',
+And the answer to our question? The moon’s path is a little *tilted*. Mostly it slips past just above or below the sun. Only when all three are exactly in line is there an eclipse!
+
+The funny part: the astronomers did not drive Rāhu away. They gave him a *new job*. The two places where the paths cross are called Rāhu and Ketu to this day. 😄
+
+⚠️ Look at an eclipse of the moon as long as you like. But at the sun *never without proper eclipse glasses!*`,
+      thought: 'Which of your fears ran away once you knew the reason?',
     },
   },
+
 
   '/vedangas/': {
     mr: {
       title: 'सहा वेदांगे',
-      tagline: 'वेदाला शरीर मानलं, तर त्याचे सहा अवयव.',
-      body: `वेद नुसते वाचून समजत नाहीत. उच्चार चुकला, विधी चुकला किंवा एखाद्या शब्दाचा अर्थ चुकला, तर सगळंच बिघडतं. म्हणून परंपरेने वेदांचा अभ्यास करण्यासाठी सहा सहायक शास्त्रं घडवली. त्यांना *वेदांगे*, म्हणजे "वेदाचे अवयव", म्हणतात.
+      tagline: 'एका शरीराची सहा अंगं. ओळखा पाहू!',
+      body: `आजोबांची जुनी रेसिपी वही आहे. काही शब्द कळत नाहीत, माप "एक शेर" लिहिलंय, आणि "मंद आच" म्हणजे नेमकी किती? 😅 वही टिकवायची, तर *समजावणारे* हवेत.
 
-1️⃣ *शिक्षा*: उच्चार आणि स्वर
-2️⃣ *कल्प*: यज्ञ आणि विधी
-3️⃣ *व्याकरण*: भाषेचे नियम
-4️⃣ *निरुक्त*: शब्दांची व्युत्पत्ती
-5️⃣ *छंद*: काव्याचे मात्रा व वृत्त
-6️⃣ *ज्योतिष*: काळाचं गणित
+वेदांचंही तसंच झालं. म्हणून सहा मदतनीस तयार झाले. एका जुन्या श्लोकात त्यांना एका शरीराची अंगं म्हटलंय:
 
-परंपरेतलं एक चित्र असं की वेद म्हणजे एक पुरुष आहे. त्याचे पाय छंद, हात कल्प, डोळे ज्योतिष, कान निरुक्त, आणि नाक, तोंड यांच्या जागी शिक्षा आणि व्याकरण. (कोणता अवयव कोणत्या शास्त्राला दिला, यात ग्रंथांनुसार थोडा फरक आढळतो.)
+👃 *शिक्षा* (नाक): उच्चार कसा करायचा?
+👄 *व्याकरण* (मुख): शब्द कसा बनतो?
+👂 *निरुक्त* (कान): शब्दाचा अर्थ काय?
+👁️ *ज्योतिष* (डोळे): कधी करायचं?
+✋ *कल्प* (हात): काय आणि कसं करायचं?
+🦶 *छंद* (पाय): चाल कोणती?
 
-यातली अनेक शास्त्रं पुढे स्वतंत्र विज्ञान बनली. पाणिनींचं व्याकरण आणि पिंगलांचं छंदशास्त्र ही त्याची उदाहरणं. पुढच्या काही दिवसांत आपण एकेक अवयव भेटणार आहोत.`,
-      thought: 'एखादी गोष्ट खरंच "समजली" असं म्हणायला उच्चार, अर्थ आणि संदर्भ तिन्ही का लागतात?',
+यांना म्हणतात *वेदांगं.*
+
+पुढे ही मुलं मोठी झाली! व्याकरणातून पाणिनी आला, ज्योतिषातून आर्यभटाची वाट निघाली, आणि कल्पसूत्रांतून भूमिती.
+
+एक जुनी वही जपताना सहा शास्त्रं जन्माला आली. 📖
+
+पुढचे काही दिवस एकेका अंगाला भेटू.`,
+      thought: 'तुमच्या घरातली कोणती जुनी गोष्ट समजावून सांगणारं आता कोणीच उरलेलं नाही?',
     },
     en: {
       title: 'The Six Vedāṅgas',
-      tagline: 'If the Veda is a body, these are its six limbs.',
-      body: `The Veda cannot be understood by reading alone. A wrong sound, a wrong step in a rite or a misread word and the whole thing goes astray. So tradition built six supporting disciplines, the *Vedāṅgas*, literally "limbs of the Veda".
+      tagline: 'Six limbs of one body. Can you guess them?',
+      body: `Imagine Grandfather’s old recipe book. Some words nobody knows any more, the measure says “one seer”, and how hot exactly is a “gentle flame”? 😅 If the book is to live on, it needs people who can *explain* it.
 
-1️⃣ *Śikṣā*: sound and accent
-2️⃣ *Kalpa*: ritual procedure
-3️⃣ *Vyākaraṇa*: grammar
-4️⃣ *Nirukta*: word origins
-5️⃣ *Chandas*: metre
-6️⃣ *Jyotiṣa*: timekeeping and astronomy
+It was the same with the Vedas. So six helpers grew up. An old verse calls them the limbs of one body:
 
-Tradition even draws the Veda as a person: metre as its feet, ritual as its hands, astronomy as its eye, etymology as its ear, and phonetics and grammar as nose and mouth. (Texts differ a little on which limb goes with which organ.)
+👃 *Śikṣā* (the nose): how is it pronounced?
+👄 *Vyākaraṇa* (the mouth): how is a word built?
+👂 *Nirukta* (the ear): what does the word mean?
+👁️ *Jyotiṣa* (the eye): when is it to be done?
+✋ *Kalpa* (the hands): what is to be done, and how?
+🦶 *Chandas* (the feet): what is the rhythm?
 
-Several of these limbs grew into full sciences in their own right. Pāṇini’s grammar and Piṅgala’s study of metre are the famous examples. Over the coming days we will meet them one by one.`,
-      thought: 'What would it take for you to say you truly understood a text: its sound, its words, or its setting?',
+Together they are called the *Vedāṅgas*.
+
+Later the children grew up! Grammar gave us Pāṇini, Jyotiṣa opened the road to Āryabhaṭa, and out of the Kalpa-sūtras came geometry.
+
+While people were looking after one old book, six sciences were born. 📖
+
+Over the next few days we shall meet the limbs one by one.`,
+      thought: 'Which old thing in your home is there no one left to explain?',
     },
   },
+
 
   '/vedangas/jyotisha/': {
     mr: {
-      title: 'ज्योतिष: वेदाचा डोळा',
-      tagline: 'यज्ञ योग्य वेळीच व्हावा, म्हणून आकाशाचं गणित सुरू झालं.',
-      body: `यज्ञ कधी करायचा, याचं उत्तर आकाशात असतं. अमावास्या, पौर्णिमा, उत्तरायण, ऋतू यांची वेळ चुकली तर विधी फिका पडतो. म्हणून वेदांचा "डोळा" असलेलं *ज्योतिष* वेदांगात आलं.
+      title: 'ज्योतिष: वेदाचे डोळे',
+      tagline: 'अधिक महिना नेमका येतो कुठून?',
+      body: `काही वर्षी गणपती ऑगस्टमध्ये, काही वर्षी सप्टेंबरच्या मध्यावर. असं का? 🐘
 
-सर्वात जुना ग्रंथ *वेदांग ज्योतिष*, ज्याचे कर्ते *लगध* मानले जातात. त्यात चांद्र आणि सौर वर्षांची सांगड घालणारं पंचवार्षिक *युग* सांगितलं आहे. तसंच चंद्राच्या मार्गावरील *सत्तावीस नक्षत्रं* ही आकाशाची खूण म्हणून वापरली. (त्याचा काळ सुमारे इ.स.पू. १४०० मानला जातो, पण अभ्यासकांमध्ये यावर मतभेद आहेत.)
+कारण आपल्याकडे *दोन घड्याळं* आहेत:
+🌙 चंद्राचे १२ महिने = *३५४ दिवस*
+☀️ सूर्याचं वर्ष = *३६५ दिवस*
 
-या ग्रंथात गणिताबद्दल एक सुंदर श्लोक आहे: जसा मोराच्या शिरी तुरा आणि नागाच्या मस्तकी मणी, तसं वेदांग शास्त्रांमध्ये *गणित* शिखरावर आहे.
+दर वर्षी *११ दिवसांचा* फरक! तीन वर्षांत महिनाभर. काहीच केलं नाही, तर सोळा वर्षांनी दिवाळी ऐन उन्हाळ्यात! 🥵
 
-आजच्या पंचांगातील तिथी आणि नक्षत्र यांचं मूळ याच पद्धतीत आहे. फलज्योतिष मात्र खूप नंतरचं आहे.`,
-      thought: 'तुमच्या घरातला कोणता सण आकाशातल्या कोणत्या खुणेवर ठरतो?',
+मग उपाय काय? साधा आहे: अंतर महिन्याएवढं झालं, की एक महिना *मधे घालायचा.* तोच आपला *अधिक मास.*
+
+ही युक्ती दोन हजारांहून जास्त वर्षांची जुनी. *वेदांगज्योतिष* नावाच्या छोट्या ग्रंथात लगधाचा हिशेब आहे: पाच वर्षांत दोन महिने वाढवा.
+
+आणि यात एकही कुंडली नाही बरं का! 😊 जुन्या ज्योतिषाचा प्रश्न एकच होता: *"वेळ झाली का?"* म्हणून त्याला वेदाचे *डोळे* म्हणतात. 👁️`,
+      thought: 'तुमच्या वर्षात एक अधिक महिना मिळाला, तर तो कशासाठी वापराल?',
     },
     en: {
       title: 'Jyotiṣa: The Eye of the Veda',
-      tagline: 'To perform a rite at the right moment, people first learned to count the sky.',
-      body: `When should a sacrifice be performed? The answer lies in the sky. If the new moon, the full moon, the solstice or the season is missed, the rite loses its meaning. That need gave rise to *Jyotiṣa*, the "eye" of the Veda.
+      tagline: 'Where does the extra month come from?',
+      body: `Some years Gaṇeśa’s festival is in August, in others not until the middle of September. Why is that? 🐘
 
-The oldest text is the *Vedāṅga Jyotiṣa*, traditionally credited to *Lagadha*. It sets out a five-year cycle (*yuga*) that reconciles the Moon’s months with the Sun’s year, and it uses the *twenty-seven nakṣatras*, the star-groups along the Moon’s path, as markers in the sky. (It is often dated to around 1400 BCE, though scholars debate this.)
+Because we have *two clocks*:
+🌙 12 months of the moon = *354 days*
+☀️ one year of the sun = *365 days*
 
-It also has a lovely line about mathematics: as the crest sits on a peacock's head and the gem on a cobra's hood, so *gaṇita*, calculation, sits at the head of the Vedāṅga sciences.
+That is *11 days* of difference every year! In three years it is a month. Do nothing, and after sixteen years Diwali would fall in high summer! 🥵
 
-The tithis and nakṣatras of today's pañchāṅga grow from this method. Predictive astrology came much later.`,
-      thought: 'Which festival in your family is fixed by a sign in the sky?',
+So what can be done? It’s simple: when the gap is as big as a month, *slip a month in*. That is our *adhika māsa*.
+
+The trick is more than two thousand years old. A small book called the *Vedāṅga-jyotiṣa* gives Lagadha’s reckoning: add two months every five years.
+
+And there isn’t a single horoscope in it! 😊 The old Jyotiṣa had only one question: *“Is it time yet?”* That is why it is called the *eye* of the Veda. 👁️`,
+      thought: 'If you were given an extra month this year, what would you use it for?',
     },
   },
+
 
   '/vedangas/shiksha/': {
     mr: {
-      title: 'शिक्षा: उच्चारांचं शास्त्र',
-      tagline: 'एका स्वराच्या चुकीने शब्दाचा अर्थ उलटू शकतो.',
-      body: `एक प्रसिद्ध कथा परंपरेत सांगितली जाते. त्वष्ट्याने इंद्राचा वध करणारा पुत्र मिळावा म्हणून यज्ञ केला आणि "इन्द्रशत्रुः" हा शब्द म्हणायचा होता. पण स्वर चुकला, आणि अर्थ बदलला: "इंद्राचा वध करणारा" ऐवजी "ज्याचा वध इंद्र करेल" असा झाला. म्हणून तो पुत्र वृत्र इंद्राकडून मारला गेला, असं सांगतात.
+      title: 'शिक्षा: उच्चाराचे शास्त्र',
+      tagline: 'कानगोष्टींचा खेळ शंभर पिढ्या चालला, आणि शब्द बदलला नाही!',
+      body: `कानगोष्टी खेळलात ना? 👂 एकाच्या कानात "आज पाऊस आला", आणि दहाव्याच्या तोंडून "राजाला ताप आला"! 😂
 
-कथा खरी असो वा नसो, मुद्दा ठसतो: उच्चार महत्त्वाचा. म्हणूनच वेदांचं "तोंड" म्हणून *शिक्षा* शास्त्र घडलं. त्यात प्रत्येक ध्वनीचं उच्चारस्थान (कंठ, तालू, ओठ…), प्रयत्न आणि कालावधी यांचं बारकाईने वर्णन आहे. स्वर तीन: *उदात्त*, *अनुदात्त*, *स्वरित*.
+आता विचार करा. हजारो ऋचा, *लिहिल्याशिवाय*, शंभर पिढ्या. तरीही त्या जवळजवळ तशाच राहिल्या. कशा?
 
-पाणिनीय शिक्षा आणि याज्ञवल्क्य शिक्षा हे प्रसिद्ध ग्रंथ आहेत. ही अचूकता इतकी की वेदपठण हजारो वर्षं मुखोद्गत टिकलं.
+युक्ती होती *विणण्याची!* समजा शब्द आहेत १, २, ३.
+🔸 *क्रम:* १-२, २-३
+🔸 *जटा:* १-२, २-१, १-२
+🔸 *घन:* १-२, २-१, १-२-३, ३-२-१, १-२-३
 
-आजही आपल्या मराठी वर्णमालेची रचना (क, ख, ग… कंठ्य, तालव्य, ओष्ठ्य) याच विचारातून आली आहे.`,
-      thought: 'तुमच्या आयुष्यात एखादा शब्द "चुकीच्या स्वरात" बोलल्यामुळे गैरसमज झालाय का?',
+एखादा शब्द सुटला, की वेणी लगेच विस्कटते. चूक सापडलीच! ✅ आज संगणकही माहिती अशाच युक्तीने तपासतात.
+
+आणि उच्चाराचंही शास्त्र होतं. हळू म्हणून बघा: *क, च, ट, त, प.* ध्वनी घशापासून ओठांपर्यंत सरकतो ना? 👄 आपली मुळाक्षरं उगाच त्या क्रमात नाहीत!
+
+हे शास्त्र म्हणजे *शिक्षा.* २००३ मध्ये युनेस्कोने वेदपठणाला जागतिक वारसा म्हटलं.`,
+      thought: 'तुम्हाला अजूनही तोंडपाठ असलेली, लहानपणी ऐकलेली गोष्ट कोणती?',
     },
     en: {
       title: 'Śikṣā: The Science of Sound',
-      tagline: 'One misplaced accent can turn a word on its head.',
-      body: `Tradition tells a famous story. Tvaṣṭā performed a rite to obtain a son who would slay Indra, and had to utter the compound *indra-śatru*. He misplaced the accent, and the meaning changed: instead of "slayer of Indra" it came to mean "one whose slayer is Indra". So his son Vṛtra was killed by Indra after all, the story goes.
+      tagline: 'A hundred generations of whispers, and the words did not change!',
+      body: `Did you ever play whispers down the line? 👂 The first child hears “It rained today”, and the tenth says “The king has a fever”! 😂
 
-True or not, the lesson is clear: sound matters. That is why the "mouth" of the Veda, *Śikṣā*, was developed. It describes each speech sound with great care: where it is produced (throat, palate, lips), the effort behind it, and how long it lasts. There are three accents: *udātta*, *anudātta* and *svarita*.
+Now imagine this: thousands of verses, *unwritten*, for a hundred generations. And still they stayed almost the same. How?
 
-Well-known works are the *Pāṇinīya Śikṣā* and the *Yājñavalkya Śikṣā*. Such precision helped the Vedas survive for thousands of years by memory alone.
+The trick was *weaving!* Suppose the words are 1, 2, 3.
+🔸 *Krama:* 1-2, 2-3
+🔸 *Jaṭā:* 1-2, 2-1, 1-2
+🔸 *Ghana:* 1-2, 2-1, 1-2-3, 3-2-1, 1-2-3
 
-Even the layout of the Marathi and Sanskrit alphabets (ka, kha, ga: throat sounds, palate sounds, lip sounds) follows the same thinking.`,
-      thought: 'Has a word said in the wrong tone ever caused a misunderstanding in your life?',
+If one word drops out, the plait comes undone at once. Mistake found! ✅ Computers check their data today with much the same trick.
+
+There was a science of pronunciation too. Say slowly: *ka, ca, ṭa, ta, pa.* Can you feel the sound move from the throat to the lips? 👄 Our alphabet is not in that order by chance!
+
+This science is called *Śikṣā*. In 2003 UNESCO honoured Vedic chanting as part of the world’s heritage.`,
+      thought: 'What did you hear as a child that you still know by heart?',
     },
   },
+
 
   '/vedangas/kalpa/': {
     mr: {
