@@ -31,7 +31,7 @@ export default function TruthAtTheCrossroads() {
           <g className="fg-red" transform="translate(176 180) scale(1.3)"><circle cy="-36" r="8" /><path d="M-13 -8C-13 -24 -8 -26 0 -26S13 -24 13 -8ZM-22 0C-24 -14 24 -14 22 0Z" /></g>
           {selected === 1 && <g className="fg-gold">{[104, 124, 144].map((x) => <g key={x}><circle cx={x} cy="140" r="6" /><path d={`M${x - 8} 180L${x - 3} 148H${x + 4}L${x + 9} 180Z`} /></g>)}</g>}
           {(selected === 2 || selected === 3) && <g className="fg-ink">{[228, 252, 276].map((x) => <g key={x}><circle cx={x} cy="112" r="8" /><path d={`M${x - 11} 180L${x - 7} 122H${x + 7}L${x + 11} 180Z`} /></g>)}<path className="fg-line" d="M240 96V160" /></g>}
-          {selected === 2 && <text className="fg-big" x="248" y="92" textAnchor="middle">?</text>}
+          {selected === 2 && <text className="fg-ask" x="248" y="92" textAnchor="middle">?</text>}
           {selected === 3 && <path className="fg-redline" d="M160 128L104 108M116 104L104 108L112 118" />}
           {selected === 4 && <path className="fg-line" d="M176 34V104M134 44H218M134 44L120 72H148ZM218 44L204 72H232Z" />}
           {selected === 0 && <path className="fg-line" d="M176 112V84M150 118L132 98M202 118L220 98" />}

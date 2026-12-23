@@ -14,6 +14,7 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import OnePotSixQuestions from './OnePotSixQuestions';
 import OneCircle from './OneCircle';
 import OneVerseOnePicture from './OneVerseOnePicture';
 import BetweenTwoArmies from './BetweenTwoArmies';
@@ -270,6 +271,7 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  darshanas: <OnePotSixQuestions />,
   lifestyle: <OneCircle />,
   subhashita: <OneVerseOnePicture />,
   gita: <BetweenTwoArmies />,
@@ -292,6 +294,7 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  darshanas: { en: 'Six schools', mr: 'सहा दर्शने' },
   lifestyle: { en: 'Four rhythms', mr: 'चार ताल' },
   subhashita: { en: 'Four collections', mr: 'चार संग्रह' },
   gita: { en: 'Four gateways', mr: 'चार वाटा' },
@@ -330,11 +333,14 @@ export default function SectionDetailView({ id, data: fallbackData }: { id: stri
             source={null}
             workingLabel={(SECTION_LABELS[id] ?? SECTION_LABELS.kamashastra)[lang]}
             working={id === 'upanishads' ? <UpanishadExplorer /> : (
+              <>
               <section className="frame">
                 <div className="shell">
                   {finalData.items ? <SectionTabs items={finalData.items} sectionId={id} /> : <PrimerLayout />}
                 </div>
               </section>
+              {id === 'darshanas' && <SchoolsSection />}
+              </>
             )}
           />
           <SeeAlso currentId={id} />

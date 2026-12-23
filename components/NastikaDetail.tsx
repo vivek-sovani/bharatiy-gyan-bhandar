@@ -4,7 +4,13 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { NASTIKA_DETAILS as DETAILS_EN } from '@/lib/nastika-data';
 import { NASTIKA_DETAILS as DETAILS_MR } from '@/lib/nastika-data_mr';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import TopicWorld from './TopicWorld';
 import { useLanguage } from '@/lib/LanguageContext';
+
+const GLANCE: Record<string, React.ReactNode> = {
+};
 
 export default function NastikaDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -26,84 +32,9 @@ export default function NastikaDetail({ id }: { id: string }) {
   const allNastikas = Object.values(DETAILS);
   const otherNastikas = allNastikas.filter((n) => n.id !== id);
 
-  return (
-    <>
-      {/* Hero Section */}
-      <section className="sec-hero">
-        <div className="shell sec-hero-inner">
-          <div className="sec-hero-copy">
-            <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
-              <span className="sep">→</span>
-              <Link href="/nastika-darshanas/">{lang === 'mr' ? 'नास्तिक दर्शने' : 'The Nāstika Darśanas'}</Link>
-              <span className="sep">→</span>
-              <span className="cur">{data.title}</span>
-            </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
-              {data.deva}
-            </span>
-            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
-            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span>{lang === 'mr' ? 'प्रवर्तक आचार्य: ' : 'Founder / Sage: '}</span>
-              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.founder}</span>
-            </div>
-            <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
-              {data.explanation[0]}
-            </p>
-          </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-nastika-darshanas.png`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
-        </div>
-      </section>
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`nastika-darshanas/${id}`];
 
-      {/* Main Content & Verse Section */}
-      <section className="frame">
-        <div className="shell">
-          <div className="sec-panel">
-            <div className="sec-panel-l">
-              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'दर्शन परिचय' : 'School Profile'}
-              </div>
-              
-              <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'प्रणेते / संस्थापक' : 'Founder/Key Sage'}</dt>
-                  <dd>{data.founder}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Key Literature'}</dt>
-                  <dd>{data.texts}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'प्रमाण मीमांसा' : 'Epistemology'}</dt>
-                  <dd>{data.epistemology}</dd>
-                </div>
-                <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'तत्वज्ञान / तत्वमीमांसा' : 'Metaphysics'}</dt>
-                  <dd>{data.metaphysics}</dd>
-                </div>
-              </dl>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                {data.explanation.slice(1).map((para, idx) => (
-                  <p key={idx} style={{ fontSize: '1.08rem', lineHeight: '1.65', color: 'var(--ink-soft)', margin: 0 }}>
-                    {para}
-                  </p>
-                ))}
-              </div>
-            </div>
-
+  const openingVerse = (
             <aside className="sec-aside">
               <div className="eyebrow" style={{ color: 'var(--gold-deep)' }}>{t('detail.the_opening')}</div>
               <div className="sec-shloka" style={{ marginTop: '0.6rem' }}>
@@ -125,7 +56,34 @@ export default function NastikaDetail({ id }: { id: string }) {
                 <div className="cite" style={{ marginTop: '1rem', fontWeight: 600 }}>{data.verse.cite}</div>
               </div>
             </aside>
+  );
+
+  const working = (
+    <>
+      <section className="frame">
+        <div className="shell">
+          <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+            <Glyph /> {lang === 'mr' ? 'दर्शन परिचय' : 'School Profile'}
           </div>
+          
+          <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
+            <div className="sec-kv-row">
+              <dt>{lang === 'mr' ? 'प्रणेते / संस्थापक' : 'Founder/Key Sage'}</dt>
+              <dd>{data.founder}</dd>
+            </div>
+            <div className="sec-kv-row">
+              <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Key Literature'}</dt>
+              <dd>{data.texts}</dd>
+            </div>
+            <div className="sec-kv-row">
+              <dt>{lang === 'mr' ? 'ज्ञान कशाने मिळते?' : 'How we know'}</dt>
+              <dd>{data.epistemology}</dd>
+            </div>
+            <div className="sec-kv-row">
+              <dt>{lang === 'mr' ? 'खरे काय आहे?' : 'What is real'}</dt>
+              <dd>{data.metaphysics}</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
@@ -162,7 +120,7 @@ export default function NastikaDetail({ id }: { id: string }) {
           <div className="frame-hd">
             <div className="title-block">
               <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'प्रमुख सिद्धांत' : 'Key Principles'}</div>
-              <h2>{lang === 'mr' ? 'महत्त्वाच्या संकल्पना व व्याख्या' : 'Core Philosophical Concepts'}</h2>
+              <h2>{lang === 'mr' ? 'तीन महत्त्वाच्या कल्पना' : 'Three key ideas'}</h2>
             </div>
           </div>
 
@@ -170,7 +128,7 @@ export default function NastikaDetail({ id }: { id: string }) {
             {data.concepts.map((concept, i) => (
               <div key={i} style={{ borderLeft: '3px solid var(--gold-deep)', paddingLeft: '1.25rem' }}>
                 <div className="eyebrow" style={{ color: 'var(--gold-deep)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <span className="deva-only" style={{ fontSize: '0.95rem', color: 'var(--maroon)' }}>{concept.deva}</span>
+                  {lang === 'en' && <span className="deva-only" style={{ fontSize: '0.95rem', color: 'var(--maroon)' }}>{concept.deva}</span>}
                   <span>{concept.name}</span>
                 </div>
                 <p style={{ marginTop: '0.5rem', color: 'var(--ink-soft)', fontSize: '0.96rem', lineHeight: '1.5', marginBottom: 0 }}>
@@ -181,7 +139,55 @@ export default function NastikaDetail({ id }: { id: string }) {
           </div>
         </div>
       </section>
+    </>
+  );
 
+  return (
+    <>
+      {/* Hero Section */}
+      <section className="sec-hero">
+        <div className="shell sec-hero-inner">
+          <div className="sec-hero-copy">
+            <div className="sec-crumb">
+              <Link href="/">{t('detail.library')}</Link>
+              <span className="sep">→</span>
+              <Link href="/nastika-darshanas/">{lang === 'mr' ? 'नास्तिक दर्शने' : 'The Nāstika Darśanas'}</Link>
+              <span className="sep">→</span>
+              <span className="cur">{data.title}</span>
+            </div>
+            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+              {data.deva}
+            </span>
+            <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
+            <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              <span>{lang === 'mr' ? 'आचार्य: ' : 'Teacher: '}</span>
+              <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.founder}</span>
+            </div>
+            {data.explanation.map((para, i) => (
+              <p key={i} className="lede" style={{ marginTop: i ? '0.9rem' : '1.5rem', maxWidth: '64ch' }}>{para}</p>
+            ))}
+          </div>
+          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
+            <img
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-nastika-darshanas.png`}
+              alt={data.title}
+              fetchPriority="high"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                display: 'block',
+              }}
+            />
+          </div>
+        </div>
+      </section>
+
+      {context ? (
+        <TopicWorld ctx={context} glance={GLANCE[id]} source={openingVerse} working={working} workingLabel={lang === 'mr' ? 'मुख्य विचार' : 'Main ideas'} />
+      ) : (
+        working
+      )}
 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>

@@ -39,179 +39,182 @@ export const DARSHANAS_DETAILS: Record<string, DarshanaDetails> = {
     title: 'Nyāya',
     deva: 'न्याय',
     founder: 'Akṣapāda Gautama',
-    coreText: 'Nyāya-sūtras',
-    epistemology: '4 Valid Means (Perception, Inference, Comparison, Testimony)',
-    metaphysics: 'Realistic Pluralism (16 Categories / Padārthas)',
+    coreText: 'Nyāya-sūtra',
+    epistemology: 'Four: perception, inference, comparison, testimony',
+    metaphysics: 'The world is real, and it can be known',
     pairedSchool: 'Vaiśeṣika',
     pairedSchoolId: 'vaisheshika',
     explanation: [
-      'Nyāya is the school of logical analysis and epistemology. Founded by the sage Gautama, it is famous for developing the formal rules of reasoning and debate that became the standard intellectual tools of every subsequent school of Indian philosophy.',
-      'According to Nyāya, suffering is caused by ignorance (mithyā-jñāna), which leads to wrong actions and rebirth. Liberation (apavarga) is achieved by obtaining correct and valid knowledge of reality. The school proposes a highly structured five-membered syllogism to prove claims, combining deduction with empirical observation.'
+      'Nyāya is the art of thinking and arguing cleanly. Whoever errs acts wrongly and suffers. So clear knowledge isn’t a pastime for scholars but the way to freedom.',
+      'Its best-known example is the smoke on the hill. From what I see I infer what I don’t see. But I have to give a reason, a rule and an example, otherwise it counts for nothing.',
     ],
     keyConcepts: [
-      { name: 'Pramāṇa (Means of Knowledge)', deva: 'प्रमाण', desc: 'The four valid sources of knowledge: Pratyakṣa (perception), Anumāna (inference), Upamāna (comparison), and Śabda (verbal testimony).' },
-      { name: 'Pañcāvayava (Five-Step Syllogism)', deva: 'पञ्चावयव', desc: 'The formal logic structure: Proposition (Pratijñā), Reason (Hetu), Example (Udāharaṇa), Application (Upanaya), and Conclusion (Nigamana).' },
-      { name: 'Apavarga (Liberation)', deva: 'अपवर्ग', desc: 'The state of absolute freedom from pain and rebirth, achieved when correct knowledge dispels ignorance.' }
+      { name: 'Four sources of knowledge', deva: 'प्रमाण', desc: 'See, infer, compare, be told by someone reliable.' },
+      { name: 'Five steps', deva: 'पञ्चावयव', desc: 'Claim, reason, example, application, conclusion.' },
+      { name: 'False reasons', deva: 'हेत्वाभास', desc: 'They look like reasons but prove nothing. Nyāya sorted them.' },
     ],
     majorWorks: [
-      { name: 'Nyāya-sūtra', author: 'Gautama', desc: 'The foundational text containing the core rules of logic and categories of debate.' },
-      { name: 'Nyāya-bhāṣya', author: 'Vātsyāyana', desc: 'The earliest surviving comprehensive commentary on the Nyāya-sūtras.' }
+      { name: 'Nyāya-sūtra', author: 'Gautama', desc: 'Sixteen topics, from doubt to defeat.' },
+      { name: 'Nyāya-bhāṣya', author: 'Vātsyāyana', desc: 'The oldest surviving commentary.' },
+      { name: 'Tattva-cintāmaṇi', author: 'Gaṅgeśa', desc: 'The beginning of “new” Nyāya, 14th century.' },
     ],
     verse: {
       deva: 'प्रमाण-प्रमेय-संशय-प्रयोजन-दृष्टान्त-सिद्धान्तावयव-तर्क-निर्णय-वाद-जल्प-वितण्डा-हेत्वाभास-छल-जाति-निग्रहस्थानानां तत्त्वज्ञानात् निःश्रेयसाधिगमः ॥',
       translit: 'pramāṇa-prameya-saṃśaya-prayojana-dṛṣṭānta-siddhāntāvayava-tarka-nirṇaya-vāda-jalpa-vitaṇḍā-hetvābhāsa-chala-jāti-nigrahasthānānāṃ tattvajñānāt niḥśreyasādhigamaḥ ||',
-      trans: 'Supreme liberation is attained by the true knowledge of the sixteen categories: means of valid knowledge, objects of valid knowledge, doubt, purpose, familiar instance, established tenet, members of syllogism, confutation, ascertainment, discussion, wrangling, cavil, fallacies, quibble, futility, and occasion for rebuke.',
-      cite: 'Nyāya-sūtra · 1.1.1'
-    }
+      trans: 'Knowing truly the means of knowledge, its objects, doubt, purpose, example, tenet, the parts of a proof, reasoning, decision, discussion, disputation, wrangling, false reasons, quibbles, futile objections and points of defeat, one reaches the highest good.',
+      cite: 'Nyāya-sūtra · 1.1.1',
+    },
   },
   vaisheshika: {
     id: 'vaisheshika',
     title: 'Vaiśeṣika',
     deva: 'वैशेषिक',
     founder: 'Kaṇāda',
-    coreText: 'Vaiśeṣika-sūtras',
-    epistemology: '2 Valid Means (Perception and Inference)',
-    metaphysics: 'Atomistic Pluralism (7 Categories / Padārthas)',
+    coreText: 'Vaiśeṣika-sūtra',
+    epistemology: 'Two: perception and inference',
+    metaphysics: 'Many real things, built from atoms',
     pairedSchool: 'Nyāya',
     pairedSchoolId: 'nyaya',
     explanation: [
-      'Vaiśeṣika is the school of physics, atomism, and pluralistic metaphysics. Founded by the sage Kaṇāda (meaning "atom-eater"), it seeks to analyze and categorize the physical universe into fundamental elements. It teaches that all material objects are composed of eternal, indivisible atoms (aṇu) that combine under the influence of an unseen moral force (adṛṣṭa).',
-      'The school is strictly realistic, asserting that the objects of our perception exist independently of our minds. It pairs with Nyāya, providing the physical and metaphysical framework, while Nyāya provides the epistemological and logical tools.'
+      'Vaiśeṣika puts everything there is into a few drawers: things, qualities, movements, and what connects them. It sounds dry, but it was an attempt to understand the world without gaps.',
+      'The boldest thought is the atom: tiny, eternal, without parts. Nobody could see it. Kaṇāda’s followers inferred it, because dividing has to stop somewhere.',
     ],
     keyConcepts: [
-      { name: 'Aṇuvāda (Atomism)', deva: 'अणुवाद', desc: 'The theory that the material world is composed of four types of indivisible, eternal atoms: earth, water, fire, and air.' },
-      { name: 'Padārtha (Categories)', deva: 'पदार्थ', desc: 'The seven aspects of reality: Dravya (substance), Guṇa (quality), Karma (activity), Sāmānya (generality), Viśेṣa (particularity), Samavāya (inherence), and Abhāva (non-existence).' },
-      { name: 'Adṛṣṭa (Unseen Force)', deva: 'अदृष्ट', desc: 'The unseen moral law or karma that guides the motion of atoms and causes the creation and dissolution of the universe.' }
+      { name: 'Atom', deva: 'परमाणु', desc: 'The smallest piece of earth, water, fire or air. Without parts, eternal.' },
+      { name: 'Categories', deva: 'पदार्थ', desc: 'Substance, quality, movement, the general, the particular, inherence. Later also absence.' },
+      { name: 'The unseen', deva: 'अदृष्ट', desc: 'What sets atoms moving where no visible cause is found.' },
     ],
     majorWorks: [
-      { name: 'Vaiśeṣika-sūtra', author: 'Kaṇāda', desc: 'The root aphorisms proposing the atomic structure of the universe and categories of existence.' },
-      { name: 'Padārtha-dharma-saṅgraha', author: 'Praśastapāda', desc: 'The classic exposition that restructured and expanded the original sūtra teachings.' }
+      { name: 'Vaiśeṣika-sūtra', author: 'Kaṇāda', desc: 'The basic text.' },
+      { name: 'Padārtha-dharma-saṅgraha', author: 'Praśastapāda', desc: 'The teaching in order, 6th century.' },
     ],
     verse: {
       deva: 'धर्मविशेषप्रसूताद् द्रव्यगुणकर्मसामान्यविशेषसमवायानां पदार्थानां साधर्म्यवैधर्म्याभ्यां तत्त्वज्ञानान्निःश्रेयसम् ॥',
       translit: 'dharmaviśeṣaprasūtād dravyaguṇakarmasāmānyaviśeṣasamavāyānāṃ padārthānāṃ sādharmyavaidharmyābhyāṃ tattvajñānānniḥśreyasam ||',
-      trans: 'Supreme liberation results from the true knowledge of the categories — substance, quality, activity, generality, particularity, and inherence — derived from their commonalities and differences, brought about by a special merit (dharma).',
-      cite: 'Vaiśeṣika-sūtra · 1.1.4'
-    }
+      trans: 'The highest good comes from true knowledge, born of a particular dharma, of substance, quality, action, the general, the particular and inherence, through what they share and how they differ.',
+      cite: 'Vaiśeṣika-sūtra · 1.1.4',
+    },
   },
   sankhya: {
     id: 'sankhya',
     title: 'Sāṅkhya',
     deva: 'साङ्ख्य',
-    founder: 'Kapila',
-    coreText: 'Sāṅkhya-kārikā (by Īśvarakṛṣṇa)',
-    epistemology: '3 Valid Means (Perception, Inference, and Testimony)',
-    metaphysics: 'Dualistic Realism (25 Tattvas, Puruṣa & Prakṛti)',
+    founder: 'Kapila (legendary)',
+    coreText: 'Sāṅkhya-kārikā of Īśvarakṛṣṇa',
+    epistemology: 'Three: perception, inference, reliable testimony',
+    metaphysics: 'Two: consciousness and nature',
     pairedSchool: 'Yoga',
     pairedSchoolId: 'yoga',
     explanation: [
-      'Sāṅkhya is the school of dualistic cosmology and enumeration. Reared by the sage Kapila, it is the oldest philosophical system in India. It proposes a strict dualism between Puruṣa (pure, unchanging consciousness) and Prakṛti (unconscious, dynamic primal matter).',
-      'The entire universe evolves from Prakṛti when it is disturbed by the proximity of Puruṣa. This evolution proceeds through twenty-three successive principles (tattvas) governed by three qualities (guṇas): Sattva (purity, light), Rajas (activity, passion), and Tamas (inertia, darkness). Liberation is achieved when Puruṣa realizes its absolute difference from Prakṛti.'
+      'Sāṅkhya means “having to do with number”. It counts what the world consists of, and it does so in an order: from the finest, the intellect, to the coarsest, earth.',
+      'Its real news is a separation. Not between body and mind, but between everything that is seen, mind included, and the one who sees. Whoever recognises that is free.',
     ],
     keyConcepts: [
-      { name: 'Puruṣa & Prakṛti (Consciousness & Matter)', deva: 'पुरुष-प्रकृति', desc: 'The fundamental division between the inactive, seeing consciousness (Puruṣa) and the active, seen nature (Prakṛti).' },
-      { name: 'Guṇatraya (Three Qualities)', deva: 'गुणत्रय', desc: 'The three constituents of Prakṛti: Sattva (balance), Rajas (movement), and Tamas (heaviness), whose equilibrium determines all physical and mental phenomena.' },
-      { name: 'Satkāryavāda (Theory of Causation)', deva: 'सत्कार्यवाद', desc: 'The doctrine that the effect pre-exists in its cause (e.g., oil exists in sesame seeds before extraction; the statue exists in the stone).' }
+      { name: 'Seer and nature', deva: 'पुरुष · प्रकृति', desc: 'One sees and does nothing. The other does everything and doesn’t see.' },
+      { name: 'Three guṇas', deva: 'त्रिगुण', desc: 'Light, drive, weight. In everything there is a mixture.' },
+      { name: 'The effect lies in the cause', deva: 'सत्कार्यवाद', desc: 'Oil is in the sesame before it is pressed. Nothing comes from nothing.' },
     ],
     majorWorks: [
-      { name: 'Sāṅkhya-pravacana-sūtra', author: 'Kapila (Attributed)', desc: 'The traditional root sūtra text of the Sāṅkhya school.' },
-      { name: 'Sāṅkhya-kārikā', author: 'Īśvarakṛṣṇa', desc: 'The oldest surviving standard text (c. 350 CE) containing 72 verses that systematized the school.' }
+      { name: 'Sāṅkhya-kārikā', author: 'Īśvarakṛṣṇa', desc: 'Some seventy verses, the oldest complete text.' },
+      { name: 'Tattva-kaumudī', author: 'Vācaspati Miśra', desc: 'The clearest commentary.' },
     ],
     verse: {
       deva: 'मूलप्रकृतिरविकृतिः महदाद्याः प्रकृतिविकृतयः सप्त ।\nषोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥',
       translit: 'mūlaprakṛtiravikṛtiḥ mahadādyāḥ prakṛtivikṛtayaḥ sapta |\nṣoḍaśakastu vikāro na prakṛtirna vikṛtiḥ puruṣaḥ ||',
-      trans: 'Root nature (Prakṛti) is uncreated. The seven principles starting with intellect (Mahat) are both created and creators. The sixteen modifications are only created. The conscious self (Puruṣa) is neither created nor a creator.',
-      cite: 'Sāṅkhya-kārikā · 3'
-    }
+      trans: 'Root nature isn’t made from anything. The seven beginning with intellect are both made and making. The sixteen are only made. Puruṣa is neither made nor making.',
+      cite: 'Sāṅkhya-kārikā · 3',
+    },
   },
   yoga: {
     id: 'yoga',
     title: 'Yoga',
     deva: 'योग',
     founder: 'Patañjali',
-    coreText: 'Yoga-sūtras',
-    epistemology: '3 Valid Means (Perception, Inference, and Testimony)',
-    metaphysics: 'Dualistic Realism with Iśvara (God)',
+    coreText: 'Yoga-sūtra',
+    epistemology: 'Three: perception, inference, reliable testimony',
+    metaphysics: 'As in Sāṅkhya, with Īśvara added',
     pairedSchool: 'Sāṅkhya',
     pairedSchoolId: 'sankhya',
     explanation: [
-      'Yoga is the school of meditative practice and psychology. Systematized by Patañjali in 196 sūtras, it is the practical application of Sāṅkhya cosmology. While Sāṅkhya provides the theoretical framework of Puruṣa and Prakṛti, Yoga provides the experimental methodology to isolate consciousness from matter.',
-      'Patañjali defines Yoga as the restriction of the fluctuations of the mind-stuff (citta-vṛtti-nirodha). The school introduces the concept of Iśvara (a special Puruṣa untouched by karma) as a focal point for devotion, and lays out the Eight-Limbed Path (Aṣṭāṅga) leading to absorption (samādhi).'
+      'The Yoga-sūtra is about the mind. It moves in five ways, and we take each movement for ourselves. When it comes to rest, the seer remains.',
+      'For that Patañjali gives a way in eight steps, and simple helpers for beginners too: be friendly to the happy, compassionate to the unhappy, glad for the good, and don’t get worked up about the bad (1.33).',
     ],
     keyConcepts: [
-      { name: 'Cittavṛtti (Mental Fluctuations)', deva: 'चित्तवृत्ति', desc: 'The five movements of the mind: valid knowledge, error, metaphor/illusion, sleep, and memory.' },
-      { name: 'Aṣṭāṅga (Eight Limbs)', deva: 'अष्टाङ्ग', desc: 'The path of discipline: Yama (restraints), Niyama (observances), Āsana (postures), Prāṇāyāma (breath control), Pratyāhāra (sensory withdrawal), Dhāraṇā (concentration), Dhyāna (meditation), and Samādhi (absorption).' },
-      { name: 'Kaivalya (Isolation)', deva: 'कैवल्य', desc: 'The absolute isolation of Puruṣa from Prakṛti, representing final liberation and self-realization.' }
+      { name: 'Movements of the mind', deva: 'चित्तवृत्ति', desc: 'Knowledge, error, imagination, sleep, memory.' },
+      { name: 'Eight limbs', deva: 'अष्टाङ्ग', desc: 'From dealing with others to samādhi.' },
+      { name: 'Kaivalya', deva: 'कैवल्य', desc: 'The seer rests in himself. That is the goal.' },
     ],
     majorWorks: [
-      { name: 'Yoga-sūtras', author: 'Patañjali', desc: 'The 196 aphorisms outlining the eight limbs, mental states, and methods of meditation.' },
-      { name: 'Yoga-bhāṣya', author: 'Vyāsa', desc: 'The primary and oldest commentary, without which the brief sūtras are nearly unintelligible.' }
+      { name: 'Yoga-sūtra', author: 'Patañjali', desc: 'Four short chapters.' },
+      { name: 'Yoga-bhāṣya', author: 'ascribed to Vyāsa', desc: 'The oldest commentary, perhaps by Patañjali himself.' },
     ],
     verse: {
       deva: 'योगश्चित्तवृत्तिनिरोधः ॥\nतदा द्रष्टुः स्वरूपेऽवस्थानम् ॥',
       translit: 'yogaścittavṛttinirodhaḥ ||\ntadā draṣṭuḥ svarūpe\'vasthānam ||',
-      trans: 'Yoga is the restriction of the fluctuations of the mind-stuff. Then, the seer abides in its own true, essential nature.',
-      cite: 'Yoga-sūtras · 1.2 – 1.3'
-    }
+      trans: 'Yoga is the coming to rest of the movements of the mind. Then the seer rests in his own nature.',
+      cite: 'Yoga-sūtras · 1.2 – 1.3',
+    },
   },
   mimamsa: {
     id: 'mimamsa',
-    title: 'Pūrva-Mīmāṃsā',
+    title: 'Mīmāṃsā',
     deva: 'पूर्व-मीमांसा',
     founder: 'Jaimini',
-    coreText: 'Mīmāṃsā-sūtras',
-    epistemology: '5 or 6 Valid Means (Prabhākara/Kumārila schools)',
-    metaphysics: 'Realistic Pluralism, Eternal Unauthored Veda',
+    coreText: 'Mīmāṃsā-sūtra',
+    epistemology: 'Five or six, depending on the teacher',
+    metaphysics: 'The world is real, words and meanings belong together',
     pairedSchool: 'Uttara-Mīmāṃsā (Vedānta)',
     pairedSchoolId: 'vedanta',
     explanation: [
-      'Pūrva-Mīmāṃsā is the school of hermeneutics, semantic interpretation, and ritual duty. Founded by the sage Jaimini, it focuses entirely on the exegesis of the Karma-kāṇḍa (the action/ritual portion of the Vedas). It seeks to establish the eternal and absolute authority of the Veda.',
-      'Unlike other schools, Mīmāṃsā does not focus on a creator God. Instead, it posits that the Veda is eternal and unauthored (apauruṣeya), and that performing the prescribed Vedic sacrifices creates an unseen force (apūrva) that automatically yields results. It developed highly sophisticated theories of grammar, semantics, and sentence meaning.'
+      'Mīmāṃsā deals with the older part of the Veda, the part about action. Thousands of instructions, some unclear, some contradictory. Its answer isn’t “just believe”, but “read carefully”.',
+      'For this it built a tool kit. What’s the main sentence, what only praise? Is an exception meant? Does a word stand for more than itself, like the crow for everyone who steals curd?',
     ],
     keyConcepts: [
-      { name: 'Dharma (Duty/Ritual)', deva: 'धर्म', desc: 'The moral and ritual injunctions commanded by the Veda, which must be performed for their own sake.' },
-      { name: 'Apūrva (Unseen Efficacy)', deva: 'अपूर्व', desc: 'The unique causal link or moral residue that connects a completed ritual to its future fruit/result.' },
-      { name: 'Apauruṣeyatva (Unauthored Nature)', deva: 'अपौरुषेयत्व', desc: 'The doctrine that the Veda is eternal, uncreated by any human or divine agency, and thus free from error.' }
+      { name: 'Dharma through words', deva: 'चोदना', desc: 'What one ought to do can’t be seen. Only an instruction tells us.' },
+      { name: 'No author', deva: 'अपौरुषेय', desc: 'The Veda was composed by nobody. So there’s nobody who could have been mistaken.' },
+      { name: 'Unseen effect', deva: 'अपूर्व', desc: 'The sacrifice is over today, its fruit comes later. What bridges the gap is called apūrva.' },
     ],
     majorWorks: [
-      { name: 'Mīmāṃsā-sūtra', author: 'Jaimini', desc: 'The massive collection of sūtras analyzing Vedic commands and syntax.' },
-      { name: 'Śābara-bhāṣya', author: 'Śabara', desc: 'The monumental commentary that serves as the basis for all later Mīmāṃsā schools.' }
+      { name: 'Mīmāṃsā-sūtra', author: 'Jaimini', desc: 'More than nine hundred topics.' },
+      { name: 'Śābara-bhāṣya', author: 'Śabara', desc: 'The commentary on which all others build.' },
+      { name: 'Śloka-vārttika', author: 'Kumārila Bhaṭṭa', desc: 'Sharp arguments in verse, 7th century.' },
     ],
     verse: {
       deva: 'अथातो धर्मजिज्ञासा ।\nचोदनालक्षणोऽर्थो धर्मः ॥',
       translit: 'athāto dharmajijñāsā |\ncodanālakṣaṇo\'rtho dharmaḥ ||',
-      trans: 'Now, therefore, the desire to know Dharma. Dharma is that beneficial purpose which is characterized by Vedic injunctions.',
-      cite: 'Mīmāṃsā-sūtras · 1.1.1 – 1.1.2'
-    }
+      trans: 'Now, therefore, the wish to know dharma. Dharma is what is good and is made known by an instruction.',
+      cite: 'Mīmāṃsā-sūtras · 1.1.1 – 1.1.2',
+    },
   },
   vedanta: {
     id: 'vedanta',
     title: 'Vedānta',
     deva: 'वेदान्त',
     founder: 'Bādarāyaṇa',
-    coreText: 'Brahma-sūtras',
-    epistemology: '6 Valid Means (in Advaita)',
-    metaphysics: 'Non-dualism / Qualified Non-dualism / Dualism',
+    coreText: 'Brahma-sūtra',
+    epistemology: 'Up to six, the Upaniṣads above all',
+    metaphysics: 'Brahman is the ground of everything. How we relate to it is disputed',
     pairedSchool: 'Pūrva-Mīmāṃsā',
     pairedSchoolId: 'mimamsa',
     explanation: [
-      'Vedānta (literally "the end of the Veda") is the school that systematizes the philosophical teachings of the Upaniṣads. Based on the Brahma-sūtras of Bādarāyaṇa, it turns away from outer ritual toward the nature of ultimate reality (Brahman) and the self (Ātman).',
-      'Vedānta split into three major classical streams based on different commentaries on the same source texts: Advaita (Non-dualism of Śaṅkara), Viśiṣṭādvaita (Qualified Non-dualism of Rāmānuja), and Dvaita (Dualism of Madhva). It remains the dominant philosophical lineage of modern Hinduism.'
+      'Vedānta means “end of the Veda”, that is, the Upaniṣads, and also what the Veda aims at. The Brahma-sūtra tries to show that all those texts speak of the same thing.',
+      'The sūtras are so short that each great teacher could read them in his own way. Is the soul the same as Brahman, a part of it, or something else entirely? From this one question a whole family of schools grew.',
     ],
     keyConcepts: [
-      { name: 'Prasthanatrayī (Triple Foundation)', deva: 'प्रस्थानत्रयी', desc: 'The three authoritative sources of Vedānta: the Upaniṣads (Śruti), the Brahma-sūtras (Nyāya), and the Bhagavad Gītā (Smṛti).' },
-      { name: 'Brahman & Ātman', deva: 'ब्रह्म-आत्मन्', desc: 'The ultimate, unchanging reality (Brahman) and the individual self (Ātman) whose relationship defines the different sub-schools.' },
-      { name: 'Māyā (Cosmic Illusion)', deva: 'माया', desc: 'The power of illusion that makes the singular Brahman appear as the diverse, material universe (central to Advaita).' }
+      { name: 'Brahman', deva: 'ब्रह्मन्', desc: 'That from which everything comes, in which it lives, into which it returns.' },
+      { name: 'Ātman', deva: 'आत्मन्', desc: 'The self. Its relation to Brahman is the great point at issue.' },
+      { name: 'Three foundations', deva: 'प्रस्थानत्रयी', desc: 'Upaniṣads, Brahma-sūtra, Bhagavad-gītā.' },
     ],
     majorWorks: [
-      { name: 'Brahma-sūtras', author: 'Bādarāyaṇa', desc: 'The concise, enigmatic sūtras that summarize the teachings of the Upaniṣads.' },
-      { name: 'Śārīraka-bhāṣya', author: 'Adi Śaṅkara', desc: 'The classic Advaita commentary that established non-dualism as a major philosophical force.' }
+      { name: 'Brahma-sūtra', author: 'Bādarāyaṇa', desc: '555 sūtras in four chapters (the count varies a little).' },
+      { name: 'Brahma-sūtra-bhāṣya', author: 'Śaṅkara', desc: 'The oldest surviving commentary.' },
+      { name: 'Śrī-bhāṣya', author: 'Rāmānuja', desc: 'The great counter-proposal.' },
     ],
     verse: {
       deva: 'अथातो ब्रह्मजिज्ञासा ।\nजन्माद्यस्य यतः ॥',
       translit: 'athāto brahmajijñāsā |\njanmādyasya yataḥ ||',
-      trans: 'Now, therefore, the desire to know Brahman. Brahman is that from which the origin, sustenance, and dissolution of this universe proceed.',
-      cite: 'Brahma-sūtras · 1.1.1 – 1.1.2'
-    }
+      trans: 'Now, therefore, the wish to know Brahman. It is that from which come the birth, life and end of this world.',
+      cite: 'Brahma-sūtras · 1.1.1 – 1.1.2',
+    },
   }
 };
