@@ -146,213 +146,263 @@ Shall we take one “only” out of our talking today?`,
 
   '/language-philosophy/': {
     mr: {
-      title: 'शब्ददर्शन: भाषेचं तत्त्वज्ञान',
-      tagline: 'व्याकरणाला मोक्षाचा मार्ग मानणारी जगातली एकमेव परंपरा.',
-      body: `व्याकरण हा शाळेतला सर्वात कंटाळवाणा विषय, असं आपल्यापैकी अनेकांना वाटतं. पण भारतात व्याकरणाने तत्त्वज्ञानाचं एक शिखर गाठलं.
+      title: 'भाषेचं तत्त्वज्ञान',
+      tagline: 'शब्द नेमका ऐकलात कधी?',
+      body: `"*दिवा*" म्हणा. 🪔
 
-सुमारे चार हजार सूत्रांत संपूर्ण संस्कृत भाषा बसवणारे *पाणिनी* हे अभ्यासकांच्या मते या परंपरेचे मूळ. त्यांच्यावर *कात्यायन* आणि *पतञ्जली* यांनी भर घातली. आधुनिक भाषाशास्त्रज्ञ ब्लूमफील्ड यांनी पाणिनीच्या व्याकरणाला "मानवी बुद्धीच्या महान स्मारकांपैकी एक" म्हटलं होतं.
+"वा" येईपर्यंत "दि" हवेत विरून गेलेला असतो. दोन्ही एकदम कधीच ऐकू येत नाहीत. मग *"दिवा" ऐकलात कधी?* 🤔
 
-पुढे *भर्तृहरी* यांनी *वाक्यपदीय* ग्रंथात एक धाडसी कल्पना मांडली: अंतिम सत्य हे स्वतः "शब्द" स्वरूप आहे, *शब्दब्रह्म*. अर्थ आपल्याला तुकड्यातुकड्याने नाही, तर एका क्षणी संपूर्ण उमगतो, ज्याला *स्फोट* म्हणतात. आणि शुद्ध भाषा हीच आत्म्याची साधना आहे.
+अर्थ नेमका कुठे असतो?
 
-या विभागात तुम्हाला भेटतील: भर्तृहरी आणि वाक्यपदीय, शब्दब्रह्म आणि स्फोट, मोक्षाचा मार्ग म्हणून व्याकरण, पतञ्जलीचं *महाभाष्य* आणि वैयाकरणांचा पुढचा वारसा.
+🔊 ध्वनीत? ते तर विरले.
+🧱 शब्दात? "आण!" ... पण *काय* आण?
+💬 वाक्यात? "गाय आण!" आता कळलं.
+💥 की एका *क्षणात?* आधी काहीच नाही, आणि मग एकदम सगळं!
 
-हे का महत्त्वाचं? कारण आपण विचार करतो तो शब्दांतच. शब्द म्हणजे नेमकं काय, हा प्रश्न मुळात सगळ्यांच्या आधीचा आहे.`,
-      thought: 'शब्द सुचण्यापूर्वी तुमच्या मनात कल्पना असते का, की शब्दांतूनच कल्पना घडते?',
+हजारो वर्षांपूर्वी भारतातल्या *व्याकरणकारांनी* हे प्रश्न विचारले. त्या उमलणाऱ्या क्षणाला त्यांनी नाव दिलं: *स्फोट.*
+
+शाळेत आपल्याला व्याकरण म्हणजे फक्त नियम वाटायचे. इथे मात्र व्याकरणातून थेट *ब्रह्मापर्यंत* पोहोचलेली माणसं भेटतील! 😄
+
+पुढचे पाच दिवस त्यांच्यासोबत.`,
+      thought: 'एखादा विनोद "एकदम" कळतो, तेव्हा नेमकं काय होतं?',
     },
     en: {
-      title: 'Philosophy of Language',
-      tagline: 'The one tradition that made grammar a path to liberation.',
-      body: `Grammar is the dullest subject at school, or so many of us feel. In India it climbed to the summit of philosophy.
+      title: 'Philosophy of language',
+      tagline: 'When exactly did you hear the word?',
+      body: `Say *“lamp”.* 🪔
 
-*Pāṇini* fitted the whole Sanskrit language into about four thousand compact rules, and scholars treat him as the root of this tradition. *Kātyāyana* and *Patañjali* built on him. The American linguist Leonard Bloomfield called Pāṇini's grammar one of the greatest monuments of human intelligence.
+By the time you reach the “p”, the “l” has faded away. You never hear both at once. So *when did you hear “lamp”?* 🤔
 
-Later *Bhartṛhari*, in his *Vākyapadīya*, made a bold claim: ultimate reality is itself of the nature of the Word, *śabda-brahman*. Meaning is not grasped piece by piece but whole, in one flash, called *sphoṭa*. And correct speech is itself a discipline of the spirit.
+Where exactly is the meaning?
 
-Here you will meet Bhartṛhari and the Vākyapadīya, śabda-brahman and sphoṭa, grammar as a path to liberation, Patañjali's *Mahābhāṣya*, and the long legacy of the grammarians.
+🔊 In the sound? It’s gone.
+🧱 In the word? “Bring!” ... but bring *what?*
+💬 In the sentence? “Bring the cow!” Now I’ve got it.
+💥 Or in a *flash?* First nothing, and then all at once everything!
 
-Why does it matter? Because we think in words. The question "what is a word, and what is meaning?" sits underneath every other question.`,
-      thought: 'Before words come to you, is there already an idea in your mind, or do the words create the idea?',
+It was India’s *grammarians* who asked these questions long ago. They gave that moment a name: *sphoṭa*, bursting open.
+
+At school we thought grammar was nothing but rules. Here you’ll meet people whom grammar led all the way to *Brahman!* 😄
+
+Five days in their company.`,
+      thought: 'What actually happens in the moment when you suddenly get a joke?',
     },
   },
+
 
   '/language-philosophy/bhartrihari/': {
     mr: {
-      title: 'भर्तृहरी आणि वाक्यपदीय',
-      tagline: 'जिथे जग म्हणजे शब्दाचंच रूप मानलं गेलं.',
-      body: `अनादिनिधनं ब्रह्म शब्दतत्त्वं यदक्षरम् ।
-विवर्ततेऽर्थभावेन प्रक्रिया जगतो यतः ॥
+      title: 'भर्तृहरी',
+      tagline: 'मोराच्या अंड्यात रंग कुठे असतात?',
+      body: `🥚 मोराचं अंडं फोडलं, तर आत काय दिसेल? एक पारदर्शक रस. निळा नाही, हिरवा नाही, पिसं तर नाहीतच.
 
-"अनादी आणि अनंत ब्रह्म, ज्याचं सार शब्द आहे, तेच अर्थरूपाने भासतं आणि त्यातूनच जगाचा विस्तार होतो." हा *वाक्यपदीय* ग्रंथाचा पहिला श्लोक आहे. भर्तृहरी (सुमारे इसवी सनाचं पाचवं शतक) यांनी पाणिनी-पतञ्जलींच्या तांत्रिक व्याकरणाला थेट तत्त्वज्ञानाचं रूप दिलं.
+आणि तरी त्यातूनच येतो *अख्खा मोर!* 🦚
 
-ग्रंथाचे तीन भाग आहेत: *ब्रह्मकाण्ड* (शब्दब्रह्म), *वाक्यकाण्ड* (वाक्य) आणि *पदकाण्ड* (पदं).
+भर्तृहरींच्या परंपरेतली ही उपमा. आपला *विचार* असाच असतो, बोलण्याआधी. सगळं असतं, पण वेगवेगळं नसतं. मग तोंड उघडलं, की शब्दामागून शब्द, *पिसारा फुलतो.*
 
-त्यांची एक सुंदर कल्पना म्हणजे वाणीचे तीन स्तर:
-1️⃣ *वैखरी*: बोललेली, कानावर पडणारी वाणी.
-2️⃣ *मध्यमा*: मनातल्या मनात बोललेला शब्द.
-3️⃣ *पश्यन्ती*: शब्दाचं उगमस्थान, अजून विभागलेलं नसलेलं.
+ऐकणाऱ्याचं उलटं. शब्दामागून शब्द कानावर पडतात, आणि मग... 💡 *एकदम कळतं.*
 
-आपण काही बोलण्याआधी मनात "काय सांगायचंय" याची एक अस्पष्ट जाणीव असते. ती आणि प्रत्यक्ष शब्द यांच्यातला प्रवास या कल्पनेत पकडला आहे. पुढे ही त्रिस्तरीय कल्पना तंत्र आणि काश्मीर शैवदर्शनात खोलवर गेली.
+ते म्हणतात, आपण वाक्याची *बेरीज* करत नाही. वाक्य आपल्याला *उमजतं.*
 
-(हे व्याकरणकार भर्तृहरी सामान्यतः नीतिशतक-शृंगारशतक-वैराग्यशतक लिहिणाऱ्या कवी भर्तृहरीपेक्षा वेगळे मानले जातात.)`,
-      thought: 'एखादी गोष्ट तुमच्या मनात स्पष्ट असते, पण शब्दांत सांगताना अडखळता, तेव्हा नेमकं काय घडत असतं?',
+म्हणून तर कधी म्हणतो ना, "मला कळतंय, पण *सांगता येत नाही!*" 😅 अंडं आहे, पिसारा अजून फुलायचाय.`,
+      thought: 'असं काय आहे, जे तुम्हाला पक्कं कळतं, पण शब्दांत मांडता येत नाही?',
     },
     en: {
-      title: 'Bhartṛhari & the Vākyapadīya',
-      tagline: 'Where the world itself is seen as the appearance of the Word.',
-      body: `अनादिनिधनं ब्रह्म शब्दतत्त्वं यदक्षरम् ।
-विवर्ततेऽर्थभावेन प्रक्रिया जगतो यतः ॥
+      title: 'Bhartṛhari',
+      tagline: 'Where are the colours in a peacock’s egg?',
+      body: `🥚 If you cracked open a peacock’s egg, what would you see? A clear fluid. No blue, no green, and certainly no feathers.
 
-"The Brahman without beginning or end, whose essence is the Word, the imperishable: it appears as objects, and from it the world unfolds." This is the opening verse of the *Vākyapadīya*. Its author *Bhartṛhari* (about the 5th century CE) took the technical grammar of Pāṇini and Patañjali and turned it into metaphysics.
+And yet *a whole peacock* comes out of it! 🦚
 
-The work has three books: the *Brahma-kāṇḍa* (the Word-Absolute), the *Vākya-kāṇḍa* (the sentence) and the *Pada-kāṇḍa* (words).
+The picture comes from Bhartṛhari’s tradition. A *thought* is like that before you speak. It’s all there, only not apart. Then you open your mouth, and word by word *the tail unfolds.*
 
-One lovely idea is the three levels of speech:
-1️⃣ *Vaikharī*: audible, spoken speech.
-2️⃣ *Madhyamā*: the word held in the mind.
-3️⃣ *Paśyantī*: the "seeing" word, speech at its source, not yet divided.
+For the listener it’s the other way round. Word after word reaches the ear, and then... 💡 *it all falls into place.*
 
-Before we say anything, there is a vague sense of "what I want to say". This scheme catches the journey from that sense to actual sound. It later travelled deep into Tantra and Kashmir Śaivism.
+We don’t *add up* a sentence, he says. It *dawns* on us.
 
-(This grammarian Bhartṛhari is usually held to be a different person from the poet of the Nīti, Śṛṅgāra and Vairāgya śatakas.)`,
-      thought: 'When you know something clearly but stumble finding words for it, what exactly is happening in between?',
+That’s why we sometimes say: “I know it, I just *can’t put it into words!*” 😅 The egg is there, the tail hasn’t opened yet.`,
+      thought: 'What do you know for certain but can’t put into words?',
     },
   },
+
 
   '/language-philosophy/shabda-brahman/': {
     mr: {
-      title: 'शब्दब्रह्म आणि स्फोट',
-      tagline: 'अर्थ अक्षरांनी येत नाही; अक्षरांनंतर एका झलकेत उमगतो.',
-      body: `"गाय" हा शब्द ऐकताना तुम्ही काय ऐकता? प्रथम "गा", मग "य". पण "गा" ऐकू येईपर्यंत "य" आलेलाच नसतो, आणि "य" येताच "गा" विरलेला असतो. तरी तुम्हाला अर्थ एकाच वेळी, संपूर्ण उमगतो. हे कसं?
+      title: 'शब्दब्रह्म',
+      tagline: 'तारे तेच, चित्रं वेगळी',
+      body: `रात्री उत्तरेकडे पाहा. सात ठळक तारे. ✨
 
-भर्तृहरींचं उत्तर: अर्थ त्या विरणाऱ्या ध्वनींमध्ये राहत नाही. ध्वनी हळूहळू एका अखंड अर्थपूर्णतेला प्रकट करतात. तिला म्हणतात *स्फोट* ("उसळून प्रकट होणारा"). शेवटचा ध्वनी संपताच ती मनात झळाळून येते. त्या झलकेला *प्रतिभा* म्हणतात.
+🇮🇳 आपल्याला दिसतात *सप्तर्षी.*
+🇺🇸 अमेरिकेत दिसते *मोठी डाव.*
+🇬🇧 इंग्लंडमध्ये *नांगर.*
 
-त्यांची दुसरी कल्पना *शब्दाद्वैत*:
+तारे तेच! मग फरक कुठे आहे? *नावात.*
 
-न सोऽस्ति प्रत्ययो लोके यः शब्दानुगमादृते ।
-अनुविद्धमिव ज्ञानं सर्वं शब्देन भासते ॥
+आता एक प्रयोग. 🧪 डोळे मिटा, आणि कशाचाही विचार करा, पण *एकही शब्द मनात येऊ द्यायचा नाही.*
 
-"जगात असं कोणतंही ज्ञान नाही जे शब्दाच्या अनुगमनाशिवाय आहे. सगळं ज्ञान जणू शब्दाने गुंफलेलं दिसतं." म्हणजे भाषा ही विचारावर बाहेरून चढवलेली गोष्ट नाही, ती विचाराचंच माध्यम आहे.
+जमलं? 😄
 
-स्फोटवादावर मीमांसक आणि नैयायिक शतकानुशतकं वाद घालत राहिले. भारतीय तत्त्वज्ञानातल्या सर्वात खोल वादांपैकी हा एक.`,
-      thought: 'एखादं वाक्य ऐकताना तुम्हाला अर्थ शब्दाशब्दाने कळतो, की शेवटी एकदम उमगतो?',
+भर्तृहरी म्हणतात: *"शब्दाची सोबत नाही, असा विचारच नाही."* शब्द ही वस्तूवर चिकटवलेली चिठ्ठी नाही. ज्या *उजेडात* ती वस्तू दिसते, तो उजेडच शब्द. 💡
+
+बौद्ध दिङ्नाग लगेच उठतात: "थांबा! आधी फक्त *दिसतं.* नाव आपण नंतर देतो."
+
+बरोबर कोण? सूर्यास्त पाहताना, गाणं ऐकताना... तुम्हीच ठरवा. 🌅`,
+      thought: 'असा कोणता क्षण होता, जिथे तुमच्याकडे शब्दच नव्हते?',
     },
     en: {
-      title: 'Śabda-brahman & Sphoṭa',
-      tagline: 'Meaning does not come letter by letter; it flashes whole when the sounds end.',
-      body: `What do you actually hear when someone says "gauḥ" (cow)? First "g", then "au", then "ḥ". But when "au" arrives, "g" has already vanished. Yet you grasp one complete meaning. How?
+      title: 'Śabda-brahman',
+      tagline: 'The same stars, different pictures',
+      body: `Look north at night. Seven bright stars. ✨
 
-Bhartṛhari's answer: the meaning does not live in the vanishing sounds. They gradually reveal a single, partless whole of meaning, called *sphoṭa* ("bursting forth"). When the last sound falls, it bursts upon the mind in a flash of understanding, the *pratibhā*.
+🇮🇳 In India people see *seven sages.*
+🇺🇸 In America *a big dipper.*
+🇬🇧 In England *a plough.*
 
-His second idea is *śabdādvaita*:
+The stars are the same! So where’s the difference? *In the name.*
 
-न सोऽस्ति प्रत्ययो लोके यः शब्दानुगमादृते ।
-अनुविद्धमिव ज्ञानं सर्वं शब्देन भासते ॥
+Now an experiment. 🧪 Close your eyes and think of anything at all, but *don’t let a single word come up.*
 
-"There is no cognition in the world free of the word; all knowledge shines as if interwoven with language." Language, in other words, is not laid over thought from outside. It is the very medium of thought.
+Did it work? 😄
 
-The sphoṭa doctrine was contested for centuries by the Mīmāṃsakas and Naiyāyikas, in one of the deepest debates in Indian philosophy.`,
-      thought: 'When you hear a sentence, do you understand it word by word, or does the meaning arrive all at once at the end?',
+Bhartṛhari says: *“There’s no thought without a word going along with it.”* The word isn’t a label stuck on a thing. It is the *light* in which you see the thing. 💡
+
+Dignāga the Buddhist jumps up: “Wait! At first we simply *see.* The name comes later.”
+
+Who’s right? Watching a sunset, listening to a song... decide for yourself. 🌅`,
+      thought: 'When did you have a moment for which there were simply no words?',
     },
   },
+
 
   '/language-philosophy/grammar-liberation/': {
     mr: {
-      title: 'मोक्षाचा मार्ग म्हणून व्याकरण',
-      tagline: 'शब्द शुद्ध, तर मन शुद्ध.',
-      body: `व्याकरण शिकल्याने मोक्ष? ऐकायला विचित्र, पण भारतीय वैयाकरणांनी हे अगदी गंभीरपणे मांडलं.
+      title: 'व्याकरणातून मोक्ष',
+      tagline: 'व्याकरणाने मोक्ष? खरंच?',
+      body: `शाळेत व्याकरणाच्या तासाला *सुटका कधी होईल*, याची वाट बघायचो. 😅 भर्तृहरी म्हणतात, *व्याकरण हीच सुटका आहे!*
 
-तद्द्वारमपवर्गस्य वाङ्मलानां चिकित्सितम् ।
-पवित्रं सर्वविद्यानामधिविद्यं प्रकाशते ॥ (वाक्यपदीय १.१४)
+कसं? वाणीची शिडी उतरा:
 
-"ते मोक्षाचं द्वार आहे, वाणीच्या दोषांचं औषध आहे, सर्व विद्यांना पवित्र करणारी, श्रेष्ठ विद्या आहे."
+🗣️ *वैखरी:* मोठ्याने बोललेला शब्द.
+🤫 *मध्यमा:* मनातल्या मनातला शब्द. (आत्ता हे वाचताय ना, तोच!)
+👁️ *पश्यन्ती:* शब्दांआधीचा विचार. अख्खा, भाषेविना.
+🌌 आणि त्याखाली... *शांतता.*
 
-तर्क असा: जर वास्तव शब्दस्वरूप आहे, तर शब्द नीट जाणणं आणि वापरणं म्हणजे वास्तवाशी सुसंवाद साधणं. म्हणूनच शुद्ध शब्द आणि अपशब्द यांतला फरक त्यांनी इतका महत्त्वाचा मानला. तो पांडित्याचा हट्ट नव्हता, तर एक प्रकारची आध्यात्मिक स्वच्छता होती.
+पुढे संतांनी याला *परा वाणी* म्हटलं. "परा, पश्यन्ती, मध्यमा, वैखरी" ही नावं कीर्तनात ऐकली असतील!
 
-पतञ्जलींच्या महाभाष्यात एक रोचक कथा आहे. असुरांनी युद्धात "हेऽरयः" च्या जागी चुकीचं "हेलयो" उच्चारलं, आणि ते पराभूत झाले, असं तिथे म्हटलं आहे. शब्दाची चूक पराजयाचं कारण ठरते, अशा अर्थाचं हे उदाहरण आहे.
+वैद्य शरीराचा मळ काढतो. व्याकरण *वाणीचा* मळ काढतं: निष्काळजी, खोटं, दुखावणारं बोलणं.
 
-आतल्या बाजूने शब्दामागच्या मूळ शब्दतत्त्वावर स्थिर होण्याची साधना म्हणजे *शब्दपूर्वयोग*. म्हणजे व्याकरण आतल्या योगात बदलतं.`,
-      thought: 'तुम्ही बोलण्याआधी शब्द क्षणभर तपासता का? बोलण्याचा आपल्या मनावर काय परिणाम होतो?',
+आज एक गंमत: रागाचा मेसेज टाइप झाला, की पाठवण्याआधी *एक पायरी खाली उतरा.* नेमकं काय म्हणायचंय मला? 📱`,
+      thought: 'पाठवण्याआधी थांबलात आणि बरं झालं, असा कोणता मेसेज आठवतो?',
     },
     en: {
-      title: 'Grammar as a Path to Mokṣa',
-      tagline: 'Purify the word and you purify the mind.',
-      body: `Liberation through grammar? It sounds odd, but India's grammarians argued it in all seriousness.
+      title: 'Grammar as liberation',
+      tagline: 'Freedom through grammar? Really?',
+      body: `In grammar lessons we used to wait for the bell to *set us free.* 😅 Bhartṛhari says: *grammar is what sets you free!*
 
-तद्द्वारमपवर्गस्य वाङ्मलानां चिकित्सितम् ।
-पवित्रं सर्वविद्यानामधिविद्यं प्रकाशते ॥ (Vākyapadīya 1.14)
+How? Climb down the ladder of speech:
 
-"It is the doorway to liberation, the cure for the impurities of speech, the purifier of all knowledge: the supreme science shines forth."
+🗣️ *Vaikharī:* the word said aloud.
+🤫 *Madhyamā:* the word in your head. (The very one you’re reading with now!)
+👁️ *Paśyantī:* the thought before the words. Whole, without language.
+🌌 And below that... *silence.*
 
-The reasoning is direct. If reality is of the nature of the Word, then to know and use words rightly is to come into accord with reality itself. That is why the grammarians took the line between the correct word (*śabda*) and the corrupt form (*apaśabda*) so seriously. It was not pedantry but a kind of spiritual hygiene.
+Later the saints called it *parā.* Whoever has listened to Marathi kīrtans knows all four names.
 
-Patañjali's *Mahābhāṣya* even has a story: the *asuras* were defeated because they mispronounced a word in battle, saying "helayo" for "he 'rayaḥ". A slip of speech becomes a lost war.
+A physician cleans the body. Grammar cleans *speech:* of what is careless, false or hurtful.
 
-Turned inward, the same discipline is *śabda-pūrva-yoga*: resting in the Word that underlies all speech. Grammar becomes yoga.`,
-      thought: 'Do you ever weigh your words before speaking, and what does the way you speak do to your own mind?',
+Something to try today: when you’ve typed an angry message, *go one step down* before you send it. What do I really want to say? 📱`,
+      thought: 'Which message are you glad you never sent?',
     },
   },
+
 
   '/language-philosophy/mahabhashya/': {
     mr: {
-      title: 'पतञ्जलीचं महाभाष्य',
-      tagline: 'व्याकरणाचं "महान भाष्य", जे चर्चेतून तत्त्वज्ञान उलगडतं.',
-      body: `या ग्रंथाची सुरुवातच अशी आहे: *अथ शब्दानुशासनम्*, "आता शब्दांचं अनुशासन." पतञ्जली (सुमारे इसवी सनापूर्वी दुसरं शतक) यांचं *महाभाष्य* हे पाणिनींच्या सूत्रांवर आणि कात्यायनांच्या वार्त्तिकांवरचं भाष्य आहे. तिघांना मिळून *त्रिमुनी* म्हणतात, आणि व्याकरणात नंतरच्याचं मत अधिक प्रमाण मानलं जातं.
+      title: 'महाभाष्य',
+      tagline: 'व्याकरणकार आणि गाडीवान',
+      body: `पंडित गाडीवानाला विचारतात, "या रथाचा *प्रवेता* कोण?"
 
-पण हे कोरडं टिपण नाही. आक्षेप आणि उत्तर, अशा जिवंत संवादाच्या शैलीत ते लिहिलेलं आहे. आणि काही रंजक झलकही मिळतात. अभ्यासकांच्या मते, "इथे आम्ही पुष्यमित्रासाठी यज्ञ करत आहोत" असा उल्लेख त्यात येतो, आणि ग्रीकांनी साकेतला वेढा घातल्याचाही. यावरूनच त्याचा काळ ठरवला जातो.
+गाडीवान: "मी *प्राजिता* आहे." 🐂
 
-पहिल्या भागात, *पस्पशाह्निक*, "व्याकरण का शिकावं?" या प्रश्नाचं उत्तर दिलं आहे. शब्द आणि अर्थाचं नातं नित्य आहे, आणि शब्द निर्माण केलेला नसून कायम आहे, असे युक्तिवाद तिथे येतात. आणि हे प्रसिद्ध वचन:
+"चूक! व्याकरणानुसार प्राजिता होत नाही!"
 
-एकः शब्दः सम्यग्ज्ञातः सुप्रयुक्तः स्वर्गे लोके च कामधुग् भवति ।
-"नीट जाणलेला आणि योग्य रीतीने वापरलेला एक शब्द स्वर्गात आणि इथे इच्छा पूर्ण करणाऱ्या कामधेनूसारखा ठरतो."
+"महाराज, तुम्हाला *नियम* माहीत आहेत, पण *चालतं काय* ते नाही. लोक असंच म्हणतात!" 😎
 
-भर्तृहरींच्या तत्त्वज्ञानाची बीजं या ग्रंथातच आहेत.`,
-      thought: 'तुमच्या आयुष्यातला असा कोणता एक योग्य वेळी, योग्य रीतीने उच्चारलेला शब्द आहे, ज्याने खूप काही बदललं?',
+ही गोष्ट सांगतात कोण? स्वतः *पतंजली,* व्याकरणाच्या सर्वांत मोठ्या ग्रंथात, सव्वादोन हजार वर्षांपूर्वी. आणि जिंकवतात *गाडीवानाला!*
+
+त्यांचं आणखी एक वाक्य: *"मडकं हवं तर लोक कुंभाराकडे जातात. शब्द हवा म्हणून व्याकरणकाराकडे कोणी जात नाही."* 🏺
+
+भाषा पंडित बनवत नाहीत. *लोक* बनवतात. पंडितांनी नीट ऐकायचं असतं.
+
+पुढच्या वेळी कोणी तुमचं मराठी सुधारायला आलं, तर हा गाडीवान आठवा! 😄`,
+      thought: 'तुमच्या घरातला किंवा गावाकडचा असा कोणता शब्द आहे, जो पुस्तकात सापडणार नाही?',
     },
     en: {
-      title: 'Patañjali’s Mahābhāṣya',
-      tagline: 'The "great commentary" that argues philosophy out of grammar.',
-      body: `The book opens with the words *atha śabdānuśāsanam*: "Now, the exposition of words." Patañjali's *Mahābhāṣya* (about the 2nd century BCE) is the commentary on Pāṇini's rules and Kātyāyana's critical notes. The three together are the *trimuni*, "three sages", and in grammar the later authority outranks the earlier.
+      title: 'Mahābhāṣya',
+      tagline: 'The grammarian and the carter',
+      body: `A scholar asks a carter: “Who is the *pravetā*, the driver, of this chariot?”
 
-But it is no dry gloss. It is written as a lively dialogue of objection and reply. It also carries glimpses of its own age. Scholars point to a passage about performing a sacrifice for Puṣyamitra, and another about the Greeks besieging Sāketa, which help date it.
+The carter: “I’m the *prājitā.*” 🐂
 
-Its first section, the *Paspaśāhnika*, asks why one should study grammar at all. The answers argue that word and meaning are bound eternally (*nitya*), and that śabda is permanent rather than made. And here is the famous line:
+“Wrong! By the rules of grammar there’s no such word!”
 
-एकः शब्दः सम्यग्ज्ञातः सुप्रयुक्तः स्वर्गे लोके च कामधुग् भवति ।
-"A single word, perfectly understood and rightly used, becomes a wish-granting cow in heaven and on earth."
+“Sir, you know the *rules*, but not *what people say.* And this is what they say!” 😎
 
-The seeds of Bhartṛhari's philosophy are already here.`,
-      thought: 'Which single, well-timed word in your own life changed a great deal?',
+And who tells this story? *Patañjali* himself, in the greatest book of grammar, some 2,150 years ago. And he lets *the carter win!*
+
+Another sentence of his: *“If you need a pot, you go to the potter. Nobody goes to a grammarian because he needs a word.”* 🏺
+
+Scholars don’t make language. *People* do. The scholar’s job is to listen well.
+
+Next time somebody corrects the way you speak, think of the carter! 😄`,
+      thought: 'Which word from your family or village will never be found in a book?',
     },
   },
+
 
   '/language-philosophy/vaiyakarana-legacy/': {
     mr: {
-      title: 'वैयाकरणांचा वारसा',
-      tagline: 'एका ध्वनीमुळे "स्वजन" "श्वजन" होऊ शकतो.',
-      body: `यद्यपि बहु नाधीषे तथापि पठ पुत्र व्याकरणम् ।
-स्वजनो श्वजनो मा भूत् सकलं शकलं सकृत् शकृत् ॥
+      title: 'व्याकरणकारांचा वारसा',
+      tagline: 'नातेवाइकाचा कुत्रा झाला!',
+      body: `*स्वजन* म्हणजे नातेवाईक. 👨‍👩‍👧
+*श्वजन* म्हणजे कुत्रा! 🐕
 
-एक जुना सुभाषित सांगतो: "मुला, इतर काही कमी शिकलास तरी चालेल, पण व्याकरण शिक. नाहीतर *स्वजन* (आपले) *श्वजन* (कुत्रे) होतील, *सकल* (सगळं) *शकल* (तुकडा), आणि *सकृत्* (एकदा) *शकृत्* (शेण)." शब्दांच्या जरा जरा बदलामुळे अर्थाचा किती अनर्थ होतो, याची ही हलकीफुलकी आठवण आहे.
+*सकल* म्हणजे सगळं, *शकल* म्हणजे तुकडा.
+*सकृत्* म्हणजे एकदा, आणि *शकृत्* म्हणजे... शेण! 💩
 
-पण भर्तृहरींनंतर वैयाकरणांची परंपरा थांबली नाही. सतराव्या-अठराव्या शतकात *कौण्डभट्ट* आणि विशेषतः *नागेशभट्ट* यांनी *नव्य-व्याकरण* उभं केलं. नागेशांनी स्फोटाचा सिद्धांत तेव्हाच्या प्रबळ नव्य-न्यायाच्या विरुद्ध नव्या काटेकोरपणे मांडला.
+म्हणून एक जुना श्लोक सांगतो: *"मुला, बाकी काही नाही शिकलास तरी चालेल, पण व्याकरण शिक!"* 😂 लग्नपत्रिकेत "स" चा "श" झाला, तर काय होईल?
 
-आणि या कल्पना व्याकरणाबाहेर पसरल्या. काव्यशास्त्रातला *ध्वनी* सिद्धांत, अद्वैत वेदान्तातला *विवर्त*, आणि तंत्र आणि काश्मीर शैवदर्शनातला मंत्रविचार, यांच्यावर त्यांची छाप आहे. पाणिनींची व्याकरणपद्धत पुढे पाश्चात्त्य भाषाशास्त्राच्या अभ्यासकांनाही प्रेरक ठरली, असं मानलं जातं.`,
-      thought: 'एका शब्दाच्या चुकीमुळे किंवा चुकीच्या उच्चारामुळे तुमचा अर्थ कधी उलटा गेला आहे का?',
+पाणिनीची सूत्रं अडीच हजार वर्षं वाचली जातायत:
+📖 काशिका, सातवं शतक
+🌙 भट्टोजी दीक्षितांची कौमुदी, सतरावं शतक
+🪔 काशीचे नागेश भट्ट, मराठी घराण्यातले
+🌍 मग युरोप, अमेरिका, आणि आता संगणकतज्ज्ञ
+
+(आणि हो, "नासा म्हणतं संस्कृत संगणकासाठी सर्वोत्तम" हा मेसेज *खोटा* आहे. पाणिनीचं मोठेपण त्याशिवायही पुरेसं आहे. 🙏)`,
+      thought: 'तुमच्या बोलण्यातला किंवा टायपिंगमधला सर्वांत मजेशीर घोळ कोणता?',
     },
     en: {
-      title: 'The Grammarian Legacy',
-      tagline: 'One sound can turn a kinsman into a dog.',
-      body: `यद्यपि बहु नाधीषे तथापि पठ पुत्र व्याकरणम् ।
-स्वजनो श्वजनो मा भूत् सकलं शकलं सकृत् शकृत् ॥
+      title: 'The grammarians’ legacy',
+      tagline: 'How a relative became a dog',
+      body: `*Svajana* means a relative. 👨‍👩‍👧
+*Śvajana* means a dog! 🐕
 
-An old subhāṣita says: "My son, even if you study little else, study grammar, lest *svajana* (kinsman) become *śvajana* (a dog), *sakala* (whole) become *śakala* (a fragment), *sakṛt* (once) become *śakṛt* (dung)." It is a light-hearted reminder of how much can hang on a single sound.
+*Sakala* is the whole, *śakala* a splinter.
+*Sakṛt* means once, and *śakṛt* means... dung! 💩
 
-Yet the grammarians' philosophy did not stop with Bhartṛhari. In the 17th and 18th centuries it was reborn as *navya-vyākaraṇa*, the "new grammar", through *Kauṇḍa Bhaṭṭa* and above all *Nāgeśa Bhaṭṭa*. Nāgeśa restated the theory of sphoṭa with fresh rigour against the dominant Navya-Nyāya logicians.
+That’s why an old verse says: *“My son, you needn’t learn anything else, but do learn grammar!”* 😂 Imagine that one letter going wrong on a wedding invitation.
 
-And the ideas travelled far beyond grammar. The *dhvani* (suggestion) theory of poetics, the *vivarta* model of Advaita Vedānta and the mantra-theory of Tantra and Kashmir Śaivism all carry their mark. Pāṇini's method is also believed to have inspired students of Western linguistics.`,
-      thought: 'Has a single word, or a slip of the tongue, ever turned your meaning upside down?',
+People have been reading Pāṇini’s rules for two and a half thousand years:
+📖 the Kāśikā, 7th century
+🌙 Bhaṭṭoji Dīkṣita’s Kaumudī, 17th century
+🪔 Nāgeśa Bhaṭṭa in Varanasi, from a Marathi family
+🌍 then Europe, America, and by now computer scientists
+
+(And yes, the message “NASA says Sanskrit is the best language for computers” is *false.* Pāṇini is great enough without it. 🙏)`,
+      thought: 'What’s the funniest slip of the tongue or typing error you’ve ever made?',
     },
   },
+
 
   '/itihasa/': {
     mr: {

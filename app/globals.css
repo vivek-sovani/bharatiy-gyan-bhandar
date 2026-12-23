@@ -6036,6 +6036,35 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (max-width: 800px) { .rathkuthe-panel { min-height: 0; } }
 .hatti-panel { min-height: 10rem; }
 @media (max-width: 800px) { .hatti-panel { min-height: 0; } }
+.arthkuthe-svg, .morande-svg, .saptarshi-svg, .vachshidi-svg, .gauh-svg, .vachanpravah-svg { max-width: 26rem; }
+.morande-a { fill: #1f5f9e; }
+.morande-b { fill: #2f8f6b; }
+.morande-q { stroke: #6f9a4a; stroke-width: 3; }
+.saptarshi-l { fill: none; stroke: #e7c66b; stroke-width: 2.5; }
+.saptarshi-p { fill: #a9793f; }
+.saptarshi-s { fill: #fff6d8; }
+.saptarshi-r { fill: #d58a3a; }
+.vachshidi-a { fill: #d08a43; }
+.vachshidi-b { fill: #a8583a; }
+.vachshidi-c { fill: #6b3046; }
+.vachshidi-d { fill: #28304f; }
+.vachshidi-m { fill: #fffaf0; }
+.vachshidi-w { fill: none; stroke: #fffaf0; stroke-width: 3.5; stroke-linecap: round; }
+.gauh-w { fill: #fbf7ec; stroke: #a08d74; stroke-width: 1.5; }
+.gauh-t { font-family: var(--font-deva); font-size: 72px; fill: var(--maroon); }
+.vachanpravah-o { fill: #e9d3a6; }
+.arthkuthe-panel { min-height: 10rem; }
+@media (max-width: 800px) { .arthkuthe-panel { min-height: 0; } }
+.morande-panel { min-height: 10rem; }
+@media (max-width: 800px) { .morande-panel { min-height: 0; } }
+.saptarshi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .saptarshi-panel { min-height: 0; } }
+.vachshidi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vachshidi-panel { min-height: 0; } }
+.gauh-panel { min-height: 10rem; }
+@media (max-width: 800px) { .gauh-panel { min-height: 0; } }
+.vachanpravah-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vachanpravah-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

@@ -81,6 +81,11 @@ import RopeInTheDark from './RopeInTheDark';
 import FromTheTower from './FromTheTower';
 import FiveDifferences from './FiveDifferences';
 import SnakeAndItsCoil from './SnakeAndItsCoil';
+import PeacockEgg from './PeacockEgg';
+import SameSkyManyPictures from './SameSkyManyPictures';
+import LadderOfSpeech from './LadderOfSpeech';
+import WhatIsTheWordCow from './WhatIsTheWordCow';
+import RiverOfReaders from './RiverOfReaders';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -158,6 +163,11 @@ const GLANCES: Record<string, ReactNode> = {
   'vedanta-schools/vishishtadvaita': <FromTheTower />,
   'vedanta-schools/dvaita': <FiveDifferences />,
   'vedanta-schools/bhedabheda': <SnakeAndItsCoil />,
+  'language-philosophy/bhartrihari': <PeacockEgg />,
+  'language-philosophy/shabda-brahman': <SameSkyManyPictures />,
+  'language-philosophy/grammar-liberation': <LadderOfSpeech />,
+  'language-philosophy/mahabhashya': <WhatIsTheWordCow />,
+  'language-philosophy/vaiyakarana-legacy': <RiverOfReaders />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

@@ -14,6 +14,7 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import WhereDoesMeaningLive from './WhereDoesMeaningLive';
 import ThreeSayNo from './ThreeSayNo';
 import TwoCirclesOneSentence from './TwoCirclesOneSentence';
 import OnePotSixQuestions from './OnePotSixQuestions';
@@ -273,6 +274,7 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  'language-philosophy': <WhereDoesMeaningLive />,
   'nastika-darshanas': <ThreeSayNo />,
   'vedanta-schools': <TwoCirclesOneSentence />,
   darshanas: <OnePotSixQuestions />,
@@ -298,6 +300,7 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  'language-philosophy': { en: 'A small puzzle', mr: 'एक छोटे कोडे' },
   'nastika-darshanas': { en: 'Three schools', mr: 'तीन दर्शने' },
   'vedanta-schools': { en: 'Five teachers', mr: 'पाच आचार्य' },
   darshanas: { en: 'Six schools', mr: 'सहा दर्शने' },
