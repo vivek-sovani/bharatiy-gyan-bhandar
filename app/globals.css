@@ -6147,6 +6147,25 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (max-width: 800px) { .rajdin-panel { min-height: 0; } }
 .upay-panel { min-height: 10rem; }
 @media (max-width: 800px) { .upay-panel { min-height: 0; } }
+.lohastambh-svg, .patavar-svg { max-width: 24rem; }
+.lohastambh-ground { fill: #c9ab7c; }
+.lohastambh-iron { fill: #59544f; }
+.lohastambh-cap { fill: #46413d; }
+.lohastambh-lump { fill: #7a5a48; }
+.lohastambh-weld { fill: none; stroke: #e08a3c; stroke-width: 4; }
+.lohastambh-spark { stroke: #e08a3c; stroke-width: 4; stroke-linecap: round; }
+.lohastambh-text { stroke: #5b4636; stroke-width: 4; stroke-dasharray: 7 4; }
+.lohastambh-film { fill: #b5622f; }
+.lohastambh-drop { fill: #4f86a8; }
+.lohastambh-arm { fill: none; stroke: var(--maroon); stroke-width: 9; stroke-linecap: round; }
+.patavar-board { fill: #f3e6cb; }
+.patavar-grid { fill: none; stroke: #8c6b3c; stroke-width: 1.5; }
+.patavar-then { fill: #b5793a; }
+.patavar-now { fill: #ecc88d; }
+.lohastambh-panel { min-height: 10rem; }
+@media (max-width: 800px) { .lohastambh-panel { min-height: 0; } }
+.patavar-panel { min-height: 10rem; }
+@media (max-width: 800px) { .patavar-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
