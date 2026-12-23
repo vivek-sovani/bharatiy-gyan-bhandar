@@ -54,6 +54,13 @@ import PagesFromTheRiver from './PagesFromTheRiver';
 import AskYourMind from './AskYourMind';
 import BehindTheCostume from './BehindTheCostume';
 import WhereTheyStood from './WhereTheyStood';
+import OneCaseManyReaders from './OneCaseManyReaders';
+import FrogInTheWell from './FrogInTheWell';
+import UnfinishedLadder from './UnfinishedLadder';
+import WithoutWalls from './WithoutWalls';
+import HandfulOfSalt from './HandfulOfSalt';
+import ThreeLegs from './ThreeLegs';
+import PathThatVanishes from './PathThatVanishes';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -104,6 +111,13 @@ const GLANCES: Record<string, ReactNode> = {
   'marathi-sants/ramdas': <AskYourMind />,
   'marathi-sants/eknath': <BehindTheCostume />,
   'marathi-sants/sant-mandali': <WhereTheyStood />,
+  'modern/rammohan': <OneCaseManyReaders />,
+  'modern/vivekananda': <FrogInTheWell />,
+  'modern/aurobindo': <UnfinishedLadder />,
+  'modern/tagore': <WithoutWalls />,
+  'modern/gandhi': <HandfulOfSalt />,
+  'modern/ambedkar': <ThreeLegs />,
+  'modern/krishnamurti': <PathThatVanishes />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

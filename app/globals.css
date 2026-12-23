@@ -5749,6 +5749,70 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .daari-one.is-now { fill: var(--maroon); }
 .daari-panel { min-height: 12rem; }
 @media (max-width: 800px) { .daari-panel { min-height: 0; } }
+.waada-svg, .patra-svg, .beduk-svg, .pudhe-svg, .bhinti-svg, .mith-svg, .teenpaay-svg, .vaat-svg { max-width: 30rem; }
+.waada-house { fill: #c9a06a; stroke: #6b4423; stroke-width: 3; stroke-linejoin: round; }
+.waada-plain { fill: #6b4423; fill-opacity: 0.55; stroke: #6b4423; stroke-width: 2; }
+.waada-add { fill: none; stroke: var(--maroon); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.waada-panel { min-height: 11rem; }
+@media (max-width: 800px) { .waada-panel { min-height: 0; } }
+.patra-envelope { fill: var(--gold-deep); }
+.patra-sheet { fill: var(--paper-elev); stroke: var(--rule-strong); }
+.patra-script { fill: var(--ink); font-family: var(--font-deva); font-size: 28px; font-weight: 700; text-anchor: middle; }
+.patra-lines { stroke: var(--ink-faint); stroke-width: 2; }
+.patra-front { fill: var(--gold); stroke: var(--gold-deep); stroke-width: 2; stroke-linejoin: round; }
+.patra-seal { fill: var(--maroon); }
+.patra-panel { min-height: 12rem; }
+@media (max-width: 800px) { .patra-panel { min-height: 0; } }
+.beduk-ground { fill: #9b7a4c; fill-opacity: 0.45; }
+.beduk-stone { fill: #8b8276; }
+.beduk-water { fill: var(--ac-classical); fill-opacity: 0.4; }
+.beduk-frog { fill: #5b8a3c; stroke: #2f4f1d; stroke-width: 2; stroke-linejoin: round; }
+.beduk-frog.is-guest { fill: #2f7f93; stroke: #17444f; }
+.beduk-leap { fill: none; stroke: var(--maroon); stroke-width: 2; stroke-dasharray: 5 5; }
+.beduk-panel { min-height: 11rem; }
+@media (max-width: 800px) { .beduk-panel { min-height: 0; } }
+.pudhe-block { fill: var(--paper-elev); stroke: var(--gold-deep); stroke-width: 2; }
+.pudhe-being { fill: none; stroke: var(--ink-soft); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.pudhe-step.is-now .pudhe-block { fill: var(--gold); }
+.pudhe-step.is-now .pudhe-being { stroke: var(--maroon); }
+.pudhe-step.is-open .pudhe-block { stroke-dasharray: 5 5; }
+.pudhe-panel { min-height: 11rem; }
+@media (max-width: 800px) { .pudhe-panel { min-height: 0; } }
+.bhinti-wall { fill: #a55a3c; stroke: #6e3520; stroke-width: 2; }
+.bhinti-wall.is-now { fill: var(--gold); stroke: var(--maroon); stroke-dasharray: 5 4; }
+.bhinti-wall.is-gone { fill: none; stroke: none; }
+.bhinti-trunk { fill: #7a5230; }
+.bhinti-leaves { fill: #6d9147; }
+.bhinti-ground { stroke: var(--gold-deep); stroke-width: 3; }
+.bhinti-sun { fill: var(--gold); fill-opacity: 0; }
+.bhinti-sun.is-up { fill-opacity: 0.9; }
+.bhinti-panel { min-height: 12rem; }
+@media (max-width: 800px) { .bhinti-panel { min-height: 0; } }
+.mith-sea { fill: var(--ac-classical); fill-opacity: 0.4; }
+.mith-beach { fill: #e2c892; }
+.mith-one { fill: var(--ink-soft); stroke: var(--ink-soft); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.mith-one path { fill: none; }
+.mith-one.is-first { fill: var(--maroon); stroke: var(--maroon); }
+.mith-panel { min-height: 12rem; }
+@media (max-width: 800px) { .mith-panel { min-height: 0; } }
+.teenpaay-floor { stroke: var(--gold-deep); stroke-width: 3; }
+.teenpaay-seat { fill: #8a5a32; }
+.teenpaay-leg { fill: var(--maroon); }
+.teenpaay-leg.is-2 { fill: var(--ac-classical); }
+.teenpaay-leg.is-3 { fill: var(--ac-medieval); }
+.teenpaay-name { fill: var(--ink); font-family: var(--font-deva); font-size: 14px; font-weight: 700; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 6px; }
+.teenpaay-book { fill: var(--paper-elev); stroke: var(--gold-deep); stroke-width: 2; }
+.teenpaay-title { fill: var(--ink); font-family: var(--font-deva); font-size: 14px; font-weight: 700; text-anchor: middle; }
+.teenpaay-panel { min-height: 10rem; }
+@media (max-width: 800px) { .teenpaay-panel { min-height: 0; } }
+.vaat-hill { fill: var(--ac-medieval); fill-opacity: 0.28; }
+.vaat-moon { fill: var(--gold); }
+.vaat-path { fill: none; stroke: var(--paper-elev); stroke-width: 9; stroke-linecap: round; }
+.vaat-path.is-now { stroke: var(--maroon); stroke-width: 4; stroke-dasharray: 3 9; }
+.vaat-path.is-gone { stroke: none; }
+.vaat-one { fill: var(--ink); }
+.vaat-panel { min-height: 11rem; }
+@media (max-width: 800px) { .vaat-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

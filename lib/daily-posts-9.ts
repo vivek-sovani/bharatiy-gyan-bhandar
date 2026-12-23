@@ -312,255 +312,377 @@ Today everyone who enters walks *past Cokhā’s samādhi*. 🙏`,
 
   '/modern/': {
     mr: {
-      title: 'आधुनिक भारतीय चिंतन',
-      tagline: 'जुन्या परंपरेकडे नव्या डोळ्यांनी पाहणारे विचारवंत.',
-      body: `एकोणिसाव्या आणि विसाव्या शतकात भारताने मोठी उलथापालथ पाहिली: परकी सत्ता, नवी शिक्षणपद्धती, मग स्वातंत्र्य आणि प्रजासत्ताक. या काळात एक प्रश्न सतत विचारला गेला: आपल्या प्राचीन ग्रंथांचं काय करायचं?
+      title: 'आधुनिक भारतीय विचार',
+      tagline: 'जुना वाडा, सात वारसदार. कोण काय करेल?',
+      body: `समजा, एक *जुना वाडा* आहे. आजोबांचा. त्यावर जीव आहे, पण भिंतींना भेगा पडल्यात. 🏚️
 
-काहींनी त्यांना नव्याने वाचलं, काहींनी त्यांच्यावर कठोर प्रश्न विचारले, काहींनी त्यांना नव्या रूपात मांडलं. यातूनच सात वेगवेगळे आवाज पुढे आले:
+सात जण आले. बघा, कोणी काय केलं:
 
-1️⃣ *राममोहन रॉय*: सुधारणेचे आद्य प्रवर्तक
-2️⃣ *स्वामी विवेकानंद*: व्यवहारातला वेदान्त
-3️⃣ *श्रीअरविंद*: पूर्णयोग
-4️⃣ *रवींद्रनाथ टागोर*: विश्वकवी
-5️⃣ *महात्मा गांधी*: सत्य आणि अहिंसा
-6️⃣ *डॉ. बाबासाहेब आंबेडकर*: संविधानाचे शिल्पकार
-7️⃣ *जे. कृष्णमूर्ती*: कोणत्याही परंपरेशिवाय
+🪟 *राममोहन रॉय:* खिडक्या उघडल्या
+🚪 *विवेकानंद:* दार उघडून जगाला आत बोलावलं
+🏗️ *अरविंद:* वर आणखी एक मजला चढवला
+🌳 *टागोर:* शाळाच बागेत नेली
+🧹 *गांधी:* झाडू हातात घेतला
+📜 *आंबेडकर:* विचारलं, "आत कोणाला *येऊ दिलं नाही?*" आणि नवा पाया घातला
+🌌 *कृष्णमूर्ती:* म्हणाले, वाडा सोडा, आकाश बघा!
 
-हे सगळे एकमेकांशी सहमत नव्हते. काही जण तर एकमेकांवर टीकाही करायचे. पण प्रत्येकाने आपल्या वारशाशी प्रामाणिकपणे झुंज दिली, आणि आजचा भारत घडवण्यात त्यांचा वाटा आहे.`,
-      thought: 'आपल्या परंपरेतल्या कोणत्या गोष्टी जपाव्यात आणि कोणत्यांवर प्रश्न विचारावेत, हे तुम्ही कसं ठरवता?',
+गंमत म्हणजे, या सगळ्यांचं *एकमेकांशी पटलं नाही.* गांधी-टागोर भांडले. गांधी-आंबेडकर तर फारच.
+
+पण प्रश्न एकच होता: *वारशातलं काय ठेवायचं, आणि काय बदलायचं?*
+
+पुढचे सात दिवस एकेकाला भेटू. 🤝`,
+      thought: 'तुमच्या घरच्या वारशातलं काय ठेवाल, आणि काय बदलाल?',
     },
     en: {
       title: 'Modern Indic Thought',
-      tagline: 'Thinkers who reread an old tradition with new eyes.',
-      body: `The nineteenth and twentieth centuries brought huge upheaval to India: foreign rule, new schooling, then independence and a republic. One question kept returning: what should we do with our inherited texts?
+      tagline: 'An old house, seven heirs. Who does what?',
+      body: `Imagine an *old house*, your grandfather’s. You love it, but the walls are cracked. 🏚️
 
-Some reread them, some questioned them hard, some restated them in new form. Out of this came seven very different voices:
+Seven people come. Look what each one does:
 
-1️⃣ *Rammohan Roy*: the first reformer
-2️⃣ *Swami Vivekananda*: Vedānta put to work
-3️⃣ *Sri Aurobindo*: Integral Yoga
-4️⃣ *Rabindranath Tagore*: poet of the universal
-5️⃣ *Mohandas Gandhi*: truth and non-violence
-6️⃣ *B. R. Ambedkar*: architect of the Constitution
-7️⃣ *J. Krishnamurti*: without any tradition
+🪟 *Rammohan Roy:* opens the windows
+🚪 *Vivekananda:* opens the door and invites the world in
+🏗️ *Aurobindo:* adds another storey
+🌳 *Tagore:* moves the school into the garden
+🧹 *Gandhi:* picks up the broom
+📜 *Ambedkar:* asks, “Who was *never let in?*”, and lays a new foundation
+🌌 *Krishnamurti:* says, leave the house and look at the sky!
 
-They did not all agree, and some openly criticised each other. But each wrestled honestly with the inheritance, and each helped shape the India of today.`,
-      thought: 'How do you decide which parts of a tradition to keep and which to question?',
+The interesting thing is that they *didn’t agree with each other*. Gandhi and Tagore argued. Gandhi and Ambedkar even more.
+
+But the question was the same: *what do we keep of the inheritance, and what do we change?*
+
+Over the next seven days we shall meet them one by one. 🤝`,
+      thought: 'What would you keep of your family’s inheritance, and what would you change?',
     },
   },
+
 
   '/modern/rammohan/': {
     mr: {
       title: 'राममोहन रॉय',
-      tagline: 'पहिला सुधारक, ज्याने उपनिषदांना वाचकांच्या हाती दिलं.',
-      body: `१८३३ मध्ये एक भारतीय गृहस्थ इंग्लंडला पोहोचला, ब्रिटिश संसदेसमोर भारतीय सुधारणांची बाजू मांडण्यासाठी. त्याचं नाव *राजा राममोहन रॉय*. त्याच वर्षी ब्रिस्टल येथे त्यांचं निधन झालं आणि तिथेच त्यांची समाधी आहे.
+      tagline: 'चुकीची प्रथा थांबवायची, तर पत्र कोणत्या भाषेत लिहाल?',
+      body: `दोनशे वर्षांपूर्वीचा बंगाल. नवरा गेला, की त्याच्या बायकोलाही *चितेवर* जाळत. म्हणत, "हे धर्मात आहे." 😔
 
-संस्कृत, अरबी आणि फारसी जाणणारे राममोहन रॉय यांनी ईश, केन, कठ, मुंडक आणि माण्डूक्य ही उपनिषदं बंगाली आणि इंग्रजीत आणली. त्यांचा युक्तिवाद असा होता की वेदान्तच मूर्तिविरहित एकेश्वरी उपासनेचं समर्थन करतो.
+एक माणूस म्हणाला: *"दाखवा. कुठे आहे?"*
 
-१८२८ मध्ये त्यांनी कलकत्त्यात *ब्राह्मो समाज* स्थापन केला. पुरोहित नाही, मूर्ती नाही, फक्त उपनिषदांवर आधारित सामूहिक उपासना.
+तो *राममोहन रॉय.* त्याने स्वतःच सगळे ग्रंथ उघडले, आणि मग लिहायला बसला:
 
-सतीची चाल बंद व्हावी म्हणून त्यांनी मोठी मोहीम चालवली. त्यांच्या लिखाणामुळे १८२९ मध्ये लॉर्ड बेंटिंकने सतीबंदीचा कायदा केला. आधुनिक भारतीय भाषांमधल्या पत्रकारितेची सुरुवातही त्यांच्या बंगाली लेखनातून झाली असं मानतात.`,
-      thought: 'एखादी रूढी बदलण्यासाठी परंपरेचाच आधार घेणं जास्त प्रभावी ठरतं, असं तुम्हाला वाटतं का?',
+✉️ *पंडितांना,* संस्कृत वचनांसह: मनू विधवेला *जगायला* सांगतो!
+✉️ *शेजाऱ्यांना,* बंगाली वर्तमानपत्रातून
+✉️ *मुस्लिम विद्वानांना,* फारसीत
+✉️ *गव्हर्नरला,* इंग्रजीत
+
+प्रत्येकाशी त्याच्याच भाषेत. त्याच्याच पुस्तकांच्या आधाराने. 📚
+
+*४ डिसेंबर १८२९.* बंगालमध्ये सतीवर बंदी आली.
+
+पण विरोधक लंडनला गेले, अपील करायला! मग रॉयही समुद्र ओलांडून गेले, आणि बंदीची बाजू मांडली. अपील फेटाळलं गेलं. ⛵
+
+नुसतं "हे चूक आहे" म्हणून भागत नाही. ते *समोरच्याला कळेल असं* सांगावं लागतं.`,
+      thought: 'एखादी चुकीची गोष्ट तुम्ही कोणाला, कोणत्या भाषेत समजावून सांगाल?',
     },
     en: {
       title: 'Rammohan Roy',
-      tagline: 'The first reformer, who put the Upaniṣads into readers\' hands.',
-      body: `In 1833 an Indian scholar sailed to England to argue the case for Indian reform before the British Parliament. His name was *Rammohan Roy*, and he died in Bristol that same year, where he is buried.
+      tagline: 'To stop a wrong, in which language would you write?',
+      body: `Bengal, two hundred years ago. When a man died, his wife was often *burnt on his pyre* too. “It’s in our religion,” people said. 😔
 
-A master of Sanskrit, Arabic and Persian, he translated the Īśa, Kena, Kaṭha, Muṇḍaka and Māṇḍūkya Upaniṣads into Bengali and English. His argument was bold: Vedānta itself supports image-free, one-God worship.
+One man said: *“Show me. Where?”*
 
-In 1828 he founded the *Brāhmo Samāj* in Calcutta, a congregation without images or priesthood, drawing on the Upaniṣads as scripture.
+He was *Rammohan Roy*. He opened all the books himself, and then he sat down to write:
 
-He led a long public campaign against sati, and his writing helped win the British administration over. Lord Bentinck's regulation of 1829 prohibited the practice. His direct Bengali prose is also often seen as the beginning of modern journalism in an Indian language.`,
-      thought: 'Is a custom easier to change when you argue from within the tradition itself?',
+✉️ *To the pandits,* with Sanskrit verses: Manu tells the widow to *live!*
+✉️ *To his neighbours,* in a Bengali newspaper
+✉️ *To Muslim scholars,* in Persian
+✉️ *To the governor,* in English
+
+To each in their own language, and from their own books. 📚
+
+*4 December 1829.* Satī was banned in Bengal.
+
+But the other side went to London to appeal! So Roy crossed the sea too and argued for the ban. The appeal was dismissed. ⛵
+
+It isn’t enough to say, “This is wrong.” One must say it *so that the other person can understand*.`,
+      thought: 'Which wrong would you like to explain to someone, and in what language would they understand it?',
     },
   },
+
 
   '/modern/vivekananda/': {
     mr: {
       title: 'स्वामी विवेकानंद',
-      tagline: 'मठातला वेदान्त रस्त्यावर आणणारे संन्यासी.',
-      body: `११ सप्टेंबर १८९३. शिकागोतल्या जागतिक धर्मपरिषदेत एक तरुण संन्यासी उभा राहिला आणि त्याने सुरुवात केली: "अमेरिकेतील माझ्या भगिनींनो आणि बंधूंनो". सभागृहात टाळ्यांचा कडकडाट झाला.
+      tagline: 'शिकागोत सांगितलेली बेडकाची गोष्ट',
+      body: `"अमेरिकेतल्या भगिनींनो आणि बंधूंनो..." हे सगळ्यांना माहीत आहे. पण चार दिवसांनी त्यांनी सांगितलेली ही गोष्ट ऐकलीय? 🐸
 
-तो होता *स्वामी विवेकानंद*, रामकृष्ण परमहंसांचा प्रमुख शिष्य. त्याआधी त्यांनी कन्याकुमारीच्या खडकावर ध्यान केलं होतं, असं सांगितलं जातं.
+एका विहिरीत एक बेडूक राहत होता. एक दिवस समुद्रातला बेडूक आत पडला.
 
-त्यांनी वेदान्ताला कृतीशी जोडलं: जर सर्वांमध्ये एकच आत्मतत्त्व असेल, तर सेवा हीच उपासना. म्हणून १८९७ मध्ये त्यांनी *रामकृष्ण मिशन* स्थापन केलं. आजही ते शाळा, रुग्णालयं आणि आपत्ती-मदत चालवतं.
+"समुद्र? *तो केवढा असतो?*" विहिरीतल्या बेडकाने एक मोठी उडी मारली. "एवढा?"
+"अरे, त्याची विहिरीशी तुलनाच नाही!"
+"खोटारडा! माझ्या विहिरीहून *मोठं काही असूच शकत नाही!* निघ इथून!" 😤
 
-कठोपनिषदातला मंत्र त्यांच्या संदेशाशी जोडला जातो:
+मग विवेकानंद म्हणाले: मी *हिंदू,* माझ्या विहिरीत बसलोय. *ख्रिश्चन* त्याच्या. *मुसलमान* त्याच्या. आणि प्रत्येकाला वाटतं, हेच जग.
 
-"उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत"
-म्हणजे, उठा, जागे व्हा, आणि श्रेष्ठ गुरूंकडून ज्ञान मिळवा.
+विहीर वाईट नाही. फक्त ती *समुद्र नाही.* 🌊
 
-त्यांचं *कर्मयोग* हे पुस्तक कामालाच साधना मानायला शिकवतं.`,
-      thought: 'तुम्ही रोज करता त्या कामात सेवेचा भाव कसा आणू शकाल?',
+आणि हाच माणूस भारतात परत आल्यावर म्हणाला: उपाशी माणसाला तत्त्वज्ञान सांगू नका. *आधी जेवू घाला.* 🍚`,
+      thought: 'तुमची "विहीर" कोणती? आणि शेवटचं बाहेर कधी डोकावला होता?',
     },
     en: {
       title: 'Swami Vivekananda',
-      tagline: 'The monk who took Vedānta out of the monastery.',
-      body: `11 September 1893. At the World's Parliament of Religions in Chicago, a young monk rose and began: "Sisters and brothers of America". The hall erupted in applause.
+      tagline: 'The story of the frog he told in Chicago',
+      body: `“Sisters and Brothers of America...” Everyone knows that. But do you know the story he told four days later? 🐸
 
-He was *Swami Vivekananda*, chief disciple of Ramakrishna. Before that, it is said, he had meditated on the rock off Kanyakumari.
+A frog lived in a well. One day a frog from the sea fell in.
 
-He joined Vedānta to action: if one Self lives in everyone, then service is worship. In 1897 he founded the *Ramakrishna Mission*, which still runs schools, hospitals and disaster relief.
+“The sea? *How big is that?*” The frog of the well took a great leap. “This big?”
+“My friend, you can’t compare it with your well!”
+“Liar! *Nothing can be bigger* than my well! Get out!” 😤
 
-A line from the Kaṭha Upaniṣad is often linked with his message:
+Then Vivekananda said: I, a *Hindu*, sit in my well. The *Christian* sits in his. The *Muslim* sits in his. And each thinks this is the whole world.
 
-"उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत"
-"Arise, awake, and having reached the best teachers, understand."
+There’s nothing wrong with a well. It just isn’t *the sea*. 🌊
 
-His lectures on *karma-yoga* teach us to treat work itself as spiritual practice.`,
-      thought: 'How might you bring a spirit of service into the work you already do each day?',
+And back in India the same man said: don’t preach philosophy to someone who is starving. *First give them food.* 🍚`,
+      thought: 'What is your “well”? And when did you last look over the edge?',
     },
   },
+
 
   '/modern/aurobindo/': {
     mr: {
       title: 'श्रीअरविंद',
-      tagline: 'क्रांतिकारकापासून योग्यापर्यंत, आणि चेतनेच्या उत्क्रांतीचा विचार.',
-      body: `अरविंद घोष पूर्णपणे इंग्लंडमध्ये शिकले. केंब्रिजमध्ये अभ्यास केला, भारतीय नागरी सेवेची परीक्षा उत्तीर्ण झाले, पण नोकरी नाकारली. भारतात परतल्यावर ते बंगालमधल्या क्रांतिकारी चळवळीचे नेते झाले.
+      tagline: 'शिडी इथेच संपते का?',
+      body: `दगड. रोप. हरीण. माणूस. 🪨🌱🦌🧍
 
-अलीपूर बॉम्ब खटल्यात (१९०८-०९) त्यांना तुरुंगवास झाला. तिथे त्यांना आलेल्या अंतर्गत अनुभवांनी त्यांची दिशाच बदलली. त्यांनी स्वतः सांगितलं की तुरुंगात सर्वत्र वासुदेवाचं दर्शन झालं.
+दगडापासून आपल्यापर्यंत यायला अब्जावधी वर्षं लागली. आता एक प्रश्न: *पुढे काय?*
 
-१९१० मध्ये ते पाँडिचेरीला गेले. तिथे चाळीस वर्षं त्यांनी एका तत्त्वज्ञानावर काम केलं: चेतना जडातून जीवनाकडे, जीवनातून मनाकडे उत्क्रांत होत आहे, आणि पुढचा टप्पा आहे *अतिमानस*. हा विचार *द लाइफ डिव्हाइन* मध्ये आहे.
+हा प्रश्न एका माणसाला पडला, जो कधीकाळी इंग्रजांना हवा असलेला क्रांतिकारक होता. *श्रीअरविंद.*
 
-*सावित्री* हे सुमारे २४,००० ओळींचं त्यांचं महाकाव्य आहे. सावित्री-सत्यवान कथेला त्यांनी आत्म्याच्या प्रवासाचं रूप दिलं.
+१९०८ मध्ये त्यांना अटक झाली. *अलीपूरच्या तुरुंगात* एक वर्ष. सोबत गीता आणि उपनिषदं. निर्दोष सुटले, पण आत गेलेला माणूस बाहेर आलाच नाही. कोणीतरी दुसराच आला.
 
-योगायोग: त्यांचा जन्म १५ ऑगस्ट १८७२ रोजी झाला, तोच दिवस पुढे भारताच्या स्वातंत्र्याचा ठरला.`,
-      thought: 'चेतना खरोखरच पुढे उत्क्रांत होत राहते, या कल्पनेचा तुम्हाला काय अर्थ वाटतो?',
+ते म्हणाले:
+🪨 दगडात जाणीव *झोपलेली*
+🌱 रोपात ती *हातपाय पसरते*
+🦌 प्राण्यात ती *बघू लागते*
+🧍 माणसात ती *विचारते,* "मी कोण?"
+✨ आणि पुढची पायरी? ती अजून *यायची आहे*
+
+विज्ञान असं म्हणत नाही, ही त्यांची दृष्टी आहे. पण कल्पना करायला काय हरकत आहे? 😊
+
+आणि योगायोग बघा: भारत स्वतंत्र झाला तो दिवस, *१५ ऑगस्ट,* त्यांचा पंचाहत्तरावा वाढदिवस होता! 🇮🇳`,
+      thought: 'तुमच्यातलं काय अजून "झोपलेलं" आहे, असं तुम्हाला वाटतं?',
     },
     en: {
       title: 'Sri Aurobindo',
-      tagline: 'From revolutionary to mystic, with a vision of evolving consciousness.',
-      body: `Aurobindo Ghose was educated entirely in England. He studied at Cambridge and passed the Indian Civil Service examination, but refused the post. Back in India, he became a leader of the revolutionary movement in Bengal.
+      tagline: 'Does the ladder end here?',
+      body: `A stone. A plant. A deer. A human being. 🪨🌱🦌🧍
 
-Imprisoned in the Alipore Bomb Case (1908 to 1909), he had inner experiences that changed his course. He later described seeing the divine presence everywhere around him in his prison cell.
+From the stone to us it took billions of years. Now a question: *what comes next?*
 
-In 1910 he moved to Pondicherry and spent forty years on one vision: consciousness is evolving from matter to life, from life to mind, and the next step is the *supermind*. This runs through *The Life Divine*.
+It was asked by a man who had once been a revolutionary wanted by the British: *Sri Aurobindo*.
 
-*Savitri*, his epic of some 24,000 lines, retells the story of Savitri and Satyavān as the soul's inner journey.
+In 1908 he was arrested. A year in *Alipore jail*, with the Gītā and the Upaniṣads. He was acquitted, but the man who had gone in did not come out. Someone else did.
 
-A curious coincidence: he was born on 15 August 1872, the date on which India would later win independence.`,
-      thought: 'What do you think it would mean for human consciousness to keep evolving?',
+He said:
+🪨 In the stone, consciousness is *asleep*
+🌱 In the plant it *stretches*
+🦌 In the animal it *begins to look*
+🧍 In the human being it *asks*, “Who am I?”
+✨ And the next step? That is *still to come*
+
+Science doesn’t say this; it is his vision. But why not imagine it? 😊
+
+And what a coincidence: the day India became free, *15 August*, was his seventy-fifth birthday! 🇮🇳`,
+      thought: 'What in you, do you think, is still “asleep”?',
     },
   },
+
 
   '/modern/tagore/': {
     mr: {
       title: 'रवींद्रनाथ टागोर',
-      tagline: 'उपनिषदांना कवितेचा आवाज देणारा विश्वकवी.',
-      body: `१९१३ मध्ये स्टॉकहोमहून बातमी आली: साहित्याचं नोबेल पारितोषिक एका बंगाली कवीला. युरोपबाहेरच्या कोणालाही ते प्रथमच मिळालं होतं. कवी होते *रवींद्रनाथ टागोर*, पुस्तक: *गीतांजली* (इंग्रजी रूप).
+      tagline: 'शाळेतून पळालेल्या मुलाची शाळा',
+      body: `एका मुलाला शाळा *अजिबात आवडायची नाही.* भिंती, छडी, घोकंपट्टी. तो पळून जायचा. 🏃
 
-त्यांनी दोन हजारांहून अधिक गाणी रचली, शब्द आणि चालींसह. ती *रवींद्रसंगीत* म्हणून आजही गायली जातात. भारताचं "जन गण मन" आणि बांगलादेशचं "आमार सोनार बांग्ला" ही दोन्ही राष्ट्रगीतं त्यांचीच.
+पुढे त्याला *नोबेल* मिळालं. आणि त्याने स्वतःच एक शाळा काढली.
 
-उपनिषदांकडे ते तत्त्वप्रबंध म्हणून पाहत नसत. ती त्यांच्यासाठी "सर्वांमध्ये स्वतःला ओळखण्याची" काव्यभाषा होती.
+कशी होती ती? *झाडाखाली!* 🌳 वर्ग उघड्यावर. गाणं, नाटक, चित्रं. पहिला पाऊस आला, की उत्सव! 🌧️ तीच *शांतिनिकेतन.*
 
-१९०१ मध्ये शांतिनिकेतनची शाळा सुरू झाली, जिथे वर्ग झाडांखाली भरत आणि कलेला खरा मान होता. पुढे त्याचं विश्वभारती विद्यापीठ झालं.
+*रवींद्रनाथ टागोर* म्हणायचे, मनाला भिंती नकोत. त्यांची एक कविता आहे. थोडक्यात:
 
-१९१९ च्या जालियनवाला बाग हत्याकांडानंतर त्यांनी ब्रिटिशांनी दिलेली "सर" पदवी परत केली. गांधींनी त्यांना "गुरुदेव" म्हटलं, आणि टागोरांनी गांधींना "महात्मा".`,
-      thought: 'एखाद्या कलेने किंवा कवितेने तुम्हाला शिक्षणापेक्षा जास्त काही शिकवलं आहे का?',
+🕊️ जिथे मनात *भय नाही*
+📖 जिथे ज्ञान *मुक्त* आहे
+🧱 जिथे छोट्या छोट्या *भिंतींनी* जगाचे तुकडे केलेले नाहीत
+🌅 त्या स्वातंत्र्यात, *माझा देश जागा होवो*
+
+आपलं राष्ट्रगीत त्यांचं. *बांगलादेशचंही त्यांचंच!* 🇮🇳🇧🇩
+
+आणि जालियनवाला बागेनंतर त्यांनी इंग्रजांनी दिलेली "सर" पदवी *परत केली.*`,
+      thought: 'तुम्ही सगळ्यात जास्त कुठे शिकलात, वर्गात की वर्गाबाहेर?',
     },
     en: {
       title: 'Rabindranath Tagore',
-      tagline: 'The poet who gave the Upaniṣads a lyric voice.',
-      body: `In 1913 the word came from Stockholm: the Nobel Prize in Literature had gone to a Bengali poet, the first time it went outside Europe. The poet was *Rabindranath Tagore*, the book *Gītāñjali* in its English form.
+      tagline: 'The school of a boy who ran away from school',
+      body: `A certain boy *couldn’t stand school*. Walls, the cane, learning by rote. He used to run away. 🏃
 
-He composed over two thousand songs, words and melodies together, still sung as *Rabīndra-saṅgīt*. The national anthems of India ("Jana Gana Mana") and Bangladesh ("Amar Sonar Bangla") are both his.
+Later he won the *Nobel Prize*. And he started a school himself.
 
-He did not read the Upaniṣads as a treatise. For him they were a poetic language for the moments when we recognise ourselves in everything.
+What was it like? *Under the trees!* 🌳 Lessons in the open. Songs, plays, paintings. When the first rain came, there was a festival! 🌧️ This was *Śāntiniketan*.
 
-His school at Śāntiniketan, begun in 1901, held classes outdoors and took the arts seriously. It later grew into Viśva-Bhāratī University.
+*Rabindranath Tagore* wanted no walls for the mind. In his own words:
 
-After the Jallianwala Bagh massacre of 1919 he returned his British knighthood. Gandhi called him "Gurudev", and Tagore called Gandhi "Mahatma".`,
-      thought: 'Has a poem, song or painting ever taught you something that school did not?',
+🕊️ “Where the mind is *without fear*”
+📖 “Where knowledge is *free*”
+🧱 where the world is not broken up “by narrow domestic *walls*”
+🌅 “Into that heaven of freedom, my Father, *let my country awake*.”
+
+India’s national anthem is his. *Bangladesh’s too!* 🇮🇳🇧🇩
+
+And after Jallianwala Bagh he *gave back* the knighthood the British had given him.`,
+      thought: 'Where did you learn most, inside the classroom or outside?',
     },
   },
+
 
   '/modern/gandhi/': {
     mr: {
       title: 'मोहनदास गांधी',
-      tagline: 'अहिंसेला राजकीय शस्त्र बनवणारा माणूस.',
-      body: `१२ मार्च १९३० रोजी साबरमती आश्रमातून साधारण ७८ सहकाऱ्यांसह एक साठीतला माणूस पायी निघाला. गंतव्य होतं समुद्रकिनाऱ्यावरचं दांडी, सुमारे २४० मैल दूर. उद्देश: ब्रिटिशांच्या मीठ-कायद्याला शांतपणे नकार देणं.
+      tagline: 'चिमूटभर मिठाने साम्राज्य हललं',
+      body: `तुम्ही कधी कोणाशी भांडण्याआधी त्याला पत्र लिहून सांगितलंय, की *"मी उद्या असं असं करणार आहे"?* 😄
 
-हा माणूस म्हणजे *महात्मा गांधी*. त्यांनी तीन धाग्यांतून *सत्याग्रह* विणला: आईकडून मिळालेला जैन अहिंसेचा संस्कार, गीतेतला निष्काम कर्माचा संदेश आणि टॉलस्टॉयचे विचार. सत्याग्रह म्हणजे "सत्याला घट्ट धरून राहणं".
+गांधींनी सांगितलं. २ मार्च १९३०, थेट *व्हाइसरॉयला.* सुरुवात: *"प्रिय मित्र..."*
 
-लहानपणी जैन मुनी बेचरजी स्वामींसमोर इंग्लंडला जाताना त्यांनी काही नियमांचं पालन करण्याची शपथ घेतली होती, असं ते आत्मचरित्रात सांगतात. "वैष्णव जन तो तेने कहिये" हे नरसी मेहतांचं भजन त्यांचं आवडतं होतं.
+मुद्दा होता *मीठ.* 🧂 त्यावर कर होता. स्वतः करायचंही नाही! आणि मीठ तर सर्वांत गरिबालाही लागतं.
 
-सत्ता हातात न घेता त्यांचं ध्येय होतं *सर्वोदय*: खेड्यांचं आणि शेवटच्या माणसाचं उत्थान. दांडीयात्रेनंतर ही पद्धत सर्व पारतंत्र्यातल्या लोकांना शक्य वाटू लागली.`,
-      thought: 'तुमच्या आयुष्यातल्या एखाद्या संघर्षात रागाशिवाय ठाम राहणं तुम्हाला कधी जमलं आहे का?',
+👣 *१२ मार्च:* साबरमतीहून निघाले. अठ्ठ्याहत्तर जण सोबत. वय साठ!
+👣👣 चोवीस दिवस. साधारण *३८५ किलोमीटर.* रांग वाढतच गेली.
+🌊 *६ एप्रिल, दांडी:* ते वाकले, आणि चिमूटभर खारट चिखल उचलला.
+
+*कायदा मोडला.*
+
+त्या वर्षी साधारण साठ हजार जणांना अटक झाली. कर लगेच गेला नाही. पण लोकांची *भीती* गेली.
+
+त्यांनी याला नाव दिलं *सत्याग्रह:* सत्य सोडायचं नाही, आणि समोरच्याचा *द्वेषही करायचा नाही.* दुसरा भाग जास्त अवघड! 🕊️`,
+      thought: 'राग न धरता, पण ठामपणे "नाही" म्हणायला तुम्हाला कुठे आवडेल?',
     },
     en: {
       title: 'Mohandas Gandhi',
-      tagline: 'The man who made non-violence a political method.',
-      body: `On 12 March 1930 a man in his sixties set out on foot from Sabarmati Ashram with about 78 companions. The goal was the coast at Dandi, some 240 miles away. The purpose: to quietly defy the British salt law.
+      tagline: 'A pinch of salt that shook an empire',
+      body: `Before a quarrel, have you ever written to your opponent, *“Tomorrow I am going to do this and that”?* 😄
 
-He was *Mahatma Gandhi*. He wove *satyāgraha* from three strands: the Jain ideal of non-injury he had learned from his mother, the Bhagavad-gītā's teaching of detached action, and the thought of Tolstoy. The word means "holding firmly to the truth".
+Gandhi did. On 2 March 1930, to the *Viceroy* himself. It began: *“Dear Friend...”*
 
-Before leaving for England as a young man, he took vows before a Jain monk, Becharji Swami, as he recounts in his autobiography. A favourite of his was the bhajan "Vaiṣṇava jana to" by Narsi Mehta.
+It was about *salt*. 🧂 There was a tax on it, and people weren’t allowed to make their own! And even the poorest need salt.
 
-He never held office. His aim was *sarvodaya*, the uplift of all, beginning with the village and the last person. After the Dandi march, civil resistance seemed possible to any colonised people.`,
-      thought: 'Have you ever managed to stand firm in a conflict without anger?',
+👣 *12 March:* he set out from Sabarmati with seventy-eight companions. He was sixty!
+👣👣 Twenty-four days, some *385 kilometres*. The line grew longer and longer.
+🌊 *6 April, Dandi:* he bent down and picked up a little salty mud.
+
+*The law was broken.*
+
+Some sixty thousand people were arrested that year. The tax didn’t go at once. But people’s *fear* did.
+
+He called it *satyāgraha:* never let go of the truth, and *don’t hate* the other person either. The second part is harder! 🕊️`,
+      thought: 'Where would you like to say “no”, firmly and without anger?',
     },
   },
+
 
   '/modern/ambedkar/': {
     mr: {
       title: 'डॉ. बाबासाहेब आंबेडकर',
-      tagline: 'ज्यांनी जातीच्या भिंतींना संविधानाने उत्तर दिलं.',
-      body: `१९२७ मध्ये महाडच्या चवदार तळ्याचं पाणी सर्वांसाठी खुलं करण्याचा सत्याग्रह झाला. तो चालवला एका महार कुटुंबात जन्मलेल्या, कोलंबिया आणि लंडन स्कूल ऑफ इकॉनॉमिक्समध्ये शिकलेल्या विद्वानाने: *डॉ. भीमराव आंबेडकर*.
+      tagline: 'तीन पायांचं स्टूल: एक पाय काढा, बघा काय होतं',
+      body: `शाळेत एका मुलाला *पाण्याला हात लावायची परवानगी नव्हती.* शिपाई वरून ओतणार. शिपाई नसला, तर तहानलेलं राहायचं. 💧
 
-ते भारतीय संविधान मसुदा समितीचे अध्यक्ष होते आणि त्याचे प्रमुख शिल्पकार मानले जातात. २६ जानेवारी १९५० रोजी ते लागू झालं.
+तोच मुलगा कोलंबिया आणि लंडनची *डॉक्टरेट* घेऊन आला. आणि देशाच्या संविधानाचा मसुदा करणाऱ्या समितीचा *अध्यक्ष* झाला. 📜
 
-त्यांनी "जातिनिर्मूलन" (Annihilation of Caste) हे भाषण १९३६ साठी तयार केलं, पण आयोजकांच्या आक्षेपामुळे ते प्रत्यक्ष झालं नाही. ते पुस्तिकेच्या रूपात प्रसिद्ध झालं. जातिव्यवस्थेवरची ती अत्यंत प्रभावी टीका मानली जाते.
+२५ नोव्हेंबर १९४९ ला त्यांनी एक गोष्ट सांगितली. आपण ती एका स्टुलावर बघू. तीन पाय: *स्वातंत्र्य, समता, बंधुता.*
 
-त्यांचा मंत्र होता: "शिका, संघटित व्हा, संघर्ष करा."
+❌ *समता काढा:* मूठभर लोक बाकीच्यांवर राज्य करतील
+❌ *स्वातंत्र्य काढा:* कोणी काही करूनच बघणार नाही
+❌ *बंधुता काढा:* मग प्रत्येक ठिकाणी पोलीस उभा करावा लागेल!
 
-१४ ऑक्टोबर १९५६ रोजी नागपूर येथे सुमारे पाच लाख अनुयायांसह त्यांनी बौद्ध धम्माची दीक्षा घेतली. काही आठवड्यांनी ६ डिसेंबरला त्यांचं निधन झालं. *बुद्ध आणि त्याचा धम्म* हा त्यांचा ग्रंथ पुढे प्रकाशित झाला.`,
-      thought: 'शिक्षण आणि संघटन यांचं बळ एखाद्या अन्यायाला कसं बदलू शकतं, असं तुम्हाला वाटतं?',
+तिन्ही हवेत. एक काढलं, की *लोकशाही पडते.*
+
+सगळ्यात अवघड कोणतं? *बंधुता.* कारण ती कायद्याने येत नाही, *आपल्यातूनच* यावी लागते. 🤝
+
+आजही महाडला लोक जातात. जिथे त्यांनी एक ओंजळ *पाणी* प्यायलं होतं.`,
+      thought: 'तुमच्या घरात किंवा ऑफिसात या तीनपैकी कोणता पाय थोडा कमजोर आहे?',
     },
     en: {
-      title: 'B. R. Ambedkar',
-      tagline: 'He answered the walls of caste with a Constitution.',
-      body: `In 1927 a satyāgraha at Mahad asserted the right of everyone to drink from the Chavdar tank. It was led by a scholar born into a Mahar family who had studied at Columbia and the London School of Economics: *Dr. Bhimrao Ambedkar*.
+      title: 'Dr. B. R. Ambedkar',
+      tagline: 'A stool with three legs: take one away and see',
+      body: `At school one boy *was not allowed to touch the water*. The peon had to pour it from above. If the peon wasn’t there, he stayed thirsty. 💧
 
-He chaired the Drafting Committee of the Constituent Assembly and is regarded as the principal architect of the Indian Constitution, which came into force on 26 January 1950.
+The same boy came back with *doctorates* from Columbia and London. And he became *chairman* of the committee that drafted the Constitution. 📜
 
-He prepared *Annihilation of Caste* as a speech in 1936, but it was never delivered because the organisers objected to its content. He published it as a pamphlet, and it remains one of the most forceful critiques of caste.
+On 25 November 1949 he explained something. Let’s picture it as a stool with three legs: *liberty, equality, fraternity.*
 
-His motto: "Educate, agitate, organise."
+❌ *Without equality:* a few will rule over the many
+❌ *Without liberty:* nobody will try anything any more
+❌ *Without fraternity:* you’ll need a policeman at every corner!
 
-On 14 October 1956 at Nagpur he took Buddhist initiation along with some half a million followers. He died on 6 December the same year. *The Buddha and His Dhamma* was published after his death.`,
-      thought: 'How can education and organisation change a long-standing injustice?',
+We need all three. Take one away and *democracy falls over*.
+
+Which is the hardest? *Fraternity.* For no law can bring it; it has to come *from us*. 🤝
+
+People still go to Mahāḍ, where he once drank a handful of *water*.`,
+      thought: 'At home or at work, which of the three legs is a little weak?',
     },
   },
+
 
   '/modern/krishnamurti/': {
     mr: {
       title: 'जे. कृष्णमूर्ती',
-      tagline: 'जो आपलाच संघ बरखास्त करून निघून गेला.',
-      body: `एका मुलाला जगाचा "विश्वगुरू" होण्यासाठी तयार केलं गेलं. थिऑसॉफिकल सोसायटीच्या अॅनी बेझंट यांनी त्याला वाढवलं आणि हजारो लोक त्याच्या भोवती संघटित झाले. वयाच्या चौतिसाव्या वर्षी, ३ ऑगस्ट १९२९ रोजी, त्याने तो संघ स्वतःच बरखास्त केला.
+      tagline: '"मला अनुयायी नकोत!" म्हणणारे गुरू',
+      body: `समजा, जगभरचे हजारो लोक तुम्हाला *"जगद्गुरू"* मानतात. जमिनी आहेत, पैसा आहे, हॉलंडमध्ये किल्ला आहे. तुम्ही फक्त "हो" म्हणायचं. 🏰
 
-तो होता *जिड्डू कृष्णमूर्ती* (१८९५-१९८६). त्याचे शब्द:
+*३ ऑगस्ट १९२९.* चौतीस वर्षांचे *जे. कृष्णमूर्ती* उभे राहिले आणि म्हणाले:
 
-"सत्य हा मार्गरहित प्रदेश आहे. कोणत्याही मार्गाने, धर्माने किंवा पंथाने तुम्ही तिथे पोहोचू शकत नाही."
+*"सत्य हा वाट नसलेला प्रदेश आहे."*
 
-त्यानंतर सत्तावन्न वर्षं ते जगभर फिरले आणि संवाद साधला. त्यात भौतिकशास्त्रज्ञ डेव्हिड बोह्म यांच्याशी झालेले दीर्घ संवाद विशेष गाजले. त्यांचा विषय एकच: विचाराच्या मर्यादा आणि परंपरेमुळे मनावर होणारे संस्कार.
+संघ बंद. पैसे परत. *मला अनुयायी नकोत.* 😮
 
-त्यांनी स्वतःला गुरू मानलं नाही आणि आपल्या शिकवणुकीची पद्धत तयार केली नाही. आंध्रातलं ऋषी व्हॅली आणि इंग्लंडमधलं ब्रॉकवुड पार्क ही त्यांच्या शिक्षणकेंद्रांची उदाहरणं.`,
-      thought: 'कोणाच्याही मार्गदर्शनाशिवाय स्वतः "पाहणं" म्हणजे काय असावं, याचा तुम्ही कधी विचार केला आहे का?',
+मग करायचं काय? फक्त *पाहायचं.* 👀
+
+आज एक छोटा प्रयोग. राग आला, की:
+❌ "मी चूक आहे" म्हणू नका
+❌ "मी बरोबर आहे" म्हणू नका
+✅ ढगाकडे बघतो, तसं *त्या रागाकडे फक्त बघा* ☁️
+
+आणि आज आपला प्रवास इथे संपतो. *१५९ दिवस!* वेदांच्या पहिल्या मंत्रापासून निघालो होतो. आणि शेवटचे गुरू म्हणतात: माझंही ऐकू नका, *स्वतः बघा.*
+
+यापेक्षा चांगला शेवट कोणता? 🙏🪔
+
+सोबत चाललात, मनापासून आभार.`,
+      thought: 'या १५९ दिवसांतली कोणती एक गोष्ट तुमच्यासोबत राहील?',
     },
     en: {
       title: 'J. Krishnamurti',
-      tagline: 'The teacher who dissolved his own movement and walked away.',
-      body: `A boy was raised to become the awaited "World Teacher". Annie Besant and the Theosophical Society nurtured him, and thousands gathered around him. At thirty-four, on 3 August 1929, he dissolved the very Order built for him.
+      tagline: 'The teacher who said, “I do not want followers”',
+      body: `Imagine thousands of people all over the world think you are the *“World Teacher”*. There is land, there is money, there’s a castle in Holland. You only have to say “yes”. 🏰
 
-He was *Jiddu Krishnamurti* (1895 to 1986). His words that day:
+*3 August 1929.* *J. Krishnamurti*, thirty-four years old, stood up and said:
 
-"Truth is a pathless land. You cannot approach it by any path whatsoever, by any religion, by any sect."
+*“Truth is a pathless land.”*
 
-For the next fifty-seven years he travelled the world giving talks and holding dialogues, among them long conversations with the physicist David Bohm. His subject stayed the same: the limits of thought and how tradition conditions the mind.
+The order is dissolved. The money goes back. *I do not want followers.* 😮
 
-He refused to be called a guru and refused to systematise his teaching. Rishi Valley in Andhra Pradesh and Brockwood Park in England are among the schools associated with him.`,
-      thought: 'Have you ever tried simply watching a thought or a feeling without judging it?',
+So what should one do? Just *look*. 👀
+
+A small experiment for today. When anger comes:
+❌ don’t say, “I’m wrong”
+❌ don’t say, “I’m right”
+✅ just *look at the anger*, as you look at a cloud ☁️
+
+And here our journey ends. *159 days!* We set out from the first mantra of the Vedas. And the last teacher says: don’t listen to me either, *look for yourself*.
+
+Could there be a better ending? 🙏🪔
+
+Thank you, from the heart, for walking along.`,
+      thought: 'Which one thing from these 159 days will stay with you?',
     },
   },
+
 };
