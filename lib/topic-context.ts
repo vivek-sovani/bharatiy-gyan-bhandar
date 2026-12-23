@@ -3052,30 +3052,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/dandin': {
     hook: 'A young man’s beloved has bitten his lips, and now it hurts to close them. But it is his turn to tell a story. So Daṇḍin writes the entire chapter without a single p, b or m. Can you manage even one line?',
+    intro: {
+      title: 'Who was Daṇḍin?',
+      paras: [
+        'Daṇḍin was a Sanskrit writer who lived around the seventh or eighth century, probably at Kāñcī in southern India. Two of his books are especially famous, and they are very different from each other.',
+        'The first is the Daśakumāracarita, “The Adventures of the Ten Young Men”. We meet gamblers, thieves, merchants and clever women in it. The second is the Kāvyādarśa, “The Mirror of Poetry”, which teaches people how to write well. In one book he tells mischievous stories, and in the other he is a calm teacher.',
+        'His book on writing was read from Sri Lanka to Tibet. Few teachers can have had pupils in so many languages.',
+      ],
+    },
     story: [
       {
         figure: 'fable',
         label: 'The problem',
         title: 'Heroes were too perfect',
-        body: 'Court poetry was full of noble kings and faithful queens. But outside the palace there were gamblers, burglars, merchants, cheats and clever women. Hardly anybody wrote about them in polished Sanskrit.',
+        body: 'In the literature of the court the hero was always a noble king and the heroine a faithful queen. The world outside the palace was different. There were gamblers, burglars and merchants looking for profit, and there were clever women who could outwit them all. People must have told stories about them, but very few authors thought of writing such stories in polished Sanskrit. Daṇḍin did.',
       },
       {
         figure: 'pen',
         label: 'The people',
         title: 'A poet of Kāñcī',
-        body: 'Daṇḍin seems to have lived in the south, at Kāñcī, under the Pallava kings. A work in his name says that he lost his parents early, left the city in a time of war and famine, and came back when peace returned.',
+        body: 'Daṇḍin probably lived at Kāñcī in the time of the Pallava kings. A work that carries his name gives us a little information about his life. He lost his parents when he was young. Then war and famine came, and he had to leave the city. When peace returned, he came back to Kāñcī. A person who had been through all this must have known the other side of life as well.',
       },
       {
         figure: 'mirror',
         label: 'The new idea',
         title: 'Hold up two mirrors',
-        body: 'In one book he told the adventures of ten young men with speed and mischief. In the other, the Kāvyādarśa or “Mirror of Poetry”, he explained calmly how good writing is made. The storyteller and the teacher were the same man.',
+        body: 'In the Daśakumāracarita he tells the adventures of ten young men with speed and mischief. One of them has sore lips and has to tell his story without closing them. For this reason the whole chapter does not contain a single p, b or m. In the Kāvyādarśa, on the other hand, Daṇḍin explains the rules of writing calmly and clearly. Most scholars today believe that the storyteller and the teacher were one and the same man.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'The textbook that crossed the Himalaya',
-        body: 'Poets in Kannada, Tamil, Sinhala, Pali and Tibetan learnt from his Mirror and adapted it. In Tibet it was studied for centuries. Few books on writing have had pupils in so many languages.',
+        body: 'The journey of the Kāvyādarśa is astonishing. Writers in Kannada, Tamil, Sinhala and Pali used it to work out rules for their own languages. In the thirteenth century it reached Tibet, where it was studied for centuries. Students beyond the Himalaya thus learned to write poetry from a book that had been written at Kāñcī.',
       },
     ],
     forces: [
@@ -3083,7 +3091,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Princes who have lost everything',
+        headline: 'Princes who have lost everything', prose: ['The Daśakumāracarita begins with a defeated king who has lost everything and lives in the forest. The ten young men have to win back a kingdom by using their wits. Behind the adventures, then, there is a serious subject: how power is won and how it is lost.', 'In the last story a king of Vidarbha makes fun of the study of statecraft. A flatterer asks him why he should study so much when he could enjoy himself instead. The king listens to him and loses everything. The warning to beware of flatterers is still useful today.'],
         points: [
           { text: 'The tale starts with a defeated king living in the forest. The ten young men must win back a kingdom by their wits.', evidence: 'documented' },
           { text: 'In the last story a king of Vidarbha laughs at the study of statecraft, trusts a flatterer, and is ruined.', evidence: 'documented' },
@@ -3093,7 +3101,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and towns',
         weight: 3,
-        headline: 'Money changes hands on every page',
+        headline: 'Money changes hands on every page', prose: ['Money constantly changes hands in these stories. They are full of merchants who cross the sea, of gambling halls and of goods left as security for a loan. They give us a picture of everyday business in the cities of that time.', 'One of the heroes, Apahāravarman, is actually a burglar. But he breaks into the houses of rich misers in the city of Campā, and the people whom they had ruined get their wealth back. This may well remind us of the English stories about Robin Hood.'],
         points: [
           { text: 'Merchants, sea voyages, gambling halls and pawned goods fill the stories.', evidence: 'documented' },
           { text: 'One hero, Apahāravarman, burgles the misers of the city of Campā, and the people whom they had ruined get their wealth back.', evidence: 'documented' },
@@ -3103,7 +3111,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Nobody is above a joke',
+        headline: 'Nobody is above a joke', prose: ['Nobody is safe from Daṇḍin’s humour. A courtesan makes a bet that she can cause even a famous ascetic to fall in love with her, and she wins it. Readers must have enjoyed seeing people who thought so highly of themselves made to look foolish.', 'His heroes tell lies, steal and even break into palaces. The author neither scolds them nor preaches. Readers have argued ever since about whether this is right. Perhaps he simply wanted to show the world as it is.'],
         points: [
           { text: 'A courtesan wagers that she can make a famous ascetic fall in love with her, and wins.', evidence: 'documented' },
           { text: 'The heroes lie, steal and break into palaces. Daṇḍin does not scold them, and readers have argued about that ever since.', evidence: 'documented' },
@@ -3113,7 +3121,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'The study of language',
         weight: 3,
-        headline: 'Sounds sorted by the mouth',
+        headline: 'Sounds sorted by the mouth', prose: ['Indian scholars had studied long before this where in the mouth each sound is made. They had arranged the sounds in groups according to the throat, the palate, the teeth and the lips. The alphabet of most Indian languages still follows this order. The idea of writing a whole chapter without lip sounds probably grew out of this knowledge.', 'In the Kāvyādarśa he compares two styles. The Vaidarbha style is simple and clear, while the Gauḍa style is heavy and full of long words. He preferred the first. He also explains many kinds of comparison and gives examples of them. This made the book very useful for people who were learning to write.'],
         points: [
           { text: 'Indian phonetics had long since grouped sounds by where they are made: throat, palate, teeth, lips. A chapter without lip sounds grows out of that knowledge.', evidence: 'inferred' },
           { text: 'The Kāvyādarśa compares two styles, the clear Vaidarbha and the heavier Gauḍa, and prefers the first.', evidence: 'documented' },
@@ -3124,7 +3132,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 1,
-        headline: 'Speech as a wishing cow',
+        headline: 'Speech as a wishing cow', prose: ['Speech was something sacred for Daṇḍin. He says that speech which is used well is like the wishing cow of the old stories, who grants every desire. If it is used badly, it proves only that the speaker is an ox.', 'There is a serious thought behind this funny comparison. The ability to speak is a great gift, and we should therefore learn to use it with care. The whole Kāvyādarśa rests on this belief.'],
         points: [
           { text: 'Daṇḍin says that speech used well is a cow that grants every wish. Used badly, it only shows that the speaker is an ox.', evidence: 'documented' },
         ],
@@ -3133,7 +3141,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A map of India in eight tales',
+        headline: 'A map of India in eight tales', prose: ['The young men in the Daśakumāracarita lose one another and are scattered all over India. They reach Campā, Kaliṅga, Vidarbha, Ujjayinī and other places. In the end they meet again, and each of them tells his story. The reader has meanwhile travelled around the country too.', 'There is something here that people in Maharashtra can be proud of. The clear and sweet style that Daṇḍin praises is called Vaidarbha, and the name comes from the region of Vidarbha. All over India the name of Vidarbha was used for an ideal of good Sanskrit writing.'],
         points: [
           { text: 'The heroes scatter to Campā, Kaliṅga, Vidarbha, Ujjayinī and beyond, then meet again and tell what happened.', evidence: 'documented' },
           { text: 'The “Vaidarbha” style takes its name from Vidarbha, in today’s Maharashtra.', evidence: 'documented' },
@@ -3141,6 +3149,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'A great deal was happening in the busy cities, but hardly anyone was writing it down. Sounds and grammar, however, had already been studied in depth, and poets in many regions wanted to learn the craft of writing. Daṇḍin had an answer to all of this. He wrote lively stories himself, and he also explained how to write. It is rare to find a good author and a good teacher in one person. This is why poets in so many countries have looked at themselves in his mirror.',
       pressures: [
         'Busy towns full of stories nobody was writing down',
         'Centuries of careful thinking about sound and grammar',
@@ -3204,30 +3213,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/jayadeva': {
     hook: 'Two people love each other, quarrel, and find their way back. One of them is God. Jayadeva told it in twelve cantos and twenty-four songs. Follow the two lines as they part and meet.',
+    intro: {
+      title: 'Who was Jayadeva?',
+      paras: [
+        'Jayadeva was a poet of the twelfth century. A single work, the Gīta-govinda, was enough to make his name immortal. It tells of the love between Rādhā and Kṛṣṇa, who are parted, quarrel, and finally find each other again.',
+        'The poem was written to be sung and not only to be read. It contains twenty-four songs, and it says in which rāga (melody) and tāla (rhythm) each of them should be performed. Its Sanskrit is so sweet that it pleases the ear even if we do not understand every word.',
+        'Today it seems natural to us that Rādhā stands beside Kṛṣṇa. In older Sanskrit works, however, she hardly appears. Jayadeva did a great deal to bring her into people’s homes.',
+      ],
+    },
     story: [
       {
         figure: 'margin',
         label: 'The problem',
         title: 'Beautiful, but not to be hummed',
-        body: 'By the twelfth century Sanskrit poetry had become very learned. The people meanwhile sang in their own languages, with rhymes and refrains. The two hardly touched.',
+        body: 'By the twelfth century Sanskrit poetry had become very learned. Readers needed a commentary to understand it, and ordinary people could not hum it. At the same time people were singing songs in their own languages. These songs had rhymes, and they had refrains that returned again and again. The two worlds lived side by side, but they seldom met.',
       },
       {
         figure: 'court',
         label: 'The people',
         title: 'Jayadeva, and Padmāvatī who danced',
-        body: 'Jayadeva is counted among the poets of King Lakṣmaṇasena of Bengal. In the poem he names his village, Kenduli, and also Padmāvatī, who by tradition was his wife and danced while he sang.',
+        body: 'Jayadeva is counted among the poets at the court of King Lakṣmaṇasena of Bengal. In his poem he mentions his village, which is known as Kenduli. The name Padmāvatī also appears in it. According to tradition she was his wife, and she danced while he sang. If this is true, the first performance of the Gīta-govinda may have taken place in their own home.',
       },
       {
         figure: 'lute',
         label: 'The new idea',
         title: 'Write Sanskrit that sings',
-        body: 'He set twenty-four songs inside a classical poem. Each has a refrain, soft rhyming sounds, and a note saying which rāga and tāla to use. Between them stand verses in the old metres. Read aloud, the songs start to swing by themselves.',
+        body: 'Jayadeva brought the two worlds together. He divided his work into twelve cantos, like a great Sanskrit poem, but he placed twenty-four songs inside it. Every song has a refrain, and the words flow into one another with rhyme. Try saying the words lalita-lavaṅga-latā aloud, with which one of the songs begins. They start to sway all by themselves.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'All of India took up the songs',
-        body: 'Within about a hundred years a verse of his was carved on stone in Gujarat. The songs are sung in the temple at Puri, before the shrine in Kerala, and in Odissi dance. Painters in the Himalayan hills made whole albums of them.',
+        body: 'Within about a hundred years one of Jayadeva’s verses had been carved in an inscription in distant Gujarat. His songs are sung in the Jagannātha temple at Puri and in front of the shrine in temples of Kerala. They are still performed in Odissi dance. Painters in the Himalayan hills made whole series of pictures based on the poem. A single work gave a subject to music, dance and painting alike.',
       },
     ],
     forces: [
@@ -3235,7 +3252,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and courts',
         weight: 2,
-        headline: 'The last great Hindu court of Bengal',
+        headline: 'The last great Hindu court of Bengal', prose: ['King Lakṣmaṇasena ruled from about 1179 and wrote poetry himself. A collection of verses made at his court in 1205 includes some by Jayadeva, and this helps us to date the poet. At about the same time the king lost the western part of his kingdom when Bakhtiyār Khaljī attacked it.', 'The kingdom came to an end, but the songs lived on. In 1499 King Pratāparudra of Odisha had an inscription carved in the temple at Puri. It orders that only the Gīta-govinda should be sung when food is offered to the god. A poem had been given the protection of a royal command.'],
         points: [
           { text: 'King Lakṣmaṇasena ruled from about 1179 and wrote verses himself. Around 1205 his kingdom lost its western part to Bakhtiyār Khaljī.', evidence: 'documented' },
           { text: 'An anthology made at that court in 1205 already quotes Jayadeva.', evidence: 'documented' },
@@ -3246,7 +3263,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Patrons and livelihood',
         weight: 1,
-        headline: 'Temples that kept singers',
+        headline: 'Temples that kept singers', prose: ['Large temples employed singers and dancers and provided for their living. This made it possible for many generations of artists to preserve the same art.', 'A court might end with its king, but temples continued for centuries. Songs that had found a place in a temple therefore had a better chance of surviving. This is one of the main reasons for the long life of the Gīta-govinda.'],
         points: [
           { text: 'Large temples maintained singers and dancers. That gave a song cycle a home that outlived any court.', evidence: 'documented' },
         ],
@@ -3255,7 +3272,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'A heroine who can say “go away”',
+        headline: 'A heroine who can say “go away”', prose: ['The Rādhā of the Gīta-govinda does not suffer in silence. She is angry when Kṛṣṇa enjoys himself with the other cowherd women. When he comes back, she even tells him to go away. In the end it is Kṛṣṇa who has to win her over. The idea that God should plead with a human being was very daring at that time.', 'Between the two stands Rādhā’s friend. She carries messages from one to the other, and she speaks frankly to both. Because the poem was sung and danced, it must also have reached people who could not read Sanskrit.'],
         points: [
           { text: 'Rādhā is hardly known in earlier Sanskrit works. Here she is at the centre, with her anger and her pride.', evidence: 'documented' },
           { text: 'The friend carries messages both ways, and speaks plainly to both. She sings more than one might expect.', evidence: 'documented' },
@@ -3266,7 +3283,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Music and metre',
         weight: 3,
-        headline: 'A poem with performing notes',
+        headline: 'A poem with performing notes', prose: ['The Gīta-govinda is one of the oldest works in which a rāga and a tāla are named for every song. It is therefore important for people who study the history of Indian music as well.', 'Jayadeva’s own melodies have been lost. The tunes that we hear today were made in later times. This is why the same song sounds different in Odisha, in Kerala and in Bengal.'],
         points: [
           { text: 'It is one of the earliest works in which every song is given a rāga and a tāla.', evidence: 'documented' },
           { text: 'The original tunes are lost. What we hear today was set later, and differs from region to region.', evidence: 'documented' },
@@ -3276,7 +3293,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Love as a way to God',
+        headline: 'Love as a way to God', prose: ['The poem opens with a song about the ten avatāras, or descents, of Viṣṇu. The Buddha is included among them and is praised for his compassion towards animals. Many people know its refrain, “jaya jagadīśa hare”, which means “victory to Hari, lord of the world”.', 'Devotees understand Rādhā’s longing for Kṛṣṇa as the longing of the soul for God. Other readers enjoy the work as a beautiful love poem. Jayadeva accepted both. He says at the beginning that those who wish to remember Hari should listen, and so should those who are curious about the arts of love.'],
         points: [
           { text: 'It opens with a song to the ten avatāras of Viṣṇu, and the Buddha is one of them, praised for his pity towards animals.', evidence: 'documented' },
           { text: 'Devotees read the longing of Rādhā as the longing of the soul. Others read a love poem. Jayadeva invites both in his opening.', evidence: 'documented' },
@@ -3286,13 +3303,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Which Kenduli?',
+        headline: 'Which Kenduli?', prose: ['There is a long dispute about where Jayadeva’s Kenduli was. Bengal has a Kenduli on the river Ajay, where Baul singers gather every year at a famous fair. Odisha has a village of the same name near Puri.', 'Both regions regard Jayadeva as their own, and both have their arguments. The question has not been finally settled. But it is also a sign of a poet’s greatness when so many people feel that he belongs to them.'],
         points: [
           { text: 'Bengal has a Kenduli on the river Ajay, with a famous fair of Baul singers. Odisha has one near Puri. Both claim him, and the question is not settled.', evidence: 'debated' },
         ],
       },
     ],
     chain: {
+      text: 'On one side there was the difficult Sanskrit of the scholars, and on the other the sweet songs of the people. At the same time the love for Kṛṣṇa of Vṛndāvana was growing. Jayadeva described the love of God as if it were a quarrel between two human lovers, and he did so in Sanskrit that could be sung. Because of this Rādhā took her lasting place at Kṛṣṇa’s side. Music, dance and painting gained a story that they could share. Devotional poets in many languages later continued along this path.',
       pressures: [
         'Learned Sanskrit on one side, songs in the people’s speech on the other',
         'A growing love for Kṛṣṇa of Vṛndāvana',
@@ -3356,30 +3374,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   bhakti: {
     hook: 'A weaver, a barber, a maid at the grindstone. They sang to God while they worked, and used the words of their work. Choose a tool and hear whose it was.',
+    intro: {
+      title: 'What is the bhakti tradition?',
+      paras: [
+        'Bhakti means love for God. From about the sixth century onwards many poet-saints in India expressed this love in songs in their own mother tongues. The Āḻvārs and Nāyaṉārs of the Tamil country, the Vīraśaivas of Karnataka, the Vārkarīs of Maharashtra, and Kabīr and Mīrābāī in the north are all part of this tradition.',
+        'Their message was simple. To call on God, nobody needs Sanskrit, or money, or a go-between. It is enough to love sincerely. Because of this idea the words of weavers, tailors, potters and maids were also honoured.',
+        'This is not only a matter of history. Every year hundreds of thousands of pilgrims walk to Pandharpur in Maharashtra and sing the songs of Tukārām and Jñāneśvar on the way. This page tells where such songs came from, what they changed in society, and what they were not able to change.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'God spoke Sanskrit',
-        body: 'The old texts were in Sanskrit, and the rites needed a priest. Many castes were kept out of temples, and women and Śūdras were barred from the Veda. A great many people loved God, and had to stand outside.',
+        body: 'The old scriptures were in Sanskrit, a language that most people did not know. A priest was needed for worship and rites. People of many castes were not allowed to enter the temples, and women and Śūdras were not permitted to study the Veda. Countless people who truly loved God therefore had to remain standing outside his door.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Singers from every trade',
-        body: 'From about the sixth century, poets in the Tamil country walked from temple to temple, singing. Later came the Vīraśaivas of Karnataka, the Vārkarīs of Maharashtra, Kabīr and Mīrābāī in the north, Caitanya in Bengal. There were Brahmins among them, and also weavers, tailors, potters and maids.',
+        body: 'In about the sixth century saints in the Tamil country began to walk from temple to temple, singing as they went. In the twelfth century came Basavaṇṇa and his Vīraśaiva companions in Karnataka. In Maharashtra the Vārkarī tradition flourished from the time of Jñāneśvar and Nāmdev. Kabīr and Mīrābāī lived in the north, and Caitanya in Bengal. Some of the saints were Brahmins, while others were weavers, tailors, potters and women who worked as maids.',
       },
       {
         figure: 'lute',
         label: 'The new idea',
         title: 'Call God in your own language',
-        body: 'You need no Sanskrit, no fee and no go-between. Speak to God as you would to a mother, a friend or a lover, and you may even scold. What counts is love, not birth.',
+        body: 'These saints found a new relationship with God. Some called him mother, some called him friend, and some called him their beloved. We can be angry with people who are close to us, and in the same way the saints sometimes scolded God. Janābāī, who worked as a maid, felt that Viṭṭhal came to help her when she was grinding grain. A god who joins us in our housework is no longer far away. What mattered to the saints was how true a person’s love was, and not the family into which that person had been born.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'The languages of India found their voice',
-        body: 'In Marathi, Hindi, Kannada and many other languages, songs of devotion are among the first great works. They are still sung on the road to Pandharpur, in gurdwaras and at the grindstone. But caste did not vanish. That struggle went on.',
+        body: 'These songs enriched the languages of India. In Marathi, Hindi, Kannada and many other languages, songs of devotion are among the first great works of literature. They are still sung on the road to Pandharpur, in gurdwaras and in people’s homes. But we must admit one thing. The songs did not put an end to caste. The struggle against it went on, and even today it is not over.',
       },
     ],
     forces: [
@@ -3387,7 +3413,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Sung under many kinds of rulers',
+        headline: 'Sung under many kinds of rulers', prose: ['In the south the Pallava and Cōḻa kings built great temples and arranged for the hymns of the Tamil saints to be sung in them. In this way songs in the language of the people gained royal support and prestige.', 'We often hear that bhakti was a reaction to Islamic rule. But the Tamil saints lived several centuries before that rule began, and so it cannot have been the origin of bhakti. Later saints, on the other hand, may well have been influenced by the rulers of their own time and by the ideas of the Sufis.'],
         points: [
           { text: 'Pallava and Cōḻa kings built great temples, and had the hymns of the Tamil saints sung in them.', evidence: 'documented' },
           { text: 'It is often said that bhakti was a reply to Islamic rule. But the Tamil saints lived centuries before that, so it cannot be the origin.', evidence: 'documented' },
@@ -3397,7 +3423,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Work and trade',
         weight: 3,
-        headline: 'Craftsmen with a voice',
+        headline: 'Craftsmen with a voice', prose: ['Towns and markets were growing. Weavers, tailors and other craftsmen probably found more work, and with it they may have gained some confidence. They may have begun to feel that their voices should be heard too. Thread and the loom appear in Kabīr’s poetry, and the needle and thread of the tailor in Nāmdev’s songs.', 'The songs travelled together with merchants, pilgrims and soldiers. Nāmdev, a saint of Pandharpur, is honoured just as much in Punjab, and hymns of his are included in the Guru Granth Sāhib, the scripture of the Sikhs.'],
         points: [
           { text: 'Growing towns and markets gave weavers, tailors and other craftsmen more room and more income.', evidence: 'inferred' },
           { text: 'Songs travelled with traders, pilgrims and soldiers. Nāmdev is honoured both in Pandharpur and in Punjab.', evidence: 'documented' },
@@ -3407,7 +3433,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Equal before God, but in the village?',
+        headline: 'Equal before God, but in the village?', prose: ['The saints sang that all are equal before God. In the village things looked different. The saint Cokhāmeḷā belonged to the Mahār community, which was treated as untouchable. His songs are full of ardent love for Viṭṭhal, and yet he was not allowed to enter the temple at Pandharpur. We can still hear his pain in his verses.', 'This tradition also preserved the voices of women. Āṇṭāḷ, Akkā Mahādevī, Janābāī and Mīrābāī expressed their own feelings in their own words. Scholars disagree about how much the songs changed everyday life. But later social reformers did find in them a language in which to speak about equality.'],
         points: [
           { text: 'Cokhāmeḷā, a Mahār saint, sang of God and was not let into the temple at Pandharpur.', evidence: 'documented' },
           { text: 'Women such as Āṇṭāḷ, Akkā Mahādevī, Janābāī and Mīrābāī are heard here in their own voice.', evidence: 'documented' },
@@ -3418,7 +3444,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language and music',
         weight: 3,
-        headline: 'Easy to remember, easy to sing',
+        headline: 'Easy to remember, easy to sing', prose: ['The abhaṅga, the vacana, the dohā and the pada are all short forms of poetry. They use the language of the home, and they have rhythm. A person who could not read was therefore able to learn them simply by listening. This was a very effective way of spreading ideas.', 'It also creates a difficulty. Many songs were written down only long after the saints had died. In the meantime singers had changed them and had added new ones. It is therefore hard to say today which songs were really composed by Kabīr or by Mīrābāī.'],
         points: [
           { text: 'Abhaṅga, vacana, dohā, pada: short forms in the language of the home, which could be learnt by listening.', evidence: 'documented' },
           { text: 'Many songs were written down long after the poet’s death. So it is hard to say which are truly by Kabīr or Mīrābāī.', evidence: 'documented' },
@@ -3428,7 +3454,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'With form and without',
+        headline: 'With form and without', prose: ['The saints did not all agree about what God is like. Some loved a god who has a form, such as Viṭṭhal, Kṛṣṇa, Rāma or Śiva. This is called saguṇa bhakti. Others, such as Kabīr, called on a God without any form, and this is known as nirguṇa bhakti.', 'The saints were not the first to teach bhakti either. The Bhagavadgītā and the Bhāgavata Purāṇa had already taught it in Sanskrit. The saints brought it into the language of the people and connected it with their daily lives.'],
         points: [
           { text: 'Some sang to Viṭṭhal, Kṛṣṇa, Rāma or Śiva. Others, like Kabīr, sang to a God without form or image.', evidence: 'documented' },
           { text: 'The Gītā and the Bhāgavata Purāṇa had already taught bhakti in Sanskrit.', evidence: 'documented' },
@@ -3438,13 +3464,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Walking as worship',
+        headline: 'Walking as worship', prose: ['For many people walking itself became a form of worship. The pilgrimage to Pandharpur, called the vārī, is the most lively example of this. Every year hundreds of thousands of people walk for many days, and they eat and sing together. On the way the pilgrims address one another as māulī, which means mother.', 'These pilgrim roads connected different regions and different kinds of people. A song from one village reached the next, and little by little it came to belong to everyone.'],
         points: [
           { text: 'Pilgrim roads tied the regions together. The walk to Pandharpur is still made every year by hundreds of thousands.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Only a few people understood the language of the scriptures, and the doors of the temples were closed to many. But weavers, maids and wandering holy men had a great deal to say. They believed that God listens to anyone who calls with love, in any language, and this belief gave them a voice. Because of it our languages received some of their most beautiful literature, and those who demanded equality found words for it. The work of making that equality real, however, has been left to us.',
       pressures: [
         'Scripture in a language that few understood',
         'Temples and rites closed to many',
