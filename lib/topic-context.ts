@@ -4019,30 +4019,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'bhakti/gaudiya': {
     hook: 'In Bengal they danced through the streets with drums. In Maharashtra they walked for three weeks in the rain. Both had found that you can pray with your feet. Take the flag and set out from Āḷandī.',
+    intro: {
+      title: 'What connects Caitanya and the Vārkarīs?',
+      paras: [
+        'Two great traditions of bhakti meet on this page. One is the Gauḍīya tradition of Bengal, which Caitanya shaped at the beginning of the sixteenth century. The other is the Vārkarī tradition of Maharashtra, with saints such as Jñāneśvar, Nāmdev, Eknāth and Tukārām.',
+        'They grew up in regions that are far apart. In Bengal people began to dance through the streets with drums, and in Maharashtra they walked along the road to Pandharpur. Yet both had the same experience. Devotion does not have to be practised alone and sitting still. People can also practise it together, while they walk or dance.',
+        'Every year in the month of Āṣāḍha, during the monsoon, hundreds of thousands of people set out for Pandharpur. Many of them do not know the whole history of the tradition. This page tells that history, both its bright and its dark sides.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'God indoors',
-        body: 'Worship took place in the sanctum, study in the paṇḍit’s house, and meditation in a cave. For people who worked all day in the fields or the market, that left very little.',
+        body: 'Worship took place in the inner room of the temple, study in the houses of scholars, and meditation in solitude. People who worked all day in the fields or in the market could not easily take part in any of this. They had no time, they knew no Sanskrit, and some of them were not even allowed into the temple. But they had voices, they had feet, and they had one another. Would this be enough to meet God?',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'A scholar who danced, and a boy who wrote in Marathi',
-        body: 'Caitanya of Navadvīpa was a young teacher of grammar who gave up his books for the name of Kṛṣṇa. Three hundred years earlier in Maharashtra, Jñāneśvar had put the Gītā into Marathi while still in his teens. Nāmdev, Eknāth and Tukārām came after him.',
+        body: 'Caitanya was a gifted young teacher of grammar at Navadvīpa in Bengal. After a pilgrimage he was completely changed. He put his books aside and began to sing the name of Kṛṣṇa. Three hundred years before him, Jñāneśvar had explained the Bhagavadgītā in Marathi while he was still very young. Nāmdev, Eknāth and Tukārām carried this tradition further in Maharashtra.',
       },
       {
         figure: 'roads',
         label: 'The new idea',
         title: 'Take it out on the road',
-        body: 'Sing the names together, aloud, in the open. Walk together to meet him. Nobody needs to be invited, and nobody needs a book. In the crowd you forget to ask who is walking next to you.',
+        body: 'The devotees in both regions had the same idea. They brought God out of doors. In Bengal this took the form of saṃkīrtana, in which everybody sings the name of God aloud together. In Maharashtra there was the vārī, in which everybody walks together to meet him. Nobody needs an invitation for this, and nobody needs a book. Once we are walking in the crowd, we forget to ask who is walking beside us.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'Still on the move',
-        body: 'Caitanya’s disciples made Vṛndāvana a great centre, and in the twentieth century their kīrtana reached cities all over the world. The Vārī still sets out every monsoon, with hundreds of thousands of walkers.',
+        body: 'Caitanya’s disciples made Vṛndāvana a great place of pilgrimage once more, and in the twentieth century their kīrtana reached many cities around the world. In Maharashtra the palanquin of Jñāneśvar still leaves Āḷandī every monsoon, and that of Tukārām leaves Dehū. For about three weeks hundreds of thousands of people walk through sun, wind and rain. After so many centuries the road is still full.',
       },
     ],
     forces: [
@@ -4050,7 +4058,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Drums against an order',
+        headline: 'Drums against an order', prose: ['The Bengali biographies tell of a famous event. The qāzī of Navadvīpa, a judge of the government, forbade the singing and had a drum broken. Caitanya then led a procession of thousands to his door. There was no fight. The two men talked, and the ban was lifted. Devotees have handed down this account, and so not every detail of it needs to be historical.', 'The well-ordered palanquin procession that we see today was shaped in the early nineteenth century by Haibatrāv Ārphaḷkar. He was a nobleman who had served the Scindias. His experience was probably useful in arranging the palanquin, the horses and the fixed order of the groups.'],
         points: [
           { text: 'The Bengali lives tell that a local qāzī had a drum broken and forbade the singing. Caitanya led a huge procession to his door, they talked, and the ban was lifted.', evidence: 'inferred' },
           { text: 'The present form of the palanquin procession owes much to Haibatrāv Ārphaḷkar in the early nineteenth century, a nobleman who had served the Scindias.', evidence: 'documented' },
@@ -4060,7 +4068,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Land and livelihood',
         weight: 3,
-        headline: 'A pilgrimage that fits the farming year',
+        headline: 'A pilgrimage that fits the farming year', prose: ['The time of the vārī suits the farming year. By the month of Āṣāḍha many fields have been sown, and there is a short pause before the next heavy work. A farmer is therefore able to leave home for three weeks. In this way devotion and agriculture fit together beautifully.', 'The villages along the road give the walkers food and shelter. In many families this service has been handed down from one generation to the next, and they regard it as an honour. The cost of this huge pilgrimage has not been carried by one king or one rich person, but by thousands of ordinary homes.'],
         points: [
           { text: 'The Vārī comes when many fields have just been sown. Farmers can leave for three weeks.', evidence: 'inferred' },
           { text: 'Villages on the way feed the walkers. For many families this is an honour that is passed on.', evidence: 'documented' },
@@ -4070,7 +4078,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Each bows to the other',
+        headline: 'Each bows to the other', prose: ['On the vārī people touch one another’s feet and call each other māulī, which means mother. At that moment nobody asks how old the other person is or to which caste they belong. It was similar in Bengal. Haridās, who came from a Muslim family, was one of the devotees closest to Caitanya.', 'But this equality stopped at the door of the temple. For centuries Dalits were not allowed into the temple of Viṭṭhal. The writer and social worker Sāne Gurujī fasted for their right to enter, and in 1947 the door was opened. We should not forget that hundreds of years lay between being equal on the road and being allowed to reach the shrine.'],
         points: [
           { text: 'Vārkarīs touch one another’s feet and call each other Māulī, “mother”, whatever the age or caste.', evidence: 'documented' },
           { text: 'Yet for centuries Dalits were not allowed into the temple itself. It was opened in 1947, after Sāne Gurujī had fasted for it.', evidence: 'documented' },
@@ -4081,7 +4089,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language and music',
         weight: 3,
-        headline: 'Drum, cymbals and a simple refrain',
+        headline: 'Drum, cymbals and a simple refrain', prose: ['In Bengal people play a drum called the khol, and in Maharashtra the pakhvāj. Small cymbals are used in both. One person sings a line and all the others repeat it, so that even a newcomer can join in after a few moments. This form is perfectly suited to letting everybody sing together without any training.', 'These songs, together with the lives of the saints, helped to form both the Marathi and the Bengali language. People in Maharashtra still use lines by Tukārām in ordinary conversation, because they have become so much a part of the language.'],
         points: [
           { text: 'The khol in Bengal and the pakhvāj in Maharashtra, with small cymbals in both. The leader sings a line and everyone answers.', evidence: 'documented' },
           { text: 'Bengali and Marathi both grew through these songs and lives of saints.', evidence: 'documented' },
@@ -4091,7 +4099,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Kṛṣṇa the lover, Viṭṭhal the mother',
+        headline: 'Kṛṣṇa the lover, Viṭṭhal the mother', prose: ['Both traditions love the same God, but they imagine the relationship with him differently. In Bengal the model is the love of Rādhā for Kṛṣṇa. In Maharashtra Viṭṭhal is often called Viṭhāī, Mother Viṭṭhal. He stands on a brick with his hands on his hips and waits for his children.', 'Caitanya himself wrote very little. According to tradition there are only eight verses by him, and his ideas were later set out in large works by six disciples known as the Gosvāmīs. In Maharashtra, on the other hand, the saints themselves wrote a great deal, and they wrote in the Marathi of the people.'],
         points: [
           { text: 'In Bengal the model is Rādhā’s love for Kṛṣṇa. In Maharashtra Viṭṭhal is often called mother, and he waits on a brick with his hands on his hips.', evidence: 'documented' },
           { text: 'Caitanya wrote very little: eight verses, by tradition. His disciples, the six Gosvāmīs, wrote the great books.', evidence: 'documented' },
@@ -4101,13 +4109,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Caitanya in Paṇḍharpūr',
+        headline: 'Caitanya in Paṇḍharpūr', prose: ['The two traditions did in fact meet. Caitanya’s Bengali biography says that he also came to Pandharpur on his journey through the south. He bathed in the river Bhīmā there and danced in front of Viṭṭhal.', 'Rivers, roads and temples shaped both traditions. Caitanya’s Navadvīpa lies on the Ganga, and Viṭṭhal’s Pandharpur lies on the Bhīmā. The same kind of singing could be heard on the banks of two distant rivers.'],
         points: [
           { text: 'His Bengali biography says that on his journey through the south he also came to Paṇḍharpūr, bathed in the Bhīmā and danced before Viṭṭhal.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Worship took place behind closed doors, and not everybody understood its language. Working people had little time, but they loved singing and good company. Out of this came a simple path. All of them would sing God’s name together and walk towards him together. The road itself became a temple. For three weeks strangers live as one family. Could we also live like this in the other months of the year? The vārī asks us this question every year.',
       pressures: [
         'Worship behind doors and in a learned language',
         'Working people with little time to spare',
@@ -4174,30 +4183,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   agamas: {
     hook: 'A block of stone lies on a hillside. Some months later people stand before it with folded hands. What happened in between? The answer is in the Āgamas. Follow the stone.',
+    intro: {
+      title: 'What are the Āgamas and Tantras?',
+      paras: [
+        'When people visit a Hindu temple, they ring the bell, light a lamp, offer flowers and wave the light in front of the god. The Āgamas are the books that explain in detail how to perform such worship, how to make an image and how to build a temple. The Vedas speak mainly of the fire sacrifice. A large part of the temple worship that we know today comes from the Āgamas.',
+        'The word āgama means knowledge that has come down to us through tradition. Many of these books are also called Tantras. The devotees of Śiva, of Viṣṇu and of the Goddess each have their own, and there are similar books in the Buddhist and Jain traditions.',
+        'Today the word “tantra” makes many people think of black magic. There is very little of that in these books. Their main subjects are mantra, meditation, the temple and philosophy. This page starts with a simple question: how does a stone become a god?',
+      ],
+    },
     story: [
       {
         figure: 'eclipse',
         label: 'The problem',
         title: 'A fire is put out, a god stays',
-        body: 'The Vedic altar was built for the occasion, and the gods were called as guests for a day. But people also wanted a god who stays in one place, whom they could visit and see. For that there were few rules in the Veda.',
+        body: 'In Vedic times an altar was built only for the occasion. The gods were invited as guests, and when the sacrifice was over, they left again. But people wanted something more. They wanted a god who would always stay in one place, and whom they could visit and see whenever they wished. The Vedas had few rules about how to build a house for such a god or how to look after him. The Āgamas filled this gap.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Priests, yogis and sculptors',
-        body: 'Initiated Śaivas, Vaiṣṇavas and Śāktas wrote down what they did. The books say that God himself taught them: Śiva speaks and Pārvatī asks, or, in many Tantras, it is she who teaches.',
+        body: 'Śaivas, Vaiṣṇavas and Śāktas, the devotees of the Goddess, wrote down how they worshipped. There were priests, yogis and sculptors among them. Their books are written as conversations. Pārvatī asks questions, and Śiva answers. In some Tantras it is the other way round, so that the Goddess is the teacher and Śiva is her pupil. The books thus tell us that this knowledge was given by God and was not made by human beings.',
       },
       {
         figure: 'strata',
         label: 'The new idea',
         title: 'Whoever worships must first become divine',
-        body: 'Worship starts with oneself. The priest places mantras on his own body, breath and mind, and only then turns to the image. The temple is built like a body, and the body is treated like a temple.',
+        body: 'One idea in the Āgamas is especially beautiful. A person who wants to worship God should first become like God. For this reason the priest first places mantras on his own body, his breath and his mind, and only then does he turn to the image. The temple is built like a human body, and the body is treated like a temple. Outer worship is therefore a form of inner worship.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'Temples across half of Asia',
-        body: 'Between the sixth and the thirteenth century great temples rose all over India, and also in Cambodia and Java. Many temples of the south still follow a named Āgama every day. Buddhists and Jains had Tantras and image rites of their own.',
+        body: 'Between the sixth and the thirteenth century magnificent temples were built all over India. The same tradition also reached Cambodia and Java. Many temples in southern India can still tell us by name which Āgama they follow. It is remarkable that a god is still woken every morning according to instructions that were written a thousand years ago.',
       },
     ],
     forces: [
@@ -4205,7 +4222,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'A king needs a temple',
+        headline: 'A king needs a temple', prose: ['A new king needed to be accepted by the people. If he built a magnificent temple, he could show everyone that God was on his side. In this way kings and temples became closely connected.', 'Many kings received initiation from Śaiva teachers and gave them land and monasteries in return. We know this from inscriptions. The king gained the blessing of God, and the teachers gained the means to spread their tradition.'],
         points: [
           { text: 'Kings took initiation from Śaiva teachers and gave them land and monasteries. Inscriptions tell us so.', evidence: 'documented' },
           { text: 'A new dynasty that built a great temple showed everyone that heaven was on its side.', evidence: 'inferred' },
@@ -4215,7 +4232,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 3,
-        headline: 'The temple as employer',
+        headline: 'The temple as employer', prose: ['A large temple was one of the great employers of its time. The walls of the Bṛhadīśvara temple at Thanjavur carry a list of its dancers, musicians, accountants and watchmen. They even record how many sheep were given for each lamp, so that there would be enough ghee to keep it burning.', 'Daily worship required flowers, milk, cloth, oil and rice. The people who supplied all this came to live near the temple, and in this way a whole town probably grew up around it.'],
         points: [
           { text: 'The walls of the great temple at Thanjavur list its dancers, musicians, accountants, watchmen, and the lamps with the sheep that supplied their ghee.', evidence: 'documented' },
           { text: 'Daily rites need flowers, milk, cloth, oil and rice, and so a town grew around the temple.', evidence: 'inferred' },
@@ -4225,7 +4242,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Initiation for all, the shrine for a few',
+        headline: 'Initiation for all, the shrine for a few', prose: ['Many Tantras opened the door of initiation to all castes and also to women. Initiation means that a teacher formally accepts a person into the tradition. Some of the texts say clearly that anyone who still thinks about caste after initiation commits a sin. For that time it was a revolutionary idea.', 'In public temples, however, things looked different. The right to touch the image stayed with certain families. The courts of Tamil Nadu are still dealing with the question of who may become a priest. There remained a gap between the open spirit of the texts and what was done in practice.'],
         points: [
           { text: 'Many Tantras open initiation to every caste and to women. Some say that whoever remembers caste after initiation commits a sin.', evidence: 'documented' },
           { text: 'In public temples the right to touch the image stayed with certain families. Who may become a priest is still being argued in the courts of Tamil Nadu.', evidence: 'documented' },
@@ -4235,7 +4252,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Science and craft',
         weight: 3,
-        headline: 'Measure, stone, sound',
+        headline: 'Measure, stone, sound', prose: ['The Āgamas sometimes read like a handbook of engineering. They explain how to choose a site, how to test the soil, how to draw the plan of a temple, which measurements an image should have and how to cast it in metal. Sculptors and priests could both make use of the same book.', 'Their authors studied sound with equal care. A mantra is made of syllables, and so they thought about how each syllable is spoken, where it belongs and what effect it has. Behind this lay the belief that a right word, spoken in the right way, has power.'],
         points: [
           { text: 'The texts deal with choosing the site, testing the soil, the ground plan, proportions of images and casting in metal.', evidence: 'documented' },
           { text: 'The sounds of the alphabet were studied one by one, since every mantra is made of them.', evidence: 'documented' },
@@ -4245,7 +4262,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Beside the Veda',
+        headline: 'Beside the Veda', prose: ['There was much debate about how the Āgamas are related to the Veda. Some teachers placed them above the Veda, some beside it, and some orthodox scholars did not accept them at all. What we now regard as a single tradition contained disagreements of this kind.', 'In practice, however, the two were blended. The fire and the mantras of the old sacrifice came into the temple, and the goddesses of the villages became part of the tradition as well. We can find something of all these even in the simple worship that takes place in Hindu homes.'],
         points: [
           { text: 'Some teachers placed the Āgamas above the Veda, some beside it, and some orthodox scholars refused them altogether.', evidence: 'documented' },
           { text: 'Fire, mantra and the sacred thread came along from the older rites, and local goddesses came in too.', evidence: 'documented' },
@@ -4255,13 +4272,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Kashmir, Nepal, the Tamil country',
+        headline: 'Kashmir, Nepal, the Tamil country', prose: ['The climate also played a part in how these books have reached us. Palm leaves soon decay in hot and humid air. In the cool climate of Nepal, however, very old manuscripts have survived.', 'In the south it was the other way round. Fewer old manuscripts survived there, but the worship itself never stopped. One region preserved the words, and the other preserved the practice. Kashmir, for its part, gave this tradition its deepest philosophy.'],
         points: [
           { text: 'In the cool climate of Nepal very old palm-leaf manuscripts have survived. In the south the rites themselves have survived.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'People wanted a god whom they could see and visit. New kings wanted temples, and yogis had their own methods of mantra and meditation. The Āgamas brought all of this together in one plan. At their heart is the thought that the body, the image and the temple are built in the same way, and that mantra brings them to life. As a result the temple became the centre of the town, and sculpture, dance and music found a home. Whoever lights a lamp at the family shrine today is carrying on a small part of this tradition.',
       pressures: [
         'People wanted a god whom they could see and visit',
         'New kings wanted temples',
@@ -4325,30 +4343,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'agamas/shaiva': {
     hook: 'A cow is tied to a post. To the Śaivas this is a picture of us all. They agreed on the picture, and argued for a thousand years about who unties the rope. Hear five of their voices.',
+    intro: {
+      title: 'What are the Śaiva Āgamas?',
+      paras: [
+        'People who regard Śiva as the highest God are called Śaivas. The Śaiva Āgamas are the books that describe their worship, their yoga and their philosophy. There is not just one Śaiva tradition, however. It includes the Pāśupatas, the Śaiva Siddhānta, the Trika of Kashmir and the Vīraśaivas of Karnataka.',
+        'One picture connects all of them. A cow is tied to a post with a rope. The cow stands for us, the rope for whatever binds us, and the owner for Śiva. In the language of the Śaivas these are called paśu, pāśa and pati. Śiva’s name Paśupati, “lord of the animals”, belongs to this idea.',
+        'They all agreed that there is a rope. But who will untie it, and how? They argued about this for a thousand years. Out of the argument came ritual, philosophy, a theory of beauty, and even a movement for equality.',
+      ],
+    },
     story: [
       {
         figure: 'surrounded',
         label: 'The problem',
         title: 'Tied, without knowing it',
-        body: 'We think that we are free, yet we run where habit, fear and desire pull us. The Śaivas call this state paśu, an animal on a rope. Good deeds only bring a longer rope.',
+        body: 'We think that we are free, but habit, fear and desire pull us wherever they like. The Śaivas call this condition paśu, a creature tied with a rope. What happens if we do good deeds? The rope becomes a little longer and there is more room to graze, but the rope is still there. Good conduct alone is therefore not enough, they said. The bond itself must be broken.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Ash-covered men, temple priests, a king’s minister',
-        body: 'Lakulīśa in Gujarat gathered pupils who smeared themselves with ash. Temple priests in the south wrote handbooks of worship. In Kashmir householders such as Abhinavagupta wrote philosophy, music and poetry together. Basavaṇṇa was a minister at a royal court.',
+        body: 'Different people looked for a solution in different ways. The pupils of Lakulīśa in Gujarat smeared their bodies with ash and gave up family life. Priests in the south wrote detailed handbooks of worship. In Kashmir Abhinavagupta belonged to a tradition of householders, and he wrote on philosophy, music and poetry. Basavaṇṇa was the minister of a king in Karnataka. The search for freedom did not take place only in the forest.',
       },
       {
         figure: 'climb',
         label: 'The new idea',
         title: 'Thirty-six steps, not twenty-five',
-        body: 'The Sāṃkhya philosophers had counted twenty-five levels of reality, from earth up to pure spirit. The Śaivas added eleven more above them, up to Śiva. What had been the summit became a landing on the stairs.',
+        body: 'The Sāṃkhya philosophers had taught that reality consists of twenty-five levels. Earth is at the bottom, and the pure self is at the top. The Śaivas replied that this count was correct but not complete. They added eleven more steps above it and placed Śiva at the very top. What others had thought to be the summit was now only a landing on the staircase.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'From Kashmir to Java',
-        body: 'Śaiva teachers were gurus to kings in India, Cambodia and Java. Later the houses in the north declined, while in the Tamil country the temple rites went on without a break. In the twentieth century the Kashmir texts were printed, and found new readers across the world.',
+        body: 'Śaiva teachers became the gurus of kings in India, Cambodia and Java. Later their monasteries in the north declined, but in the temples of the Tamil country worship was never interrupted. The books of Kashmir were printed in the twentieth century, and readers all over the world discovered their importance. On one side the daily worship had survived, and on the other the philosophy was found again.',
       },
     ],
     forces: [
@@ -4356,7 +4382,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'The king kneels before the teacher',
+        headline: 'The king kneels before the teacher', prose: ['In their inscriptions many kings between the fifth and the thirteenth century call themselves paramamāheśvara, “supreme devotee of Śiva”. A king would bow before his guru, and in this way the influence of the Śaiva teachers grew.', 'But a king had no time for long religious practice every day. There was therefore a short form of initiation for him, and he could give donations instead of performing the daily rites. This shows that religion and power each understood what the other needed.'],
         points: [
           { text: 'Between the fifth and thirteenth centuries many kings call themselves “supreme devotees of Śiva” in their inscriptions.', evidence: 'documented' },
           { text: 'The initiation offered to a king was a short one. He had no time for daily rites, so he gave gifts instead.', evidence: 'documented' },
@@ -4366,7 +4392,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 2,
-        headline: 'Monasteries with land',
+        headline: 'Monasteries with land', prose: ['Śaiva monasteries were given entire villages. With the income they ran schools, kitchens for the hungry and hospitals. A monastery was therefore not only a home for holy men. It was also a centre of social service.', 'Among the Vīraśaivas of Karnataka there were many traders and craftsmen. They taught that honest work is itself Kailāsa, the heaven of Śiva. What greater honour could there be for working people than to see their own work as worship?'],
         points: [
           { text: 'Śaiva monasteries, or maṭhas, received whole villages. They ran schools, kitchens and hospitals.', evidence: 'documented' },
           { text: 'The Vīraśaivas had many traders and craftsmen, and taught that honest work is worship.', evidence: 'documented' },
@@ -4376,7 +4402,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'A caste of Śiva’s own',
+        headline: 'A caste of Śiva’s own', prose: ['The texts of the Śaiva Siddhānta offered initiation to all four varṇas and also to women, but often in a lesser form. The door had been opened, though not completely.', 'The companions of Basavaṇṇa went a step further. They supported a marriage between the son of a leather-worker and the daughter of a Brahmin. According to tradition both fathers were put to death for it. It was one thing to speak about equality and another to live it, and they paid a very high price.'],
         points: [
           { text: 'Texts of the Siddhānta give initiation to all four varṇas and to women, though often of a lesser kind.', evidence: 'documented' },
           { text: 'Basavaṇṇa’s circle supported a marriage between a tanner’s son and a Brahmin’s daughter. Tradition tells that their fathers were put to death for it.', evidence: 'documented' },
@@ -4386,7 +4412,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Thought and practice',
         weight: 3,
-        headline: 'A close look at awareness',
+        headline: 'A close look at awareness', prose: ['The teachers of Kashmir studied awareness itself. They asked what really happens when we recognise something. They debated this question in depth with Buddhist philosophers and answered each of their arguments.', 'They also observed their own experience very closely. They paid attention to the space between two breaths, the silence between two thoughts, the moment of a sneeze and the moment when we stop in wonder. The mind stands still for an instant, they said, and pure awareness can then be felt. People who meditate still find these observations helpful.'],
         points: [
           { text: 'The Kashmir teachers asked how we recognise anything at all, and answered the Buddhist philosophers in detail.', evidence: 'documented' },
           { text: 'They observed the gap between two breaths and two thoughts, and the moment of a sneeze or of wonder.', evidence: 'documented' },
@@ -4396,7 +4422,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Outside in, inside out',
+        headline: 'Outside in, inside out', prose: ['Śaiva worship begins with an extraordinary act of imagination. In his mind the priest burns up his own body and builds a new one out of mantras. Only then is he fit to worship Śiva. The meaning is that we should leave our old self behind and come before God as someone new.', 'Some of the earlier Śaiva ascetics behaved in ways that frightened people. They lived in cremation grounds and carried a skull. Later teachers gave these outward things an inner meaning. The cremation ground, they explained, is the place where the ego is burned.'],
         points: [
           { text: 'In every Śaiva pūjā the priest first burns up his own body in thought, and builds a new one from mantras.', evidence: 'documented' },
           { text: 'Older groups lived in cremation grounds and carried a skull. Later teachers turned this into an inner rite.', evidence: 'documented' },
@@ -4406,13 +4432,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A valley and a delta',
+        headline: 'A valley and a delta', prose: ['The valley of Kashmir lay on trade routes and had a tradition of learning. People with different ideas must have met there, and this probably helped philosophy to flourish.', 'In the south there was the fertile delta of the Kāvēri. We may say that its rice fields fed the great temples and their priests. In this way one region enriched Śaiva thought, and the other kept Śaiva worship alive.'],
         points: [
           { text: 'Kashmir, with its schools and its trade routes, gave the philosophy. The rich Kāverī delta kept the temples.', evidence: 'inferred' },
         ],
       },
     ],
     chain: {
+      text: 'People longed to be free in this very life, kings wanted powerful rites, and there was a lively debate with Buddhist and Vedānta thinkers. The Śaivas answered that a human being is by nature like Śiva, and that only the rope keeps us from knowing it. They found many ways to untie it. Some covered themselves with ash, some worshipped, some thought deeply, and some tried to pull down the wall of caste. But what is the rope that holds each of us? That question is still open for everyone.',
       pressures: [
         'A wish for freedom in this very life',
         'Kings in search of powerful rites',
@@ -4477,30 +4504,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'agamas/vaishnava': {
     hook: 'You are thirsty. There is water in five places: at the edge of the universe, in an ocean, in a flood, under the ground, and in a pool at your feet. This is how a Tamil teacher explained why God lives in an image.',
+    intro: {
+      title: 'What are the Vaiṣṇava Āgamas?',
+      paras: [
+        'The devotees of Viṣṇu are called Vaiṣṇavas. The Vaiṣṇava Āgamas are the books that explain how to make his image, how to build his temple and how to serve him every day. There are two main traditions, the Vaikhānasa and the Pāñcarātra. The worship at Tirupati follows the first, and the worship at Śrīraṅgam follows the second.',
+        'The central idea of this tradition is very moving. The God who fills the whole universe makes himself small for our sake and comes to live in an image. We then wake him in the morning, bathe him, offer him food and put him to bed at night.',
+        'In many homes people still do not eat until food has been offered to the god. This page explains why they do so and what thought lies behind it.',
+      ],
+    },
     story: [
       {
         figure: 'climb',
         label: 'The problem',
         title: 'A God too great to reach',
-        body: 'The Upaniṣads spoke of the infinite. But can you put a garland on the infinite, or tell it what happened at home today? The devotees of Viṣṇu wanted both, a God without limits and one within reach.',
+        body: 'The Upaniṣads spoke of a highest reality that has no end. It is a magnificent thought. But how can we put a garland around the neck of something infinite, or tell it what happened at home today? The devotees wanted both. God should be without limits, and yet he should be within reach. The real question was how these two wishes could be brought together.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Two families of priests',
-        body: 'The Vaikhānasas are priests by birth, and keep close to Vedic mantras. The followers of the Pāñcarātra receive initiation. Yāmuna and Rāmānuja defended the Pāñcarātra as true revelation. Between them the two traditions look after most of the great Viṣṇu temples of the south.',
+        body: 'Two main groups looked for an answer. The Vaikhānasas are priests by birth, and their worship stays close to the mantras of the Veda. In the Pāñcarātra a person has to receive initiation from a teacher. Yāmuna, and after him Rāmānuja, accepted the Pāñcarātra texts as authoritative and answered their critics. Most of the great Viṣṇu temples of the south still follow one of these two traditions.',
       },
       {
         figure: 'seed',
         label: 'The new idea',
         title: 'The greatest makes himself small',
-        body: 'God comes down by steps, and the last step is the image. It is no mere symbol. It counts as a descent like Rāma or Kṛṣṇa, called arcā-avatāra. And he stays on, in spite of heat, dust and our forgetfulness.',
+        body: 'According to the Pāñcarātra, God descends step by step. He is first in his highest heaven, then in the forms that care for the universe, then in avatāras such as Rāma and Kṛṣṇa, then in our hearts, and finally in the image. The image is therefore more than a symbol. It is also an avatāra, and it is called arcāvatāra, the descent for worship. Rāma and Kṛṣṇa stayed for a time and then left. The God in the image remains here and puts up with heat, dust and our forgetfulness.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'A day of care, a year of festivals',
-        body: 'From waking song to bedtime every hour of the temple was given a shape. Outside, the metal images go visiting on Garuḍa, on an elephant or in a boat. In many homes too the day is still arranged around feeding the deity first.',
+        body: 'The whole day of the temple was arranged around this idea. In the morning the god is woken with a song, and at night he is put to bed. At festivals a metal image goes out to meet the people, riding on Garuḍa, on an elephant or in a boat. People who were not allowed into the temple could then see him too. In many homes the day still begins with the service of the god.',
       },
     ],
     forces: [
@@ -4508,7 +4543,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'A Greek ambassador’s pillar',
+        headline: 'A Greek ambassador’s pillar', prose: ['At Besnagar in Madhya Pradesh there is a stone pillar. A Greek ambassador named Heliodorus set it up for Vāsudeva in the second century BCE. It once carried a figure of Garuḍa, and the ambassador calls himself a Bhāgavata, a devotee of Vāsudeva. The worship of Vāsudeva had thus reached even foreigners at such an early time.', 'Later the Gupta kings placed Garuḍa on their coins and called themselves great devotees of Viṣṇu. Their support must have given a strong impulse to the building of Viṣṇu temples and to the worship in them.'],
         points: [
           { text: 'At Besnagar in central India Heliodorus, an envoy of a Greek king, set up a Garuḍa pillar for Vāsudeva in the second century BCE. On it he calls himself a Bhāgavata.', evidence: 'documented' },
           { text: 'The Gupta kings put Garuḍa on their coins and called themselves great devotees of Viṣṇu.', evidence: 'documented' },
@@ -4518,7 +4553,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 3,
-        headline: 'The god who owns the land',
+        headline: 'The god who owns the land', prose: ['In the eyes of the law the god was an owner. Fields, jewels and water tanks belonged to him. The inscriptions at Tirupati show us a fine arrangement. Money given by devotees was used to build tanks and canals. As a result the fields yielded more, and this income paid for the god’s food.', 'After it had been offered, the food was shared out as prasāda, a gift that comes back from the god. People could pass on their share to somebody else, and sometimes they could even sell it. Faith, farming and economic life were closely woven together here.'],
         points: [
           { text: 'In law the deity could own fields, jewels and tanks. Inscriptions at Tirupati record gifts invested in irrigation, with the yield used for food offerings.', evidence: 'documented' },
           { text: 'The food that had been offered was shared out afterwards, and shares in it could be given and even sold.', evidence: 'documented' },
@@ -4528,7 +4563,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Who may come close?',
+        headline: 'Who may come close?', prose: ['The Pāñcarātra texts offer initiation to all four varṇas and to women. In the temple the Tamil hymns of the Āḻvārs are recited together with the Veda, and some of the Āḻvārs came from humble families.', 'Even so, many communities had to remain outside the gates of the temple. The doors were opened to them only after the temple entry movements of the twentieth century. We must admit that human beings had put up fences even in a tradition which believes that God comes down for everybody.'],
         points: [
           { text: 'Pāñcarātra texts offer initiation to all four varṇas and to women.', evidence: 'documented' },
           { text: 'Tamil hymns of the Āḻvārs, some of them of humble birth, are recited in the temple alongside the Veda.', evidence: 'documented' },
@@ -4539,7 +4574,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Science and craft',
         weight: 2,
-        headline: 'Architecture as theology',
+        headline: 'Architecture as theology', prose: ['In this tradition philosophy took shape in stone. Some temples at Kāñcī and Uttiramērūr have three storeys. On one of them Viṣṇu is standing, on another he is seated, and on the third he is lying on the great serpent. As devotees climb up, they meet the same God in three forms.', 'The texts give exact measurements for the images, the halls and the other parts of the temple. This made it possible for architects, sculptors and priests to work together.'],
         points: [
           { text: 'A temple may have three storeys, with Viṣṇu standing, sitting and lying down, as at Uttiramērūr and Kāñcī.', evidence: 'documented' },
           { text: 'The texts give detailed measures for images, halls and pavilions.', evidence: 'documented' },
@@ -4549,7 +4584,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'The day in five parts',
+        headline: 'The day in five parts', prose: ['The Pāñcarātra divides a devotee’s day into five parts. In the morning one goes to God, then gathers what is needed for worship, then worships, then studies, and ends the day with yoga. Worship is thus no longer one small part of the day. The whole day becomes a service.', 'The name Pāñcarātra literally means “five nights”. Many explanations have been given for it, but nobody knows for certain where it comes from.'],
         points: [
           { text: 'Go to God in the morning, gather what is needed, worship, study, and end the day in yoga. This is how the Pāñcarātra divides the day.', evidence: 'documented' },
           { text: 'The meaning of the name, “five nights”, is explained in many ways. Nobody knows for certain.', evidence: 'debated' },
@@ -4559,7 +4594,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'An island and seven hills',
+        headline: 'An island and seven hills', prose: ['Śrīraṅgam lies on an island in the river Kāvēri, and Tirumala stands on seven hills. To reach the island people have to cross the river, and to reach the hill temple they have to climb. The journey itself becomes a part of the worship.', 'Maharashtra has very old evidence of this tradition too. The names of Saṃkarṣaṇa and Vāsudeva are carved in a cave at the Nāṇeghāṭ pass near Junnar. It is one of the oldest inscriptions that mention these gods.'],
         points: [
           { text: 'Śrīraṅgam lies on an island in the Kāverī and follows the Pāñcarātra. Tirumala stands on seven hills and follows the Vaikhānasa.', evidence: 'documented' },
           { text: 'One of the oldest inscriptions with the names Saṃkarṣaṇa and Vāsudeva is in the Nāṇeghāṭ cave near Junnar in Maharashtra.', evidence: 'documented' },
@@ -4567,6 +4602,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'People longed for a God who is near, and kings and towns had great temples to run. Critics were asking whether these books agreed with the Veda. The Vaiṣṇava teachers answered in the language of love. God comes to live in the image of his own free will, and he allows us to take care of him. The one who looks after everybody lets himself depend on us, and this is his greatest kindness. A grandmother who covers the little image in her home with a blanket is therefore not being simple-minded. She is acting on a very old and very deep idea.',
       pressures: [
         'Longing for a God who is near',
         'Kings and towns with great temples to run',
