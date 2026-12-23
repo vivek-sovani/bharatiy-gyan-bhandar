@@ -3826,4 +3826,159 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Ravidas', href: 'https://en.wikipedia.org/wiki/Ravidas' },
     ],
   },
+  'bhakti/gaudiya': {
+    hook: 'In Bengal they danced through the streets with drums. In Maharashtra they walked for three weeks in the rain. Both had found that you can pray with your feet. Take the flag and set out from Āḷandī.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'God indoors',
+        body: 'Worship took place in the sanctum, study in the paṇḍit’s house, and meditation in a cave. For people who worked all day in the fields or the market, that left very little.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'A scholar who danced, and a boy who wrote in Marathi',
+        body: 'Caitanya of Navadvīpa was a young teacher of grammar who gave up his books for the name of Kṛṣṇa. Three hundred years earlier in Maharashtra, Jñāneśvar had put the Gītā into Marathi while still in his teens. Nāmdev, Eknāth and Tukārām came after him.',
+      },
+      {
+        figure: 'roads',
+        label: 'The new idea',
+        title: 'Take it out on the road',
+        body: 'Sing the names together, aloud, in the open. Walk together to meet him. Nobody needs to be invited, and nobody needs a book. In the crowd you forget to ask who is walking next to you.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'Still on the move',
+        body: 'Caitanya’s disciples made Vṛndāvana a great centre, and in the twentieth century their kīrtana reached cities all over the world. The Vārī still sets out every monsoon, with hundreds of thousands of walkers.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Drums against an order',
+        points: [
+          { text: 'The Bengali lives tell that a local qāzī had a drum broken and forbade the singing. Caitanya led a huge procession to his door, they talked, and the ban was lifted.', evidence: 'inferred' },
+          { text: 'The present form of the palanquin procession owes much to Haibatrāv Ārphaḷkar in the early nineteenth century, a nobleman who had served the Scindias.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Land and livelihood',
+        weight: 3,
+        headline: 'A pilgrimage that fits the farming year',
+        points: [
+          { text: 'The Vārī comes when many fields have just been sown. Farmers can leave for three weeks.', evidence: 'inferred' },
+          { text: 'Villages on the way feed the walkers. For many families this is an honour that is passed on.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Each bows to the other',
+        points: [
+          { text: 'Vārkarīs touch one another’s feet and call each other Māulī, “mother”, whatever the age or caste.', evidence: 'documented' },
+          { text: 'Yet for centuries Dalits were not allowed into the temple itself. It was opened in 1947, after Sāne Gurujī had fasted for it.', evidence: 'documented' },
+          { text: 'Haridās, born in a Muslim family, was among the closest to Caitanya.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language and music',
+        weight: 3,
+        headline: 'Drum, cymbals and a simple refrain',
+        points: [
+          { text: 'The khol in Bengal and the pakhvāj in Maharashtra, with small cymbals in both. The leader sings a line and everyone answers.', evidence: 'documented' },
+          { text: 'Bengali and Marathi both grew through these songs and lives of saints.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Kṛṣṇa the lover, Viṭṭhal the mother',
+        points: [
+          { text: 'In Bengal the model is Rādhā’s love for Kṛṣṇa. In Maharashtra Viṭṭhal is often called mother, and he waits on a brick with his hands on his hips.', evidence: 'documented' },
+          { text: 'Caitanya wrote very little: eight verses, by tradition. His disciples, the six Gosvāmīs, wrote the great books.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Caitanya in Paṇḍharpūr',
+        points: [
+          { text: 'His Bengali biography says that on his journey through the south he also came to Paṇḍharpūr, bathed in the Bhīmā and danced before Viṭṭhal.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Worship behind doors and in a learned language',
+        'Working people with little time to spare',
+        'A love of drums, dance and company',
+      ],
+      idea: 'Sing his name together and walk towards him together',
+      changed: [
+        'The street and the road became places of worship',
+        'Marathi and Bengali gained great religious literature',
+        'Every year hundreds of thousands of strangers live as one family for three weeks',
+      ],
+    },
+    timeline: {
+      title: 'Two streams side by side',
+      note: 'The Vārī is older than Jñāneśvar, but nobody knows how old.',
+      range: [1200, 1900],
+      lives: [
+        { name: 'Jñāneśvar', from: 1275, to: 1296, dates: '1275–1296', note: 'Jñāneśvarī, 1290' },
+        { name: 'Caitanya', from: 1486, to: 1533, dates: '1486–1533', note: 'Navadvīpa, then Puri' },
+        { name: 'Eknāth', from: 1533, to: 1599, dates: '1533–1599', note: 'Prepared a careful text of the Jñāneśvarī' },
+        { name: 'Tukārām', from: 1608, to: 1650, dates: '1608–1650', note: 'Abhaṅgas' },
+        { name: 'Haibatrāv Ārphaḷkar', from: 1780, to: 1836, dates: 'early 19th c.', note: 'Shaped the Āḷandī procession' },
+      ],
+      meanwhile: [
+        { year: 1510, when: 'c. 1510', text: 'Caitanya sets out for the south' },
+        { year: 1590, when: '1590', text: 'The Govindadeva temple stands at Vṛndāvana' },
+        { year: 1674, when: '1674', text: 'Śivājī is crowned' },
+        { year: 1685, when: '1685', text: 'By tradition, Tukārām’s son takes the sandals in a palanquin' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Jñāneśvar start the Vārī?',
+        answer: 'No. His family already went to Paṇḍharpūr, according to tradition. The walk is older than he is. What came later is the palanquin with the sandals, and then the well-ordered procession that we see today.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Was Tukārām a follower of Caitanya?',
+        answer: 'In one abhaṅga Tukārām says that his guru came to him in a dream, and names a line of teachers: Rāghava Caitanya, Keśava Caitanya and Bābājī. Because of the name some connect him with Bengal. Most scholars think that these were different people.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Do all barriers fall on the road?',
+        answer: 'Some do, and that is what walkers love. But the groups, or diṇḍīs, were often formed along caste lines, and women and Dalits have written about both the freedom and the limits. The ideal is strong enough for people to measure the practice by it.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Jñāneśvarī', by: 'Jñāneśvar', note: 'About nine thousand ovīs on the Gītā, in Marathi.' },
+      { name: 'Tukārām Gāthā', by: 'Tukārām', note: 'The abhaṅgas that are sung on the way.' },
+      { name: 'Śikṣāṣṭaka', by: 'Caitanya', note: 'Eight verses in Sanskrit. “Be humbler than grass.”' },
+      { name: 'Caitanya-caritāmṛta', by: 'Kṛṣṇadāsa Kavirāja', note: 'His life in Bengali, with the visit to Paṇḍharpūr.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Pandharpur Wari', href: 'https://en.wikipedia.org/wiki/Pandharpur_Wari' },
+      { text: 'An interview with Babasaheb Arphalkar on the origins of the Wari (Sahapedia)', href: 'https://sahapedia.org/oral-histories-baba-arphalkar-origins-wari' },
+      { text: 'Walking the Wari (People’s Archive of Rural India)', href: 'https://ruralindiaonline.org/article/walking-the-wari' },
+      { text: 'Why two palkhis leave every year (Punekar News)', href: 'https://www.punekarnews.in/?p=210164' },
+      { text: 'Caitanya-caritāmṛta, Madhya 9.282: the visit to Paṇḍharpūr', href: 'https://prabhupadabooks.com/cc/madhya/9/282' },
+      { text: 'Wikipedia: Pandurang Sadashiv Sane', href: 'https://en.wikipedia.org/wiki/Pandurang_Sadashiv_Sane' },
+      { text: 'Wikipedia: Chaitanya Mahaprabhu', href: 'https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu' },
+      { text: 'Wikipedia: Six Goswamis of Vrindavan', href: 'https://en.wikipedia.org/wiki/Six_Goswamis_of_Vrindavan' },
+    ],
+  },
 };

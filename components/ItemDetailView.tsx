@@ -26,6 +26,7 @@ import TwoTemples from './TwoTemples';
 import GitaGovindaNight from './GitaGovindaNight';
 import NoLipsTale from './NoLipsTale';
 import RoomForOneMore from './RoomForOneMore';
+import WalkTheVari from './WalkTheVari';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -49,6 +50,7 @@ const GLANCES: Record<string, ReactNode> = {
   'bhakti/alvars': <RoomForOneMore />,
   'bhakti/nayanars': <TwoTemples />,
   'bhakti/sants': <CityWithoutSorrow />,
+  'bhakti/gaudiya': <WalkTheVari />,
 };
 
 export default function ItemDetailView({

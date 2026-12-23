@@ -5160,6 +5160,19 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .begam-ask { margin-top: 0; }
 .begam-panel { min-height: 16rem; }
 @media (max-width: 800px) { .begam-panel { min-height: 0; } }
+.vari-svg { max-width: 30rem; }
+.vari-svg text { font-size: 14px; fill: var(--ink-soft); }
+.vari-svg .is-on text { fill: var(--maroon); font-weight: 700; }
+.vari-road, .vari-walked { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.vari-road { stroke: var(--rule-strong); stroke-dasharray: 1 10; }
+.vari-walked { stroke: var(--gold); }
+.vari-dot { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2.5; }
+.vari-svg .is-on .vari-dot { fill: var(--maroon); }
+.vari-temple { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; stroke-linejoin: round; }
+.vari-flag path { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+.vari-flag .vari-cloth { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; stroke-linejoin: round; }
+.vari-panel { min-height: 13rem; }
+@media (max-width: 800px) { .vari-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
