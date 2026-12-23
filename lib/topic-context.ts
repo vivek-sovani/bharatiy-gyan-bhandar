@@ -12473,7 +12473,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { figure: 'balance', label: 'The problem', title: 'Paradise is over', body: 'Once people were honest, says the book, and there was no need of courts. Now there’s greed and hatred. So we need procedure.' },
       { figure: 'pen', label: 'The people', title: 'Only law', body: 'Nārada leaves out bathing, food and penance and concentrates on lawsuits. That’s new.' },
       { figure: 'names', label: 'The new idea', title: 'Rules for judges too', body: 'They’re not to take gifts, not to speak in private with one side, and not to stay silent when the king errs.' },
-      { figure: 'rediscovery', label: 'What happened next', title: 'Found again', body: 'In 1876 Julius Jolly publishes a translation. Lariviere’s critical edition of 1989 compares manuscripts from Nepal to Kerala.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Found again', body: 'In 1876 Julius Jolly publishes a translation. Lariviere’s critical edition of 1989 compares manuscripts from Nepal and the far south.' },
     ],
     forces: [
       { id: 'political', label: 'Politics', weight: 3, headline: 'The king’s court', points: [{ text: 'The king presides or appoints a judge. Below him guilds and village assemblies decide.', evidence: 'documented' }] },
