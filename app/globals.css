@@ -5238,6 +5238,36 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .kali-crown { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; stroke-linejoin: round; }
 .kali-panel { min-height: 14rem; }
 @media (max-width: 800px) { .kali-panel { min-height: 0; } }
+.dvar-svg { max-width: 30rem; }
+.dvar-frame { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; stroke-linejoin: round; }
+.dvar-inside { fill: var(--ink); fill-opacity: 0.12; }
+.dvar.is-on .dvar-inside { fill: var(--gold); fill-opacity: 0.55; }
+.dvar-leaf { fill: var(--maroon); fill-opacity: 0.8; stroke: var(--paper-elev); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.dvar-icon { fill: none; stroke: var(--maroon); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.dvar-panel { min-height: 15rem; }
+@media (max-width: 800px) { .dvar-panel { min-height: 0; } }
+.shila-svg { max-width: 32rem; }
+.shila-hill { fill: var(--gold); fill-opacity: 0.2; stroke: var(--rule-strong); stroke-width: 1.5; stroke-linejoin: round; }
+.shila-snow { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1.5; stroke-linejoin: round; }
+.shila-stream { fill: none; stroke: var(--gold); stroke-width: 5; stroke-linecap: round; }
+.shila-rock { fill: var(--ink-soft); stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+.shila-side { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.shila-svg .shila-sutra { font-family: var(--font-deva); font-size: 24px; fill: var(--paper-elev); }
+.shila-svg .shila-no { font-size: 15px; fill: var(--paper-elev); }
+.shila-rule { stroke: var(--gold); stroke-width: 1.5; }
+.shila-panel { min-height: 12rem; }
+@media (max-width: 800px) { .shila-panel { min-height: 0; } }
+.spand-svg { max-width: 32rem; }
+.spand-eye { fill: var(--paper-elev); stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.spand-iris { fill: var(--gold); stroke: var(--maroon); stroke-width: 2; }
+.spand-pupil { fill: var(--ink); }
+.spand-wave { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.spand-wave.is-quiet { stroke: var(--rule-strong); }
+.spand-ray { stroke: var(--gold); stroke-width: 2; stroke-dasharray: 3 6; }
+.spand-halo { fill: var(--gold); fill-opacity: 0.4; }
+.spand-dot { fill: var(--maroon); }
+.spand-panel { min-height: 15rem; }
+@media (max-width: 800px) { .spand-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

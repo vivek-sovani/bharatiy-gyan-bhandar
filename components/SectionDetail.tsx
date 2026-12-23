@@ -14,6 +14,7 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import WhichDoor from './WhichDoor';
 import PlainToPoem from './PlainToPoem';
 import ShrinkingBook from './ShrinkingBook';
 import TopicWorld from './TopicWorld';
@@ -256,6 +257,7 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  'tantra-texts': <WhichDoor />,
 };
 
 const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
@@ -264,6 +266,7 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  'tantra-texts': { en: 'Six books', mr: 'सहा ग्रंथ' },
 };
 
 export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {

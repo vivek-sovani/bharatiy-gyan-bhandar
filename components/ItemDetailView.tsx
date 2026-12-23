@@ -27,6 +27,8 @@ import GitaGovindaNight from './GitaGovindaNight';
 import NoLipsTale from './NoLipsTale';
 import RoomForOneMore from './RoomForOneMore';
 import WalkTheVari from './WalkTheVari';
+import SutraOnTheRock from './SutraOnTheRock';
+import CatchThePulse from './CatchThePulse';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -50,6 +52,8 @@ const GLANCES: Record<string, ReactNode> = {
   'bhakti/alvars': <RoomForOneMore />,
   'bhakti/nayanars': <TwoTemples />,
   'bhakti/sants': <CityWithoutSorrow />,
+  'tantra-texts/shiva-sutra': <SutraOnTheRock />,
+  'tantra-texts/spanda': <CatchThePulse />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

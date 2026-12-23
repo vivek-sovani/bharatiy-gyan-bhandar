@@ -4589,4 +4589,441 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Ramprasad Sen', href: 'https://en.wikipedia.org/wiki/Ramprasad_Sen' },
     ],
   },
+  'tantra-texts': {
+    hook: 'A breath, a fright, a question. For the authors of these books each one is a door into the same room. Which of them do you have with you today? Open that one.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: 'Not for everyone’s ears',
+        body: '“Guard this with care,” the Tantras say again and again. What was powerful was not to fall into careless hands. So the texts hide things. They scramble mantras, use code words, and break off with: “the rest from the teacher’s mouth.”',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Someone asks, someone answers',
+        body: 'Most Tantras are conversations. Pārvatī asks and Śiva answers, or it is the other way round. She is not shy: “I have heard all that, and I still have my doubts.” Behind them stood real teachers and pupils, in Kashmir, Bengal, Nepal and the south.',
+      },
+      {
+        figure: 'strata',
+        label: 'The new idea',
+        title: 'One light, many windows',
+        body: 'These six books say very different things, but they share one conviction. There is a single living consciousness, and it is not far away. The body, the senses and daily life are its house. So the search can start wherever you happen to be.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'From whisper to screen',
+        body: 'For centuries the texts were copied by hand on palm leaf and birch bark. From 1911 the state of Jammu and Kashmir had many of them printed in Srinagar. Today thousands of manuscripts can be read online. The whisper has become public, but the need for a guide has not gone away.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Protection wanted',
+        points: [
+          { text: 'Kings asked Tantric teachers for rites of protection, victory and rain, and supported them.', evidence: 'documented' },
+          { text: 'When dynasties fell, the big institutions went with them. Teaching at home, from guru to pupil, survived.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 2,
+        headline: 'Books on the move',
+        points: [
+          { text: 'Trade routes linked Kashmir, Nepal, Bengal and Tibet. Teachers and manuscripts used the same roads as the merchants.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Householders too',
+        points: [
+          { text: 'You did not have to leave home. Many of the great authors lived in families, or among pupils of both sexes.', evidence: 'documented' },
+          { text: 'Initiation was often open to all castes, at least within the circle.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Thought and language',
+        weight: 3,
+        headline: 'Sound under the lens',
+        points: [
+          { text: 'The authors knew grammar, logic and the theory of poetry very well, and used them all.', evidence: 'documented' },
+          { text: 'They described states of attention with great precision, from their own observation.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Hindu, Buddhist, Jain',
+        points: [
+          { text: 'Buddhists had Tantras as well, and whole passages are found on both sides. Who took from whom is argued case by case.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 3,
+        headline: 'What the climate keeps',
+        points: [
+          { text: 'In the cool of Nepal palm leaves can last a thousand years. In the damp heat of Bengal and Kerala they had to be copied afresh every few generations.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Experiences for which the old texts had no words',
+        'A need to protect what was powerful',
+        'Pupils who wanted a method, not only a doctrine',
+      ],
+      idea: 'Any moment of life can become a door, if someone shows you where the handle is',
+      changed: [
+        'Clear descriptions of attention and awareness',
+        'A philosophy and an aesthetics from the same pens',
+        'A path that does not require leaving home',
+      ],
+    },
+    timeline: {
+      title: 'The books in time',
+      note: 'The older Tantras have no author and no date. These are the estimates of scholars.',
+      range: [400, 2000],
+      lives: [
+        { name: 'The first Śaiva Tantras', from: 450, to: 700, dates: 'c. 5th–7th c.', note: 'Niśvāsa and others' },
+        { name: 'Bhairava Tantras', from: 650, to: 900, dates: 'c. 7th–9th c.', note: 'Vijñāna-bhairava among them' },
+        { name: 'The Kashmir masters', from: 850, to: 1050, dates: 'c. 850–1050', note: 'Śiva-sūtra, Spanda, Pratyabhijñā, Tantrāloka' },
+        { name: 'Śrī-vidyā and the later Kaula', from: 1000, to: 1500, dates: 'c. 11th–15th c.', note: 'Saundarya-laharī, Kulārṇava' },
+        { name: 'The digests', from: 1500, to: 1800, dates: '16th–18th c.', note: 'Tantrasāra in Bengal' },
+      ],
+      meanwhile: [
+        { year: 1200, when: 'c. 1200', text: 'Nālandā and Vikramaśīla fall' },
+        { year: 1911, when: '1911', text: 'The Kashmir Series begins to print the texts' },
+        { year: 1919, when: '1919', text: 'Woodroffe’s “The Serpent Power” appears' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'If these books are secret, why are they on the internet?',
+        answer: 'The secret was never only the words. A recipe does not make a cook. The texts themselves say that a mantra read from a book is dead without a teacher. What we can read is the philosophy, the poetry and the outline. That is a great deal.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is “Tantra” about sex?',
+        answer: 'In a small number of texts, a union of man and woman forms part of a rare and strictly guarded rite. In the vast majority there is nothing of the kind. The modern Western courses under this name are a recent invention.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Āgama and Tantra: is there a difference?',
+        answer: 'The two words are used for the same kind of book. Śaiva-siddhānta and Vaiṣṇava texts are more often called Āgama or Saṃhitā, and Śākta texts Tantra. But the Kāmika calls itself both!',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Śiva-sūtra and Spanda-kārikā', by: '9th century', note: 'Aphorisms and verses, the seed of the Kashmir schools.' },
+      { name: 'Vijñāna-bhairava', by: 'no author named', note: '112 practices.' },
+      { name: 'Tantrāloka', by: 'Abhinavagupta', note: 'Thirty-seven chapters on the whole tradition.' },
+      { name: 'Kulārṇava', by: 'no author named', note: 'The ocean of the Kula.' },
+    ],
+    sources: [
+      { text: 'Muktabodha Digital Library', href: 'https://muktabodha.org/digital-library/' },
+      { text: 'Kashmir Series of Texts and Studies (library record)', href: 'https://www.oeaw.ac.at/resources/Record/993444010504498' },
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+      { text: 'Wikipedia: Tantras (Hinduism)', href: 'https://en.wikipedia.org/wiki/Tantras_(Hinduism)' },
+    ],
+  },
+  'tantra-texts/shiva-sutra': {
+    hook: 'On a mountain near Srinagar lies a great rock. There, people say, a man found a whole philosophy in seventy-seven short sentences. Some have only two words. Read them slowly.',
+    story: [
+      {
+        figure: 'surrounded',
+        label: 'The problem',
+        title: 'Is the world real, and am I?',
+        body: 'In the Kashmir of the ninth century, Buddhists said that there was no lasting self. The Śaivas of the Siddhānta said that God and the soul were for ever two. Between them stood somebody whose own experience agreed with neither.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Vasugupta and his pupils',
+        body: 'We know very little about Vasugupta himself. He lived in the valley of Harvan below Mount Mahādeva. His pupil Kallaṭa became famous, and more than a century later Kṣemarāja wrote the commentary through which most people read the sūtras today.',
+      },
+      {
+        figure: 'seed',
+        label: 'The new idea',
+        title: 'Awareness is no thing',
+        body: 'Everything you know appears in awareness, but where does awareness itself appear? It cannot be seen as an object, for it is what sees. It is free, it is the same in all, and its other name is Śiva.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'A line that nearly broke',
+        body: 'The sūtras grew into the schools of Spanda and Pratyabhijñā. Later few people still knew them. In the twentieth century Swami Lakshman Joo taught them in Srinagar to pupils from all over the world, and so the thread was picked up again.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'A good time under Avantivarman',
+        points: [
+          { text: 'The chronicle of Kashmir says that in the reign of Avantivarman (855–883) holy men such as Kallaṭa came down to earth to help the people.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Land and livelihood',
+        weight: 2,
+        headline: 'A river is tamed',
+        points: [
+          { text: 'The engineer Suyya cleared the bed of the Jhelum and drained the land. Rice became cheaper, says the same chronicle.', evidence: 'documented' },
+          { text: 'Good harvests left room for teaching and thinking.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'A valley of schools',
+        points: [
+          { text: 'Buddhists, grammarians, Vaiṣṇavas and Śaivas lived close together, read one another and argued.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Thought and language',
+        weight: 3,
+        headline: 'The shortest possible form',
+        points: [
+          { text: 'A sūtra leaves out every word that can be spared. It is made for memory, and calls for a teacher to explain it.', evidence: 'documented' },
+          { text: 'The third section compares the self to a dancer, the mind to a stage and the senses to spectators. The authors knew the theatre well.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Ritual turned inward',
+        points: [
+          { text: '“The mind is the mantra.” “The body is the offering.” “Knowledge is the food.” Each word of the outer rite gets an inner meaning.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 3,
+        headline: 'Śaṅkaropala, Śiva’s rock',
+        points: [
+          { text: 'People still visit a large rock near Harvan. No writing can be seen on it.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Debate with Buddhists about the self',
+        'A Śaivism in which God stayed far away',
+        'Experience that wanted a language of its own',
+      ],
+      idea: 'Consciousness is the self, and it is Śiva',
+      changed: [
+        'The Spanda teaching of the living pulse',
+        'The philosophy of recognition',
+        'The idea that rasa and spiritual joy are related',
+      ],
+    },
+    timeline: {
+      title: 'The thread of the sūtras',
+      note: 'The dates of Vasugupta are inferred from those of his pupil.',
+      range: [750, 2000],
+      lives: [
+        { name: 'Vasugupta', from: 800, to: 870, dates: '9th c.', note: 'The sūtras come to him' },
+        { name: 'Kallaṭa', from: 830, to: 890, dates: '9th c.', note: 'His pupil' },
+        { name: 'Kṣemarāja', from: 980, to: 1050, dates: '11th c.', note: 'The Vimarśinī commentary' },
+        { name: 'Lallā', from: 1320, to: 1392, dates: '14th c.', note: 'Sang the same truth in Kashmiri' },
+        { name: 'Swami Lakshman Joo', from: 1907, to: 1991, dates: '1907–1991', note: 'Teacher in Srinagar' },
+      ],
+      meanwhile: [
+        { year: 855, when: '855', text: 'Avantivarman becomes king of Kashmir' },
+        { year: 1148, when: '1148', text: 'Kalhaṇa begins his chronicle of Kashmir' },
+        { year: 1911, when: '1911', text: 'The Kashmir Series starts with the Śiva-sūtra' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Were the sūtras really on a rock?',
+        answer: 'The best-known version is by Kṣemarāja: Śiva told Vasugupta in a dream of a rock which would turn over at his touch. Other early authors speak only of a dream, or of teachers whom he met there. So the story was told in several ways quite early.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Are there exactly seventy-seven?',
+        answer: 'Kṣemarāja counts seventy-seven, but in Bhāskara’s older commentary the number and the wording differ a little. With such short sentences it is easy to split one or to join two.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Do the three sections teach three paths?',
+        answer: 'Kṣemarāja reads them so: the way of Śiva, by direct insight; the way of Śakti, through mantra and thought; and the way of the individual, through breath and body. It is a brilliant reading, but it comes from him. The sūtras themselves do not say it.',
+        evidence: 'inferred',
+      },
+    ],
+    texts: [
+      { name: 'Śiva-sūtra', by: 'received by Vasugupta', note: 'Seventy-seven sūtras in three sections.' },
+      { name: 'Śiva-sūtra-vārttika', by: 'Bhāskara', note: 'An older explanation in verse.' },
+      { name: 'Śiva-sūtra-vimarśinī', by: 'Kṣemarāja', note: 'The commentary that made the text famous.' },
+      { name: 'Lallā’s vākhs', by: 'Lalleśvarī', note: 'Four-line poems in Kashmiri, three centuries later.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Shiva Sutras of Vasugupta', href: 'https://en.wikipedia.org/wiki/Shiva_Sutras_of_Vasugupta' },
+      { text: 'Wikipedia: Vasugupta', href: 'https://en.wikipedia.org/wiki/Vasugupta' },
+      { text: 'Wikipedia: Avantivarman of Kashmir', href: 'https://en.wikipedia.org/wiki/Avantivarman_of_Kashmir' },
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+    ],
+  },
+  'tantra-texts/spanda': {
+    hook: 'You are furious. Or overjoyed, or at a complete loss. For an instant every thought stops. The Spanda verses say that this instant is worth more than an hour of meditation, if you notice it. Choose a moment, then open the eye.',
+    story: [
+      {
+        figure: 'eclipse',
+        label: 'The problem',
+        title: 'A silent God, or a restless world?',
+        body: 'If God is pure stillness, the world has nothing to do with him. If he is always changing, then he is like everything else. The thinkers of Kashmir were not content with either.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'A teacher, a pupil and a disputed signature',
+        body: 'Some say that Vasugupta wrote these fifty-odd verses, and others that it was his pupil Kallaṭa. The two were close, and perhaps the question would have made them smile.',
+      },
+      {
+        figure: 'lute',
+        label: 'The new idea',
+        title: 'Stillness that throbs',
+        body: 'Spanda means a slight quiver. It is not movement from one place to another, but the liveliness of something that is awake. Think of the sea, which is one, and is never without waves. Consciousness opens its eyes, and there is a world. It closes them, and the world is gone.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'A word that spread',
+        body: 'Kṣemarāja wrote two commentaries on it, and Abhinavagupta used the idea for music, poetry and the taste of rasa. When a listener’s heart quivers at a song, said the Kashmir teachers, that too is spanda.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'Little to do with the court',
+        points: [
+          { text: 'The verses ask for no king and no temple. They were passed on within small circles of pupils.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Work and livelihood',
+        weight: 1,
+        headline: 'Practice while you work',
+        points: [
+          { text: 'The text says that whoever is awake to spanda finds it at all times, even while busy. That suits people with a household to run.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'Strong feelings are allowed',
+        points: [
+          { text: 'Many paths tell you to get rid of anger and fear. Here the first thing is to look closely at them.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Observation of the mind',
+        weight: 3,
+        headline: 'Where does a thought come from?',
+        points: [
+          { text: 'The text names exact moments to watch: extreme anger, joy, “what shall I do?”, running for one’s life, and the gap between two thoughts.', evidence: 'documented' },
+          { text: 'It describes waking, dream and deep sleep, and asks who is there in all three.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Why does a mantra work?',
+        points: [
+          { text: 'A mantra has no power of its own, say the verses. It draws strength from the same pulse as you do.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'Kashmir again',
+        points: [
+          { text: 'All the early commentators whom we know of lived in the valley.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'A gap between the still God and the moving world',
+        'Buddhists who saw only passing moments',
+        'Short sūtras that needed explaining',
+      ],
+      idea: 'Consciousness is still and yet it pulses, and in sharp moments you can feel it',
+      changed: [
+        'Emotions became material for practice',
+        'Later thinkers explained rasa with the same word',
+        'A meditation for people in the middle of life',
+      ],
+    },
+    timeline: {
+      title: 'The pulse handed on',
+      note: 'Most of these dates are approximate.',
+      range: [780, 1100],
+      lives: [
+        { name: 'Vasugupta', from: 800, to: 870, dates: '9th c.', note: 'Author, according to Kṣemarāja' },
+        { name: 'Kallaṭa', from: 830, to: 890, dates: '9th c.', note: 'Author, according to others' },
+        { name: 'Utpala Vaiṣṇava', from: 930, to: 990, dates: '10th c.', note: 'Commentary: Spanda-pradīpikā' },
+        { name: 'Abhinavagupta', from: 950, to: 1020, dates: 'c. 950–1020', note: 'Used spanda in aesthetics' },
+        { name: 'Kṣemarāja', from: 980, to: 1050, dates: '11th c.', note: 'Commentary: Spanda-nirṇaya' },
+      ],
+      meanwhile: [
+        { year: 855, when: '855', text: 'Avantivarman comes to the throne' },
+        { year: 950, when: 'c. 950', text: 'Khajurāho’s temples begin to rise' },
+        { year: 1010, when: '1010', text: 'The great temple of Thanjavur' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is spanda the same as vibration in physics?',
+        answer: 'No. The word is often translated as “vibration”, and since then people like to connect it with atoms and waves. The text is not speaking of matter but of awareness. As a poetic image the comparison is pleasant, but it proves nothing.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'So should I get angry in order to meditate?',
+        answer: 'No! The text does not recommend anger. It says: when it comes anyway, do not run along with the story in your head. Notice the bare energy. Kṣemarāja adds that this works for someone who is already alert, not for someone who is swept away.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Who wrote it?',
+        answer: 'Kṣemarāja names Vasugupta. An additional closing verse in some copies names Kallaṭa. A common view is that the teaching came from the one, and that the other put it into verse or made it known.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Spanda-kārikā', by: 'Vasugupta or Kallaṭa', note: 'Just over fifty verses in three parts.' },
+      { name: 'Spanda-sarvasva', by: 'Kallaṭa', note: 'A brief explanation in prose.' },
+      { name: 'Spanda-nirṇaya', by: 'Kṣemarāja', note: 'The best-known commentary.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Bhatta Kallata', href: 'https://en.wikipedia.org/wiki/Bhatta_Kallata' },
+      { text: 'Wikipedia: Vasugupta', href: 'https://en.wikipedia.org/wiki/Vasugupta' },
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+      { text: 'Wikipedia: Kashmir Shaivism', href: 'https://en.wikipedia.org/wiki/Kashmir_Shaivism' },
+    ],
+  },
 };
