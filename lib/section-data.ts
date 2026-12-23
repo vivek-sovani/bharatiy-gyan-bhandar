@@ -579,7 +579,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Āgamas & Tantra',
     deva: 'आगमाः · तन्त्रम्',
     crumb: ['Collection', 'Tantra', 'Āgamas & Tantra'],
-    lede: 'Three vast streams of ritual and esoteric literature — Śaiva, Vaiṣṇava and Śākta — that handed Indic religious life its working manuals. Where Vedic śruti speaks of yajña around the fire, the Āgamas speak of pratimā in the temple, mantra in the mouth, and yantra on the wall.',
+    lede: 'The Vedas gather people around a fire. The Āgamas bring them to a temple. These texts tell how to choose a stone, carve an image, invite a god into it and look after him from morning till night. They also tell how to turn the same care inward, to one’s own body and breath. There are three great streams: Śaiva, Vaiṣṇava and Śākta.',
     layout: 'tabs',
     items: [
       { id: 'shaiva', title: 'Śaiva-āgama', deva: 'शैव आगम', epithet: 'The Śaiva stream',

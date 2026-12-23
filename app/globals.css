@@ -5173,6 +5173,30 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .vari-flag .vari-cloth { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; stroke-linejoin: round; }
 .vari-panel { min-height: 13rem; }
 @media (max-width: 800px) { .vari-panel { min-height: 0; } }
+.murti-svg { max-width: 28rem; }
+.murti-rock { fill: var(--paper-elev); stroke: var(--ink-soft); stroke-width: 2.5; stroke-linejoin: round; }
+.murti-shell { fill-opacity: 0.4; stroke-dasharray: 5 6; }
+.murti-crack, .murti-ring, .murti-tool, .murti-line, .murti-needle, .murti-fall { fill: none; stroke: var(--ink-soft); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.murti-ring, .murti-needle { stroke: var(--gold); stroke-width: 3; }
+.murti-tool { stroke: var(--ink); stroke-width: 3; }
+.murti-body { fill: var(--ink-soft); stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
+.murti-line { stroke: var(--paper-elev); }
+.murti-eyes { fill: var(--paper-elev); }
+.murti-metal .murti-body { fill: var(--gold); }
+.murti-metal .murti-line, .murti-metal .murti-eyes { stroke: var(--ink); }
+.murti-glow { fill: var(--gold); fill-opacity: 0.28; stroke: var(--gold); stroke-width: 2; }
+.murti-garland { fill: none; stroke: var(--gold); stroke-width: 7; stroke-dasharray: 1 8; stroke-linecap: round; }
+.murti-metal .murti-garland { stroke: var(--maroon); }
+.murti-seat, .murti-cart { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2.5; stroke-linejoin: round; }
+.murti-cart { fill-opacity: 0.5; }
+.murti-cartwheel { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 3; }
+.murti-water { fill: var(--gold); fill-opacity: 0.22; stroke: var(--gold); stroke-width: 2; }
+.murti-fall { stroke: var(--gold); stroke-width: 4; }
+.murti-mirror { fill: var(--paper-elev); stroke: var(--gold); stroke-width: 5; }
+.murti-pot, .murti-lamp { fill: var(--gold); fill-opacity: 0.6; stroke: var(--maroon); stroke-width: 2; stroke-linejoin: round; }
+.murti-panel { min-height: 15rem; }
+.murti-term { font-size: 1.3rem; color: var(--maroon); margin: 0; }
+@media (max-width: 800px) { .murti-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

@@ -3981,4 +3981,155 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Six Goswamis of Vrindavan', href: 'https://en.wikipedia.org/wiki/Six_Goswamis_of_Vrindavan' },
     ],
   },
+  agamas: {
+    hook: 'A block of stone lies on a hillside. Some months later people stand before it with folded hands. What happened in between? The answer is in the Āgamas. Follow the stone.',
+    story: [
+      {
+        figure: 'eclipse',
+        label: 'The problem',
+        title: 'A fire is put out, a god stays',
+        body: 'The Vedic altar was built for the occasion, and the gods were called as guests for a day. But people also wanted a god who stays in one place, whom they could visit and see. For that there were few rules in the Veda.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Priests, yogis and sculptors',
+        body: 'Initiated Śaivas, Vaiṣṇavas and Śāktas wrote down what they did. The books say that God himself taught them: Śiva speaks and Pārvatī asks, or, in many Tantras, it is she who teaches.',
+      },
+      {
+        figure: 'strata',
+        label: 'The new idea',
+        title: 'Whoever worships must first become divine',
+        body: 'Worship starts with oneself. The priest places mantras on his own body, breath and mind, and only then turns to the image. The temple is built like a body, and the body is treated like a temple.',
+      },
+      {
+        figure: 'routes',
+        label: 'What happened next',
+        title: 'Temples across half of Asia',
+        body: 'Between the sixth and the thirteenth century great temples rose all over India, and also in Cambodia and Java. Many temples of the south still follow a named Āgama every day. Buddhists and Jains had Tantras and image rites of their own.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'A king needs a temple',
+        points: [
+          { text: 'Kings took initiation from Śaiva teachers and gave them land and monasteries. Inscriptions tell us so.', evidence: 'documented' },
+          { text: 'A new dynasty that built a great temple showed everyone that heaven was on its side.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 3,
+        headline: 'The temple as employer',
+        points: [
+          { text: 'The walls of the great temple at Thanjavur list its dancers, musicians, accountants, watchmen, and the lamps with the sheep that supplied their ghee.', evidence: 'documented' },
+          { text: 'Daily rites need flowers, milk, cloth, oil and rice, and so a town grew around the temple.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Initiation for all, the shrine for a few',
+        points: [
+          { text: 'Many Tantras open initiation to every caste and to women. Some say that whoever remembers caste after initiation commits a sin.', evidence: 'documented' },
+          { text: 'In public temples the right to touch the image stayed with certain families. Who may become a priest is still being argued in the courts of Tamil Nadu.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Science and craft',
+        weight: 3,
+        headline: 'Measure, stone, sound',
+        points: [
+          { text: 'The texts deal with choosing the site, testing the soil, the ground plan, proportions of images and casting in metal.', evidence: 'documented' },
+          { text: 'The sounds of the alphabet were studied one by one, since every mantra is made of them.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Beside the Veda',
+        points: [
+          { text: 'Some teachers placed the Āgamas above the Veda, some beside it, and some orthodox scholars refused them altogether.', evidence: 'documented' },
+          { text: 'Fire, mantra and the sacred thread came along from the older rites, and local goddesses came in too.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Kashmir, Nepal, the Tamil country',
+        points: [
+          { text: 'In the cool climate of Nepal very old palm-leaf manuscripts have survived. In the south the rites themselves have survived.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'People wanted a god whom they could see and visit',
+        'New kings wanted temples',
+        'Yogis had their own practices of mantra and meditation',
+      ],
+      idea: 'Body, image and temple are built on one plan, and mantra brings all three to life',
+      changed: [
+        'The temple became the centre of town life',
+        'Sculpture, dance and music found a home',
+        'The home shrine with its lamp, bell and flowers took the form that we know',
+      ],
+    },
+    timeline: {
+      title: 'A thousand years of Āgamas',
+      note: 'The dates of these texts are the estimates of scholars. Tradition holds them to be timeless.',
+      range: [300, 1300],
+      lives: [
+        { name: 'Niśvāsa', from: 450, to: 650, dates: 'c. 5th–7th c.', note: 'Among the oldest surviving Śaiva Tantras' },
+        { name: 'Pāñcarātra saṃhitās', from: 600, to: 1200, dates: 'c. 7th c. onward', note: 'The great body of Vaiṣṇava texts' },
+        { name: 'The masters of Kashmir', from: 850, to: 1050, dates: 'c. 850–1050', note: 'Vasugupta to Kṣemarāja' },
+        { name: 'The Coḷa temples', from: 900, to: 1250, dates: 'c. 900–1250', note: 'Rites engraved in stone' },
+      ],
+      meanwhile: [
+        { year: 500, when: 'c. 500', text: 'The stone temple of Deogarh' },
+        { year: 770, when: 'c. 770', text: 'Kailāsa temple is cut from the rock at Ellora' },
+        { year: 1010, when: '1010', text: 'The great temple of Thanjavur is completed' },
+        { year: 1150, when: 'c. 1150', text: 'Angkor Wat rises in Cambodia' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is Tantra black magic?',
+        answer: 'Very little of it. Most of these texts speak of mantra, meditation, initiation, temples and philosophy. Some do contain spells, and some streams used forbidden things such as wine as a test of freedom from disgust and fear. That small part has become the whole in popular films.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Are people worshipping a stone?',
+        answer: 'Ask the texts. Before consecration it is a stone, and a sculptor may stand on it. Afterwards the deity is held to be present in it. If the image is badly broken, another rite asks the deity to leave, and the stone is put into water.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Do all temples follow an Āgama?',
+        answer: 'No. In the south many do, and can name it. In the north and in Maharashtra most follow Purāṇic and local handbooks, and the priest of a village goddess goes by what his mother or father taught him.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Kāmikāgama', by: 'Śaiva-siddhānta', note: 'Much used in the temples of the south.' },
+      { name: 'Sātvata-, Pauṣkara- and Jayākhya-saṃhitā', by: 'Pāñcarātra', note: 'The three “jewels” of Vaiṣṇava worship.' },
+      { name: 'Vijñāna-bhairava', by: 'Trika', note: '112 ways into meditation.' },
+      { name: 'Mayamata', by: 'attributed to Maya', note: 'Building houses, temples and images.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Āgama (Hinduism)', href: 'https://en.wikipedia.org/wiki/Agama_(Hinduism)' },
+      { text: 'Temple worship and rituals as per Śaiva Āgamas (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/temple-worship-and-rituals-as-per-shaiva-agamas' },
+      { text: 'Consecration: Kumbhābhiṣekam (The Pluralism Project)', href: 'https://pluralism.org/consecration-kumbhabhishekam' },
+      { text: 'Opening the eyes of the deity (Hindupedia)', href: 'https://www.hindupedia.com/en/Aksimocana' },
+      { text: 'Pratiṣṭhā and jīrṇoddhāra (National Sanskrit University)', href: 'https://nsktu.ac.in/wp-content/uploads/2022/01/M30-Pratishtha-and-Jirnoddhara-by-Prof-Rani-Sadasiva-Murty.pdf' },
+      { text: 'Wikipedia: Prana pratishtha', href: 'https://en.wikipedia.org/wiki/Prana_pratishtha' },
+    ],
+  },
 };
