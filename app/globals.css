@@ -5813,6 +5813,65 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .vaat-one { fill: var(--ink); }
 .vaat-panel { min-height: 11rem; }
 @media (max-width: 800px) { .vaat-panel { min-height: 0; } }
+.phali-svg, .yadnya-svg, .javal-svg, .onjal-svg, .gavat-svg, .rath-svg, .saha-svg, .pakshi-svg, .ommkar-svg, .bhrigu-svg, .pahuna-svg, .khare-svg, .deep-svg { max-width: 27rem; }
+.fg-line { fill: none; stroke: var(--ink-soft); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.fg-redline { fill: none; stroke: var(--maroon); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.fg-ink { fill: var(--ink-soft); }
+.fg-red { fill: var(--maroon); }
+.fg-gold { fill: var(--gold-deep); }
+.fg-paper { fill: var(--paper-elev); stroke: var(--gold-deep); stroke-width: 1.6; }
+.fg-dim { fill: var(--gold-deep); opacity: .28; }
+.fg-dimink { fill: var(--ink-soft); opacity: .45; }
+.fg-wood { fill: #8a5a32; }
+.fg-leaf { fill: #6b9447; }
+.fg-fire { fill: #d9742b; }
+.fg-water { fill: #9fb4c4; opacity: .8; }
+.fg-skin { fill: #d3a176; }
+.fg-txt { fill: var(--ink); font-family: var(--font-deva); font-size: 13px; font-weight: 700; text-anchor: middle; }
+.fg-big { fill: var(--paper-elev); font-family: var(--font-deva); font-size: 26px; text-anchor: middle; }
+.javal-pupil { transition: transform .5s; }
+@media (prefers-reduced-motion: reduce) { .javal-pupil { transition: none; } }
+.ommkar-day { fill: #f1d48a; }
+.ommkar-dusk { fill: #8d86ad; }
+.ommkar-night { fill: #2b2d44; }
+.ommkar-lips { fill: #b5605a; stroke: #6e2f2f; stroke-width: 2.4; }
+.deep-sky { fill: #f1d48a; transition: fill .5s; }
+.deep-sky-1 { fill: #55608a; }
+.deep-sky-2 { fill: #3a3448; }
+.deep-sky-3 { fill: #1f1f2b; }
+.deep-sky-4 { fill: #14141d; }
+.deep-sun { fill: #d9742b; }
+.deep-light { fill: #f3efdc; }
+.deep-man { fill: #6d4a34; }
+.deep-voice { fill: none; stroke: #f3efdc; stroke-width: 3; stroke-linecap: round; }
+.deep-self { fill: #f4c95d; }
+.deep-halo { fill: #f4c95d; opacity: .22; }
+.phali-panel { min-height: 10rem; }
+@media (max-width: 800px) { .phali-panel { min-height: 0; } }
+.yadnya-panel { min-height: 10rem; }
+@media (max-width: 800px) { .yadnya-panel { min-height: 0; } }
+.javal-panel { min-height: 10rem; }
+@media (max-width: 800px) { .javal-panel { min-height: 0; } }
+.onjal-panel { min-height: 10rem; }
+@media (max-width: 800px) { .onjal-panel { min-height: 0; } }
+.gavat-panel { min-height: 10rem; }
+@media (max-width: 800px) { .gavat-panel { min-height: 0; } }
+.rath-panel { min-height: 10rem; }
+@media (max-width: 800px) { .rath-panel { min-height: 0; } }
+.saha-panel { min-height: 10rem; }
+@media (max-width: 800px) { .saha-panel { min-height: 0; } }
+.pakshi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .pakshi-panel { min-height: 0; } }
+.ommkar-panel { min-height: 10rem; }
+@media (max-width: 800px) { .ommkar-panel { min-height: 0; } }
+.bhrigu-panel { min-height: 10rem; }
+@media (max-width: 800px) { .bhrigu-panel { min-height: 0; } }
+.pahuna-panel { min-height: 10rem; }
+@media (max-width: 800px) { .pahuna-panel { min-height: 0; } }
+.khare-panel { min-height: 10rem; }
+@media (max-width: 800px) { .khare-panel { min-height: 0; } }
+.deep-panel { min-height: 10rem; }
+@media (max-width: 800px) { .deep-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

@@ -4,287 +4,401 @@ import type { DailyPosts } from './daily-post-types';
 export const POSTS_2: DailyPosts = {
   '/upanishads/katha/': {
     mr: {
-      title: 'कठ उपनिषद',
-      tagline: 'मृत्यूच्या दारात उभ्या राहिलेल्या एका मुलाचा प्रश्न.',
-      body: `वडील रागावून म्हणाले, "तुला मी मृत्यूला देतो!" आणि तो मुलगा, *नचिकेता*, खरोखर यमाच्या दारात पोहोचला.
+      title: 'कठोपनिषद',
+      tagline: 'यमाच्या दारात बसलेला मुलगा',
+      body: `वडील यज्ञात गाई दान करत आहेत. पण कसल्या? इतक्या म्हाताऱ्या, की दूधही देत नाहीत. 🐄
 
-यम घरी नव्हता. तीन रात्री नचिकेता उपाशी दारात थांबला. परतल्यावर यमाला लाज वाटली आणि त्याने तीन वर देऊ केले. तिसरा वर: "माणूस गेल्यावर काही उरतं का?"
+छोटा *नचिकेता* विचारतो: "बाबा, आणि मला कोणाला देणार?"
+एकदा. दोनदा. तीनदा.
+वडील चिडतात: *"यमाला!"* 😡
 
-यमाने त्याला मोह घातला: शंभर वर्षांचं आयुष्य, सोनं, घोडे, हत्ती. नचिकेता म्हणाला, "ही सगळी सुखं उद्यापर्यंतच टिकणारी आहेत. मला तेच सांगा." शेवटी यमाने उत्तर दिलं.
+आणि तो खरंच जातो. यम घरी नाही. *तीन रात्री* उपाशी दारात बसून राहतो.
 
-त्यातलं प्रसिद्ध रूपक: शरीर हा *रथ*, आत्मा रथाचा स्वामी, बुद्धी सारथी, मन लगाम आणि इंद्रियं घोडे. लगाम सैल झाला की घोडे वाट्टेल तिकडे धावतात.
+यम परत येतो, आणि ओशाळतो. "तीन वर माग, बाळा."
 
-उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।
-क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥
-"उठा, जागे व्हा, श्रेष्ठांकडे जाऊन समजून घ्या. ती वाट वस्ताऱ्याच्या धारेसारखी तीक्ष्ण आणि पार करायला कठीण आहे, असं ज्ञानी सांगतात."`,
-      thought: 'आज तुमच्या आयुष्याचा रथ कोण चालवतोय, बुद्धीचा सारथी की इंद्रियांचे घोडे?',
+तिसरा वर: *"माणूस गेल्यावर काही उरतं का?"*
+
+🐘 "हत्ती घे!"
+💰 "सोनं घे!"
+💃 "दीर्घ आयुष्य घे! पण *हे* विचारू नको!"
+
+*"ते सगळं संपणारं आहे,"* मुलगा म्हणतो. *"मला उत्तर हवं."*
+
+तेव्हा यम शिकवतो. एक आवडतं असतं, *प्रेय*. एक हिताचं असतं, *श्रेय*. रोज निवड करायची असते. 🍰🥦`,
+      thought: 'आज तुमच्यासमोर "आवडतं" आणि "हिताचं" अशी निवड कुठे आली?',
     },
     en: {
       title: 'Kaṭha Upaniṣad',
-      tagline: 'A boy stands at the door of Death and asks one question.',
-      body: `His angry father said, "I give you to Death!" And the boy, *Naciketas*, really did arrive at the house of Yama.
+      tagline: 'The boy at Death’s door',
+      body: `A father is giving away cows at a sacrifice. But what cows! So old they don’t even give milk. 🐄
 
-Yama was away. For three nights Naciketas waited at the door without food. On returning, Yama was ashamed and offered three boons. For the third the boy asked: "When a person dies, does something remain?"
+Little *Naciketas* asks: “Father, and whom will you give me to?”
+Once. Twice. Three times.
+His father snaps: *“To Death!”* 😡
 
-Yama tried to tempt him away: a hundred years of life, gold, horses, elephants. Naciketas replied, "All these pleasures last only until tomorrow. Tell me that." And at last Yama answered.
+And he actually goes. Yama isn’t home. *Three nights* the boy sits at the door, hungry.
 
-The most famous image in the answer: the body is a *chariot*, the self its owner, the intellect the charioteer, the mind the reins and the senses the horses. Loosen the reins and the horses run wherever they like.
+Yama comes back, embarrassed. “Three wishes, my child.”
 
-_uttiṣṭhata jāgrata prāpya varān nibodhata_
-_kṣurasya dhārā niśitā duratyayā durgaṃ pathas tat kavayo vadanti_
-"Arise, awake, go to the best teachers and understand. That path, say the wise, is sharp as a razor's edge and hard to cross."`,
-      thought: 'Who is driving your chariot today: the charioteer of judgment or the horses of habit?',
+The third: *“Is anything left when a person dies?”*
+
+🐘 “Take elephants!”
+💰 “Take gold!”
+💃 “Take a long life! But don’t ask *that*!”
+
+*“All that comes to an end,”* says the boy. *“I want the answer.”*
+
+So Yama teaches him. There is what we like, *preyas*. And there is what is good for us, *śreyas*. Every day we choose. 🍰🥦`,
+      thought: 'Where did you have to choose today between what you like and what is good for you?',
     },
   },
+
 
   '/upanishads/prashna/': {
     mr: {
-      title: 'प्रश्न उपनिषद',
-      tagline: 'सहा जिज्ञासू, सहा प्रश्न आणि एका वर्षाची अट.',
-      body: `सहा जिज्ञासू महर्षी *पिप्पलाद* यांच्याकडे प्रश्न घेऊन आले. गुरू म्हणाले, "आधी वर्षभर इथे राहा, तप, ब्रह्मचर्य आणि श्रद्धेने. मग हवं ते विचारा. मला माहीत असेल तर नक्की सांगेन."
+      title: 'प्रश्नोपनिषद',
+      tagline: '"आधी एक वर्ष राहा, मग विचारा"',
+      body: `तुम्हाला एक मोठा प्रश्न पडला आहे. आज आपण काय करतो? फोन काढतो, आणि दोन सेकंदांत उत्तर. 📱
 
-वर्षानंतर आलेले सहा प्रश्न:
+*पिप्पलाद* ऋषींकडे सहा विद्वान गेले, सहा प्रश्न घेऊन. ऋषी म्हणाले:
 
-1️⃣ सगळे जीव कुठून जन्माला येतात?
-2️⃣ शरीराला कोणत्या शक्ती धारण करतात?
-3️⃣ प्राण कुठून येतो आणि शरीरात कसा काम करतो?
-4️⃣ झोपेत कोण जागा असतो, आणि स्वप्न कोण पाहतो?
-5️⃣ ॐ चं ध्यान केलं तर काय लाभतं?
-6️⃣ सोळा कलांचा "पुरुष" कोण?
+*"एक वर्ष इथे राहा. मग विचारा. मला माहीत असेल, तर सगळं सांगेन."* ⏳
 
-सहाव्या उत्तरात नदीचं सुंदर उदाहरण आहे: नद्या समुद्रात मिळाल्यावर आपलं नाव आणि रूप गमावतात, तसं ज्ञान झाल्यावर सोळा कला स्वरूपात विलीन होतात.
+वर्षानंतरचे प्रश्न:
 
-गंमत अशी की उपनिषदाचा शेवटही गुरूच्या प्रामाणिकपणाने होतो. पिप्पलाद म्हणतात, "मला याहून अधिक माहीत नाही." आणि शिष्य म्हणतात, "तुम्हीच आमचे पिता, ज्यांनी आम्हाला अज्ञानाच्या पैलतीराला नेलं."`,
-      thought: 'तुम्हाला आज एकच प्रश्न एखाद्या ज्ञानी व्यक्तीला विचारता आला, तर तो कोणता असेल?',
+1️⃣ हे सगळे जीव आले कुठून?
+2️⃣ शरीर कोण धरून ठेवतं?
+3️⃣ प्राण कुठून येतो?
+4️⃣ झोपेत जागं कोण असतं? 😴
+5️⃣ ॐ च्या ध्यानाने काय मिळतं?
+6️⃣ सोळा कलांचा पुरुष कुठे असतो?
+
+गंमत पाहा: प्रत्येक प्रश्न आधीच्यापेक्षा थोडा *आत* जातो. आणि सहाव्याचं उत्तर? *इथेच, तुझ्याच आत.*
+
+🌊 नद्या समुद्रात जातात, आणि त्यांची नावं संपतात. तसंच.`,
+      thought: 'असा कोणता प्रश्न आहे, ज्याच्या उत्तरासाठी तुम्ही एक वर्ष थांबाल?',
     },
     en: {
       title: 'Praśna Upaniṣad',
-      tagline: 'Six seekers, six questions and a one-year condition.',
-      body: `Six seekers came to the sage *Pippalāda* with questions. The teacher said, "First live here a year with austerity, discipline and faith. Then ask what you wish. If I know, I will tell you."
+      tagline: '“Stay a year first, then ask”',
+      body: `You have a big question. What do we do today? Take out the phone, and two seconds later there’s an answer. 📱
 
-After the year, the six questions came:
+Six learned men went to the sage *Pippalāda* with six questions. He said:
 
-1️⃣ From where are all beings born?
-2️⃣ Which powers hold up the body?
-3️⃣ Where does the life-breath come from, and how does it work in us?
-4️⃣ In sleep, who stays awake, and who sees the dream?
-5️⃣ What comes of meditating on Aum?
-6️⃣ Who is the "person" of sixteen parts?
+*“Stay here for a year. Then ask. If I know, I will tell you everything.”* ⏳
 
-The sixth answer carries a lovely image: as rivers flowing to the sea lose their names and forms, so the sixteen parts dissolve into the self when it is known.
+After a year, the questions:
 
-The text ends with a teacher's honesty. Pippalāda says, "This is all I know of the Supreme; there is nothing beyond." And the students answer, "You are our father, who ferry us across to the far shore of ignorance."`,
-      thought: 'If you could ask one wise person just one question today, what would it be?',
+1️⃣ Where do all beings come from?
+2️⃣ Who holds the body together?
+3️⃣ Where does the breath come from?
+4️⃣ Who is awake while we sleep? 😴
+5️⃣ What does meditating on Oṃ bring?
+6️⃣ Where is the person with sixteen parts?
+
+Notice something? Each question goes a little further *in* than the last. And the answer to the sixth? *Here, inside you.*
+
+🌊 Rivers reach the sea and lose their names. Like that.`,
+      thought: 'For the answer to which question would you wait a whole year?',
     },
   },
+
 
   '/upanishads/mundaka/': {
     mr: {
-      title: 'मुण्डक उपनिषद',
-      tagline: 'दोन पक्षी एकाच झाडावर, आणि एक ओळ जी देशाच्या चिन्हावर कोरली आहे.',
-      body: `तुम्ही भारताचं राजचिन्ह पाहिलं असेल. त्याखाली देवनागरीत लिहिलंय: *सत्यमेव जयते*. हे शब्द याच उपनिषदातले आहेत: "सत्यमेव जयते नानृतम्", म्हणजे सत्याचाच विजय होतो, असत्याचा नाही.
+      title: 'मुंडकोपनिषद',
+      tagline: 'खिशातल्या नाण्यावरचं उपनिषद',
+      body: `खिशातलं एक नाणं काढा. 🪙 सिंहांच्या खाली काय लिहिलंय?
 
-उपनिषदाची सुरुवात एका प्रश्नाने होते. गृहस्थ शौनक ऋषी अंगिरसांना विचारतात, "कोणती गोष्ट जाणली की सगळं जाणलं जातं?" गुरू दोन विद्या सांगतात: *अपरा*, म्हणजे वेद, व्याकरण वगैरे, आणि *परा*, ज्याने अविनाशी तत्त्व कळतं.
+*सत्यमेव जयते.*
 
-मग येतं ते अप्रतिम रूपक:
+हे शब्द *मुंडकोपनिषदातले* आहेत! पूर्ण ओळ अशी: "सत्याचाच विजय होतो, असत्याचा नाही."
 
-द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।
-"दोन सुंदर पंखांचे सखे पक्षी एकाच झाडावर बसले आहेत."
+याच उपनिषदात एक सुंदर चित्र आहे. 🌳
 
-एक गोड फळ चाखतो. दुसरा काही न खाता फक्त पाहतो. पहिला आपण, सुखदुःखात गुंतलेले. दुसरा आपलाच साक्षी. तो आपल्याकडे शांतपणे पाहतोय, हे ओळखलं की दुःख ओसरतं.`,
-      thought: 'आज दिवसभरात एकदा तरी "फळ खाणारा" थांबून "साक्षी" कसा वाटतो ते पाहता येईल का?',
+एका झाडावर *दोन पक्षी.* 🐦🐦
+एक फळं खातो. गोड लागलं, की खूश. कडू लागलं, की दुःखी.
+दुसरा काहीच खात नाही. फक्त *पाहतो.*
+
+मग एक दिवस पहिला मान वर करतो, आणि दुसऱ्याला पाहतो. *त्याचं दुःख संपतं.*
+
+फळं बदलली का? नाही. *फक्त नजर वर गेली.* 👀
+
+आणि एक धाडसी वाक्य: नुसते यज्ञ म्हणजे *फुटक्या होड्या.* ⛵ हे वेदाचाच एक ग्रंथ म्हणतो, बरं का!`,
+      thought: 'आज दिवसभरात एकदा "पाहणारा पक्षी" होऊन बघा. काय दिसलं?',
     },
     en: {
       title: 'Muṇḍaka Upaniṣad',
-      tagline: 'Two birds on one tree, and a line carved on the national emblem.',
-      body: `You have seen India's state emblem. Beneath it, in Devanāgarī, are the words *satyameva jayate*. They come from this Upaniṣad: "satyam eva jayate nānṛtam", truth alone triumphs, not falsehood.
+      tagline: 'The Upaniṣad in your pocket',
+      body: `Take an Indian coin out of your pocket. 🪙 What does it say under the lions?
 
-The text opens with a question. The householder Śaunaka asks the sage Aṅgiras, "What is that by knowing which everything becomes known?" The teacher names two kinds of knowledge: *aparā*, the lower, which includes the Vedas, grammar and the rest, and *parā*, the higher, by which the imperishable is known.
+*Satyameva jayate.*
 
-Then comes the unforgettable image:
+Those words are from the *Muṇḍaka Upaniṣad*! The full line: “Truth alone wins, not untruth.”
 
-_dvā suparṇā sayujā sakhāyā samānaṃ vṛkṣaṃ pariṣasvajāte_
-"Two bright-winged friends cling to the same tree."
+The same Upaniṣad has a beautiful picture. 🌳
 
-One eats the sweet fruit. The other eats nothing and simply watches. The first is us, tangled in joy and sorrow. The second is our own witness. Recognise that this calm watcher is looking on, the text says, and grief loosens its hold.`,
-      thought: 'Can you, even once today, step back from being the one who tastes the fruit and be the one who watches?',
+*Two birds* on one tree. 🐦🐦
+One eats the fruit. Sweet: happy. Bitter: miserable.
+The other eats nothing. It only *watches.*
+
+Then one day the first one lifts its head and sees the other. *Its sorrow is gone.*
+
+Did the fruit change? No. *It only looked up.* 👀
+
+And one bold line: sacrifices alone are *leaky boats.* ⛵ That’s a text of the Veda itself speaking!`,
+      thought: 'Be the “watching bird” once today. What did you see?',
     },
   },
+
 
   '/upanishads/mandukya/': {
     mr: {
-      title: 'माण्डूक्य उपनिषद',
-      tagline: 'बारा श्लोक, आणि रोज रात्री आपण ज्यातून जातो त्या अवस्थांचं रहस्य.',
-      body: `रोज रात्री आपण एका अनुभवातून जातो, ज्याची सकाळी आठवणही नसते: गाढ झोप. तिथे जग नाही, मी नाही, तरी आपण होतो.
+      title: 'मांडूक्योपनिषद',
+      tagline: 'तुम्ही रोज रात्री कुठे जाता?',
+      body: `झोपेतून उठल्यावर आपण म्हणतो, *"काय मस्त झोप लागली!"* 😴
 
-हे उपनिषद केवळ *बारा* श्लोकांचं आहे, पण मुख्य उपनिषदांतलं सर्वात लहान असूनही अत्यंत प्रभावी. ते चेतनेच्या चार अवस्था सांगतं:
+पण थांबा. गाढ झोपेत तर तुम्ही नव्हतात, जगही नव्हतं. मग मस्त झोप लागली, हे *कळलं कोणाला?* 🤔
 
-1️⃣ *जागृती*: बाहेरचं जग जाणणारी.
-2️⃣ *स्वप्न*: मनातलं जग जाणणारी.
-3️⃣ *सुषुप्ती*: गाढ झोप, जिथे काही जाणवत नाही.
-4️⃣ *तुरीय*: या तिन्हींना जाणणारा साक्षी, शांत आणि अद्वय.
+मांडूक्योपनिषद फक्त *बारा वाक्यांचं* आहे. आणि त्याचा विषय हाच.
 
-या चार अवस्था म्हणजेच *ॐ*: अ म्हणजे जागृती, उ म्हणजे स्वप्न, म् म्हणजे सुषुप्ती, आणि उच्चारानंतरची शांतता म्हणजे तुरीय. ॐ म्हणताना तोंड उघडतं, मग गोल होतं, मग मिटतं, आणि मग निःशब्द उरतं.
+आता सावकाश म्हणा: *ॐ* 🕉️
 
-परंपरेनुसार (मुक्तिका उपनिषदात) श्रीराम हनुमानाला सांगतात की मुक्तीसाठी एकटं माण्डूक्य पुरेसं आहे. आणि आदि शंकराचार्यांच्या गुरूंचे गुरू गौडपाद यांनी यावर "कारिका" लिहिल्या.`,
-      thought: 'जागेपणी, स्वप्नात आणि झोपेत, तिन्हीत "मी" तोच असतो का, की त्यामागे आणखी कोणी असतं?',
+👄 *अ:* तोंड उघडतं. जागेपण.
+😮 *उ:* ओठ गोल होतात. स्वप्न.
+😌 *म्:* ओठ मिटतात. गाढ झोप.
+🤫 *…:* शांतता. ही *चौथी.*
+
+चौथीला नावच नाही. फक्त *तुरीय*, म्हणजे "चौथी". ती वेगळी अवस्था नाही. तिन्हींत जे कायम असतं, ते.
+
+आज एकदा ॐ म्हणा, आणि *संपल्यानंतरची शांतता* ऐका.`,
+      thought: 'ॐ संपल्यानंतर तुम्हाला काय ऐकू आलं?',
     },
     en: {
       title: 'Māṇḍūkya Upaniṣad',
-      tagline: 'Twelve verses on the states we pass through every night.',
-      body: `Every night we go through an experience we cannot recall by morning: deep sleep. No world, no "I", and yet we were there.
+      tagline: 'Where do you go every night?',
+      body: `We wake up and say, *“I slept so well!”* 😴
 
-This Upaniṣad has just *twelve* verses, the shortest of the principal ones, and yet it has had immense influence. It speaks of four states of consciousness:
+But wait. In deep sleep you weren’t there, and neither was the world. So *who noticed* that you slept well? 🤔
 
-1️⃣ *Jāgrat*: waking, aware of the outer world.
-2️⃣ *Svapna*: dream, aware of an inner world.
-3️⃣ *Suṣupti*: deep sleep, where nothing is perceived.
-4️⃣ *Turīya*: the witness of all three, still and without a second.
+The Māṇḍūkya Upaniṣad has just *twelve sentences*. And this is what they are about.
 
-These four are *Aum*. A stands for waking, U for dream, M for deep sleep, and the silence after the sound is turīya. Say Aum slowly: the mouth opens, rounds, closes, and then silence remains.
+Now say it slowly: *Oṃ* 🕉️
 
-According to tradition (in the Muktikā Upaniṣad), Rāma tells Hanumān that the Māṇḍūkya alone is enough for liberation. And Gauḍapāda, the teacher of Śaṅkara's teacher, wrote his famous verse commentary, the _kārikā_, on it.`,
-      thought: 'In waking, dream and sleep, is the "I" the same throughout, or is something else watching all three?',
+👄 *A:* the mouth opens. Waking.
+😮 *U:* the lips grow round. Dream.
+😌 *M:* the lips close. Deep sleep.
+🤫 *…:* silence. That is *the fourth.*
+
+It doesn’t even have a name. Just *turīya*, “the fourth”. It isn’t one more state. It is what is there in all three.
+
+Say Oṃ once today, and listen to *the silence after it*.`,
+      thought: 'What did you hear when the Oṃ was over?',
     },
   },
+
 
   '/upanishads/taittiriya/': {
     mr: {
       title: 'तैत्तिरीय उपनिषद',
-      tagline: 'कांद्याच्या पापुद्र्यांसारखे पाच थर, आणि पदवीदान समारंभातील उपदेश.',
-      body: `आज महाविद्यालयाच्या पदवीदानात जसं भाषण होतं, तसंच हजारो वर्षांपूर्वी गुरुकुलात शिष्य घरी निघताना गुरू सांगत: *सत्यं वद, धर्मं चर*. खरं बोल, धर्माने वाग. *मातृदेवो भव, पितृदेवो भव, आचार्यदेवो भव, अतिथिदेवो भव*. आई, वडील, गुरू आणि पाहुणा यांना देवासमान मान.
+      tagline: '"आणखी शोध, बाळा"',
+      body: `मुलगा वडिलांना विचारतो: "बाबा, *ब्रह्म म्हणजे काय?*"
+वडील उत्तर देत नाहीत. म्हणतात, *"शोध."* 🔍
 
-याच उपनिषदात आपल्या अस्तित्वाचे पाच थर, *पंचकोश*, सांगितले आहेत:
+*भृगू* शोधतो, आणि परत येतो:
 
-1️⃣ *अन्नमय*: अन्नापासून बनलेलं शरीर.
-2️⃣ *प्राणमय*: श्वास आणि जीवनशक्ती.
-3️⃣ *मनोमय*: विचार आणि भावना.
-4️⃣ *विज्ञानमय*: विवेकबुद्धी.
-5️⃣ *आनंदमय*: सर्वात आतला आनंद.
+🍚 "अन्न?" … "आणखी शोध."
+🌬️ "प्राण?" … "आणखी शोध."
+💭 "मन?" … "आणखी शोध."
+🧠 "विज्ञान?" … "आणखी शोध."
+😊 *"आनंद!"* … या वेळी वडील काहीच बोलत नाहीत.
 
-भृगुची गोष्ट गोड आहे. वडील वरुणांनी त्याला सांगितलं, "तपाने ब्रह्म जाण." भृगुने आधी ठरवलं, ब्रह्म म्हणजे अन्न. वडील म्हणाले, "अजून शोध." तो एकेक थर ओलांडत शेवटी आनंदापर्यंत पोहोचला. मजेची गोष्ट: याच ग्रंथात "अन्नाची निंदा करू नका" असाही उपदेश आहे.`,
-      thought: 'तुमचा आजचा दिवस कोणत्या थरात जास्त गेला: शरीर, मन, की आतला आनंद?',
+आणि एवढं सगळं कळल्यावर भृगू पहिला नियम कोणता शिकतो? *"अन्नाची निंदा करू नये."* 🍛 सर्वांत वर पोहोचून तो पुन्हा ताटाकडे येतो!
+
+याच उपनिषदात आणखी काय काय आहे:
+🎓 *सत्यं वद, धर्मं चर*
+👩‍👦 *मातृदेवो भव*
+🏠 *अतिथिदेवो भव*
+
+हे सगळं शिष्य घरी निघताना गुरूंनी सांगितलं. जगातलं एक फार जुनं *निरोपाचं भाषण!*`,
+      thought: 'तुम्हाला कोणी उत्तर न देता "तूच शोध" असं कधी सांगितलं? काय सापडलं?',
     },
     en: {
       title: 'Taittirīya Upaniṣad',
-      tagline: 'Five layers like an onion, and the advice at a graduation.',
-      body: `Just as a graduation day today has its speech, so in the old forest schools the teacher gave a parting address to students leaving for home: *satyaṃ vada, dharmaṃ cara*. Speak the truth, live by dharma. *Mātṛdevo bhava, pitṛdevo bhava, ācāryadevo bhava, atithidevo bhava*: treat mother, father, teacher and guest as divine.
+      tagline: '“Go on looking, my child”',
+      body: `A son asks his father: “What is *brahman*?”
+His father doesn’t answer. He says, *“Look for it.”* 🔍
 
-The same Upaniṣad lays out the five layers of our being, the *pañca-kośa*:
+*Bhṛgu* looks, and comes back:
 
-1️⃣ *Annamaya*: the body made of food.
-2️⃣ *Prāṇamaya*: breath and vital energy.
-3️⃣ *Manomaya*: thoughts and feelings.
-4️⃣ *Vijñānamaya*: discerning intellect.
-5️⃣ *Ānandamaya*: the innermost bliss.
+🍚 “Food?” … “Go on looking.”
+🌬️ “Breath?” … “Go on looking.”
+💭 “Mind?” … “Go on looking.”
+🧠 “Understanding?” … “Go on looking.”
+😊 *“Joy!”* … This time his father says nothing.
 
-Bhṛgu's story is delightful. His father Varuṇa told him, "Know Brahman through austerity." Bhṛgu first concluded that Brahman is food. His father said, "Keep seeking." He went layer by layer until he reached bliss. And note: the same text also instructs, "Do not look down on food."`,
-      thought: 'In which layer did most of your day go: body, mind, or inner joy?',
+And after all that, what’s the first rule Bhṛgu learns? *“Do not despise food.”* 🍛 From the very top he comes back to his plate!
+
+What else is in this Upaniṣad:
+🎓 *Speak the truth, do your duty*
+👩‍👦 *Let your mother be a god to you*
+🏠 *Let your guest be a god to you*
+
+A teacher said all this to pupils who were leaving for home. One of the world’s oldest *farewell speeches!*`,
+      thought: 'Has anyone ever told you “find out for yourself” instead of answering? What did you find?',
     },
   },
+
 
   '/upanishads/aitareya/': {
     mr: {
       title: 'ऐतरेय उपनिषद',
-      tagline: 'सुरुवातीला फक्त एकच होतं, आणि त्याने "पाहिलं".',
-      body: `सृष्टीच्या आधी काय होतं? हे उपनिषद सांगतं: *आत्मा वा इदमेक एवाग्र आसीत्*. सुरुवातीला एकटा आत्माच होता, दुसरं काही नव्हतं.
+      tagline: 'घर तयार आहे. आता राहायला कोण?',
+      body: `नवीन घर बांधलं. दारं आहेत, खिडक्या आहेत. पण आत कोणीच नाही. 🏠
 
-त्याने विचार केला, "आता मी लोक निर्माण करतो." इथे सृष्टी हातांनी बनत नाही, ती *इच्छेने आणि दृष्टीने* सुरू होते.
+*ऐतरेय उपनिषद* माणसाची गोष्ट अशीच सांगतं. शरीर तयार आहे. मग एकेक पाहुणे राहायला येतात:
 
-मग एका मूळ पुरुषाकडून एकेक इंद्रिय प्रकट झालं: तोंड उघडलं आणि वाणी आली, मग अग्नी. नाकपुड्या उघडल्या आणि प्राण, मग वायू. डोळे आणि सूर्य, कान आणि दिशा, हृदय आणि मन, आणि चंद्र. प्रत्येक इंद्रियामागे एक विश्वशक्ती उभी राहिली.
+🔥 *अग्नी* वाणी होऊन तोंडात
+🌬️ *वायू* श्वास होऊन नाकात
+☀️ *सूर्य* दृष्टी होऊन डोळ्यांत
+🧭 *दिशा* ऐकणं होऊन कानांत
+🌙 *चंद्र* मन होऊन हृदयात
 
-सर्वात गोड भाग: निर्मितीनंतर आत्म्याने विचारलं, "माझ्याशिवाय हे कसं चालेल?" आणि तो स्वतः आत प्रवेश करता झाला.
+सगळे आले. पण *मालक कुठे?*
 
-परंपरेनुसार हे उपनिषद ऋषी महिदास ऐतरेय यांचं, इतरा नावाच्या मातेचे पुत्र. यातलं सूत्र *प्रज्ञानं ब्रह्म*, "चेतना हेच ब्रह्म", हे ऋग्वेदाचं महावाक्य मानलं जातं.`,
-      thought: 'तुम्ही जेव्हा एखादी गोष्ट मनापासून "पाहता", तेव्हा ती तुमच्यासाठी नव्याने जन्माला येते असं वाटतं का?',
+*आत्मा* म्हणतो: "माझ्याशिवाय हे कसं चालेल?" आणि डोक्याच्या टाळूतून तो स्वतः आत येतो. ✨
+
+शेवटी दोन शब्द: *प्रज्ञानं ब्रह्म.* जाणीव हेच ब्रह्म.
+
+आणि ही जाणीव फक्त माणसात नाही, बरं का. 🐎🐄🐘🌱 घोडे, गाई, हत्ती, अंकुर, सगळ्यांची नावं तिथे घेतली आहेत.`,
+      thought: 'सूर्य तुमच्या डोळ्यांत राहतो, असं समजून आज पाच मिनिटं बाहेर पाहा. काय वेगळं वाटलं?',
     },
     en: {
       title: 'Aitareya Upaniṣad',
-      tagline: 'In the beginning there was only One, and it "looked".',
-      body: `What was there before the world? This Upaniṣad answers: *ātmā vā idam eka evāgra āsīt*. In the beginning there was only the Self, nothing else.
+      tagline: 'The house is ready. Who moves in?',
+      body: `A new house has been built. There are doors, there are windows. But nobody’s inside. 🏠
 
-It thought, "Let me create worlds." Here creation begins not with hands but with *will and sight*.
+That’s how the *Aitareya Upaniṣad* tells the story of a human being. The body is ready, and the guests move in one by one:
 
-Then, from one original being, each faculty emerged: the mouth opened and speech came, then fire. The nostrils opened and breath came, then air. Eyes and the sun, ears and the directions, the heart and mind, and the moon. Behind every sense stood a cosmic power.
+🔥 *Fire* into the mouth, as speech
+🌬️ *Wind* into the nose, as breath
+☀️ *Sun* into the eyes, as sight
+🧭 *The directions* into the ears, as hearing
+🌙 *Moon* into the heart, as mind
 
-The most charming moment: after creating, the Self asks, "How could this go on without me?" and itself enters in.
+Everyone is there. But *where is the owner?*
 
-By tradition the text belongs to the sage Mahidāsa Aitareya, son of a mother named Itarā. And its line *prajñānaṃ brahma*, "consciousness is Brahman", is reckoned the Ṛgveda's great saying (mahāvākya).`,
-      thought: 'When you truly look at something, does it feel as if it is being created anew for you?',
+*The self* says: “How could this be without me?” And it enters through the crown of the head. ✨
+
+At the end stand two words: *prajñānaṃ brahma.* Awareness is brahman.
+
+And this awareness isn’t only in humans. 🐎🐄🐘🌱 Horses, cows, elephants and sprouting plants are all named there.`,
+      thought: 'Imagine that the sun lives in your eyes, and look outside for five minutes. What felt different?',
     },
   },
+
 
   '/upanishads/chandogya/': {
     mr: {
-      title: 'छान्दोग्य उपनिषद',
-      tagline: 'बारा वर्षं शिकून आलेल्या मुलाला वडिलांचा एक प्रश्न.',
-      body: `बारा वर्षं गुरुकुलात शिकून *श्वेतकेतू* वयाच्या चोवीसाव्या वर्षी घरी परतला, स्वतःला फार विद्वान समजत. वडील *उद्दालक आरुणी* यांनी विचारलं, "ज्याला जाणल्यावर सगळं जाणलं जातं, ते तू शिकलास का?" तो गप्प झाला.
+      title: 'छांदोग्य उपनिषद',
+      tagline: 'घरी करून पाहा: एक पेला, चिमूटभर मीठ',
+      body: `*श्वेतकेतू* बारा वर्षं शिकून घरी आला. एकदम ऐटीत. 😎
 
-मग वडिलांनी उदाहरणं दिली. मातीचा एक गोळा कळला की मातीच्या सर्व वस्तू कळतात, कारण नावं बदलतात, माती तीच. सोन्याचा एक दागिना कळला की सोनं कळतं.
+वडील *उद्दालक* म्हणाले: "हे मीठ पाण्यात टाक, आणि झोप." 🧂
 
-मग त्यांनी वडाचं फळ फोडायला सांगितलं. आत बी. बी फोडलं. "काय दिसतं?" "काहीच नाही." वडील म्हणाले, "या न दिसणाऱ्या सूक्ष्म तत्त्वातूनच एवढा मोठा वड उभा राहतो."
+सकाळी: "ते मीठ परत आण."
+शोधतो, सापडत नाही.
 
-मग मिठाचा खडा पाण्यात टाकला. सकाळी तो दिसला नाही, पण पाण्याच्या कुठल्याही भागाची चव खारट होती.
+"वरून घोट घे. कसं आहे?" *"खारट."*
+"मधून?" *"खारट."*
+"तळातून?" *"खारट."*
 
-आणि प्रत्येक वेळी शेवटी वडील म्हणतात:
+*"तुला दिसत नाही, पण ते इथेच आहे,"* वडील म्हणाले. "तसंच सगळ्या जगात एक सूक्ष्म तत्त्व आहे.
 
-*तत्त्वमसि श्वेतकेतो*: "श्वेतकेतू, ते तूच आहेस."
+*ते तूच आहेस, श्वेतकेतू.*" ✨
+*तत् त्वम् असि.*
 
-हे सामवेदाचं महावाक्य आहे.`,
-      thought: 'तुमच्यात काय असं आहे, जे डोळ्यांना दिसत नाही, पण सगळ्या ठिकाणी जाणवतं?',
+आणखी एक गोष्ट. *सत्यकाम* गुरूंकडे जातो. "तुझं कुळ कोणतं?" तो म्हणतो: "मला माहीत नाही. आईलाही माहीत नाही." गुरू म्हणतात: *"तू खरं बोललास. ये."* ❤️
+
+आज रात्री मिठाचा प्रयोग करून पाहा. मुलांनाही घ्या! 👧👦`,
+      thought: 'दिसत नाही, पण आहे, अशी कोणती गोष्ट तुमच्या घरात आहे?',
     },
     en: {
       title: 'Chāndogya Upaniṣad',
-      tagline: 'A father asks the son home from twelve years of study one question.',
-      body: `After twelve years of study, *Śvetaketu* came home at twenty-four, rather proud of his learning. His father *Uddālaka Āruṇi* asked, "Have you learned that by which everything becomes known?" The young man had no answer.
+      tagline: 'Try this at home: a glass and a pinch of salt',
+      body: `*Śvetaketu* came home after twelve years of study. Very full of himself. 😎
 
-So the father gave examples. Know one lump of clay and you know everything made of clay; only the names change. Know one gold ornament and you know gold.
+His father *Uddālaka* said: “Put this salt in the water and go to bed.” 🧂
 
-Then he asked for a banyan fruit to be broken open. Inside, a seed. Break the seed. "What do you see?" "Nothing." "From that unseen subtle essence," said the father, "this huge banyan stands."
+Next morning: “Bring me the salt back.”
+He looks for it. It’s gone.
 
-Then a lump of salt was dropped in water. By morning it could not be seen, yet every sip, from top, middle or bottom, was salty.
+“Sip from the top. How is it?” *“Salty.”*
+“From the middle?” *“Salty.”*
+“From the bottom?” *“Salty.”*
 
-And each time the father ends:
+*“You don’t see it, but it is here,”* said his father. “In the same way there is something very fine in the whole world.
 
-*tat tvam asi, śvetaketo*: "That you are, Śvetaketu."
+*You are that, Śvetaketu.”* ✨
+*Tat tvam asi.*
 
-This is the great saying (mahāvākya) of the Sāmaveda.`,
-      thought: 'What is in you that the eye cannot see, yet is felt everywhere you go?',
+One more story. *Satyakāma* goes to a teacher. “What family are you from?” He says: “I don’t know. My mother doesn’t know either.” The teacher says: *“You told the truth. Come.”* ❤️
+
+Try the salt tonight. Let the children join in! 👧👦`,
+      thought: 'What is there in your home that nobody sees, and yet it is there?',
     },
   },
+
 
   '/upanishads/brihad/': {
     mr: {
       title: 'बृहदारण्यक उपनिषद',
-      tagline: 'महान अरण्यातली एक संपत्तीची आणि अमृतत्वाची गोष्ट.',
-      body: `ऋषी *याज्ञवल्क्य* संन्यास घेण्यापूर्वी आपली संपत्ती दोन पत्नींमध्ये वाटत होते. मैत्रेयीने विचारलं, "ही पृथ्वी संपत्तीने भरलेली माझी झाली, तर मी अमर होईन का?" "नाही, श्रीमंतांसारखं जगाल." मैत्रेयी म्हणाली:
+      tagline: 'एकेक दिवा विझत जातो. शेवटी काय उरतं?',
+      body: `राजा *जनक* विचारतात: माणूस कोणत्या प्रकाशात जगतो?
 
-येनाहं नामृता स्यां किमहं तेन कुर्याम् ।
-"ज्याने मी अमर होणार नाही, ते घेऊन मी काय करू? तुम्हाला जे ठाऊक आहे, तेच सांगा."
+☀️ "सूर्याच्या," *याज्ञवल्क्य* म्हणतात.
+"आणि सूर्य मावळल्यावर?"
+🌙 "चंद्राच्या."
+"चंद्रही मावळला, तर?"
+🔥 "अग्नीच्या."
+"अग्नी विझला, तर?"
+🗣️ "आवाजाच्या. कोणी हाक मारली, की आपण तिकडे जातो."
+"आणि आवाजही थांबला, तर?"
 
-हा प्रसंग या उपनिषदात आहे, जे सर्वात मोठं आणि कदाचित सर्वात गहन मानलं जातं.
+*"मग आत्माच प्रकाश असतो."* ✨
 
-दुसरी गोष्ट राजा *जनक* यांच्या सभेतली. स्पर्धेचं बक्षीस हजार गायी, ज्यांच्या शिंगांना सोनं बांधलेलं. विदुषी *गार्गी* हिने याज्ञवल्क्यांना प्रश्न विचारत विचारत इतकं खोल नेलं की त्यांना म्हणावं लागलं, "इतकं विचारू नको."
+डोळे मिटूनही स्वप्नं दिसतात ना? ती *कोणत्या प्रकाशात?* 💭
 
-त्यातच ते सूत्र: *नेति नेति*, "हे नाही, हे नाही". जे जे सांगता येतं ते ब्रह्म नाही. आणि प्रसिद्ध प्रार्थना: *असतो मा सद्गमय*, "असत्यातून मला सत्याकडे ने."`,
-      thought: 'तुम्हाला जे मिळवायचंय, ते मिळालं तरी तुम्ही "अमर" नाही होणार, असं मैत्रेयीसारखं स्वतःला कधी विचारलं आहे का?',
+याच उपनिषदात *गार्गी* आहेत. भर सभेत त्या प्रश्न विचारतात, दोन बाणांसारखे. 🏹🏹 आणि *मैत्रेयी* आहेत. नवरा संपत्ती देऊ करतो, तर त्या म्हणतात: *"जिने मी अमर होणार नाही, ती घेऊन काय करू?"*
+
+आणि ही प्रार्थनाही इथलीच: *असतो मा सद्गमय. तमसो मा ज्योतिर्गमय.* 🪔`,
+      thought: 'अंधारात असताना तुम्हाला कोणाच्या "आवाजाने" वाट दाखवली?',
     },
     en: {
       title: 'Bṛhadāraṇyaka Upaniṣad',
-      tagline: 'A tale of wealth and immortality from the great forest.',
-      body: `Before taking up the life of a renunciant, the sage *Yājñavalkya* was dividing his property between his two wives. Maitreyī asked, "If this whole earth, full of wealth, were mine, would I be immortal?" "No, you would live as the rich live." Maitreyī replied:
+      tagline: 'One light after another goes out. What is left?',
+      body: `King *Janaka* asks: by what light does a person live?
 
-_yenāhaṃ nāmṛtā syāṃ kim ahaṃ tena kuryām_
-"What shall I do with that which will not make me immortal? Tell me what you know."
+☀️ “By the sun,” says *Yājñavalkya*.
+“And when the sun has set?”
+🌙 “By the moon.”
+“And when the moon has set?”
+🔥 “By the fire.”
+“And when the fire is out?”
+🗣️ “By a voice. Somebody calls, and we go towards it.”
+“And when the voice falls silent?”
 
-The scene is from this Upaniṣad, the longest and perhaps the deepest of them all.
+*“Then the self is the light.”* ✨
 
-Another story is set in the court of King *Janaka*. The prize: a thousand cows, their horns tipped with gold. The learned *Gārgī* pressed Yājñavalkya with question after question until she took him deep, and he had to say, "Do not ask too much."
+We see dreams with our eyes shut, don’t we? *By what light?* 💭
 
-Here too is the formula *neti, neti*, "not this, not this": whatever can be pointed to is not Brahman. And the beloved prayer: *asato mā sad gamaya*, "from the unreal lead me to the real."`,
-      thought: 'Have you ever asked yourself, as Maitreyī did, whether what you chase would make you any more free?',
+*Gārgī* is in this Upaniṣad too. In front of everyone she asks two questions, like two arrows. 🏹🏹 And *Maitreyī*. Her husband offers her property, and she says: *“What should I do with something that won’t make me immortal?”*
+
+This prayer is from here as well: *Lead me from the unreal to the real. Lead me from darkness to light.* 🪔`,
+      thought: 'Whose “voice” showed you the way when it was dark?',
     },
   },
+
 
   '/gita/': {
     mr: {

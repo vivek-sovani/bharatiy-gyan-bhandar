@@ -103,7 +103,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'The Upaniṣads',
     deva: 'उपनिषदः',
     crumb: ['Collection', 'Śruti', 'The Upaniṣads'],
-    lede: 'The “sitting-down-near” — late-Vedic dialogues that turn from the outer rite toward the question of the self. Tradition counts 108; ten are conventionally called principal (mukhya). Together they form the source of every later Vedānta school.',
+    lede: '“Sitting down near” a teacher, and asking: who am I, what remains, what holds up the world? The Upaniṣads are the conversations at the end of the Vedas. Ten of them are usually counted as the principal ones, and all of Vedānta grew out of them.',
     layout: 'grid',
     items: [
       { id: 'isha', title: 'Īśa', deva: 'ईश', epithet: 'The seer everywhere', meta: ['18 verses', 'Śukla-Yajurveda'], summary: 'The shortest of the principal — eighteen verses on the world “covered by the Lord”, on action without grasping, and on the play of immanence and transcendence.', facets: ['Śānti-mantra', 'Karman & jñāna'] },
@@ -1954,7 +1954,7 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
     title: 'Śruti & Smṛti',
     deva: 'श्रुति · स्मृति',
     crumb: ['Collection', 'Field guide', 'Śruti & Smṛti'],
-    lede: 'A two-tier distinction that holds the entire Indic corpus together — and has no exact European parallel. The field guide.',
+    lede: 'Some words must never change. Others may be told anew by every age. The Indian tradition sorted all its books by this one difference, and that shaped how it could both keep and change.',
     layout: 'primer',
   },
 };

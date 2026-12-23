@@ -53,7 +53,7 @@ export const UPANISHADS_DETAILS: Record<string, UpanishadDetails> = {
     ],
     verse: {
       deva: 'ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥',
-      translit: 'īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat |\nten tyakten bhuñjīthā mā gṛdhaḥ kasyasviddhanam ||',
+      translit: 'īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam ||',
       trans: 'All this — whatever there is in this changing world — is enveloped by the Divine. Therefore, find your enjoyment in renunciation; do not covet the wealth of anyone.',
       cite: 'Īśa Upaniṣad · 1'
     }
@@ -109,7 +109,7 @@ export const UPANISHADS_DETAILS: Record<string, UpanishadDetails> = {
     ],
     verse: {
       deva: 'आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।\nबुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥',
-      translit: 'ātmānaṃ rathinaṃ viddhi śarīraṃ rathameva tu |\nbudhiṃ tu sārathiṃ viddhi manaḥ pragrahameva ca ||',
+      translit: 'ātmānaṃ rathinaṃ viddhi śarīraṃ rathameva tu |\nbuddhiṃ tu sārathiṃ viddhi manaḥ pragrahameva ca ||',
       trans: 'Know the Self (Ātman) as the rider, and the body as the chariot. Know the intellect (Buddhi) as the charioteer, and the mind as the reins.',
       cite: 'Kaṭha Upaniṣad · 1.3.3'
     }

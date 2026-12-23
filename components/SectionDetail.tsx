@@ -14,6 +14,8 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import TwoShelves from './TwoShelves';
+import SitCloser from './SitCloser';
 import OldHouse from './OldHouse';
 import TempleOfSongs from './TempleOfSongs';
 import ThreeAnswers from './ThreeAnswers';
@@ -151,13 +153,13 @@ function PrimerLayout() {
           <div className="primer-col">
             <div className="marker">श्</div>
             <span className="deva-only">श्रुति</span>
-            <h2>श्रुति</h2>
+            <h2>श्रुती</h2>
             <div className="gloss">“जे ऐकले गेले”</div>
-            <p>ज्ञानाचा तो सनातन स्रोत जो ऋषींना ध्यानस्थ अवस्थेत साक्षात्कारातून प्राप्त झाला — ज्याला परंपरा <em>अपौरुषेय</em> (मानवाने न रचलेले) मानते. याला सर्वोच्च अधिकार आहे.</p>
+            <p>ऋषींना खोल ध्यानात जे ऐकू आले, ते. परंपरेनुसार त्याला कोणी लेखक नाही, ते <em>अपौरुषेय</em> आहे. म्हणूनच शेवटचा शब्द त्याचा.</p>
             <ul>
-              <li><b>चार वेद</b> — ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद, आणि त्यांचे संहिता, ब्राह्मण व आरण्यक स्तर.</li>
-              <li><b>मुख्य उपनिषदे</b> — प्रत्येक वेदाच्या शेवटी होणारे मुख्य संवाद.</li>
-              <li><b>अधिकार</b> — अंतिम. जिथे श्रुति आणि इतर स्रोतांमध्ये मतभेद होतात, तिथे श्रुतींचे म्हणणे श्रेष्ठ मानले जाते.</li>
+              <li><b>चार वेद</b>: ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद. प्रत्येकात संहिता, ब्राह्मणे आणि आरण्यके.</li>
+              <li><b>मुख्य उपनिषदे</b>: वेदांच्या शेवटी येणारे संवाद.</li>
+              <li><b>अधिकार</b>: सर्वांत वरचा. दुसऱ्या कशाशी विरोध आला, तर श्रुतीचेच मानायचे.</li>
             </ul>
           </div>
         ) : (
@@ -179,14 +181,14 @@ function PrimerLayout() {
           <div className="primer-col">
             <div className="marker">स्म्</div>
             <span className="deva-only">स्मृति</span>
-            <h2>स्मृति</h2>
+            <h2>स्मृती</h2>
             <div className="gloss">“जे आठवले गेले”</div>
-            <p>विशिष्ट लेखकांनी रचलेले ग्रंथ, जे श्रुतींचे संदर्भ घेऊन बनवले गेले आहेत. यात मानवी जीवनाचे नियोजन करणारे सर्व ग्रंथ — व्याकरण, वैद्यकशास्त्र, महाकाव्ये, आचारसंहिता आणि दर्शने समाविष्ट आहेत.</p>
+            <p>श्रुतीच्या आधाराने माणसांनी रचलेले ग्रंथ. रोजच्या जगण्याला लागणारे सगळे इथे येते: व्याकरण, वैद्यक, महाकाव्ये, आचार आणि तत्त्वज्ञान.</p>
             <ul>
-              <li><b>सहा वेदांगे</b> — शिक्षा, कल्प, व्याकरण, निरुक्त, छंद, ज्योतिष.</li>
-              <li><b>चार उपवेद</b> — आयुर्वेद, धनुर्वेद, गांधर्ववेद, स्थापत्यवेद.</li>
-              <li><b>इतिहास, पुराणे, दर्शन-सूत्रे, धर्मशास्त्रे</b> — इतर सर्व आदरणीय ग्रंथ.</li>
-              <li><b>अधिकार</b> — दुय्यम. श्रुतींशी सुसंगत असेपर्यंतच स्मृतींचे नियम ग्राह्य धरले जातात.</li>
+              <li><b>सहा वेदांगे</b>: शिक्षा, कल्प, व्याकरण, निरुक्त, छंद, ज्योतिष.</li>
+              <li><b>चार उपवेद</b>: आयुर्वेद, धनुर्वेद, गांधर्ववेद, स्थापत्यवेद.</li>
+              <li><b>बाकीचे ग्रंथ</b>: इतिहास, पुराणे, दर्शनांची सूत्रे आणि धर्मशास्त्रे.</li>
+              <li><b>अधिकार</b>: श्रुतीच्या खालोखाल. श्रुतीशी विरोध नसेल, तोवर मान्य.</li>
             </ul>
           </div>
         ) : (
@@ -209,13 +211,13 @@ function PrimerLayout() {
       <div className="primer-table">
         {lang === 'mr' ? (
           <>
-            <div className="row"><div>परंपरा संदर्भ पद्धत</div><div>श्रुति</div><div>स्मृति</div></div>
-            <div className="row"><div>स्वरूप</div><div>अपौरुषेय · सनातन</div><div>मानवी निर्मिती · ऐतिहासिक</div></div>
-            <div className="row"><div>शाब्दिक अर्थ</div><div className="with-de"><span>“जे ऐकले गेले”</span><span className="deva">श्रुति</span></div><div className="with-de"><span>“जे आठवले गेले”</span><span className="deva">स्मृति</span></div></div>
-            <div className="row"><div>समाविष्ट ग्रंथ</div><div>४ वेद · १० (१०८) उपनिषदे</div><div>वेदांगे · उपवेद · इतिहास · पुराणे · दर्शने · धर्मशास्त्रे</div></div>
-            <div className="row"><div>अधिकार श्रेणी</div><div>सर्वोच्च (अंतिम)</div><div>Derived (दुय्यम/सापेक्ष)</div></div>
-            <div className="row"><div>मतभेदाच्या वेळी</div><div>श्रेष्ठ मानले जाते</div><div>मार्ग सोडून देते</div></div>
-            <div className="row"><div>जतन पद्धत</div><div>मौखिक पठण, कानाने ऐकून जतन</div><div>वाचन, लेखन, प्रत तयार करणे</div></div>
+            <div className="row"><div>परंपरा काय म्हणते?</div><div>श्रुती</div><div>स्मृती</div></div>
+            <div className="row"><div>स्वरूप</div><div>लेखक नाही · कायमची</div><div>माणसांनी रचलेली · त्या त्या काळाची</div></div>
+            <div className="row"><div>शब्दाचा अर्थ</div><div className="with-de"><span>“जे ऐकले गेले”</span><span className="deva">श्रुति</span></div><div className="with-de"><span>“जे आठवले गेले”</span><span className="deva">स्मृति</span></div></div>
+            <div className="row"><div>कोणते ग्रंथ?</div><div>४ वेद · १० (१०८) उपनिषदे</div><div>वेदांगे · उपवेद · इतिहास · पुराणे · दर्शने · धर्मशास्त्रे</div></div>
+            <div className="row"><div>अधिकार</div><div>सर्वांत वरचा</div><div>श्रुतीवर अवलंबून</div></div>
+            <div className="row"><div>मतभेद झाला, तर</div><div>हिचेच मानायचे</div><div>माघार घेते</div></div>
+            <div className="row"><div>कशी जपली?</div><div>ऐकून आणि म्हणून</div><div>लिहून, वाचून, नकला करून</div></div>
           </>
         ) : (
           <>
@@ -265,6 +267,8 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  'shruti-smriti': <TwoShelves />,
+  upanishads: <SitCloser />,
   modern: <OldHouse />,
   'marathi-sants': <TempleOfSongs />,
   parallel: <ThreeAnswers />,
@@ -282,6 +286,8 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  'shruti-smriti': { en: 'Side by side', mr: 'शेजारी शेजारी' },
+  upanishads: { en: 'Ten Upaniṣads', mr: 'दहा उपनिषदे' },
   modern: { en: 'An old house', mr: 'एक जुना वाडा' },
   'marathi-sants': { en: 'A temple of songs', mr: 'अभंगांचे मंदिर' },
   parallel: { en: 'Three answers', mr: 'तीन उत्तरे' },
@@ -307,16 +313,18 @@ export default function SectionDetailView({ id, data: fallbackData }: { id: stri
     <>
       <SecHero data={finalData} id={id} />
 
-      {context && finalData.items ? (
+      {context ? (
         <>
           <TopicWorld
             ctx={context}
             glance={SECTION_GLANCES[id]}
             source={null}
             workingLabel={(SECTION_LABELS[id] ?? SECTION_LABELS.kamashastra)[lang]}
-            working={(
+            working={id === 'upanishads' ? <UpanishadExplorer /> : (
               <section className="frame">
-                <div className="shell"><SectionTabs items={finalData.items} sectionId={id} /></div>
+                <div className="shell">
+                  {finalData.items ? <SectionTabs items={finalData.items} sectionId={id} /> : <PrimerLayout />}
+                </div>
               </section>
             )}
           />

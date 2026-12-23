@@ -5,133 +5,234 @@ export const POSTS_1: DailyPosts = {
   '/shruti-smriti/': {
     mr: {
       title: 'श्रुती आणि स्मृती',
-      tagline: 'ऐकलेलं आणि आठवणीत ठेवलेलं. दोन्हींचा मान वेगळा.',
-      body: `आपल्या परंपरेत ज्ञानाचे दोन स्तर मानले आहेत.
+      tagline: 'काय कधीच बदलायचं नाही, आणि काय बदलायचं?',
+      body: `तुमच्या घरी आजीची एखादी आरती असेल. तिचा एक शब्दही कोणी बदलत नाही. आणि आजीची एखादी गोष्टही असेल. ती मात्र प्रत्येक जण आपापल्या पद्धतीने सांगतो. 😊
 
-*श्रुती* म्हणजे "जे ऐकलं गेलं". वेद आणि उपनिषदं कोणा एका माणसाने रचली नाहीत. ऋषींनी ती साक्षात्काराने "ऐकली" आणि पिढ्यानपिढ्या मुखोद्गत ठेवली, अशी श्रद्धा आहे.
+आपल्या परंपरेने ग्रंथांसाठी अशाच *दोन फळ्या* केल्या. 📚
 
-*स्मृती* म्हणजे "जे आठवणीत ठेवलं गेलं". मनुस्मृती, महाभारत, पुराणं हे मानवी रचना आहेत, आणि काळानुसार त्यात बदल झाले.
+🔼 *श्रुती: ऐकलेलं*
+वेद आणि उपनिषदं. ऋषींना ते ऐकू आलं, अशी श्रद्धा. म्हणून एक अक्षरही बदलायचं नाही.
 
-दोन्हींमध्ये मतभेद दिसला तर श्रुती प्रमाण मानली जाते. म्हणूनच मूळ तत्त्वं स्थिर राहिली, पण सामाजिक नियम काळाप्रमाणे बदलू शकले.`,
-      thought: 'तुमच्या आयुष्यात कोणत्या गोष्टी "कधीच बदलू नयेत" आणि कोणत्या "काळानुसार बदलाव्यात", असं तुम्हाला वाटतं?',
+🔽 *स्मृती: आठवलेलं*
+रामायण, महाभारत, पुराणं, मनुस्मृती. हे माणसांनी रचलं. काळ बदलला, तसं नव्याने सांगितलं गेलं.
+
+दोघांत मतभेद झाला, तर? *श्रुतीचं मानायचं.* खुद्द मनुस्मृतीच हे सांगते!
+
+म्हणजे गाभा टिकला, आणि नियम बदलायला जागाही राहिली. किती शहाणपणाची सोय! 💡
+
+🤔 मग भगवद्गीता कुठल्या फळीवर? उत्तर पानावर आहे.`,
+      thought: 'तुमच्या आयुष्यात "कधीच बदलायचं नाही" असं काय आहे? आणि काय बदलायला हवं?',
     },
     en: {
       title: 'Śruti & Smṛti',
-      tagline: 'What is heard and what is remembered. The two carry different weight.',
-      body: `The tradition sorts its knowledge into two layers.
+      tagline: 'What must never change, and what may?',
+      body: `Maybe there’s a prayer of your grandmother’s at home. Nobody changes a word of it. And maybe there’s a story of hers too. That one, everybody tells in their own way. 😊
 
-*Śruti* means "what was heard". The Vedas and Upaniṣads are not credited to any one author. The belief is that seers "heard" them in deep insight and passed them down by memory.
+Our tradition made *two shelves* like this for its books. 📚
 
-*Smṛti* means "what was remembered". The Manusmṛti, the Mahābhārata and the Purāṇas are human compositions, and they changed with the times.
+🔼 *Śruti: what was heard*
+The Vedas and Upaniṣads. The sages heard them, people believed. So not a syllable may change.
 
-Where the two disagree, śruti prevails. That is why the core ideas stayed steady while social rules were free to change.`,
-      thought: 'Which things in your life should never change, and which should change with the times?',
+🔽 *Smṛti: what was remembered*
+Rāmāyaṇa, Mahābhārata, Purāṇas, Manusmṛti. People composed these. As times changed, they were told anew.
+
+And if the two disagree? *Śruti wins.* The Manusmṛti itself says so!
+
+So the core stayed, and there was still room for the rules to change. What a wise arrangement! 💡
+
+🤔 And which shelf does the Bhagavad-gītā stand on? The answer is on the page.`,
+      thought: 'What in your life should never change? And what ought to?',
     },
   },
+
 
   '/vedas/': {
     mr: {
       title: 'चार वेद',
-      tagline: 'एक वेद म्हणजे चार थरांचं ग्रंथालय, बाहेरच्या यज्ञापासून आतल्या प्रश्नापर्यंत.',
-      body: `वेद चार आहेत: *ऋग्वेद* (स्तोत्रं), *यजुर्वेद* (यज्ञमंत्र), *सामवेद* (गायनाच्या चाली) आणि *अथर्ववेद* (दैनंदिन जीवन, उपचार). पण प्रत्येक वेद हा एकच ग्रंथ नाही. त्याचे चार भाग आहेत:
+      tagline: 'तीन हजार वर्षं, आणि कागद नाही!',
+      body: `कागद नाही, छपाई नाही, फोन नाही. आणि तरी एक ग्रंथ *सुमारे तीन हजार वर्षं* जवळजवळ जसाच्या तसा टिकतो. कसा? 🤯
 
-1️⃣ *संहिता*: स्तोत्रं आणि मंत्रांचा संग्रह.
-2️⃣ *ब्राह्मण*: यज्ञ कसा आणि का करायचा, याचं स्पष्टीकरण.
-3️⃣ *आरण्यक*: "अरण्यातले ग्रंथ". संसारातून निवृत्त झालेल्यांसाठी. यज्ञाचा अर्थ इथे आतल्या ध्यानात शोधला जातो.
-4️⃣ *उपनिषद*: शेवटचे संवाद, "मी कोण?" या प्रश्नावर.
+माणसांनाच ग्रंथ केलं!
 
-म्हणजे वेद बाहेरच्या अग्नीकडून आतल्या प्रश्नाकडे जातो.
+शब्द आधी ओळीने म्हणायचे, मग वेणीसारखे गुंफून:
+*कख, खक, कख, खग, गख, खग …* 🔁
+एक शब्द चुकला, की लगेच अडखळतं.
 
-हे सगळं कोणी एकत्र केलं? परंपरा सांगते की महर्षी *व्यास* यांनी या अफाट ज्ञानाची चार वेदांत विभागणी केली. त्यांनी प्रत्येक शिष्याला एकेक वेद दिला: पैल (ऋग्), वैशंपायन (यजुः), जैमिनी (साम), सुमन्तु (अथर्व). म्हणून त्यांना *वेदव्यास*, म्हणजे "वेदांची विभागणी करणारे", म्हणतात. शिष्यांनी आपल्या शिष्यांना शिकवलं. प्रत्येक शाखेने ते अचूक पठणाने जपलं, लेखनाच्या हजारो वर्षं आधीपासून.
+पण वेद *चार* का? मोठ्या यज्ञात चार जण काम करत: 🔥
 
-(अभ्यासकांच्या मते हा संग्रह अनेक शतकांत अनेक ऋषींनी घडवला. परंपरा त्याच्या मांडणीचं श्रेय व्यासांना देते.)`,
-      thought: 'तुमच्या घरात असा एखादा ठेवा आहे का, जो पुस्तकात नाही, फक्त पिढ्यानपिढ्या सांगितला गेला?',
+📣 *होता* देवांना बोलावतो: *ऋग्वेद*
+🙌 *अध्वर्यू* काम करतो: *यजुर्वेद*
+🎶 *उद्गाता* गातो: *सामवेद*
+👁️ *ब्रह्मा* गप्प बसून लक्ष ठेवतो. पुढे *अथर्ववेद* त्याचा मानला गेला.
+
+हे चार भाग कोणी केले? परंपरा सांगते, *व्यासांनी*. म्हणून ते *वेदव्यास*. अभ्यासक म्हणतात, हे संग्रह हळूहळू वाढत गेले.
+
+२००८ मध्ये वेदपठण *युनेस्कोच्या* यादीत आलं. 🌍`,
+      thought: 'तुम्हाला शाळेतलं काय अजून पाठ आहे? आज म्हणून पाहा!',
     },
     en: {
       title: 'The Four Vedas',
-      tagline: 'One Veda is a library in four layers, from the outer ritual to the inner question.',
-      body: `There are four Vedas: the *Ṛgveda* (hymns), the *Yajurveda* (sacrificial formulas), the *Sāmaveda* (melodies) and the *Atharvaveda* (everyday life and healing). But no Veda is a single book. Each has four parts:
+      tagline: 'Three thousand years, and no paper!',
+      body: `No paper, no printing, no phone. And still a book survives almost unchanged for *about three thousand years*. How? 🤯
 
-1️⃣ *Saṃhitā*: the collection of hymns and mantras.
-2️⃣ *Brāhmaṇa*: manuals explaining how and why each rite is done.
-3️⃣ *Āraṇyaka*: "forest texts", for those who had stepped back from household life. Here the rite is reread as inner meditation.
-4️⃣ *Upaniṣad*: the closing dialogues on the question "Who am I?"
+They made people into the book!
 
-So the Veda travels from the outer fire to the inner question.
+First you say the words in a row, then woven like a plait:
+*ab, ba, ab, bc, cb, bc …* 🔁
+Get one word wrong and you stumble at once.
 
-Who put it together? Tradition says the great sage *Vyāsa* sorted this vast body of knowledge into four Vedas and gave one to each disciple: Paila (Ṛg), Vaiśampāyana (Yajur), Jaimini (Sāma) and Sumantu (Atharva). That is why he is called *Veda-Vyāsa*, "the one who divided the Veda". The disciples taught their own students, and each school (*śākhā*) kept its version by exact recitation, thousands of years before writing.
+But why *four* Vedas? At a great sacrifice four people had work to do: 🔥
 
-(Scholars add that the collection grew over many centuries through many seers. Tradition credits Vyāsa with its arrangement.)`,
-      thought: 'Is there something in your family that is not in any book, only passed down by telling?',
+📣 The *hotṛ* calls the gods: *Ṛgveda*
+🙌 The *adhvaryu* does the work: *Yajurveda*
+🎶 The *udgātṛ* sings: *Sāmaveda*
+👁️ The *brahman* sits silent and watches. Later the *Atharvaveda* was counted as his.
+
+Who divided it into four? *Vyāsa*, says the tradition, hence his name *Veda-Vyāsa*. Scholars say the collections grew bit by bit.
+
+In 2008 *UNESCO* put Vedic chanting on its list. 🌍`,
+      thought: 'What do you still know by heart from school? Try saying it today!',
     },
   },
+
 
   '/upanishads/': {
     mr: {
-      title: 'उपनिषदे',
-      tagline: 'गुरूच्या जवळ बसून मिळालेलं ज्ञान.',
-      body: `*उप-नि-षद्* म्हणजे जवळ बसणं. शिष्य गुरूजवळ बसतो आणि प्रश्न विचारतो. म्हणूनच उपनिषदं बहुतेक संवादांच्या रूपात आहेत.
+      title: 'उपनिषदं',
+      tagline: 'जवळ या, आणि विचारा',
+      body: `यज्ञ झाला, अगदी बिनचूक. मग कोणीतरी हळूच विचारलं:
 
-यज्ञविधींकडून ती प्रश्नांकडे वळतात: मी कोण आहे? हे जग कशावर उभं आहे? मृत्यूनंतर काय?
+*"आणि हा यज्ञ करणारा तू कोण?"* 😮
 
-प्रत्येक वेदाच्या शेवटी ती येतात, म्हणून त्यांना *वेदान्त* म्हणतात, म्हणजे वेदाचा शेवट आणि सार. मुख्य उपनिषदं सुमारे दहा ते तेरा आहेत. प्रसिद्ध महावाक्य "तत् त्वम् असि" (तू तेच आहेस) छांदोग्य उपनिषदातलं आहे.`,
-      thought: 'तुम्ही कधी असा प्रश्न विचारला आहे का, ज्याचं उत्तर पुस्तकात नाही, फक्त एखाद्या माणसाकडून मिळू शकतं?',
+तिथून उपनिषदं सुरू होतात. *उप-नि-षद* म्हणजे *जवळ बसणं*. 🌳
+
+प्रश्न विचारतं कोण?
+👑 राजे
+🧒 लहान मुलं
+👩 गार्गी आणि मैत्रेयी
+
+आणि गुरू उत्तर देतात ते चिमूटभर मीठ दाखवून, एखादं बी फोडून. कधी कधी तर म्हणतात, *"मला माहीत नाही. चल, माहीत असेल त्याला विचारू."* असे गुरू हवेत ना! 😊
+
+आणि काय सापडतं? *आपल्या आत जो पाहतो, आणि सगळं जग ज्याच्यावर उभं आहे, ते दोन्ही एकच असेल का?*
+
+१६५७ मध्ये मुघल राजपुत्र *दारा शुकोह* याने पन्नास उपनिषदं फारसीत आणली. तिथून ती युरोपात पोहोचली. 🌍
+
+पुढचे दहा दिवस रोज एक उपनिषद. तयार?`,
+      thought: 'तुमच्या मनात असा कोणता प्रश्न आहे, जो तुम्ही कधी कोणाला विचारला नाही?',
     },
     en: {
       title: 'The Upaniṣads',
-      tagline: 'Knowledge received by sitting down near a teacher.',
-      body: `*Upa-ni-ṣad* means "sitting down near". A student sits close to the teacher and asks. That is why most Upaniṣads are written as conversations.
+      tagline: 'Come closer, and ask',
+      body: `The sacrifice is over, and it was perfect. Then someone asks quietly:
 
-They turn from ritual to questions: Who am I? What does the world rest on? What happens after death?
+*“And who are you, who did all this?”* 😮
 
-They come at the end of each Veda, so they are called *Vedānta*, the end and the essence of the Veda. About ten to thirteen are counted as the principal ones. The famous saying "*tat tvam asi*" ("you are That") comes from the Chāndogya.`,
-      thought: 'Have you ever asked a question that no book could answer, only a person?',
+That’s where the Upaniṣads begin. *Upa-ni-ṣad* means *sitting down near*. 🌳
+
+Who does the asking?
+👑 Kings
+🧒 Children
+👩 Gārgī and Maitreyī
+
+And the teachers answer with a pinch of salt, or by breaking open a seed. At times they even say, *“I don’t know. Come, let’s ask someone who does.”* Don’t we all want teachers like that? 😊
+
+And what do they find? *What looks out from inside us, and what holds up the whole world: could the two be one?*
+
+In 1657 the Mughal prince *Dārā Śukoh* had fifty Upaniṣads put into Persian. From there they reached Europe. 🌍
+
+For the next ten days, one Upaniṣad a day. Ready?`,
+      thought: 'Which question have you carried for years without ever asking anyone?',
     },
   },
+
 
   '/upanishads/isha/': {
     mr: {
-      title: 'ईशावास्य उपनिषद',
-      tagline: 'सर्वात लहान उपनिषद, पण पहिल्याच श्लोकात क्रांतिकारी विचार.',
-      body: `एखादं घर तुमच्या नावावर आहे, आणि कोणीतरी सांगतं, "हे सगळं खरं तर दुसऱ्याचं आहे. उपभोग घ्या, पण हावरटपणा करू नका." हेच ईशोपनिषदाचं पहिलं सूत्र आहे:
+      title: 'ईशोपनिषद',
+      tagline: 'सगळं तुमचं, एका अटीवर',
+      body: `*मूठ घट्ट मिटा.* ✊ आत काही राहील, पण नवीन काही येणार नाही. आणि थोड्या वेळाने हातही दुखेल!
 
-*ईशा वास्यमिदं सर्वं* — "या जगात जे काही आहे, ते सर्व ईश्वराने व्यापलेलं आहे."
+*आता उघडा.* 🖐️
 
-फक्त १८ श्लोक. कर्म की ज्ञान, यापैकी एक निवडा असं हे सांगत नाही. कर्म करा, पण आसक्तीशिवाय. आत्मज्ञान मिळवा, पण जग सोडू नका. गांधीजी म्हणाले होते की इतर सर्व ग्रंथ नष्ट झाले आणि हा एक श्लोक उरला, तरी हिंदू धर्म जिवंत राहील.`,
-      thought: 'आज विचार करा: तुमच्या आयुष्यात "माझं" म्हणून तुम्ही काय घट्ट धरून ठेवलंय?',
+ईशोपनिषदाचा पहिला श्लोक हेच सांगतो:
+
+*"हे सगळं ईश्वराने व्यापलं आहे. त्याग करून उपभोग घे. हाव धरू नको. धन कोणाचं असतं?"*
+
+म्हणजे जग सोडून पळून जायचं का? मुळीच नाही! दुसरा श्लोक म्हणतो: *काम करत करत शंभर वर्षं जगा.* 💪 फक्त त्याला चिकटू नका.
+
+एवढंसं उपनिषद, फक्त *अठरा श्लोक*. पण *गांधीजी* म्हणाले होते: सगळे ग्रंथ जळून गेले आणि लोकांना फक्त हा पहिला श्लोक आठवला, तरी हिंदू धर्म जिवंत राहील. 🔥📜
+
+आज करून पाहा: एखादी वस्तू वापरताना मनात म्हणा, *"ही माझ्याकडे आहे, माझी नाही."* काय बदलतं?`,
+      thought: 'अशी कोणती गोष्ट आहे, जी तुम्ही फार घट्ट धरून ठेवली आहे?',
     },
     en: {
       title: 'Īśa Upaniṣad',
-      tagline: 'The shortest Upaniṣad, and it opens with a radical idea.',
-      body: `Imagine owning a house and being told: "It all belongs to someone else. Enjoy it, but don't grab it." That is the very first verse of the Īśa Upaniṣad:
+      tagline: 'It’s all yours, on one condition',
+      body: `*Close your fist tightly.* ✊ What’s inside stays, but nothing new can get in. And after a while your hand hurts!
 
-*ईशा वास्यमिदं सर्वं* — "Whatever moves in this world is pervaded by the Lord."
+*Now open it.* 🖐️
 
-It has just 18 verses, and it refuses to choose between action and wisdom. Act, but without clinging. Know the Self, but don't abandon the world. Gandhi said that if every other scripture were lost and this one verse survived, Hinduism would live on.`,
-      thought: "Today's thought: what are you holding on to as \"mine\"?",
+That is what the first verse of the Īśa Upaniṣad says:
+
+*“All this is pervaded by the Lord. Enjoy it by letting go. Do not covet: whose, after all, is wealth?”*
+
+So should we run away from the world? Not at all! Verse two says: *work, and wish to live a hundred years.* 💪 Just don’t cling to it.
+
+It’s tiny, only *eighteen verses*. Yet *Gandhi* said: if all the scriptures burnt to ashes and people remembered only this first verse, Hinduism would live on. 🔥📜
+
+Try it today: when you use something, say to yourself, *“I have this. It isn’t mine.”* What changes?`,
+      thought: 'What are you holding on to a little too tightly?',
     },
   },
+
 
   '/upanishads/kena/': {
     mr: {
-      title: 'केन उपनिषद',
-      tagline: '"कोणाकडून?", एका प्रश्नाने सुरू होणारा ग्रंथ.',
-      body: `पहिलाच प्रश्न: *केनेषितं पतति प्रेषितं मनः?* "कोणाच्या इच्छेने मन आपल्या विषयाकडे धावतं?" डोळ्यांना पाहायला कोण लावतं? कानांना ऐकायला कोण?
+      title: 'केनोपनिषद',
+      tagline: 'गवताची एक काडी, आणि सगळे देव',
+      body: `देवांनी लढाई जिंकली. जोरदार फुशारकी चालू आहे. 😎 तेवढ्यात एक अनोळखी *यक्ष* येतो, आणि समोर *गवताची एक काडी* ठेवतो. 🌱
 
-मग एक कथा येते. देव विजयाने गर्वाने फुगतात. तेव्हा ब्रह्म यक्षाच्या रूपात समोर येतं. अग्नी त्याच्या समोरचं गवताचं पातं जाळू शकत नाही. वायू ते उडवू शकत नाही. शेवटी उमा हैमवती इंद्राला सांगते: हा विजय तुमचा नव्हता, तो ब्रह्माचा होता.
+🔥 *अग्नी:* "मी सगळं जाळू शकतो!"
+"हे जाळ." … काडी हिरवीच.
 
-सार असं: "जे वाणीने सांगता येत नाही, पण ज्याच्यामुळे वाणी बोलते, तेच ब्रह्म आहे."`,
-      thought: 'तुमच्या यशात "मी केलं" आणि "घडून आलं" यांचं प्रमाण किती असतं?',
+🌬️ *वायू:* "मी सगळं उडवू शकतो!"
+"हे उडव." … काडी हलतही नाही.
+
+⚡ *इंद्र* येतो, आणि यक्ष गायब! इंद्र मात्र परत जात नाही. तिथेच थांबतो.
+
+मग तेजस्वी *उमा* येते आणि सांगते: *"ते ब्रह्म होतं. तो विजय तुमचा नव्हताच."* 😮
+
+उपनिषदाची सुरुवातही अशाच प्रश्नाने होते. *केन*, म्हणजे *"कोणामुळे?"*
+
+👁️ डोळे कोणामुळे पाहतात?
+💭 मन कोणामुळे धावतं?
+
+आणि हे आत्ता *वाचतंय कोण?*`,
+      thought: 'तुम्हाला मिळालेल्या एखाद्या यशात "मी"शिवाय आणखी कोणाकोणाचा हात होता?',
     },
     en: {
       title: 'Kena Upaniṣad',
-      tagline: 'A text that begins with a question: "By whom?"',
-      body: `The very first question: *keneṣitaṃ patati preṣitaṃ manaḥ?* "By whose will does the mind rush to its object?" Who makes the eyes see and the ears hear?
+      tagline: 'One blade of grass, and all the gods',
+      body: `The gods have won a battle, and there’s a lot of boasting going on. 😎 Then a strange *being* turns up and puts down *one blade of grass*. 🌱
 
-Then comes a story. The gods win a battle and swell with pride. Brahman appears before them as a *yakṣa*. Agni cannot burn a blade of grass in front of it. Vāyu cannot blow it away. At last Umā Haimavatī tells Indra: that victory was never yours, it was Brahman's.
+🔥 *Agni:* “I can burn everything!”
+“Burn this.” … It stays green.
 
-The teaching: "What speech cannot express, but by which speech is spoken, know that to be Brahman."`,
-      thought: 'In your own successes, how much is "I did it" and how much is "it came about"?',
+🌬️ *Vāyu:* “I can blow away everything!”
+“Blow this away.” … It doesn’t even move.
+
+⚡ *Indra* comes, and the being is gone! But Indra doesn’t go home. He stays there.
+
+Then the radiant *Umā* appears and tells him: *“That was brahman. The victory was never yours.”* 😮
+
+The Upaniṣad begins with a question of the same kind. *Kena* means *“by whom?”*
+
+👁️ Who makes the eyes see?
+💭 Who makes the mind run?
+
+And right now, *who is reading this?*`,
+      thought: 'Think of one of your successes. Who had a hand in it besides you?',
     },
   },
+
 };

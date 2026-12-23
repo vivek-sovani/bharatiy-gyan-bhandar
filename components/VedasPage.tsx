@@ -4,6 +4,10 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import SectionExplorer from './SectionExplorer';
 import { GuidedDeeper } from './Guided';
+import OneFireFourPriests from './OneFireFourPriests';
+import TopicWorld from './TopicWorld';
+import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
+import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { CornerOrn, Glyph } from './Ornaments';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -2821,11 +2825,11 @@ export default function VedasView() {
             <h1>{lang === 'mr' ? 'चार वेद' : 'The Four Vedas'}</h1>
             {lang === 'mr' ? (
               <p className="lede">
-                ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद — चार संग्रह, तीन विधी भूमिका, आणि अनादिकालापासून मौखिकरित्या चालत आलेले ज्ञान. प्रत्येक वेदामध्ये बाह्य यज्ञाकडून अंतर्गत आत्मचिंतनाकडे जाणारी चार मुख्य स्तरांची रचना आहे: <em>संहिता, ब्राह्मण, आरण्यक, आणि उपनिषद.</em>
+                ऋग्वेद, यजुर्वेद, सामवेद आणि अथर्ववेद. हे चार संग्रह तीन हजार वर्षे तोंडपाठ जपले गेले. प्रत्येकात चार थर आहेत, बाहेरच्या यज्ञापासून आतल्या प्रश्नापर्यंत: <em>संहिता, ब्राह्मणे, आरण्यके आणि उपनिषदे.</em>
               </p>
             ) : (
               <p className="lede">
-                Ṛg, Yajur, Sāma, Atharva — four collections, three liturgical roles, one continuously transmitted body of knowledge. Each is a complete arc that moves from outer rite to inner question, in four strata: <em>saṃhitā, brāhmaṇa, āraṇyaka, upaniṣad.</em>
+                Ṛg, Yajur, Sāma and Atharva: four collections, kept by heart for some three thousand years. Each has four layers and leads from the outer rite to the inner question: <em>saṃhitā, brāhmaṇa, āraṇyaka, upaniṣad.</em>
               </p>
             )}
           </div>
@@ -2845,6 +2849,13 @@ export default function VedasView() {
         </div>
       </section>
 
+      <TopicWorld
+        ctx={(lang === 'mr' ? CONTEXT_MR : CONTEXT_EN).vedas}
+        glance={<OneFireFourPriests />}
+        source={null}
+        workingLabel={lang === 'mr' ? 'चार वेद' : 'The four Vedas'}
+        working={(
+          <>
       <SectionExplorer embedded onDeepDive={deepDive} />
 
       <GuidedDeeper>
@@ -2860,6 +2871,9 @@ export default function VedasView() {
           </div>
         </section>
       </GuidedDeeper>
+          </>
+        )}
+      />
     </>
   );
 }
