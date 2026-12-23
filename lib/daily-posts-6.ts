@@ -199,35 +199,50 @@ The temple that is taken to be the king’s still stands at Kāñcī. But the st
   '/bhakti/sants/': {
     mr: {
       title: 'उत्तरेचे संत',
-      tagline: 'विणकर, चांभार, राजकन्या: सगळे एकाच निराकार देवाला हाक मारणारे.',
-      body: `कबीर विणकर होते. रविदास चर्मकार. नामदेव शिंपी. मीरा राजकन्या. तुलसीदास ब्राह्मण. जात, पेशा आणि स्थान वेगवेगळं, पण सगळ्यांनी देवाला आपल्या लोकभाषेत गायलं: हिंदी, अवधी, ब्रज, मराठी, पंजाबी. संस्कृतमध्ये नाही.
+      tagline: 'जिथे दुःखच नाही, असं शहर.',
+      body: `तुम्हाला एखादं शहर वसवायचं असेल, तर तिथे काय *नसेल*?
 
-यांपैकी अनेकांचा देव *निर्गुण* होता, म्हणजे मूर्ती आणि मंदिराशिवायचा. कबीरांनी हिंदू आणि मुस्लिम अशा दोन्ही कर्मकांडांवर सारखाच प्रश्न उठवला. त्यांचा प्रसिद्ध दोहा:
+काशीच्या एका चर्मकाराने पाचशे वर्षांपूर्वी याचं उत्तर दिलं. त्यांचं नाव *रविदास*. मराठीत आपण त्यांना संत रोहिदास म्हणतो.
 
-_पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।_
-_ढाई आखर प्रेम का, पढ़े सो पंडित होय॥_
+त्यांच्या शहराचं नाव *बेगमपुरा*. बे-गम म्हणजे जिथे दुःख नाही.
 
-म्हणजे: पुस्तकं वाचून जग थकलं, पण कोणी पंडित झाला नाही. प्रेमाची अडीच अक्षरं जो वाचतो, तोच खरा पंडित.
+🚫 तिथे कर नाही, खंडणी नाही
+🚫 कोणी पहिला नाही, कोणी दुसरा नाही, सगळे सारखे
+🚫 रस्त्यात कोणी अडवत नाही, मनाला येईल तिकडे फिरा
 
-रविदास आणि नामदेव यांची पदं शीख *गुरु ग्रंथ साहिब* मध्येही आहेत. आणि तुलसीदासांचं *रामचरितमानस* आजही दर वर्षी रामलीलेत सादर होतं.`,
-      thought: 'ज्ञान पुस्तकात असतं की अनुभवात? कबीर तुम्हाला काय उत्तर देतील असं वाटतं?',
+आणि शेवटी ते म्हणतात, *"जो हम सहरी सु मीतु हमारा."* जो आमच्या शहरात राहतो, तो आमचा मित्र.
+
+हे लिहिणाऱ्या माणसाला स्वतःच्या शहरात कितीतरी दारं बंद होती.
+
+रविदासांसारखेच होते विणकर कबीर, पिंजारी दादू, हिशोबनीस नानक. त्यांच्या देवाला रूप नाही, आणि जातही नाही. ते पंडितांनाही प्रश्न विचारायचे आणि काझींनाही.
+
+रविदास आणि कबीर यांची पदं *गुरू ग्रंथ साहिब* मध्ये आहेत. आणि आपल्या पंढरपूरच्या *नामदेव शिंप्यांचीही!*`,
+      thought: 'तुमच्या स्वप्नातल्या शहरात कोणती एक गोष्ट नसेल?',
     },
     en: {
       title: 'The Northern Sants',
-      tagline: 'A weaver, a leather-worker, a princess, all calling the same formless Lord.',
-      body: `Kabīr was a weaver. Ravidās worked with leather. Nāmdev was a tailor. Mīrā was a princess. Tulsīdās was a brahmin. Their birth, trade and region differed, yet all sang in the language of the people: Hindi, Avadhī, Braj, Marathi, Punjabi. Not Sanskrit.
+      tagline: 'The city that has no sorrow.',
+      body: `If you were to found a city, what would *not* be in it?
 
-Many of them addressed a *nirguṇa* God, one without image or temple. Kabīr questioned the rituals of Hindus and Muslims alike. His most famous couplet:
+A leather-worker of Banaras answered this five hundred years ago. His name was *Ravidās*. In Marathi he is called Sant Rohidās.
 
-_Pothī paṛhi paṛhi jag muā, paṇḍit bhayā na koy._
-_Ḍhāī ākhar prem kā, paṛhai so paṇḍit hoy._
+He named his city *Begampurā*. Be-gam means “without sorrow”.
 
-"The world died reading books, yet no one became wise. One who reads the two and a half letters of love is the true scholar."
+🚫 No taxes, no tribute
+🚫 Nobody first and nobody second, for all are the same
+🚫 Nobody to stop you in the street, so walk where you like
 
-The hymns of Ravidās and Nāmdev also sit in the Sikh *Guru Granth Sāhib*. And Tulsīdās's *Rāmcaritamānas* is still performed every year as Rām-līlā across north India.`,
-      thought: 'Does wisdom live in books or in experience? What might Kabīr say to you?',
+And he ends, *“Jo ham saharī su mīt hamārā.”* Whoever shares this city with me is my friend.
+
+The man who wrote this found many doors closed to him in his own city.
+
+There were others like him: Kabīr the weaver, Dādū the cotton carder, Nānak who kept accounts. Their God has no form, and no caste either. They put their questions to paṇḍits and qāzīs alike.
+
+Songs by Ravidās and Kabīr are in the *Guru Granth Sāhib*. So are those of *Nāmdev*, the tailor from Pandharpur!`,
+      thought: 'What is the one thing that you would leave out of the city of your dreams?',
     },
   },
+
 
   '/bhakti/gaudiya/': {
     mr: {

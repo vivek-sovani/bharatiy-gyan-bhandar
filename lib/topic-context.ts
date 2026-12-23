@@ -3673,4 +3673,157 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'The religion and philosophy of Tēvāram (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/book/tevaram-religion-and-philosophy/d/doc421364.html' },
     ],
   },
+  'bhakti/sants': {
+    hook: 'What would a city without sorrow look like? A leather-worker of Banaras described one five hundred years ago. It is mostly a list of things that are not there. Take them away one by one.',
+    story: [
+      {
+        figure: 'surrounded',
+        label: 'The problem',
+        title: 'Two sets of rules, and no room for some',
+        body: 'In the Banaras of the fifteenth century, paṇḍits and qāzīs each had their rules. A low-born worker was unwelcome in the temple, and might be looked down on after conversion too. Where was such a person to find God?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'A weaver, a leather-worker, a cotton carder',
+        body: 'Kabīr wove cloth, Ravidās worked with leather, and Dādū is said to have carded cotton. Nānak, who kept accounts in a storehouse, became the first Sikh Guru. Nāmdev the tailor from Maharashtra was honoured by all of them.',
+      },
+      {
+        figure: 'eclipse',
+        label: 'The new idea',
+        title: 'Look inside',
+        body: 'God has no form, no birthplace and no caste. You need no pilgrimage, no fasting and no go-between. Remember the Name, listen to the true teacher, earn your bread honestly, and look within.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'From lips to books',
+        body: 'Singers carried the songs from village to village. In 1604 many of them were placed in the Sikh scripture beside the hymns of the Gurus. Later followers formed communities around Kabīr, Dādū and Ravidās. Millions still live by them.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Under the sultans of Delhi and Jaunpur',
+        points: [
+          { text: 'Persian words of government such as tax, kingship and tribute come easily to Ravidās, and he turns them round in his song.', evidence: 'documented' },
+          { text: 'Legend says that Sultan Sikandar Lodī tried to have Kabīr killed three times, and failed. There is no firm evidence of a meeting.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Work and trade',
+        weight: 3,
+        headline: 'Honest work is no shame',
+        points: [
+          { text: 'Loom, thread, dye, leather and market fill the poems. God himself is called a weaver.', evidence: 'documented' },
+          { text: 'Weaving towns such as Banaras were growing, and songs moved along with the cloth.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'If you are a Brahmin, why were you born like me?',
+        points: [
+          { text: 'Kabīr asks a Brahmin just that: if you are different, why did you not come into the world by some other way?', evidence: 'documented' },
+          { text: 'His family were Julāhās, Muslim weavers, probably converted not long before.', evidence: 'inferred' },
+          { text: 'Kabīr’s verses on women are often harsh. Equality had its limits even here.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Language',
+        weight: 3,
+        headline: 'A couplet that fits in the pocket',
+        points: [
+          { text: 'A dohā has two lines, and one hearing is enough to remember it. That is why Kabīr is quoted in every bazaar.', evidence: 'documented' },
+          { text: 'He also made “upside-down” verses, in which the cow drinks the calf’s milk. They shake the mind awake.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Yogis, Sufis and Vaiṣṇavas',
+        points: [
+          { text: 'The Nāth yogis gave them the language of breath and inner sound. The Sufis were their neighbours. From the Vaiṣṇavas came the name of Rām.', evidence: 'documented' },
+          { text: 'Kabīr’s Rām is not the prince of Ayodhyā, but a name for what cannot be named.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Banaras and Maghar',
+        points: [
+          { text: 'People believed that whoever died in Banaras was saved, and whoever died in Maghar was not. Kabīr ended his life in Maghar.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Caste rules that followed people everywhere',
+        'Two religions side by side, each sure of itself',
+        'Craftsmen with a sharp tongue and a good ear',
+      ],
+      idea: 'God without form lives in everyone, so nobody is high or low',
+      changed: [
+        'Hindi poetry got some of its best-loved lines',
+        'The Sikh scripture gave a place to poets from many castes',
+        'Ravidās’s city still inspires those who ask for equality',
+      ],
+    },
+    timeline: {
+      title: 'Voices of the north',
+      note: 'The birth and death years of Kabīr and Ravidās are not certain.',
+      range: [1250, 1700],
+      lives: [
+        { name: 'Nāmdev', from: 1270, to: 1350, dates: '1270–1350', note: 'From Pandharpur to Punjab' },
+        { name: 'Kabīr', from: 1440, to: 1518, dates: '15th c.', note: 'Weaver of Banaras' },
+        { name: 'Ravidās', from: 1450, to: 1520, dates: 'c. 15th–16th c.', note: 'Leather-worker of Banaras' },
+        { name: 'Guru Nānak', from: 1469, to: 1539, dates: '1469–1539', note: 'First of the Sikh Gurus' },
+        { name: 'Dādū Dayāl', from: 1544, to: 1603, dates: '1544–1603', note: 'His followers collected the songs of many Sants' },
+      ],
+      meanwhile: [
+        { year: 1489, when: '1489', text: 'Sikandar Lodī becomes sultan of Delhi' },
+        { year: 1498, when: '1498', text: 'Vasco da Gama lands near Calicut' },
+        { year: 1582, when: '1582', text: 'Fatehpur manuscript: one of the oldest with songs of Kabīr' },
+        { year: 1604, when: '1604', text: 'The Ādi Granth is compiled' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Was Kabīr a Hindu or a Muslim?',
+        answer: 'He would have laughed at the question. He grew up in a family of Muslim weavers, and tradition makes the Vaiṣṇava Rāmānanda his teacher. In his songs he teases both sides. After his death, the legend goes, Hindus and Muslims quarrelled over his body and found only flowers under the sheet.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Do Mīrābāī, Sūrdās and Tulsīdās belong here?',
+        answer: 'They are often listed together, but there is a difference. They sang to Kṛṣṇa and Rāma with form and story, which is called saguṇa. Kabīr and Ravidās sang to a God without form, nirguṇa. The line is not sharp, and singers have always crossed it.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Was Ravidās the teacher of Mīrābāī?',
+        answer: 'Tradition says so, and some songs in her name mention him. But the dates are difficult, and the earliest sources do not settle it. Many Dalit communities hold the link dear: a princess at the feet of a leather-worker.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Bījak', by: 'Kabīr', note: 'The collection of the Kabīr Panth in the east.' },
+      { name: 'Ādi Granth', by: 'compiled by Guru Arjan, 1604', note: 'Many hymns of Kabīr, with others by Nāmdev and Ravidās.' },
+      { name: 'Pañcvāṇī', by: 'the followers of Dādū', note: 'Songs of five Sants: Dādū, Kabīr, Nāmdev, Ravidās, Hardās.' },
+      { name: 'Rāmcaritmānas', by: 'Tulsīdās', note: 'The other great stream, devotion with form: the story of Rāma in Avadhī.' },
+    ],
+    sources: [
+      { text: 'Ravidās, Begampurā and bhakti (Outlook)', href: 'https://www.outlookindia.com/culture-society/guru-ravidass-begumpura-and-bhakti-episteme' },
+      { text: 'Begampurā of Sant Raidās (Countercurrents)', href: 'https://countercurrents.org/2025/02/begumpura-of-sant-raidas-first-interpretation/' },
+      { text: 'Kabīr: oral to manuscript transitions (Project MUSE)', href: 'https://muse.jhu.edu/article/607339' },
+      { text: 'Early Kabīrian songs and their variants (Project MUSE)', href: 'https://muse.jhu.edu/article/723909' },
+      { text: 'Wikipedia: Kabir', href: 'https://en.wikipedia.org/wiki/Kabir' },
+      { text: 'Wikipedia: Ravidas', href: 'https://en.wikipedia.org/wiki/Ravidas' },
+    ],
+  },
 };

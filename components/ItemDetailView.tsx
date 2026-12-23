@@ -13,6 +13,7 @@ import { CornerOrn, Glyph } from './Ornaments';
 import CantoClimb from './CantoClimb';
 import CityDay from './CityDay';
 import BanaCompany from './BanaCompany';
+import CityWithoutSorrow from './CityWithoutSorrow';
 import CloudRoute from './CloudRoute';
 import JewelPath from './JewelPath';
 import DandaScale from './DandaScale';
@@ -47,6 +48,7 @@ const GLANCES: Record<string, ReactNode> = {
   'kavya-poets/jayadeva': <GitaGovindaNight />,
   'bhakti/alvars': <RoomForOneMore />,
   'bhakti/nayanars': <TwoTemples />,
+  'bhakti/sants': <CityWithoutSorrow />,
 };
 
 export default function ItemDetailView({
