@@ -5872,6 +5872,42 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (max-width: 800px) { .khare-panel { min-height: 0; } }
 .deep-panel { min-height: 10rem; }
 @media (max-width: 800px) { .deep-panel { min-height: 0; } }
+.ranbhu-svg, .zadu-svg, .paan-svg, .dori-svg, .virat-svg, .olee-svg, .amarfal-svg, .prani-svg, .jaag-svg, .maakad-svg { max-width: 27rem; }
+.dori-red { fill: #c9764a; }
+.dori-pale { fill: #cfc8b8; }
+.dori-rope { fill: none; stroke-width: 6; stroke-linecap: round; stroke: #8b8fae; }
+.dori-rope-1 { stroke: #7a2320; }
+.dori-rope-2 { stroke: #fffaf0; }
+.virat-sun { fill: #e8b84a; opacity: .55; }
+.virat-fire { fill: #d9552b; opacity: .7; }
+.virat-arms { fill: none; stroke: var(--gold-deep); stroke-width: 7; stroke-linecap: round; }
+.virat-mouth { fill: #7a1710; }
+.prani-white { fill: var(--paper-elev); stroke: var(--ink-soft); stroke-width: 2; }
+.prani-eye { fill: #1c1713; stroke: #fffaf0; stroke-width: 1; }
+.jaag-dream { fill: #f4c95d; opacity: .9; }
+.maakad-jamun { fill: #4c2a57; }
+.maakad-croc { fill: #4f6b46; }
+.maakad-body { fill: #7a4f30; }
+.ranbhu-panel { min-height: 10rem; }
+@media (max-width: 800px) { .ranbhu-panel { min-height: 0; } }
+.zadu-panel { min-height: 10rem; }
+@media (max-width: 800px) { .zadu-panel { min-height: 0; } }
+.paan-panel { min-height: 10rem; }
+@media (max-width: 800px) { .paan-panel { min-height: 0; } }
+.dori-panel { min-height: 10rem; }
+@media (max-width: 800px) { .dori-panel { min-height: 0; } }
+.virat-panel { min-height: 10rem; }
+@media (max-width: 800px) { .virat-panel { min-height: 0; } }
+.olee-panel { min-height: 10rem; }
+@media (max-width: 800px) { .olee-panel { min-height: 0; } }
+.amarfal-panel { min-height: 10rem; }
+@media (max-width: 800px) { .amarfal-panel { min-height: 0; } }
+.prani-panel { min-height: 10rem; }
+@media (max-width: 800px) { .prani-panel { min-height: 0; } }
+.jaag-panel { min-height: 10rem; }
+@media (max-width: 800px) { .jaag-panel { min-height: 0; } }
+.maakad-panel { min-height: 10rem; }
+@media (max-width: 800px) { .maakad-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

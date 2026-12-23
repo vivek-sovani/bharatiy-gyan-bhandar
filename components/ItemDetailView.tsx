@@ -61,6 +61,14 @@ import WithoutWalls from './WithoutWalls';
 import HandfulOfSalt from './HandfulOfSalt';
 import ThreeLegs from './ThreeLegs';
 import PathThatVanishes from './PathThatVanishes';
+import SameBroom from './SameBroom';
+import ALeafIsEnough from './ALeafIsEnough';
+import ThreeRopes from './ThreeRopes';
+import TooMuchToSee from './TooMuchToSee';
+import TheFruitComesBack from './TheFruitComesBack';
+import SixAnimalTeachers from './SixAnimalTeachers';
+import WhoCannotSleep from './WhoCannotSleep';
+import MonkeyAndCrocodile from './MonkeyAndCrocodile';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -118,6 +126,14 @@ const GLANCES: Record<string, ReactNode> = {
   'modern/gandhi': <HandfulOfSalt />,
   'modern/ambedkar': <ThreeLegs />,
   'modern/krishnamurti': <PathThatVanishes />,
+  'gita/karma': <SameBroom />,
+  'gita/bhakti': <ALeafIsEnough />,
+  'gita/jnana': <ThreeRopes />,
+  'gita/vishvarupa': <TooMuchToSee />,
+  'subhashita/bhartrihari': <TheFruitComesBack />,
+  'subhashita/chanakya': <SixAnimalTeachers />,
+  'subhashita/vidura': <WhoCannotSleep />,
+  'subhashita/panchatantra': <MonkeyAndCrocodile />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 
