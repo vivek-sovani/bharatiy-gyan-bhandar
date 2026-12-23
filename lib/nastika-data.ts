@@ -35,85 +35,86 @@ export const NASTIKA_DETAILS: Record<string, NastikaDetails> = {
     id: 'carvaka',
     title: 'Cārvāka',
     deva: 'चार्वाक',
-    founder: 'Bṛhaspati (Legendary Sage)',
-    texts: 'Bārhaspatya-sūtras (lost, reconstructed), Tattvopaplava-siṃha',
-    epistemology: 'Pratyakṣa (Direct Perception only)',
-    metaphysics: 'Materialistic Monism (Four elements: Earth, Water, Fire, Air)',
-    schools: [
-      { name: 'Dhūrta Cārvāka', desc: 'Strict skeptics who accept only direct perception of currently present physical elements and reject any form of unseen logic.' },
-      { name: 'Suśikṣita Cārvāka', desc: 'Refined materialists who accept inference when it has immediate, reliable empirical verification (e.g. smoke implies fire).' }
+    founder: 'Bṛhaspati (legendary)',
+    texts: 'Bṛhaspati-sūtras, preserved only in quotations',
+    epistemology: 'Perception. Some also accepted everyday inference',
+    metaphysics: 'Earth, water, fire, air. Nothing more',
+    explanation: [
+      'The Cārvāka asks for proof. Nobody has come back from heaven, nobody has seen a soul without a body. So why pay for ceremonies?',
+      'Our picture of them is coloured by their opponents. They like to quote the line about borrowing money and drinking ghee. The surviving fragments show something more serious: people who thought hard about what can be known at all.',
     ],
     concepts: [
-      { name: 'Dehātmavāda', deva: 'देहात्मवाद', desc: 'The doctrine that the physical body is the self. Consciousness is a temporary byproduct of the body and ends at death.' },
-      { name: 'Bhūtavāda', deva: 'भूतवाद', desc: 'The theory that consciousness emerges from the combination of the four material elements, just as alcohol\'s intoxicating power arises from fermenting grains.' },
-      { name: 'Lokāyata', deva: 'लोकायत', desc: 'The "world-centered" philosophy that rejects heaven, hell, karma, and rites, urging focus on concrete earthly happiness.' }
+      { name: 'Thinking body', deva: 'देहात्मवाद', desc: 'Consciousness arises in the body as redness arises in pān.' },
+      { name: 'Four elements', deva: 'भूतचतुष्टय', desc: 'Earth, water, fire, air. Ether can’t be seen, so they leave it out.' },
+      { name: 'Doubt about inference', deva: 'अनुमानखण्डन', desc: 'How do you know that it is always so?' },
     ],
-    explanation: [
-      'Cārvāka (also known as Lokāyata) is the ancient Indian school of pure materialism and skepticism. Classed as a Nāstika school because it rejects the authority of the Veda and any transcendental concepts, it asserts that the physical world is the only reality.',
-      'According to Cārvāka, direct perception (Pratyakṣa) is the only valid source of knowledge. Inference (Anumāna) is rejected as a final authority because it relies on universal relationships that cannot be fully verified. The school mocks rituals, priests, and the concepts of afterlife or karma, arguing that they are created by cunning priests for their own livelihood. The highest goal is to live happily in the present world.'
+    schools: [
+      { name: 'The strict ones', desc: 'Only perception counts.' },
+      { name: 'The moderate ones', desc: 'Inference too, but only about things in this world.' },
     ],
     verse: {
-      deva: 'यावज्जीवेत् सुखं जीवेत् ऋणं कृत्वा घृतं पिबेत् ।\nभस्मीभूतस्य देहस्य पुनरागमनं कुतः ॥',
-      translit: 'yāvajjīvet sukhaṃ jīvet ṛṇaṃ kṛtvā ghṛtaṃ pibet |\nbhasmībhūtasya dehasya punarāgamanaṃ kutaḥ ||',
-      trans: 'While you live, live happily, even if you have to take a loan to drink ghee. For once the physical body is reduced to ashes, how can it ever return?',
-      cite: 'Attributed to Cārvāka · Sarva-darśana-saṅgraha 1.3'
-    }
+      deva: 'यावज्जीवं सुखं जीवेन्नास्ति मृत्योरगोचरः ।\nभस्मीभूतस्य देहस्य पुनरागमनं कुतः ॥',
+      translit: 'yāvaj jīvaṃ sukhaṃ jīven nāsti mṛtyor agocaraḥ |\nbhasmībhūtasya dehasya punar āgamanaṃ kutaḥ ||',
+      trans: 'As long as you live, live happily. Nothing is beyond the reach of death. When the body has become ashes, how should it come back?',
+      cite: 'Quoted in Sarva-darśana-saṅgraha 1',
+    },
   },
   bauddha: {
     id: 'bauddha',
     title: 'Bauddha',
     deva: 'बौद्ध',
-    founder: 'Siddhārtha Gautama (The Buddha)',
-    texts: 'Tripiṭaka (Pāli Canon), Mūlamadhyamaka-kārikā, Pramāṇavārttika',
-    epistemology: '2 Valid Means (Perception and Inference)',
-    metaphysics: 'Pratītyasamutpāda (Dependent Origination), Anātman (No-self)',
-    schools: [
-      { name: 'Theravāda', desc: 'The "Way of the Elders," focusing on monastic discipline and personal liberation based on the Pāli Canon.' },
-      { name: 'Mādhyamaka', desc: 'The "Middle Way" founded by Nāgārjuna, centering on the concept of Śūnyatā (emptiness of inherent existence).' },
-      { name: 'Yogācāra / Vijnānavāda', desc: 'The consciousness-only school of Asaṅga and Vasubandhu, asserting that external objects are representations of mind.' }
+    founder: 'Siddhārtha Gautama, the Buddha',
+    texts: 'Tipiṭaka, later the Mahāyāna sūtras',
+    epistemology: 'Two: perception and inference (after Dignāga)',
+    metaphysics: 'No lasting self. Everything arises from conditions and passes',
+    explanation: [
+      'We suffer because we cling to things that flow. Whoever sees that clearly, lives decently and trains the mind can let go. That is the eightfold path, neither luxury nor self-torment.',
+      'From this simple beginning grew schools that argued passionately with each other: about whether things exist when nobody is looking, and whether anything has an essence of its own at all.',
     ],
     concepts: [
-      { name: 'Catvāri Āryasatyāni', deva: 'चत्वारि आर्यसत्यानि', desc: 'The Four Noble Truths: suffering exists (Duḥkha), it has a cause (Samudaya), it can end (Nirodha), and there is a path to its end (Mārga).' },
-      { name: 'Pratītyasamutpāda', deva: 'प्रतीत्यसमुत्पाद', desc: 'Dependent Origination: the principle that all phenomena arise in dependence upon multiple causes and conditions.' },
-      { name: 'Anātman & Anitya', deva: 'अनात्मन् · अनित्य', desc: 'The core insights that there is no eternal, unchanging self or soul (Anātma) and that all conditioned things are impermanent (Anitya).' }
+      { name: 'Dependent arising', deva: 'प्रतीत्यसमुत्पाद', desc: 'This is, because that is. When that ends, this ends too.' },
+      { name: 'Not-self', deva: 'अनात्मन्', desc: 'There is no owner to be found in body or mind.' },
+      { name: 'Middle way', deva: 'मध्यमा प्रतिपद्', desc: 'Not everything, not nothing. A string neither too tight nor too slack.' },
     ],
-    explanation: [
-      'Bauddha (Buddhism) is the philosophical tradition arising from the teachings of Gautama Buddha in the 5th century BCE. It rejects the spiritual authority of the Vedas, the caste system, and the concept of an eternal soul (Ātman) or creator God, charting a middle path between extreme indulgence and asceticism.',
-      'The ultimate goal of Buddhism is Nirvāṇa—the blowing out of the fires of desire, hatred, and delusion, ending the cycle of rebirth and suffering. The school developed complex epistemological and logical traditions under Dignāga and Dharmakīrti, and evolved into major philosophical branches spanning realist, idealist, and non-dualist views of reality.'
+    schools: [
+      { name: 'Vaibhāṣika', desc: 'Things outside exist, and we perceive them directly.' },
+      { name: 'Sautrāntika', desc: 'They exist, but we only infer them.' },
+      { name: 'Yogācāra', desc: 'What we experience is mind.' },
+      { name: 'Mādhyamaka', desc: 'Nothing has an essence of its own, emptiness included.' },
     ],
     verse: {
       deva: 'ये धर्मा हेतुप्रभवा हेतुं तेषां तथागतो ह्यवदत् ।\nतेषां च यो निरोधो एवंवादी महाश्रमणः ॥',
       translit: 'ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hyavadat |\nteṣāṃ ca yo nirodho evaṃvādī mahāśramaṇaḥ ||',
-      trans: 'Of all phenomena that arise from a cause, the Tathāgata (Buddha) has explained the cause, and also their cessation. This is the teaching of the Great Ascetic.',
-      cite: 'Pratītyasamutpāda-gāthā · Vinaya Piṭaka'
-    }
+      trans: 'The things that arise from a cause, their cause the Tathāgata has told, and also how they cease. So teaches the great monk.',
+      cite: 'Pratītyasamutpāda-gāthā · Vinaya Piṭaka',
+    },
   },
   jaina: {
     id: 'jaina',
     title: 'Jaina',
     deva: 'जैन',
-    founder: 'Rishabhadeva (1st) and Mahāvīra (24th Tīrthaṅkara)',
-    texts: 'Jaina Āgamas, Tattvārtha-sūtra, Samayasāra',
-    epistemology: '3 Valid Means (Perception, Inference, and Testimony / Standpoints)',
-    metaphysics: 'Dualistic Pluralism (Jīva / Soul and Ajīva / Non-soul)',
-    schools: [
-      { name: 'Digambara', desc: 'The "sky-clad" sect whose monks wear no clothes, hold strict ascetic vows, and believe women must be reborn as men to attain liberation.' },
-      { name: 'Śvetāmbara', desc: 'The "white-clad" sect whose monks and nuns wear simple white robes and accept women as fully eligible for ascetic ordination and liberation.' }
+    founder: '24 Tīrthaṅkaras. The last is Mahāvīra',
+    texts: 'Āgamas, Tattvārtha-sūtra',
+    epistemology: 'Many-sidedness: every statement holds from a point of view',
+    metaphysics: 'Countless living souls and lifeless matter',
+    explanation: [
+      'Jains see life everywhere: in people, ants, plants, even in water. So they walk carefully, eat no meat, and many trades were closed to them. That’s one reason why so many became merchants.',
+      'Karma for them is something almost material, a fine dust that sticks to the soul. Anger and greed make it sticky, restraint and austerity shake it off. A soul without dust rises and is free.',
     ],
     concepts: [
-      { name: 'Anekāntavāda', deva: 'अनेकान्तवाद', desc: 'The doctrine of non-one-sidedness; reality is complex and possesses infinite aspects, none of which can be captured by a single description.' },
-      { name: 'Syādvāda & Nayavāda', deva: 'स्याद्वाद · नयवाद', desc: 'The logic of conditional predication ("perhaps" or "in a certain sense"), emphasizing that statements are true only from relative standpoints.' },
-      { name: 'Ahiṃsā (Non-violence)', deva: 'अहिंसा', desc: 'The supreme ethical commitment to avoid harming any living being, whether in action, speech, or thought.' }
+      { name: 'Non-violence', deva: 'अहिंसा', desc: 'In what one does, says and thinks. The first of all vows.' },
+      { name: 'Many-sidedness', deva: 'अनेकान्तवाद', desc: 'Whoever says “only” has overlooked something.' },
+      { name: '“From one side”', deva: 'स्याद्वाद', desc: 'Put a syāt before your sentence: in a certain way it is so.' },
     ],
-    explanation: [
-      'Jaina (Jainism) is an ancient Indian philosophical and religious system revitalized by Vardhamāna Mahāvīra in the 6th century BCE. It is categorized as a Nāstika school because it rejects the absolute authority of the Vedas, replacing it with the teachings of the realized seers (Tīrthaṅkaras).',
-      'Jainism teaches a dualistic universe made of Jīva (conscious souls) and Ajīva (unconscious matter). Karma is viewed as a physical substance that flows into and binds the soul. Liberation (Mokṣa) is achieved by stopping this karmic influx (Saṃvara) and burning off existing karma (Nirjarā) through the three gems: Right View, Right Knowledge, and Right Conduct.'
+    schools: [
+      { name: 'Digambara', desc: '“Clad in the sky”. Their monks own nothing, not even clothes.' },
+      { name: 'Śvetāmbara', desc: '“Clad in white”. Monks and nuns wear white cloth, and women too can be freed in this life.' },
     ],
     verse: {
       deva: 'सम्यग्दर्शनज्ञानचारित्राणि मोक्षमार्गः ॥\nपरस्परोपग्रहो जीवानाम् ॥',
       translit: 'samyagdarśanajñānacāritrāṇi mokṣamārgaḥ ||\nparasparopagraho jīvānām ||',
-      trans: 'Right view, right knowledge, and right conduct together constitute the path to liberation. The role of souls is to assist and support one another.',
-      cite: 'Tattvārtha-sūtra · 1.1 & 5.21'
-    }
+      trans: 'Right faith, right knowledge and right conduct are the way to freedom. Living beings are there to help one another.',
+      cite: 'Tattvārtha-sūtra · 1.1 & 5.21',
+    },
   }
 };

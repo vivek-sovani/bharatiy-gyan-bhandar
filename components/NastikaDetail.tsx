@@ -7,9 +7,15 @@ import { NASTIKA_DETAILS as DETAILS_MR } from '@/lib/nastika-data_mr';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import TopicWorld from './TopicWorld';
+import WhereDoesRedComeFrom from './WhereDoesRedComeFrom';
+import WhereIsTheChariot from './WhereIsTheChariot';
+import SixHandsOneElephant from './SixHandsOneElephant';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const GLANCE: Record<string, React.ReactNode> = {
+  jaina: <SixHandsOneElephant />,
+  bauddha: <WhereIsTheChariot />,
+  carvaka: <WhereDoesRedComeFrom />,
 };
 
 export default function NastikaDetail({ id }: { id: string }) {

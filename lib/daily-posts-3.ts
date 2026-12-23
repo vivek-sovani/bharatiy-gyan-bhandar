@@ -600,246 +600,295 @@ So the next time the children say, “But you never told us that,” answer: *�
 
   '/vedanta-schools/': {
     mr: {
-      title: 'वेदान्त संप्रदाय',
-      tagline: 'एकच ग्रंथ, अनेक अर्थ. इथेच खरे वाद सुरू होतात.',
-      body: `एकच प्रश्न आहे: जीव, जग आणि ब्रह्म यांचं नातं काय? आणि त्याची उत्तरं अनेक आहेत.
+      title: 'वेदांताचे संप्रदाय',
+      tagline: 'तीन शब्द, पाच अर्थ',
+      body: `*तत् त्वम् असि.* "ते तू आहेस." छांदोग्य उपनिषदातले तीन शब्द.
 
-उत्तर देणारे सर्व आचार्य एकाच ग्रंथत्रयीवर भाष्य करतात, म्हणजे उपनिषदं, ब्रह्मसूत्र आणि गीता. तरीही अर्थ वेगळे. सूत्रं संक्षिप्त असल्यामुळेच वेगवेगळे अर्थ शक्य झाले.
+आता पाच आचार्यांना विचारा, म्हणजे नक्की काय? 🤔
 
-तुम्ही पुढे भेटाल:
+⭕ *शंकराचार्य:* तू आणि ब्रह्म *एकच.*
+🫀 *रामानुजाचार्य:* तू त्याचं *शरीर* आहेस.
+👥 *मध्वाचार्य:* उलट! ते तू *नाहीस.* (शब्द वेगळे तोडले: *अतत्* त्वम् असि!)
+☀️ *निंबार्क आणि चैतन्य:* एक *आणि* वेगळे. सूर्य आणि प्रकाशासारखे.
+💭 *गौडपाद:* दोन कधी नव्हतेच!
 
-१. *गौडपाद*: अद्वैताचा आद्य ग्रंथकार. जग स्वप्नवत आहे.
-२. *अद्वैत*: शंकराचार्य (परंपरेनुसार ८व्या शतकात). ब्रह्मच एकमेव सत्य.
-३. *विशिष्टाद्वैत*: रामानुज (परंपरेने १०१७-११३७). देव, जीव, जग वास्तव, पण एकत्र.
-४. *द्वैत*: मध्व (१३वं शतक). तिघे वेगळे आणि सत्य.
-५. *भेदाभेद*: निंबार्क, वल्लभ, चैतन्य. फरकही आणि ऐक्यही.
+उपनिषद तेच, ओळ तीच, आणि अर्थ पाच. यावरून हजार वर्षं वाद चालू आहे, आणि त्यातूनच मठ उभे राहिले, मंदिरं गजबजली, आणि कितीतरी *गाणी* जन्मली. 🎶
 
-आता एक गंमत. अद्वैत जगाला "मिथ्या" म्हणतं. मध्व म्हणतात सगळं अगदी खरं. आणि रामानुज मध्ये कुठेतरी. तिन्ही आपापल्या पद्धतीने श्रद्धावान आणि तार्किक आहेत.
-
-या वादांमुळे भक्तीचा आणि ज्ञानाचा एक वारसा तयार झाला, ज्याचा ठसा आजही दिसतो.`,
-      thought: 'तुम्हाला कोणतं उत्तर सर्वांत जवळचं वाटतं, आणि का?',
+पुढचे पाच दिवस रोज एक आचार्य!`,
+      thought: 'तुमच्या मनातलं देवाशी असलेलं नातं यांपैकी कोणाच्या जवळ जातं?',
     },
     en: {
-      title: 'Vedānta Schools',
-      tagline: 'One text, many readings. This is where the real arguments begin.',
-      body: `There is one question: how are the individual soul, the world and Brahman related? And there are many answers.
+      title: 'The Vedānta schools',
+      tagline: 'Three words, five meanings',
+      body: `*Tat tvam asi.* “You are that.” Three words from the Chāndogya-upaniṣad.
 
-All the teachers who answer comment on the same three texts: the Upaniṣads, the Brahma-sūtra and the Gītā. Yet their readings differ. The brevity of the sūtras is exactly what made different readings possible.
+Now ask five teachers what exactly that means. 🤔
 
-You will meet:
+⭕ *Śaṅkara:* you and Brahman are *one.*
+🫀 *Rāmānuja:* you are his *body.*
+👥 *Madhva:* on the contrary! You are *not* that. (He splits the words differently: *atat* tvam asi!)
+☀️ *Nimbārka and Caitanya:* one *and* different, like the sun and its light.
+💭 *Gauḍapāda:* there never were two!
 
-1️⃣ *Gauḍapāda*: the earliest Advaitin whose work survives. The world is dream-like.
-2️⃣ *Advaita*: Śaṅkara (traditionally 8th century). Brahman alone is real.
-3️⃣ *Viśiṣṭādvaita*: Rāmānuja (traditionally 1017 to 1137). God, souls and world all real, yet one whole.
-4️⃣ *Dvaita*: Madhva (13th century). All three are distinct and real.
-5️⃣ *Bhedābheda*: Nimbārka, Vallabha, Caitanya. Difference and non-difference together.
+The same Upaniṣad, the same line, five meanings. People have argued about it for a thousand years, and out of it came mathas, busy temples and ever so many *songs.* 🎶
 
-Here is an irony. Advaita calls the world *mithyā*, appearance. Madhva says it is wholly real. Rāmānuja stands between. All three are devout and rigorously logical in their own way.
-
-These debates left a legacy of both knowledge and devotion whose mark is still visible.`,
-      thought: 'Which of these answers feels closest to your own sense of things, and why?',
+One teacher a day for the next five days!`,
+      thought: 'Whose view comes closest to what you feel yourself?',
     },
   },
+
 
   '/vedanta-schools/gaudapada/': {
     mr: {
       title: 'गौडपाद',
-      tagline: 'काहीच कधी जन्माला आलं नाही, हा विचार मांडणारे.',
-      body: `अंधारात एक जळकं लाकूड वेगाने गोल फिरवा. डोळ्यांना अग्नीचं वर्तुळ दिसतं. लाकूड थांबवलं की वर्तुळ नाहीसं. गौडपादांच्या कारिकेतली ही प्रसिद्ध उपमा आहे (अलातशान्ति). वर्तुळ कधी जन्मालाच आलं नव्हतं. फक्त हालचालीमुळे तसं भासलं.
+      tagline: 'आगीचं वर्तुळ',
+      body: `आज रात्री करून पाहा: खोलीत अंधार करा, मोबाइलचा टॉर्च लावा आणि हात गरगर फिरवा. 🔦
 
-गौडपाद सहाव्या शतकाच्या सुमाराचे, असं मानलं जातं. आज उपलब्ध असलेले सर्वांत जुने अद्वैती ग्रंथकार. त्यांची *माण्डूक्यकारिका* माण्डूक्य उपनिषदाच्या बारा मंत्रांवर चार प्रकरणांत मांडलेली आहे. परंपरेनुसार ते शंकराचार्यांच्या गुरूंचे गुरू.
+दुसऱ्याला काय दिसतं? *प्रकाशाचं वर्तुळ!* ⭕
 
-त्यांचा सिद्धांत *अजातिवाद*: काहीच खऱ्या अर्थाने जन्मत नाही. जसं स्वप्नातल्या गोष्टी जाग आल्यावर नाहीशा होतात. त्यांचा प्रसिद्ध श्लोक:
+आता हात थांबवा. वर्तुळ कुठे गेलं?
 
-"न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः । न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥"
+निघून गेलं? टॉर्चमध्ये परत शिरलं? नाही. *ते कधी नव्हतंच.*
 
-म्हणजे: ना नाश, ना उत्पत्ती, ना बद्ध, ना साधक, ना मुमुक्षू, ना मुक्त. हेच परमसत्य.
+हे उदाहरण आहे गौडपादांचं, साधारण दीड हजार वर्षांपूर्वीचं. त्यांच्याकडे टॉर्च नव्हता, जळती काडी होती. 🔥 ते विचारतात: *जगही असंच दिसत असेल तर?*
 
-चौथ्या प्रकरणात बौद्ध तर्कपद्धतीशी साम्य दिसतं, आणि त्यांचा बौद्ध विचाराशी नेमका संबंध यावर आजही चर्चा आहे.`,
-      thought: 'स्वप्नातली भीती जाग आल्यावर खोटी ठरते. जागेपणीची कोणती भीती पुढच्या वर्षी अशीच वाटेल?',
+आणि स्वप्नाचं काय? स्वप्नातला वाघ स्वप्नात *खराच* असतो. जागं झाल्यावर कळतं. मग... *आत्ता आपण जागे आहोत, हे नक्की ना?* 😳
+
+ते स्वतःच सांगतात, हे पचायला अवघड आहे. आज नाही कळलं, तर काळजी करू नका! 😊`,
+      thought: 'कधी स्वप्न इतकं खरं वाटलंय का, की जागं झाल्यावरही थोडा वेळ गोंधळ उडाला?',
     },
     en: {
       title: 'Gauḍapāda',
-      tagline: 'The thinker who said nothing is ever truly born.',
-      body: `In the dark, whirl a glowing stick quickly in a circle. The eye sees a ring of fire. Stop the stick and the ring is gone. This is a famous image from Gauḍapāda's Kārikā (*alāta-śānti*). The ring was never born. Motion only made it seem so.
+      tagline: 'The circle of fire',
+      body: `Try this tonight: darken the room, switch on your phone’s torch and whirl your arm. 🔦
 
-Gauḍapāda is placed around the sixth century CE, the earliest Advaitin whose work survives. His *Māṇḍūkya-kārikā* sets verse in four chapters on the twelve mantras of the Māṇḍūkya Upaniṣad. By tradition he is the teacher of Śaṅkara's teacher.
+What does the other person see? *A circle of light!* ⭕
 
-His doctrine is *ajātivāda*: nothing is ever truly born, just as the things in a dream vanish on waking. His best-known verse:
+Now stop. Where did the circle go?
 
-"na nirodho na cotpattir na baddho na ca sādhakaḥ | na mumukṣur na vai mukta ity eṣā paramārthatā ||"
+Did it leave? Did it slip back into the torch? No. *It was never there.*
 
-No dissolution, no origination, none bound, none striving, none seeking release, none released. This is the highest truth.
+The example is Gauḍapāda’s, some fifteen hundred years old. He had no torch, only a burning stick. 🔥 He asks: *what if the world looks like that too?*
 
-In the fourth chapter he uses arguments close to Buddhist ones, and how exactly he relates to Buddhist thought is still debated.`,
-      thought: 'A fear in a dream proves false on waking. Which waking fear might look the same a year from now?',
+And dreams? In the dream the tiger is *quite real.* Only on waking do you know better. So... *are we sure that we’re awake right now?* 😳
+
+He says himself that this is hard to digest. If it doesn’t make sense today, don’t worry! 😊`,
+      thought: 'Has a dream ever been so real that you were confused for a while after waking?',
     },
   },
+
 
   '/vedanta-schools/advaita/': {
     mr: {
       title: 'अद्वैत',
-      tagline: 'आदि शंकराचार्य. आत्मा आणि ब्रह्म एकच.',
-      body: `अंधारात रस्त्यावर दोरी पडलेली आहे. तुम्हाला ती साप वाटते. भीतीने घाम फुटतो. दिवा लावला की कळतं, तिथे साप कधीच नव्हता. शंकराचार्यांचं हे आवडतं उदाहरण आहे. आपल्याला जग "वेगळं आणि अंतिम" वाटतं, कारण आपण ब्रह्माला ओळखलेलं नाही.
+      tagline: 'साप की दोरी?',
+      body: `तिन्हीसांजेची वेळ. वाटेत काहीतरी वळवळतंय. *साप!* 🐍 छातीत धडधड, घाम, एक लांब उडी.
 
-अद्वैताचं सूत्र: ब्रह्म सत्य, जगत् मिथ्या, जीव ब्रह्मच. ("मिथ्या" म्हणजे खोटं नाही, तर असं की जे अंतिम वास्तव नाही.) काही शिंपल्यावर चांदी भासते तसं. व्यवहारात खरं, पण परमार्थात नाही.
+कोणीतरी दिवा आणतं. 🪔
 
-म्हणून मोक्ष ही मिळवण्याची गोष्ट नाही, तर अज्ञान दूर होऊन होणारी ओळख आहे. आणि तो जिवंतपणीच शक्य आहे, ज्याला *जीवन्मुक्ती* म्हणतात.
+*दोरी.*
 
-परंपरेनुसार शंकराचार्य ७८८ ते ८२० असे अवघे बत्तीस वर्षं जगले. त्या काळात त्यांनी उपनिषदं, ब्रह्मसूत्र आणि गीतेवर भाष्यं लिहिली. देशाच्या चार दिशांना चार मठ स्थापले: शृंगेरी, द्वारका, जोतिर्मठ आणि पुरी (गोवर्धन मठ).`,
-      thought: 'तुमच्या आयुष्यात असं काही आहे का, जे आधी "सापासारखं" भासलं आणि नंतर "दोरी" निघालं?',
+आता तीन प्रश्न:
+❓ साप *मारला* का? नाही.
+❓ साप *पळाला* का? नाही.
+❓ मग भीती *खोटी* होती का? ती तर अगदी खरी होती!
+
+शंकराचार्य म्हणतात, आपलंही असंच झालंय. "मी लहान, मी एकटा, मी मरणार" हा तो *साप.* दोरीवर साप दिसतो, तसं आत्म्यावर हे सगळं चढवलेलं.
+
+उपाय? सापाला काठी मारू नका. *दिवा आणा.* 💡 दिवा म्हणजे ज्ञान.
+
+आणि हो, "सगळी माया आहे" म्हणून लाइट बिल भरायचं टाळता येत नाही! व्यवहारात जग खरंच. 😄`,
+      thought: 'अशी कोणती भीती होती, जी नीट पाहिल्यावर फक्त दोरी निघाली?',
     },
     en: {
       title: 'Advaita',
-      tagline: 'Ādi Śaṅkara. The self and Brahman are one.',
-      body: `At dusk a rope lies on the road. You take it for a snake. Your heart races. Bring a lamp, and you see that there never was a snake. It is Śaṅkara's favourite illustration. The world seems separate and final to us because we have not recognised Brahman.
+      tagline: 'Snake or rope?',
+      body: `Dusk. Something is wriggling on the path. *A snake!* 🐍 Heart pounding, sweat, one long jump.
 
-Advaita's formula: Brahman is real, the world is *mithyā*, the self is Brahman itself. (Mithyā does not mean "false" so much as "not the final reality".) Like silver that seems to gleam on a shell: real enough in everyday use, not real at the deepest level.
+Somebody brings a lamp. 🪔
 
-So liberation is not something to be gained but a recognition, when ignorance falls away. And it can happen while still alive, called *jīvanmukti*.
+*A rope.*
 
-Tradition gives Śaṅkara the years 788 to 820 CE, just thirty-two years. In that time he wrote commentaries on the Upaniṣads, the Brahma-sūtra and the Gītā, and established four monasteries in the four directions: Śṛṅgeri, Dvārakā, Jyotirmaṭha and Puri (Govardhana).`,
-      thought: 'Is there something in your life that first looked like a snake and turned out to be a rope?',
+Three questions now:
+❓ Was the snake *killed?* No.
+❓ Did it *run away?* No.
+❓ Was the fear *false*, then? But it was perfectly real!
+
+Śaṅkara says that this is what has happened to us. “I’m small, I’m alone, I’ll die”: that’s the *snake.* We’ve laid it over the self, as the snake was laid over the rope.
+
+The cure? Don’t hit the snake with a stick. *Bring a lamp.* 💡 The lamp is knowledge.
+
+And no, “it’s all māyā” won’t get you out of paying the electricity bill! For daily life the world is real. 😄`,
+      thought: 'Which fear of yours turned out to be only a rope once you looked properly?',
     },
   },
+
 
   '/vedanta-schools/vishishtadvaita/': {
     mr: {
       title: 'विशिष्टाद्वैत',
-      tagline: 'रामानुज. एकच तत्त्व, पण आतून वैशिष्ट्यपूर्ण.',
-      body: `तुमचा हात म्हणजे तुम्ही नाही, पण तुमच्यापासून वेगळाही नाही. तो तुमच्यासाठी आणि तुमच्या इच्छेनं चालतो. रामानुजांच्या *शरीर-शरीरी भाव* कल्पनेचा हाच गाभा. सर्व जीव आणि सर्व जड जग हे परमेश्वराचं "शरीर" आहे. ते खरंच आहे, आणि त्याच्याशिवाय नाही.
+      tagline: 'गोपुरावरून सांगितलेलं गुपित',
+      body: `तिरुक्कोट्टियूरच्या गुरूंकडे एक महामंत्र होता. रामानुज तो शिकायला *अठरा वेळा* चालत गेले, अशी गोष्ट आहे. 🚶
 
-रामानुज (परंपरेनुसार १०१७ ते ११३७, म्हणजे १२० वर्षं) यांच्यासाठी ब्रह्म म्हणजे निर्गुण तत्त्व नव्हे, तर अनंत कल्याणगुणांचा विष्णू-नारायण. आणि मुक्तीमध्येही जीव आपलं वेगळेपण गमावत नाही. माया ही भ्रम नाही, तर देवाची खरी सर्जनशक्ती.
+शेवटी मंत्र मिळाला, पण एका अटीवर: *"कोणाला सांगायचा नाही. ऐकणारा तरेल. सांगणारा नरकात जाईल."*
 
-मार्ग: भक्ती आणि *प्रपत्ती*, म्हणजे पूर्ण शरणागती. गीतेचा "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज" हा चरमश्लोक त्याचा आधार.
+रामानुजांनी काय केलं? सरळ *गोपुरावर चढले*, आणि सगळ्या गावाला ऐकू जाईल असा मंत्र सांगितला! 📣
 
-श्री वैष्णव परंपरेतली एक कथा: गुरू तिरुकोट्टियूर नंबी यांनी हा मंत्र गुप्त ठेवायला सांगितला होता. पण रामानुजांनी मंदिराच्या गोपुरावर चढून तो सर्वांना ऐकवला, असं सांगितलं जातं. त्यांचं ग्रंथकार्य *श्रीभाष्य*.`,
-      thought: 'तुमचं आणि तुमच्या कुटुंबाचं नातं "हात आणि शरीर" यासारखं कधी वाटलं आहे का?',
+गुरू संतापले. "नरकात जाशील, माहीत आहे ना?"
+
+"हो. पण *एवढे सगळे तरणार असतील*, तर मी आनंदाने जाईन."
+
+गुरूंनी त्यांना मिठी मारली. 🫂
+
+त्यांचं तत्त्वज्ञानही असंच: आपण सगळे देवाचं *शरीर* आहोत. मग त्यातलं कोणी परकं कसं असेल?
+
+(ही गोष्ट परंपरेतली. इतिहासाचा पुरावा नाही, पण विसरताही येत नाही.)`,
+      thought: 'तुम्हाला मिळालेलं असं काय आहे, जे सगळ्यांना मिळायला हवं असं वाटतं?',
     },
     en: {
       title: 'Viśiṣṭādvaita',
-      tagline: 'Rāmānuja. One reality, differentiated within.',
-      body: `Your hand is not you, yet it is not apart from you. It moves for you and by your will. That is the heart of Rāmānuja's *śarīra-śarīri-bhāva*, the body–soul relation. All souls and all matter are the "body" of the Lord: truly real, and never separate from him.
+      tagline: 'A secret told from the tower',
+      body: `A teacher at Tirukkōṣṭiyūr had a great mantra. *Eighteen times*, so the story goes, Rāmānuja walked there to learn it. 🚶
 
-For Rāmānuja (traditionally 1017 to 1137, a span of 120 years) Brahman is not an attributeless absolute but Viṣṇu-Nārāyaṇa, full of infinite auspicious qualities. Even in liberation the soul keeps its individuality. Māyā is not illusion but God's real creative power.
+At last he was given it, on one condition: *“Tell nobody. Whoever hears it is saved. Whoever tells it goes to hell.”*
 
-The path is bhakti and *prapatti*, complete loving surrender, with the Gītā's carama-śloka, "sarva-dharmān parityajya mām ekaṃ śaraṇaṃ vraja", as its charter.
+And what did Rāmānuja do? He *climbed the temple tower* and called out the mantra for the whole town to hear! 📣
 
-A tale from the Śrī Vaiṣṇava tradition: his teacher Tirukkoṭṭiyūr Nambi told him to keep this mantra secret, yet Rāmānuja is said to have climbed the temple tower and shared it with all who gathered. His great work is the *Śrī-Bhāṣya*.`,
-      thought: 'Have you ever felt that your bond with your family is like that of the hand and the body?',
+The teacher was furious. “You’ll go to hell, you know that?”
+
+“Yes. But *if so many are saved*, I’ll go gladly.”
+
+The teacher embraced him. 🫂
+
+His philosophy is like that too: we are all God’s *body.* So how could any of us be a stranger?
+
+(The story comes from tradition. There’s no historical proof, but there’s no forgetting it either.)`,
+      thought: 'What have you been given that you think everybody should have?',
     },
   },
+
 
   '/vedanta-schools/dvaita/': {
     mr: {
       title: 'द्वैत',
-      tagline: 'मध्व. देव, जीव आणि जग, तिघेही खरे आणि वेगळे.',
-      body: `मध्वाचार्य (आनंदतीर्थ, परंपरेनुसार १२३८ ते १३१७) यांचा आग्रह साधा आणि ठाम होता: जे खरं आहे ते वेगळंही आहे. म्हणून देव, जीव आणि जग हे तिघे सनातन सत्य आणि कायमचे वेगळे.
+      tagline: 'कनकदासांची खिडकी',
+      body: `उडुपीच्या कृष्णमंदिरात दर्शन दारातून होत नाही. ते एका *खिडकीतून* घेतात. 🪟
 
-हा भेद त्यांनी *पंचभेद* या पाच भागांत मांडला:
+का? गोष्ट अशी सांगतात: *कनकदास* नावाचे कवी, जन्माने धनगर. त्यांना आत जाऊ दिलं नाही. ते मागे उभे राहून गात राहिले. 🎶
 
-१. देव आणि जीव
-२. देव आणि जड
-३. जीव आणि जीव
-४. जीव आणि जड
-५. जड आणि जड
+आणि कृष्णाची मूर्तीच *त्यांच्याकडे वळली.*
 
-ब्रह्म म्हणजे विष्णू, एकमेव *स्वतंत्र* तत्त्व. बाकी सर्व *परतंत्र*, म्हणजे खरं, पण त्याच्यावर अवलंबून. मुक्ती म्हणजे जीवानं देवाच्या सान्निध्यात स्वतःचा आनंद अनुभवणं.
+उडुपी हे मध्वाचार्यांचं गाव. त्यांचं म्हणणं स्पष्ट: *देव तो देव, मी तो मी.* दोघे कधीच एक होत नाहीत.
 
-मध्वांनी सदतीस ग्रंथ रचले, आणि उडुपीत कृष्णमंदिराची परंपरा सुरू केली. उडुपीची एक वैशिष्ट्यपूर्ण पद्धत आहे: तिथे आठ मठ आहेत आणि देवाच्या पूजेची जबाबदारी दर दोन वर्षांनी *पर्याय* या उत्सवात एका मठाकडून दुसऱ्याकडे जाते.
+ऐकायला वाईट वाटतं? त्यांना तो आनंदच वाटला! कारण *साखर व्हायचंय की साखर खायचीय?* 🍬 प्रेम करायला *दोघे* लागतात.
 
-हे दर्शन तिन्ही मतांपैकी सर्वांत कडवं वास्तववादी मानलं जातं.`,
-      thought: 'एखादी गोष्ट खरी असेल तर ती इतरांपासून वेगळी असायलाच हवी का?',
+याच विचारातून हरिदासांची हजारो कन्नड गाणी आली. आणि कर्नाटक संगीत शिकणारं प्रत्येक मूल आजही पहिला धडा गिरवतं तो *पुरंदरदासांचाच!* 🪕`,
+      thought: 'तुम्हाला काय आवडेल, साखर व्हायला की साखर खायला?',
     },
     en: {
       title: 'Dvaita',
-      tagline: 'Madhva. God, souls and world: all real, all distinct.',
-      body: `Madhvācārya (Ānandatīrtha, traditionally 1238 to 1317) held a plain and firm view: what is real is also distinct. So God, souls and world are all eternally real and eternally different.
+      tagline: 'Kanakadāsa’s window',
+      body: `In the Kṛṣṇa temple at Uḍupī you don’t look at the god through a door. You look through a *window.* 🪟
 
-He set out this difference as the *pañca-bheda*, five differences:
+Why? This is the story: *Kanakadāsa* was a poet, born into a shepherd family. They wouldn’t let him in. So he stood at the back and went on singing. 🎶
 
-1️⃣ God and soul
-2️⃣ God and matter
-3️⃣ Soul and soul
-4️⃣ Soul and matter
-5️⃣ Matter and matter
+And the image of Kṛṣṇa *turned round to him.*
 
-Brahman is Viṣṇu, the one *svatantra*, independent reality. Everything else is *paratantra*: real, but dependent on him. Liberation is the soul enjoying its own bliss in God's presence.
+Uḍupī is Madhva’s town. His view is plain: *God is God, and I am I.* The two never become one.
 
-Madhva composed thirty-seven works and began the tradition at Uḍupi's Kṛṣṇa temple. Uḍupi has a distinctive practice: it has eight monasteries, and the responsibility for worship passes from one to the next every two years in the festival called *Paryāya*.
+Does that sound sad? To him it was pure joy! After all, *do you want to be sugar, or to taste it?* 🍬 Love takes *two.*
 
-Of the three great Vedānta schools, this is the most uncompromisingly realist.`,
-      thought: 'If a thing is truly real, must it also be truly different from everything else?',
+From this thought came thousands of Kannada songs by the Haridāsas. And every child who learns Carnatic music still starts with lessons by *Purandaradāsa!* 🪕`,
+      thought: 'Which would you like better: to be the sugar or to taste it?',
     },
   },
+
 
   '/vedanta-schools/bhedabheda/': {
     mr: {
       title: 'भेदाभेद',
-      tagline: 'लाट आणि समुद्र: वेगळेही आणि एकही.',
-      body: `लाट समुद्रापासून वेगळी आहे का? तिला स्वतःचं रूप, आवाज आणि क्षण आहे. आणि तरीही समुद्राशिवाय ती काहीच नाही. ठिणगी आणि अग्नीचंही असंच. *भेदाभेद* परंपरा म्हणते की जीव ब्रह्मापासून वेगळाही आहे आणि अभिन्नही. भास्कर (९व्या शतकातले) हे याचे सर्वांत जुने ग्रंथकार.
+      tagline: 'लाट म्हणजे समुद्र का?',
+      body: `🌊 लाट म्हणजे समुद्र का?
 
-या मतामुळे भक्तीला जागा मिळते: भक्त इतका खरा राहतो की देवावर प्रेम करू शकेल, आणि तरीही कधीच देवापासून पूर्ण तुटलेला नसतो.
+"हो! पाणीच ना ते."
+"नाही! समुद्रावर बोटी चालतात, एका लाटेवर नाही."
 
-तीन मोठ्या शाखा, तिन्ही कृष्णभक्तीकडे झुकलेल्या:
+बरोबर कोण? भेदाभेद म्हणतो, *दोघेही.* आणि तो एकही उत्तर सोडायला तयार नाही!
 
-१. *निंबार्क*: द्वैताद्वैत. भेद आणि अभेद दोन्ही सारखेच खरे.
-२. *वल्लभ*: शुद्धाद्वैत. जग ब्रह्माचंच वास्तव रूप. त्यांचा पुष्टिमार्ग म्हणजे कृपेचा मार्ग.
-३. *चैतन्य*: अचिन्त्यभेदाभेद, म्हणजे अकल्पनीय भेदाभेद. त्यातून गौडीय वैष्णव परंपरा आणि संकीर्तन फुललं.
+🐍 साप आणि त्याचं वेटोळं
+☀️ सूर्य आणि त्याचा प्रकाश
+💞 राधा आणि कृष्ण
 
-चैतन्यांचा शिक्षाष्टकातला श्लोक: "तृणादपि सुनीचेन तरोरपि सहिष्णुना । अमानिना मानदेन कीर्तनीयः सदा हरिः ॥" गवतापेक्षा नम्र, झाडापेक्षा सहनशील, मानाची अपेक्षा न करणारा आणि इतरांना मान देणारा, असा होऊन हरीचं नाम गावं.`,
-      thought: 'तुमच्या आयुष्यातली कोणती नाती "लाट आणि समुद्र" यासारखी वाटतात?',
+*वेगळे, आणि तरी वेगळे नाहीत.* देवाचं आणि आपलंही असंच.
+
+"पण दोन्ही एकदम खरं कसं?" चैतन्य महाप्रभूंच्या शिष्यांनी त्याला एक शब्द दिला: *अचिंत्य*, म्हणजे विचाराने न सुटणारं. मग करायचं काय? *गायचं!* 🥁 चैतन्य रस्त्यावर नाचत नाम घेत फिरले, आणि सगळा बंगाल त्यांच्यामागे.
+
+त्यांनी मागे ठेवले फक्त *आठ श्लोक.* आणि एक चळवळ, जी आज न्यूयॉर्कच्या रस्त्यांवरही गाते.`,
+      thought: 'असं कोणतं नातं आहे, जिथे तुम्ही वेगळेही आहात आणि एकही?',
     },
     en: {
-      title: 'Bhedābheda Streams',
-      tagline: 'Wave and ocean: distinct, and yet one.',
-      body: `Is a wave separate from the ocean? It has its own shape, sound and moment. Yet without the ocean it is nothing. Sparks and fire are the same. The *bhedābheda* tradition says the soul is both different from Brahman and not different. Its earliest systematic exponent is Bhāskara (9th century).
+      title: 'Bhedābheda',
+      tagline: 'Is the wave the sea?',
+      body: `🌊 Is the wave the sea?
 
-This position makes room for devotion: the devotee stays real enough to love God, yet is never wholly cut off from him.
+“Yes! It’s all water.”
+“No! Ships sail on the sea, not on a wave.”
 
-Three great streams, all leaning towards Kṛṣṇa-bhakti:
+Who’s right? Bhedābheda says: *both.* And it won’t give up either answer!
 
-1️⃣ *Nimbārka*: Dvaitādvaita. Difference and non-difference are equally real.
-2️⃣ *Vallabha*: Śuddhādvaita. The world is a real manifestation of Brahman. His Puṣṭimārga is the path of grace.
-3️⃣ *Caitanya*: Acintya-bhedābheda, "inconceivable difference-and-non-difference". Out of it flowered Gauḍīya Vaiṣṇavism and its saṅkīrtana.
+🐍 the snake and its coil
+☀️ the sun and its light
+💞 Rādhā and Kṛṣṇa
 
-A verse from Caitanya's Śikṣāṣṭaka: "tṛṇād api sunīcena tarror api sahiṣṇunā | amāninā mānadena kīrtanīyaḥ sadā hariḥ ||" Humbler than a blade of grass, more forbearing than a tree, claiming no honour yet giving it to all, one should sing Hari's name always.`,
-      thought: 'Which of your relationships feel like wave and ocean?',
+*Different, and yet not different.* So it is with God and us.
+
+“But how can both be true at once?” Caitanya’s followers had a word for that: *acintya*, not to be solved by thinking. What do you do then? *Sing!* 🥁 Caitanya danced through the streets with the name on his lips, and all Bengal behind him.
+
+He left just *eight verses.* And a movement that today sings even in the streets of New York.`,
+      thought: 'In which relationship are you two different people and yet one?',
     },
   },
+
 
   '/nastika-darshanas/': {
     mr: {
-      title: 'नास्तिक दर्शनं',
-      tagline: 'निष्ठावान विरोधक. ज्यांच्या प्रश्नांनी सर्वांना अधिक तीक्ष्ण केलं.',
-      body: `"नास्तिक" म्हणजे देव न मानणारा, असा समज आहे. पण या शब्दाचा जुना अर्थ वेगळा. पाणिनीच्या व्याकरणात नास्तिक म्हणजे "नास्ति", म्हणजे "(परलोक) नाही" असं मानणारा. पुढे वेदांचं प्रामाण्य नाकारणाऱ्यांसाठी वैदिक परंपरेने हा शब्द वापरला. त्यामुळे जैन आणि बौद्ध, जे पुनर्जन्म मानतात, तेही या वर्गात आले.
+      title: 'नास्तिक दर्शने',
+      tagline: 'नास्तिक म्हणजे देव न मानणारा? थांबा!',
+      body: `"तो नास्तिक आहे," असं आपण म्हणतो. म्हणजे *देव न मानणारा.* बरोबर?
 
-तीन दर्शनं भेटतील:
+जुन्या ग्रंथांत अर्थ वेगळा होता: *वेदांचं प्रामाण्य न मानणारा.* 📜 एवढंच!
 
-१. *चार्वाक*: फक्त प्रत्यक्ष (प्रत्यक्ष दिसणारं) प्रमाण. त्यांचे स्वतःचे ग्रंथ जवळजवळ नष्ट झाले, आणि त्यांचं मत प्रामुख्याने त्यांच्या विरोधकांच्या लिखाणातून कळतं.
-२. *बौद्ध*: बुद्धांच्या शिकवणीवर आधारित.
-३. *जैन*: महावीरांची परंपरा, अहिंसा आणि अनेकान्त.
+म्हणून गंमत बघा: *बौद्ध आणि जैन* नास्तिक दर्शनात मोडतात, पण रोज प्रार्थना करतात. आणि *सांख्य* जवळजवळ देवाशिवाय चालतं, तरी आस्तिक!
 
-बुद्ध आणि महावीर इ.स.पू. सहाव्या-पाचव्या शतकाच्या सुमारास, श्रमण परंपरेत शिकवत होते. त्यांच्या प्रश्नांनी वैदिक विचारकांना आपले मुद्दे अधिक काटेकोर करावे लागले.
+तीन "नाही" म्हणणारे:
+🍯 *चार्वाक:* दिसत नाही? मग नाही.
+☸️ *बौद्ध:* कायमचा "मी" नाही.
+✋ *जैन:* "फक्त माझंच खरं" असं नाही.
 
-इतिहासातही या परंपरांचा मान राखला गेला. सम्राट अशोकाच्या शिलालेखात सर्व पंथांचा आदर करण्याचा आग्रह दिसतो.`,
-      thought: 'तुमच्या मतांना सर्वांत चांगलं तपासणारा माणूस कोण, ज्याच्याशी तुम्ही असहमत असता?',
+इ.स.पू. ५०० च्या सुमारास, गंगेकाठी. नवी शहरं, नवी नाणी, आणि एक नवा धाडसी प्रश्न: *"कशावरून?"*
+
+विरोधक नसते, तर बाकीच्या दर्शनांनाही इतका कसून विचार करावा लागला नसता. 🙏`,
+      thought: 'तुमच्याशी असहमत असलेल्या कोणामुळे तुमचा विचार अधिक पक्का झाला?',
     },
     en: {
-      title: 'The Nāstika Darśanas',
-      tagline: 'The loyal opposition, whose questions sharpened everyone.',
-      body: `"Nāstika" is often taken to mean "atheist". But the older meaning differs. In Pāṇini's grammar a nāstika is one who holds "nāsti", "(the other world) is not". Later, the Vedic tradition used the word for those who reject the authority of the Veda. So Jains and Buddhists, who accept rebirth, fall in this class too.
+      title: 'The nāstika schools',
+      tagline: 'Nāstika means godless? Wait a moment!',
+      body: `“He’s a nāstika,” people say today, and mean someone who *doesn’t believe in God.* Right?
 
-You will meet three schools:
+In the old books it meant something else: someone who *doesn’t accept the Veda as an authority.* 📜 Nothing more!
 
-1️⃣ *Cārvāka*: only perception (*pratyakṣa*) counts as proof. Its own books are almost entirely lost, so its views are known mainly through its critics.
-2️⃣ *Bauddha*: built on the Buddha's teaching.
-3️⃣ *Jaina*: Mahāvīra's tradition, of non-violence and *anekānta*.
+And that’s where it gets funny: *Buddhists and Jains* count as nāstika and pray every day. And *Sāṅkhya* manages almost without God and still counts as āstika!
 
-The Buddha and Mahāvīra taught around the sixth and fifth centuries BCE, in the śramaṇa tradition. Their questions forced Vedic thinkers to make their own positions sharper.
+Three who say “no”:
+🍯 *Cārvāka:* can’t be seen? Then it isn’t there.
+☸️ *Buddhists:* no lasting “I”.
+✋ *Jains:* no “only I am right”.
 
-History also records respect between these paths. Emperor Aśoka's rock edicts urge honouring all sects.`,
-      thought: 'Who is the person who tests your opinions best, someone you often disagree with?',
+Around 500 BCE, on the Gaṅgā. New cities, new coins, and a bold new question: *“How do you know?”*
+
+Without these opponents the other schools would never have had to think so hard. 🙏`,
+      thought: 'Who made your thinking stronger by disagreeing with you?',
     },
   },
+
 };

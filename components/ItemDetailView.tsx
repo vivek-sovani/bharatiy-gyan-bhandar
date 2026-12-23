@@ -76,6 +76,11 @@ import TableAndLamp from './TableAndLamp';
 import TruthAtTheCrossroads from './TruthAtTheCrossroads';
 import BringItBack from './BringItBack';
 import SixTastes from './SixTastes';
+import CircleOfFire from './CircleOfFire';
+import RopeInTheDark from './RopeInTheDark';
+import FromTheTower from './FromTheTower';
+import FiveDifferences from './FiveDifferences';
+import SnakeAndItsCoil from './SnakeAndItsCoil';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -148,6 +153,11 @@ const GLANCES: Record<string, ReactNode> = {
   'lifestyle/dharma': <TruthAtTheCrossroads />,
   'lifestyle/yoga': <BringItBack />,
   'lifestyle/ayurveda': <SixTastes />,
+  'vedanta-schools/gaudapada': <CircleOfFire />,
+  'vedanta-schools/advaita': <RopeInTheDark />,
+  'vedanta-schools/vishishtadvaita': <FromTheTower />,
+  'vedanta-schools/dvaita': <FiveDifferences />,
+  'vedanta-schools/bhedabheda': <SnakeAndItsCoil />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

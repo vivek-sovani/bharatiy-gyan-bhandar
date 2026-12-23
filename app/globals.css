@@ -5987,6 +5987,55 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (max-width: 800px) { .kan-panel { min-height: 0; } }
 .dahi-panel { min-height: 10rem; }
 @media (max-width: 800px) { .dahi-panel { min-height: 0; } }
+.vartule-svg, .alat-svg, .dorsaap-svg, .gopur-svg, .bhed-svg, .vetole-svg, .nahi-svg, .vida-svg, .rathkuthe-svg, .hatti-svg { max-width: 26rem; }
+.alat-ring { fill: none; stroke: #f07a2e; stroke-width: 9; opacity: .9; }
+.alat-stick { stroke: #a8794f; stroke-width: 6; stroke-linecap: round; }
+.alat-glow { fill: #f7b24a; opacity: .5; }
+.alat-star { fill: #f6ecc9; }
+.dorsaap-lit { fill: #f6e2a8; }
+.dorsaap-snake { fill: none; stroke: #6f8a4a; stroke-width: 15; stroke-linecap: round; }
+.dorsaap-head { fill: #6f8a4a; }
+.dorsaap-rope { fill: none; stroke: #b08a55; stroke-width: 12; stroke-linecap: round; }
+.dorsaap-strand { stroke: #7a5a30; stroke-width: 3; }
+.dorsaap-word { font-family: var(--font-deva); font-size: 32px; fill: #f6ecc9; }
+.dorsaap-me { fill: #f6ecc9; }
+.gopur-stone { fill: #b08558; }
+.gopur-heart { fill: #b3392f; }
+.bhed-stone { fill: #8b8177; }
+.vetole-snake { fill: none; stroke: #6f8a4a; stroke-width: 13; stroke-linecap: round; }
+.vetole-ray { stroke: #e0a92e; stroke-width: 5; stroke-linecap: round; }
+.nahi-mark { fill: none; stroke: #fffaf0; stroke-width: 6; stroke-linecap: round; }
+.nahi-ghee { fill: #f0cf5a; }
+.vida-vein { fill: none; stroke: #f3ead0; stroke-width: 3; }
+.vida-nut { fill: #9a6238; }
+.vida-kat { fill: #6b3a22; }
+.vida-red { fill: #c4281f; }
+.rathkuthe-g { fill: none; stroke: #b5852a; stroke-width: 3; }
+.hatti-body { fill: #8a8c92; }
+.hatti-ear { fill: #6f7178; }
+.hatti-eye { fill: #1c1713; }
+.hatti-tail { fill: none; stroke: var(--maroon); stroke-width: 7; stroke-linecap: round; }
+.hatti-band { fill: #fffaf0; }
+.vartule-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vartule-panel { min-height: 0; } }
+.alat-panel { min-height: 10rem; }
+@media (max-width: 800px) { .alat-panel { min-height: 0; } }
+.dorsaap-panel { min-height: 10rem; }
+@media (max-width: 800px) { .dorsaap-panel { min-height: 0; } }
+.gopur-panel { min-height: 10rem; }
+@media (max-width: 800px) { .gopur-panel { min-height: 0; } }
+.bhed-panel { min-height: 10rem; }
+@media (max-width: 800px) { .bhed-panel { min-height: 0; } }
+.vetole-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vetole-panel { min-height: 0; } }
+.nahi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .nahi-panel { min-height: 0; } }
+.vida-panel { min-height: 10rem; }
+@media (max-width: 800px) { .vida-panel { min-height: 0; } }
+.rathkuthe-panel { min-height: 10rem; }
+@media (max-width: 800px) { .rathkuthe-panel { min-height: 0; } }
+.hatti-panel { min-height: 10rem; }
+@media (max-width: 800px) { .hatti-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

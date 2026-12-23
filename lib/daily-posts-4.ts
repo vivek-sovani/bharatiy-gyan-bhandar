@@ -5,89 +5,144 @@ export const POSTS_4: DailyPosts = {
   '/nastika-darshanas/carvaka/': {
     mr: {
       title: 'चार्वाक',
-      tagline: 'भारतातला सर्वात धीट प्रश्नकर्ता: जे दिसतं तेवढंच खरं.',
-      body: `एक विचारवंत उभा राहून म्हणतो: "आत्मा, पुनर्जन्म, स्वर्ग, हे कोणी पाहिलंय?" हा प्रश्न इतका जुना आहे, की त्यासाठी भारताने स्वतःचं एक दर्शन उभं केलं. त्याचं नाव *चार्वाक*, किंवा *लोकायत*, म्हणजे "लोकांचं मत".
+      tagline: 'पानात लाल रंग कुठून आला?',
+      body: `विड्याचं पान: *हिरवं.* 🍃
+चुना: *पांढरा.*
+सुपारी, कात: *तपकिरी.*
 
-चार्वाकांचं म्हणणं असं: फक्त *प्रत्यक्ष* (डोळ्यांना, इंद्रियांना जाणवणारं) हेच प्रमाण. शरीर म्हणजेच आत्मा. पृथ्वी, जल, अग्नी, वायू या चार तत्त्वांपासून चेतना उमलते, जसं धान्य आंबवल्यावर मादकता तयार होते.
+चावा. तोंड... *लालभडक!* 👄
 
-यज्ञाबद्दल त्यांचा एक तिखट प्रश्न (विरोधकांनी नोंदवल्याप्रमाणे): यज्ञात मारलेला पशू स्वर्गात जातो असं म्हणता, तर स्वतःच्या वडिलांचाच यज्ञ का करत नाही?
+लाल रंग कुठून आला? कशातच नव्हता!
 
-एक गमतीची गोष्ट: चार्वाकांचा स्वतःचा एकही ग्रंथ आज उपलब्ध नाही. त्यांचे विचार आपल्याला कळतात ते *विरोधकांनी* मांडलेल्या खंडनांतून. म्हणजे ज्यांना हरवायचं होतं, त्यांनीच त्यांना टिकवलं.
+चार्वाक म्हणतो: "बघा! पृथ्वी, पाणी, तेज, वायू यांतलं काहीच विचार करत नाही. पण एकत्र येऊन *शरीर* झालं, की विचार उपजतो. वेगळा आत्मा कशाला हवा?"
 
-यावज्जीवेत् सुखं जीवेत् ऋणं कृत्वा घृतं पिबेत् ।
-"जोवर जगायचं, सुखाने जगा. प्रसंगी कर्ज काढून तूप प्या."`,
-      thought: 'ज्या गोष्टी आपण "सगळे म्हणतात म्हणून" मानतो, त्यांपैकी कोणत्या गोष्टींना तुम्ही कधी प्रश्न विचारला आहे?',
+आणि ती प्रसिद्ध ओळ, *"कर्ज काढा, पण तूप प्या"*? 🍯 ती आपल्याला मिळते *त्यांच्या विरोधकांच्या पुस्तकात!* जुन्या पाठात तूप आणि कर्ज नाहीच. तिथे आहे: *"सुखाने जगा, मृत्यूपासून कोणी सुटत नाही."*
+
+चार्वाकांची स्वतःची पुस्तकं हरवली. कल्पना करा, तुमची गोष्ट फक्त तुमच्या विरोधकांनी लिहिली तर? 😬
+
+(विडा ही उपमा आहे, सल्ला नाही! 😄)`,
+      thought: 'तुमच्याबद्दलची कोणती गोष्ट इतरांनी चुकीची सांगितली आहे?',
     },
     en: {
       title: 'Cārvāka',
-      tagline: 'India’s boldest questioner: only what you can perceive is real.',
-      body: `Imagine a thinker standing up and asking: "Soul, rebirth, heaven. Has anyone actually seen them?" The question is so old that India built a whole school around it: *Cārvāka*, also called *Lokāyata*, "the view of the people".
+      tagline: 'Where does the red in pān come from?',
+      body: `The betel leaf: *green.* 🍃
+The lime: *white.*
+Nut and catechu: *brown.*
 
-Its claim is simple. Only *pratyakṣa*, direct perception, counts as proof. The body is the self. Consciousness arises from the four elements (earth, water, fire, air), the way intoxicating power arises when grain ferments.
+Chew. Your mouth: *bright red!* 👄
 
-One sharp question is credited to them, as recorded by their opponents: if an animal killed in a sacrifice goes to heaven, why not sacrifice your own father?
+Where did the red come from? It wasn’t in any of them!
 
-Here is the odd part. No Cārvāka text of its own survives. We know the school only through the refutations written by *its critics*. The people who wanted to defeat these ideas are the ones who preserved them.
+The Cārvāka says: “You see! Earth, water, fire, air: none of them thinks. But put together as a *body*, thinking arises. What do you need a separate soul for?”
 
-यावज्जीवेत् सुखं जीवेत् ऋणं कृत्वा घृतं पिबेत् ।
-"While you live, live happily; even borrow, if you must, to drink ghee."`,
-      thought: 'Which of the things you accept "because everyone says so" have you ever actually questioned?',
+And the famous line, *“Borrow money, but drink ghee”?* 🍯 We have it from *a book by an opponent!* In older versions there’s neither ghee nor debt. They say: *“Live happily, nobody escapes death.”*
+
+The Cārvākas’ own books are lost. Imagine that only your opponents had written your story. 😬
+
+(The pān is a comparison, not a recommendation! 😄)`,
+      thought: 'Which story about you do others keep telling wrongly?',
     },
   },
+
 
   '/nastika-darshanas/bauddha/': {
     mr: {
       title: 'बौद्ध दर्शन',
-      tagline: 'रथ कुठे आहे? "मी" कुठे आहे?',
-      body: `इसवी सनापूर्वी दुसऱ्या शतकातली एक कथा आहे. ग्रीक वंशाचा राजा *मिलिंद* भिक्षू *नागसेन* यांना विचारतो, "तुमचं नाव काय?" नागसेन म्हणतात, "नागसेन हे फक्त नाव आहे, आत कोणी व्यक्ती सापडत नाही." राजा चकित होतो. मग नागसेन विचारतात, "तुम्ही इथे कशातून आलात?" "रथातून." "रथ म्हणजे चाक का? आस का? सांगाडा का?" राजा म्हणतो, "यापैकी कोणीच नाही." "मग रथ कुठे आहे?" हे *मिलिंद-पञ्ह* या पाली ग्रंथात आलेलं प्रसिद्ध उदाहरण आहे.
+      tagline: 'रथ दाखव, राजा!',
+      body: `इ.स.पू. दुसरं शतक. पंजाबात राज्य करतोय ग्रीक राजा *मिलिंद* (मिनँडर). तो भिक्षू *नागसेनांना* विचारतो, "तू कोण?" 👑
 
-हाच बौद्ध विचारांचा गाभा आहे: सगळं अनित्य (*अनित्य*), सगळं दुःखमय (*दुःख*), आणि कुठेही कायमचा "स्वतः" नाही (*अनात्म*). सगळं काही एकमेकांवर अवलंबून उगवतं, हा *प्रतीत्यसमुत्पाद*.
+"मला नागसेन म्हणतात. पण *तशी कोणी व्यक्ती सापडत नाही.*"
 
-सारनाथला बुद्धांनी पहिल्या प्रवचनात चार आर्यसत्यं सांगितली: दुःख आहे, त्याचं कारण आहे, त्याचा अंत शक्य आहे, आणि त्याचा मार्ग आहे.
+"म्हणजे?!"
 
-पुढे या धारेचे थेरवाद, महायान आणि वज्रयान असे प्रवाह झाले. नागार्जुन, असंग आणि वसुबंधू यांसारखे महान विचारवंत यातच घडले.`,
-      thought: 'तुम्ही स्वतःला "मी" म्हणता, तेव्हा नेमकं कोणाला म्हणता: शरीराला, मनाला, आठवणींना की आणखी कशाला?',
+"राजा, तू आलास कसा?" "रथाने." "मग रथ दाखव. चाकं म्हणजे रथ?" "नाही." "आस?" "नाही." "जू? साटा?" "नाही, नाही."
+
+"मग *रथ आहे कुठे?*" 🛞
+
+राजा म्हणतो, "हे सगळे भाग एकत्र आले, की त्याला *रथ म्हणतात.*"
+
+"अगदी बरोबर! *नागसेनही तसाच.*" 😊
+
+शरीर, भावना, सवयी, विचार, सगळं वाहतंय. "मी" हे त्याला दिलेलं *सोयीचं नाव.*
+
+आणि बुद्धांचं म्हणणं: ज्याला घट्ट धरतोय ते वाहतंच आहे, हे कळलं, की *मूठ सैल होते.*`,
+      thought: 'दहा वर्षांपूर्वीचे तुम्ही आणि आजचे तुम्ही, एकच आहात का?',
     },
     en: {
-      title: 'Bauddha (Buddhist School)',
-      tagline: 'Where is the chariot? Where is the "I"?',
-      body: `A famous story comes from a Pali text, the *Milinda-pañha*. The Greek-descended king *Milinda* asks the monk *Nāgasena* his name. "Nāgasena is only a label," says the monk, "no person can be found inside." The king is puzzled. So Nāgasena asks how he travelled there. "By chariot." "Is the chariot the wheel? The axle? The frame?" "None of them." "Then where is the chariot?"
+      title: 'Buddhist philosophy',
+      tagline: 'Show me the chariot, King!',
+      body: `2nd century BCE. In the Panjab rules a Greek king, *Milinda* (Menander). He asks the monk *Nāgasena:* “Who are you?” 👑
 
-That is the heart of Buddhist thought. All things are impermanent (*anitya*), unsatisfying (*duḥkha*) and without a fixed self (*anātman*). Everything arises in dependence on other things: *pratītya-samutpāda*.
+“I’m called Nāgasena. But *there’s no such person to be found.*”
 
-At Sarnath the Buddha gave his first teaching, the Four Noble Truths: there is suffering, it has a cause, it can end, and there is a path to its ending.
+“What?!”
 
-Over time the stream divided into *Theravāda*, *Mahāyāna* and *Vajrayāna*. Within Mahāyāna came the great thinkers Nāgārjuna, Asaṅga and Vasubandhu, who argued as sharply with each other as with anyone outside.`,
-      thought: 'When you say "I", what exactly do you mean: the body, the mind, the memories, or something else?',
+“King, how did you come here?” “By chariot.” “Then show me the chariot. Are the wheels the chariot?” “No.” “The axle?” “No.” “The yoke? The body?” “No, no.”
+
+“So *where is the chariot?*” 🛞
+
+The king says: “When all these parts come together, we *call it* a chariot.”
+
+“Exactly! *And so it is with Nāgasena.*” 😊
+
+Body, feelings, habits, thoughts, all of it flows. “I” is a *useful name* for it.
+
+And the Buddha’s point: once you see that what you’re clutching is flowing anyway, *the fist opens.*`,
+      thought: 'Are you the same person you were ten years ago?',
     },
   },
+
 
   '/nastika-darshanas/jaina/': {
     mr: {
       title: 'जैन दर्शन',
-      tagline: 'सत्य एका बाजूने दिसतं; पूर्ण सत्य अनेक बाजूंनी.',
-      body: `अनेक जैन साधू आणि साध्वी चालताना आधी जमीन मोरपिसाच्या झाडूने हळूच झाडतात, जेणेकरून पायाखाली एखादा सूक्ष्म जीवही चिरडला जाऊ नये. ही केवळ सवय नाही, तर एका तत्त्वज्ञानाचा आचार आहे.
+      tagline: 'हत्ती आणि एक छोटासा ‘च’',
+      body: `सहा आंधळे, एक हत्ती. 🐘
 
-*अहिंसा परमो धर्मः*. जैन परंपरेत अहिंसा विचारात, वाणीत आणि कृतीत पाळायची असते. हे तत्त्व त्यांच्या सर्वात मोठ्या वैचारिक देणगीशी जोडलेलं आहे: *अनेकान्त*. वस्तूला अनंत पैलू असतात. म्हणून कोणतंही विधान फक्त एका दृष्टिकोनातून खरं असतं. हे *स्याद्वाद* (स्यात् म्हणजे "कदाचित, एका दृष्टीने").
+🦵 "हा *खांबच!*"
+🪢 "नाही, *दोरीच!*"
+👂 "अरे, *सूपच* आहे हे!"
+🧱 "*भिंतच!*"
 
-हे समजावण्यासाठी हत्ती आणि आंधळ्यांची गोष्ट अनेकदा सांगितली जाते. प्रत्येकाने हत्तीचा एकेक भाग हातात धरला, आणि प्रत्येकजण स्वतःला खरा समजला. सत्य सगळ्यांचं मिळून बनलेलं असतं.
+आणि झालं भांडण सुरू. 😤
 
-मूळ विश्व दोन गोष्टींचं: *जीव* (चेतन आत्मा) आणि *अजीव* (जड पदार्थ). मुक्तीचा मार्ग तीन गोष्टींचा: सम्यक् दर्शन, ज्ञान आणि चारित्र्य. २४ वे तीर्थंकर *महावीर* हे या परंपरेचे शेवटचे तीर्थंकर. पुढे दिगंबर आणि श्वेतांबर असे दोन पंथ झाले.`,
-      thought: 'तुमचं एखादं ठाम मत आठवा. दुसऱ्याच्या जागी उभं राहिलं तर त्यात काय वेगळं दिसेल?',
+चुकलं कोण? प्रत्येकाचा हात *बरोबर* सांगत होता. चुकला तो शेवटचा छोटा *"च".*
+
+जैन दर्शन याला *अनेकांत* म्हणतं: प्रत्येक गोष्टीला *अनेक बाजू* असतात. म्हणून ते वाक्याआधी एक शब्द लावतात: *स्यात्*, म्हणजे "एका बाजूने पाहिलं तर". 👀
+
+अहिंसा फक्त हाताची नसते. *बोलण्याची* असते, आणि *विचारांचीही.* "माझंच बरोबर" हीही एक प्रकारची मारामारीच! 🕊️
+
+पर्युषणाच्या शेवटी जैन एकमेकांना म्हणतात, *"मिच्छामि दुक्कडम्":* दुखावलं असेल, तर माफ करा.
+
+आज आपल्या बोलण्यातला एक "च" काढून बघूया?`,
+      thought: 'घरातल्या कोणत्या वादात दोघेही हत्तीच्या वेगवेगळ्या बाजूंना होते?',
     },
     en: {
-      title: 'Jaina (Jain School)',
-      tagline: 'Truth shows one face at a time; the whole truth has many.',
-      body: `Many Jain monks and nuns gently sweep the ground with a soft broom before they walk, so that no tiny creature is crushed under their feet. It is not just a habit. It is a philosophy put into practice.
+      title: 'Jain philosophy',
+      tagline: 'An elephant and one little word',
+      body: `Six blind people, one elephant. 🐘
 
-*Ahiṃsā paramo dharmaḥ*: non-injury is the supreme dharma. In Jainism it is to be kept in thought, speech and act. This links to the school's greatest intellectual gift: *anekānta*. Reality has endless aspects, so any statement is true only from a standpoint. That is *syādvāda* (*syāt* meaning "in some respect").
+🦵 “It’s *just* a pillar!”
+🪢 “No, *just* a rope!”
+👂 “Come on, it’s *only* a winnowing basket!”
+🧱 “*Nothing but* a wall!”
 
-The parable of the blind men and the elephant is often used to explain it. Each touches one part and takes it for the whole. The truth is what all of them together describe.
+And off they go, quarrelling. 😤
 
-The world itself is made of two things: *jīva* (the conscious soul) and *ajīva* (matter). The path to liberation has three parts: right view, right knowledge and right conduct. *Mahāvīra* is honoured as the 24th *tīrthaṅkara*, and the tradition later divided into the *Digambara* and *Śvetāmbara* paths.`,
-      thought: 'Think of a view you hold firmly. What might look different if you stood where the other person stands?',
+Who was wrong? Every hand was telling the *truth.* What was wrong was that little word *“only”.*
+
+Jain philosophy calls this *anekānta:* everything has *many sides.* So they put a word before the sentence: *syāt*, “seen from one side”. 👀
+
+Non-violence isn’t only a matter of hands. It’s about *speech* too, and about *thoughts.* “Only I’m right” is a kind of fighting as well! 🕊️
+
+At the end of Paryuṣaṇa Jains say to one another *“Micchāmi dukkaḍam”:* if I’ve hurt you, forgive me.
+
+Shall we take one “only” out of our talking today?`,
+      thought: 'In which family quarrel were you both holding different sides of the elephant?',
     },
   },
+
 
   '/language-philosophy/': {
     mr: {
