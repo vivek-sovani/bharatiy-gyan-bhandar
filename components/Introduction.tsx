@@ -7,6 +7,8 @@ import { useLanguage } from '@/lib/LanguageContext';
 import { INTRO as INTRO_EN } from '@/lib/intro-data';
 import { INTRO as INTRO_MR } from '@/lib/intro-data_mr';
 
+const toDeva = (n: number) => String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[Number(d)]);
+
 // "The Living Tree" — the narrative introduction to the knowledge tree.
 // Modeled on SectionTabs: one tab per essay section, with a persistent
 // conclusion ("four threads") and the "How to explore" guide below the tabs,
@@ -46,7 +48,7 @@ export default function Introduction() {
       <div className="shell">
         {/* Header — same cadence as About / the Collection */}
         <div className="title-block">
-          <div className="eyebrow"><Glyph /> {isMr ? 'इथून सुरुवात करा' : 'Begin here'} · {intro.eyebrow}</div>
+          <div className="eyebrow"><Glyph /> {isMr ? 'प्रस्तावना' : 'The introduction'}</div>
           <h2 className="intro-title">{intro.title}</h2>
           <p className="intro-subtitle">{intro.subtitle}</p>
         </div>
@@ -83,7 +85,7 @@ export default function Introduction() {
         {/* Active essay section */}
         <article className="intro-panel" key={section.id}>
           <div className="eyebrow">
-            {isMr ? `विभाग ${section.number} · ${intro.sections.length} पैकी` : `Part ${section.number} of ${intro.sections.length}`}
+            {isMr ? `भाग ${section.number} · एकूण ${toDeva(intro.sections.length)}` : `Part ${section.number} of ${intro.sections.length}`}
           </div>
           <h3 className="intro-panel-title">{section.title}</h3>
           <div className="intro-prose">
@@ -138,72 +140,64 @@ export default function Introduction() {
             {isMr ? (
               <>
                 <li>
-                  त्या दिवसाचे <a href="#hero"><strong>महावाक्य</strong></a> आणि{' '}
-                  <a href="#daily"><strong>सुभाषित</strong></a> — श्लोकाचा अर्थ उलगडण्यासाठी{' '}
-                  <strong>“विवेचन पहा”</strong> निवडा, किंवा नवीन श्लोकासाठी{' '}
-                  <strong>“↻ दुसरे वचन”</strong>.
+                  रोज एक <a href="#hero"><strong>महावाक्य</strong></a> आणि एक <a href="#daily"><strong>सुभाषित</strong></a> वाचा. अर्थ हवा असेल, तर{' '}
+                  <strong>“विवेचन पहा”</strong> दाबा. दुसरे हवे असेल, तर <strong>“↻ दुसरे वचन”</strong>.
                 </li>
                 <li>
-                  संदर्भासाठी <a href="#sections"><strong>संपूर्ण संग्रह</strong> चाळा</a> — वैदिक ते
-                  आधुनिक, कालखंडानुसार मांडलेले सर्व २८ प्रवाह.
+                  <a href="#sections"><strong>संपूर्ण संग्रह</strong></a> चाळा. वैदिक काळापासून आजपर्यंतचे सगळे २८ विभाग त्यात
+                  कालक्रमाने आहेत.
                 </li>
                 <li>
-                  <a href="#contributors"><strong>योगदानकर्त्यांना</strong></a> भेटा — ग्रंथांमागील
-                  ऋषी, आचार्य आणि संत.
+                  हे ग्रंथ कोणी घडवले? त्या ऋषी, आचार्य आणि संतांना <a href="#contributors"><strong>योगदानकर्ते</strong></a> या
+                  भागात भेटा.
                 </li>
                 <li>
-                  <a href="#concepts"><strong>मूलसंकल्पना</strong></a> समजून घ्या — धर्म, मोक्ष,
-                  ऋत यांसारख्या प्रत्येक कालखंडात व्यापणाऱ्या कल्पना.
+                  धर्म, मोक्ष, ऋत अशा काही कल्पना प्रत्येक काळात भेटतात. त्या{' '}
+                  <a href="#concepts"><strong>मूलसंकल्पना</strong></a> या भागात समजून घ्या.
                 </li>
                 <li>
-                  <a href="#living-knowledge"><strong>जिवंत ज्ञान</strong></a> अनुभवा —
-                  शून्य, बीजगणित, ध्यान, शल्यचिकित्सा आणि शाश्वत जीवनापासून ते आजच्या
-                  जगात उपयुक्त असलेल्या भारतीय परंपरेतील ७२ व्यावहारिक योगदानांचा शोध घ्या.
-                  क्षेत्र टाइलवर क्लिक करा; कोणत्याही योगदानावर क्लिक केल्यावर संपूर्ण माहिती मिळेल.
+                  शून्य, बीजगणित, ध्यान, शस्त्रक्रिया... आजही उपयोगी पडणाऱ्या ७२ गोष्टी{' '}
+                  <a href="#living-knowledge"><strong>जिवंत ज्ञान</strong></a> या भागात आहेत. आधी विषय निवडा, मग हवी ती गोष्ट
+                  उघडा.
                 </li>
                 <li>
-                  <a href="#dinacharya"><strong>दिनचर्येत</strong></a> दिवसाची लय पाहा.
+                  पहाटेपासून रात्रीपर्यंतचा दिवस कसा असावा, ते <a href="#dinacharya"><strong>दिनचर्येत</strong></a> पाहा.
                 </li>
                 <li>
-                  वरच्या पट्टीतून <strong>English व मराठी</strong> आणि{' '}
-                  <strong>रंगसंगती</strong> केव्हाही बदला — मोबाइलवर मेनूमधून (☰).
+                  भाषा (<strong>English / मराठी</strong>) आणि <strong>रंगसंगती</strong> वरच्या पट्टीतून
+                  केव्हाही बदलता येते. मोबाइलवर त्यासाठी मेनू (☰) उघडा.
                 </li>
               </>
             ) : (
               <>
                 <li>
-                  The day’s{' '}
-                  <a href="#hero"><strong>Mahāvākya</strong></a> and{' '}
-                  <a href="#daily"><strong>Subhāṣita</strong></a> — tap{' '}
-                  <strong>“Show explanation”</strong> to unpack a verse, or{' '}
+                  Read the day’s <a href="#hero"><strong>Mahāvākya</strong></a> and <a href="#daily"><strong>Subhāṣita</strong></a>. Tap{' '}
+                  <strong>“Show explanation”</strong> for the meaning, or{' '}
                   <strong>“↻ Another verse”</strong> for a new one.
                 </li>
                 <li>
-                  Browse <a href="#sections"><strong>the full library</strong></a> for reference —
-                  all 28 streams, grouped era by era, Vedic to modern.
+                  Browse <a href="#sections"><strong>the full library</strong></a>: all 28 sections, in order of time, from the
+                  Vedas to the modern age.
                 </li>
                 <li>
-                  Meet <a href="#contributors"><strong>the Contributors</strong></a> — the
-                  ṛṣis, ācāryas, and saints behind the texts.
+                  Meet <a href="#contributors"><strong>the Contributors</strong></a>, the ṛṣis, ācāryas and saints behind the
+                  texts.
                 </li>
                 <li>
-                  Follow <a href="#concepts"><strong>the Concepts</strong></a> — ideas like
-                  dharma, mokṣa and ṛta that run across every period.
+                  Follow <a href="#concepts"><strong>the Concepts</strong></a>, ideas such as dharma, mokṣa and ṛta that turn up in
+                  every period.
                 </li>
                 <li>
-                  Explore <a href="#living-knowledge"><strong>Living Knowledge</strong></a> —
-                  72 practical contributions of the Indic tradition still relevant today,
-                  from zero and algebra to meditation, surgery, and sustainable living.
-                  Click a domain tile to browse; click any contribution for the full account.
+                  Explore <a href="#living-knowledge"><strong>Living Knowledge</strong></a>: 72 things from this tradition that are
+                  still useful today, from zero and algebra to meditation and surgery. Choose a subject,
+                  then open whatever interests you.
                 </li>
                 <li>
-                  See the shape of a day in{' '}
-                  <a href="#dinacharya"><strong>Dinacharya</strong></a>.
+                  See how a day can be lived, from dawn to night, in <a href="#dinacharya"><strong>Dinacharya</strong></a>.
                 </li>
                 <li>
-                  Switch <strong>English and मराठी</strong> and the{' '}
-                  <strong>theme</strong> anytime from the top bar — on mobile, from the
-                  menu (☰).
+                  Change the language (<strong>English / मराठी</strong>) or the <strong>theme</strong> from the
+                  top bar at any time. On a phone, open the menu (☰).
                 </li>
               </>
             )}
@@ -211,14 +205,14 @@ export default function Introduction() {
           <div className="intro-handoff">
             {isMr ? (
               <p>
-                <strong>तयार आहात?</strong> खालील <a href="#journeys"><strong>वाचन-मार्गांपैकी</strong></a>{' '}
-                एक निवडा — मग एकही विषय चुकणार नाही. ↓
+                <strong>निघायचे?</strong> खालचा एक <a href="#journeys"><strong>वाचन-मार्ग</strong></a>{' '}
+                निवडा. तो तुम्हाला एकेका विषयातून क्रमाने घेऊन जाईल. ↓
               </p>
             ) : (
               <p>
-                <strong>Ready?</strong> Pick a{' '}
-                <a href="#journeys"><strong>reading path</strong></a> below — nothing gets missed
-                from here on. ↓
+                <strong>Ready?</strong> Choose a{' '}
+                <a href="#journeys"><strong>reading path</strong></a> below. It will take you from topic
+                to topic in order. ↓
               </p>
             )}
           </div>
