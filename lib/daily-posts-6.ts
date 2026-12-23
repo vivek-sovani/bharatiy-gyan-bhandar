@@ -591,106 +591,170 @@ Nor do you have to wait for something big. One thought has ended, and the next h
   '/tantra-texts/vijnana-bhairava/': {
     mr: {
       title: 'विज्ञान भैरव तंत्र',
-      tagline: 'अनंताकडे नेणारी ११२ दारं.',
-      body: `एकदा देवीने भैरवाला विचारलं: "तुझं खरं स्वरूप काय? विधी आणि रूपांच्या पलीकडे काय आहे?" भैरवाने तत्त्वज्ञान सांगितलं नाही. त्याने *एकशे बारा धारणा* दिल्या, म्हणजे छोट्या ध्यानपद्धती.
+      tagline: 'शिंकसुद्धा दार असू शकते.',
+      body: `ध्यान म्हटलं की डोळ्यांपुढे येतं आसन, अंधारी खोली आणि दुखणारे गुडघे. 😅 हा ग्रंथ म्हणतो, *तुमचा साधा दिवसच पुरे.*
 
-यातल्या पद्धती कमालीच्या साध्या आहेत. श्वासाची एक नोंद, दोन विचारांमधली मोकळी जागा, आवडतं जेवण खाताना मिळणारं सुख, एखादी शिंक, बंद डोळ्यांमागचा अंधार. प्रत्येक सामान्य क्षण अनंत चैतन्याचं दार बनू शकतो.
+🌅 *जाग येताना:* श्वास आत आला, अजून बाहेर गेला नाही. तो वळतो ते पाहा.
+🍮 *न्याहारीला:* गोडाचा पहिला घास. फक्त ती गोडी उरू द्या.
+🤧 *शिंक आली:* शिंकताना कधी विजेच्या बिलाचा विचार येतो का?
+🌤️ *दुपारी:* ढग नसलेल्या आकाशाकडे नुसतं पाहा.
+🤗 *जुना मित्र भेटला:* "अरे, तू इथे?" शब्दांआधी जो आनंद उसळतो, त्यातच थांबा.
+🎶 *संध्याकाळी:* गाण्यात इतकं हरवा, की ऐकणारा उरणार नाही.
+🌙 *झोप लागताना:* जग मावळलंय, झोप आलेली नाही. तो उंबरा पाहा.
 
-याचा एक प्रसिद्ध श्लोक सांगतो: *मन जिथे जिथे जातं, बाहेर किंवा आत, तिथे तिथे शिवाचीच अवस्था आहे. तो सर्वव्यापी आहे, मग तो जाणार कुठे?*
+देवीने भैरवाला विचारलं, "तू खरा कोण?" त्याने भाषण दिलं नाही. अशा *११२ वाटा* दिल्या. कोणाला कोणती जमेल, काय सांगावं!
 
-यासाठी मंदिर, मूर्ती किंवा मोठा विधी लागत नाही. फक्त योग्य ठिकाणी ठेवलेलं लक्ष पुरे. म्हणूनच आजही हा सर्वात जास्त वाचला जाणारा तंत्रग्रंथ आहे.`,
-      thought: 'आज दिवसभरात कोणता सामान्य क्षण तुम्ही पूर्ण लक्षपूर्वक अनुभवू शकाल?',
+आणि मन भटकलं तर? ग्रंथ हसतो. *"मन जाईल तिथे शिवच आहे. मग ते जाणार कुठे?"*`,
+      thought: 'या सातांपैकी आज कोणतं दार उघडून पाहाल?',
     },
     en: {
       title: 'Vijñāna Bhairava Tantra',
-      tagline: '112 gateways to the infinite.',
-      body: `Once the Goddess asked Bhairava: "What is your true nature, beyond ritual and form?" He did not reply with doctrine. He gave her *one hundred and twelve dhāraṇās*, short meditation techniques.
+      tagline: 'Even a sneeze can be a door.',
+      body: `Say “meditation” and people think of a cushion, a dark room and aching knees. 😅 This book says: *your ordinary day will do.*
 
-The techniques are strikingly simple: a single breath, the space between two thoughts, the pleasure of a favourite meal, a sneeze, the darkness behind closed eyes. Any ordinary moment can become a doorway to limitless consciousness.
+🌅 *Waking up:* The breath has come in and has not gone out yet. Watch it turn.
+🍮 *Breakfast:* The first bite of something sweet. Let only the sweetness remain.
+🤧 *A sneeze:* Have you ever thought of the electricity bill while sneezing?
+🌤️ *Noon:* Just look at a sky without clouds.
+🤗 *An old friend:* “You! Here?” Joy leaps up before the words do. Stay in it.
+🎶 *Evening:* Be so lost in a song that nobody is left to listen.
+🌙 *Falling asleep:* The world has gone, and sleep has not come. Notice that threshold.
 
-One famous verse says: *wherever the mind goes, outward or inward, there is the state of Śiva. Being all-pervading, where could it go to escape him?*
+The Goddess asked Bhairava, “Who are you really?” He made no speech. He gave her *112 ways in* like these. Who can say which will suit whom?
 
-No temple, image or elaborate rite is needed, only attention rightly placed. That openness is why it remains one of the most widely read of all tantras.`,
-      thought: 'Which ordinary moment today could you meet with your full attention?',
+And if the mind wanders? The book smiles. *“Wherever the mind goes, there is Śiva. So where could it go?”*`,
+      thought: 'Which of these seven doors will you try today?',
     },
   },
+
 
   '/tantra-texts/pratyabhijna/': {
     mr: {
       title: 'प्रत्यभिज्ञा आणि तंत्रालोक',
-      tagline: 'मोक्ष मिळवायचा नसतो, ओळखायचा असतो.',
-      body: `तुम्ही कधी खूप वर्षांनी भेटलेल्या मित्राला क्षणात ओळखलं आहे का? ती *प्रत्यभिज्ञा*, म्हणजे "ओळख". दहाव्या शतकातल्या *उत्पलदेवांनी* सांगितलं की मोक्षही असाच आहे. आपण आधीच शिव आहोत, पूर्ण आणि स्वतंत्र. फक्त ओळख हरवली आहे. मोक्ष म्हणजे काही नवीन मिळवणं नाही, तर जे नेहमीच होतं त्याची आठवण.
+      tagline: 'चष्मा नाकावरच होता!',
+      body: `तासभर चष्मा शोधला. कपाटात, उशीखाली, फ्रीजमध्येसुद्धा. 😄 आणि तो होता नाकावरच!
 
-या परंपरेचे शिखर आहेत *अभिनवगुप्त* (सुमारे ९५०-१०१६). त्यांनी *तंत्रालोक* या विशाल ग्रंथात सगळ्या शैव आणि शाक्त शास्त्रांची एकत्र मांडणी केली. त्यांचे शिष्य *क्षेमराज* यांनी तत्त्वज्ञान वीस सूत्रांत *प्रत्यभिज्ञा-हृदय* म्हणून संक्षिप्त केलं. त्याचं पहिलं सूत्र: *चितिः स्वतन्त्रा*, "चैतन्य स्वतंत्र आहे."
+काही हरवलं नव्हतं. काही नवं सापडलंही नाही. तरी केवढं बरं वाटलं!
 
-एक गोष्ट कमी लोकांना माहीत असते: अभिनवगुप्तांनी नाट्यशास्त्रावर *अभिनवभारती* ही टीकाही लिहिली, आणि रसाचा सिद्धांत समजून घेण्यासाठी आजही तीच महत्त्वाची मानली जाते.`,
-      thought: 'तुम्ही स्वतःबद्दल असं काय "विसरला" आहात, जे तुम्हाला आठवलं तर सगळं बदलेल?',
+दहाव्या शतकात काश्मीरचे *उत्पलदेव* म्हणाले, *मोक्षही असाच आहे.* तो मिळवायचा नसतो, ओळखायचा असतो. त्यांची एक गोष्ट ऐका:
+
+💌 एका स्त्रीचं एका पुरुषावर प्रेम बसलंय, पण तो तिला फक्त ऐकून माहीत आहे. 
+🚪 एक दिवस तो तिच्यासमोर उभा राहतो. तिला काहीच वाटत नाही. कोण जाणे कोण आहे!
+👉 मग कोणीतरी सांगतं, "अगं, हाच तो!"
+❤️ त्या क्षणी सगळं बदलतं. *आणि त्याच्यात मात्र काहीच बदललेलं नसतं.*
+
+याला म्हणतात *प्रत्यभिज्ञा*, म्हणजे ओळख पटणं. गुरू काही नवीन देत नाहीत. ते फक्त बोट दाखवतात.
+
+त्यांच्यानंतर आले *अभिनवगुप्त.* त्यांनी सदतीस प्रकरणांचा *तंत्रालोक* लिहिला. आणि दुःखाचं नाटकही आपल्याला का आवडतं, हे कोडंही त्यांनीच सोडवलं. थोडा वेळ आपण आपल्या छोट्या "मी"ला विसरतो ना, म्हणून!`,
+      thought: 'तुमच्याकडे आधीपासूनच असलेलं काय तुम्ही अजून शोधताय?',
     },
     en: {
       title: 'Pratyabhijñā & Tantrāloka',
-      tagline: 'Liberation is not to be won, but recognised.',
-      body: `Have you ever recognised an old friend in an instant after many years? That is *pratyabhijñā*, "recognition." In the tenth century *Utpaladeva* taught that liberation is the same. We are already Śiva, full and free. Only the recognition has gone missing. Liberation is not gaining something new but remembering what was always so.
+      tagline: 'The glasses were on your nose!',
+      body: `You looked for your glasses for an hour. In the cupboard, under the pillow, even in the fridge. 😄 And they were on your nose!
 
-The summit of this tradition is *Abhinavagupta* (c. 950–1016). His vast *Tantrāloka* gathered the scattered Śaiva and Śākta scriptures into one ordered system. His disciple *Kṣemarāja* compressed the philosophy into twenty sūtras, the *Pratyabhijñā-hṛdaya*, whose first sūtra is *citiḥ svatantrā*: "Consciousness is free."
+Nothing had been lost. Nothing new was found. And still, how good it felt!
 
-Here is something few know: Abhinavagupta also wrote the *Abhinavabhāratī*, a commentary on the Nāṭyaśāstra, and it remains a key source for understanding the theory of *rasa*.`,
-      thought: 'What have you "forgotten" about yourself that, if remembered, would change everything?',
+In the tenth century *Utpaladeva* of Kashmir said: *liberation is just like that.* You do not attain it, you recognise it. Here is a story of his:
+
+💌 A woman has fallen in love with a man whom she knows only from what people say.
+🚪 One day he stands before her. She feels nothing. Who can he be?
+👉 Then someone tells her, “It is he!”
+❤️ At that moment everything changes. *And in him nothing has changed at all.*
+
+This is called *pratyabhijñā*, recognition. A guru gives you nothing new. He only points.
+
+After him came *Abhinavagupta.* He wrote the *Tantrāloka* in thirty-seven chapters. He also solved the riddle of why we enjoy a sad play: because for a while we forget our own small “I”.`,
+      thought: 'What are you still looking for that you already have?',
     },
   },
+
 
   '/tantra-texts/saundarya-lahari/': {
     mr: {
       title: 'सौंदर्यलहरी आणि श्रीविद्या',
-      tagline: 'देवीच्या सौंदर्याची लाट, शंभर श्लोकांत.',
-      body: `*सौंदर्यलहरी* म्हणजे "सौंदर्याची लाट." परंपरेनुसार ती आदि शंकराचार्यांची रचना आहे. शंभर श्लोकांच्या या स्तोत्राचे दोन भाग आहेत. पहिले एकेचाळीस श्लोक (*आनंदलहरी*) शक्ती, श्रीचक्र आणि कुंडलिनीबद्दलचं गूढ ज्ञान देतात. उरलेले श्लोक कवीच्या नजरेने देवीच्या रूपाचं वर्णन करतात, मस्तकापासून चरणांपर्यंत.
+      tagline: 'एका श्लोकात आठ नजरा.',
+      body: `देवी कोणाकडे कशी पाहते? 👁️👁️ *सौंदर्यलहरी*तला एक श्लोक म्हणजे डोळ्यांचं नाटकच आहे.
 
-पहिल्याच श्लोकात सगळं तत्त्वज्ञान आहे: *शिवः शक्त्या युक्तो यदि भवति शक्तः प्रभवितुम्*. शक्तीशी जोडलेला शिवच निर्माण करू शकतो, तिच्याशिवाय तो हलूही शकत नाही.
+❤️ *शिवाकडे:* प्रेमाने ओलावलेली नजर
+🙄 *इतर पुरुषांकडे:* नको बाई!
+😠 *गंगेकडे:* राग. ही माझ्या नवऱ्याच्या जटांत काय करतेय?
+😲 *शिवाच्या पराक्रमांकडे:* आश्चर्य
+😨 *त्याच्या सापांकडे:* भीती
+😌 *कमळाकडे:* जिंकल्याची ऐट
+😄 *मैत्रिणींकडे:* हसू
 
-एक लोकप्रिय शिकवण याला शब्दांत पकडते: "शिव" शब्दातली ‘इ’ ची मात्रा काढली, तर उरतं "शव". शक्तीशिवाय शिव निष्क्रिय असतो.
+आणि शेवटी कवी हळूच म्हणतो,
+🙏 *"आई, माझ्याकडे मात्र तू दयेने पाहतेस."*
 
-या देवीची, *त्रिपुरसुंदरीची*, उपासना *श्रीचक्र* आणि पंधरा अक्षरी *पंचदशी मंत्राने* केली जाते. हीच श्रीविद्या.`,
-      thought: 'तुमच्या कामात कल्पना आणि ऊर्जा यांपैकी तुम्हाला कशाची जास्त कमतरता भासते?',
+असे शंभर श्लोक आहेत. परंपरा म्हणते ते शंकराचार्यांचे, आणि बरेच अभ्यासक म्हणतात, दुसऱ्या कोणाचे तरी. पण पहिलीच ओळ विसरता येत नाही: *शक्तीची साथ नसेल, तर शिव जागचा हलूही शकत नाही.*
+
+आणि शेवट तर अजूनच गोड. कवी म्हणतो, "तुझी स्तुती करणं म्हणजे सूर्याला दिव्याने ओवाळणं. शब्द मुळात तुझेच होते." 🪔`,
+      thought: 'आज तुमच्याकडे कोणी मायेने पाहिलं? आणि तुम्ही कोणाकडे?',
     },
     en: {
       title: 'Saundarya-laharī & Śrī-vidyā',
-      tagline: 'A wave of the Goddess\'s beauty, in a hundred verses.',
-      body: `*Saundarya-laharī* means "the wave of beauty." Tradition ascribes it to Ādi Śaṅkara. Its hundred verses fall in two parts. The first forty-one (the *Ānanda-laharī*) hold esoteric teaching on Śakti, the Śrī-cakra and kuṇḍalinī. The rest describe the Goddess's form with a poet's eye, from crown to foot.
+      tagline: 'Eight glances in one verse.',
+      body: `How does the Goddess look at people? 👁️👁️ One verse of the *Saundarya-laharī* is a whole play for the eyes.
 
-The first verse carries the whole theology: *śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavitum*. Joined with Śakti, Śiva has the power to create. Without her he cannot so much as stir.
+❤️ *At Śiva:* moist with love
+🙄 *At other men:* no, thank you!
+😠 *At Gaṅgā:* anger. What is she doing in my husband’s hair?
+😲 *At Śiva’s great deeds:* wonder
+😨 *At his snakes:* fright
+😌 *At the lotus:* the pride of a winner
+😄 *At her friends:* a smile
 
-A popular teaching puts it neatly: remove the vowel sign "i" from "Śiva" and you are left with "śava", a corpse. Without Śakti, Śiva is inert.
+And at the very end the poet says softly:
+🙏 *“But on me, Mother, you look with kindness.”*
 
-This goddess, *Tripura-sundarī*, is worshipped through the *Śrī-cakra* and the fifteen-syllable *pañcadaśī* mantra. That is *Śrī-vidyā*.`,
-      thought: 'In your own work, which do you lack more often: ideas, or the energy to act on them?',
+There are a hundred verses. Tradition says they are Śaṅkara’s, and many scholars think of someone else. But nobody forgets the first line: *without Śakti, Śiva cannot even stir.*
+
+The end is sweeter still. “To praise you,” says the poet, “is to honour the sun with a lamp. The words were yours to begin with.” 🪔`,
+      thought: 'Who looked at you with affection today? And at whom did you?',
     },
   },
+
 
   '/tantra-texts/kaula-tantras/': {
     mr: {
       title: 'कौल तंत्रे',
-      tagline: 'जगापासून पळायचं नाही, तर त्याचं रूपांतर करायचं.',
-      body: `"मनुष्यजन्म दुर्लभ आहे, आणि त्यातही खरं ज्ञान अधिक दुर्लभ." हे *कुलार्णव तंत्रा*तलं वाक्य आहे. हा ग्रंथ कौल परंपरेचं आधारभूत पुस्तक आहे.
+      tagline: 'गाढव योगी आहे का?',
+      body: `*कुलार्णव तंत्र* हा मोठा मानाचा ग्रंथ. आणि त्याच्या पहिल्याच प्रकरणात काय आहे? थट्टा! 😄
 
-कौल मार्गाला "वाम" किंवा डाव्या हाताचा मार्ग म्हणतात. त्याची कल्पना अशी: जगात कोणतीच गोष्ट मुळात अपवित्र नाही. इच्छा, शरीर आणि जगातले पदार्थ हीच माणसाला बांधून ठेवतात, पण योग्य गुरूच्या मार्गदर्शनाखाली तीच मुक्तीची साधनं होऊ शकतात. यातून *पंचमकार* हा शब्द आला, ज्याबद्दल खूप गैरसमज आहेत. बहुतेक परंपरा त्याचा अर्थ प्रतीकात्मक, म्हणजे आंतरिक अर्पणं, असा घेतात.
+🫏 "मी नग्न राहतो." गाढवही राहतं. ते योगी झालं का?
+🦌 "मी पानं खाऊन जगतो." हरीणही जगतं.
+🐟 "मी रोज गंगेत स्नान करतो." मासा तर तिथेच राहतो!
+🦜 "मी शास्त्र म्हणतो." पोपटही म्हणतो.
+🧑‍🌾 "मी राख फासतो." गावातले सगळेच मातीत आणि राखेत असतात. त्याने मोक्ष मिळत असता, तर गाव रिकामं झालं असतं!
 
-या ग्रंथांत *गुरू* अपरिहार्य आहे. विधीचा खरा अर्थ व्यक्तीकडून व्यक्तीला मिळतो, पुस्तकातून नाही.
+मुद्दा गंभीर आहे: *आत काही बदललं नाही, तर बाहेरचं सोंग काय कामाचं?*
 
-*महानिर्वाण तंत्र* कलियुगासाठी निराकार ब्रह्माची उपासना आणि आचारधर्म सांगतं. आर्थर एव्हलॉन (सर जॉन वुड्रॉफ) यांनी १९१३ मध्ये त्याचं इंग्रजी भाषांतर केलं.`,
-      thought: 'तुमच्या आयुष्यात असा कोणता गुरू किंवा मार्गदर्शक आहे, ज्याने पुस्तकाबाहेरचं काही शिकवलं?',
+कौल मार्ग म्हणतो, *"देह हेच मंदिर आहे."* मुळात अपवित्र असं काहीच नाही. त्यांच्या चक्रात सगळ्या जातींचे लोक शेजारी शेजारी बसत. आणि हो, काही वर्तुळांत मद्य आणि मांसही असे. पण ग्रंथ लगेच सुनावतो, *"मद्य पिऊन सिद्धी मिळत असती, तर सगळे दारुडे सिद्ध झाले असते!"*
+
+गुरूशिवाय ही वाट नाही, पण गुरूही पारखूनच घ्यायचा. कुलार्णव म्हणतं, *"शिष्याचं धन हरण करणारे गुरू पुष्कळ. दुःख हरण करणारे विरळा."*`,
+      thought: 'आपण कोणती गोष्ट मनापासून करतो, आणि कोणती फक्त दाखवण्यासाठी?',
     },
     en: {
       title: 'The Kaula Tantras',
-      tagline: 'Not fleeing the world, but transmuting it.',
-      body: `"Hard to win in this world is human birth; harder still, true knowledge within it." So says the *Kulārṇava Tantra*, the classic manual of the Kaula tradition.
+      tagline: 'Is the donkey a yogi?',
+      body: `The *Kulārṇava Tantra* is a highly respected text. And what do we find in its very first chapter? Jokes! 😄
 
-The Kaula way is called "left-hand" (*vāma*). Its idea is that nothing is intrinsically impure. Desire, the body and the substances of the world are what bind a person, but under a qualified guru they can become means of release. This is the setting of the *pañca-makāra*, the "five M's", which is widely misunderstood. Most lineages read it symbolically, as inner offerings.
+🫏 “I go naked.” So does the donkey. Is it a yogi?
+🦌 “I live on leaves.” So does the deer.
+🐟 “I bathe in the Gaṅgā daily.” The fish lives there!
+🦜 “I recite scripture.” So does the parrot.
+🧑‍🌾 “I am smeared with ash.” Everybody in the village lives in mud and ash. If that set people free, the village would be empty!
 
-In these texts the *guru* is indispensable. The true meaning of a rite passes from person to person, not from the book alone.
+The point is serious: *if nothing has changed inside, what is the costume for?*
 
-The *Mahānirvāṇa Tantra* teaches worship of the formless Brahman and conduct for the Kali age. Arthur Avalon (Sir John Woodroffe) published its English translation in 1913.`,
-      thought: 'Who in your life taught you something that no book could?',
+The Kaula path says, *“The body is the temple.”* Nothing is impure in itself. In their circle people of all castes sat side by side. And yes, in some circles there was wine and meat. But the text adds at once: *“If wine brought perfection, every drunkard would be perfect!”*
+
+There is no such path without a guru, but the guru too must be tested. *“Many gurus take away the pupil’s money,”* says the Kulārṇava. *“Few take away his sorrow.”*`,
+      thought: 'What do we do from the heart, and what only for show?',
     },
   },
+
 
   '/yantra/': {
     mr: {

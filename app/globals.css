@@ -5268,6 +5268,47 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .spand-dot { fill: var(--maroon); }
 .spand-panel { min-height: 15rem; }
 @media (max-width: 800px) { .spand-panel { min-height: 0; } }
+.dina-svg { max-width: 30rem; }
+.dina-path { fill: none; stroke: var(--rule-strong); stroke-width: 2; stroke-dasharray: 3 7; }
+.dina-stop { fill: var(--rule-strong); }
+.dina-sun { fill: var(--gold); stroke: var(--maroon); stroke-width: 2; }
+.dina-moon { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; stroke-linejoin: round; }
+.dina-door { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2.5; }
+.dina-icon { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.dina-panel { min-height: 12rem; }
+@media (max-width: 800px) { .dina-panel { min-height: 0; } }
+.olakh-svg { max-width: 28rem; }
+.olakh-pot { fill: var(--gold); fill-opacity: 0.1; transition: fill-opacity 0.5s; }
+.olakh-pot.is-on { fill-opacity: 0.6; }
+.olakh-face { fill: var(--maroon); fill-opacity: 0.06; transition: fill-opacity 0.5s; }
+.olakh-face.is-on { fill-opacity: 0.75; }
+.olakh-edge { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.olakh-hint { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.olakh-panel { min-height: 14rem; }
+@media (max-width: 800px) { .olakh-panel { min-height: 0; } }
+.drishti-svg { max-width: 32rem; }
+.drishti-white { fill: var(--paper-elev); transition: d 0.4s; }
+.drishti-white.is-hot { fill: var(--maroon); fill-opacity: 0.3; }
+.drishti-iris { fill: var(--gold); stroke: var(--ink); stroke-width: 1.5; }
+.drishti-pupil { fill: var(--ink); }
+.drishti-spark { fill: var(--paper-elev); }
+.drishti-lid { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.drishti-lash { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.drishti-brow { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; }
+.drishti-bindi { fill: var(--maroon); }
+.drishti-panel { min-height: 13rem; }
+@media (max-width: 800px) { .drishti-panel { min-height: 0; } }
+.yogi-svg { max-width: 30rem; }
+.yogi-body { fill: var(--gold); fill-opacity: 0.45; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+.yogi-line { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.yogi-eye { fill: var(--ink); }
+.yogi-grass, .yogi-water { fill: none; stroke: var(--maroon); stroke-width: 2.5; stroke-linecap: round; }
+.yogi-beak { fill: var(--maroon); }
+.yogi-bubble { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; stroke-linejoin: round; }
+.yogi-svg .yogi-word { font-family: var(--font-deva); font-size: 20px; fill: var(--maroon); }
+.yogi-dust { fill: var(--ink-soft); }
+.yogi-panel { min-height: 10rem; }
+@media (max-width: 800px) { .yogi-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

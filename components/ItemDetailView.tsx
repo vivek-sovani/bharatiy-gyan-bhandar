@@ -29,6 +29,10 @@ import RoomForOneMore from './RoomForOneMore';
 import WalkTheVari from './WalkTheVari';
 import SutraOnTheRock from './SutraOnTheRock';
 import CatchThePulse from './CatchThePulse';
+import DoorsOfADay from './DoorsOfADay';
+import SeeItAgain from './SeeItAgain';
+import EightGlances from './EightGlances';
+import WhoIsAYogi from './WhoIsAYogi';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -54,6 +58,10 @@ const GLANCES: Record<string, ReactNode> = {
   'bhakti/sants': <CityWithoutSorrow />,
   'tantra-texts/shiva-sutra': <SutraOnTheRock />,
   'tantra-texts/spanda': <CatchThePulse />,
+  'tantra-texts/vijnana-bhairava': <DoorsOfADay />,
+  'tantra-texts/pratyabhijna': <SeeItAgain />,
+  'tantra-texts/saundarya-lahari': <EightGlances />,
+  'tantra-texts/kaula-tantras': <WhoIsAYogi />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

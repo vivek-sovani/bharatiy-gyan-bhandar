@@ -1095,8 +1095,9 @@ The opening verse states the whole theology of the tradition in a line: Śiva is
 
 The scriptures of the Kaula path — the “left-hand” tantra that seeks liberation not by renouncing the world but by transmuting its very substances. The Kulārṇava Tantra is the classic manual of Kaula doctrine and the supremacy of the guru; the Mahānirvāṇa Tantra codifies practice and conduct for the Kali age.
 
-> नरत्वं दुर्लभं लोके विद्या तत्र सुदुर्लभा ।
-> “Hard to win in this world is human birth; harder still, true knowledge within it.” — Kulārṇava Tantra
+> देहो देवालयो देवि जीवो देवः सदाशिवः ।
+> त्यजेदज्ञाननिर्माल्यं सोऽहंभावेन पूजयेत् ॥
+> “The body is a temple, Goddess, and the living self is the God Sadāśiva in it. Clear away ignorance like yesterday’s flowers, and worship with the thought: I am he.” — Kulārṇava Tantra, chapter 9
 
 The Kaula tantras give the most radical of the tantric paths their scriptures. Where the right-hand (dakṣiṇa) traditions sublimate ritual into pure meditation, the Kaula or “left-hand” (vāma) way holds that nothing is intrinsically impure and that the very forces that bind the ordinary person — desire, the body, the substances of the world — can, under a qualified guru, be turned into the means of release. This is the context of the famous (and often misunderstood) pañca-makāra, the “five M’s.”
 

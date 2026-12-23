@@ -4731,7 +4731,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
     ],
     sources: [
       { text: 'Muktabodha Digital Library', href: 'https://muktabodha.org/digital-library/' },
-      { text: 'Kashmir Series of Texts and Studies (library record)', href: 'https://www.oeaw.ac.at/resources/Record/993444010504498' },
+      { text: 'Kashmir Series of Texts and Studies (library record)', href: 'https://www.oeaw.ac.at/resources/Record/AC02807069' },
       { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
       { text: 'Wikipedia: Tantras (Hinduism)', href: 'https://en.wikipedia.org/wiki/Tantras_(Hinduism)' },
     ],
@@ -5024,6 +5024,583 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Vasugupta', href: 'https://en.wikipedia.org/wiki/Vasugupta' },
       { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
       { text: 'Wikipedia: Kashmir Shaivism', href: 'https://en.wikipedia.org/wiki/Kashmir_Shaivism' },
+    ],
+  },
+  'tantra-texts/vijnana-bhairava': {
+    hook: 'A sneeze, a sweet, an old friend at the station. Here is a book of meditation that needs no cushion and no temple, because your ordinary day is full of doors. Walk through one from morning to night.',
+    story: [
+      {
+        figure: 'sealed',
+        label: 'The problem',
+        title: '“I have heard it all, and I still doubt”',
+        body: 'So the Goddess begins. She knows the mantras, the wheels and the nine forms of Bhairava. But who is he really? He laughs with pleasure and tells her: all that is for beginners, like a sweet that a mother holds out to a child.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Two voices and no author',
+        body: 'We do not know who wrote these hundred and sixty or so verses. The text itself says that it is the essence of the Rudrayāmala. In Kashmir it was studied with great respect. Kṣemarāja began a commentary, and Śivopādhyāya finished the work in the eighteenth century.',
+      },
+      {
+        figure: 'roads',
+        label: 'The new idea',
+        title: 'A hundred and twelve ways in',
+        body: 'Every person’s mind catches on something else. So there is no single method here. There is the breath, the empty sky, a swing, a song, a pinprick, the dark of a rainy night. Take one that suits you, and leave the rest.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'Out into the world',
+        body: 'It was printed in the Kashmir Series in 1918. In 1957 an English version appeared at the end of the American book “Zen Flesh, Zen Bones”, and many Westerners met it there. Today it is one of the most translated Tantras of all.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'No patron named',
+        points: [
+          { text: 'The text mentions no king, no temple and no gift. It could be carried in one’s head.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Cost',
+        weight: 2,
+        headline: 'A path without expenses',
+        points: [
+          { text: 'Fire offerings and image worship need money. Here worship means a firm mind, and offering means giving up one’s smallness.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Food, music, friendship, love',
+        points: [
+          { text: 'The pleasures of a householder’s life are not put aside. Several practices start from them.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Attention',
+        weight: 3,
+        headline: 'A catalogue of small gaps',
+        points: [
+          { text: 'The authors had noticed how attention behaves at a turning point: between two breaths, at the edge of sleep, in a shock.', evidence: 'documented' },
+          { text: 'It is a record of experience, not of experiments. Modern research on meditation has other questions and other methods.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Ritual words, new meanings',
+        points: [
+          { text: 'Towards the end the Goddess asks: then what is japa, what is worship, what is a bath? Bhairava gives each an inner meaning.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Sky, wells and dark nights',
+        points: [
+          { text: 'Many practices use whatever is outside: a cloudless sky, a deep well, a bare hillside, a moonless night.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Rites that had grown long and costly',
+        'A Goddess who was not satisfied with doctrine',
+        'Minds that differ from person to person',
+      ],
+      idea: 'Consciousness shows itself in the gaps, so any moment can be the way in',
+      changed: [
+        'Pleasure and fright became starting points',
+        'Meditation outside the shrine',
+        'A small text that travels well',
+      ],
+    },
+    timeline: {
+      title: 'A small book’s long journey',
+      note: 'The first bar is an estimate by scholars.',
+      range: [700, 2000],
+      lives: [
+        { name: 'The text', from: 750, to: 850, dates: 'c. 8th–9th c.', note: 'No author named' },
+        { name: 'Abhinavagupta', from: 950, to: 1020, dates: 'c. 950–1020', note: 'Quotes it with respect' },
+        { name: 'Kṣemarāja', from: 980, to: 1050, dates: '11th c.', note: 'Commentary on the opening verses' },
+        { name: 'Śivopādhyāya', from: 1725, to: 1775, dates: '18th c.', note: 'Completed the commentary' },
+        { name: 'Swami Lakshman Joo', from: 1907, to: 1991, dates: '1907–1991', note: 'Explained it orally' },
+      ],
+      meanwhile: [
+        { year: 1918, when: '1918', text: 'Printed in the Kashmir Series' },
+        { year: 1957, when: '1957', text: '“Zen Flesh, Zen Bones” brings it to the West' },
+        { year: 1979, when: '1979', text: 'Jaideva Singh’s English translation' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Are there exactly 112?',
+        answer: 'The text itself speaks of 112 instructions. When you count, you get slightly different results, since some verses hold two and others only explain. The number was probably dear to the tradition.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Can one simply try it out?',
+        answer: 'Watching the breath, looking at the sky and listening to music will harm nobody. Do leave out the wells, the pinpricks and long holding of the breath. Anyone who is in distress should look for help from a person, not from a verse.',
+        evidence: 'inferred',
+      },
+      {
+        claim: 'Is this what we call mindfulness?',
+        answer: 'They are related, but not the same. Mindfulness comes from Buddhist practice and is often taught today without any religion. Here the aim is to discover that awareness itself is Bhairava, and that it has no edge.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Vijñāna-bhairava', by: 'no author named', note: 'About 160 verses, a conversation between the Goddess and Bhairava.' },
+      { name: 'Vivṛti', by: 'Kṣemarāja and Śivopādhyāya', note: 'A commentary by two hands, seven centuries apart.' },
+      { name: 'Divine Consciousness', by: 'Jaideva Singh', note: 'Sanskrit, English and notes, 1979.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Vijñāna Bhairava Tantra', href: 'https://en.wikipedia.org/wiki/Vij%C3%B1%C4%81na_Bhairava_Tantra' },
+      { text: 'Review of Jaideva Singh’s translation (Yoga Chicago)', href: 'https://yogachicago.com/2024/04/the-yoga-of-delight-wonder-and-astonishment-a-translation-of-the-vijnana-bhairava/' },
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+    ],
+  },
+  'tantra-texts/pratyabhijna': {
+    hook: 'What do you see in this picture? Look for a while. Then take the hint, and look again. Not a line has changed, and yet you see something quite different. That, says Utpaladeva, is what liberation is like.',
+    story: [
+      {
+        figure: 'balance',
+        label: 'The problem',
+        title: 'If I am Śiva, why do I not know it?',
+        body: 'The Śiva-sūtra had said that the self is Śiva. But a declaration does not convince a clever opponent, and the Buddhist logicians next door were very clever. They wanted arguments. Where is this self? Show us!',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'A line of teachers',
+        body: 'Somānanda made a start, and his pupil Utpaladeva wrote the great verses. Utpala was a householder, and he also wrote love songs to Śiva. Then came Abhinavagupta, who studied with fifteen teachers or more and mastered everything from Tantra to theatre. Kṣemarāja was his pupil.',
+      },
+      {
+        figure: 'mirror',
+        label: 'The new idea',
+        title: 'Not to attain, but to recognise',
+        body: 'You remember yesterday, and you compare it with today. Who joins the two? There has to be one awareness which runs through both. It is free, it is what you call “I”, and it is no smaller than Śiva. You lack nothing. You only have not recognised it.',
+      },
+      {
+        figure: 'court',
+        label: 'What happened next',
+        title: 'From the shrine into the theatre',
+        body: 'In the Tantrāloka Abhinavagupta brought all the scattered lines of teaching together. He then explained why we enjoy a sad play: for a while we forget our small self. To this day nobody can study the theory of rasa without him.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Quiet scholars, noisy court',
+        points: [
+          { text: 'While Abhinavagupta was writing, Queen Diddā ruled Kashmir with an iron hand (until 1003). The court was full of intrigue.', evidence: 'documented' },
+          { text: 'He himself praises his city and its learning, and says little about politics.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and learning',
+        weight: 2,
+        headline: 'A family invited to Kashmir',
+        points: [
+          { text: 'Abhinavagupta tells us that his forefather Atrigupta was brought from the Ganges plain by King Lalitāditya and given a house by the river.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'For everybody, he says',
+        points: [
+          { text: 'Utpaladeva wants to be of use to all people, and Abhinavagupta explains: whoever they may be, birth plays no part.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Thought and debate',
+        weight: 3,
+        headline: 'Sharpened by the Buddhists',
+        points: [
+          { text: 'The verses answer the Buddhist logicians Dignāga and Dharmakīrti in their own language. Memory is the main witness.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'A teacher from the hills',
+        points: [
+          { text: 'Abhinavagupta owed his deepest experience to Śambhunātha, a Kaula master from Jālandhara, today’s Kangra.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Pravarapura on the Vitastā',
+        points: [
+          { text: 'That was the name of Srinagar on the Jhelum. Grammarians, poets, Buddhists and Śaivas all lived within walking distance.', evidence: 'inferred' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Buddhist arguments against a lasting self',
+        'Sūtras that declared but did not prove',
+        'A great many separate Tantric lineages',
+      ],
+      idea: 'You are already what you are looking for. All that is missing is recognition',
+      changed: [
+        'A Tantric teaching that could hold its own in debate',
+        'The Tantrāloka, a map of the whole tradition',
+        'A new understanding of rasa in art',
+      ],
+    },
+    timeline: {
+      title: 'Four generations',
+      note: 'The dates are approximate. Only a few of Abhinavagupta’s works carry a year.',
+      range: [850, 1100],
+      lives: [
+        { name: 'Somānanda', from: 900, to: 950, dates: '10th c.', note: 'Śivadṛṣṭi, the first outline' },
+        { name: 'Utpaladeva', from: 925, to: 975, dates: 'c. 925–975', note: 'The verses on recognition' },
+        { name: 'Abhinavagupta', from: 950, to: 1020, dates: 'c. 950–1020', note: 'Tantrāloka and two commentaries' },
+        { name: 'Kṣemarāja', from: 980, to: 1050, dates: '11th c.', note: 'The Heart of Recognition' },
+      ],
+      meanwhile: [
+        { year: 883, when: '883', text: 'Avantivarman dies' },
+        { year: 980, when: '980', text: 'Queen Diddā takes the throne herself' },
+        { year: 1015, when: '1015', text: 'Abhinavagupta dates his last great commentary' },
+        { year: 1017, when: '1017', text: 'Al-Bīrūnī begins his studies of India' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'If I am Śiva already, need I do nothing?',
+        answer: 'Abhinavagupta would answer: whoever truly recognises it need do nothing. But the head understands long before the heart does. For everybody else he wrote thirty-seven chapters of methods!',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is this the same as Advaita Vedānta?',
+        answer: 'Both teach that there is only one. But for Śaṅkara’s school the world is a mistaken appearance, like a snake seen in a rope. Here the world is real. It is Śiva’s own play, just as a picture in a mirror belongs to the mirror.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did Abhinavagupta vanish into a cave with 1,200 pupils?',
+        answer: 'People in Kashmir tell it so, and show a cave near Beerwah. He is said to have walked in reciting a hymn to Bhairava, and never to have come out. No text of his own time speaks of it.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Īśvara-pratyabhijñā-kārikā', by: 'Utpaladeva', note: '190 verses, the foundation.' },
+      { name: 'Śiva-stotrāvalī', by: 'Utpaladeva', note: 'His songs of longing.' },
+      { name: 'Tantrāloka', by: 'Abhinavagupta', note: 'Thirty-seven chapters. The Tantrasāra is his own short version.' },
+      { name: 'Pratyabhijñā-hṛdaya', by: 'Kṣemarāja', note: 'Twenty sūtras for those who do not like logic.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Utpaladeva', href: 'https://en.wikipedia.org/wiki/Utpaladeva' },
+      { text: 'Wikipedia: Abhinavagupta', href: 'https://en.wikipedia.org/wiki/Abhinavagupta' },
+      { text: 'How to recognize that you are God (C. Wallis on Utpaladeva’s verses)', href: 'https://hareesh.org/blog/2021/12/26/how-to-recognize-that-you-are-god-ipk-111-5' },
+      { text: 'Kashmiri Śaiva philosophy (Internet Encyclopedia of Philosophy)', href: 'https://iep.utm.edu/kashmiri/' },
+      { text: 'Sahapedia: Abhinavagupta', href: 'https://sahapedia.org/abhinavagupta' },
+    ],
+  },
+  'tantra-texts/saundarya-lahari': {
+    hook: 'She looks at Śiva with love, at the river in his hair with anger, and at his snakes with fright. A single verse holds eight glances. Choose whom she looks at, and see to whom the last one goes.',
+    story: [
+      {
+        figure: 'balance',
+        label: 'The problem',
+        title: 'Is beauty a hindrance?',
+        body: 'Teachers of renunciation warned against beauty, because it binds. The worshippers of the Goddess had a different feeling. If the whole world comes from her, then beauty too comes from her. Why look away?',
+      },
+      {
+        figure: 'pen',
+        label: 'The people',
+        title: 'A poet whom tradition calls Śaṅkara',
+        body: 'Tradition says that Śaṅkarācārya wrote the hundred verses. Many scholars doubt it, because the language and the ideas differ from his commentaries. Whoever it was knew the secrets of worship and was also a master of poetry. The two are rarely found in one person.',
+      },
+      {
+        figure: 'climb',
+        label: 'The new idea',
+        title: 'Read it as you like',
+        body: 'The first forty-one verses speak of Śakti, of the Śrī-cakra and of the power that rises through the body. Then the poet starts at her crown and ends at her feet. You can take it as poetry, as a prayer, or as a coded manual. It works in every way.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'A hymn that sings',
+        body: 'It has dozens of commentaries, and there are painted manuscripts too, with a yantra for each verse. It was translated into Tamil early on. It is sung in homes and temples all over the south, and dancers love it for its glances.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'Kings as commentators’ patrons',
+        points: [
+          { text: 'The well-known commentator Lakṣmīdhara is linked with the court of the Gajapati kings of Odisha.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and craft',
+        weight: 2,
+        headline: 'Jewels in every verse',
+        points: [
+          { text: 'Rubies, pearls, saffron, camphor and betel fill the poem. It knows the workshops and markets of a rich country.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'A Goddess with a family',
+        points: [
+          { text: 'She is queen of the universe, and also a wife, a mother and a friend, who can be jealous and can laugh.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Poetry and geometry',
+        weight: 3,
+        headline: 'The art of comparison',
+        points: [
+          { text: 'The poet uses the full classical art of comparison, and then says that no comparison is good enough for her.', evidence: 'documented' },
+          { text: 'Verse 11 gives the count of the triangles and rings of the Śrī-cakra. So geometry also has a place in a hymn.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Śrī-vidyā',
+        points: [
+          { text: 'Worship of the Goddess Tripura-sundarī through a mantra of fifteen syllables and the Śrī-cakra. Pupils receive both from a teacher.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'A southern child?',
+        points: [
+          { text: 'Verse 75 speaks of a “Dravidian child” who drank the Goddess’s milk and became a poet. Some think of the poet himself, others of Sambandar.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Teachers who mistrusted beauty',
+        'A secret worship that needed a language',
+        'Love for a God who was also a mother',
+      ],
+      idea: 'Without Śakti even Śiva cannot stir, and beauty is a way to her',
+      changed: [
+        'A hymn that is poem and manual at once',
+        'Śrī-vidyā became known far beyond its circles',
+        'A treasure for musicians and dancers',
+      ],
+    },
+    timeline: {
+      title: 'The wave through the centuries',
+      note: 'The date of the poem depends on who wrote it, and nobody is sure of that.',
+      range: [700, 2000],
+      lives: [
+        { name: 'Śaṅkara', from: 760, to: 820, dates: '8th c.', note: 'Author, according to tradition' },
+        { name: 'The poem, say many scholars', from: 900, to: 1100, dates: 'c. 10th–11th c.', note: 'Later than Śaṅkara' },
+        { name: 'Lakṣmīdhara', from: 1480, to: 1540, dates: 'c. 16th c.', note: 'The best-known commentary' },
+        { name: 'Bhāskararāya', from: 1690, to: 1785, dates: 'c. 1690–1785', note: 'Great teacher of Śrī-vidyā' },
+      ],
+      meanwhile: [
+        { year: 1010, when: '1010', text: 'The great temple of Thanjavur' },
+        { year: 1336, when: '1336', text: 'Vijayanagara is founded' },
+        { year: 1958, when: '1958', text: 'Norman Brown’s edition at Harvard' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did Śaṅkarācārya write it?',
+        answer: 'Tradition holds firmly to it, and the hymn is dear to the maṭhas that go back to him. Many scholars disagree, above all because of its Tantric ideas. Nobody can prove it either way.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Did Nandī tear the manuscript?',
+        answer: 'So the story goes: Śaṅkara received the hymn on Kailāsa, Nandī snatched it, and only forty-one verses were left in his hand. He composed the other fifty-nine himself. The legend explains quite nicely why the poem has two such different halves.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Can one recite it without initiation?',
+        answer: 'As a hymn, yes. Millions do so. But the mantra hidden in it and the worship of the Śrī-cakra are, by tradition, learnt from a teacher.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Saundarya-laharī', by: 'attributed to Śaṅkara', note: 'One hundred verses, in some copies a few more.' },
+      { name: 'Lakṣmīdharā', by: 'Lakṣmīdhara', note: 'The commentary for the gentler, inward worship.' },
+      { name: 'Lalitā-sahasranāma', by: 'from the Brahmāṇḍa Purāṇa', note: 'Her thousand names, its closest companion.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Saundarya Lahari', href: 'https://en.wikipedia.org/wiki/Saundarya_Lahari' },
+      { text: 'Verse 51 with word meanings (Manblunder)', href: 'https://www.manblunder.com/articlesview/soundarya-lahari-verse-51/' },
+      { text: 'Study: Soundarya Lahari of Shri Shankara (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/soundarya-lahari-of-shri-shankara-study/d/doc1527300.html' },
+      { text: 'Wikipedia: Virai Kaviraja Pandithar (the Tamil version)', href: 'https://en.wikipedia.org/wiki/Virai_Kaviraja_Pandithar' },
+    ],
+  },
+  'tantra-texts/kaula-tantras': {
+    hook: 'The donkey goes naked, the deer lives on leaves, and the fish bathes in the Gaṅgā all day. Are they all yogis? One of the most respected Tantras starts with this joke, and it is deadly serious. Choose a claim.',
+    story: [
+      {
+        figure: 'masks',
+        label: 'The problem',
+        title: 'Religion as a costume',
+        body: 'Ash, matted hair, fasting, loud recitation. The Kulārṇava looks around and sees a great deal of theatre. People argue about scripture as if a lamp could be lit by talking about lamps. Meanwhile life runs away like water from a cracked pot.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'The family of the Goddess',
+        body: 'Kula means family. The Kaulas traced their line to Matsyendra, the Fisherman, who is said to have heard the teaching in the belly of a fish. They met in small circles. People of all castes sat there side by side, and women were honoured as teachers.',
+      },
+      {
+        figure: 'strata',
+        label: 'The new idea',
+        title: 'The body is the temple',
+        body: 'If everything is Śiva and Śakti, nothing can be impure in itself. What binds one person can free another, provided that he knows what he is doing. That is a dangerous sentence, and the texts know it.',
+      },
+      {
+        figure: 'scales',
+        label: 'What happened next',
+        title: 'Admired, feared, rewritten',
+        body: 'Outsiders told horror stories, and some insiders gave them reason to. Many lineages turned the disputed rites into inward ones. In Bengal, probably in the eighteenth century, the Mahānirvāṇa Tantra appeared, much milder and full of good conduct. In 1913 it was the first to reach English readers.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Wanted and mistrusted',
+        points: [
+          { text: 'Rulers wanted the power of the fierce goddesses for war, and at the same time feared for public order.', evidence: 'inferred' },
+          { text: 'The Mahānirvāṇa deals at length with inheritance and marriage. The legal scholar Derrett took it for a work of the time of British courts.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 1,
+        headline: 'Teaching is not for sale',
+        points: [
+          { text: 'The Kulārṇava warns: gurus who take the pupil’s money are many, those who take away his sorrow are few.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Caste stops at the circle',
+        points: [
+          { text: 'While the circle sits, all castes are equal, say the texts. When it breaks up, everybody goes back to his own. So it was freedom for one night, and no revolution.', evidence: 'documented' },
+          { text: 'Women could be initiated and could initiate. How many really did so we do not know.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Thought',
+        weight: 2,
+        headline: 'A doctor’s argument',
+        points: [
+          { text: 'By the very thing through which people fall, they can rise. Physicians too use poison as medicine, in the right dose.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'The five Ms',
+        points: [
+          { text: 'Wine, meat, fish, parched grain and sexual union: a few circles used the real things in strictly guarded rites. Others used substitutes such as coconut water, or took it all inwardly.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Kāmarūpa, Bengal, Kashmir, Kerala',
+        points: [
+          { text: 'Tradition looks for its origin in Kāmarūpa in Assam. Kaula rites are still alive in Bengal, Assam, Nepal and Kerala.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Holiness that was only on the outside',
+        'Rules of purity that shut many people out',
+        'A body regarded as an enemy',
+      ],
+      idea: 'Nothing is impure in itself, and this very body is the temple',
+      changed: [
+        'Small circles without caste, at least for a time',
+        'A strong emphasis on the guru, and on testing him',
+        'A bad reputation which lasts to this day',
+      ],
+    },
+    timeline: {
+      title: 'The family through time',
+      note: 'Hardly any of these texts can be dated precisely.',
+      range: [800, 2000],
+      lives: [
+        { name: 'Matsyendra', from: 880, to: 960, dates: 'c. 9th–10th c.', note: 'Founder, according to tradition' },
+        { name: 'Abhinavagupta', from: 950, to: 1020, dates: 'c. 950–1020', note: 'Put Kaula teaching at the summit' },
+        { name: 'Kulārṇava Tantra', from: 1000, to: 1400, dates: 'c. 11th–14th c.', note: 'Seventeen chapters' },
+        { name: 'Mahānirvāṇa Tantra', from: 1750, to: 1800, dates: 'probably 18th c.', note: 'Bengal' },
+        { name: 'John Woodroffe', from: 1865, to: 1936, dates: '1865–1936', note: 'Judge in Calcutta, “Arthur Avalon”' },
+      ],
+      meanwhile: [
+        { year: 1204, when: 'c. 1204', text: 'Bengal comes under the Turkish sultans' },
+        { year: 1565, when: '1565', text: 'The Kāmākhyā temple is rebuilt' },
+        { year: 1913, when: '1913', text: 'The Mahānirvāṇa in English' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Did they really drink wine and eat meat in worship?',
+        answer: 'Some circles did, and the texts say so openly. But the same texts add: if drinking wine brought perfection, every drunkard would be perfect! Without mastery it is a fall. Many lineages never used the real things at all.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is every guru to be trusted, then?',
+        answer: 'No. The Kulārṇava praises the guru to the skies, and gives a long list of whom to avoid. Teacher and pupil should test each other, for a year if need be. Whoever demands money, silence or your body should not be followed.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is the Mahānirvāṇa a forgery?',
+        answer: 'It says of itself that it is an ancient revelation, but its concerns point to eighteenth-century Bengal. Derrett called it a fabrication of the early British period. Others see in it an honest attempt at reform in the old form.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Kaula-jñāna-nirṇaya', by: 'ascribed to Matsyendra', note: 'One of the oldest Kaula texts.' },
+      { name: 'Kulārṇava Tantra', by: 'no author named', note: 'The ocean of the Kula. Very readable, and often funny.' },
+      { name: 'Mahānirvāṇa Tantra', by: 'no author named', note: 'Worship of the formless Brahman, and rules for daily life.' },
+    ],
+    sources: [
+      { text: 'Kulārṇava Tantra, readings by M. P. Pandit with Woodroffe’s introduction (PDF)', href: 'https://www.holybooks.com/wp-content/uploads/Kularnava-Tantra.pdf' },
+      { text: 'Hinduism Today: Secrets from the Kularnava Tantra', href: 'https://hinduismtoday.com/magazine/july-august-september-2003/2003-07-secrets-from-the-kularnava-tantra/' },
+      { text: 'Indology list on Derrett and the Mahānirvāṇa Tantra', href: 'https://list.indology.info/pipermail/indology/1993-May/000509.html' },
+      { text: 'Wikipedia: Panchamakara', href: 'https://en.wikipedia.org/wiki/Panchamakara' },
     ],
   },
 };
