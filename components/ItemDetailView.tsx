@@ -39,6 +39,12 @@ import WhenTwoMeet from './WhenTwoMeet';
 import MakeAndSweep from './MakeAndSweep';
 import WhoSitsWhere from './WhoSitsWhere';
 import PlanetSquares from './PlanetSquares';
+import DrawYourOwn from './DrawYourOwn';
+import OneLineOrMany from './OneLineOrMany';
+import WishInRice from './WishInRice';
+import PaintedHouse from './PaintedHouse';
+import TenDaysOfFlowers from './TenDaysOfFlowers';
+import WhoIsAtTheDoor from './WhoIsAtTheDoor';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -74,6 +80,12 @@ const GLANCES: Record<string, ReactNode> = {
   'yantra/mandala': <MakeAndSweep />,
   'yantra/vastu-mandala': <WhoSitsWhere />,
   'yantra/ritual-yantras': <PlanetSquares />,
+  'rangoli/rangoli': <DrawYourOwn />,
+  'rangoli/kolam': <OneLineOrMany />,
+  'rangoli/alpana': <WishInRice />,
+  'rangoli/mandana': <PaintedHouse />,
+  'rangoli/pookalam': <TenDaysOfFlowers />,
+  'rangoli/sacred-geometry': <WhoIsAtTheDoor />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

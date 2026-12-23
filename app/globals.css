@@ -5378,6 +5378,82 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .graha-number.is-on { fill: var(--ink); font-weight: 700; }
 .graha-panel { min-height: 11rem; }
 @media (max-width: 800px) { .graha-panel { min-height: 0; } }
+.angan-svg { max-width: 26rem; }
+.angan-wall { fill: var(--gold); fill-opacity: 0.18; stroke: var(--rule-strong); stroke-width: 1; }
+.angan-door { fill: var(--maroon); fill-opacity: 0.8; }
+.angan-garland { fill: none; stroke: var(--gold); stroke-width: 6; stroke-dasharray: 1 7; stroke-linecap: round; }
+.angan-step { fill: var(--rule-strong); }
+.angan-line { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.angan-fill { fill: var(--gold); fill-opacity: 0.6; stroke: var(--maroon); stroke-width: 2; }
+.angan-dot { fill: var(--maroon); }
+.angan-red { fill: var(--maroon); fill-opacity: 0.85; }
+.angan-gold { fill: var(--gold); }
+.angan-white { fill: none; stroke: var(--paper); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.angan-panel { min-height: 14rem; }
+@media (max-width: 800px) { .angan-panel { min-height: 0; } }
+.sakhi-svg { max-width: 28rem; }
+.sakhi-ground { fill: var(--maroon); fill-opacity: 0.12; stroke: var(--rule-strong); stroke-width: 1; }
+.sakhi-petal { fill: var(--maroon); fill-opacity: 0.55; stroke: var(--maroon); stroke-width: 2; }
+.sakhi-dot { fill: var(--gold); }
+.sakhi-lamp { fill: var(--maroon); }
+.sakhi-flame { fill: var(--gold); }
+.sakhi-vine { fill: none; stroke: var(--ac-medieval); stroke-width: 3; stroke-linecap: round; }
+.sakhi-rim { fill: none; stroke: var(--gold); stroke-width: 3.5; stroke-linecap: round; }
+.sakhi-panel { min-height: 9rem; }
+@media (max-width: 800px) { .sakhi-panel { min-height: 0; } }
+.kambi-svg { max-width: 28rem; }
+.kambi-line { fill: none; stroke-width: 0.24; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1.3; animation: kambi-draw 2.6s ease-in-out both; }
+.kambi-line.is-a { stroke: var(--maroon); }
+.kambi-line.is-b { stroke: var(--gold); }
+.kambi-line.is-c { stroke: var(--ac-medieval); }
+.kambi-line.is-d { stroke: var(--ac-classical); }
+.kambi-dot { fill: var(--ink); }
+@keyframes kambi-draw { from { stroke-dashoffset: 1.3; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .kambi-line { animation: none; } }
+.kambi-panel { min-height: 11rem; }
+@media (max-width: 800px) { .kambi-panel { min-height: 0; } }
+.vratam-svg { max-width: 26rem; }
+.vratam-earth { fill: var(--maroon); fill-opacity: 0.88; }
+.vratam-line { fill: none; stroke: var(--paper); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.vratam-fill { fill: var(--paper); }
+.vratam-dot { fill: var(--paper); }
+.vratam-panel { min-height: 12rem; }
+@media (max-width: 800px) { .vratam-panel { min-height: 0; } }
+.ghar-svg { max-width: 32rem; }
+.ghar-roof { fill: var(--gold); fill-opacity: 0.45; stroke: var(--maroon); stroke-width: 1.5; }
+.ghar-wall { fill: var(--maroon); fill-opacity: 0.75; }
+.ghar-floor { fill: var(--maroon); fill-opacity: 0.6; }
+.ghar-door { fill: var(--ink); fill-opacity: 0.75; }
+.ghar-bin { fill: var(--gold); fill-opacity: 0.8; stroke: var(--maroon); stroke-width: 1.5; }
+.ghar-art path { fill: none; stroke: var(--paper); stroke-width: 1.6; stroke-opacity: 0.55; stroke-linecap: round; stroke-linejoin: round; }
+.ghar-art.is-on path { stroke-width: 3; stroke-opacity: 1; }
+.ghar-panel { min-height: 13rem; }
+@media (max-width: 800px) { .ghar-panel { min-height: 0; } }
+.phulkhi-svg { max-width: 28rem; }
+.phulkhi-ring { stroke: var(--paper); stroke-width: 1; }
+.phulkhi-ring.is-white { fill: var(--paper-elev); stroke: var(--rule-strong); }
+.phulkhi-ring.is-gold { fill: var(--gold); }
+.phulkhi-ring.is-maroon { fill: var(--maroon); }
+.phulkhi-ring.is-leaf { fill: var(--ac-medieval); }
+.phulkhi-petal { fill: var(--paper); fill-opacity: 0.45; }
+.phulkhi-guest { fill: var(--ac-modern); stroke: var(--paper); stroke-width: 1.5; stroke-linejoin: round; }
+.phulkhi-panel { min-height: 11rem; }
+@media (max-width: 800px) { .phulkhi-panel { min-height: 0; } }
+.umbar-svg { max-width: 32rem; }
+.umbar-out { fill: var(--gold); fill-opacity: 0.14; }
+.umbar-in { fill: var(--maroon); fill-opacity: 0.16; }
+.umbar-post { fill: var(--gold); fill-opacity: 0.75; stroke: var(--maroon); stroke-width: 1.5; }
+.umbar-sill { fill: var(--maroon); }
+.umbar-lamp { fill: var(--maroon); }
+.umbar-gold { fill: var(--gold); }
+.umbar-line { fill: none; stroke: var(--maroon); stroke-width: 3; stroke-linecap: round; }
+.umbar-figure { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.umbar-pupil { fill: var(--ink); }
+.umbar-way { fill: none; stroke: var(--ac-medieval); stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; stroke-linejoin: round; }
+.umbar-way.is-stopped { stroke: var(--ac-modern); }
+.umbar-label { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 13px; }
+.umbar-panel { min-height: 12rem; }
+@media (max-width: 800px) { .umbar-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
