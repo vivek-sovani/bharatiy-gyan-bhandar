@@ -5335,6 +5335,49 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .srichakra-bindu.is-on { fill: var(--maroon); }
 .srichakra-panel { min-height: 13rem; }
 @media (max-width: 800px) { .srichakra-panel { min-height: 0; } }
+.yugma-svg { max-width: 24rem; }
+.yugma-shiva, .yugma-shakti { stroke-width: 3; stroke-linejoin: round; transition: transform 0.7s ease; }
+.yugma-shiva { fill: var(--gold); fill-opacity: 0.45; stroke: var(--gold); }
+.yugma-shakti { fill: var(--maroon); fill-opacity: 0.45; stroke: var(--maroon); }
+.yugma-spark { fill: var(--ink); }
+.yugma-panel { min-height: 12rem; }
+@media (max-width: 800px) { .yugma-panel { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .yugma-shiva, .yugma-shakti { transition: none; } }
+.mandal-svg { max-width: 28rem; }
+.mandal-ground { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1; }
+.mandal-cord { fill: none; stroke: var(--gold); stroke-width: 1.2; }
+.mandal-wall { fill: none; stroke: var(--maroon); stroke-width: 2; }
+.mandal-palace { fill: none; stroke: var(--maroon); stroke-width: 2.5; stroke-linejoin: round; }
+.mandal-palace.is-on { fill: var(--gold); fill-opacity: 0.3; }
+.mandal-tone-a { fill: var(--gold); fill-opacity: 0.75; }
+.mandal-tone-b { fill: var(--maroon); fill-opacity: 0.75; }
+.mandal-tone-c { fill: var(--paper); }
+.mandal-tone-d { fill: var(--ink); fill-opacity: 0.55; }
+.mandal-core { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 2; }
+.mandal-petal { fill: var(--gold); stroke: var(--maroon); stroke-width: 1; }
+.mandal-guest { fill: var(--maroon); }
+.mandal-friend { fill: var(--gold); stroke: var(--maroon); stroke-width: 1.5; }
+.mandal-heap { fill: var(--gold); fill-opacity: 0.7; stroke: var(--maroon); stroke-width: 1.5; }
+.mandal-trail { fill: none; stroke: var(--gold); stroke-width: 5; stroke-opacity: 0.35; stroke-linecap: round; }
+.mandal-panel { min-height: 14rem; }
+@media (max-width: 800px) { .mandal-panel { min-height: 0; } }
+.vastu-svg { max-width: 28rem; }
+.vastu-plot { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 3; }
+.vastu-grid { fill: none; stroke: var(--rule-strong); stroke-width: 1; }
+.vastu-seat { fill: var(--gold); fill-opacity: 0.5; }
+.vastu-man { fill: none; stroke: var(--maroon); stroke-width: 5; stroke-opacity: 0.35; stroke-linecap: round; stroke-linejoin: round; }
+.vastu-label { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 13px; }
+.vastu-god { fill: var(--ink); font-family: var(--font-deva); font-size: 22px; font-weight: 600; }
+.vastu-panel { min-height: 14rem; }
+@media (max-width: 800px) { .vastu-panel { min-height: 0; } }
+.graha-svg { max-width: 24rem; }
+.graha-frame { fill: none; stroke: var(--maroon); stroke-width: 3; }
+.graha-cell { fill: var(--paper-elev); stroke: var(--maroon); stroke-width: 1.5; }
+.graha-cell.is-on { fill: var(--gold); fill-opacity: 0.55; }
+.graha-number { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 34px; }
+.graha-number.is-on { fill: var(--ink); font-weight: 700; }
+.graha-panel { min-height: 11rem; }
+@media (max-width: 800px) { .graha-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

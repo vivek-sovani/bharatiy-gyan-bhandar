@@ -6036,4 +6036,573 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'S. Kak: Time, space and structure in ancient India', href: 'https://arxiv.org/pdf/0903.3252' },
     ],
   },
+  'yantra/bindu-trikona': {
+    hook: 'One triangle points up, the other down. Bring them closer, step by step. On the way you will meet a drum, a secret room and a star.',
+    story: [
+      {
+        figure: 'senses',
+        label: 'The problem',
+        title: 'Draw something that has no size',
+        body: 'Take the sharpest pencil and make a dot. It has a width, however small. So it is not a real point, for that has neither length nor breadth. Philosophers had the same trouble with the beginning of the world. How do you show what has no parts?',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'Grammarians of form',
+        body: 'As Pāṇini reduced language to a few sounds and rules, so the Tantric teachers reduced the diagram to a few shapes: point, triangle, circle, petal, square. Whoever knows these can read almost any yantra.',
+      },
+      {
+        figure: 'balance',
+        label: 'The new idea',
+        title: 'Three is the smallest house',
+        body: 'With one line you can enclose nothing, and with two straight lines nothing either. Only three make a room with an inside and an outside. So the triangle became the sign of the womb, of the first “inside” in the world.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'From altar to canvas',
+        body: 'The painter S. H. Raza remembered a point which his schoolteacher had drawn on the wall for a restless boy to look at. Decades later, in Paris, it became the black sun of his pictures. He called it Bindu.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'Hardly any',
+        points: [
+          { text: 'The alphabet of shapes needed no royal order. It was spread by teachers and craftsmen.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Craft',
+        weight: 1,
+        headline: 'Almost free of charge',
+        points: [
+          { text: 'A finger and some flour will do. Few arts begin with so little.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'Man and woman in one figure',
+        points: [
+          { text: 'The down-pointing triangle is called yoni in the texts, quite openly. The female is not an ornament here but the source.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Geometry and grammar',
+        weight: 3,
+        headline: 'A small set, endless figures',
+        points: [
+          { text: 'Fire altars in the shape of triangles and double triangles are already measured out in the Śulba-sūtras.', evidence: 'documented' },
+          { text: 'Bindu is also the name of the dot in writing: that of the nasal ṁ, and in oṁ.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Śiva and Śakti',
+        points: [
+          { text: 'Upward is generally read as Śiva and fire, downward as Śakti and water. Some schools read certain figures differently.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Where the triangle is a place',
+        points: [
+          { text: 'At Kāmākhyā in Assam the Goddess is worshipped not as an image but as a cleft in the rock, moist from a spring.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'How do you show a beginning without parts?',
+        'How do you show two that are one?',
+        'Signs that everybody can draw',
+      ],
+      idea: 'A point, a triangle and its mirror image are enough to tell the story of creation',
+      changed: [
+        'An alphabet for all yantras',
+        'The female as origin, drawn in one stroke',
+        'A motif in modern art',
+      ],
+    },
+    timeline: {
+      title: 'The triangle and the point',
+      note: 'The early bars are rough estimates.',
+      range: [-800, 2020],
+      lives: [
+        { name: 'Triangular fire altars', from: -800, to: -200, dates: 'c. 800–200 BCE', note: 'In the Śulba-sūtras' },
+        { name: 'Bindu in Tantra', from: 700, to: 1300, dates: 'c. 8th–13th c.', note: 'The point as origin of sound and world' },
+        { name: 'Kāma-kalā-vilāsa', from: 1000, to: 1300, dates: 'c. 11th–13th c.', note: 'The point swells into a triangle' },
+        { name: 'S. H. Raza', from: 1922, to: 2016, dates: '1922–2016', note: 'Painter of the Bindu' },
+      ],
+      meanwhile: [
+        { year: -300, when: 'c. 300 BCE', text: 'Euclid: “A point is that which has no part”' },
+        { year: 628, when: '628', text: 'Brahmagupta calculates with zero' },
+        { year: 1948, when: '1948', text: 'The flag of Israel, with the same star' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Is it the same star as the Jewish one?',
+        answer: 'The form is the same, the history a different one. Two triangles across each other are an obvious figure, and many peoples have drawn it. In India it is called ṣaṭkoṇa, “six-cornered”, and belongs to Śiva and Śakti, or to Kārttikeya with his six faces.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Did the bindu lead to the zero?',
+        answer: 'A dot was in fact used to write zero, for example in the Bakhshālī manuscript. The idea of an “empty” that is full of possibilities was also at home here. But that the one came from the other cannot be shown.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Does the bindu mean the Big Bang?',
+        answer: 'It is a beautiful comparison and no more. Physicists speak of density and temperature. The Tantras speak of consciousness, which turns towards itself. They were asking about something else.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Kāma-kalā-vilāsa', by: 'Puṇyānanda', note: 'How the point becomes a triangle, and the triangle the world.' },
+      { name: 'Yoginī-hṛdaya', by: 'no author named', note: 'The inner meaning of the Śrī-cakra.' },
+      { name: 'Śulba-sūtras', by: 'Baudhāyana and others', note: 'Altars in triangle form, praüga.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Bindu (symbol)', href: 'https://en.wikipedia.org/wiki/Bindu_(symbol)' },
+      { text: 'Wikipedia: Shatkona', href: 'https://en.wikipedia.org/wiki/Shatkona' },
+      { text: 'Wikipedia: S. H. Raza', href: 'https://en.wikipedia.org/wiki/S._H._Raza' },
+      { text: 'Wikipedia: Kamakhya Temple', href: 'https://en.wikipedia.org/wiki/Kamakhya_Temple' },
+    ],
+  },
+  'yantra/mandala': {
+    hook: 'Days of work, grain by grain. And at the end comes the broom. Build a maṇḍala in six stages, and do not skip the last one.',
+    story: [
+      {
+        figure: 'climb',
+        label: 'The problem',
+        title: 'How do you visit a god?',
+        body: 'Kings lived in palaces with walls, gates and guards, and a visitor had to pass through all of them. Surely a deity did not live more humbly. But where was this palace, and how could a pupil be led into it?',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'Teachers, pupils, painters',
+        body: 'From about the sixth century on, Śaiva, Vaiṣṇava and Buddhist teachers drew such palaces on the ground for initiations. They borrowed freely from one another. The Buddhist form went over the mountains to Tibet, and to China and Japan.',
+      },
+      {
+        figure: 'strata',
+        label: 'The new idea',
+        title: 'A house that you build in your mind',
+        body: 'The drawing is a ground plan. The practitioner raises it inwardly into a palace with storeys, jewels and inhabitants, till they can walk about in it with closed eyes. And then lets it dissolve again. The outer sand is only the first lesson.',
+      },
+      {
+        figure: 'drop',
+        label: 'What happened next',
+        title: 'Sand for the river',
+        body: 'Tibetan monks still make maṇḍalas out of coloured sand, and since the 1980s in museums and universities all over the world. After days of work they sweep them up. The sand is given to flowing water, so that the blessing travels on.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 3,
+        headline: 'Heaven has a royal court',
+        points: [
+          { text: 'The central deity rules like an emperor, with ministers and guardians at the gates. The model was the royal court of the time.', evidence: 'inferred' },
+          { text: 'Kings themselves received initiation in a maṇḍala, and it raised their standing.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and craft',
+        weight: 2,
+        headline: 'Powdered jewels, or rice',
+        points: [
+          { text: 'For the rich the texts permit powdered gems. Others use rice flour, turmeric, brick dust and charcoal.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 2,
+        headline: 'Blindfold and flower',
+        points: [
+          { text: 'The pupil enters blindfolded and throws a flower. It decides the new name or the deity, not birth or purse.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Geometry and memory',
+        weight: 2,
+        headline: 'A palace as a memory aid',
+        points: [
+          { text: 'Dozens or even hundreds of figures can be remembered, if each has a fixed place, a colour and a direction.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'Hindu and Buddhist side by side',
+        points: [
+          { text: 'Centre, gates and circles of companions are found in both. Only the names and the teaching differ.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'Monasteries as maṇḍalas',
+        points: [
+          { text: 'Tabo in Spiti, Borobudur in Java and Samye in Tibet are often understood as maṇḍalas one can walk in.', evidence: 'debated' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Initiations needed a space of their own',
+        'Royal courts gave a picture of order',
+        'Many deities had to be brought into one whole',
+      ],
+      idea: 'Draw the deity’s palace on the ground, enter it, and let it go again',
+      changed: [
+        'An art which reaches from Tamil Nadu to Japan',
+        'Meditation as an inner building site',
+        'The word “mandala” in all the world’s languages',
+      ],
+    },
+    timeline: {
+      title: 'A palace travels',
+      note: 'The dates of the early texts are approximate.',
+      range: [400, 2020],
+      lives: [
+        { name: 'Śaiva and Vaiṣṇava initiation maṇḍalas', from: 500, to: 1200, dates: 'from c. 6th c.', note: 'In Tantras and Āgamas' },
+        { name: 'Buddhist maṇḍalas in India', from: 600, to: 1200, dates: 'c. 7th–12th c.', note: 'Nālandā, Vikramaśīla' },
+        { name: 'In Japan', from: 806, to: 2020, dates: 'from 806', note: 'Kūkai brings them from China' },
+        { name: 'In Tibet', from: 800, to: 2020, dates: 'from c. 8th c.', note: 'Painted and in sand' },
+      ],
+      meanwhile: [
+        { year: 996, when: '996', text: 'Tabo monastery founded in Spiti' },
+        { year: 1100, when: 'c. 1100', text: 'Niṣpanna-yogāvalī describes 26 maṇḍalas' },
+        { year: 1988, when: '1988', text: 'Sand maṇḍala in a New York museum' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Why is something so beautiful destroyed?',
+        answer: 'Because it was never meant as a picture. It was a seat for a guest, and the guest has left. In the Buddhist reading there is a further lesson: whatever is put together comes apart again. The makers do not merely say so, they practise it.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Are colouring-book mandalas the same thing?',
+        answer: 'They use the round form and leave out deity, rite and teacher. The idea that drawing circles calms a person goes back in the West to C. G. Jung. It is a modern use, and nothing speaks against it. It just isn’t an initiation.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is the maṇḍala Buddhist or Hindu?',
+        answer: 'The word is already in the Ṛgveda, whose ten books are called maṇḍalas. The ritual diagram developed in both traditions at about the same time and with much exchange. Who borrowed what from whom is still being discussed.',
+        evidence: 'debated',
+      },
+    ],
+    texts: [
+      { name: 'Mañjuśrī-mūla-kalpa', by: 'no author named', note: 'An early Buddhist description of a great maṇḍala.' },
+      { name: 'Niṣpanna-yogāvalī', by: 'Abhayākaragupta', note: 'Twenty-six maṇḍalas, deity by deity.' },
+      { name: 'Tantrāloka, chapter 31', by: 'Abhinavagupta', note: 'How to construct maṇḍalas, among them the trident and lotus.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Sand mandala', href: 'https://en.wikipedia.org/wiki/Sand_mandala' },
+      { text: 'MIT News: Tibetan monks create a sand mandala', href: 'https://news.mit.edu/2004/mandala-0310' },
+      { text: 'Wikipedia: Mandala', href: 'https://en.wikipedia.org/wiki/Mandala' },
+    ],
+  },
+  'yantra/vastu-mandala': {
+    hook: 'A giant lies face down under your house, with a god sitting on every limb. So the tradition tells it. Go from square to square and ask: who lives here, and what belongs in this place?',
+    story: [
+      {
+        figure: 'polygon',
+        label: 'The problem',
+        title: 'An empty plot',
+        body: 'Before the first brick is laid, a hundred questions wait. Where does the door go, where the fire, where the water? Every family would quarrel over it and every mason begin afresh. A rule was needed that could be carried in the head.',
+      },
+      {
+        figure: 'lineage',
+        label: 'The people',
+        title: 'The astronomer and the masons',
+        body: 'In the sixth century Varāhamihira of Ujjain, an astronomer, also wrote about houses, wells and temples. The master-builders, the sthapatis, had their own manuals, such as the Mayamata in the south. Much of it passed only from father to son.',
+      },
+      {
+        figure: 'surrounded',
+        label: 'The new idea',
+        title: 'The giant and the forty-five gods',
+        body: 'Once a being blocked earth and sky, the story goes. The gods threw it down and sat on it, each on the limb they had seized. There they are sitting still. So everyone remembers who is where: a plan which one tells instead of drawing it.',
+      },
+      {
+        figure: 'garland',
+        label: 'What happened next',
+        title: 'From sixty-four squares to an industry',
+        body: 'Temples were laid out on such grids, and many an old house with its courtyard follows the same idea. In the 1990s vāstu became big business in the cities. Not everything sold there under this name can be found in the old books.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 2,
+        headline: 'Cities on a grid',
+        points: [
+          { text: 'The books also plan forts and capitals, with the palace and each trade in its own quarter.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 2,
+        headline: 'A guild’s knowledge',
+        points: [
+          { text: 'A shared plan let priest, mason and carpenter work together on a site for years.', evidence: 'inferred' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Different houses for different castes',
+        points: [
+          { text: 'The old texts prescribe size, soil and direction separately for each varṇa. That is part of the tradition too, and it should not be hushed up.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Sun, wind and measure',
+        weight: 3,
+        headline: 'Experience in the form of a myth',
+        points: [
+          { text: 'True east was found with a peg and its shadow. The texts explain how.', evidence: 'documented' },
+          { text: 'Some rules fit the climate of north and west India well. The books themselves give gods as the reason, not the weather.', evidence: 'debated' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'An offering for each',
+        points: [
+          { text: 'Before building, all the deities of the grid receive their share. The vāstu-śānti at a housewarming has its roots here.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 2,
+        headline: 'First ask the soil',
+        points: [
+          { text: 'Dig a pit and fill it up again with the same earth. If some is left over, the ground is good. If there is too little, look for another place.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Masons who could not carry plans on paper',
+        'Fire, water and grain under one roof',
+        'Fear of disturbing the earth',
+      ],
+      idea: 'Tell the plan as a story: a giant, and a god on each of his limbs',
+      changed: [
+        'Temples whose ground plan is itself a sacred figure',
+        'The open courtyard in the heart of the house',
+        'Vāstu-śānti, and a modern market of advice',
+      ],
+    },
+    timeline: {
+      title: 'Building with gods',
+      note: 'The dates of many manuals are uncertain.',
+      range: [-1000, 2020],
+      lives: [
+        { name: 'House rites in the Gṛhya-sūtras', from: -600, to: -200, dates: 'c. 600–200 BCE', note: 'Vāstoṣpati, lord of the house' },
+        { name: 'Bṛhat-saṃhitā', from: 505, to: 587, dates: '6th c.', note: 'Varāhamihira on 81 and 64 squares' },
+        { name: 'Mayamata, Mānasāra', from: 800, to: 1200, dates: 'c. 9th–12th c.', note: 'Manuals of the southern builders' },
+        { name: 'Vāstu as a profession', from: 1990, to: 2020, dates: 'since the 1990s', note: 'Consultants, books, apps' },
+      ],
+      meanwhile: [
+        { year: -25, when: 'c. 25 BCE', text: 'Vitruvius in Rome also advises on sun and wind' },
+        { year: 500, when: 'c. 500', text: 'Early stone temples, such as Deogarh' },
+        { year: 1727, when: '1727', text: 'Jaipur is laid out on a grid' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Does a kitchen in the “wrong” corner bring misfortune?',
+        answer: 'There is no evidence for that. What does matter is light, air, dry walls and short distances. The old rules served some of these in their own climate. If your kitchen has a good window, there is no need to tear down a wall.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Was every temple built on this grid?',
+        answer: 'The texts say it should be. Measurements show good agreement in some temples, while in others the masons went their own way. Stella Kramrisch made the grid famous. Later scholars are more cautious.',
+        evidence: 'debated',
+      },
+      {
+        claim: 'Is it the same as Feng Shui?',
+        answer: 'Both ask how a house should sit in its surroundings, and there the likeness ends. Vāstu works with a square, fixed directions and deities. Feng Shui works with the flow of qi, with hills and water. Even the favoured directions differ.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Bṛhat-saṃhitā, chapter 53', by: 'Varāhamihira', note: 'The house, the grid and the test of the soil.' },
+      { name: 'Mayamata', by: 'attributed to Maya', note: 'A southern builder’s manual.' },
+      { name: 'Matsya-purāṇa, ch. 252 ff.', by: 'no author named', note: 'Tells the myth of the Vāstu-puruṣa.' },
+    ],
+    sources: [
+      { text: 'The Vāstu tradition in Hinduism (Mahavidya)', href: 'https://mahavidya.ca/2015/06/26/the-vastu-tradition-in-hinduism/' },
+      { text: 'Wikipedia: Vastu shastra', href: 'https://en.wikipedia.org/wiki/Vastu_shastra' },
+      { text: 'Architectural data in the Purāṇas (Wisdom Library)', href: 'https://www.wisdomlib.org/hinduism/essay/architectural-data-in-the-puranas/d/doc1460130.html' },
+    ],
+  },
+  'yantra/ritual-yantras': {
+    hook: 'Nine numbers in a square. Add them across, down or slantwise, and the sum is always the same. Such a square hangs in many homes as the yantra of a planet. Choose one and do the sums.',
+    story: [
+      {
+        figure: 'cloud',
+        label: 'The problem',
+        title: 'The fear of what is coming',
+        body: 'A child is ill, the shop is running badly, a journey lies ahead. The great philosophies have little to say about that. But people wanted something they could hold in their hands, today.',
+      },
+      {
+        figure: 'limbs',
+        label: 'The people',
+        title: 'The village priest, the grandmother, the goldsmith',
+        body: 'The priest draws the figure, the goldsmith makes the little case, and grandmother ties it round the child’s neck. All faiths took part. Muslim amulets with number squares and Hindu yantras lay side by side in the same bazaar.',
+      },
+      {
+        figure: 'scales',
+        label: 'The new idea',
+        title: 'Order as protection',
+        body: 'What frightens us is disorder. In the number square everything balances, whichever way you add. Perhaps that is the reason why such figures seemed powerful in China, in Arab lands and here: chaos has no foothold in them.',
+      },
+      {
+        figure: 'rediscovery',
+        label: 'What happened next',
+        title: 'From amulet to algebra',
+        body: 'Mathematicians liked the squares too. In 1356 Nārāyaṇa Paṇḍita devoted a whole chapter to them and gave rules by which one can construct as many as one wishes. What began as a charm became a branch of mathematics.',
+      },
+    ],
+    forces: [
+      {
+        id: 'political',
+        label: 'Kings and power',
+        weight: 1,
+        headline: 'Amulets for the battlefield',
+        points: [
+          { text: 'Shirts and armour with prayers and number squares have survived from the time of the sultans and the Mughals.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'economic',
+        label: 'Wealth and trade',
+        weight: 3,
+        headline: 'A market of hope',
+        points: [
+          { text: 'Yantras are sold at temples, in the bazaar and now on the internet. Whoever sells fear and the remedy together earns well.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'social',
+        label: 'Society',
+        weight: 3,
+        headline: 'Mothers and children',
+        points: [
+          { text: 'The amulet round a child’s neck is found among Hindus, Muslims, Jains and Christians in India.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'scientific',
+        label: 'Numbers',
+        weight: 3,
+        headline: 'Bhadra-gaṇita',
+        points: [
+          { text: 'Varāhamihira used a square of numbers in the sixth century for mixing perfumes. Any four that add up right give a good scent.', evidence: 'documented' },
+          { text: 'A four-by-four square is carved in a Jain temple at Khajuraho. Each line there gives 34.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'ritual',
+        label: 'Belief and tradition',
+        weight: 3,
+        headline: 'A syllable in the middle',
+        points: [
+          { text: 'In the middle of a deity’s yantra stands the seed-syllable, such as gaṁ for Gaṇeśa. It is the deity in one sound.', evidence: 'documented' },
+        ],
+      },
+      {
+        id: 'land',
+        label: 'Place',
+        weight: 1,
+        headline: 'At the threshold',
+        points: [
+          { text: 'Yantras are put up at doors, over shop counters and in vehicles, wherever something comes in or goes out.', evidence: 'documented' },
+        ],
+      },
+    ],
+    chain: {
+      pressures: [
+        'Illness and worry without remedy',
+        'Belief in the influence of planets',
+        'Delight in numbers that come out even',
+      ],
+      idea: 'A small, orderly figure on the body, against the great disorder outside',
+      changed: [
+        'A yantra for each planet and each deity',
+        'A chapter of Indian mathematics',
+        'A trade that lives on hope, and sometimes on fear',
+      ],
+    },
+    timeline: {
+      title: 'Charms and numbers',
+      note: 'The amulets themselves seldom survive, so the beginnings are uncertain.',
+      range: [-1000, 2020],
+      lives: [
+        { name: 'Amulets in the Atharvaveda', from: -1000, to: -600, dates: 'before c. 600 BCE', note: 'Made of wood, roots and gold' },
+        { name: 'Number squares in India', from: 550, to: 1356, dates: 'from 6th c.', note: 'From Varāhamihira to Nārāyaṇa' },
+        { name: 'Yantras for each purpose', from: 900, to: 2020, dates: 'from c. 10th c.', note: 'Handbooks and bazaar' },
+      ],
+      meanwhile: [
+        { year: -100, when: 'c. 1st c. BCE or CE', text: 'The Luoshu square known in China' },
+        { year: 1356, when: '1356', text: 'Nārāyaṇa Paṇḍita’s Gaṇita-kaumudī' },
+        { year: 1514, when: '1514', text: 'Dürer hides a square of 34 in an engraving' },
+      ],
+    },
+    claims: [
+      {
+        claim: 'Does a yantra change the influence of a planet?',
+        answer: 'It has never been shown that planets steer our fortunes, nor that copper could divert them. What an amulet can do is to give courage, or remind the wearer that somebody cares. It is no substitute for a doctor.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Is magic in the number square?',
+        answer: 'It is arithmetic. Take 1 to 9, put 5 in the middle, and set numbers opposite each other that make 10. There is only one such square, if you do not count turning and mirroring. That is exactly what makes it so satisfying.',
+        evidence: 'documented',
+      },
+      {
+        claim: 'Do all books give the same numbers for the planets?',
+        answer: 'No. The principle is the same, but the arrangement differs from book to book. The series shown here, which counts on by one from planet to planet, is the one most often printed today.',
+        evidence: 'documented',
+      },
+    ],
+    texts: [
+      { name: 'Bṛhat-saṃhitā, chapter on perfumes', by: 'Varāhamihira', note: 'A number square for blending scents.' },
+      { name: 'Gaṇita-kaumudī', by: 'Nārāyaṇa Paṇḍita', note: '1356. The last chapter deals with number squares.' },
+      { name: 'Mantra-mahodadhi', by: 'Mahīdhara', note: '1588. Mantras and yantras for every deity.' },
+    ],
+    sources: [
+      { text: 'MacTutor: Nārāyaṇa Paṇḍita', href: 'https://mathshistory.st-andrews.ac.uk/Biographies/Narayana/' },
+      { text: 'Wikipedia: Ganita Kaumudi', href: 'https://en.wikipedia.org/wiki/Ganita_Kaumudi' },
+      { text: 'The Khajuraho magic square (arXiv)', href: 'https://arxiv.org/pdf/1011.0451' },
+      { text: 'Mystical mathematics of the planets (Jain University)', href: 'https://cahc.jainuniversity.ac.in/assets/ijhs/Vol1_2005_03_MYSTICAL%20MATHEMATICS%20IN%20ANCIENT%20PLANETS.pdf' },
+    ],
+  },
 };

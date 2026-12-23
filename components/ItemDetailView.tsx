@@ -35,6 +35,10 @@ import EightGlances from './EightGlances';
 import WhoIsAYogi from './WhoIsAYogi';
 import OneWordFiveMachines from './OneWordFiveMachines';
 import NineStepsInward from './NineStepsInward';
+import WhenTwoMeet from './WhenTwoMeet';
+import MakeAndSweep from './MakeAndSweep';
+import WhoSitsWhere from './WhoSitsWhere';
+import PlanetSquares from './PlanetSquares';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -66,6 +70,10 @@ const GLANCES: Record<string, ReactNode> = {
   'tantra-texts/kaula-tantras': <WhoIsAYogi />,
   'yantra/yantra': <OneWordFiveMachines />,
   'yantra/sri-yantra': <NineStepsInward />,
+  'yantra/bindu-trikona': <WhenTwoMeet />,
+  'yantra/mandala': <MakeAndSweep />,
+  'yantra/vastu-mandala': <WhoSitsWhere />,
+  'yantra/ritual-yantras': <PlanetSquares />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 
