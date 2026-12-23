@@ -8,7 +8,17 @@ import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import SeasonWheel from './SeasonWheel';
 import TopicWorld from './TopicWorld';
+import HowManyHeads from './HowManyHeads';
+import TwentyTwoSteps from './TwentyTwoSteps';
+import ArmyFromAbove from './ArmyFromAbove';
 import { useLanguage } from '@/lib/LanguageContext';
+
+const GLANCE: Record<string, React.ReactNode> = {
+  ayurveda: <SeasonWheel />,
+  sthapatyaveda: <HowManyHeads />,
+  gandharvaveda: <TwentyTwoSteps />,
+  dhanurveda: <ArmyFromAbove />,
+};
 
 export default function UpavedaDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
@@ -63,8 +73,8 @@ export default function UpavedaDetail({ id }: { id: string }) {
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'शाखा व अंग विभाग' : 'Branches & Disciplines'}</div>
-              <h2>{lang === 'mr' ? `${data.title} चे प्रमुख पैलू` : `Key Aspects of ${data.title}`}</h2>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'विभाग' : 'Parts'}</div>
+              <h2>{lang === 'mr' ? `${data.title}: मुख्य भाग` : `The parts of ${data.title}`}</h2>
             </div>
           </div>
           <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
@@ -90,8 +100,8 @@ export default function UpavedaDetail({ id }: { id: string }) {
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'मूलभूत संकल्पना' : 'Key Concepts'}</div>
-              <h2>{lang === 'mr' ? 'महत्त्वाच्या संकल्पना व व्याख्या' : 'Core Philosophical & Technical Concepts'}</h2>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'संकल्पना' : 'Key Concepts'}</div>
+              <h2>{lang === 'mr' ? 'माहीत असावेत असे शब्द' : 'Words worth knowing'}</h2>
             </div>
           </div>
 
@@ -158,7 +168,7 @@ export default function UpavedaDetail({ id }: { id: string }) {
       {context ? (
         <TopicWorld
           ctx={context}
-          glance={id === 'ayurveda' ? <SeasonWheel /> : undefined}
+          glance={GLANCE[id]}
           source={openingVerse}
           working={working}
           workingLabel={lang === 'mr' ? 'शाखा व संकल्पना' : 'Branches & concepts'}

@@ -410,71 +410,109 @@ A whole language in about four thousand such rules. The work is some two and a h
 
   '/living-knowledge/charaka-medicine/': {
     mr: {
-      title: 'चरक: वैद्याची आचारसंहिता',
-      tagline: 'उपचार हे निरीक्षणावर उभे राहिले, आणि वैद्यासाठी नैतिकतेचा आराखडा तयार झाला.',
-      body: `रुग्णाला तपासायचं कसं? रोगाचं नाव कसं ठरवायचं? आणि वैद्याने कसं वागायचं? या तिन्ही प्रश्नांना *चरकसंहिता* उत्तर देते. ही आयुर्वेदातील अंतर्गत चिकित्सेचा (*कायचिकित्सा*) पाया आहे. मूळ ग्रंथ अग्निवेशांचा, तो चरकांनी पुन्हा संपादित केला आणि पुढे दृढबलाने पूर्ण केला, अशी परंपरा आहे.
+      title: 'चरकाचे वैद्यक',
+      tagline: 'बरे व्हायला चौघे लागतात. चौथा कोण?',
+      body: `घरी कोणी आजारी पडलं, की आपण म्हणतो, "डॉक्टर करतील बरं!" 👩‍⚕️
 
-चरक सांगतात की उपचाराचे चार आधार आहेत: *वैद्य, औषध, रुग्ण* आणि *परिचारक*. यातला एकही कमजोर असला तर उपचार अपूर्ण.
+*चरक* मात्र म्हणतो: थांबा, बरं व्हायला *चौघं* लागतात. खाटेच्या चार पायांसारखे:
 
-वैद्यासाठी त्यांची शिकवण अशी: गरीब असो वा श्रीमंत, सर्वांवर उपचार करावेत, ज्ञानाचा वापर कोणाला इजा करण्यासाठी करू नये, आणि रुग्णाची गुपितं जपावीत.
+1️⃣ *वैद्य:* शिकलेला, अनुभवी, कुशल, स्वच्छ
+2️⃣ *औषध:* भरपूर, लागू पडणारं, ताजं
+3️⃣ *सेवा करणारा:* रात्री जागणारा, मायाळू
+4️⃣ आणि… *तुम्ही स्वतः!* 😮
 
-काही आश्चर्यकारक: ही संहिता आठव्या शतकात अरबीत भाषांतरित झाली, आणि तिचा इस्लामी वैद्यकावर मोठा प्रभाव पडला. चरक, सुश्रुत आणि अष्टांगहृदय मिळून आयुर्वेदाची *बृहत्त्रयी* मानली जाते.
+हो, रोगीसुद्धा! त्याचं काम:
+🔸 सांगितलेलं लक्षात ठेवणं
+🔸 ते *पाळणं*
+🔸 धीर न सोडणं
+🔸 काय होतंय ते नीट सांगणं
 
-आजही आयुर्वेद वैद्य याच ग्रंथाचा अभ्यास करतात.`,
-      thought: 'तुमच्या डॉक्टरकडून तुम्हाला औषधाइतकंच कोणतं वागणं हवं वाटतं?',
+डॉक्टरांनी पाच दिवसांचं औषध दिलं, आणि आपण दोन दिवसांत थांबवलं. चौथा पाय मोडला! 😅
+
+आणि तिसरा पाय? आजारपणात रात्री उशाशी बसलेली आई आठवा. चरकाने तिला वैद्याच्या बरोबरीने मोजलंय. ❤️
+
+(आजार गंभीर असेल, तर आधी डॉक्टरकडे. हे चरकालाही पटलं असतं!)`,
+      thought: 'तुमच्या आजारपणात उशाशी कोण बसलं होतं? त्यांना आज एक फोन करायचा का?',
     },
     en: {
-      title: 'Charaka: A Physician’s Code',
-      tagline: 'Treatment built on observation, and a code of ethics for the one who treats.',
-      body: `How do you examine a patient? How do you name a disease? How should a physician behave? The *Charaka Saṃhitā* answers all three. It is the foundation of Āyurvedic internal medicine (*kāya-cikitsā*). The original text is attributed to the sage Agniveśa; Charaka revised it, and Dṛḍhabala later completed it.
+      title: 'Caraka’s Medicine',
+      tagline: 'Getting well takes four. Who is the fourth?',
+      body: `When someone falls ill at home, we say, “The doctor will make it right!” 👩‍⚕️
 
-Charaka says treatment rests on four pillars: the *physician*, the *medicine*, the *patient* and the *attendant*. If any one is weak, the treatment is incomplete.
+But *Caraka* says: wait, getting well takes *four*, like the four legs of a bed:
 
-For the physician his teaching is this: treat rich and poor alike, never use knowledge to do harm, and keep a patient’s confidences.
+1️⃣ The *physician:* learned, experienced, skilful, clean
+2️⃣ The *medicine:* plentiful, suitable, fresh
+3️⃣ The *one who nurses:* awake at night, and fond of you
+4️⃣ And … *you yourself!* 😮
 
-A striking fact: the text was translated into Arabic in the 8th century and influenced Islamic medicine greatly. Together with the Suśruta Saṃhitā and the Aṣṭāṅgahṛdayam it forms the *bṛhattrayī*, the "great triad" of Āyurveda.
+Yes, the patient too! Your part is
+🔸 to remember what was said
+🔸 to *stick to it*
+🔸 not to lose heart
+🔸 to say clearly what is wrong
 
-Āyurvedic doctors still study it today.`,
-      thought: 'Besides the medicine, what do you most want from the doctor who treats you?',
+The doctor gave medicine for five days and we stopped after two. There goes the fourth leg! 😅
+
+And the third? Think of your mother sitting by your bed at night. Caraka counted her as the physician’s equal. ❤️
+
+(If it is serious, go to a doctor first. Caraka would have agreed!)`,
+      thought: 'Who sat beside you when you were ill? How about ringing them today?',
     },
   },
+
 
   '/upavedas/': {
     mr: {
       title: 'चार उपवेद',
-      tagline: 'वेद यज्ञाचं सांगतात. उपवेद उरलेल्या जीवनाचं.',
-      body: `वेदांचा संबंध मंत्र आणि यज्ञाशी. पण माणसाला शरीर सांभाळायचं असतं, राज्य रक्षायचं असतं, संगीत ऐकायचं असतं आणि घर बांधायचं असतं. त्यासाठी परंपरेने चार व्यावहारिक विद्या मांडल्या. त्यांना *उपवेद* म्हणतात, आणि प्रत्येक एका मुख्य वेदाशी जोडली आहे:
+      tagline: 'ताप आला, चोर आले, लग्न आलं, छप्पर गळलं. कोणाला बोलवाल?',
+      body: `कल्पना करा, गावात एकाच दिवशी चार गोष्टी घडल्या:
 
-1️⃣ *आयुर्वेद*: आरोग्य आणि औषध (अथर्ववेद)
-2️⃣ *धनुर्वेद*: शस्त्रविद्या आणि युद्धनीती (यजुर्वेद)
-3️⃣ *गान्धर्ववेद*: संगीत, नृत्य, नाट्य (सामवेद)
-4️⃣ *स्थापत्यवेद*: वास्तू आणि नगररचना (ऋग्वेद)
+🤒 कोणाला तरी ताप आला
+⚔️ दरोडेखोर वेशीपर्यंत आले
+💃 रात्री लग्नाची वरात आहे
+🏠 आणि छप्पर गळतंय!
 
-(काही ग्रंथांत या जोड्यांमध्ये थोडा फरक आढळतो.)
+सूक्तं म्हणून यातलं काही सुटेल का? 😄 इथे *कसब असलेली माणसं* लागतात:
 
-यांत विशेष हे की इथे धार्मिक आणि व्यावहारिक यांमध्ये भिंत नाही. डॉक्टर, योद्धा, गायक आणि शिल्पकार हे सगळे वेदाच्या परिवाराचे सदस्य मानले गेले.
+🌿 वैद्य → *आयुर्वेद*
+🏹 धनुर्धर → *धनुर्वेद*
+🎶 गवई → *गांधर्ववेद*
+📐 स्थपती → *स्थापत्यवेद*
 
-आज आपण जे शास्त्रीय संगीत ऐकतो, आयुर्वेदिक उपचार घेतो किंवा वास्तुशास्त्राबद्दल बोलतो, त्यांची मुळं इथेच सापडतात. पुढचे चार दिवस आपण एकेक उपवेद पाहू.`,
-      thought: 'आजच्या जीवनात तुम्ही यातल्या कोणत्या विद्येचा रोज थोडाफार वापर करता?',
+परंपरेने या चौघांना नाव दिलं *उपवेद*, म्हणजे वेदाच्या *शेजारी* बसणारं ज्ञान.
+
+यात एक गंमत आहे. स्मृतिग्रंथांत वैद्य, नट, कारागीर यांना अनेकदा खालचं स्थान दिलंय. पण इथे मात्र त्यांची विद्या *वेदाच्या बरोबर!*
+
+म्हणजे कोणीतरी ओळखलं होतं: हातातलं ज्ञानही ज्ञानच असतं. ✋📖`,
+      thought: 'तुमच्या ओळखीत असं कोण आहे, ज्याच्या हातात मोठं ज्ञान आहे, पण ज्याचा कोणी गौरव करत नाही?',
     },
     en: {
       title: 'The Four Upavedas',
-      tagline: 'The Vedas speak of the rite. The Upavedas speak of the rest of life.',
-      body: `The Vedas are about mantra and sacrifice. But people also have to keep their bodies healthy, defend their land, enjoy music and build homes. For this, tradition set out four practical sciences called the *Upavedas*, each linked to one of the principal Vedas:
+      tagline: 'A fever, robbers, a wedding and a leaking roof. Whom do you call?',
+      body: `Imagine four things happen in the village on one day:
 
-1️⃣ *Āyurveda*: health and medicine (Atharvaveda)
-2️⃣ *Dhanurveda*: arms and the conduct of war (Yajurveda)
-3️⃣ *Gāndharvaveda*: music, dance and drama (Sāmaveda)
-4️⃣ *Sthāpatyaveda*: architecture and town planning (Ṛgveda)
+🤒 Somebody has a fever
+⚔️ Robbers have come as far as the gate
+💃 There is a wedding procession tonight
+🏠 And the roof is leaking!
 
-(Some texts pair them a little differently.)
+Will chanting hymns solve any of this? 😄 Here you need *people with skill in their hands:*
 
-What stands out is that there is no wall between the sacred and the practical. The physician, the warrior, the singer and the builder are all treated as part of the Vedic family.
+🌿 the physician → *Āyurveda*
+🏹 the archer → *Dhanurveda*
+🎶 the musician → *Gāndharvaveda*
+📐 the builder → *Sthāpatyaveda*
 
-The classical music we hear, the Āyurvedic treatment people still seek, and the talk of vāstu all have roots here. Over the next four days we will visit each Upaveda in turn.`,
-      thought: 'Which of these four sciences touches your own daily life the most?',
+Tradition called these four the *Upavedas*: knowledge that sits *beside* the Veda.
+
+There is something curious here. The law-books often give physicians, actors and craftsmen a low rank. But here their knowledge sits *next to the Veda!*
+
+So somebody had understood: what the hands know is knowledge too. ✋📖`,
+      thought: 'Whom do you know with great knowledge in their hands and hardly any praise for it?',
     },
   },
+
 
   '/upavedas/ayurveda/': {
     mr: {
@@ -505,84 +543,145 @@ The works of Caraka, Suśruta and Vāgbhaṭa are still in clinical use today.`,
 
   '/upavedas/dhanurveda/': {
     mr: {
-      title: 'धनुर्वेद: शस्त्रविद्या आणि युद्धनीती',
-      tagline: 'बाण सोडण्याआधी मन स्थिर ठेवण्याची कला.',
-      body: `द्रोणाचार्यांनी आपल्या शिष्यांची परीक्षा घेतली. झाडावर एक लाकडी पक्षी ठेवला आणि विचारलं, "तुला काय दिसतं?" इतर शिष्य म्हणाले झाड, फांद्या, पक्षी. अर्जुन म्हणाला, "मला फक्त पक्ष्याचा डोळा दिसतो." महाभारतातील ही प्रसिद्ध कथा धनुर्विद्येचं खरं सूत्र सांगते: एकाग्रता.
+      title: 'धनुर्वेद: धनुष्याचे ज्ञान',
+      tagline: 'धनुर्विद्येचा पहिला धडा हातांचा नाही, पायांचा!',
+      body: `मुलाला पहिल्यांदा क्रिकेट शिकवताना आपण काय सांगतो? "आधी नीट *उभा राहा!*" 🏏
 
-*धनुर्वेद* म्हणजे शस्त्रांचं आणि युद्धाचं शास्त्र: धनुर्विद्या, तलवारबाजी, गदा आणि हत्ती-रथांसोबतचं युद्ध, तसंच निःशस्त्र लढाई (*बाहुयुद्ध*). हे विषय महाकाव्यांत आणि *धनुर्वेदसंहिते*सारख्या ग्रंथांत येतात.
+धनुर्वेदही तिथूनच सुरू होतो. बाण नंतर. आधी विचारतो: *पाय कुठे?*
 
-पण यात *युद्धधर्म* देखील आहे. युद्धाचे नियम कोणते? महाकाव्यांत आणि स्मृतींत सांगितलं आहे की पडलेल्या, निःशस्त्र किंवा शरण आलेल्या शत्रूवर वार करू नये, आणि सामान्य नागरिकांना त्रास देऊ नये.
+🏹 उजवा गुडघा वाकलेला, डावा पाय ताणलेला: *आलीढ*
+🏹 नेमकं उलटं: *प्रत्यालीढ*
 
-म्हणजे कौशल्य आणि नीतिमत्ता यांची सांगड घालण्याचा हा प्रयत्न होता.`,
-      thought: 'तुमच्या कामात एकाग्रता कधी सर्वात जास्त मदत करते?',
+पुढच्या वेळी देवळात राम, त्रिपुरांतक शिव किंवा युद्धातल्या देवीची मूर्ती पाहाल, तेव्हा *पाय बघा.* हाच पवित्रा! 👀
+
+मग सैन्य. कूच करताना आकार ठरवायचा तो *धोक्यावरून:*
+⬅️ मागून धोका: *गाडा*, मागे रुंद
+➡️ पुढून धोका: *सुई*, बारीक आणि तीक्ष्ण
+↔️ दोन्ही बाजूंनी: *गरुड*, पंख पसरून 🦅
+
+आणि सर्वांत महत्त्वाचं: निःशस्त्र, झोपलेला, शरण आलेला, यांच्यावर *वार नाही.*
+
+हा नियम नेहमी पाळला गेला का? नाही. महाभारत तेच तर सांगतं. पण तो *लिहून ठेवला*, हेही लक्षात ठेवण्यासारखं आहे.`,
+      thought: 'एखादं अवघड काम सुरू करण्याआधी तुम्ही "नीट उभे राहता" का? तुमची तयारी कशी असते?',
     },
     en: {
-      title: 'Dhanurveda: The Science of Arms',
-      tagline: 'The art of steadying the mind before releasing the arrow.',
-      body: `Droṇa once tested his pupils. He placed a wooden bird in a tree and asked each one, "What do you see?" Others named the tree, the branches, the bird. Arjuna said, "I see only the bird's eye." This famous Mahābhārata scene captures the real secret of archery: focus.
+      title: 'Dhanurveda: Knowledge of the Bow',
+      tagline: 'The first lesson in archery is not about the hands but the feet!',
+      body: `What do we tell a child who holds a cricket bat for the first time? “First *stand properly!*” 🏏
 
-*Dhanurveda* is the science of weapons and war: archery, swordsmanship, the mace, fighting with elephants and chariots, and unarmed combat (*bāhu-yuddha*). It is treated in the epics and in works such as the *Dhanurveda-saṃhitā*.
+Dhanurveda begins there too. The arrow comes later. First it asks: *where are your feet?*
 
-But it also contains *yuddha-dharma*, the ethics of war. The epics and law books say a fallen, unarmed or surrendering enemy must not be struck, and ordinary civilians must not be harmed.
+🏹 Right knee bent, left leg stretched: *ālīḍha*
+🏹 Exactly the other way round: *pratyālīḍha*
 
-So it was an attempt to join skill with conscience.`,
-      thought: 'When does deep focus help you most in your own work?',
+Next time you see a statue of Rāma, of Śiva with the bow, or of the Goddess in battle, *look at the feet*. There it is! 👀
+
+Then the army. On the march its shape depended on the *danger:*
+⬅️ Danger from behind: the *cart*, broad at the back
+➡️ Danger ahead: the *needle*, thin and sharp
+↔️ From both sides: *Garuḍa*, wings spread 🦅
+
+And most important: someone unarmed, asleep or asking for mercy is *not to be struck*.
+
+Was this rule always kept? No. That is what the Mahābhārata is about. But that it was *written down* is worth remembering too.`,
+      thought: 'Before a difficult task, do you first “stand properly”? How do you prepare?',
     },
   },
+
 
   '/upavedas/gandharvaveda/': {
     mr: {
-      title: 'गान्धर्ववेद: सूर आणि नाट्य',
-      tagline: 'सात स्वर आणि बावीस श्रुती: भारतीय संगीताचा पाया.',
-      body: `सा, रे, ग, म, प, ध, नि. हे सात स्वर आपण लहानपणापासून ऐकतो. त्यांची मुळं *गान्धर्ववेदा*त आहेत, म्हणजे सामवेदाच्या गायनातून पुढे आलेल्या संगीत, नृत्य आणि नाट्य यांच्या शास्त्रात.
+      title: 'गांधर्ववेद: संगीताचे ज्ञान',
+      tagline: 'सा म्हणजे मोर, प म्हणजे कोकीळ. आणि नी?',
+      body: `आज सप्तक जरा वेगळ्या पद्धतीने शिकू. 🎶
 
-यातले दोन प्रमुख ग्रंथ: *भरत* यांचं *नाट्यशास्त्र* आणि *शार्ङ्गदेव* यांचं *संगीतरत्नाकर*. नाट्यशास्त्राला "पाचवा वेद" म्हटलं जातं. परंपरा सांगते की त्यात ऋग्वेदातून पाठ्य, सामवेदातून गीत, यजुर्वेदातून अभिनय आणि अथर्ववेदातून रस घेतले आहेत.
+🦚 *सा:* मोर
+🐦 *रे:* चातक (काहींच्या मते बैल!)
+🐐 *ग:* बकरा
+🪽 *म:* क्रौंच
+🐦‍⬛ *प:* कोकीळ
+🐸 *ध:* बेडूक (किंवा घोडा!)
+🐘 *नी:* हत्ती
 
-एक वैशिष्ट्य: नाट्यशास्त्रात सप्तकातील *बावीस श्रुती* म्हणजे सूक्ष्म स्वरांतरं सांगितली आहेत. म्हणजे सा आणि रे यांच्यातही अनेक सूक्ष्म पायऱ्या आहेत, आणि भारतीय संगीतातला तो एक वेगळा ठसा आहे.
+जुन्या संगीतग्रंथांनी स्वर लक्षात ठेवायला ही युक्ती दिलीय. "पंचमात गाणारी कोकीळ" हे तिथूनच आलं!
 
-आजचं हिंदुस्थानी आणि कर्नाटक शास्त्रीय संगीत, भरतनाट्यम, कथक आणि नाट्यपरंपरा या सर्वांचं मूळ इथेच आहे.`,
-      thought: 'कोणता राग किंवा गाणं ऐकून तुमचं मन पटकन बदलतं?',
+पण *भरताचा* प्रयोग याहून भारी. दोन स्वरांत अंतर किती, हे कसं मोजायचं? ना मशीन, ना ॲप. तो म्हणतो: *दोन वीणा* घ्या, अगदी सारख्या लावा. एक थोडी थोडी उतरवा, आणि दुसरीशी जुळवून ऐका. 👂 कान हेच मोजमाप! अशा रीतीने मिळाल्या *बावीस श्रुती.*
+
+हजार वर्षांनंतर आपल्याच *देवगिरीला* शार्ङ्गदेवाने "संगीतरत्नाकर" लिहिला. आणि त्याची नोकरी काय होती? *हिशेब ठेवण्याची!* 😄
+
+आकड्यांत रमणारा माणूस सुरांतही रमू शकतो.`,
+      thought: 'तुमचं मन लगेच हलकं करणारं गाणं कोणतं? आज ते एकदा ऐकाल?',
     },
     en: {
-      title: 'Gāndharvaveda: Music and Drama',
-      tagline: 'Seven svaras and twenty-two śrutis: the base of Indian music.',
-      body: `Sa, re, ga, ma, pa, dha, ni. We have known these seven notes since childhood. Their roots lie in the *Gāndharvaveda*, the science of music, dance and drama that descends from the chanting of the Sāmaveda.
+      title: 'Gāndharvaveda: Knowledge of Music',
+      tagline: 'Sa is the peacock, Pa the koel. And Ni?',
+      body: `Today let’s learn the scale a little differently. 🎶
 
-Two works stand at its centre: *Bharata’s Nāṭya-śāstra* and *Śāraṅgadeva’s Saṅgīta-ratnākara*. The Nāṭya-śāstra is called the "fifth Veda". Tradition says it drew speech from the Ṛgveda, song from the Sāmaveda, gesture from the Yajurveda and emotion (*rasa*) from the Atharvaveda.
+🦚 *Sa:* the peacock
+🐦 *Ri:* the cātaka bird (some say the bull!)
+🐐 *Ga:* the goat
+🪽 *Ma:* the heron
+🐦‍⬛ *Pa:* the koel
+🐸 *Dha:* the frog (or the horse!)
+🐘 *Ni:* the elephant
 
-One special feature: the Nāṭya-śāstra describes *twenty-two śrutis*, tiny intervals within the octave. So even between sa and re there are fine steps, which gives Indian music its own colour.
+The old books on music give this as a way to remember the notes. That is why poets say the koel sings Pa!
 
-Today's Hindustani and Carnatic classical music, Bharatanāṭyam, Kathak and the theatre traditions all trace themselves back to this source.`,
-      thought: 'Which rāga or song changes your mood within seconds?',
+But *Bharata’s* experiment is even better. How do you measure the distance between two notes? No machine, no app. He says: take *two vīṇās* and tune them exactly alike. Lower one little by little and compare it with the other. 👂 The ear is the measure! That is how he found *twenty-two śrutis.*
+
+A thousand years later, at *Devagiri* in Maharashtra, Śārṅgadeva wrote the great “Saṅgīta-ratnākara”. And what was his job? *Keeping accounts!* 😄
+
+A person who loves numbers can love notes too.`,
+      thought: 'Which song lightens your heart at once? Will you listen to it today?',
     },
   },
+
 
   '/upavedas/sthapatyaveda/': {
     mr: {
-      title: 'स्थापत्यवेद: वास्तूचं शास्त्र',
-      tagline: 'एका दाराच्या मापापासून संपूर्ण नगरापर्यंतची गणितं.',
-      body: `मंदिर किंवा नगर बांधताना जमिनीला एक आराखडा द्यावा लागतो. *स्थापत्यवेद* म्हणजे हे सर्व सांगणारं शास्त्र: वास्तुरचना, मंदिररचना, नगररचना आणि पवित्र भूमिती. *मानसार, मयमत* आणि *समरांगणसूत्रधार* हे त्याचे प्रमुख ग्रंथ.
+      title: 'स्थापत्यवेद: बांधण्याचे ज्ञान',
+      tagline: 'गणपती लहान मुलासारखा का दिसतो? गणितामुळे!',
+      body: `एक पट्टी घ्या. तुमचं डोकं मोजा, टाळूपासून हनुवटीपर्यंत, आणि मग उंची. डोकं उंचीत साधारण *किती वेळा* बसतो? 📏
 
-त्याचं सर्वात प्रसिद्ध सूत्र म्हणजे *वास्तुपुरुषमंडल*: जमिनीवर चौरस आराखडा आखून त्याचे लहान चौरस पाडायचे. ही रचना जमिनीला विभागून प्रत्येक भागाला स्थान देते. चौरस आणि वर्तुळ यांतून सुसंवादी प्रमाण साधण्याचा प्रयत्न असतो.
+मोठ्या माणसात साधारण *सात ते आठ.* लहान बाळात फक्त *चार!* 👶
 
-एक उदाहरण: जयपूर शहर १७२७ मध्ये सवाई जयसिंहांनी वसवलं, आणि त्याची आखणी विद्याधर भट्टाचार्य यांनी शिल्पशास्त्राच्या तत्त्वांनुसार केली, असं इतिहासात नोंदलं आहे. शहर नऊ चौरस विभागांच्या जाळ्यावर बसवलं आहे.
+जुन्या शिल्पकारांनी हे नेमकं हेरलं होतं. त्यांचं माप म्हणजे *ताल*, चेहऱ्याएवढं. आणि मग:
 
-म्हणजे हे केवळ धार्मिक नाही, तर नियोजन आणि गणित यांचं शास्त्र आहे.`,
-      thought: 'तुमच्या गावात किंवा शहरात कोणती वास्तू तुम्हाला सर्वात संतुलित वाटते?',
+🛕 विष्णू, शिव: *दहा* ताल (माणसापेक्षा उंच, भव्य!)
+🧍 माणूस: *आठ* ताल
+🐘 गणपती: *पाच* ताल
+😄 शिवाचे गमती गण: *चार* ताल
+
+म्हणून गणपती इतका *लाडका* वाटतो. त्याची मापं लहान मुलाची आहेत! आणि विष्णूसमोर आपण आपोआप नमतो, कारण असा माणूस आपण कधी पाहिलेलाच नसतो.
+
+एकच आकडा बदलला, आणि भाव बदलला. ही *स्थापत्यवेदाची* जादू!
+
+पुढच्या वेळी देवळात गेलात, की मूर्तीत चेहरा किती वेळा बसतो ते मोजा. (पुजाऱ्यांनी विचारलं, तर म्हणा, "अभ्यास चालू आहे!" 😄)`,
+      thought: 'तुमच्या घरातली कोणती जागा तुम्हाला सर्वांत शांत वाटते? तिथे नेमकं काय आहे?',
     },
     en: {
-      title: 'Sthāpatyaveda: The Science of Building',
-      tagline: 'The ratios that govern everything from a doorway to a city.',
-      body: `To build a temple or a town, the ground first needs a plan. *Sthāpatyaveda* is the body of knowledge that supplies it: architecture, temple design, town planning and sacred geometry. Its main texts are the *Mānasāra*, the *Mayamatam* and the *Samarāṅgaṇa-sūtradhāra*.
+      title: 'Sthāpatyaveda: Knowledge of Building',
+      tagline: 'Why does Gaṇeśa look like a child? Because of arithmetic!',
+      body: `Take a ruler. Measure your head from crown to chin, and then your height. *How many times* does the head fit in? 📏
 
-Its best-known idea is the *vāstu-puruṣa-maṇḍala*: a square grid drawn on the site and divided into smaller squares. It divides the land and gives each part its place. The aim is harmony through the proportions of the square and the circle.
+In a grown-up it is about *seven or eight* times. In a baby only *four!* 👶
 
-One example: Jaipur was founded in 1727 by Sawai Jai Singh II, and history records that its plan was drawn by Vidyādhar Bhaṭṭācārya following the principles of śilpa-śāstra. The city is laid out on a grid of nine square blocks.
+The old sculptors had noticed just that. Their measure was the *tāla*, about the length of a face. And then:
 
-So this is not only religious lore, but a science of planning and mathematics.`,
-      thought: 'Which building in your town feels most perfectly balanced to you?',
+🛕 Viṣṇu, Śiva: *ten* tālas (taller than any human, sublime!)
+🧍 A human being: *eight* tālas
+🐘 Gaṇeśa: *five* tālas
+😄 Śiva’s merry gaṇas: *four* tālas
+
+That is why Gaṇeśa seems so *lovable*. He has the proportions of a child! And before Viṣṇu we bow without thinking, because we have never seen a person like that.
+
+Change a single number, and the feeling changes. That is the magic of *Sthāpatyaveda!*
+
+Next time you are in a temple, count how often the face fits into the figure. (If the priest asks, say, “I’m studying!” 😄)`,
+      thought: 'Which spot in your home feels most peaceful to you? What is it about that spot?',
     },
   },
+
 
   '/parallel/': {
     mr: {

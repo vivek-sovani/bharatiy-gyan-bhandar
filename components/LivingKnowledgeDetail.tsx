@@ -5,6 +5,7 @@ import { CornerOrn, Glyph } from './Ornaments';
 import { LIVING_KNOWLEDGE, LK_DOMAIN_META, type Gift } from '@/lib/living-knowledge-data';
 import { LIVING_KNOWLEDGE as LIVING_KNOWLEDGE_MR, LK_DOMAIN_META as LK_DOMAIN_META_MR } from '@/lib/living-knowledge-data_mr';
 import TopicWorld from './TopicWorld';
+import FourLegsOfTreatment from './FourLegsOfTreatment';
 import NameForManySounds from './NameForManySounds';
 import ShadowPlay from './ShadowPlay';
 import DotInTheGap from './DotInTheGap';
@@ -14,6 +15,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 import { enterLibrary } from '@/lib/home-mode';
 
 const GLANCE: Record<string, React.ReactNode> = {
+  'charaka-medicine': <FourLegsOfTreatment />,
   'panini-grammar': <NameForManySounds />,
   eclipses: <ShadowPlay />,
   zero: <DotInTheGap />,

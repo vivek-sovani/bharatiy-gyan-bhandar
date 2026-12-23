@@ -5621,6 +5621,49 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .pratya-sound.is-end { border: 2px solid var(--maroon); color: var(--maroon); font-weight: 700; }
 .pratya-panel { min-height: 11rem; }
 @media (max-width: 800px) { .pratya-panel { min-height: 0; } }
+.khat-svg, .gaav-svg, .vyuha-svg, .shruti-svg { max-width: 30rem; }
+.khat-floor { stroke: var(--rule-strong); stroke-width: 2; }
+.khat-leg rect { fill: var(--gold-deep); transition: opacity 0.3s; }
+.khat-leg text { fill: var(--ink); font-family: var(--font-deva); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.khat-leg.is-missing rect { fill: none; stroke: var(--maroon); stroke-width: 2; stroke-dasharray: 3 3; }
+.khat-leg.is-missing text { fill: var(--maroon); text-decoration: line-through; }
+.khat-bed { transform-origin: 130px 100px; transition: transform 0.4s ease-out; }
+.khat-frame { fill: var(--gold); }
+.khat-pillow { fill: var(--paper-elev); stroke: var(--rule-strong); }
+.khat-head { fill: #b98559; }
+.khat-sheet { fill: var(--ac-classical); }
+@media (prefers-reduced-motion: reduce) { .khat-bed { transition: none; } }
+.khat-panel { min-height: 12rem; }
+@media (max-width: 800px) { .khat-panel { min-height: 0; } }
+.gaav-road { stroke: var(--rule-strong); stroke-width: 12; stroke-opacity: 0.5; }
+.gaav-roof { fill: var(--gold-deep); fill-opacity: 0.45; }
+.gaav-wall { fill: var(--paper-elev); stroke: var(--rule-strong); }
+.gaav-sign path { fill: none; stroke: var(--ink-faint); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.gaav-house.is-lit .gaav-roof { fill: var(--maroon); fill-opacity: 1; }
+.gaav-house.is-lit .gaav-wall { fill: var(--gold); fill-opacity: 0.45; stroke: var(--maroon); stroke-width: 2; }
+.gaav-house.is-lit .gaav-sign path { stroke: var(--maroon); }
+.gaav-panel { min-height: 9rem; }
+@media (max-width: 800px) { .gaav-panel { min-height: 0; } }
+.vyuha-man { fill: var(--gold-deep); }
+.vyuha-arrow { fill: none; stroke: var(--maroon); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.vyuha-panel { min-height: 9rem; }
+@media (max-width: 800px) { .vyuha-panel { min-height: 0; } }
+.shruti-step path { stroke: var(--rule-strong); stroke-width: 2.5; }
+.shruti-step circle { fill: var(--gold-deep); }
+.shruti-step text { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.shruti-step.is-now path { stroke: var(--maroon); stroke-width: 4; }
+.shruti-step.is-now circle, .shruti-step.is-now text { fill: var(--maroon); }
+.shruti-big { fill: var(--maroon); font-family: var(--font-deva); font-size: 44px; font-weight: 700; text-anchor: middle; }
+.shruti-small { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 13px; text-anchor: middle; }
+.shruti-panel { min-height: 10rem; }
+@media (max-width: 800px) { .shruti-panel { min-height: 0; } }
+.taalman-svg { max-width: 26rem; }
+.taalman-rule { stroke: var(--rule-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+.taalman-num { fill: var(--ink-faint); font-family: var(--font-deva); font-size: 11px; text-anchor: middle; }
+.taalman-body { fill: var(--gold); stroke: var(--gold-deep); stroke-width: 1.5; }
+.taalman-limb { fill: none; stroke: var(--gold-deep); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.taalman-panel { min-height: 9rem; }
+@media (max-width: 800px) { .taalman-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
