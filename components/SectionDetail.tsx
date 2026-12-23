@@ -14,6 +14,8 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import AKingsDay from './AKingsDay';
+import FourPlacesToAsk from './FourPlacesToAsk';
 import WhatTheSeaGaveUp from './WhatTheSeaGaveUp';
 import WhoIsTellingThis from './WhoIsTellingThis';
 import WhereDoesMeaningLive from './WhereDoesMeaningLive';
@@ -276,6 +278,8 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  arthashastra: <AKingsDay />,
+  dharmashastra: <FourPlacesToAsk />,
   puranas: <WhatTheSeaGaveUp />,
   itihasa: <WhoIsTellingThis />,
   'language-philosophy': <WhereDoesMeaningLive />,
@@ -304,6 +308,8 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  arthashastra: { en: 'Sixteen parts', mr: 'सोळा भाग' },
+  dharmashastra: { en: 'How do I know?', mr: 'कसे कळायचे?' },
   puranas: { en: 'One story, right away', mr: 'आधी एक गोष्ट' },
   itihasa: { en: 'Stories within stories', mr: 'गोष्टीत गोष्ट' },
   'language-philosophy': { en: 'A small puzzle', mr: 'एक छोटे कोडे' },

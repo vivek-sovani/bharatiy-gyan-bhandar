@@ -718,124 +718,180 @@ The wakeful night of Mahāśivarātri recalls this one: a *light* that couldn’
   '/dharmashastra/': {
     mr: {
       title: 'धर्मशास्त्र',
-      tagline: 'समाज एकत्र कसा टिकवायचा, याचा जुना कायदेग्रंथ-संग्रह.',
-      body: `शेजाऱ्याने कर्ज घेऊन परत केलं नाही, तर काय करायचं? वारसा कसा वाटायचा? राजाने कर किती घ्यायचा? या प्रश्नांना भारतात ज्या ग्रंथांनी उत्तर दिलं ते *धर्मशास्त्र*.
+      tagline: 'योग्य काय, हे कोणाला विचारायचं?',
+      body: `दोन शेजारी भांडतायत. "दगड माझ्या हद्दीत आहे!" "नाही, माझ्या!" 😤
 
-हे *स्मृती* ग्रंथ आहेत, म्हणजे मानवी रचना, श्रुतीसारखे अपौरुषेय नाहीत. ते धर्माला गृहस्थ, राजा आणि न्यायालयासाठी चालण्यासारख्या नागरी कायद्यात बदलतात. यात चार प्रमुख ग्रंथ: *मनुस्मृती*, *याज्ञवल्क्यस्मृती*, *नारदस्मृती* आणि *बृहस्पतिस्मृती*.
+सातबारा नाही, मोजणी नाही, कॅमेरा नाही. मग योग्य काय, हे *ठरवायचं कसं?*
 
-सर्वात मोठी मनुस्मृती शतकानुशतकं ब्राह्मणी समाजाची "चालवण्याची पुस्तिका" ठरली. इतरांनी तिला अधिक काटेकोर केलं, तिच्याशी वाद घातला, आणि तिला कालानुसार बदललं. १७९४ मध्ये सर विल्यम जोन्स यांनी तिचं इंग्रजी भाषांतर केलं, आणि जगाचं लक्ष तिकडे वळलं.
+मनू चार ठिकाणं सांगतात:
 
-एक गोष्ट मात्र प्रामाणिकपणे सांगायला हवी. यातले काही नियम त्या काळाचे आहेत आणि आज त्यांच्यावर तीव्र चर्चा आणि मतभेद आहेत. म्हणून त्यांना इतिहासाचा दस्तऐवज म्हणून वाचणं उपयुक्त ठरतं.
+📜 *वेद* (पण ते शेताच्या हद्दीबद्दल फारसं बोलत नाहीत!)
+📖 *स्मृती,* जुन्या ऋषींनी लिहून ठेवलेलं
+👨‍👩‍👧 *सज्जन माणसं* काय करतात ते
+❤️ आणि शेवटी, *तुमचं मन*
 
-या विभागात तुम्ही चारही स्मृतींची ओळख करून घ्याल.`,
-      thought: 'आजचे कायदे आणि जुने कायदे यांच्यातला सर्वात मोठा फरक तुम्हाला कोणता वाटतो?',
+याच प्रश्नातून दोन हजार वर्षं पुस्तकं लिहिली गेली. त्यातलं काही आजही शहाणं वाटतं. काही, विशेषतः जात आणि स्त्रियांबद्दलचं, *सरळ अन्यायकारक* आहे. दोन्ही वाचायला हवं.
+
+आणि हो, या सगळ्यावर पाच जाडजूड खंड लिहिले आपल्या *पां. वा. काणे* यांनी. *भारतरत्न!* 🏅`,
+      thought: 'योग्य काय हे कळत नाही, तेव्हा तुम्ही कोणाला विचारता?',
     },
     en: {
-      title: 'Dharma-śāstra',
-      tagline: 'The old law-books on how a society was meant to hold together.',
-      body: `What if a neighbour borrows money and never repays it? How should an inheritance be divided? How much tax may a king take? The texts that answered such questions in India are the *Dharma-śāstras*.
+      title: 'Dharmaśāstra',
+      tagline: 'Whom do you ask what’s right?',
+      body: `Two neighbours are quarrelling. “That stone is on my side!” “No, on mine!” 😤
 
-They are *smṛti*, human compositions rather than the "heard" revelation of śruti. They translate dharma into a working civil law for the householder, the king and the court. Four codes stand out: the *Manusmṛti*, *Yājñavalkya-smṛti*, *Nārada-smṛti* and *Bṛhaspati-smṛti*.
+No land register, no surveyor, no camera. So *how do you decide* what’s right?
 
-The largest, the Manusmṛti, ran for centuries as the operating manual of brahmanical society. The others tightened it, argued with it and updated it. When Sir William Jones translated it into English in 1794, it drew the world's attention.
+Manu names four places to ask:
 
-One point needs honesty. Some of the rules reflect their own time and are strongly debated today. Reading them as historical documents is the most useful way to approach them.
+📜 *the Veda* (which doesn’t say much about boundary stones!)
+📖 *smṛti*, what the old sages remembered
+👨‍👩‍👧 what *good people* do
+❤️ and finally *your own heart*
 
-In this section you will meet all four codes.`,
-      thought: 'What is the biggest difference you see between the laws of today and these old codes?',
+Out of this question grew two thousand years of books. Some of it still sounds wise. Some of it, above all about caste and women, is *plainly unjust.* One should read both.
+
+And the five thick volumes about all this were written by *P. V. Kane* of Maharashtra. *Bharat Ratna!* 🏅`,
+      thought: 'When you don’t know what’s right, whom do you ask?',
     },
   },
+
 
   '/dharmashastra/manu/': {
     mr: {
       title: 'मनुस्मृती',
-      tagline: 'सर्वाधिक उद्धृत आणि सर्वाधिक वादग्रस्त धर्मग्रंथ.',
-      body: `हा ग्रंथ स्वतःला कसं सादर करतो? परंपरेनुसार तो पहिले मानव *मनू* यांनी सांगितला आणि भृगु ऋषींनी पुढे सांगितला. बारा अध्याय, सुमारे २,६९४ श्लोक (अभ्यासकांच्या मते सुमारे इसवी सनापूर्वी दुसरं ते इसवी सनाचं दुसरं शतक). सृष्टीच्या उत्पत्तीपासून मृत्यूनंतरच्या आत्म्याच्या प्रवासापर्यंत त्यात विद्यार्थी, गृहस्थ, राजा, न्यायाधीश, व्यापारी आणि संन्यासी, सगळ्यांसाठी आचारसंहिता आहे.
+      tagline: 'एकच पुस्तक, पाच पानं',
+      body: `पान एक: *"जिथे स्त्रियांचा सन्मान होतो, तिथे देव रमतात."* 🪷 भाषणात हमखास ऐकलं असेल.
 
-धर्माचे स्रोत कोणते? ग्रंथ स्वतःच सांगतो: वेद, स्मृती, सज्जनांचा आचार, आणि *आत्मनस्तुष्टि*, म्हणजे स्वतःच्या अंतःकरणाचं समाधान. हृदयाला पटणारा धर्म, अशी कल्पना पहिल्याच अध्यायांत दिसते.
+पान दोन: *"स्त्री स्वातंत्र्याला पात्र नाही."* हे भाषणात कोणी सांगत नाही.
 
-पण हाच ग्रंथ सर्वाधिक वादग्रस्तही आहे. चार वर्णांचे धर्म सांगणारे अध्याय एकीकडे जातिव्यवस्थेच्या समर्थकांनी आधार म्हणून वापरले, तर दुसरीकडे डॉ. आंबेडकरांनी १९२७ मध्ये त्याचं सार्वजनिक दहन केलं.
+पान तीन: त्याच अपमानाला ब्राह्मणाला किरकोळ दंड, आणि शूद्राला भयंकर शिक्षा.
 
-म्हणून तो गंभीरपणे वाचणं आवश्यक आहे: त्या काळच्या समाजाने स्वतःला कसं पाहिलं हे समजण्यासाठी, आणि सुधारणावाद्यांनी कशाविरुद्ध लढा दिला हे समजण्यासाठीही.`,
-      thought: 'एखादा प्राचीन ग्रंथ न स्वीकारता किंवा न नाकारता, त्याच्याकडे इतिहास म्हणून वाचणं तुम्हाला कितपत जमतं?',
+पान चार: *"अहिंसा, सत्य, चोरी न करणं, शुद्धता, संयम: हा सगळ्यांचा धर्म."*
+
+*पुस्तक एकच आहे.* फक्त आवडतं तेवढंच पान वाचून चालणार नाही. ना कौतुक करणाऱ्याला, ना टीका करणाऱ्याला.
+
+पान पाच मनूने लिहिलेलं नाही. *२५ डिसेंबर १९२७, महाड.* 🔥 बाबासाहेबांच्या नेतृत्वाखाली लोकांनी हे पुस्तक जाळलं. आणि पुढे त्याच बाबासाहेबांनी आपल्याला दुसरं पुस्तक दिलं: *संविधान.* 🇮🇳`,
+      thought: 'ज्या पुस्तकात चांगलं आणि घातक, दोन्ही आहे, ते कसं वाचावं?',
     },
     en: {
       title: 'Manusmṛti',
-      tagline: 'The most cited and the most contested of the dharma-texts.',
-      body: `How does this book present itself? According to tradition, it was taught by *Manu*, the first human, and passed on through the sage Bhṛgu. It has twelve chapters and about 2,694 verses (scholars date it roughly from the 2nd century BCE to the 2nd century CE). From the origin of the world to the soul's journey after death, it lays out conduct for the student, householder, king, judge, merchant and renunciate.
+      tagline: 'One book, five pages',
+      body: `Page one: *“Where women are honoured, the gods rejoice.”* 🪷 You’ll have heard that in a speech.
 
-What are the sources of dharma? The text itself says: the Veda, the smṛti, the conduct of the good, and *ātmanas tuṣṭi*, the contentment of one's own heart. The idea of a dharma the heart itself approves appears right at the start.
+Page two: *“A woman is never fit for independence.”* That one nobody quotes in speeches.
 
-Yet it is also the most contested of the dharma-texts. The chapters on the duties of the four *varṇas* have been used by defenders of caste society as their authority, and in 1927 Dr. Ambedkar publicly burned the book.
+Page three: for the same insult a brahmin pays a small fine, and a śūdra suffers a terrible punishment.
 
-That is why it must be read seriously: to understand how that society saw itself, and to understand what Indian reform movements argued against.`,
-      thought: 'How easy is it for you to read an ancient book neither as a sacred authority nor as something to dismiss, but as history?',
+Page four: *“Non-violence, truth, not stealing, purity, self-control: that is dharma for everyone.”*
+
+*It’s all one book.* Nobody can read only the page that suits them. Not those who praise it, nor those who condemn it.
+
+Page five wasn’t written by Manu. *25 December 1927, Mahāḍ.* 🔥 People led by Ambedkar burnt the book. And later the same Ambedkar helped give us another one: *the Constitution.* 🇮🇳`,
+      thought: 'How should one read a book that holds both good and harmful things?',
     },
   },
+
 
   '/dharmashastra/yajnavalkya/': {
     mr: {
       title: 'याज्ञवल्क्यस्मृती',
-      tagline: 'सुटसुटीत मांडणीचा, वकिलांचा कायदेग्रंथ.',
-      body: `मनुस्मृतीत सगळं एकत्र मिसळलेलं असतं. याज्ञवल्क्यस्मृतीने ते स्वच्छ तीन भागांत विभागलं:
+      tagline: 'तीन दिवसांचं बाळ, आणि शेताचा वाटा',
+      body: `बाळ तीन दिवसांचं. अजून मान धरत नाही. 👶
 
-1️⃣ *आचार*: दैनंदिन आचार, संस्कार, गृहस्थधर्म.
-2️⃣ *व्यवहार*: न्यायप्रक्रिया, साक्ष, कर्ज, विक्री, वारसा.
-3️⃣ *प्रायश्चित्त*: दोषनिवारणाचे उपाय. मनुस्मृतीच्या तुलनेत कमी कठोर, आणि जाणूनबुजून आणि अनवधानाने झालेल्या दोषांत फरक करणारं.
+आणि घरच्या शेताचा एक वाटा *त्याचा झालाही!*
 
-ही मांडणी वापरायला सोपी होती, म्हणून सातव्या शतकापर्यंत उत्तर भारतातल्या न्यायालयांत हिचा वापर मनुस्मृतीपेक्षा जास्त होऊ लागला. ग्रंथ सुमारे १,००० श्लोकांचा आणि अभ्यासकांच्या मते तिसऱ्या ते पाचव्या शतकातला आहे. वारसाहक्काच्या श्रेणीत विधवा आणि मुलींचा समावेश त्यात आढळतो.
+असं सांगते *मिताक्षरा.* नऊशे वर्षांपूर्वी कल्याणीच्या दरबारात विज्ञानेश्वरांनी याज्ञवल्क्यस्मृतीवर लिहिलेली टीका. भारतात बहुतेक घरांत वाटणी तिच्याप्रमाणे झाली.
 
-खरी ताकद आली ती *मिताक्षरा* भाष्यामुळे. बाराव्या शतकाच्या सुरुवातीला *विज्ञानेश्वर* (कल्याणीच्या चालुक्य दरबारातले) यांनी लिहिलेल्या या भाष्याने याज्ञवल्क्याच्या वारसा आणि वाटणीच्या नियमांना भारताच्या मोठ्या भागातला प्रत्यक्ष कायदा बनवलं. मिताक्षरा परंपरेत मुलाला वडिलोपार्जित संपत्तीवर जन्मतःच हक्क मानला जातो.
+बंगालमध्ये मात्र वेगळं: *बाबा आहेत तोवर सगळं बाबांचं.*
 
-१९५६ मध्ये हिंदू उत्तराधिकार कायदा येईपर्यंत हा कायदा बहुतेक भारतात चालू होता.`,
-      thought: 'एखादा कायदा हजार वर्षं टिकतो, तेव्हा तो बदलत्या समाजानुसार काय करत असेल असं तुम्हाला वाटतं?',
+पण एक मिनिट. ते बाळ *मुलगी* असेल तर? 👧
+
+मग लग्नाचा खर्च. जमीन नाही.
+
+🗓️ *१९५१:* हिंदू कोड बिल अडवलं, म्हणून आंबेडकरांनी मंत्रिपद सोडलं.
+🗓️ *१९५६:* मुलींना थोडा हक्क.
+🗓️ *२००५:* मुलगा-मुलगी, जन्मापासून *सारखाच वाटा.*
+
+एका बाळाचा वाटा मिळायला *नऊशे वर्षं* लागली.`,
+      thought: 'तुमच्या घरी आजी, आत्या, बहीण यांचा वाटा कधी विचारला गेला का?',
     },
     en: {
       title: 'Yājñavalkya-smṛti',
-      tagline: 'The tidy, lawyerly code.',
-      body: `Manu mixes everything together. The Yājñavalkya-smṛti sorts the field cleanly into three:
+      tagline: 'Three days old, and a share in the field',
+      body: `The baby is three days old. He can’t even hold up his head yet. 👶
 
-1️⃣ *Ācāra*: daily conduct, rites of passage, householder duties.
-2️⃣ *Vyavahāra*: legal procedure, witnesses, debt, sale, inheritance.
-3️⃣ *Prāyaścitta*: remedies for wrongdoing. Milder than the corresponding chapters in Manu, and it separates deliberate faults from accidental ones.
+And a share in the family field *already belongs to him!*
 
-The layout was easier to consult, and by the seventh century the text had largely displaced Manu in the courtrooms of upper India. It has about 1,000 verses and scholars place it around the 3rd to 5th century CE. Its list of heirs includes the widow and daughters.
+So says the *Mitākṣarā*, the commentary on Yājñavalkya that Vijñāneśvara wrote at the court of Kalyāṇī nine hundred years ago. In most of India families divided their land by it.
 
-Its real power came through the *Mitākṣarā* commentary. In the early 12th century *Vijñāneśvara*, working at the Cālukya court of Kalyāṇa, turned Yājñavalkya's rules on partition and inheritance into the operative law of large parts of the subcontinent. In the Mitākṣarā tradition a son has a right in ancestral property by birth.
+In Bengal it was different: *as long as Father lives, it’s all Father’s.*
 
-This law governed inheritance across most of India until the Hindu Succession Act of 1956.`,
-      thought: 'When a law lasts a thousand years, how do you think it keeps adapting to a changing society?',
+But wait a minute. What if that baby is a *girl?* 👧
+
+Then there’s money for a wedding. No land.
+
+🗓️ *1951:* the Hindu Code Bill is blocked, and Ambedkar resigns as minister.
+🗓️ *1956:* daughters get some rights.
+🗓️ *2005:* son or daughter, *the same share*, from birth.
+
+It took *nine hundred years* for that other baby to get hers.`,
+      thought: 'In your family, has anyone ever asked about the share of a grandmother, an aunt, a sister?',
     },
   },
+
 
   '/dharmashastra/narada/': {
     mr: {
       title: 'नारदस्मृती',
-      tagline: 'न्यायालयासाठी लिहिलेली, प्रत्यक्ष कामाची संहिता.',
-      body: `तुम्ही कधी स्टॅम्प पेपरवरचा करार किंवा साक्षीदारांच्या सह्या महत्त्वाच्या मानल्या आहेत का? नारदस्मृतीने लिखित कराराला स्वतंत्र पुरावा म्हणून महत्त्व देण्याची पद्धत पुढे आणली.
+      tagline: 'स्वतः पाहिलंत, की ऐकलंत?',
+      body: `"साहेब, यानेच चोरी केली!"
+"तुम्ही *स्वतः पाहिलंत?*"
+"नाही... शेजारी सांगत होते." 😅
 
-ही स्मृती सर्वात "वकिली" आहे. मनू आणि याज्ञवल्क्य गृहस्थाचं संपूर्ण आयुष्य सांगतात, पण नारद जवळजवळ पूर्णपणे न्यायालयात काय घडतं यावरच बोलतात. सुमारे पाचव्या शतकातल्या या ग्रंथात *अठरा व्यवहारपदं*, म्हणजे कायद्याची अठरा शीर्षकं आहेत: कर्जवसुली, ठेव, भागीदारी, विक्री, चोरी, मारहाण, बदनामी, वारसा आणि इतर. प्रत्येकाची वेगळी प्रक्रिया, पुराव्याचे नियम आणि शिक्षा.
+हा प्रश्न आजच्या न्यायालयातला नाही. नारदस्मृतीतला आहे. *दीड हजार वर्षं* जुना!
 
-पूर्वीच्या ग्रंथांत साक्षीदाराचं तोंडी बोलणं हेच मुख्य पुरावा आणि लेखन फक्त मदत होती. नारद हे उलटवतात: नीट तयार केलेला आणि साक्षीदारांनी प्रमाणित केलेला लिखित करार प्राधान्याने ग्राह्य. साक्षीच्या कायद्याचेही बारकावे आहेत: कोण साक्ष देऊ शकतो, कोण नाही, आणि कोणत्या कारणाने साक्षीदार अपात्र ठरतो.
+नारद म्हणतात, खटला *चार पायांवर* चालतो: 🐂
 
-अग्निदिव्य, जलदिव्य यांसारख्या *दैव* प्रमाणांचीही त्यात नोंद आहे, पण ती सामान्य मानवी पुरावा संपल्यावरच वापरायची, अशी मर्यादा घातली आहे.
+1️⃣ फिर्याद
+2️⃣ उत्तर
+3️⃣ पुरावा
+4️⃣ निर्णय, *लेखी!*
 
-ग्रंथ लहान, धारदार आणि प्रत्यक्ष वापरासाठी रचला गेला असावा.`,
-      thought: 'आजच्या व्यवहारात तुम्ही एखादी गोष्ट "लेखी घेणं" का महत्त्वाचं मानता?',
+एक पाय नसेल, तर लंगडतो.
+
+ज्यांचा यात फायदा आहे, ते साक्षीदार चालत नाहीत. न्यायाधीशाने भेटी घ्यायच्या नाहीत. आणि याच परंपरेतलं हे वाक्य:
+
+_जिथे सत्य नाही, तो धर्म नव्हे. आणि ज्यात कपट मिसळलंय, ते सत्य नव्हे._
+
+आता सांगा, व्हॉट्सॲपवर आलेली बातमी पुढे पाठवण्याआधी हे *चार पाय* मोजले तर? 😄`,
+      thought: 'ऐकीव गोष्टीवर विश्वास ठेवून कधी कोणाबद्दल चुकीचं मत झालं होतं का?',
     },
     en: {
       title: 'Nārada-smṛti',
-      tagline: 'A code written for the courtroom, made for real use.',
-      body: `Have you ever relied on a signed agreement or a witnessed document? The Nārada-smṛti was among the first texts to treat the written contract as a separate category of evidence.
+      tagline: 'Did you see it, or hear about it?',
+      body: `“Your honour, he’s the thief!”
+“Did you *see it yourself?*”
+“No... the neighbours told me.” 😅
 
-It is the most lawyerly of the smṛtis. Manu and Yājñavalkya cover the householder's whole life, but Nārada is almost entirely about what happens in court. Composed around the 5th century CE, it sets out *eighteen titles of law* (*vyavahāra-padas*): debt-recovery, deposit, partnership, sale, theft, assault, defamation, inheritance and more, each with its own procedure, rules of evidence and sanctions.
+That question isn’t from today’s courtroom. It’s from the Nārada-smṛti, some *fifteen hundred years* old!
 
-Earlier texts treated a witness's spoken testimony as primary and writing as a mere aid. Nārada inverts that: a properly drawn written contract, attested by witnesses, takes precedence. His rules of witness law go into fine detail: who may testify, who may not, and what disqualifies a witness.
+A lawsuit, says Nārada, goes on *four feet:* 🐂
 
-He also records the *divine* modes of proof, such as ordeal by fire or water, but limits them to cases where ordinary human evidence has failed.
+1️⃣ the complaint
+2️⃣ the answer
+3️⃣ the proof
+4️⃣ the decision, *in writing!*
 
-The text is short, sharp and practical, and was probably composed for active use.`,
-      thought: 'In your own dealings today, why do you feel it matters to "get it in writing"?',
+If one is missing, it limps.
+
+Whoever stands to gain can’t be a witness. A judge may not take gifts. And the same tradition has this line:
+
+_Where there’s no truth, there’s no dharma. And what is mixed with trickery is no truth._
+
+Now tell me: what if we counted those *four feet* before forwarding the next WhatsApp message? 😄`,
+      thought: 'Has hearsay ever made you misjudge somebody?',
     },
   },
+
 };

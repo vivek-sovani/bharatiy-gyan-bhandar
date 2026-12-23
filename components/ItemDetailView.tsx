@@ -86,6 +86,11 @@ import SameSkyManyPictures from './SameSkyManyPictures';
 import LadderOfSpeech from './LadderOfSpeech';
 import WhatIsTheWordCow from './WhatIsTheWordCow';
 import RiverOfReaders from './RiverOfReaders';
+import OneBookManyVoices from './OneBookManyVoices';
+import WhoGetsTheField from './WhoGetsTheField';
+import FourFeetOfATrial from './FourFeetOfATrial';
+import WriteTheLoanDown from './WriteTheLoanDown';
+import SevenWaysToWin from './SevenWaysToWin';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -168,6 +173,11 @@ const GLANCES: Record<string, ReactNode> = {
   'language-philosophy/grammar-liberation': <LadderOfSpeech />,
   'language-philosophy/mahabhashya': <WhatIsTheWordCow />,
   'language-philosophy/vaiyakarana-legacy': <RiverOfReaders />,
+  'dharmashastra/manu': <OneBookManyVoices />,
+  'dharmashastra/yajnavalkya': <WhoGetsTheField />,
+  'dharmashastra/narada': <FourFeetOfATrial />,
+  'dharmashastra/brihaspati': <WriteTheLoanDown />,
+  'arthashastra/kamandaka': <SevenWaysToWin />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

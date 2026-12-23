@@ -5,132 +5,180 @@ export const POSTS_5: DailyPosts = {
   '/dharmashastra/brihaspati/': {
     mr: {
       title: 'बृहस्पतिस्मृती',
-      tagline: 'पुरावा कशाला किती वजन? न्यायाचा एक जुना क्रम.',
-      body: `समजा दोन शेजाऱ्यांमध्ये जमिनीचा वाद आहे. एक जण म्हणतो "ही माझी", दुसरा म्हणतो "ही माझी". न्याय कसा ठरवायचा?
+      tagline: 'उसने दिलेत? लिहून ठेवा!',
+      body: `"अरे, आपल्यात कसलं लिहायचं?" 🤝
 
-बृहस्पतींचं उत्तर स्पष्ट आहे: पुराव्याला क्रम असतो. सर्वात आधी *लिखित* कागद, मग *साक्षीदार*, मग प्रत्यक्ष *उपभोग* (कोण किती वर्षं तो ताब्यात ठेवून आहे), आणि शेवटी *युक्ती*, म्हणजे परिस्थितीवरून काढलेला तर्क. देवाला साक्षी ठेवणारी दिव्य परीक्षा त्यांनी अगदी शेवटच्या उपायापर्यंत मागे ढकलली.
+... आणि दोन वर्षांनी तेच दोन मित्र *बोलत नाहीत.*
 
-विशेष म्हणजे हा ग्रंथ आज पूर्ण स्वरूपात उपलब्धच नाही. मध्ययुगीन टीकाकारांनी त्यातले श्लोक सतत उद्धृत केले, आणि त्या तुकड्यांवरून अभ्यासकांनी (जॉली, १८८९) तो पुन्हा जोडला. एखादी गोष्ट इतकी उपयोगी असते की तिचे उतारे जपले जातात, आणि तिच्यावरून ग्रंथ उभा राहतो.
+बृहस्पती तेराशे वर्षांपूर्वीच सांगून गेले, कर्ज दिलं तर *लिहा:*
 
-दिवाणी आणि फौजदारी खटल्यांची वेगळी कार्यपद्धती, तसंच खालच्या न्यायालयाचा निकाल वरच्या न्यायालयात तपासण्याचे नियम, हेही यात आहेत.`,
-      thought: 'तुम्ही कुठलाही वाद सोडवताना सर्वात आधी कोणत्या पुराव्यावर विश्वास ठेवता?',
+🌙 तारीख आणि गाव
+👤 नाव, *वडिलांच्या नावासह*
+🪙 रक्कम आणि व्याज
+👥 साक्षीदार
+✍️ आणि खाली, "मला मान्य", *सही!*
+
+गंमत म्हणजे, लिहून ठेवायला सांगणाऱ्याचं *स्वतःचं पुस्तक हरवलं!* 😄 एकही पूर्ण प्रत नाही. इतरांनी त्याची वचनं दिली होती, म्हणून १९४१ मध्ये ते पुन्हा जोडता आलं. खापरांतून मडकं जोडावं तसं. 🏺
+
+आणि त्यातलं सोनं हे:
+
+_फक्त पुस्तक बघून न्याय करू नका. जिथे विचार नाही, तिथे धर्माचंच नुकसान होतं._`,
+      thought: 'पैशांवरून कोणाशी नातं बिघडलंय का, जे एका कागदाने वाचलं असतं?',
     },
     en: {
       title: 'Bṛhaspati-smṛti',
-      tagline: 'Which proof weighs more? An old ladder of evidence.',
-      body: `Two neighbours quarrel over a plot of land. Each says, "It is mine." How should a judge decide?
+      tagline: 'Lent money? Write it down!',
+      body: `“Come on, we’re friends, why write it down?” 🤝
 
-Bṛhaspati gives a clear answer: evidence has a ranking. First comes the *written document* (likhita), then *witnesses* (sākṣin), then actual *possession* (bhukti, who has held the land and for how long), and last *inference* (yukti), reasoning from circumstances. The divine ordeals, where the gods were asked to reveal the truth, were pushed down to a final resort.
+... and two years later those two friends *aren’t speaking.*
 
-The odd thing is that this text does not survive as a whole. Medieval commentators quoted it constantly, and from those quotations scholars (Julius Jolly in 1889, and later others) pieced it back together. A teaching can be so useful that the quotations alone keep it alive.
+Bṛhaspati said it some thirteen hundred years ago. If you lend, *write:*
 
-The text also separates the procedure for compensation (civil) from the procedure for punishment (criminal), and lays down rules for appeal, on the principle that even a court can be wrong.`,
-      thought: 'When you settle a dispute, which kind of proof do you trust first?',
+🌙 date and place
+👤 the name, *with the father’s name*
+🪙 the sum and the interest
+👥 witnesses
+✍️ and at the bottom “I agree”, *signed!*
+
+The funny thing is that the man who told everyone to write things down *lost his own book!* 😄 Not one complete copy is left. But others had quoted him, and so in 1941 it could be put together again, like a pot from its shards. 🏺
+
+And here’s the gold in it:
+
+_Don’t judge by the book alone. Where there’s no reasoning, justice itself comes to harm._`,
+      thought: 'Has money ever spoiled a friendship that a sheet of paper could have saved?',
     },
   },
+
 
   '/arthashastra/': {
     mr: {
       title: 'अर्थशास्त्र',
-      tagline: 'राज्य कसं चालवायचं, याचं एक कठोर आणि व्यवहारी शास्त्र.',
-      body: `"अर्थ" म्हणजे फक्त पैसा नाही. अर्थ म्हणजे जगण्याची भौतिक साधनं आणि ती सांभाळणारी व्यवस्था: शेती, कर, व्यापार, किल्ले, सैन्य, गुप्तहेर, न्याय. या सगळ्याचं शास्त्र म्हणजे *अर्थशास्त्र*.
+      tagline: 'राजाला झोप फक्त साडेचार तास!',
+      body: `राजाचं आयुष्य म्हणजे मजा? *कौटिल्याचं वेळापत्रक बघा!* 👑
 
-यातला मुख्य ग्रंथ कौटिल्याचा. मौर्य साम्राज्याच्या काळात (इ.स.पू. चौथं शतक) लिहिलेला हा ग्रंथ मॅकियावेलीच्या "द प्रिन्स"च्या सतराशे वर्षं आधीचा मानला जातो. शतकानुशतकं तो फक्त उताऱ्यांतून ओळखला जात होता, आणि १९०५ मध्ये म्हैसूरच्या ग्रंथालयात त्याची पूर्ण हस्तलिखित प्रत सापडली.
+🌅 सूर्योदय: *आधी हिशेब.* जमा किती, खर्च किती?
+🙋 मग लोकांची गाऱ्हाणी. *"दारात ताटकळत ठेवू नका!"*
+📚 स्नान, जेवण, *अभ्यास.* हो, राजालाही!
+✉️ पत्रं, मंत्री, हेरांच्या बातम्या
+🐘 हत्ती, घोडे, सैन्य
+🎵 रात्री संगीत, आणि झोप... *साडेचार तास.*
 
-या विभागात तुम्हाला भेटतील:
+का इतकं? कारण कौटिल्य म्हणतो: *"प्रजेच्या सुखातच राजाचं सुख."*
 
-1️⃣ *कौटिलीय अर्थशास्त्र*: मूळ आणि सर्वात व्यापक ग्रंथ.
-2️⃣ *कामंदकीय नीतिसार*: त्याचा श्लोकबद्ध, सोपा सारांश.
-3️⃣ *शुक्रनीती*: नगररचना ते वैद्य-परीक्षेपर्यंतचा व्यावहारिक संग्रह.
-4️⃣ *मनुस्मृतीतला राजधर्म*: राजकारण हा धर्माचाच एक भाग, असा दृष्टिकोन.
+आणि अधिकाऱ्यांबद्दल त्याचं मत? _पाण्यातला मासा पाणी कधी पितो, हे कळत नाही. तसंच अधिकारी पैसे कधी खातो, तेही कळत नाही._ 🐟😄
 
-हे ग्रंथ सत्ता कशी मिळवायची एवढंच सांगत नाहीत. ती कशी टिकवायची आणि प्रजेचं हित कसं साधायचं, हेही सांगतात.`,
-      thought: 'आधुनिक सरकारांची कोणती कामं या जुन्या यादीत आधीच दिसतात, असं तुम्हाला वाटतं?',
+*दोन हजार वर्षं* झाली. मासा अजून पोहतोय.`,
+      thought: 'तुमचा दिवस सोळा भागांत वाटला, तर अभ्यासाला एक भाग मिळेल का?',
     },
     en: {
-      title: 'Artha-śāstra',
-      tagline: 'A hard-headed science of how a state is run.',
-      body: `*Artha* does not mean money alone. It means the material means of life and the machinery that protects them: farms, taxes, trade, forts, armies, spies, courts. The science of all this is the *Arthaśāstra*.
+      title: 'Arthaśāstra',
+      tagline: 'The king gets four and a half hours’ sleep!',
+      body: `A king’s life is all fun? *Look at Kauṭilya’s timetable!* 👑
 
-The central text is Kauṭilya's, written in the Mauryan age (about the fourth century BCE), some seventeen centuries before Machiavelli's The Prince. For ages it was known only through quotations, until a full manuscript was identified in a Mysore library in 1905.
+🌅 Sunrise: *first the accounts.* What came in, what went out?
+🙋 Then people’s complaints. *“Don’t keep them waiting at the door!”*
+📚 Bath, food, *study.* Yes, even the king!
+✉️ Letters, ministers, spies’ reports
+🐘 Elephants, horses, army
+🎵 Music at night, and sleep... *four and a half hours.*
 
-In this section you will meet:
+Why so strict? Because, says Kauṭilya, *“in the happiness of the people lies the happiness of the king.”*
 
-1️⃣ *Kauṭilīya Arthaśāstra*: the original and widest manual.
-2️⃣ *Kāmandakīya Nītisāra*: its elegant verse summary.
-3️⃣ *Śukra-nīti*: a practical encyclopedia, from town-planning to testing physicians.
-4️⃣ *Manu's Rāja-dharma*: polity treated as a branch of dharma.
+And what did he think of officials? _You can’t tell when a fish in the water is drinking. Nor can you tell when an official is taking money._ 🐟😄
 
-These books do not only teach how power is won. They also ask how it is kept, and how a ruler serves the people he governs.`,
-      thought: 'Which tasks of a modern government do you already see in this ancient list?',
+That was *two thousand years* ago. The fish is still swimming.`,
+      thought: 'If you divided your day into sixteen parts, would one of them go to study?',
     },
   },
+
 
   '/arthashastra/kautilya/': {
     mr: {
       title: 'कौटिलीय अर्थशास्त्र',
-      tagline: 'एका मुख्य मंत्र्याची राज्यकारभाराची हस्तपुस्तिका.',
-      body: `१९०५ मध्ये म्हैसूरच्या एका ग्रंथालयात आर. शामशास्त्री यांना एक ताडपत्रांची प्रत मिळाली, आणि हरवलेला एक ग्रंथ पुन्हा जगासमोर आला. तो होता कौटिल्याचा *अर्थशास्त्र*.
+      tagline: 'ताडपत्रांचा एक गठ्ठा',
+      body: `१९०५, म्हैसूर. एक पंडित ग्रंथालयात येतो, *ताडपत्रांचा एक गठ्ठा* देतो, आणि निघून जातो. 🌴
 
-कौटिल्य म्हणजेच चाणक्य, चंद्रगुप्त मौर्याचा मुख्य मंत्री. पंधरा अधिकरणांत त्यानं राजपुत्राचं शिक्षण, अधिकाऱ्यांची नेमणूक, कायदे, कर, युद्ध आणि गुप्तहेर-व्यवस्था मांडली. सुरुवातीलाच तो म्हणतो:
+ग्रंथपाल *शामशास्त्री* तो उघडतात. वाचतात. आणि थबकतात.
 
-_पृथिव्या लाभे पालने च यावन्त्यर्थशास्त्राणि पूर्वाचार्यैः प्रस्थापितानि…_
-"पृथ्वी मिळवण्यासाठी आणि सांभाळण्यासाठी पूर्वाचार्यांनी जी शास्त्रं सांगितली, ती एकत्र करून हे एक अर्थशास्त्र रचलं आहे."
+हे तर *कौटिल्याचं अर्थशास्त्र!* शतकानुशतकं फक्त नाव माहीत होतं. ग्रंथ हरवला होता.
 
-यातली *मंडळ-सिद्धांत* कल्पना प्रसिद्ध आहे: तुमचा शेजारी स्वाभाविक प्रतिस्पर्धी, आणि शेजाऱ्याचा शेजारी स्वाभाविक मित्र. एक सुप्रसिद्ध श्लोकही याच ग्रंथात आहे, ज्याचा आशय असा: प्रजेच्या सुखातच राजाचं सुख आहे.`,
-      thought: 'तुमच्या कामाच्या जागी "शेजाऱ्याचा शेजारी मित्र" हा नियम कधी खरा ठरलेला दिसला का?',
+त्यात काय नाही? कर, खाणी, हत्ती, वजनं-मापं, मजुरी, गुप्तहेर. आणि हा प्रसिद्ध नियम:
+
+🔴 शेजारी राजा? *सावध राहा.*
+🟢 त्याच्या पलीकडचा? *तो तुमचा मित्र!*
+
+सोसायटीत राहणाऱ्यांना हे वेगळं सांगायला नको. 😄
+
+पण कौटिल्य फक्त डावपेच नाही. _अनाथ, वृद्ध, आजारी यांची काळजी राजाने घ्यायची,_ हेही त्यानेच लिहिलंय.
+
+*काळावर वाद आहे.* परंपरा सांगते चाणक्य, चंद्रगुप्ताचा मंत्री. अनेक अभ्यासकांना आजचा ग्रंथ थोडा नंतरचा वाटतो.`,
+      thought: '"शेजाऱ्याचा शेजारी तो आपला मित्र", हे तुमच्या कामाच्या ठिकाणी कधी खरं ठरलंय का?',
     },
     en: {
       title: 'Kauṭilīya Arthaśāstra',
-      tagline: 'A chief minister\'s handbook for running a state.',
-      body: `In 1905, R. Shamasastry found a palm-leaf manuscript in a Mysore library, and a lost book returned to the world. It was Kauṭilya's *Arthaśāstra*.
+      tagline: 'A bundle of palm leaves',
+      body: `Mysore, 1905. A paṇḍit comes into the library, hands over *a bundle of palm leaves*, and leaves again. 🌴
 
-Kauṭilya, also called Cāṇakya, was chief minister to Candragupta Maurya. In fifteen books he covers the training of a prince, the appointment of officers, law, taxes, war and the running of an intelligence network. He begins by saying:
+The librarian, *R. Shamasastry*, opens it. He reads. And stops short.
 
-_pṛthivyā lābhe pālane ca yāvanty arthaśāstrāṇi pūrvācāryaiḥ prasthāpitāni…_
-"For gaining and keeping the earth, this single Arthaśāstra has been composed by gathering what earlier teachers set down."
+It’s *Kauṭilya’s Arthaśāstra!* For centuries only the name had been known. The book was lost.
 
-Its most famous idea is the *maṇḍala* theory: your immediate neighbour is a natural rival, and your neighbour's neighbour a natural friend. The book also contains a well-known verse whose sense is that the king's happiness lies in the happiness of his subjects.`,
-      thought: 'Has "my neighbour\'s neighbour is my friend" ever proved true in your own workplace?',
+And what isn’t in it? Taxes, mines, elephants, weights and measures, wages, spies. And this famous rule:
+
+🔴 The king next door? *Be careful.*
+🟢 The one beyond him? *He’s your friend!*
+
+Anybody who lives in a block of flats knows that already. 😄
+
+But Kauṭilya isn’t only about tricks. _The king must look after orphans, the old and the sick:_ he wrote that too.
+
+*The date is disputed.* Tradition says he was Cāṇakya, Candragupta’s minister. Many scholars think today’s text is somewhat later.`,
+      thought: '“My neighbour’s neighbour is my friend”: has that ever proved true where you work?',
     },
   },
+
 
   '/arthashastra/kamandaka/': {
     mr: {
       title: 'कामंदकीय नीतिसार',
-      tagline: 'अर्थशास्त्राचं सुबक श्लोकरूप, जे जावा-बालीपर्यंत पोहोचलं.',
-      body: `कौटिल्याचा ग्रंथ मोठा आणि गद्यात दाट. सातव्या-आठव्या शतकात दरबारी माणसाला रोज तो उघडून पाहणं कठीणच होतं. मग कामंदकानं त्याचं सार वीस सर्गांच्या सुंदर संस्कृत श्लोकांत मांडलं. श्लोक पाठ करता येतात, आणि पाठ केलेला श्लोक वेळेवर आठवतो.
+      tagline: 'युद्ध? ते सगळ्यात शेवटी',
+      body: `शेजारी त्रास देतोय. काय कराल? 😤
 
-यात तोच गाभा आहे: राज्याची सात अंगं (स्वामी, अमात्य, जनपद, दुर्ग, कोश, दण्ड, मित्र) आणि परराष्ट्र धोरणाचे सहा प्रकार:
+कामंदक सांगतात, *थांबा.* आधी हे करून बघा:
 
-1️⃣ *संधी*: तह
-2️⃣ *विग्रह*: युद्ध
-3️⃣ *यान*: चढाई
-4️⃣ *आसन*: वाट पाहणं
-5️⃣ *द्वैधीभाव*: दुहेरी धोरण
-6️⃣ *संश्रय*: आश्रय घेणं
+🗣️ *साम:* गोड बोला. फुकट आहे!
+🎁 *दान:* काहीतरी द्या. युद्धापेक्षा स्वस्त.
+✂️ *भेद:* त्याचे मित्र वेगळे करा.
+⚔️ *दंड:* बळ. *हे चारांत शेवटी.*
 
-कौटिल्यापेक्षा कामंदक अधिक नैतिक आग्रही आहे. राजकारणाने धर्माच्या मर्यादेत राहावं, असं तो ठामपणे सांगतो. या ग्रंथाच्या प्रती भारतभर तर मिळतातच, पण जावा आणि बालीतही टिकून राहिल्या आहेत.`,
-      thought: 'एखादं मोठं पुस्तक सोप्या स्वरूपात आलं म्हणूनच तुमच्यापर्यंत पोहोचलं, असं कधी झालं आहे का?',
+आणि आणखी एक सुंदर उपाय: *उपेक्षा.* म्हणजे दुर्लक्ष करा! 🙈 प्रत्येक चिथावणीला उत्तर द्यायलाच हवं, असं थोडंच आहे? (फॅमिली ग्रुपवर हे फार कामाला येतं. 😄)
+
+कौटिल्याचं जाडजूड पुस्तक कोण वाचणार? म्हणून कामंदकांनी त्याचे *श्लोक* केले, राजपुत्रांना पाठ व्हावेत म्हणून.
+
+आणि पहिला धडा कोणता? सैन्य नाही, खजिना नाही: *आधी स्वतःवर राज्य करायला शिका.* 👑`,
+      thought: 'दुर्लक्ष केल्यामुळे एखादं भांडण आपोआप मिटलं, असं कधी झालंय का?',
     },
     en: {
       title: 'Kāmandakīya Nītisāra',
-      tagline: 'The Arthaśāstra in polished verse, carried as far as Java and Bali.',
-      body: `Kauṭilya's work is long and dense with prose. By the seventh or eighth century a courtier could hardly consult it every day. So Kāmandaka condensed its core into twenty cantos of graceful Sanskrit verse. Verse can be memorised, and a memorised line comes to mind exactly when it is needed.
+      tagline: 'War? That comes last',
+      body: `The neighbour is being difficult. What do you do? 😤
 
-The core is the same: the seven limbs of the state (ruler, ministers, territory, fort, treasury, army, allies) and six modes of foreign policy:
+*Wait*, says Kāmandaka. Try this first:
 
-1️⃣ *Saṃdhi*: treaty
-2️⃣ *Vigraha*: war
-3️⃣ *Yāna*: marching out
-4️⃣ *Āsana*: waiting
-5️⃣ *Dvaidhī-bhāva*: a double policy
-6️⃣ *Saṃśraya*: seeking shelter
+🗣️ *Sāma:* talk kindly. It’s free!
+🎁 *Dāna:* give something. Cheaper than a war.
+✂️ *Bheda:* part him from his friends.
+⚔️ *Daṇḍa:* force. *Last of the four.*
 
-Kāmandaka is more openly moral than Kauṭilya. He insists that politics stay within dharma. Manuscripts of the work survive across India and also in Java and Bali.`,
-      thought: 'Has a long book ever reached you only because someone made it short and memorable?',
+And one more lovely way: *upekṣā.* Look the other way! 🙈 Who says that every provocation deserves an answer? (Works wonders in the family group. 😄)
+
+Who’s going to read Kauṭilya’s thick book? So Kāmandaka turned it into *verses* that princes could learn by heart.
+
+And the first lesson? Not the army, not the treasury: *learn to rule yourself first.* 👑`,
+      thought: 'Has a quarrel ever gone away by itself because you simply ignored it?',
     },
   },
+
 
   '/arthashastra/shukra/': {
     mr: {
