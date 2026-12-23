@@ -48,6 +48,12 @@ import WhoIsAtTheDoor from './WhoIsAtTheDoor';
 import SevenPerhaps from './SevenPerhaps';
 import ThreeBaskets from './ThreeBaskets';
 import VoicesInOneBook from './VoicesInOneBook';
+import PrayerForEveryone from './PrayerForEveryone';
+import SongGoesNorth from './SongGoesNorth';
+import PagesFromTheRiver from './PagesFromTheRiver';
+import AskYourMind from './AskYourMind';
+import BehindTheCostume from './BehindTheCostume';
+import WhereTheyStood from './WhereTheyStood';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -92,6 +98,12 @@ const GLANCES: Record<string, ReactNode> = {
   'parallel/jain': <SevenPerhaps />,
   'parallel/buddhist': <ThreeBaskets />,
   'parallel/sikh': <VoicesInOneBook />,
+  'marathi-sants/jnaneshwar': <PrayerForEveryone />,
+  'marathi-sants/namdev': <SongGoesNorth />,
+  'marathi-sants/tukaram': <PagesFromTheRiver />,
+  'marathi-sants/ramdas': <AskYourMind />,
+  'marathi-sants/eknath': <BehindTheCostume />,
+  'marathi-sants/sant-mandali': <WhereTheyStood />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

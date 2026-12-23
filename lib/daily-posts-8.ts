@@ -886,27 +886,54 @@ And in 1708 the tenth Gurū, Gobind Siṅgh, named no person as his successor. F
   '/marathi-sants/': {
     mr: {
       title: 'मराठी संत',
-      tagline: 'वेदान्त जेव्हा लोकांच्या भाषेत गायला गेला.',
-      body: `जेव्हा ज्ञान संस्कृतमध्ये अडकलेलं होतं, तेव्हा तेराव्या शतकात एक सोळा-सतरा वर्षांचा तरुण नेवाशात गीतेवर मराठीत भाष्य लिहीत होता. *ज्ञानेश्वर*. तो म्हणतो, "माझा मराठाचि बोलु कौतुके। परि अमृतातेंही पैजा जिंके।" म्हणजे माझी मराठी साधी आहे, पण ती अमृतालाही पैजेवर हरवेल.
+      tagline: 'एकही दगड न लावता बांधलेलं मंदिर!',
+      body: `आज एक मंदिर बांधू या. पण दगडाचं नाही, *गाण्यांचं.* 🎶
 
-हीच *वारकरी परंपरा* आहे. पंढरपूरच्या *विठ्ठला*ची भक्ती, *अभंग* आणि दरवर्षी आषाढी एकादशीला निघणारी *वारी*. ज्ञानेश्वरांपासून नामदेव, एकनाथ आणि सतराव्या शतकातील *तुकाराम* यांच्यापर्यंत, तसंच समर्थ रामदासांपर्यंत हे संतांचं मोठं वर्तुळ आहे.
+नकाशा दिलाय संत बहिणाबाईंनी, एका अभंगात:
 
-विशेष म्हणजे या संतमंडळात सर्व जाती आणि स्त्रिया होत्या: नामदेव शिंपी, गोरा कुंभार, सावता माळी, चोखामेळा आणि जनाबाई. मुक्तीचा मार्ग सर्वांसाठी खुला झाला.
+🧱 *पाया:* "ज्ञानदेवे रचिला पाया"
+गीता मराठीत आणली.
 
-हे *भागवत धर्म* गाण्यात उतरलेलं रूप आहे.`,
-      thought: 'तुमच्या मनात सर्वात जास्त रुजलेला अभंग किंवा ओवी कोणती?',
+🏛️ *विस्तार:* "नामा तयाचा किंकर, तेणे केला हा विस्तार"
+कीर्तन करत गाणी पंजाबपर्यंत नेली.
+
+🪵 *खांब:* "जनार्दन एकनाथ, खांब दिला भागवत"
+अवघड काळात आधार दिला.
+
+✨ *कळस:* "तुका झालासे कळस!"
+
+चार माणसं, *साडेतीनशे वर्षं,* एक मंदिर. आणि त्यांच्यापैकी सगळे एकमेकांना कधी भेटलेही नाहीत! 😮
+
+पण प्रत्येकाला आधीच्यांचे अभंग *पाठ* होते.
+
+आणि देव? तो आत बसलेला नाही. तो *विटेवर उभा राहून* आपली वाट पाहतोय. 🙏`,
+      thought: 'तुमच्या घरात कोणाचं गाणं किंवा म्हण पिढ्यान् पिढ्या चालत आली आहे?',
     },
     en: {
       title: 'The Marathi Sants',
-      tagline: 'When Vedānta learned to sing in the language of the people.',
-      body: `In the thirteenth century, when knowledge was largely locked in Sanskrit, a teenager at Nevāse was writing a commentary on the Gītā in Marathi. His name was *Jñāneśvar*. He wrote, in effect: my Marathi is simple, but it would win a wager even against nectar.
+      tagline: 'A temple built without a single stone!',
+      body: `Today we’re building a temple. Not of stone, but of *songs*. 🎶
 
-This is the *Vārkarī tradition*: devotion to *Viṭṭhal* of Pandharpur, carried in the *abhaṅga* and the annual pilgrimage, the *wārī*, that walks to Pandharpur for Āṣāḍhī Ekādaśī. The circle runs from Jñāneśvar through Nāmdev and Eknāth to *Tukārām* in the seventeenth century, and on to Samarth Rāmdās.
+The plan comes from Sant Bahiṇābāī, in one abhaṅga:
 
-Notably, the sants came from every caste and included women: Nāmdev the tailor, Gorā the potter, Sāvatā the gardener, Cokhāmeḷā and Janābāī. The path to liberation was opened to everyone.
+🧱 *Foundation:* “Jñāndev laid the foundation”
+He put the Gītā into Marathi.
 
-It is the *Bhāgavata-dharma* made song.`,
-      thought: 'Which abhaṅga or ovī has settled deepest in your own mind?',
+🏛️ *Walls:* “Nāmdev, his servant, spread it out”
+Singing, he carried it as far as Punjab.
+
+🪵 *Pillar:* “Janārdan’s Eknāth gave the Bhāgavata as a pillar”
+He held it up in hard times.
+
+✨ *Finial:* “Tukā became the finial!”
+
+Four people, *three hundred and fifty years*, one temple. And most of them never met! 😮
+
+But each knew the songs of those before him *by heart*.
+
+And God? He isn’t sitting inside. He *stands on a brick* and waits for us. 🙏`,
+      thought: 'Which song or saying has been handed down in your family for generations?',
     },
   },
+
 };

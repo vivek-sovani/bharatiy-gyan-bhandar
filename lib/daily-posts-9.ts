@@ -5,196 +5,310 @@ export const POSTS_9: DailyPosts = {
   '/marathi-sants/jnaneshwar/': {
     mr: {
       title: 'ज्ञानेश्वर',
-      tagline: 'वयाच्या पंधराव्या वर्षी गीता मराठीत गाणारा कुमार.',
-      body: `ज्या वयात मुलं शाळेतल्या वह्या भरतात, त्या वयात एका मुलाने भगवद्गीतेवर सात-आठ हजार ओव्यांचं भाष्य रचलं. तो होता *ज्ञानेश्वर*.
+      tagline: 'सगळं जग ज्याच्याकडे मागतं, त्याने स्वतःसाठी काय मागितलं?',
+      body: `समजा, तुम्ही एक मोठं काम पूर्ण केलं, आणि देव म्हणाला, *"माग, काय हवं ते!"* तुम्ही काय मागाल? 🤔
 
-त्याचे वडील संन्यास सोडून संसारात परतले होते, म्हणून समाजाने या चार भावंडांना (निवृत्तिनाथ, ज्ञानेश्वर, सोपान आणि मुक्ताबाई) वाळीत टाकलं. त्या अपमानातूनच मराठी साहित्यातलं एक अलौकिक लेणं जन्माला आलं: *ज्ञानेश्वरी*. संस्कृतातलं अवघड तत्त्वज्ञान त्यांनी सामान्य माणसाच्या बोलीत आणलं. परंपरेनुसार त्यांनी हे ज्ञान नेवासे येथे सांगितलं.
+साधारण पंधरा वर्षांच्या एका मुलाने *ज्ञानेश्वरी* पूर्ण केली. आईवडील नव्हते. समाजाने वाळीत टाकलं होतं. त्याला मागायला कितीतरी होतं!
 
-ग्रंथाच्या शेवटी *पसायदान* आहे, ही जगाच्या कल्याणाची प्रार्थना:
+त्याने मागितलं:
 
-"जो जे वांछील तो ते लाहो । प्राणिजात ॥"
-म्हणजे, प्रत्येक जीवाला त्याला हवं ते मिळो.
+🪔 *दुष्टांसाठी:* "जे खळांची व्यंकटी सांडो"
+त्यांचा नाश नको, त्यांचा *वाकडेपणा* जावो.
 
-वयाच्या एकविसाव्या वर्षी आळंदी येथे त्यांनी *संजीवन समाधी* घेतली. आजही लाखो वारकरी दरवर्षी आळंदीला येतात.`,
-      thought: 'स्वतःसाठी काही मागण्याआधी सगळ्यांसाठी चांगलं मागणारी प्रार्थना तुम्ही शेवटची कधी म्हटली होती?',
+🪔 *सगळ्या जिवांसाठी:* "भूतां परस्परे जडो मैत्र जिवाचे"
+
+🪔 *प्रत्येकासाठी:* "जो जे वांछील तो ते लाहो"
+
+आणि स्वतःसाठी? *काहीच नाही.*
+
+ज्यांनी छळलं, त्यांच्यासाठीही चांगलंच मागितलं. हे *पसायदान.* आपण शाळेत रोज म्हटलंय, नाही का? 🙏
+
+आज एकदा हळू म्हणून बघा. प्रत्येक ओळ कोणासाठी आहे, याचा विचार करत.`,
+      thought: 'ज्याने तुम्हाला दुखावलं, त्याच्यासाठी आज एक चांगली गोष्ट मागाल?',
     },
     en: {
       title: 'Jñāneśvar',
-      tagline: 'A teenager who sang the Gītā in Marathi.',
-      body: `At an age when most children are filling school notebooks, a boy composed a commentary of several thousand verses on the Bhagavad-gītā. His name was *Jñāneśvar*.
+      tagline: 'What did he ask for himself?',
+      body: `Suppose you had finished a great work, and God said, *“Ask for whatever you like!”* What would you ask for? 🤔
 
-His father, a sannyāsin, had returned to household life, so society shunned the four siblings (Nivṛttināth, Jñāneśvar, Sopān and Muktābāī). Out of that humiliation came one of the glories of Marathi literature, the *Jñāneśvarī*. It carried difficult Sanskrit philosophy into the speech of ordinary people. Tradition says he taught it at Nevāse.
+A boy of about fifteen had completed the *Jñāneśvarī*. He had no parents. He had been cast out by his community. He could have asked for so much!
 
-The book closes with the *Pasāydāna*, a prayer for the welfare of the whole world:
+He asked:
 
-"जो जे वांछील तो ते लाहो । प्राणिजात ॥"
-"May every living being attain whatever it longs for."
+🪔 *For the wicked:* “जे खळांची व्यंकटी सांडो”
+Not that they perish, but that their *crookedness* fall away.
 
-At twenty-one he took *sañjīvana samādhi* at Āḷandī, and lakhs of Vārkarī pilgrims still walk to that town every year.`,
-      thought: 'When did you last offer a prayer that asked for everyone\'s good before your own?',
+🪔 *For all living beings:* may friendship of the heart bind them together.
+
+🪔 *For everyone:* whatever they long for, may they receive it.
+
+And for himself? *Nothing.*
+
+He asked for good things even for those who had tormented him. This is the *Pasāydān*. Children in Maharashtra sing it at school. 🙏
+
+Say it slowly today, and think with each line whom it is meant for.`,
+      thought: 'Will you wish one good thing today for someone who hurt you?',
     },
   },
+
 
   '/marathi-sants/namdev/': {
     mr: {
       title: 'नामदेव',
-      tagline: 'विठ्ठलाचं नाव पंढरपूरहून पंजाबपर्यंत नेणारा संत.',
-      body: `एक शिंपी, म्हणजे कपडे शिवणारा माणूस, आणि त्याचे अभंग चक्क शिखांच्या *गुरु ग्रंथ साहिब* मध्ये! हे भाग्य दुसऱ्या कोणत्याही मराठी संताला लाभलं नाही.
+      tagline: '"देवा, जेव ना!" म्हणून हटून बसलेला मुलगा',
+      body: `एक छोटा मुलगा देवापुढे नैवेद्याचं ताट ठेवतो आणि म्हणतो: *"जेव."*
 
-*नामदेव* (सुमारे १२७०-१३५०) हे ज्ञानेश्वरांचे समकालीन सोबती. ज्ञानेश्वरांनी वारकरी पंथाला तत्त्वज्ञान दिलं, तर नामदेवांनी त्याला आवाज दिला: *कीर्तन*. सर्वांनी मिळून देवाचं नाम गाणं हीच साधना.
+देव जेवत नाही. 😟
 
-"नाचू कीर्तनाचे रंगी । ज्ञानदीप लावू जगी ॥"
-म्हणजे, कीर्तनाच्या आनंदात नाचू आणि जगात ज्ञानाचा दिवा लावू.
+मुलगा रडतो. हट्ट करतो. "तू जेवल्याशिवाय मी जाणारच नाही!" आणि मग... ताट *रिकामं!* 🍽️ अशी गोष्ट सांगतात.
 
-ते उत्तरेकडे पंजाबपर्यंत फिरले. गुरु ग्रंथ साहिबात "भगत नामदेव" म्हणून त्यांची एकसष्ट रचना आहेत. परंपरेनुसार विठ्ठलाशी त्यांचं नातं इतकं जवळचं होतं की देव त्यांच्या हातून नैवेद्य खाई, अशी कथा सांगितली जाते.`,
-      thought: 'एखादं गाणं किंवा भजन तुम्हाला आजही दुसऱ्या भाषेतल्या किंवा प्रदेशातल्या माणसाशी जोडतं का?',
+तो मुलगा म्हणजे *नामदेव,* शिंप्याचा. मोठा झाल्यावरही तो देवाशी असाच बोलत राहिला: रुसून, भांडून, लाडाने.
+
+आणि त्याने एक मोठी गोष्ट केली: *कीर्तन.* 🎶 एक जण सांगतो, सगळं गाव गातं. गाण्याला ना संस्कृत लागतं, ना पैसा.
+
+*"नाचू कीर्तनाचे रंगी, ज्ञानदीप लावू जगी"*
+
+ते गाणं किती लांब गेलं, सांगू? थेट *पंजाब!* 🚶 घुमान गावात आजही "बाबा नामदेवां"चं स्थान आहे. आणि शिखांच्या *गुरू ग्रंथ साहिबात* त्यांची साधारण साठ पदं.
+
+पंढरपूरला गेलात, तर पहिल्या पायरीपाशी थांबा. तिचं नाव आहे *नामदेव पायरी.* 🙏`,
+      thought: 'देवाशी (किंवा आईशी!) तुम्ही शेवटचे कधी हक्काने रुसला होता?',
     },
     en: {
       title: 'Nāmdev',
-      tagline: 'The saint who carried Viṭṭhal\'s name from Pandharpur to Punjab.',
-      body: `A tailor by trade, yet his hymns sit inside the Sikh *Guru Granth Sāhib*. No other Marathi sant reached so far.
+      tagline: 'The boy who told God, “Eat your dinner!”',
+      body: `A small boy puts a plate before the god and says: *“Eat.”*
 
-*Nāmdev* (about 1270 to 1350) was a companion of Jñāneśvar. Jñāneśvar gave the Vārkarī path its philosophy; Nāmdev gave it its voice: *kīrtan*, the sung praise of God's name by a whole gathering, which became its central practice.
+The god doesn’t eat. 😟
 
-"नाचू कीर्तनाचे रंगी । ज्ञानदीप लावू जगी ॥"
-"Let us dance in the joy of kīrtan and light the lamp of knowledge through the world."
+The boy cries. He insists. “I won’t go until you have eaten!” And then... the plate is *empty!* 🍽️ So the story goes.
 
-He travelled north as far as Punjab. In the Guru Granth Sāhib he appears as "Bhagat Nāmdev", with sixty-one compositions. His abhaṅgas to Viṭṭhal are direct and affectionate, even playfully reproachful, and tradition tells a tale of the god eating the food he offered, so close was their bond.`,
-      thought: 'Is there a song or hymn that still ties you to people from another region or language?',
+This boy was *Nāmdev*, a tailor’s son. Even grown up he went on talking to God like that: sulking, quarrelling, full of love.
+
+And he did something great: *kīrtan*. 🎶 One tells, and the whole village sings. For singing you need neither Sanskrit nor money.
+
+*“Let us dance in the joy of kīrtan and light the lamp of knowledge in the world.”*
+
+How far did the song travel? All the way to *Punjab!* 🚶 In Ghumān “Bābā Nāmdev” still has his shrine. And in the Sikhs’ *Gurū Granth Sāhib* there are about sixty of his hymns.
+
+If you go to Pandharpur, stop at the first step. It’s called the *Nāmdev step*. 🙏`,
+      thought: 'When did you last sulk with God, or with your mother, as only one who is loved can?',
     },
   },
+
 
   '/marathi-sants/tukaram/': {
     mr: {
       title: 'तुकाराम',
-      tagline: 'दुःखातून उमललेले चार हजार अभंग.',
-      body: `दुष्काळ पडला. तुकारामांची पहिली पत्नी आणि मुलगा गेले, दुकान बुडालं. जग कोसळलं असतं, पण त्यांनी विठ्ठलाकडे तोंड वळवलं.
+      tagline: 'सगळं गेलं. मग त्यांनी काय शोधलं?',
+      body: `१६३० चा दुष्काळ. पाऊस नाही, धान्य नाही.
 
-देहूच्या या कुणबी वाण्याने (१६०८-१६४९) स्वतःच्या दुःखाला शब्द दिले. त्यांचे सुमारे चार हजार *अभंग* तुकाराम गाथेत आहेत. ते देवाची स्तुती करतात, त्याच्याशी भांडतात, त्याला विनवतात, त्याची चेष्टा करतात. तेही अगदी रोजच्या बोलीत, पांडित्याचा लवलेश न ठेवता.
+देहूच्या एका वाण्याची *बायको गेली.* मुलगा गेला. दुकान *बुडालं.* लोक म्हणाले, "संपला हा." 😔
 
-साधुत्व कसं ओळखायचं? त्यांचं उत्तर:
+त्याने काय केलं? घरातली कर्जखतं काढली आणि म्हणे *नदीत टाकली!* माझं देणं कोणी लागत नाही.
 
-"जे का रंजले गांजले । त्यासि म्हणे जो आपुले ॥
-तोचि साधु ओळखावा । देव तेथेचि जाणावा ॥"
-म्हणजे, जो दीनदुबळ्यांना आपलं मानतो तोच साधू, आणि तिथेच देव असतो.
+आणि मग तो लिहू लागला:
 
-परंपरा सांगते की त्यांचे अभंग इंद्रायणीत बुडवले गेले, पण ते तरून वर आले. आजही देहूहून निघणारी तुकोबांची पालखी लाखो वारकऱ्यांसह पंढरपूरला जाते.`,
-      thought: 'तुमच्या दृष्टीने माणसाची खरी किंमत कशावरून ठरते, त्याच्या ज्ञानावरून की त्याच्या करुणेवरून?',
+💎 *"आम्हां घरी धन शब्दांचीच रत्ने"*
+
+हे *तुकाराम.* पुढे काही विद्वानांना ते खपलं नाही. "तुला अधिकार नाही!" वह्या *इंद्रायणीत* बुडवायला लावल्या. 🌊
+
+तेरा दिवसांनी त्या वर आल्या, अशी कथा आहे. खरं सांगू? त्या वर आल्याच नसत्या, तरी काही बिघडलं नसतं. *अभंग लोकांना पाठ होते!* 😊
+
+आजही आपण म्हणतोच की:
+🌳 *वृक्षवल्ली आम्हां सोयरी*
+👣 *बोले तैसा चाले, त्याची वंदावी पाउले*
+
+नदीत बुडेल ते कागद. गाणं बुडत नाही.`,
+      thought: 'तुमच्याकडून कोणीच हिरावून घेऊ शकणार नाही, असं तुमचं धन कोणतं?',
     },
     en: {
       title: 'Tukārām',
-      tagline: 'Four thousand hymns that grew out of grief.',
-      body: `Famine struck. Tukārām lost his first wife and a son, and his shop collapsed. Many would have broken. He turned to Viṭṭhal instead.
+      tagline: 'He lost everything. What did he find?',
+      body: `The famine of 1630. No rain, no grain.
 
-This grocer of Dehu (1608 to 1649) gave words to his own suffering. Some four thousand *abhaṅgas* survive in the Tukārām Gāthā. They praise God, argue with him, plead with him and tease him, all in everyday Marathi with not a trace of scholarly airs.
+A grocer in Dehū *lost his wife*. He lost a son. His shop was *ruined*. “He’s finished,” people said. 😔
 
-How do you recognise a saint? His answer:
+What did he do? He took out the family’s promissory notes and, they say, *threw them into the river!* Nobody owes me anything.
 
-"जे का रंजले गांजले । त्यासि म्हणे जो आपुले ॥
-तोचि साधु ओळखावा । देव तेथेचि जाणावा ॥"
-"The one who takes the suffering and the cast-down as his own: know that one as the saint, for God dwells there."
+And then he began to write:
 
-Tradition says his manuscripts were sunk in the Indrāyaṇī river and floated back up. Every year his palkhi still leaves Dehu for Pandharpur with lakhs of pilgrims.`,
-      thought: 'Do you measure a person by what they know, or by how they treat those who are struggling?',
+💎 *“The wealth in our house is jewels of words.”*
+
+This was *Tukārām*. Some learned men couldn’t bear it. “You have no right!” He had to sink his notebooks in the *Indrāyaṇī*. 🌊
+
+After thirteen days they came up again, says the legend. Shall I tell you something? Even if they hadn’t, it wouldn’t have mattered. *People knew the songs by heart!* 😊
+
+We still say them today:
+🌳 *Trees and creepers are our kin*
+👣 *Him who acts as he speaks, bow to his feet*
+
+Paper sinks. A song doesn’t.`,
+      thought: 'What do you own that nobody can ever take from you?',
     },
   },
+
 
   '/marathi-sants/ramdas/': {
     mr: {
       title: 'समर्थ रामदास',
-      tagline: 'भक्ती जी कृतीतही उतरते.',
-      body: `परंपरेनुसार लग्नमंडपात पुरोहितांनी "सावधान!" म्हटलं आणि बारा वर्षांचा नारायण ठोसर खरोखरच सावध होऊन तिथून पळाला. पुढे तो *समर्थ रामदास* झाला (१६०८-१६८१).
+      tagline: 'आज डोक्यात काय घोळतंय? रामदासांना विचारा!',
+      body: `आपण दिवसभर सगळ्यात जास्त कोणाशी बोलतो? *स्वतःच्याच मनाशी!* 🧠
 
-तुकारामांचे समकालीन, पण स्वभाव वेगळा. रामदास विठ्ठलाचे नव्हे, तर राम आणि हनुमानाचे उपासक. त्यांचं म्हणणं असं: साधना हवीच, पण त्याचबरोबर प्रयत्न, संघटन आणि व्यवहारकौशल्यही हवं. त्यासाठी त्यांनी हनुमानाच्या उपासनेभोवती मठांचं जाळं उभं केलं.
+साडेतीनशे वर्षांपूर्वी रामदासांनीही तेच केलं. आणि लिहून ठेवलं: *मनाचे श्लोक,* २०५.
 
-*दासबोध* हा गुरू-शिष्य संवादातला मोठा ग्रंथ आहे. आत्मज्ञान, भक्ती आणि जीवनव्यवहार यांचं मार्गदर्शन त्यात आहे. *मनाचे श्लोक* हे दोनशे पाच श्लोक मनाशीच बोलतात:
+बघा, तुमच्यासाठी आज कोणता:
 
-"जगी सर्वसुखी असा कोण आहे । विचारे मना तूंचि शोधूनि पाहे ॥"
-म्हणजे, जगात पूर्ण सुखी कोण आहे? मना, तूच शोधून बघ.
+😤 *खूप राग आलाय?*
+"नको रे मना क्रोध हा खेदकारी"
 
-परंपरा त्यांना छत्रपती शिवाजी महाराजांचे गुरू मानते.`,
-      thought: 'अध्यात्म आणि कर्तृत्व यांची सांगड तुमच्या स्वतःच्या दिवसात कशी घालता येईल?',
+😒 *बाकी सगळे मजेत, मीच दुःखी?*
+"जनीं सर्वसूखी असा कोण आहे?"
+
+😶 *कोणीतरी टोचून बोललं?*
+"मना बोलणे नीच सोशीत जावें"
+
+😴 *उद्यापासून करतो?*
+"केल्याने होत आहे रे, *आधी केलेचि पाहिजे!*" (हे दासबोधातलं)
+
+हेच ते रामदास, जे भटजींनी *"सावधान!"* म्हणताच लग्नातून पळाले, अशी गोष्ट सांगतात! 🏃
+
+पण आयुष्यातून पळाले नाहीत. गावोगावी *मारुती* उभे केले, तालमी सुरू केल्या, आणि सांगितलं: प्रार्थना करा, *आणि कामालाही लागा.* 💪`,
+      thought: 'आज स्वतःच्या मनाला एक वाक्य सांगायचं झालं, तर काय सांगाल?',
     },
     en: {
       title: 'Samarth Rāmdās',
-      tagline: 'Devotion that rolls up its sleeves.',
-      body: `According to tradition, at his own wedding the priests called out "Sāvadhān!" ("Be alert!") and twelve-year-old Nārāyaṇ Thosar took it literally, and ran. He grew up to be *Samarth Rāmdās* (1608 to 1681).
+      tagline: 'What’s on your mind today? Ask Rāmdās!',
+      body: `Whom do we talk to most all day long? *To our own mind!* 🧠
 
-A contemporary of Tukārām but of a different temper, he worshipped Rāma and Hanumān, not Viṭṭhal. His conviction was that spiritual discipline must walk with effort, organisation and practical skill. He built a network of maṭhas around Hanumān worship to renew society.
+Three hundred and fifty years ago Rāmdās did the same, and wrote it down: the *Manāce Ślok*, 205 verses to the mind.
 
-The *Dāsbodh* is a large guru-disciple dialogue on self-knowledge, devotion and the conduct of everyday affairs. The *Manāche Śloka*, two hundred and five verses, talk to the restless mind itself:
+Which one is yours today?
 
-"जगी सर्वसुखी असा कोण आहे । विचारे मना तूंचि शोधूनि पाहे ॥"
-"Who in this world is wholly happy? Reflect, O mind, and search it out for yourself."
+😤 *Furious?*
+“No, my mind, not anger, it only brings regret.”
 
-Tradition names him a guru of Chhatrapati Shivaji.`,
-      thought: 'How could you join quiet inner practice with real effort in your own working day?',
+😒 *Everyone else is happy, only I’m not?*
+“Who in this world is happy in everything?”
+
+😶 *Someone spoke harshly?*
+“Bear with low words, O mind.”
+
+😴 *I’ll start tomorrow?*
+“Things get done by doing, *so first of all, do!*” (This one is from the Dāsbodh.)
+
+And this is the same Rāmdās who ran away from his own wedding when the priest called *“Sāvadhān!”*, be alert. So the story goes! 🏃
+
+But he didn’t run away from life. He set up *Mārutis* in the villages, got young people exercising, and said: pray, *and get to work.* 💪`,
+      thought: 'If you could tell your own mind just one sentence today, what would it be?',
     },
   },
+
 
   '/marathi-sants/eknath/': {
     mr: {
       title: 'एकनाथ',
-      tagline: 'दोन शतकांमधला पूल.',
-      body: `ज्ञानेश्वरीची हस्तलिखितं शतकानुशतकं उतरवली जाताना चुकांनी भरून गेली होती. जर कोणी ती दुरुस्त केली नसती, तर आज आपल्याला मूळ ज्ञानेश्वरी वाचायला मिळाली नसती. हे काम केलं *संत एकनाथांनी* (१५३३-१५९९).
+      tagline: '"विंचू चावला!" ओरडणारे विद्वान',
+      body: `जत्रा भरलीय. ढोलकी वाजते. एक जण उड्या मारत येतो:
 
-पैठणच्या या गृहस्थाने १५८४ मध्ये ज्ञानेश्वरीची शुद्ध प्रत तयार केली. तिच्यावरूनच आजचा पाठ चालतो. शिवाय त्यांनी *एकनाथी भागवत* (भागवत पुराणाच्या अकराव्या स्कंधावरचं मराठी भाष्य) आणि *भावार्थ रामायण* लिहिलं.
+🦂 *"अगगग, विंचू चावला! काय मी करू!"*
 
-त्यांचं खास रूप म्हणजे *भारूड*: सामान्य माणसांच्या तोंडून अध्यात्म सांगणारं नाट्यमय लोककाव्य.
+लोक पोट धरून हसतात. 😂
 
-एक कथा परंपरेत सांगितली जाते: तहानलेल्या गाढवाला त्यांनी गंगेचं पाणी पाजलं, कारण सर्वांभूती तोच परमेश्वर आहे.
+हे कोणी लिहिलं? पैठणचे मोठे विद्वान, *संत एकनाथ!* ज्यांनी ज्ञानेश्वरीच्या प्रती ताडून शुद्ध पाठ तयार केला, तेच.
 
-लग्न केलेले, संसारी राहिलेले एकनाथ दाखवतात की देवाकडे जाणारी वाट संसारातूनच जाते. त्यांनी जातिभेदालाही उघड विरोध केला.`,
-      thought: 'संसार सोडल्याशिवाय देव भेटत नाही, या कल्पनेला तुम्ही कसं उत्तर द्याल?',
+ते पुढे सांगतात, हा विंचू म्हणजे *राग आणि हाव.* चढतो आधी, उतरतो हळूहळू. खरं की नाही? 😄
+
+याला म्हणतात *भारूड:* बाहेरून सोंग, आतून अर्थ.
+🎭 *जोशी* सांगतो, तुमच्या गावाचा पाटील आहे *मन*
+🎭 *वासुदेव* म्हणतो, उठा, खूप झोपलात!
+
+काही विद्वान म्हणाले, देवाच्या गोष्टी मराठीत? एकनाथांनी विचारलं:
+
+*"संस्कृत वाणी देवे केली, प्राकृत काय चोरापासोनि झाली?"* 🔥
+
+आणि हे सगळं करताना घर होतं, बायको होती, मुलं होती, आणि रोज पंगत होती.`,
+      thought: 'तुम्हाला शेवटचा "विंचू" कधी चावला, आणि तो कसा उतरला?',
     },
     en: {
       title: 'Eknāth',
-      tagline: 'A bridge across the centuries.',
-      body: `By the sixteenth century the manuscripts of the Jñāneśvarī had grown corrupt through generations of copying. Without repair, today's readers would not have the original. The repairer was *Eknāth* (1533 to 1599).
+      tagline: 'The scholar who shouted, “A scorpion stung me!”',
+      body: `It’s the day of the fair. A drum is playing. Someone comes hopping in:
 
-This householder of Paithan produced a careful, authoritative text in 1584, the *śuddha prati*, which is still the basis of what is read today. He also wrote the *Eknāthī Bhāgavata*, a Marathi commentary on the eleventh book of the Bhāgavata Purāṇa, and the *Bhāvārtha Rāmāyaṇa*.
+🦂 *“Ow, ow, a scorpion stung me! What shall I do!”*
 
-His signature form is the *bhāruḍ*: dramatic folk-poems that teach spiritual lessons through the voices of everyday characters.
+People hold their sides laughing. 😂
 
-A story told in tradition says he gave Gaṅgā water to a thirsty donkey, because the same Lord dwells in every creature.
+And who wrote this? A great scholar from Paiṭhaṇ, *Sant Eknāth*, the very man who compared the copies of the Jñāneśvarī and made a clean text.
 
-Married and living in the world, Eknāth showed that the road to God runs through the household. He also openly defied caste prejudice.`,
-      thought: 'Do you believe a spiritual life requires stepping away from daily responsibilities, or can it grow inside them?',
+The scorpion, he goes on, is *anger and greed*. It climbs up fast and comes down slowly. True, isn’t it? 😄
+
+This is called a *bhārūḍ*: a costume outside, a meaning inside.
+🎭 The *fortune-teller* says: the headman of your village is the *mind*
+🎭 *Vāsudev* says: get up, you’ve slept long enough!
+
+Holy things in Marathi? some scholars protested. Eknāth asked back:
+
+*“If Sanskrit was made by the gods, did Marathi come from thieves?”* 🔥
+
+And with all this he had a home, a wife, children, and guests at every meal.`,
+      thought: 'When did the “scorpion” last sting you, and what brought the poison down?',
     },
   },
+
 
   '/marathi-sants/sant-mandali/': {
     mr: {
       title: 'संतमंडळी',
-      tagline: 'विठ्ठलासमोर कोणी उच्च नाही, कोणी नीच नाही.',
-      body: `दळण दळता दळता एक मोलकरीण देवाचं गाणं गात होती:
+      tagline: 'विठ्ठलापुढे सगळे सारखे. मग हे बाहेर का उभे?',
+      body: `आज मोठ्या नावांना बाजूला ठेवू. ज्यांना *जागाच मिळाली नाही,* त्यांच्याकडे जाऊ.
 
-"दळिता कांडिता । तुज गाईन अनंता ॥"
-म्हणजे, दळताना, कांडताना, हे अनंता, मी तुझंच गाणं गाईन.
+🚪 *दाराबाहेर: चोखामेळा*
+महार, म्हणून आत प्रवेश नाही. ते गायले:
+"ऊस डोंगा, परी *रस नोहे डोंगा.* काय भुललासी वरलिया रंगा?"
 
-ती होती *जनाबाई*, नामदेवांच्या घरची दासी. वारकरी परंपरा केवळ ज्ञानेश्वर-तुकारामांची नाही, ती सर्व थरांतल्या संतांची मांदियाळी आहे.
+🌾 *जात्यापाशी: जनाबाई*
+नामदेवांच्या घरची दासी. तिच्या अभंगांत विठ्ठलच दळायला बसतो!
 
-*चोखामेळा* अस्पृश्य मानल्या गेलेल्या समाजातले. त्यांचे अभंग भक्तीच्याच आतून जातिभेदाच्या क्रौर्याला प्रश्न विचारतात. *मुक्ताबाई* या ज्ञानेश्वरांच्या भगिनी, स्वतः संत. त्यांचे "ताटीचे अभंग" प्रसिद्ध आहेत. शिवाय गोरा कुंभार, सावता माळी, सेना न्हावी, नरहरी सोनार. प्रत्येक जण आपल्या व्यवसायातच विठ्ठल शोधणारा.
+🔒 *बंद ताटीपुढे: मुक्ताबाई*
+ज्ञानेश्वर रुसून आत बसलेले. धाकटी बहीण म्हणते:
+*"ताटी उघडा ज्ञानेश्वरा."*
 
-एक मोलकरीण आणि एक अस्पृश्य संत ब्राह्मण संतांच्या बरोबरीने आदरले जातात, हेच या परंपरेचं सर्वांत मोठं सांगणं आहे.`,
-      thought: 'तुमच्या रोजच्या कामातच काही अर्थ किंवा समाधान तुम्हाला सापडतं का?',
+💧 *आणि सोयराबाई,* चोखोबांची बायको. तिने विचारलं: देहाला विटाळ म्हणता, पण विटाळाशिवाय *कोणता देह जन्मला?*
+
+उत्तर कोणाकडेच नव्हतं.
+
+पंढरपूरचं मंदिर दलितांसाठी उघडलं, ते *१९४७ मध्ये.* चोखोबांनंतर सहाशे वर्षांनी. त्यासाठी साने गुरुजींनी उपोषण केलं.
+
+आज मंदिरात जाताना सगळे *चोखोबांच्या समाधीसमोरूनच* जातात. 🙏`,
+      thought: 'तुमच्या आजूबाजूला आज कोण "दाराबाहेर" उभं आहे?',
     },
     en: {
       title: 'The Sant Circle',
-      tagline: 'Before Viṭṭhal, there is no high and low.',
-      body: `A maidservant, grinding grain, sang to God as she worked:
+      tagline: 'Before Viṭṭhal all are equal. So why are they standing outside?',
+      body: `Today we leave the great names aside and go to those who were given *no place*.
 
-"दळिता कांडिता । तुज गाईन अनंता ॥"
-"As I grind and pound the grain, I will sing of you, O endless one."
+🚪 *Outside the gate: Cokhāmeḷā*
+A Mahār, so he was not let in. He sang:
+“The sugarcane is crooked, *its juice is not*. Why be fooled by the colour outside?”
 
-She was *Janābāī*, who served in Nāmdev's household. The Vārkarī tradition is not the story of a few famous men. Around them stands a whole fellowship from every layer of society.
+🌾 *At the grindstone: Janābāī*
+A maid in Nāmdev’s house. In her songs Viṭṭhal himself sits down to grind!
 
-*Cokhāmeḷā*, from a community treated as untouchable, wrote abhaṅgas that confront the cruelty of caste from inside devotion itself. *Muktābāī*, Jñāneśvar's sister, was a sant in her own right, remembered for her *tāṭīche abhaṅga*. Then come the artisan-saints: Gorā the potter, Sāvatā the gardener, Senā the barber, Narahari the goldsmith, each finding Viṭṭhal in their own craft.
+🔒 *Before a closed door: Muktābāī*
+Jñāneśvar, hurt, has shut himself in. His little sister says:
+*“Open the door, Jñāneśvar.”*
 
-That a maidservant and an outcaste are honoured beside brahman-born poets is the tradition's deepest claim.`,
-      thought: 'Can the plainest chores of your day become a kind of prayer?',
+💧 *And Soyarābāī,* Cokhā’s wife. You call the body impure, she asked, but *which body was ever born* any other way?
+
+Nobody had an answer.
+
+The temple of Pandharpur was opened to Dalits in *1947*, six hundred years after Cokhā. Sāne Gurujī had fasted for it.
+
+Today everyone who enters walks *past Cokhā’s samādhi*. 🙏`,
+      thought: 'Who around you is standing “outside the gate” today?',
     },
   },
+
 
   '/modern/': {
     mr: {
