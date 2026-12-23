@@ -7,9 +7,15 @@ import { PURANAS_DETAILS as DETAILS_MR } from '@/lib/puranas-data_mr';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import TopicWorld from './TopicWorld';
+import ThreeStepsOfVamana from './ThreeStepsOfVamana';
+import EveryGodGaveSomething from './EveryGodGaveSomething';
+import NoTopNoBottom from './NoTopNoBottom';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const GLANCE: Record<string, React.ReactNode> = {
+  shaiva: <NoTopNoBottom />,
+  brahma: <EveryGodGaveSomething />,
+  vaishnava: <ThreeStepsOfVamana />,
 };
 
 export default function PuranaDetail({ id }: { id: string }) {

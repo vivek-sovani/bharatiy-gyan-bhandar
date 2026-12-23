@@ -7,9 +7,13 @@ import { ITIHASA_DETAILS as DETAILS_MR } from '@/lib/itihasa-data_mr';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import TopicWorld from './TopicWorld';
+import RoadToLanka from './RoadToLanka';
+import DraupadisQuestion from './DraupadisQuestion';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const GLANCE: Record<string, React.ReactNode> = {
+  mahabharata: <DraupadisQuestion />,
+  ramayana: <RoadToLanka />,
 };
 
 export default function ItihasaDetail({ id }: { id: string }) {
