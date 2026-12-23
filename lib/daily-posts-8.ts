@@ -174,144 +174,239 @@ This science is called *Śikṣā*. In 2003 UNESCO honoured Vedic chanting as pa
 
   '/vedangas/kalpa/': {
     mr: {
-      title: 'कल्प: विधींचं शास्त्र',
-      tagline: 'वेदांचे हात: यज्ञ, घरगुती संस्कार आणि धर्माचे नियम.',
-      body: `यज्ञ म्हणजे गोंधळात केलेली पूजा नाही. त्यात वेदी कशी बांधायची, कोणती आहुती कधी द्यायची, कोणत्या क्रमाने मंत्र म्हणायचे, याचे काटेकोर नियम असतात. ते सांगणारं शास्त्र म्हणजे *कल्प*, वेदांचे "हात".
+      title: 'कल्प: करण्याची रीत',
+      tagline: 'सातव्या पावलाला नवरा काय म्हणतो, माहीत आहे?',
+      body: `लग्नात *सप्तपदी* सगळ्यांनी पाहिलीय. पण गुरुजी काय म्हणतात, ते कधी ऐकलंय का? 👣
 
-कल्पसूत्रांचे तीन भाग आहेत:
-1️⃣ *श्रौतसूत्र*: मोठे सार्वजनिक यज्ञ
-2️⃣ *गृह्यसूत्र*: घरातले संस्कार (जन्म, उपनयन, विवाह)
-3️⃣ *धर्मसूत्र*: आचार आणि समाजनियम
+आश्वलायनाच्या जुन्या पोथीत असं आहे:
+1️⃣ अन्नासाठी
+2️⃣ बळासाठी
+3️⃣ भरभराटीसाठी
+4️⃣ सुखासाठी
+5️⃣ मुलाबाळांसाठी
+6️⃣ ऋतूंसाठी (सगळे ऋतू बरोबर पाहू!)
 
-ही सूत्रं जगातील सर्वात जुन्या गद्य ग्रंथांपैकी आहेत.
+आणि सातवं? "माझं ऐक" नाही. "माझी हो" पण नाही. तर:
 
-एक आश्चर्य: यज्ञाच्या वेदी वेगवेगळ्या आकारांच्या असत. एका प्रसिद्ध चितीचा आकार बहिरी ससाण्यासारखा असे, आणि विटांनी तो बांधायचा. म्हणून वेदी मोजण्यासाठी *शुल्बसूत्रं* रचली गेली, ज्यात भूमितीचे नियम आहेत. *बौधायन* शुल्बसूत्रात पायथागोरसचा सिद्धान्त म्हणून ओळखला जाणारा नियम स्पष्टपणे सांगितला आहे.
+*"सातव्या पावलाने माझी सखी हो."* 🤝
 
-म्हणजे विधीतून भूमिती जन्मली.`,
-      thought: 'आपल्या घरातल्या एखाद्या प्रथेमागचा "का" तुम्हाला माहीत आहे का?',
+दोन हजार वर्षांहून जुन्या पोथीत लग्नाचा शेवट होतो *मैत्रीने!*
+
+अशा रीती सांगणारं शास्त्र म्हणजे *कल्प*, वेदाचे *हात.* मोठा यज्ञ कसा करायचा, बाळाचं नाव कधी ठेवायचं, वेदी कशी मोजायची, सगळं त्यात आहे. त्या वेदी मोजता मोजता भूमितीही सापडली! 📐
+
+(काही जुने नियम आज पटणारे नाहीत, हेही खरं. पण हे सातवं पाऊल मात्र जपावं असंच.)`,
+      thought: 'तुमच्या आयुष्यातल्या कोणत्या नात्याला आज एक मैत्रीचं पाऊल हवं आहे?',
     },
     en: {
-      title: 'Kalpa: The Science of Ritual',
-      tagline: 'The hand of the Veda: public rites, household rites and the rules of conduct.',
-      body: `A Vedic sacrifice is anything but improvised. How the altar is built, which offering goes in when, in what order the mantras are spoken: all of it is laid down precisely. The discipline that records this is *Kalpa*, the "hand" of the Veda.
+      title: 'Kalpa: The Way of Doing Things',
+      tagline: 'Do you know what is said at the seventh step?',
+      body: `Everyone has seen the *seven steps* at a wedding. But have you ever listened to what the priest is saying? 👣
 
-The Kalpa-sūtras fall into three groups:
-1️⃣ *Śrauta-sūtras*: the large public sacrifices
-2️⃣ *Gṛhya-sūtras*: household rites (birth, initiation, marriage)
-3️⃣ *Dharma-sūtras*: conduct and social rules
+In Āśvalāyana’s old handbook it goes like this:
+1️⃣ For food
+2️⃣ For strength
+3️⃣ For prosperity
+4️⃣ For well-being
+5️⃣ For children
+6️⃣ For the seasons (may we see them all together!)
 
-These sūtras are among the oldest prose works in any Indo-European language.
+And the seventh? Not “obey me”. Not “be mine” either. But:
 
-Here is a surprise. Some altars were built in set shapes, one famous arrangement being a falcon made of bricks. To lay such shapes accurately, priests needed geometry, and so the *Śulba-sūtras* ("cord" manuals) were composed. The *Baudhāyana Śulba-sūtra* states the rule we call the Pythagorean theorem in clear terms.
+*“With the seventh step, be my friend.”* 🤝
 
-In other words, ritual gave birth to geometry.`,
-      thought: 'Is there a custom in your home whose reason you have never asked about?',
+In a book more than two thousand years old, the wedding ends with *friendship!*
+
+The science of such customs is called *Kalpa*, the *hands* of the Veda. How to hold a great sacrifice, when to name a baby, how to measure an altar: it is all there. And while measuring altars, people came upon geometry! 📐
+
+(Some of the old rules no longer convince us today, that’s true. But this seventh step is worth keeping.)`,
+      thought: 'Which relationship in your life could do with a step of friendship today?',
     },
   },
+
 
   '/vedangas/vyakarana/': {
     mr: {
-      title: 'व्याकरण: पाणिनींची किमया',
-      tagline: 'एका संपूर्ण भाषेचं गणित, सुमारे चार हजार सूत्रांत.',
-      body: `संस्कृतचा प्रत्येक शब्द नियमातून घडवता आला तर? हेच पाणिनींनी *अष्टाध्यायी* ग्रंथात करून दाखवलं. त्यात सुमारे ३,९५९ सूत्रं आहेत, आणि त्यांतून धातू आणि प्रत्ययांपासून भाषेतले शब्द तयार होतात. ही एक प्रकारची "भाषेची प्रणाली" आहे.
+      title: 'व्याकरण: शब्दांचे झाड',
+      tagline: 'कर्म, कर्ता, कारण, संस्कार. सगळे एकाच मुळाचे!',
+      body: `हे शब्द बघा: *कर्म, कर्ता, कारण, क्रिया, आकार, संस्कार.*
 
-सूत्रं इतकी लहान की ती तोंडपाठ करता येतात. जागा वाचवण्यासाठी पाणिनींनी *प्रत्याहार* नावाची संक्षेपपद्धत वापरली. उदाहरणार्थ "अच्" म्हणजे सर्व स्वर. वैयाकरणांबद्दल गमतीने म्हणतात: अर्ध्या मात्रेचीही बचत झाली तर त्यांना पुत्रजन्माइतका आनंद होतो.
+काय साम्य आहे? 🤔 सगळे एका छोट्या मुळातून आलेत: *कृ*, म्हणजे करणं! 🌱
 
-हे शास्त्र वेदाचं "मुख" मानलं गेलं, कारण भाषा आणि मंत्र शुद्ध राखणं हा याचा मूळ हेतू. पुढे पतंजलींनी *महाभाष्य* लिहून त्यावर भाष्य केलं.
+संस्कृतात अशी साधारण *दोन हजार मुळं* आहेत. त्यांना पुढे-मागे छोटे तुकडे जोडा, की शब्दांचं अख्खं जंगल तयार!
 
-विशेष म्हणजे आजच्या संगणकशास्त्रातील औपचारिक भाषा आणि नियमांच्या कल्पनांशी याचं साम्य अभ्यासक नेहमी दाखवतात.`,
-      thought: 'एखादं काम "कमी शब्दांत, पण पूर्ण" सांगण्याची कला तुम्ही कुठे पाहिली आहे?',
+पतंजलीची एक गोष्ट आहे. देवगुरू बृहस्पती इंद्राला एकेक शब्द शिकवत होता. हजार वर्षं झाली, तरी शब्द संपेनात! 😅 म्हणून याद्या नकोत, *नियम* हवेत.
+
+आणि तोच पतंजली गमतीने म्हणतो:
+*"घट हवा असला, की लोक कुंभाराकडे जातात. पण बोलायचंय म्हणून कोणी वैयाकरणाकडे जाऊन म्हणत नाही, 'मला शब्द घडवून दे!'"* 😄
+
+म्हणजे भाषा लोकांची. व्याकरण ती घडवत नाही, फक्त *समजून घेतं.*
+
+आज एक खेळ: *ज्ञा* (जाणणं) या मुळाचे शब्द शोधा. ज्ञान, विज्ञान, आज्ञा… अजून किती? ✍️`,
+      thought: 'तुमच्या बोलण्यातला असा कोणता शब्द आहे, जो फक्त तुमच्या घरातच वापरतात?',
     },
     en: {
-      title: 'Vyākaraṇa: Pāṇini’s Masterwork',
-      tagline: 'A whole language turned into rules, in about four thousand lines.',
-      body: `What if every Sanskrit word could be built from rules? That is exactly what Pāṇini did in his *Aṣṭādhyāyī*. It has about 3,959 sūtras, and from roots and endings they produce the words of the language, much like a machine producing output.
+      title: 'Vyākaraṇa: The Tree of Words',
+      tagline: 'Karma, kāraṇa, saṃskāra: all from one root!',
+      body: `Look at these words: *karma, kartā, kāraṇa, kriyā, ākāra, saṃskāra.*
 
-The rules are so short they can be memorised. To save space Pāṇini used a shorthand device called *pratyāhāra*. For example, *ac* stands for "all the vowels". Grammarians are even said to rejoice at saving half a short syllable as if a son had been born to them.
+What do they have in common? 🤔 They all come from one tiny root: *kṛ*, to do! 🌱
 
-This discipline is called the "face" of the Veda, because its first purpose was to keep language and mantra correct. Centuries later, Patañjali wrote the *Mahābhāṣya* to comment on it.
+Sanskrit has about *two thousand* such roots. Add small pieces in front and behind, and you have a whole forest of words!
 
-Scholars often point to its likeness to ideas in modern computer science: formal languages and rule systems.`,
-      thought: 'Where have you seen someone say a lot in very few words?',
+Patañjali tells a story. Bṛhaspati, teacher of the gods, was teaching Indra the words one by one. After a thousand years they still weren’t finished! 😅 So what we need is not lists but *rules*.
+
+And the same Patañjali says with a smile:
+*“If you need a pot, you go to the potter. But nobody who wants to speak goes to a grammarian and says, ‘Make me some words!’”* 😄
+
+So language belongs to the people. Grammar does not make it, it only tries to *understand* it.
+
+A game for today: find words from the root *jñā*, to know. Jñāna, vijñāna, ājñā … how many more? ✍️`,
+      thought: 'Which word do you use that is only spoken in your own family?',
     },
   },
+
 
   '/vedangas/nirukta/': {
     mr: {
-      title: 'निरुक्त: शब्दांचा अर्थ शोधणारं शास्त्र',
-      tagline: 'शब्द वाचणं पुरेसं नाही. अर्थ कळला तरच ज्ञान.',
-      body: `वेदातले काही शब्द काळाच्या ओघात अनोळखी झाले. त्यांचा अर्थ कसा शोधायचा? यासाठी *यास्क* यांनी *निरुक्त* लिहिलं. वेदांचे "कान" असलेलं हे शास्त्र शब्दांची व्युत्पत्ती आणि अर्थ यांचा अभ्यास करतं.
+      title: 'निरुक्त: शब्दाचा अर्थ',
+      tagline: 'वाटेवर धावणारा प्रत्येक जण घोडा असतो का?',
+      body: `लहान मुलं विचारतात ना: "याला *खुर्ची* का म्हणतात?" आपण म्हणतो, "म्हणतात म्हणून!" 😅
 
-यास्कांचा आधार होता *निघण्टु*, म्हणजे वैदिक शब्दांची यादी. त्या प्रत्येक शब्दाचा अर्थ ते वेगवेगळ्या संदर्भांतून आणि मूळ धातूंमधून उलगडतात. शब्दांचे त्यांनी चार प्रकार सांगितले: नाम, आख्यात (क्रियापद), उपसर्ग आणि निपात. त्यांची एक कल्पना अशी की बहुतेक नामांची मुळे क्रियेत सापडतात.
+*यास्क* मात्र उत्तर शोधायचा. वेदातले जुने शब्द कोणालाच कळेनासे झाले होते. म्हणून तो प्रत्येक शब्दाला विचारायचा: *"तू करतोस काय?"*
 
-यास्क एका उपमेत म्हणतात: जो वेद वाचतो पण अर्थ जाणत नाही, तो फक्त ओझं वाहणारा खांब आहे.
+🌊 नदी: *नाद* करते, म्हणून नदी
+🔥 अग्नी: सगळ्यांच्या *अग्रभागी* असतो, म्हणून अग्नी
+🐎 अश्व: वाट *व्यापतो*, म्हणून अश्व
 
-हेच या शास्त्राचं सार. म्हणून निरुक्त हे कदाचित प्राचीन जगातील तुलनात्मक शब्दकोशाच्या सर्वात जवळ पोहोचलेलं काम मानलं जातं.`,
-      thought: 'एखादा सुपरिचित शब्द तुम्ही आज थांबून "याचा अर्थ नक्की काय?" असा विचार करून पाहाल का?',
+पण गार्ग्य हा दुसरा पंडित हसला: *"मग वाटेवरून जाणाऱ्या प्रत्येकाला घोडा म्हणायचं का?"* 😂 आक्षेप एकदम खरा!
+
+यास्काची सगळी उत्तरं बरोबर नव्हती. पण त्याने एक गोष्ट पक्की सांगितली:
+
+*"पाठ केलं, पण अर्थ कळला नाही, तो माणूस म्हणजे ओझं वाहणारा खांब."* 🪵
+
+म्हणूनच निरुक्ताला वेदाचे *कान* म्हणतात. ऐकणं वेगळं, आणि *कळणं* वेगळं. 👂`,
+      thought: 'रोज म्हणता, पण ज्याचा अर्थ कधी शोधला नाही, असं तुमचं कोणतं स्तोत्र किंवा गाणं आहे?',
     },
     en: {
-      title: 'Nirukta: The Science of Word Meaning',
-      tagline: 'Reading the words is not enough. Knowing the meaning is the point.',
-      body: `Over time, some Vedic words grew unfamiliar. How could their meaning be recovered? *Yāska* wrote the *Nirukta* for exactly this. This "ear" of the Veda studies where words come from and what they mean.
+      title: 'Nirukta: What a Word Means',
+      tagline: 'Is everyone who runs along the road a horse?',
+      body: `Children ask: “Why is this called a *chair*?” And we say, “Because it is!” 😅
 
-His base was the *Nighaṇṭu*, a list of Vedic words. For each, Yāska tests meaning against different contexts and against the root it seems to come from. He sorts words into four kinds: nouns, verbs, prefixes and particles. One of his ideas is that most nouns can be traced back to an action.
+*Yāska* went looking for the answer. Nobody understood the old words of the Veda any more. So he asked each word: *“What do you do?”*
 
-In a striking image, Yāska says that one who recites the Veda without knowing its meaning is like a post carrying a load: it bears the weight and understands nothing.
+🌊 *Nadī*, river: because it roars, *nad*
+🔥 *Agni*, fire: because he goes in front, *agra*
+🐎 *Aśva*, horse: because it *covers* the road
 
-That is the heart of the discipline. It is often called the closest ancient thing to a comparative dictionary.`,
-      thought: 'Is there a familiar word you could stop on today and ask what it really means?',
+But Gārgya, another scholar, laughed: *“Then shall we call everyone who goes along the road a horse?”* 😂 Quite a good objection!
+
+Not all of Yāska’s answers were right. But one thing he hands on is as firm as a rock:
+
+*“Whoever has learnt by heart and does not know the meaning is a post carrying a load.”* 🪵
+
+That is why Nirukta is called the *ear* of the Veda. Hearing is one thing, *understanding* another. 👂`,
+      thought: 'Which prayer or song do you say every day without ever having looked up what it means?',
     },
   },
+
 
   '/vedangas/chandas/': {
     mr: {
-      title: 'छंद: वृत्तांचं गणित',
-      tagline: 'कवितेच्या लयीतून पिंगलांना सापडलं द्विमान आणि फिबोनाची.',
-      body: `ऋचा आणि श्लोकांना लय असते, आणि ती लय मोजता येते. वेदांचे "पाय" असलेलं *छंदशास्त्र* हेच करतं. *गायत्री* छंदात प्रत्येकी ८ अक्षरांचे तीन पाद (एकूण २४ अक्षरं) असतात, आणि *अनुष्टुभ्* मध्ये चार पाद (एकूण ३२). वेदात असे सात मुख्य छंद आहेत. परंपरा सांगते की रामायणाचा पहिला श्लोक अनुष्टुभ छंदात वाल्मीकींच्या शोकातून जन्मला.
+      title: 'छंद: ऋचेचे पाय',
+      tagline: 'गायत्री मंत्राची अक्षरं मोजा. चोवीस येतात का?',
+      body: `आज एक छोटा प्रयोग. गायत्री मंत्राची *अक्षरं मोजा.* ✋
 
-पण *पिंगल* यांच्या *छंदःसूत्रा*त काहीतरी वेगळंच घडतं. अक्षर *लघु* (हलकं) की *गुरू* (जड) अशा दोनच प्रकारांनी तयार होणारे सर्व संभाव्य प्रकार किती, हे ते पद्धतशीरपणे काढतात. त्यातून *मेरुप्रस्तार* नावाची रचना येते, जी आज पास्कलचा त्रिकोण म्हणून ओळखली जाते. तसंच त्यात फिबोनाची संख्यांचा पाया दिसतो. हे गणित आणि संगणकाच्या द्विमान पद्धतीची पूर्वसूचना मानलं जातं.
+तत्-स-वि-तु-र्व-रे-ण्यं … *७!*
+भ-र्गो-दे-व-स्य-धी-म-हि … *८*
+धि-यो-यो-नः-प्र-चो-द-यात् … *८*
 
-म्हणजे कविता गणितात आणि गणित कवितेत उतरलं.`,
-      thought: 'तुमचं आवडतं गाणं किंवा श्लोक तुम्ही त्याच्या लयीमुळे आठवता, की अर्थामुळे?',
+अरे, २३ च? गायत्री छंदाला तर *२४* लागतात! 🤔
+
+गुपित हे: *वरेण्यम्* म्हणायचं *व-रे-णि-यम्.* झाली की आठ! ✅ म्हणजे छंदाने आपल्याला सांगितलं, जुना उच्चार कसा होता ते.
+
+म्हणूनच छंदाला वेदाचे *पाय* म्हणतात. 🦶 एक अक्षर गळलं, की ऋचा लंगडते, आणि लगेच कळतं!
+
+आणि सात मुख्य छंद? प्रत्येक वेळी *चार अक्षरं* जास्त:
+गायत्री २४ → उष्णिह् २८ → अनुष्टुभ् ३२ → बृहती ३६ → पंक्ती ४० → त्रिष्टुभ् ४४ → जगती ४८
+
+अनुष्टुभातूनच पुढे *श्लोक* आला. रामायण आणि गीता त्याच चालीत चालतात. आणि आपली ओवी नि अभंग? त्यांची चाल मराठी बोलण्याची! 🎶`,
+      thought: 'कोणतं गाणं तुम्हाला शब्दांपेक्षा त्याच्या तालामुळे आठवतं?',
     },
     en: {
-      title: 'Chandas: The Mathematics of Metre',
-      tagline: 'In the rhythm of verse, Piṅgala found binary patterns and the Fibonacci numbers.',
-      body: `Hymns and verses have a beat, and that beat can be counted. *Chandas*, the "feet" of the Veda, does exactly that. The *Gāyatrī* metre has three lines of 8 syllables (24 in all); the *Anuṣṭubh* has four lines (32 in all). There are seven main Vedic metres. Tradition says the first verse of the Rāmāyaṇa, in Anuṣṭubh, was born from Vālmīki’s sorrow.
+      title: 'Chandas: The Feet of the Verse',
+      tagline: 'Count the syllables of the Gāyatrī mantra. Do you get twenty-four?',
+      body: `A small experiment for today. *Count the syllables* of the Gāyatrī mantra. ✋
 
-But in the *Chanda-sūtra* of *Piṅgala*, something unusual happens. Every syllable is either *laghu* (light) or *guru* (heavy), and he works out systematically every pattern that such choices can produce. From this comes a table called the *Meru-prastāra*, which we now know as Pascal's triangle. His method also contains the seed of the Fibonacci numbers, and is seen as a forerunner of the binary system used in computers.
+tat-sa-vi-tur-va-re-ṇyaṃ … *7!*
+bhar-go-de-va-sya-dhī-ma-hi … *8*
+dhi-yo-yo-naḥ-pra-co-da-yāt … *8*
 
-Poetry turned into mathematics, and mathematics back into poetry.`,
-      thought: 'Do you remember your favourite song or verse more for its rhythm or for its meaning?',
+What, only 23? But the Gāyatrī metre needs *24!* 🤔
+
+Here is the secret: *vareṇyam* is to be spoken *va-re-ṇi-yam*. And there are your eight! ✅ So it is the metre that tells us how the word once sounded.
+
+That is why metre is called the *feet* of the Veda. 🦶 If a syllable is lost, the verse limps, and you notice at once!
+
+And the seven chief metres? Always *four syllables* more:
+Gāyatrī 24 → Uṣṇih 28 → Anuṣṭubh 32 → Bṛhatī 36 → Paṅkti 40 → Triṣṭubh 44 → Jagatī 48
+
+From the Anuṣṭubh came the *śloka*, in which the Rāmāyaṇa and the Gītā walk. And the Marathi ovī and abhaṅga? They took their gait from everyday speech! 🎶`,
+      thought: 'Which song do you remember for its beat more than for its words?',
     },
   },
+
 
   '/living-knowledge/panini-grammar/': {
     mr: {
-      title: 'पाणिनींची अष्टाध्यायी',
-      tagline: 'जगातलं पहिलं नियमांवर आधारलेलं, संपूर्ण व्याकरण.',
-      body: `जवळजवळ अडीच हजार वर्षांपूर्वी, इसवी सन पूर्व ५व्या ते ४थ्या शतकात, उत्तर-पश्चिम भारतात पाणिनींनी एक असं काम केलं जे आजही चकित करतं. *अष्टाध्यायी* म्हणजे "आठ अध्याय", आणि त्यांत सुमारे चार हजार सूत्रांत संस्कृत भाषा बसवली आहे.
+      title: 'पाणिनीची अष्टाध्यायी',
+      tagline: 'इति + आदि = इत्यादी. का? तीन शब्दांत उत्तर!',
+      body: `आपण म्हणतो *इत्यादी*. मूळ शब्द: *इति + आदि.* मग मधला "इ" गेला कुठे, आणि "य" आला कुठून? 🤔
 
-हे सूत्रं केवळ यादी नाही. त्यात एक विशेष *मेटाभाषा* आहे: संक्षेपचिन्हं, खास खुणा आणि "दोन नियम भिडले तर कोणता चालेल" याचे क्रम. या सर्व रचनेतून मूळ धातू आणि प्रत्यय घेऊन अचूक शब्द तयार होतो. म्हणजे ही भाषेसाठी एक प्रकारची क्रमविधी (अल्गोरिदम) आहे.
+पाणिनीचं उत्तर, फक्त *तीन शब्दांत:*
+*इको यणचि।*
 
-पाणिनींनी आधीच्या वैयाकरणांचे उल्लेख केले आहेत. म्हणजे परंपरा त्यांच्या आधीपासून होती. ग्रंथ अनेक शतकं तोंडीच जपला गेला, आणि पतंजलींच्या *महाभाष्य*सह टीकांची मोठी परंपरा त्यातून उभी राहिली.
+जणू गुप्त संदेश! 🕵️ उलगडू या:
+🔸 *इक्* = इ, उ, ऋ, ऌ
+🔸 *यण्* = य, व, र, ल
+🔸 *अच्* = कोणताही स्वर
 
-आधुनिक भाषाशास्त्रज्ञ लिओनार्ड ब्लूमफील्ड आणि नोआम चॉम्स्की यांनी पाणिनींचा प्रभाव मान्य केला आहे. संगणकावर संस्कृत प्रक्रियेसाठी आजही हे ग्रंथ वापरले जातात.`,
-      thought: 'जर तुम्हाला तुमच्या मातृभाषेचे सगळे नियम एका पानावर लिहावे लागले, तर कुठून सुरुवात कराल?',
+म्हणजे: पुढे स्वर आला, की इ चा *य*, उ चा *व.* म्हणून
+प्रति + एक = *प्रत्येक*
+सु + आगत = *स्वागत* 🙏
+
+रोज वापरतो आपण हे नियम, न कळता!
+
+पण इतकं *छोटं* का? कारण तेव्हा सगळं *पाठ* करायचं होतं. म्हणूनच म्हण आहे: अर्धी मात्रा वाचली, तर वैयाकरणाला मुलगा झाल्याचा आनंद होतो! 😄
+
+अशा साधारण चार हजार सूत्रांत अख्खी भाषा. काम साधारण अडीच हजार वर्षांपूर्वीचं, आणि आज संगणकतज्ज्ञही ते कौतुकाने वाचतात. 💻`,
+      thought: 'तुमच्या कामातली कोणती लांबलचक गोष्ट तुम्ही तीन शब्दांत सांगू शकाल?',
     },
     en: {
       title: 'Pāṇini’s Aṣṭādhyāyī',
-      tagline: 'The first formal, rule-based grammar of a whole language.',
-      body: `About 2,500 years ago, in the 5th to 4th century BCE in the northwest of the subcontinent, Pāṇini did something that still astonishes. The *Aṣṭādhyāyī*, "eight chapters", fits the whole of Sanskrit into roughly four thousand rules.
+      tagline: 'Iti + ādi = ityādi. Why? The answer takes three words!',
+      body: `In Marathi and Hindi “et cetera” is *ityādi*. It comes from *iti + ādi*. So where did the “i” go, and where did the “y” come from? 🤔
 
-These rules are far more than a list. They use a special *metalanguage*: abbreviations, marker letters and ordering conventions that settle which rule wins when two apply at once. Feed in a root and an ending and the system delivers the correct word. In effect, it is an algorithm for a language.
+Pāṇini’s answer takes just *three words:*
+*iko yaṇ aci.*
 
-Pāṇini names earlier grammarians, so the tradition was older than him. The work was passed on orally for centuries and provoked a rich line of commentary, above all Patañjali’s *Mahābhāṣya*.
+It looks like a secret message! 🕵️ Let’s crack it:
+🔸 *ik* = i, u, ṛ, ḷ
+🔸 *yaṇ* = y, v, r, l
+🔸 *ac* = any vowel
 
-Modern linguists such as Leonard Bloomfield and Noam Chomsky acknowledged its influence. Today it is studied in computational linguistics and in work on processing Sanskrit by machine.`,
-      thought: 'If you had to write all the rules of your mother tongue on one page, where would you begin?',
+So: when a vowel follows, i becomes *y* and u becomes *v*. That gives us
+prati + eka = *pratyeka*, each one
+su + āgata = *svāgata*, welcome 🙏
+
+Millions of people use these rules every day without knowing it!
+
+But why so *short?* Because everything had to be *learnt by heart*. There is a saying: if he can save half a syllable, a grammarian is as happy as at the birth of a son! 😄
+
+A whole language in about four thousand such rules. The work is some two and a half thousand years old, and even computer scientists read it with admiration today. 💻`,
+      thought: 'Which long story from your own work could you tell in three words?',
     },
   },
+
 
   '/living-knowledge/charaka-medicine/': {
     mr: {

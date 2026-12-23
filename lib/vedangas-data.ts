@@ -64,123 +64,103 @@ export const VEDANGAS_DETAILS: Record<string, VedangaDetails> = {
     id: 'kalpa',
     title: 'Kalpa',
     deva: 'कल्प',
-    limb: 'Arms (हस्तौ)',
-    metaphor: 'The organ of action and execution',
-    authorityText: 'Kalpasūtras (Śrauta, Gṛhya, Dharma, Śulba)',
-    keyAuthor: 'Baudhāyana, Āpastamba, Āśvalāyana',
-    scope: 'Ritual procedure, domestic ceremonies, ethical law codes, and altar geometry.',
+    limb: 'The hands (हस्तौ)',
+    metaphor: 'They do what has been said',
+    authorityText: 'The Kalpa-sūtras of the different schools',
+    keyAuthor: 'Baudhāyana, Āpastamba, Āśvalāyana and others',
+    scope: 'The hymns say what is to be sung. Kalpa says who stands where, what is offered when, and how a wedding or a name-giving is done at home.',
     explanation: [
-      'Kalpa is the science of ritual application and conducts. It represents the "arms" of the Veda because it translates abstract Vedic sound into physical, structured action. It is written in the form of Sūtras (dense, aphoristic guidelines) that cover every aspect of a person\'s ritual, family, and civic duties.',
-      'The Kalpasūtras are categorized into four distinct layers. Among these, the Śulba-sūtras are of particular historical interest to science as they contain the oldest manuals for geometric construction of fire altars, embodying advanced mathematical principles (such as early formulations of the Pythagorean theorem) centuries before Greek geometry arose.'
+      'Kalpa consists of handbooks in short rules. They begin with the great fire rites and end with everyday life.',
+      'Among them are also the oldest Indian books on geometry, because an altar has to be measured.',
     ],
     subdivisions: [
-      { name: 'Śrauta-sūtra', desc: 'Prescribes instructions for the grand, public sacrifices (Yajñas) involving the three sacred fires and multiple priests.' },
-      { name: 'Gṛhya-sūtra', desc: 'Details domestic rituals and life-cycle ceremonies (Saṃskāras) such as birth, marriage, initiation (Upanayana), and funerals.' },
-      { name: 'Dharma-sūtra', desc: 'Exposes code of ethics, social conduct, law codes, and duties (Dharma) of individuals at various life stages.' },
-      { name: 'Śulba-sūtra', desc: 'The mathematical manuals prescribing geometry for designing, aligning, and building fire altars.' }
+      { name: 'Śrauta-sūtra', desc: 'The great public rites with three fires and many priests.' },
+      { name: 'Gṛhya-sūtra', desc: 'The rites at home: birth, naming, first food, schooling, wedding, death.' },
+      { name: 'Dharma-sūtra', desc: 'How to live with others: duties, livelihood, inheritance, the king.' },
+      { name: 'Śulba-sūtra', desc: 'Rope and pegs: how to lay out an altar exactly.' },
     ],
     keyConcepts: [
-      { name: 'Saṃskāra (Sacraments)', deva: 'संस्कार', desc: 'The purificatory rites (usually 16) that mark transition phases of a human life from conception to cremation.' },
-      { name: 'Yajña (Sacrifice)', deva: 'यज्ञ', desc: 'Ritual offerings made into the fire to cosmic deities, serving as an expression of gratitude and maintaining cosmic order (Ṛta).' },
-      { name: 'Vāstu (Sacred Space)', deva: 'वास्तु', desc: 'Principles of layout and alignment of the sacrificial arena and altars to cosmic directions.' }
+      { name: 'Rite of passage', deva: 'संस्कार', desc: 'A rite that marks a new stage in life. The word also means to polish or refine.' },
+      { name: 'Offering', deva: 'यज्ञ', desc: 'Something is given into the fire, and with it goes the wish that the world may stay in order.' },
+      { name: 'Seven steps', deva: 'सप्तपदी', desc: 'The heart of the wedding rite: seven steps together, and at the end there is friendship.' },
     ],
-    verse: {
-      deva: 'दीर्घचतुरस्रस्याक्ष्णया रज्जुः पार्श्वमानी तिर्यङ्मानी च यत्पृथग्भूते कुरुतस्तदुभयं करोतीति ॥',
-      translit: 'dīrghacaturasrasyākṣṇayā rajjuḥ pārśvamānī tiryaṅmānī ca yat pṛthagbhūte kurutastadubhayaṃ karotīti ||',
-      trans: 'The diagonal rope of a rectangle produces both areas which the flank (long) side and the horizontal (short) side produce separately. (This is the earliest known formulation of what later became known as the Pythagorean theorem).',
-      cite: 'Baudhāyana Śulba-sūtra · 1.48'
-    }
+    verse: { deva: 'इष एकपद्यूर्जे द्विपदी रायस्पोषाय त्रिपदी मायोभव्याय चतुष्पदी\nप्रजाभ्यः पञ्चपद्यृतुभ्यः षट्पदी सखा सप्तपदी भव ॥', translit: 'iṣa ekapady ūrje dvipadī rāyaspoṣāya tripadī māyobhavyāya catuṣpadī\nprajābhyaḥ pañcapady ṛtubhyaḥ ṣaṭpadī sakhā saptapadī bhava ||', trans: '“For food take one step, for strength two, for prosperity three, for well-being four, for children five, for the seasons six. With the seventh step be my friend.”', cite: 'Āśvalāyana Gṛhya-sūtra 1.7.19' },
   },
   vyakarana: {
     id: 'vyakarana',
     title: 'Vyākaraṇa',
     deva: 'व्याकरण',
-    limb: 'Face/Mouth (मुखं व्याकरणं स्मृतम्)',
-    metaphor: 'The organ of formal speech and semantic structure',
-    authorityText: 'Aṣṭādhyāyī, Mahābhāṣya',
-    keyAuthor: 'Pāṇini, Patañjali, Kātyāyana',
-    scope: 'Grammatical analysis, morphophonemic derivation, and linguistic rules.',
+    limb: 'The mouth (मुखम्)',
+    metaphor: 'Without it the Veda cannot speak',
+    authorityText: 'Aṣṭādhyāyī and Mahābhāṣya',
+    keyAuthor: 'Pāṇini, Kātyāyana, Patañjali',
+    scope: 'Vyākaraṇa literally means “taking apart”. Take a word apart, and you see how it was built.',
     explanation: [
-      'Vyākaraṇa is the grammar and linguistic analysis of Sanskrit. It is considered the "face" or "mouth" of the Veda because it clarifies the structural laws of speech. Pāṇini’s Aṣṭādhyāyī is the foundational text of this science, consisting of nearly 4,000 aphorisms (sūtras) that function like an algebraic algorithm or generative programming language to derive all classical and Vedic Sanskrit words from core roots and suffixes.',
-      'Grammarians within this tradition are revered as sages. The trio of Pāṇini, Kātyāyana, and Patañjali (known as the Munitraya) established a level of formal logic in language analysis that preceded modern generative linguistics by twenty-five centuries.'
+      'Tradition calls grammar the mouth, and also the most important, of the six limbs.',
+      'Its great discovery: words are not a heap but grow from about two thousand roots by rules.',
     ],
     subdivisions: [
-      { name: 'Dhātupāṭha (Verb Roots)', desc: 'The list of approximately 2,000 verbal roots (dhātus) from which all nouns and verbs are derived.' },
-      { name: 'Gaṇapāṭha (Nominal Groups)', desc: 'Groupings of nouns that share similar declensions or grammatical behaviors.' },
-      { name: 'Śivasūtra (Phoneme Inventory)', desc: 'The fourteen verses that organize sounds in a way that allows Pāṇini\'s rules to refer to groups of sounds concisely.' },
-      { name: 'Aṣṭādhyāyī (Core Rules)', desc: 'The eight chapters of generative rules describing phonetic shifts, word compounding, and case terminations.' }
+      { name: 'Sūtra-pāṭha', desc: 'The rules themselves, about four thousand of them.' },
+      { name: 'Dhātu-pāṭha', desc: 'The list of roots, close to two thousand.' },
+      { name: 'Gaṇa-pāṭha', desc: 'Lists of words that behave alike.' },
+      { name: 'Śiva-sūtras', desc: 'The sounds in fourteen groups, so that rules can name them briefly.' },
     ],
     keyConcepts: [
-      { name: 'Prakṛti & Pratyaya (Base & Suffix)', deva: 'प्रकृति-प्रत्यय', desc: 'The core linguistic methodology of splitting any word into its semantic root and its morphological suffix.' },
-      { name: 'Sandhi (Phonetic Junction)', deva: 'सन्धि', desc: 'Rules governing how sounds merge or shift when they come in contact with each other at word boundaries.' },
-      { name: 'Kāraka (Case Relations)', deva: 'कारक', desc: 'The semantic relation between the action (verb) and the participants (nouns) in a sentence, forming the basis of Sanskrit syntax.' }
+      { name: 'Base and ending', deva: 'प्रकृति-प्रत्यय', desc: 'What is the core of the word, and what has been added? This question opens nearly every Sanskrit word.' },
+      { name: 'Joining sounds', deva: 'सन्धि', desc: 'Where two sounds meet, they change: sūrya + udaya becomes sūryodaya.' },
+      { name: 'Who does what', deva: 'कारक', desc: 'Doer, thing done, instrument, receiver, source, place. Six roles in every action.' },
     ],
-    verse: {
-      deva: 'नृत्तावसाने नटराजराजो ननाद ढक्कां नवपञ्चवारम् ।\nउद्धर्तुकामः सनकादिसिद्धान्नेतद्विमर्शे शिवसूत्रजालम् ॥',
-      translit: 'nṛttāvasāne naṭarājarājo nanāda ḍhakkāṃ navapañcavāram |\nuddhartukāmaḥ sanakādisiddhān netadvimarśe śivasūtrajālam ||',
-      trans: 'At the end of his cosmic dance, Śiva, the King of Dancers, sounded his drum fourteen times, desiring to uplift the sages Sanaka and others. Thus emerged the Shiva Sutras (fourteen sets of phonemes), serving as the foundational catalog of Sanskrit sounds for Panini.',
-      cite: 'Nandikeśvara Kāśikā · 1'
-    }
+    verse: { deva: 'यथा घटेन कार्यं करिष्यन् कुम्भकारकुलं गत्वाह कुरु घटं कार्यमनेन करिष्यामीति ।\nन तावच्छब्दान् प्रयोक्ष्यमाणो वैयाकरणकुलं गत्वाह कुरु शब्दान् प्रयोक्ष्य इति ॥', translit: 'yathā ghaṭena kāryaṃ kariṣyan kumbhakārakulaṃ gatvāha kuru ghaṭaṃ kāryam anena kariṣyāmīti |\nna tāvac chabdān prayokṣyamāṇo vaiyākaraṇakulaṃ gatvāha kuru śabdān prayokṣya iti ||', trans: 'Whoever needs a pot goes to the potter and says: “Make me a pot, I need one.” But nobody who wants to speak goes to the grammarian and says: “Make me some words, I want to use them!”', cite: 'Patañjali, Mahābhāṣya, Paspaśāhnika' },
   },
   nirukta: {
     id: 'nirukta',
     title: 'Nirukta',
     deva: 'निरुक्त',
-    limb: 'Ears (श्रोत्रम्)',
-    metaphor: 'The organ of hearing and semantic comprehension',
-    authorityText: 'Nirukta of Yāska',
+    limb: 'The ear (श्रोत्रम्)',
+    metaphor: 'Hearing is not yet understanding',
+    authorityText: 'Nirukta, a commentary on the Nighaṇṭu',
     keyAuthor: 'Yāska',
-    scope: 'Etymology, word derivation, semantics, and interpretation of obscure Vedic terms.',
+    scope: 'What does this old word mean, and why is the thing called that? Nirukta means “explained”, literally “spoken out”.',
     explanation: [
-      'Nirukta is the science of etymology and semantics. It represents the "ears" of the Veda because it is concerned with understanding the meaning of what is heard. It was written by the sage Yāska as a systematic commentary on the Nighaṇṭu — a glossary of rare, archaic, and difficult Vedic words.',
-      'Yāska\'s primary thesis was that all nouns are ultimately derived from verbal roots (dhātus). This semantic principle was a massive leap forward in lexicography, allowing interpreters to extract the deep inner meanings of Vedic hymns rather than relying on literal, superficial interpretations.'
+      'Grammar asks how a word is built. Nirukta asks what it says.',
+      'Yāska works like a detective: he collects places where a word occurs, hears what others think of it, and then decides. Sometimes he leaves several answers standing.',
     ],
     subdivisions: [
-      { name: 'Naighanṭuka Kānḍa', desc: 'The collection of synonymous words grouped together to clarify semantic fields.' },
-      { name: 'Naigama Kānḍa', desc: 'A collection of difficult, homonymous words that occur in specific Vedic contexts.' },
-      { name: 'Daivata Kānḍa', desc: 'The classification of deities and cosmic powers, mapped across the three regions of earth, atmosphere, and heaven.' }
+      { name: 'Naighaṇṭuka', desc: 'Lists of synonyms: twenty-one words for earth, fifteen for gold.' },
+      { name: 'Naigama', desc: 'Difficult words and words with several meanings.' },
+      { name: 'Daivata', desc: 'The names of the gods, arranged by earth, air and sky.' },
     ],
     keyConcepts: [
-      { name: 'Padajāta (Parts of Speech)', deva: 'पदजात', desc: 'The division of language into four distinct parts: Nāma (nouns), Ākhyāta (verbs), Upasarga (prefixes), and Nipāta (particles).' },
-      { name: 'Nirvacana (Derivation)', deva: 'निर्वाचन', desc: 'The etymological rules for tracing any noun back to its action root, even when phonetic shifts have obscured the connection.' },
-      { name: 'Arthajñāna (Value of Meaning)', deva: 'अर्थज्ञान', desc: 'The philosophical principle that reciting mantras without knowing their meaning is useless, comparing such a reciter to a pillar carrying weight.' }
+      { name: 'Kinds of words', deva: 'पदजात', desc: 'Nouns, verbs, prefixes and particles: every word belongs to one of these four.' },
+      { name: 'Explanation', deva: 'निर्वचन', desc: 'Finding the action in a word. If the sound does not fit, start from the meaning.' },
+      { name: 'Knowing the meaning', deva: 'अर्थज्ञान', desc: 'Whoever recites without understanding is like a post with a load on it.' },
     ],
-    verse: {
-      deva: 'चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च ॥',
-      translit: 'catvāri padajātāni nāmākhyāte copasarganipātāśca ||',
-      trans: 'There are four distinct classes of words: the nouns (nāma), the verbs (ākhyāta), the prepositions or prefixes (upasarga), and the particles or conjunctions (nipāta).',
-      cite: 'Yāska · Nirukta · 1.1'
-    }
+    verse: { deva: 'स्थाणुरयं भारहारः किलाभूदधीत्य वेदं न विजानाति योऽर्थम् ।\nयोऽर्थज्ञ इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा ॥', translit: 'sthāṇur ayaṃ bhārahāraḥ kilābhūd adhītya vedaṃ na vijānāti yo ’rtham |\nyo ’rthajña it sakalaṃ bhadram aśnute nākam eti jñānavidhūtapāpmā ||', trans: 'A post that carries a load is the one who has learnt the Veda and does not know its meaning. Whoever knows the meaning attains all that is good and, cleansed by knowledge, reaches heaven.', cite: 'Quoted in Nirukta 1.18' },
   },
   chandas: {
     id: 'chandas',
     title: 'Chandas',
     deva: 'छन्दस्',
-    limb: 'Feet (पादौ)',
-    metaphor: 'The organ of support and movement',
-    authorityText: 'Chandaḥ-sūtra of Piṅgala',
+    limb: 'The feet (पादौ)',
+    metaphor: 'On them the verse walks',
+    authorityText: 'Chandaḥ-sūtra',
     keyAuthor: 'Piṅgala',
-    scope: 'Poetic metres, syllable weight, rhythm, and combinatorics.',
+    scope: 'In Sanskrit the line of a verse is called pāda, a foot. Chandas tells how many syllables a foot has, and what gait results from this.',
     explanation: [
-      'Chandas is the study of poetic metre. It is called the "feet" of the Veda because it forms the rhythmic support on which the hymns stand and move. Vedic literature is entirely poetic, and its chants are categorized strictly by the number of syllables per line.',
-      'Piṅgala\'s Chandaḥ-sūtra is the earliest known systematic treatment of this science. In his attempt to calculate all possible combinations of light and heavy syllables, Piṅgala laid down algebraic formulas that contain the earliest historical descriptions of binary numbers, combinatorial mathematics, and the "Meru-Prastāra" (which is now known in the West as Pascal\'s triangle).'
+      'Vedic metres are recognised above all by the number of their syllables. Later metres also lay down which are short and which are long.',
+      'Piṅgala asked how many patterns are possible at all. The mathematics behind this has a page of its own.',
     ],
     subdivisions: [
-      { name: 'Vedic Metres', desc: 'Metres defined strictly by syllable count (Akṣara-vṛtta), dominated by the seven primary metres.' },
-      { name: 'Classical Metres', desc: 'Later metres defined by the arrangement of light and heavy syllables (Mātrā-vṛtta).' },
-      { name: 'Meru-Prastāra', desc: 'A geometric representation of combinations of syllables, equivalent to the binomial expansion triangle.' }
+      { name: 'Vedic metres', desc: 'The syllables are counted. Seven are the most important.' },
+      { name: 'Syllable metres (vṛtta)', desc: 'Every short and long has its fixed place, as in Kālidāsa’s Mandākrāntā.' },
+      { name: 'Beat metres (jāti)', desc: 'Here the beats are counted: a short syllable is one, a long one two. Āryā is of this kind.' },
     ],
     keyConcepts: [
-      { name: 'Laghu & Guru (Syllable Weight)', deva: 'लघु-गुरु', desc: 'The distinction between light/short (Laghu, 1 beat) and heavy/long (Guru, 2 beats) syllables based on vowel length and following clusters.' },
-      { name: 'Gana (Metrical Feet)', deva: 'गण', desc: 'Groups of three syllables used in classical metres, classified into eight standard types (Ya, Ma, Ta, Ra, Ja, Bha, Ja, Sa).' },
-      { name: 'Prastāra (Permutation)', deva: 'प्रस्तार', desc: 'The systematic methods for writing down and counting all possible metrical patterns of a given length.' }
+      { name: 'Short and long', deva: 'लघु-गुरु', desc: 'A short syllable takes one beat, a long one two. Everything else is built from these.' },
+      { name: 'Groups of three', deva: 'गण', desc: 'Three syllables make a gaṇa. There are eight kinds: ya, ma, ta, ra, ja, bha, na and sa.' },
+      { name: 'Breathing place', deva: 'यति', desc: 'The small pause within a long line. If it falls in the middle of a word, the ear is offended.' },
     ],
-    verse: {
-      deva: 'सानुस्वारश्च दीर्घश्च विसर्गी च गुरुर्भवेत् ।\nवर्णो गुरुर्विज्ञेयः गद्यपद्येऽपि सर्वथा ॥',
-      translit: 'sānusvāraśca dīrghaśca visargī ca gururbhavet |\nvarṇo gururvijñeyaḥ gadyapadye\'pi sarvathā ||',
-      trans: 'A syllable containing a short vowel followed by an anusvara, a long vowel, or followed by a visarga, is to be recognized as heavy (Guru) in both prose and verse.',
-      cite: 'Piṅgala Chandaḥ-sūtra · Traditional metric rule'
-    }
+    verse: { deva: 'सानुस्वारश्च दीर्घश्च विसर्गी च गुरुर्भवेत् ।\nवर्णः संयोगपूर्वश्च तथा पादान्तगोऽपि वा ॥', translit: 'sānusvāraś ca dīrghaś ca visargī ca gurur bhavet |\nvarṇaḥ saṃyogapūrvaś ca tathā pādāntago ’pi vā ||', trans: 'A syllable is heavy when it has an anusvāra, a long vowel or a visarga, or when two consonants follow it. The last one in a foot may be counted as heavy too.', cite: 'Rule of thumb in the later handbooks of metre' },
   },
   jyotisha: {
     id: 'jyotisha',

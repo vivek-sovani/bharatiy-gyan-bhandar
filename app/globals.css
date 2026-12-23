@@ -5584,6 +5584,43 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (prefers-reduced-motion: reduce) { .vin-word { animation: none; } }
 .vin-panel { min-height: 10rem; }
 @media (max-width: 800px) { .vin-panel { min-height: 0; } }
+.pavle-svg, .agni-svg, .dhatu-svg { max-width: 28rem; }
+.pavle-pit { fill: var(--gold-deep); }
+.pavle-fire, .agni-flame { fill: #d9772b; }
+.agni-core { fill: #f3c04e; }
+.pavle-path { fill: none; stroke: var(--rule-strong); stroke-width: 2; stroke-dasharray: 3 5; }
+.pavle-step circle { fill: var(--paper-elev); stroke: var(--rule-strong); stroke-width: 1.5; }
+.pavle-step text { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 16px; font-weight: 600; text-anchor: middle; }
+.pavle-step.is-done circle { fill: var(--gold); }
+.pavle-step.is-done text { fill: var(--paper); }
+.pavle-step.is-now circle { fill: var(--maroon); stroke: var(--maroon); }
+.pavle-step.is-now text { fill: var(--paper); }
+.pavle-panel { min-height: 9rem; }
+@media (max-width: 800px) { .pavle-panel { min-height: 0; } }
+.dhatu-trunk { fill: none; stroke: var(--gold-deep); stroke-width: 2.5; }
+.dhatu-leaf { fill: var(--paper-elev); stroke: var(--ac-medieval); stroke-width: 1.8; }
+.dhatu-word { fill: var(--ink); font-family: var(--font-deva); font-size: 14px; font-weight: 600; text-anchor: middle; }
+.dhatu-root { fill: var(--maroon); }
+.dhatu-rootword { fill: var(--paper); font-family: var(--font-deva); font-size: 20px; font-weight: 600; text-anchor: middle; }
+.dhatu-panel { min-height: 10rem; }
+@media (max-width: 800px) { .dhatu-panel { min-height: 0; } }
+.agni-log { stroke: var(--gold-deep); stroke-width: 9; stroke-linecap: round; }
+.agni-name { fill: #3a1408; font-family: var(--font-deva); font-size: 20px; font-weight: 700; text-anchor: middle; }
+.agni-word { fill: var(--ink); font-family: var(--font-deva); font-size: 16px; font-weight: 600; text-anchor: middle; }
+.agni-panel { min-height: 10rem; }
+@media (max-width: 800px) { .agni-panel { min-height: 0; } }
+.padya-svg { max-width: 30rem; }
+.padya-dot { fill: var(--maroon); }
+.padya-dot.is-off { fill: var(--gold); }
+.padya-panel { min-height: 10rem; }
+@media (max-width: 800px) { .padya-panel { min-height: 0; } }
+.pratya-sounds { flex: 1 1 18rem; min-width: 0; display: flex; flex-wrap: wrap; gap: 0.35rem; align-content: center; justify-content: center; }
+.pratya-sound { min-width: 2.3rem; padding: 0.3rem 0.3rem; border-radius: 6px; border: 1px solid var(--rule-strong); background: var(--paper-elev); color: var(--ink); font-family: var(--font-deva); font-weight: 600; text-align: center; }
+.pratya-sound.is-marker { min-width: 1.4rem; border-style: dashed; background: none; color: var(--ink-faint); font-weight: 400; }
+.pratya-sound.is-in { background: var(--maroon); border-color: var(--maroon); color: var(--paper); }
+.pratya-sound.is-end { border: 2px solid var(--maroon); color: var(--maroon); font-weight: 700; }
+.pratya-panel { min-height: 11rem; }
+@media (max-width: 800px) { .pratya-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

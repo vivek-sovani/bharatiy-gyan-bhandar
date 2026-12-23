@@ -5,6 +5,10 @@ import { CornerOrn, Glyph } from './Ornaments';
 import { VEDANGAS_DETAILS as DETAILS_EN } from '@/lib/vedangas-data';
 import { VEDANGAS_DETAILS as DETAILS_MR } from '@/lib/vedangas-data_mr';
 import TopicWorld from './TopicWorld';
+import FeetOfTheVerse from './FeetOfTheVerse';
+import WhyIsFireAgni from './WhyIsFireAgni';
+import WordTree from './WordTree';
+import SevenSteps from './SevenSteps';
 import WeaveTheWords from './WeaveTheWords';
 import MonthThatSlips from './MonthThatSlips';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
@@ -13,6 +17,10 @@ import { useLanguage } from '@/lib/LanguageContext';
 import { transliterate } from '@/lib/transliterate';
 
 const GLANCE: Record<string, React.ReactNode> = {
+  chandas: <FeetOfTheVerse />,
+  nirukta: <WhyIsFireAgni />,
+  vyakarana: <WordTree />,
+  kalpa: <SevenSteps />,
   shiksha: <WeaveTheWords />,
   jyotisha: <MonthThatSlips />,
 };
