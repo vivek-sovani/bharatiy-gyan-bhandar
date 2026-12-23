@@ -51,6 +51,12 @@ export default function TopicWorld({
           <nav className="tw-jump" aria-label={mr ? 'या पानावर' : 'On this page'}>
             {links.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
           </nav>
+          {ctx.intro && (
+            <div className="tw-intro">
+              <h2>{ctx.intro.title}</h2>
+              {ctx.intro.paras.map((p) => <p key={p}>{p}</p>)}
+            </div>
+          )}
           <p className="tw-hook">{ctx.hook}</p>
           {glance}
         </div>
@@ -82,12 +88,20 @@ export default function TopicWorld({
           <Heading
             eyebrow={mr ? 'पार्श्वभूमी' : 'The world behind it'}
             title={mr ? 'हे तेव्हाच आणि तिथेच का घडले?' : 'Why then, and why there?'}
-            note={mr
+            note={ctx.intro ? (mr
+              ? 'कोणतीही गोष्ट एकटी घडत नाही. त्या काळचे राज्य, पैसा, समाज, ज्ञान, श्रद्धा आणि भूगोल यांचा तिच्यावर परिणाम होतो. पाकळी जितकी लांब, तितका तो प्रभाव मोठा, असे आम्हांला वाटते. खाली प्रत्येक प्रभावाची माहिती सलग दिली आहे. जिथे खात्रीचा पुरावा नाही, तिथे तसे स्पष्ट म्हटले आहे.'
+              : 'Nothing comes about on its own. Government, money, society, knowledge, faith and geography all leave their mark. The longer the petal, the stronger we judge that influence to be. Each one is explained in full below, and where the evidence is uncertain, the text says so.') : mr
               ? 'पाकळी जितकी लांब, तितका त्या गोष्टीचा प्रभाव मोठा. ही लांबी मोजून काढलेली नाही, आमच्या अंदाजाने ठरवली आहे. कोणते विधान कितपत पक्के आहे, ते सोबतच्या खुणेवरून कळेल.'
               : 'The longer the petal, the stronger the influence. Lengths are our editorial judgement, not a measurement. The tag on each statement shows how well it is supported.'}
           />
           <InfluenceLotus forces={ctx.forces} />
 
+          {ctx.chain.text && (
+            <div className="tw-sum">
+              <h3>{mr ? 'या सगळ्याचा अर्थ काय?' : 'What does it all add up to?'}</h3>
+              <p>{ctx.chain.text}</p>
+            </div>
+          )}
           <div className="tw-chain">
             <div>
               <div className="eyebrow">{mr ? 'परिस्थिती काय होती' : 'What pushed'}</div>

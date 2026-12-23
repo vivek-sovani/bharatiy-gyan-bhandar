@@ -4821,6 +4821,13 @@ html:not([data-preface="read"]) .preface-bar { display: none; }
 .pi-digits mark { background: none; color: var(--maroon); font-weight: 600; border-bottom: 2px solid var(--gold); }
 .pi-fig figcaption { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.6rem; }
 
+.tw-intro { max-width: 44rem; margin: 2rem 0 0; }
+.tw-intro p, .force-read p, .tw-sum p { font-size: 1.05rem; line-height: 1.8; color: var(--ink-soft); margin: 0.9rem 0 0; }
+.force-read { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; margin-top: 3rem; }
+.force-read article { border-top: 3px solid var(--force); padding-top: 1rem; }
+.force-read h3 { margin: 0.4rem 0 0; }
+.tw-sum { max-width: 44rem; margin-top: 3rem; }
+@media (max-width: 800px) { .force-read { grid-template-columns: minmax(0, 1fr); } }
 .tw-hd { max-width: 44rem; margin-bottom: 2rem; }
 .tw-hd h2 { margin-top: 0.4rem; }
 .tw-hd p { color: var(--ink-soft); margin: 0.8rem 0 0; }

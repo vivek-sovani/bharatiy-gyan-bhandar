@@ -35,9 +35,15 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
   const strongest = forces.reduce((a, b) => (b.weight > a.weight ? b : a));
   const [selected, setSelected] = useState<ForceId>(strongest.id);
   const active = forces.find((f) => f.id === selected) ?? strongest;
+  const prose = forces.every((f) => f.prose);
+  const choose = (id: ForceId) => {
+    setSelected(id);
+    if (prose) document.getElementById(`force-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
   const strength = mr ? ['', 'थोडा', 'मध्यम', 'मोठा'] : ['', 'Light', 'Moderate', 'Strong'];
 
   return (
+    <>
     <div className="lotus">
       <svg className="lotus-svg" viewBox="-172 -172 344 344" aria-hidden="true">
         {[1, 2, 3].map((w) => (
@@ -49,7 +55,7 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
               d={petal(LENGTH[f.weight])}
               className={`lotus-petal${f.id === active.id ? ' is-on' : ''}`}
               style={{ color: COLOR[f.id] }}
-              onClick={() => setSelected(f.id)}
+              onClick={() => choose(f.id)}
             />
           </g>
         ))}
@@ -64,7 +70,7 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
               type="button"
               className="lotus-key"
               aria-pressed={f.id === active.id}
-              onClick={() => setSelected(f.id)}
+              onClick={() => choose(f.id)}
               style={{ '--force': COLOR[f.id] } as React.CSSProperties}
             >
               <span className="lotus-dot" aria-hidden="true" />
@@ -72,7 +78,7 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
             </button>
           ))}
         </div>
-        <div className="lotus-panel" aria-live="polite" style={{ '--force': COLOR[active.id] } as React.CSSProperties}>
+        {!prose && <div className="lotus-panel" aria-live="polite" style={{ '--force': COLOR[active.id] } as React.CSSProperties}>
           <div className="eyebrow">
             {active.label} · {mr ? 'प्रभाव' : 'Influence'}: {strength[active.weight]}
           </div>
@@ -85,8 +91,20 @@ export default function InfluenceLotus({ forces }: { forces: Force[] }) {
               </li>
             ))}
           </ul>
-        </div>
+        </div>}
       </div>
     </div>
+    {prose && (
+      <div className="force-read">
+        {forces.map((f) => (
+          <article key={f.id} id={`force-${f.id}`} className="tw-anchor" style={{ '--force': COLOR[f.id] } as React.CSSProperties}>
+            <div className="eyebrow"><span className="lotus-dot" aria-hidden="true" /> {f.label} · {mr ? 'प्रभाव' : 'Influence'}: {strength[f.weight]}</div>
+            <h3>{f.headline}</h3>
+            {f.prose!.map((p) => <p key={p}>{p}</p>)}
+          </article>
+        ))}
+      </div>
+    )}
+    </>
   );
 }

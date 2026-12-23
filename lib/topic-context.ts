@@ -12,6 +12,7 @@ export type Force = {
   label: string;
   weight: 1 | 2 | 3;
   headline: string;
+  prose?: string[];
   points: { text: string; evidence: Evidence }[];
 };
 
@@ -27,9 +28,10 @@ export type StoryFigureId =
 
 export type TopicContext = {
   hook: string;
+  intro?: { title: string; paras: string[] };
   story: { figure: StoryFigureId; label: string; title: string; body: string }[];
   forces: Force[];
-  chain: { pressures: string[]; idea: string; changed: string[] };
+  chain: { text?: string; pressures: string[]; idea: string; changed: string[] };
   timeline: {
     title: string;
     note: string;
@@ -536,30 +538,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'arthashastra/shukra': {
     hook: 'Divide a kingdom’s yearly income into twenty-four coins. The Śukranīti gives the king just one of them for himself. Tap a coin to see where the rest go.',
+    intro: {
+      title: 'What is the Śukranīti?',
+      paras: [
+        'The Śukranīti is a Sanskrit book about running a kingdom. Nīti means the right way to conduct oneself, and the book explains both how a king should behave and how his state should work. Tradition credits it to Śukrācārya, who in the old stories is the teacher of the asuras, the rivals of the gods, and was famous for his knowledge of statecraft.',
+        'Most old books on kingship talk about wars, treaties and clever strategy. The Śukranīti is different because it cares more about ordinary working days. It explains how to divide the money that comes in, how wide to build the roads, how a government order should be written, and whether a servant who falls ill should still be paid. Governments face the same questions today, which is why the book feels less old than one expects.',
+        'One thing needs to be said at the start. Scholars disagree strongly about when the book we have today was written. Some believe it is ancient, while others think it is only about two hundred years old. This page also explains how that disagreement came about.',
+      ],
+    },
     story: [
       {
         figure: 'roads',
         label: 'The problem',
         title: 'After the conquest comes the work',
-        body: 'Books on kingship love wars and alliances. The Śukranīti asks what happens on an ordinary day. How wide should the king’s road be? Thirty cubits for the best, twenty for the middling, fifteen for the poorest. Where will travellers sleep? In strong rest-houses with water beside them. Who gets paid, how much, and what happens when a servant falls ill?',
+        body: 'Winning a battle is only the beginning of a kingdom. The real work starts afterwards, because the people who live there have to get on with their lives. They need roads, safety and justice. The Śukranīti is concerned with exactly these everyday needs. It says, for example, that the best royal road should be thirty cubits wide. A cubit is about a foot and a half, so that makes a road of roughly forty-five feet. It also tells the king to build strong rest-houses where travellers can spend the night, with a tank of water close by.',
       },
       {
         figure: 'strata',
         label: 'The people',
         title: 'An old name on a later book',
-        body: 'Tradition knows Śukra, also called Uśanas, as the teacher of the asuras and a master of statecraft. His school is old: Kauṭilya quotes its views and argues with them. The book we have says it is a shortened version of that ancient teaching. But the original is lost, and many scholars think the text in our hands was put together far later. We do not know who wrote it.',
+        body: 'Śukrācārya has another name, Uśanas, and there really was an old school of statecraft under that name. Kauṭilya reports its opinions in his Arthaśāstra and sometimes argues against them. The Śukranīti that we have calls itself a shortened version of that older teaching. Since the original has been lost, nobody can compare the two. We do not know who wrote the shorter version either. The unknown author may have used the name of a respected ancient sage because it gave the book more authority.',
       },
       {
         figure: 'sealed',
         label: 'The new idea',
         title: 'Get it in writing',
-        body: 'People forget and make mistakes, so nothing should rest on spoken orders. An officer must not act without the king’s written order, and the king must not give an order without writing it. The book calls both of them thieves if they do. The best document is the one that carries the king’s own hand and seal. The king too has a job here: Brahmā made him the people’s servant, and taxes are his wages.',
+        body: 'The most striking idea in the book is that government should work in writing. People forget things, and sometimes they deny what they said. For this reason a kingdom should not be run on spoken orders. An officer should not act unless he has the king’s written order, and the king should not ask for anything without writing it down. The book calls both of them thieves if they break this rule. What it says about the king himself is even bolder. Brahmā appointed him as the servant of the people, and the taxes they pay are his wages.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Famous as ancient, then questioned',
-        body: 'Gustav Oppert printed the Sanskrit text at Madras in 1882, convinced that it was very old. Benoy Kumar Sarkar translated it in 1914, and the art historian Ananda Coomaraswamy quoted its rules for making images of the gods. Then in 1962 Lallanji Gopal argued that it was a nineteenth-century work. A 2020 study also places it around 1800.',
+        body: 'The German scholar Gustav Oppert first printed the Sanskrit text in Madras in 1882, and he was convinced that it was very ancient. Benoy Kumar Sarkar translated it into English in 1914, and it became famous as proof that ancient India had an advanced science of government. In 1962 the historian Lallanji Gopal studied its words and rules closely. He found traces of the way government worked under the British, and concluded that the book was written in the nineteenth century. In 2020 Satish Deodhar also placed it around the year 1800.',
       },
     ],
     forces: [
@@ -567,7 +577,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Politics',
         weight: 3,
-        headline: 'A court that runs on paper',
+        headline: 'A court that runs on paper', prose: ['The kingdom in the Śukranīti works like a large government office. When a document needs approval, each minister first writes his opinion on it. The king then reads it and writes that he has seen and accepted it. Finally the seals are added. In this way anyone can find out later who took the decision, and nobody can avoid responsibility for it.', 'A person who describes such details had probably seen the inside of a real government office. If the book was written around 1800, it belongs to a time of great change. Indian kingdoms were growing weaker and the East India Company was becoming more powerful. Deodhar believes that the book was a response to that moment, when a state that wanted to survive had to improve the way it was run. Not everyone accepts this view.'],
         points: [
           { text: 'The text describes a chain of approval: ministers add their remarks to a document, the king writes that he has seen and accepted it, and seals are placed at the end.', evidence: 'documented' },
           { text: 'Rules as detailed as these suggest an author who knew the inside of a working government office.', evidence: 'inferred' },
@@ -578,7 +588,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and economy',
         weight: 3,
-        headline: 'Save half, and count everything',
+        headline: 'Save half, and count everything', prose: ['The book gives a clear plan for spending the yearly income of the state. Half of it should be saved in the treasury, and a quarter should be spent on the army. The remaining money pays for the village heads, the officers, charity and public enjoyment. Only one part in twenty-four is set aside for the king’s own expenses.', 'Saving half of the income may seem a great deal to us. At that time, however, a single famine or war could use up everything a kingdom had earned in a year. A king without savings would then have had to demand more taxes from people who were already suffering. This is probably why the book insists on such large reserves. It considers savings for twelve years to be low, and savings for thirty years to be good.'],
         points: [
           { text: 'Half of the year’s income goes to the treasury. The other half covers the army, village heads, officers, charity, public enjoyment and the king.', evidence: 'documented' },
           { text: 'It ranks reserves by how long they would last. Enough for twelve years is a low level; enough for thirty is a good one.', evidence: 'documented' },
@@ -589,7 +599,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Rules for those who serve',
+        headline: 'Rules for those who serve', prose: ['The most surprising part of the book is its concern for the people who work for the state. A servant who falls ill should receive three quarters of the usual pay. Regular workers should have fifteen days of leave every year. After forty years of service a person should receive half pay for life without having to work, and after their death it should go to the family. Today we would call this sick pay and a pension.', 'There is also an important statement about caste. The book says that nobody becomes a Brāhmaṇa or a Śūdra by birth alone, and that qualities and actions decide it. The rules about service, however, are so similar to those of the British civil service that they made Gopal doubt the age of the whole book. We therefore cannot say with certainty that such rules existed in ancient India.'],
         points: [
           { text: 'After forty years of service, a person receives half pay for life without working. If they die, it passes to the family.', evidence: 'documented' },
           { text: 'A sick servant is still paid three quarters of the wage. Regular workers get fifteen days’ leave a year.', evidence: 'documented' },
@@ -601,7 +611,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Technology',
         weight: 2,
-        headline: 'A recipe for gunpowder',
+        headline: 'A recipe for gunpowder', prose: ['The book even explains how to make gunpowder and gives the proportions. The mixture has four to six parts of saltpetre, one part of sulphur and one part of charcoal. It also describes two kinds of weapon: a small gun that a soldier can carry in his hands, and a large one that is moved on wheels.', 'Oppert concluded from this that ancient India already had guns. Most historians today reason the other way round. The use of guns and cannon spread in India towards the end of the Middle Ages, so an author who knew them this well must have lived after that. In this way a single technical detail helps scholars to estimate the age of a book.'],
         points: [
           { text: 'It gives a formula: four, five or six parts of saltpetre to one of sulphur and one of charcoal.', evidence: 'documented' },
           { text: 'It describes two kinds of gun. Small ones are carried by soldiers, and large ones move on wheels.', evidence: 'documented' },
@@ -612,7 +622,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and ritual',
         weight: 2,
-        headline: 'Gods with exact proportions',
+        headline: 'Gods with exact proportions', prose: ['Alongside government, the Śukranīti also explains how images of the gods should be made. Building temples and looking after them was seen as part of a king’s work, which is why the subject appears here. The book describes three kinds of image. A calm figure seated in meditation is called sāttvika, one that wears ornaments and rides an animal is called rājasika, and a fierce one that fights demons is called tāmasika.', 'According to the book, an image is beautiful only when its limbs follow the measurements given in the tradition. In the twentieth century the art historian Ananda Coomaraswamy used this section when he explained Indian sculpture to modern readers. A book about government therefore became known to students of art as well.'],
         points: [
           { text: 'Images of the gods are of three kinds: calm and seated in yoga (sāttvika), adorned and riding a mount (rājasika), or fierce and fighting demons (tāmasika).', evidence: 'documented' },
           { text: 'An image is beautiful when its limbs follow the measurements in the śāstra, it says.', evidence: 'documented' },
@@ -623,7 +633,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and roads',
         weight: 1,
-        headline: 'Roads that hold a realm together',
+        headline: 'Roads that hold a realm together', prose: ['The larger a kingdom grows, the harder it becomes to reach its far ends. The book therefore pays close attention to roads. Royal roads should be thirty, twenty or fifteen cubits wide, depending on their importance, and a road inside a village should be ten cubits wide.', 'Merchants carried their goods along these roads, soldiers marched to the borders, and officers travelled from village to village to collect taxes. Good roads help trade to grow, and when trade grows, the income of the state grows with it. We may assume, then, that building roads and rest-houses was not only a service to the people. The state benefited from it too.'],
         points: [
           { text: 'Royal roads come in three widths: thirty, twenty and fifteen cubits. Every village should have roads ten cubits wide.', evidence: 'documented' },
           { text: 'Rest-houses for travellers should be strongly built and have a tank of water.', evidence: 'documented' },
@@ -632,6 +642,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'As kingdoms employed more officers and spent more on their armies, it became difficult to govern by spoken orders. Somebody then began to think of the kingdom as a well-run office. Every order should be written down, half of the income should be saved, and those who do the work should be paid fairly. This is the heart of the book. Through it, plain matters such as wages, leave, roads and records became part of the study of government. The debate about its age teaches us something as well: when someone claims that a thing is very ancient, we should first ask for the evidence.',
       pressures: [
         'Many officers, and orders that were easily forgotten or denied',
         'Armies and guns that cost more every year',
@@ -699,30 +710,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'arthashastra/manu-raja': {
     hook: 'Two people commit the same crime. Should the powerful one pay more, or less? The Manusmṛti gives both answers. Choose a case and see which way the scale tips.',
+    intro: {
+      title: 'What is Manu’s Rājadharma?',
+      paras: [
+        'The Manusmṛti is an old Sanskrit book of dharma. Here dharma does not mean worship. It means the rules by which a person should live, and the book gives such rules for the whole of life, from birth to death. Two of its chapters, the seventh and the eighth, are written especially for the king. The duties of a king are called rājadharma.',
+        'The main question in these two chapters is about power. A king has an army, he has money, and he has the right to punish. Who can stop him if he does whatever he likes? The answer of the Manusmṛti is that something stands above even the king, and that is dharma. If the king does wrong, he too must be punished. The idea that power needs limits still matters today.',
+        'The same chapters have another side, however. They set different punishments for the same offence, depending on the varṇa, or social class, of the person who committed it, and they are especially harsh on Śūdras. This is why the book has been read with respect and has also been burned as a symbol of injustice. On this page we have tried to show both sides.',
+      ],
+    },
     story: [
       {
         figure: 'fish',
         label: 'The problem',
         title: 'Without a king, the big fish eats the small',
-        body: 'What happens when no one can punish? Manu’s picture is a grim one: the strong would roast the weak like fish on a spit. When people without a king scattered in fear, he says, the Creator made a king to protect them. Kingship here does not begin with glory. It begins with frightened people who need someone to stand between them and the strong.',
+        body: 'The Manusmṛti begins with a question: what would happen in a society where nobody could punish anyone? It paints a frightening picture in which the strong would roast the weak like fish on a spit. When there was no king, it says, people ran about in fear, and so Brahmā created a king to protect them. This tells us something important about how the book sees kingship. A king does not exist for his own glory. He exists because frightened and weaker people need someone to protect them.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Two chapters inside a larger book',
-        body: 'The Manusmṛti is a book of dharma for every stage of life. Its seventh and eighth chapters, nearly 650 verses, turn to the king: the seventh to ruling, the eighth to judging. The book credits its teaching to Manu, the first man, recited by the sage Bhṛgu. Its real author is unknown. Patrick Olivelle argues that the author drew on an existing tradition of statecraft as well as on dharma texts.',
+        body: 'The book presents its teaching as the words of Manu, the first man, passed on by the sage Bhṛgu. We do not know who really wrote it. The two chapters for the king have about 650 verses. The seventh explains how to govern, and the eighth explains how to judge. The scholar Patrick Olivelle believes that the author used older books on statecraft as well as books on dharma. That would explain why practical subjects such as taxes, spies and war appear in this part.',
       },
       {
         figure: 'scales',
         label: 'The new idea',
         title: 'The rod stands above the king',
-        body: 'Daṇḍa means a staff, and so also punishment and the power to punish. Manu says it governs all people, protects them, and stays awake while they sleep. Then he goes a step further: daṇḍa is dharma itself. The king only holds it. If he strays from dharma, it destroys him and his family. And if he commits an offence, his fine is a thousand times that of an ordinary person.',
+        body: 'The most important word in these chapters is daṇḍa. It first meant a stick. Because a stick is used to punish, the word also came to mean punishment, and the power to punish. The Manusmṛti says that daṇḍa protects the people and stays awake while everyone else is asleep. It even says that daṇḍa is dharma itself. The king does not own this power. It has only been entrusted to him, and if he misuses it, it will destroy him. For an offence that costs an ordinary person one coin, the king has to pay a thousand.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Honoured, turned into law, and burned',
-        body: 'Scholars such as Medhātithi and Kullūka wrote long commentaries on it. From 1772 the East India Company’s courts wanted a written “Hindu law”, and in 1794 William Jones translated Manu into English. The text gained a new kind of power. On 25 December 1927 Dr B. R. Ambedkar and his followers burned it at Mahad, in protest at what it says about caste. That argument is still alive.',
+        body: 'For many centuries scholars studied the Manusmṛti. Medhātithi and Kullūka wrote detailed commentaries, in which they explained it verse by verse. After 1772 its position changed. The courts of the East India Company wanted a written law for Hindus and turned to this book, and in 1794 William Jones translated it into English. On 25 December 1927 Dr B. R. Ambedkar and his followers burned the Manusmṛti at Mahad to protest against its rules on caste.',
       },
     ],
     forces: [
@@ -730,7 +749,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Politics',
         weight: 3,
-        headline: 'Win without fighting, if you can',
+        headline: 'Win without fighting, if you can', prose: ['The Manusmṛti says clearly that war is the last resort. A king should first try to win over his enemy with kind words, then with gifts, and if that fails, by dividing him from his allies. The reason it gives is very practical: nobody can know beforehand who will win a battle. If he does have to fight, he must not use weapons that are poisoned, barbed or burning.', 'Many scholars think that the book was written in the early centuries of the Common Era. During that period several dynasties rose and fell in northern India, and some of them had come from abroad. The author may have stressed order and discipline so strongly because he had seen this instability. This is only our inference, however, and the book itself does not say so.'],
         points: [
           { text: 'A king should try conciliation, gifts and division to overcome an enemy, and not battle, because no one can be sure who will win.', evidence: 'documented' },
           { text: 'If he must fight, there are limits. Hidden, barbed, poisoned or burning weapons are forbidden.', evidence: 'documented' },
@@ -741,7 +760,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and economy',
         weight: 2,
-        headline: 'Take like a bee, not like a robber',
+        headline: 'Take like a bee, not like a robber', prose: ['A state needs money, and the money comes from its people. How much should the king take? The Manusmṛti answers with three memorable examples. The leech, the calf and the bee all take their food a little at a time. The bee takes honey without destroying the flower. A king should collect his taxes in the same gentle way, so that people are not ruined.', 'The book also gives the rates. The king may take a fiftieth part of the increase in cattle and gold, and a sixth, an eighth or a twelfth of the grain. The rule was not the same for everyone, though. A Brāhmaṇa who had studied the Veda was not to be taxed, however great the king’s need. One group in society therefore enjoyed a special privilege.'],
         points: [
           { text: 'The leech, the calf and the bee feed little by little. A king should collect his yearly taxes in the same way.', evidence: 'documented' },
           { text: 'The rates are given: a fiftieth part of the gain in cattle and gold, and an eighth, sixth or twelfth of the grain.', evidence: 'documented' },
@@ -752,7 +771,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'A scale that does not stay level',
+        headline: 'A scale that does not stay level', prose: ['These chapters show clearly that the scale of justice did not treat everyone alike. In cases of theft, the higher varṇa carries the greater guilt. It is eightfold for a Śūdra, and sixty-fourfold or even more for a Brāhmaṇa. The thought behind this seems to be that a person who knows better has done a greater wrong.', 'In cases of insult the picture is reversed. A Śūdra who insults a Brāhmaṇa is to suffer bodily punishment, while a Brāhmaṇa who insults a Śūdra pays only twelve paṇas, which were coins. For crimes that bring death to others, a Brāhmaṇa is only to have his head shaved or to be banished. Scholars disagree about whether such punishments were really carried out, or whether they describe the order that the author wished for.'],
         points: [
           { text: 'For theft, the higher the varṇa, the greater the guilt: eightfold for a Śūdra, sixty-fourfold or more for a Brāhmaṇa.', evidence: 'documented' },
           { text: 'For insult it is the reverse. A Śūdra who abuses a Brāhmaṇa faces bodily punishment; a Brāhmaṇa who abuses a Śūdra pays twelve paṇas.', evidence: 'documented' },
@@ -764,7 +783,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Law and proof',
         weight: 3,
-        headline: 'Sorting every quarrel into eighteen kinds',
+        headline: 'Sorting every quarrel into eighteen kinds', prose: ['People quarrel about many different things. The Manusmṛti sorts these disputes into eighteen groups, among them unpaid debts, deposits that were not returned, unpaid wages, field boundaries, inheritance and gambling. With such a list a judge can quickly see which rules apply to a new case. Many later books used the same list.', 'There is also a table of weights for the coins in which fines were paid. Its smallest unit is a charming one. The table begins with the speck of dust that can be seen floating in a sunbeam. Such careful arrangement suggests that judging had by then become the work of experienced specialists, although the book does not tell us this directly.'],
         points: [
           { text: 'Disputes are sorted under eighteen heads, starting with unpaid debts and ending with gambling.', evidence: 'documented' },
           { text: 'It sets out a table of weights for fines, starting from the tiniest speck of dust seen in a sunbeam.', evidence: 'documented' },
@@ -775,7 +794,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and ritual',
         weight: 2,
-        headline: 'A king made from eight gods',
+        headline: 'A king made from eight gods', prose: ['Many cultures in the world have believed that there is something divine in a king. The Manusmṛti says that the king was made from particles of eight gods: Indra, Wind, Yama, Sun, Fire, Varuṇa, Moon and Kubera. Such a description must have filled people with respect for the king, and with some fear of him.', 'Yet the same king is told to get up early, to honour learned Brāhmaṇas and to learn humility from them. The book raises him up with one hand and holds him back with the other. We should also remember that the authors were Brāhmaṇas themselves. It was in their interest that the king should be strong, but that he should listen to their advice.'],
         points: [
           { text: 'The king is made of particles of Indra, Wind, Yama, Sun, Fire, Varuṇa, Moon and Kubera.', evidence: 'documented' },
           { text: 'Yet this godlike king is told to rise early, honour learned Brāhmaṇas and learn humility from them.', evidence: 'documented' },
@@ -786,7 +805,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land and villages',
         weight: 1,
-        headline: 'A ladder of villages',
+        headline: 'A ladder of villages', prose: ['A kingdom in those days consisted mainly of farming villages spread over a wide area. A king in his capital could not know what was happening in each of them. The Manusmṛti therefore describes a ladder of officers. One headman looks after a single village, and above him are officers for ten, twenty, a hundred and finally a thousand villages.', 'If there was a theft or a quarrel in a village, the headman reported it to the officer for ten villages, who reported it to the officer for twenty, and so the news travelled upwards. This may remind us of today’s village council, taluka and district, although that does not prove a direct connection between them.'],
         points: [
           { text: 'Officers are placed over one, ten, twenty, a hundred and a thousand villages.', evidence: 'documented' },
           { text: 'News of trouble climbs the same ladder, from the head of one village up to the lord of a thousand.', evidence: 'documented' },
@@ -795,6 +814,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The Manusmṛti faced two questions. Who will protect the weak from the strong, and who will restrain the king if he himself becomes too strong? Its answer is that the power to punish is dharma, and that it applies to the king as well. The idea that power must obey rules is a valuable one. But the rules were not equal for all, and their weight fell most heavily on Śūdras. The principle that all citizens are equal before the law came with the Constitution of India in 1950. When we read these chapters, we should therefore keep both sides in view, what is good in them and what is harmful.',
       pressures: [
         'Fear of a world where the strong prey on the weak',
         'Kings with armies, and no one above them',
