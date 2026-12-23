@@ -2559,30 +2559,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/dramatists': {
     hook: 'A casket of jewels passes from a courtesan to a poor man, a burglar, a maid, a child and a judge. Follow it, and you have followed the whole of the Mṛcchakaṭika, the liveliest play in Sanskrit.',
+    intro: {
+      title: 'Who were these playwrights?',
+      paras: [
+        'When we think of Sanskrit drama, the name of Kālidāsa comes to mind first. But there were other great playwrights as well. The most important of them are Bhāsa, Śūdraka, Viśākhadatta and Bhavabhūti. King Harṣa also wrote plays.',
+        'Each of them has a different world. Bhāsa’s plays are short and quick. Śūdraka brought the ordinary people of the city onto the stage. Viśākhadatta showed the clever moves of politics, and Bhavabhūti explored the depths of human sorrow.',
+        'The plays and films that we watch today are about crime, politics, love and separation. On this page we shall see that all of these subjects were already on the stage some fifteen hundred years ago.',
+      ],
+    },
     story: [
       {
         figure: 'stage',
         label: 'The problem',
         title: 'Rules for everything, and still something new?',
-        body: 'The Nāṭyaśāstra told playwrights how to open a play, which hero suits which plot and how it should end. The stories were mostly old. Under so many rules, a dramatist had to find room to surprise us.',
+        body: 'The Nāṭyaśāstra had laid down detailed rules for drama. They said how a play should begin, what a hero should be like and how the story should end. The stories, too, were mostly old and well known. What could a playwright offer that was new? His real challenge was to surprise the audience while staying inside this frame.',
       },
       {
         figure: 'masks',
         label: 'The people',
         title: 'Four writers, four temperaments',
-        body: 'Bhāsa is brief and bold. Śūdraka fills the street with gamblers, policemen and a burglar who loves his art. Viśākhadatta gives us spies and forged letters. Bhavabhūti goes straight for the heart. King Harṣa wrote plays too, among them one about a prince who offers his own body to save a serpent.',
+        body: 'Four playwrights chose four different paths. Bhāsa writes briefly and boldly. In Śūdraka’s Mṛcchakaṭika we meet gamblers and policemen, and even a burglar who loves his art. Viśākhadatta tells a story of spies and forged letters, while Bhavabhūti goes straight to the heart. King Harṣa wrote the Nāgānanda, in which a prince offers his own body to save the life of a serpent.',
       },
       {
         figure: 'charm',
         label: 'The new idea',
         title: 'Let one small thing carry the play',
-        body: 'A casket, a signet ring, a dream, a set of painted pictures. Around such an object these writers build a whole plot. In the Uttararāmacarita Rāma looks at paintings of his exile with Sītā beside him, and does not know that he will lose her that same day.',
+        body: 'These writers had a favourite device. They took a small object and built a whole play around it. In the Mṛcchakaṭika it is a casket of jewels, in the Mudrārākṣasa a signet ring, and in one of Bhāsa’s plays a dream. In Bhavabhūti’s Uttararāmacarita it is a set of paintings. Rāma and Sītā sit side by side and look at pictures of their years in the forest. Rāma does not know at that moment that he will lose her on the very same day.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Lost, found and staged again',
-        body: 'The plays credited to Bhāsa were known only by name until Ganapati Sastri announced thirteen of them in 1912. The clay cart has rolled a long way: to Paris, London and New York, and into Marathi, where Deval’s Mṛcchakaṭik became a favourite of the musical stage.',
+        body: 'For a long time only the names of Bhāsa’s plays were known. In 1912 Ganapati Sastri announced that thirteen plays found in Kerala were his, and people began to read them again. The Mṛcchakaṭika, whose title means “The Little Clay Cart”, has made a long journey. It has been performed in Paris, London and New York. In Marathi, Govind Ballal Deval turned it into a play with songs, and audiences came to love it.',
       },
     ],
     forces: [
@@ -2590,7 +2598,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'Power, seen from close by',
+        headline: 'Power, seen from close by', prose: ['In the Mudrārākṣasa a new king has come to power, but Rākṣasa, the clever minister of the old king, is still against him. Cāṇakya does not want to kill this man. He wants to win him over, because he knows that the best man among his enemies would be of great use to the kingdom. The play reveals the whole game of power without showing a single battle on the stage.', 'The Mṛcchakaṭika shows another face of power. The king’s brother-in-law does whatever he likes and fears nobody, because he knows that he is protected. In the end there is a revolt, and the king himself is replaced. Three plays carry the name of King Harṣa. Some people have asked whether he wrote them himself or whether the poets of his court helped him.'],
         points: [
           { text: 'Mudrārākṣasa shows how a new dynasty wins over its best enemy. No battle is fought on stage.', evidence: 'documented' },
           { text: 'In Mṛcchakaṭika the king’s brother-in-law does as he likes, until a revolt ends his good fortune.', evidence: 'documented' },
@@ -2601,7 +2609,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade and wealth',
         weight: 3,
-        headline: 'Money makes the plot move',
+        headline: 'Money makes the plot move', prose: ['Cārudatta, the hero of the Mṛcchakaṭika, comes from a merchant family and was once rich. He has lost his wealth because he was so generous. He says that poverty hurts less than friends who turn away, and anybody can still understand what he means.', 'In the same play a gambler runs away from the people to whom he owes money, and a maid can become free only if somebody pays for her. From such scenes we learn how debt and bondage affected people in a city. In the Mudrārākṣasa the bravest man is not a soldier but a jeweller named Candanadāsa. He is ready to die rather than betray a friend.'],
         points: [
           { text: 'Cārudatta is from a family of merchants. He says that poverty hurts most when friends begin to stay away.', evidence: 'documented' },
           { text: 'A gambler runs from his creditors, and a maid’s freedom has a price. We learn what debt meant in a city.', evidence: 'documented' },
@@ -2612,7 +2620,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'People from every street',
+        headline: 'People from every street', prose: ['People from every level of society appear in these plays, and they are able to change. The courtesan Vasantasenā finally becomes Cārudatta’s wife. A masseur who has lost everything in gambling becomes a Buddhist monk and later saves her life. Two executioners say that they are not the ones who deserve contempt. Those who harm a good man deserve it.', 'The suffering of Bhavabhūti’s Rāma is of another kind. He sends away the innocent Sītā because of what people are saying, and afterwards he is tormented by grief for years. Which is greater, a king’s duty to his people or justice for his wife? The play does not give a direct answer. It seems to leave it to the audience to decide whether Rāma was right.'],
         points: [
           { text: 'A courtesan becomes a lawful wife, and a masseur who gambled becomes a monk and saves her life.', evidence: 'documented' },
           { text: 'Two executioners refuse to be despised. The ones to be despised, they say, are those who harm a good man.', evidence: 'documented' },
@@ -2623,7 +2631,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft of theatre',
         weight: 2,
-        headline: 'Clever stagecraft',
+        headline: 'Clever stagecraft', prose: ['Some playwrights broke the rules on purpose. By convention, death was not to be shown on the stage. In the Ūrubhaṅga, which is thought to be by Bhāsa, the defeated Duryodhana nevertheless dies in front of the audience. At that moment we feel compassion even for a man whom we regard as a villain.', 'Bhavabhūti found a beautiful device. In the third act of the Uttararāmacarita Sītā is on the stage, but Rāma cannot see her. He weeps as he remembers her, and she hears it all. The audience knows what both of them feel, while they do not know it of each other. This is what makes the scene so moving.'],
         points: [
           { text: 'Bhāsa breaks rules. He lets a hero die on stage in Ūrubhaṅga.', evidence: 'documented' },
           { text: 'In the third act of Uttararāmacarita Sītā is on stage, but Rāma cannot see her. She hears how he grieves.', evidence: 'documented' },
@@ -2633,7 +2641,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 1,
-        headline: 'Many paths on one stage',
+        headline: 'Many paths on one stage', prose: ['Different religions share the same stage quite naturally in these plays. The Mṛcchakaṭika opens with a prayer to Śiva in meditation, but the man who saves the heroine’s life is a Buddhist monk.', 'The hero of King Harṣa’s Nāgānanda gives himself up for another being, as the Buddhist ideal demands, and the goddess Gaurī is worshipped in the same play. The audience of that time probably saw nothing strange in this.'],
         points: [
           { text: 'Mṛcchakaṭika opens with Śiva in meditation, and its rescuer is a Buddhist monk.', evidence: 'documented' },
           { text: 'Harṣa’s Nāgānanda has a Buddhist hero and also honours the goddess Gaurī.', evidence: 'documented' },
@@ -2643,7 +2651,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Ujjain, Pāṭaliputra and Vidarbha',
+        headline: 'Ujjain, Pāṭaliputra and Vidarbha', prose: ['The story of the Mṛcchakaṭika takes place in the streets of Ujjain. We can almost see its gardens, its gambling dens and its court of law. The spies of the Mudrārākṣasa move about in Pāṭaliputra, today’s Patna. The city itself is almost a character in these plays.', 'Bhavabhūti has a connection with Maharashtra. He tells us that his family came from Padmapura in Vidarbha. The place is often thought to have been in today’s Gondia district, but there is no agreement about this.'],
         points: [
           { text: 'The clay cart rolls through the streets of Ujjain. The spies of Mudrārākṣasa work in Pāṭaliputra.', evidence: 'documented' },
           { text: 'Bhavabhūti says that his family came from Padmapura, often placed in the Gondia area of Vidarbha.', evidence: 'debated' },
@@ -2651,6 +2659,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'The rules were strict, the stories were old, and the audience included everyone from the king to the city crowd. These playwrights did not break the frame, but they filled it with real people. In this way gamblers, spies, courtesans and a king broken by grief all found a place in high literature. The times have changed, but human troubles have not changed very much. This is why the little clay cart is still on its journey.',
       pressures: [
         'Strict rules of drama and well-worn stories',
         'Audiences that ranged from kings to the city crowd',
@@ -2716,30 +2725,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/bana': {
     hook: 'Most Sanskrit poets tell us nothing about themselves. Bāṇa gives us a list of his friends: a goldsmith, a snake doctor, a gambler, a Jain monk, a dancer. Meet the company he kept.',
+    intro: {
+      title: 'Who was Bāṇabhaṭṭa?',
+      paras: [
+        'Bāṇabhaṭṭa, often called Bāṇa, lived in the seventh century and was the most famous writer of Sanskrit prose. He wrote two great works. The Harṣacarita is about the life of King Harṣa, who supported him, and Kādambarī is an imagined love story.',
+        'His name has a special place in Marathi. The Marathi word for a novel is kādambarī, and it comes from the title of his book. It is rare for a single book to give its name to a whole kind of literature.',
+        'Bāṇa is unusual in another way too. Other Sanskrit poets are silent about themselves, but he speaks openly about his childhood, his mistakes and his friends. In his pages we truly meet a person who lived fourteen hundred years ago.',
+      ],
+    },
     story: [
       {
         figure: 'limbs',
         label: 'The problem',
         title: 'An orphan at fourteen',
-        body: 'Bāṇa was born into a learned Brahmin family in the village of Prītikūṭa. His mother died when he was small, and his father when he was about fourteen. He had money, no one to stop him, and a great wish to see the world. So he left.',
+        body: 'Bāṇa was born in a village named Prītikūṭa, in a family of learned Brahmins. His mother died when he was small. His father brought him up, but he too died when Bāṇa was about fourteen. There was money in the house, nobody was there to stop him, and he longed to see the world. And so the young man left home.',
       },
       {
         figure: 'roads',
         label: 'The people',
         title: 'The road was his second school',
-        body: 'For years he wandered with poets, musicians, craftsmen, healers, monks and gamblers. He saw royal courts, places of learning and gatherings of clever men. He says honestly that people laughed at him for it. Then he came home, a wiser man.',
+        body: 'Bāṇa wandered about for many years. His companions were poets, musicians, craftsmen, healers, holy men and even gamblers. On his travels he saw royal courts and places of learning, and he listened to the discussions of clever people. He admits honestly that others laughed at the way he lived. In the end he returned home. By then he knew people in a way that no school could have taught him.',
       },
       {
         figure: 'garland',
         label: 'The new idea',
         title: 'A sentence as long as a garland',
-        body: 'Poets wrote in verse. Bāṇa showed that prose could be just as beautiful. One of his sentences may run for a page: picture upon picture, word play upon word play, and at the very end the verb that holds it all together. Then, suddenly, comes a sentence of three words.',
+        body: 'At that time great literature was expected to be in verse. Bāṇa showed that prose could be just as beautiful. One of his sentences may fill a whole page. One picture is joined to the next, there is play upon words, and the verb that holds everything together comes only at the very end. Such a sentence is like a long garland of flowers. Then suddenly there is a sentence of only three words, and the reader is startled.',
       },
       {
         figure: 'lineage',
         label: 'What happened next',
         title: 'A son finishes the story',
-        body: 'Bāṇa died with Kādambarī half told. His son completed it, and says that he did so because good people were sad that it had been left unfinished. In Marathi and Kannada the name of the book became the word for a novel.',
+        body: 'Bāṇa died before he had finished Kādambarī, and his son completed it. The son says that good people were sad to see the story left unfinished, and that this was why he took up the work. The book later became so popular that in Marathi and Kannada its title came to be used for any long work of fiction, that is, for the novel.',
       },
     ],
     forces: [
@@ -2747,7 +2764,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'A summons from the emperor',
+        headline: 'A summons from the emperor', prose: ['King Harṣa ruled over a large part of northern India from 606 to 647 CE. He called Bāṇa to his court, but he had heard bad things about him. At their first meeting he therefore treated him coldly. Bāṇa answered without fear and with dignity, and within a short time he had won the trust of the king.', 'Later he wrote the Harṣacarita. The book stops when Harṣa’s reign has only just begun, and nobody knows why. A poet who writes about his own patron is likely to praise him. Historians therefore compare the book with inscriptions and with the account of the Chinese traveller Xuanzang.'],
         points: [
           { text: 'Harṣa ruled much of north India from 606 to 647. He had heard bad reports about Bāṇa, and at first he received him coldly.', evidence: 'documented' },
           { text: 'Bāṇa answered with dignity, and soon had the king’s trust. The Harṣacarita stops early in the reign, and nobody knows why.', evidence: 'documented' },
@@ -2758,7 +2775,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and livelihood',
         weight: 2,
-        headline: 'An army on the move',
+        headline: 'An army on the move', prose: ['Bāṇa gives a lively description of the royal army as it breaks camp at dawn. But he does not show only the splendour of the king. He also writes that the crops in the fields are trampled as the army passes, while the villagers look on helplessly. He did not fail to notice who pays the price of war.', 'Bāṇa himself did not have to worry about money. He was probably able to travel for so many years only because his family was well off. Few poets can have had the chance to gain such experience.'],
         points: [
           { text: 'He describes the camp breaking up at dawn, and villagers whose crops are trampled as the army passes.', evidence: 'documented' },
           { text: 'His family had enough wealth for him to travel for years. Few poets could have done that.', evidence: 'inferred' },
@@ -2768,7 +2785,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Friends from every rank',
+        headline: 'Friends from every rank', prose: ['Bāṇa gives us a list of his friends. Among them are a goldsmith, a man who cured snake bites, a gambler, a Jain monk and a dancer. His two half-brothers are on the list as well, and their mother came from a caste that was regarded as lower. It is remarkable that a boy from a learned Brahmin family had friends from so many levels of society.', 'In Kādambarī Bāṇa clearly opposes the custom by which a widow died with her husband. He says that it is useless to give up one’s life in this way and that it comes from ignorance. It took courage to write this fourteen hundred years ago. In the Harṣacarita, however, he also tells how Harṣa’s mother entered the fire even before her husband had died, and how Harṣa saved his sister from the same fate.'],
         points: [
           { text: 'His list includes two half-brothers whose mother was of a lower caste, women artists and people of many trades.', evidence: 'documented' },
           { text: 'He condemns widow burning in Kādambarī, and calls it a useless act of ignorance.', evidence: 'documented' },
@@ -2779,7 +2796,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Craft of prose',
         weight: 3,
-        headline: 'Prose, the poet’s touchstone',
+        headline: 'Prose, the poet’s touchstone', prose: ['An old Sanskrit saying calls prose the touchstone of a poet, which means the test of his real skill. In verse the rhythm of the metre supports the poet. In prose he has no such help, and a sentence can become beautiful only through the choice and the order of its words. Bāṇa passed this test.', 'Not everybody liked his style. The nineteenth-century German scholar Weber compared it to a dense Indian forest in which the traveller has to cut his own path. But readers who are patient will find wonderful pictures in this forest, among them a parrot’s nest, a band of hunters and the break of day.'],
         points: [
           { text: 'An old saying calls prose the touchstone of poets, because no metre is there to help.', evidence: 'documented' },
           { text: 'He describes the parrot, the hunters and the forest like someone who has looked for a long time.', evidence: 'inferred' },
@@ -2790,7 +2807,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Śiva, the Buddha and many teachers',
+        headline: 'Śiva, the Buddha and many teachers', prose: ['Bāṇa was a devotee of Śiva, but he looked at other paths with respect as well. In the Harṣacarita he describes the forest hermitage of a Buddhist teacher named Divākaramitra. People who follow many different schools of thought sit there side by side, studying and discussing.', 'The description may be somewhat idealised. Even so, it shows that people of that time found something beautiful in the idea that those who disagree can learn together.'],
         points: [
           { text: 'Bāṇa was devoted to Śiva. In the Harṣacarita he also describes a forest hermitage of the Buddhist Divākaramitra, where people of many schools study side by side.', evidence: 'documented' },
         ],
@@ -2799,13 +2816,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'A village by the Śoṇa',
+        headline: 'A village by the Śoṇa', prose: ['Bāṇa says that his village was near the river Śoṇa, today’s Son. The river flows through Madhya Pradesh and joins the Ganga in Bihar. Prītikūṭa is therefore believed to have been in Bihar, but the exact place has not been settled.', 'After he left this village he travelled widely in northern India. This is why the village, the forest, the army camp and the palace all appear in his writing in equally fine detail.'],
         points: [
           { text: 'He places his village near the river Śoṇa, in today’s Bihar. The exact spot is not agreed.', evidence: 'debated' },
         ],
       },
     ],
     chain: {
+      text: 'Verse received all the honour, and prose was not thought to be very important. At this time a young man who had lived among people of every kind found the support of a king. He brought all the riches of poetry into prose, and he gave himself a place in his writing too. As a result historians gained a witness from the seventh century, and Marathi gained its word for the novel. Whenever Marathi readers pick up a kādambarī today, they use the title of Bāṇa’s book without thinking about it.',
       pressures: [
         'Verse had all the honour, and prose very little',
         'A youth spent among people of every kind',
@@ -2870,30 +2888,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'kavya-poets/mahakavya': {
     hook: 'A verse of thirty-two syllables that reads the same from left, right, top and bottom, and still makes sense. Bhāravi wrote it some fourteen centuries ago. Try it in every direction.',
+    intro: {
+      title: 'Who were Bhāravi, Māgha and Śrīharṣa?',
+      paras: [
+        'Many great poems were written in Sanskrit after Kālidāsa. Three of them became the most famous: Bhāravi’s Kirātārjunīya, Māgha’s Śiśupālavadha and Śrīharṣa’s Naiṣadhīyacarita. Together with two poems by Kālidāsa they are counted as the five great poems of Sanskrit.',
+        'The three poets lived at different times, but all of them faced the same question. What new thing could be written after Kālidāsa? They turned language itself into an adventure. They composed verses that can be read in several directions, lines built from a single consonant, and words that carry two meanings at once.',
+        'Is such poetry real art, or is it only a game with words? People argued about this at the time, and they still do. On this page you can try to read one of these verses yourself and then make up your own mind.',
+      ],
+    },
     story: [
       {
         figure: 'climb',
         label: 'The problem',
         title: 'What do you do after Kālidāsa?',
-        body: 'Every poet who came later faced the same mountain. Kālidāsa had already told the great stories, and with a light touch. To copy him was pointless. If you wanted to be noticed at court, you had to be able to do something that he had not done.',
+        body: 'Kālidāsa had told the great stories with such ease and beauty that he must have seemed like a high mountain to every poet who came after him. There was no point in imitating him. A poet who wanted to be noticed at court had to do something that Kālidāsa had not done. If the story was already familiar, the language itself could be made to astonish.',
       },
       {
         figure: 'court',
         label: 'The people',
         title: 'Three poets, three answers',
-        body: 'Bhāravi chose weight: strong arguments and lines that people still quote. Māgha set out to beat him on his own ground. Five hundred years later Śrīharṣa, poet and philosopher, filled the love story of Nala and Damayantī with so much learning that scholars needed help to read it.',
+        body: 'Bhāravi chose an episode from the Mahābhārata. In it Arjuna fights with Śiva, who has taken the form of a kirāta, a mountain hunter, and wins a divine weapon from him. Māgha took up the story of the conflict between Kṛṣṇa and Śiśupāla. Śrīharṣa, who lived in the twelfth century, was both a poet and a philosopher. He chose the love story of Nala and Damayantī, and he filled it with so much learning that even scholars needed a commentary to read it.',
       },
       {
         figure: 'polygon',
         label: 'The new idea',
         title: 'Turn language into a feat',
-        body: 'In their battle cantos the words themselves perform. Bhāravi has a verse with almost nothing but the letter n. Māgha gives each quarter of a verse a consonant of its own. Śrīharṣa’s Damayantī meets five men who all look like Nala, and hears verses that fit both the god and the man.',
+        body: 'In the battle cantos of these poems the words themselves seem to perform feats. One verse by Bhāravi has almost no consonant except n, and yet it has a meaning. Māgha wrote a verse in which each quarter uses only one consonant. In Śrīharṣa’s poem Damayantī sees five men before her who all look like Nala, although four of them are gods. The verses that she hears at that moment can be understood of the god and of Nala alike.',
       },
       {
         figure: 'scales',
         label: 'What happened next',
         title: 'Admired, taught and argued about',
-        body: 'Together with Kālidāsa’s two epics, these three became the five great poems that every student had to master. Mallinātha wrote commentaries on them all. But critics have asked ever since whether a poem should make us feel, or make us gasp.',
+        body: 'These three poems and the two by Kālidāsa became part of the regular course of Sanskrit study. Students learned them for centuries, and Mallinātha made the way easier by writing commentaries on all five. One question, however, has remained with the critics ever since. Should a poem make us feel something, or is it enough if it amazes us?',
       },
     ],
     forces: [
@@ -2901,7 +2927,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and courts',
         weight: 3,
-        headline: 'War councils in verse',
+        headline: 'War councils in verse', prose: ['Bhāravi’s poem begins with a political debate. Draupadī and Bhīma want war at once, while Yudhiṣṭhira wants to wait for the right time. The arguments on both sides are so strong that we feel as if we were sitting in a royal council. Listeners at court must have enjoyed this very much.', 'Māgha and Śrīharṣa were both close to royal power. Māgha tells us that his grandfather was the minister of a king. An inscription of 625 CE at Vasantgadh in Rajasthan mentions a King Varmalāta, who is thought to be the same man. Śrīharṣa lived in the twelfth century at the court of the Gāhaḍavāla kings of Kanauj.'],
         points: [
           { text: 'Bhāravi’s first cantos are a debate on policy. Draupadī and Bhīma want war at once, and Yudhiṣṭhira wants to wait.', evidence: 'documented' },
           { text: 'Māgha says that his grandfather was minister to a king. An inscription of 625 from Vasantgadh in Rajasthan names a King Varmalāta, probably the same one.', evidence: 'debated' },
@@ -2912,7 +2938,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Reward and rivalry',
         weight: 2,
-        headline: 'A contest with prizes',
+        headline: 'A contest with prizes', prose: ['Śrīharṣa says with pride that the king of Kanauj gave him two betel leaves and a seat. This may seem a small thing to us. In those days, however, it was a mark of great respect to be honoured in this way before the whole court.', 'There were many poets at a court, and they competed for the attention of the king. A poet who could write a verse that nobody else was able to write must have become well known, and he was probably rewarded for it. Behind these feats of language, then, there was art, but there was also the need to earn a living.'],
         points: [
           { text: 'Śrīharṣa says proudly that the king of Kanauj gave him two betel leaves and a seat, both marks of high honour.', evidence: 'documented' },
           { text: 'Such feats probably paid. A verse that nobody else could write was a poet’s best advertisement.', evidence: 'inferred' },
@@ -2922,7 +2948,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Readers and society',
         weight: 2,
-        headline: 'Poetry for the trained few',
+        headline: 'Poetry for the trained few', prose: ['To understand these poems a reader had to know grammar, logic, mythology and the study of love. They were therefore meant for a small number of educated people. Most people would never have been able to read them.', 'Even so, some of their lines found their way into everyday speech. Many people know the Sanskrit saying that we should do nothing in haste, because thoughtlessness is the root of trouble. It comes from Bhāravi’s Kirātārjunīya.'],
         points: [
           { text: 'These poems assume grammar, logic, myth and the science of love. Most people could never have read them.', evidence: 'documented' },
           { text: 'Yet single lines became everyday sayings. “Do nothing in haste; thoughtlessness is the root of trouble” is Bhāravi’s.', evidence: 'documented' },
@@ -2932,7 +2958,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Language as a science',
         weight: 3,
-        headline: 'Grammar pushed to its limits',
+        headline: 'Grammar pushed to its limits', prose: ['Why do such games work so well in Sanskrit? The reason lies in the language itself. Sanskrit has many words for the same thing, and it also has old words of only one syllable. The order of the words can be changed quite freely too. This makes it possible to write a meaningful line with a single consonant.', 'These patterns were also studied systematically. Daṇḍin explains that a verse that stays the same in whichever direction it is read is called sarvatobhadra, “good on every side”. Śrīharṣa also wrote a very difficult book of philosophy, and the influence of logic can be seen everywhere in his poem.'],
         points: [
           { text: 'Sanskrit has many synonyms and old one-syllable words. Only with these could a verse of one consonant mean anything.', evidence: 'documented' },
           { text: 'Śrīharṣa also wrote a hard book of philosophy, and logic runs all through his poem.', evidence: 'documented' },
@@ -2943,7 +2969,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 2,
-        headline: 'Each god has a poem',
+        headline: 'Each god has a poem', prose: ['In Bhāravi’s poem Arjuna practises austerities and wins the grace of Śiva, and so the poem glorifies Śiva. Māgha, on the other hand, sang of the greatness of Kṛṣṇa.', 'In many ways Māgha’s poem looks like an answer to Bhāravi’s. It is therefore often said that his choice of Kṛṣṇa instead of Śiva was also a part of this rivalry. It was a rivalry of art and not of hatred.'],
         points: [
           { text: 'Bhāravi’s hero wins the favour of Śiva. Māgha answers with a poem in praise of Kṛṣṇa.', evidence: 'documented' },
           { text: 'It is often suggested that this too was part of Māgha’s rivalry with Bhāravi.', evidence: 'inferred' },
@@ -2953,7 +2979,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'From the south to Gujarat and Kanauj',
+        headline: 'From the south to Gujarat and Kanauj', prose: ['The three poets came from three different parts of India. Tradition connects Bhāravi with the south, and the earliest mention of him is also found there, in the Aihole inscription in Karnataka. Māgha came from the region of Bhīnmāl, which lies near today’s border between Rajasthan and Gujarat. Śrīharṣa lived in the north, at Kanauj.', 'Hundreds of miles and hundreds of years lay between them. Yet the later poets knew the work of those who had come before and answered it in their own poems. Sanskrit made such a conversation possible.'],
         points: [
           { text: 'Bhāravi is linked by tradition with the south. The earliest mention of him is in the Aihole inscription in Karnataka.', evidence: 'debated' },
           { text: 'Māgha came from the region of Bhīnmāl, on today’s border of Rajasthan and Gujarat.', evidence: 'documented' },
@@ -2961,6 +2987,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'These poems grew out of three things: the long shadow of Kālidāsa, the competition at court, and a language that gave plenty of room for play. When the story was already known, the poets turned the language into the adventure. It is true that cleverness sometimes wins over feeling. But such verses make up only a small part of these poems. In the rest we find pictures of the dawn, of quarrels and of people that can be enjoyed without solving any puzzle.',
       pressures: [
         'The long shadow of Kālidāsa',
         'Courts where poets competed in public',
