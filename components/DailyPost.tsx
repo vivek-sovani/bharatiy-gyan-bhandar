@@ -3,12 +3,10 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Glyph } from './Ornaments';
+import { Bubble, SITE_URL, copyText, fmtDate, isoToday } from './DailyShared';
 import { COMPLETE_PATH_ID } from '@/lib/journeys-data';
 import { DAILY_LENGTH, buildWhatsAppMessage, planSteps } from '@/lib/daily-plan';
 import { buildIntroMessage } from '@/lib/daily-intro';
-
-// Links in a posted message must always point at the live site, whatever the local base path is.
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://vivek-sovani.github.io/bharatiy-gyan-bhandar';
 
 const KEY = 'bgb-daily-progress';
 const INTRO_KEY = 'bgb-daily-intro';
@@ -17,32 +15,6 @@ const INTRO_KEY = 'bgb-daily-intro';
 // The sequence moves only when a post is marked as sent, so a missed day changes nothing.
 type Progress = { next: number; log: Record<number, string> };
 const EMPTY: Progress = { next: 0, log: {} };
-
-const isoToday = () => {
-  const d = new Date();
-  const p = (n: number) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
-};
-
-const fmtDate = (iso: string) =>
-  new Date(`${iso}T00:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
-
-// WhatsApp formats *text* as bold and _text_ as italic; show the same in the preview.
-function Bubble({ text }: { text: string }) {
-  return (
-    <div className="dp-bubble">
-      {text.split('\n').map((line, i) => (
-        <p key={i}>
-          {line.split(/(\*[^*]+\*|(?<![\w/])_[^_]+_(?![\w/]))/g).map((seg, j) =>
-            seg.startsWith('*') && seg.endsWith('*') && seg.length > 1 ? <strong key={j}>{seg.slice(1, -1)}</strong>
-              : seg.startsWith('_') && seg.endsWith('_') && seg.length > 1 ? <em key={j}>{seg.slice(1, -1)}</em>
-              : seg,
-          )}
-        </p>
-      ))}
-    </div>
-  );
-}
 
 export default function DailyPost() {
   const [prog, setProg] = useState<Progress | null>(null);
@@ -83,16 +55,7 @@ export default function DailyPost() {
   const introMessage = useMemo(() => buildIntroMessage(SITE_URL), []);
 
   const copy = useCallback(async (text: string, which: 'day' | 'intro') => {
-    try {
-      await navigator.clipboard.writeText(text);
-    } catch {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      ta.remove();
-    }
+    await copyText(text);
     setCopied(which);
     window.setTimeout(() => setCopied(null), 2200);
   }, []);
@@ -140,6 +103,9 @@ export default function DailyPost() {
         <p className="vx-lede">
           One short reading per post, in Marathi and English, with a single link that opens straight into the reading path.
           The sequence moves on only when you mark a post as sent, so a missed day never skips a reading.
+        </p>
+        <p className="dp-last">
+          For days 70 to 100 there is also a shorter version: <Link className="dp-link" href="/daily/questions/">a question in the morning, the answer in the evening</Link>.
         </p>
 
         <div className="dp-intro">
