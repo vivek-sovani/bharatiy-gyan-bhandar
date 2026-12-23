@@ -111,7 +111,6 @@ export default function QuestionBank() {
         <div className="dp-meta">
           <span className="dp-day">{isNext ? 'Your next question' : 'Previewing'} · Day {entry.day}</span>
           <span>{bankStep(entry.day).title}</span>
-          <span>{bankStep(entry.day).minutes} min read</span>
         </div>
         {finished && view === null && (
           <p className="dp-preview-note">You have posted the whole bank. Pick any day below to send it again.</p>

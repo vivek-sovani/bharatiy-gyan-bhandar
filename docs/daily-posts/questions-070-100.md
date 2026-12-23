@@ -33,7 +33,7 @@ Evening, Marathi
 
 नोकरांना आजारपणात पाऊण पगार आणि म्हातारपणी पेन्शन, हेही यात आहे. आणि चक्क बंदुकांचं वर्णनसुद्धा! मग हा ग्रंथ नेमका किती जुना?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/arthashastra/shukra/?j=complete-path&s=69
 ```
 
@@ -64,7 +64,7 @@ Twelve go to the treasury, six to the army, and only one to the king. He too is 
 
 It also promises sick pay and a pension. And it describes guns! So how old can this book really be?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/arthashastra/shukra/?j=complete-path&s=69
 ```
 
@@ -99,7 +99,7 @@ Evening, Marathi
 
 पण मग मनुस्मृती सगळ्यांना एकाच तराजूत तोलते का? नाही. चोरी केली, तर ब्राह्मणाला शूद्रापेक्षा *जास्त* दोष. आणि अपमान केला तर?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/arthashastra/manu-raja/?j=complete-path&s=70
 ```
 
@@ -130,7 +130,7 @@ The more power you hold, the more your wrongdoing costs.
 
 So does the Manusmṛti weigh everyone on the same scale? No. For theft, a Brahmin bears *more* guilt than a Śūdra. And for an insult?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/arthashastra/manu-raja/?j=complete-path&s=70
 ```
 
@@ -165,7 +165,7 @@ Evening, Marathi
 
 १८८३ मध्ये त्याचं इंग्रजी भाषांतर झालं, आणि नाव झालं रिचर्ड बर्टनचं. पण भाषांतराचं खरं काम कोणी केलं होतं?
 
-👉 उत्तर इथे वाचा (५ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/?j=complete-path&s=71
 ```
 
@@ -196,7 +196,7 @@ The big early books were lost and Vātsyāyana’s short one survived. Much of i
 
 The English translation of 1883 made Richard Burton famous. But who really did most of the translating?
 
-👉 Find out here (5 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/?j=complete-path&s=71
 ```
 
@@ -231,7 +231,7 @@ Evening, Marathi
 
 पोपटाचा तास संपला. मग संध्याकाळपर्यंत हा माणूस काय काय करायचा?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/kamasutra/?j=complete-path&s=72
 ```
 
@@ -262,7 +262,7 @@ And where do we read this? In the *Kāmasūtra*! It calls such a cultured city m
 
 The parrot’s lesson is over. How did he fill the rest of the day, until evening?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/kamasutra/?j=complete-path&s=72
 ```
 
@@ -297,7 +297,7 @@ Evening, Marathi
 
 या लिपीत *तुमचं* नाव कसं दिसेल? पानावर लिहून पाहा, आणि ग्रुपवर पाठवा. बाकीचे ओळखतील का?
 
-👉 इथे करून पाहा (६ मिनिटं):
+👉 इथे करून पाहा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/jayamangala/?j=complete-path&s=73
 ```
 
@@ -328,7 +328,7 @@ m becomes n, n becomes m, l becomes s and p becomes t. ‘Secret writing’ is o
 
 How would *your* name look in code? Try it on the page and post it in the group. Can the others read it?
 
-👉 Try it here (6 min read):
+👉 Try it here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kamashastra/jayamangala/?j=complete-path&s=73
 ```
 
@@ -363,7 +363,7 @@ Evening, Marathi
 
 कालिदासांचं शाकुंतल वाचून जर्मन महाकवी गटे भारावून गेला. पण त्याच्या प्रसिद्ध ‘फाउस्ट’ नाटकावरही त्याची छाप आहे का?
 
-👉 उत्तर इथे वाचा (५ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/?j=complete-path&s=74
 ```
 
@@ -394,7 +394,7 @@ Not one word about shyness or joy, and yet we know everything. That is *kāvya*,
 
 The great German poet Goethe was enchanted by Kālidāsa’s Śakuntalā. Did it also leave its mark on his famous Faust?
 
-👉 Find out here (5 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/?j=complete-path&s=74
 ```
 
@@ -429,7 +429,7 @@ Evening, Marathi
 
 थांबा! मग *रामायण आणि महाभारत* ही महाकाव्यं नाहीत का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/mahakavya/?j=complete-path&s=75
 ```
 
@@ -460,7 +460,7 @@ Faraway countries kept what was lost at home. Aśvaghoṣa’s poems are the old
 
 But wait! What about the *Rāmāyaṇa and the Mahābhārata*? Are they not mahākāvyas?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/mahakavya/?j=complete-path&s=75
 ```
 
@@ -495,7 +495,7 @@ Evening, Marathi
 
 संस्कृत नाटकांत दुःख भरपूर असतं, पण शेवट बहुधा गोडच होतो. याला एक प्रसिद्ध अपवाद आहे. कोणता?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/natya/?j=complete-path&s=76
 ```
 
@@ -526,7 +526,7 @@ People argued for a long time over whether peace is a rasa at all. Abhinavagupta
 
 Sanskrit plays are full of sorrow, but they nearly always end happily. There is one famous exception. Which?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/natya/?j=complete-path&s=76
 ```
 
@@ -561,7 +561,7 @@ Evening, Marathi
 
 ढगाचा प्रवास सुरू होतो *रामगिरीवरून*. ते नागपूरजवळचं आपलं रामटेकच का? की दुसरं कुठलं ठिकाण?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/khanda/?j=complete-path&s=77
 ```
 
@@ -592,7 +592,7 @@ Kālidāsa writes of Ujjayinī with such love that many people believe it was hi
 
 The cloud sets out from *Rāmagiri*. Is that Ramtek near Nagpur, or somewhere else altogether?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/khanda/?j=complete-path&s=77
 ```
 
@@ -627,7 +627,7 @@ Evening, Marathi
 
 पहिल्या भागात एक कपटी कोल्हा सिंह आणि बैल यांची मैत्री तोडतो. शेवटी त्याला शिक्षा होते, की तोच जिंकतो?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/katha/?j=complete-path&s=78
 ```
 
@@ -658,7 +658,7 @@ Viṣṇuśarman is said to have taught three princes statecraft with these stor
 
 In the first book a scheming jackal breaks up the friendship of a lion and a bull. Is he punished in the end, or does he win?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya/katha/?j=complete-path&s=78
 ```
 
@@ -693,7 +693,7 @@ Evening, Marathi
 
 बसलेली फांदीच तोडणारा मूर्ख मुलगा पुढे महाकवी कालिदास झाला, ही गोष्ट आपण ऐकली आहे. ती खरी का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/?j=complete-path&s=79
 ```
 
@@ -724,7 +724,7 @@ As a princess walks past her suitors, each king’s face lights up and then fall
 
 We have all heard that Kālidāsa was once a fool who sawed off the branch he was sitting on. Is it true?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/?j=complete-path&s=79
 ```
 
@@ -759,7 +759,7 @@ Evening, Marathi
 
 पण शापच नव्हता, तर राजाने शकुंतलेला नाकारलं का? आणि तेव्हा ती गप्प बसली का? दोन्ही गोष्टी शेजारी शेजारी पाहा.
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/kalidasa/?j=complete-path&s=80
 ```
 
@@ -790,7 +790,7 @@ The Mahābhārata has no ring, and no curse of Durvāsas either. The ring became
 
 But if there was no curse, why did the king deny Śakuntalā? And did she stay silent? See the two stories side by side.
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/kalidasa/?j=complete-path&s=80
 ```
 
@@ -825,7 +825,7 @@ Evening, Marathi
 
 पण मायेने दिलेले हेच दागिने पुढे न्यायालयात *खुनाचा पुरावा* ठरतात! एका निरपराध माणसाला फाशी होणार... पुढे काय होतं?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/dramatists/?j=complete-path&s=81
 ```
 
@@ -856,7 +856,7 @@ The boy was crying because the neighbour’s child had a cart of gold. Vasantase
 
 But in court those same jewels become *evidence of murder*! An innocent man is about to be put to death... What happens next?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/dramatists/?j=complete-path&s=81
 ```
 
@@ -891,7 +891,7 @@ Evening, Marathi
 
 मग ही जगातली *पहिली* कादंबरी म्हणायची का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/bana/?j=complete-path&s=82
 ```
 
@@ -922,7 +922,7 @@ Kādambarī is the heroine of a book by *Bāṇabhaṭṭa*, and its title. He d
 
 So was this the *first* novel in the world?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/bana/?j=complete-path&s=82
 ```
 
@@ -954,7 +954,7 @@ Evening, Marathi
 
 आपलं वाक्य दोन दिशांनी वाचता येतं. चौदाशे वर्षांपूर्वी *भारवींनी* असा श्लोक लिहिला, जो *डावीकडून, उजवीकडून, वरून आणि खालून* सारखाच वाचता येतो. खोटं वाटतं? स्वतः वाचून पाहा.
 
-👉 श्लोक इथे पाहा (६ मिनिटं):
+👉 श्लोक इथे पाहा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/mahakavya/?j=complete-path&s=83
 ```
 
@@ -982,7 +982,7 @@ Ignore the spaces, and it is the same from both ends.
 
 Ours works in two directions. Fourteen centuries ago *Bhāravi* wrote a verse that reads the same from *left, right, top and bottom*. Hard to believe? Try it yourself.
 
-👉 See the verse here (6 min read):
+👉 See the verse here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/mahakavya/?j=complete-path&s=83
 ```
 
@@ -1014,7 +1014,7 @@ Evening, Marathi
 
 तुम्ही एक वाक्य बोललात. तेराशे वर्षांपूर्वी *दंडी* या कवीने अशी *एक अख्खी गोष्ट* लिहिली! कारण ती सांगणाऱ्या तरुणाला ओठ मिटले की दुखायचं. काय झालं होतं त्याच्या ओठांना?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/dandin/?j=complete-path&s=84
 ```
 
@@ -1042,7 +1042,7 @@ You cannot say p, b or m without closing your lips, and each of the others has a
 
 You managed one sentence. Thirteen hundred years ago the poet *Daṇḍin* wrote *a whole story* that way, because it hurt the young man telling it to close his lips. What had happened to them?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/dandin/?j=complete-path&s=84
 ```
 
@@ -1077,7 +1077,7 @@ Evening, Marathi
 
 पण असं काय होतं त्या ओळीत, की जयदेवांना ती लिहायचं धाडस होईना?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/jayadeva/?j=complete-path&s=85
 ```
 
@@ -1108,7 +1108,7 @@ The line that the poet was too shy to write, God came and wrote himself. So the 
 
 But what was in that line, that Jayadeva did not dare to write it?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/kavya-poets/jayadeva/?j=complete-path&s=85
 ```
 
@@ -1143,7 +1143,7 @@ Evening, Marathi
 
 सगळे देवाची लेकरं, असं या संतांनी गायलं. मग त्यामुळे समाजातला *जातिभेद* संपला का?
 
-👉 उत्तर इथे वाचा (५ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/?j=complete-path&s=86
 ```
 
@@ -1174,7 +1174,7 @@ Sāvatā was a gardener, and the garden was his temple. Nāmdev found God in his
 
 All are equal before God, these saints sang. Did that put an end to *caste*?
 
-👉 Find out here (5 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/?j=complete-path&s=86
 ```
 
@@ -1209,7 +1209,7 @@ Evening, Marathi
 
 पण ओसरीवर दिवाच नव्हता. मग इतक्या काळोखात त्यांना तो *दिसला* कसा?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/alvars/?j=complete-path&s=87
 ```
 
@@ -1240,7 +1240,7 @@ The three were the first *Āḻvārs*, the twelve Tamil poet-saints who sang to 
 
 But there was no lamp on that porch. So how did they manage to *see* him in the dark?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/alvars/?j=complete-path&s=87
 ```
 
@@ -1275,7 +1275,7 @@ Evening, Marathi
 
 त्याच दिवशी राजाच्या भव्य दगडी मंदिराचीही प्रतिष्ठा होती. मग शिव कोणाकडे गेले? आणि राजाला ते कळलं कसं?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/nayanars/?j=complete-path&s=88
 ```
 
@@ -1306,7 +1306,7 @@ Every day he closed his eyes and laid stone upon stone, and then he fixed a day 
 
 The king’s great stone temple was to be consecrated on that very day. Which one did Śiva visit? And how did the king find out?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/nayanars/?j=complete-path&s=88
 ```
 
@@ -1341,7 +1341,7 @@ Evening, Marathi
 
 त्या शहराचं वर्णन म्हणजे तिथे काय काय *नाही*, याची यादीच आहे. दुःखाशिवाय आणखी काय नव्हतं तिथे?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/sants/?j=complete-path&s=89
 ```
 
@@ -1372,7 +1372,7 @@ Did you think of a begum? 😄 It is *be-gam*: gam is sorrow, and be-gam is “w
 
 He describes the city mostly by what is *not* there. Besides sorrow, what else was missing?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/sants/?j=complete-path&s=89
 ```
 
@@ -1407,7 +1407,7 @@ Evening, Marathi
 
 आपल्याला वाटतं, वारी ज्ञानेश्वरांनी सुरू केली. खरंच का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/gaudiya/?j=complete-path&s=90
 ```
 
@@ -1438,7 +1438,7 @@ It is *Māulī’s horse*, Māulī being the loving name, “mother”, for Jñ�
 
 Many of us think that Jñāneśvar began this walk. Did he?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/bhakti/gaudiya/?j=complete-path&s=90
 ```
 
@@ -1473,7 +1473,7 @@ Evening, Marathi
 
 पण पुढे कधी मूर्ती भंगली, तर? तिच्यातल्या देवाचं काय करायचं, याचंही उत्तर या ग्रंथांत आहे.
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/?j=complete-path&s=91
 ```
 
@@ -1504,7 +1504,7 @@ The deity’s first glance falls on itself! The *Āgamas* describe each step by 
 
 And if the image is badly broken one day? The texts also say what must happen to the god who lives in it.
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/?j=complete-path&s=91
 ```
 
@@ -1539,7 +1539,7 @@ Evening, Marathi
 
 शैव म्हणतात, आपण सगळे दावणीला बांधलेल्या गाईसारखे आहोत. पण ती *दोरी सोडवतो कोण?* यावर ते हजार वर्षं वाद घालत राहिले. पाच उत्तरं ऐका.
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/shaiva/?j=complete-path&s=92
 ```
 
@@ -1570,7 +1570,7 @@ Why? So that people would laugh and insult them. Whoever insults you without cau
 
 We are all like a cow tied to a post, say the Śaivas. But *who unties the rope?* They argued over that for a thousand years. Hear five answers.
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/shaiva/?j=complete-path&s=92
 ```
 
@@ -1605,7 +1605,7 @@ Evening, Marathi
 
 देव वैकुंठात आहे, हृदयातही आहे. मग तो *मूर्तीत* कशाला येतो? एका तमिळ आचार्यांनी याचं उत्तर तहानेच्या गोष्टीने दिलं.
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/vaishnava/?j=complete-path&s=93
 ```
 
@@ -1636,7 +1636,7 @@ His name was Heliodorus. In the inscription he calls himself a *bhāgavata*, a d
 
 God is in heaven, and also in the heart. Then why would he live in an *image*? A Tamil teacher answered with a story about thirst.
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/vaishnava/?j=complete-path&s=93
 ```
 
@@ -1671,7 +1671,7 @@ Evening, Marathi
 
 म्हणजे हे चित्र घाबरवण्यासाठी नाही, वाचण्यासाठी आहे. मग तिची *बाहेर आलेली जीभ* काय सांगते?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/shakta/?j=complete-path&s=94
 ```
 
@@ -1702,7 +1702,7 @@ All words are made of letters, and the whole world is spoken in words. She wears
 
 So the picture is not there to scare us. It is there to be read. Then what does her *tongue* say?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/agamas/shakta/?j=complete-path&s=94
 ```
 
@@ -1737,7 +1737,7 @@ Evening, Marathi
 
 "हे गुप्त ठेवा," असं हे ग्रंथ सारखं बजावतात. मग आज ते सगळे *इंटरनेटवर* कसे? गुपित फुटलं का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/?j=complete-path&s=95
 ```
 
@@ -1768,7 +1768,7 @@ We have this knowledge because the Goddess asked, the texts say. There is no sha
 
 “Keep this secret,” the books warn again and again. Then why are they all on the *internet* today? Is the secret out?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/?j=complete-path&s=95
 ```
 
@@ -1805,7 +1805,7 @@ Evening, Marathi
 
 ही सूत्रं श्रीनगरजवळच्या एका मोठ्या *खडकावर* कोरलेली सापडली, असं सांगतात. खरंच का?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/shiva-sutra/?j=complete-path&s=96
 ```
 
@@ -1838,7 +1838,7 @@ Evening, English
 
 People say these sūtras were found carved on a great *rock* near Srinagar. Were they really?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/shiva-sutra/?j=complete-path&s=96
 ```
 
@@ -1873,7 +1873,7 @@ Evening, Marathi
 
 म्हणजे ध्यान करायचं, तर आधी *रागवायला* हवं का? 😄
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/spanda/?j=complete-path&s=97
 ```
 
@@ -1904,7 +1904,7 @@ In that instant, the text says, you can feel the living pulse beneath your thoug
 
 So must we get *angry* before we can meditate? 😄
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/spanda/?j=complete-path&s=97
 ```
 
@@ -1939,7 +1939,7 @@ Evening, Marathi
 
 यासाठी आसन नको, मंदिर नको. सकाळी जाग येण्यापासून रात्री झोप लागेपर्यंत अशी आणखी कोणती दारं आपल्या *साध्या दिवसात* आहेत?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/vijnana-bhairava/?j=complete-path&s=98
 ```
 
@@ -1970,7 +1970,7 @@ Can you think of anything else while you sneeze? No! Catch that very moment, say
 
 No cushion needed, and no temple. From waking up to falling asleep, what other doors are hidden in an *ordinary day*?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/vijnana-bhairava/?j=complete-path&s=98
 ```
 
@@ -2005,7 +2005,7 @@ Evening, Marathi
 
 याच परंपरेतले महान *अभिनवगुप्त* बाराशे शिष्यांसह एका गुहेत गेले, आणि परत आलेच नाहीत, असं काश्मीरमध्ये सांगतात. खरं काय?
 
-👉 उत्तर इथे वाचा (६ मिनिटं):
+👉 उत्तर इथे वाचा:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/pratyabhijna/?j=complete-path&s=99
 ```
 
@@ -2036,6 +2036,6 @@ The glasses are our example, but the thought is his. Liberation is not something
 
 People in Kashmir say that the great *Abhinavagupta*, of this same school, walked into a cave with 1,200 pupils and never came out. Is it true?
 
-👉 Find out here (6 min read):
+👉 Find out here:
 https://vivek-sovani.github.io/bharatiy-gyan-bhandar/tantra-texts/pratyabhijna/?j=complete-path&s=99
 ```

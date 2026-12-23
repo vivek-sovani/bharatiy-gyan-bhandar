@@ -589,7 +589,6 @@ export function buildBankMessage(d: BankDay, slot: BankSlot, lang: BankLang, sit
       t.close ?? (mr ? 'तुमचा अंदाज आकड्याने कळवा. गूगल न करता! 😊\nउत्तर आज संध्याकाळी.' : 'Reply with a number. No Googling! 😊\nAnswer this evening.'),
     ].join('\n');
   }
-  const minutes = bankStep(d.day).minutes;
   return [
     `✅ *${mr ? 'उत्तर' : 'Answer'}: ${KEYCAPS[d.answer - 1]} ${t.options[d.answer - 1]}*`,
     '',
@@ -597,7 +596,7 @@ export function buildBankMessage(d: BankDay, slot: BankSlot, lang: BankLang, sit
     '',
     t.tease,
     '',
-    mr ? `👉 ${t.cta ?? 'उत्तर इथे वाचा'} (${toDeva(minutes)} मिनिटं):` : `👉 ${t.cta ?? 'Find out here'} (${minutes} min read):`,
+    mr ? `👉 ${t.cta ?? 'उत्तर इथे वाचा'}:` : `👉 ${t.cta ?? 'Find out here'}:`,
     `${siteUrl}${bankPath(d.day)}`,
   ].join('\n');
 }

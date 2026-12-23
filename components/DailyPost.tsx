@@ -143,7 +143,6 @@ export default function DailyPost() {
         <div className="dp-meta">
           <span className="dp-day">{isNext ? 'Your next post' : 'Previewing'} · Day {index + 1} of {DAILY_LENGTH}</span>
           {round > 1 && <span>Round {round}</span>}
-          <span>{step.minutes} min read</span>
         </div>
         {!isNext && (
           <p className="dp-preview-note">
@@ -200,7 +199,6 @@ export default function DailyPost() {
                       <span className="dp-s-n">{postedOn ? '✓' : skipped ? '–' : i + 1}</span>
                       <span className="dp-s-t">{s.title}</span>
                       <span className="dp-s-d">{postedOn ? fmtDate(postedOn) : skipped ? 'skipped' : abs === prog.next ? 'next' : ''}</span>
-                      <span className="dp-s-m">{s.minutes} min</span>
                     </button>
                   </li>
                 );
