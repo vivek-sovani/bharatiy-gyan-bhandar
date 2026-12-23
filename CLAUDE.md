@@ -86,6 +86,9 @@ cd android && ./gradlew bundleRelease
 - No comments unless WHY is non-obvious
 - No Tailwind classes, no inline style objects for layout (use CSS vars for dynamic values)
 
+### Reading times
+- `npm run build` measures every page and rewrites `lib/reading-minutes.json` — commit it with the text change; never type minutes by hand
+
 ---
 
 ## Section IDs (the 28 corpus sections)
