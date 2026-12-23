@@ -5,208 +5,268 @@ export const POSTS_3: DailyPosts = {
   '/lifestyle/ritucharya/': {
     mr: {
       title: 'ऋतुचर्या',
-      tagline: 'वर्षाचे सहा ऋतू, आणि प्रत्येकासाठी वेगळा आहार.',
-      body: `आपण वर्षाचे चार ऋतू मानतो. भारतीय परंपरा सहा मानते. वसंत, ग्रीष्म, वर्षा, शरद, हेमंत आणि शिशिर. प्रत्येक ऋतू साधारण दोन महिन्यांचा.
+      tagline: 'चार नाही, सहा ऋतू!',
+      body: `जगात बहुतेक ठिकाणी चार ऋतू. आपल्याकडे *सहा!* पटापट नावं घ्या बरं … 🤔
 
-आयुर्वेदाचा विचार असा की ऋतू बदलला की शरीरही बदलतं. म्हणून आहार-विहारही बदलावा. उन्हाळ्यात थंड, हलकं आणि गोड फळांचं सेवन. पावसात पचायला हलकं, गरम आणि थोडं तूप-मसालेदार. थंडीत ताकद देणारे जड पदार्थ, डिंक-तिळाचे लाडू.
+🌸 *वसंत:* सगळं फुलतं, नाकही वाहतं. थोडं कडू खा.
+☀️ *ग्रीष्म:* सूर्य ताकद ओढतो. ताक, पन्हं, आणि दुपारची झोप *चालते!* 😴
+🌧️ *वर्षा:* पोट मंद. गरम, ताजं, बेताचं.
+🌕 *शरद:* आभाळ मोकळं, ऊन चटके देतं. चांदण्यात बसा.
+🌾 *हेमंत:* भूक जोरात! दूध, तीळ, लाडू.
+❄️ *शिशिर:* कोरडी थंडी. तिळगूळ घ्या …
 
-यातला एक छान दाखला पाहा. वसंत ऋतूच्या सुरुवातीला गुढीपाडव्याला कडुनिंबाची पानं गुळासोबत खाण्याची प्रथा आहे. वसंतात कफ वितळतो, म्हणून त्याआधी कडू चव घ्यावी, हा ऋतुचर्येचा नियम. आपण परंपरा म्हणून करतो, पण त्यामागे ऋतूचं गणित आहे.
+मे महिन्यात डिंकाचे लाडू का नकोसे वाटतात, कळलं? 😄
 
-आणखी एक नियम: ऋतू बदलताना, म्हणजे *ऋतुसंधी*च्या पंधरा दिवसांत, आहार हळूहळू बदलावा. एकदम नाही.`,
-      thought: 'तुमच्या घरात कोणता पदार्थ फक्त एकाच ऋतूत केला जातो, आणि आजीला त्यामागचं कारण माहीत होतं का?',
+आणि एक सुंदर नियम: ऋतू बदलताना *चौदा दिवस* घ्या. जुनं हळूहळू सोडा, नवं हळूहळू धरा.
+
+फक्त खाण्यालाच नाही, *सगळ्याच बदलांना* हा नियम छान आहे ना? 🌱`,
+      thought: 'तुमच्या घरात या ऋतूत हमखास होणारा पदार्थ कोणता?',
     },
     en: {
       title: 'Ṛtucaryā',
-      tagline: 'Six seasons, and a different way of eating for each.',
-      body: `We speak of four seasons. The Indian tradition counts six: Vasanta, Grīṣma, Varṣā, Śarad, Hemanta and Śiśira, each lasting about two months.
+      tagline: 'Not four seasons, six!',
+      body: `Most of the world has four seasons. We have *six!* Quick, can you name them? … 🤔
 
-The Āyurvedic idea is simple. When the season changes, the body changes too, so food and habits should follow. Cool, light, sweet fruit in summer. Warm, easily digested food with a little ghee and spice in the rains. Strength-giving, heavier food in the cold, which is why winter brings sesame and gum laddus.
+🌸 *Vasanta:* everything blossoms, and noses run. Eat something bitter.
+☀️ *Grīṣma:* the sun draws out your strength. Buttermilk, panhe, and an afternoon nap *is allowed!* 😴
+🌧️ *Varṣā:* a sluggish stomach. Warm, fresh, not too much.
+🌕 *Śarad:* clear sky, burning sun. Sit in the moonlight.
+🌾 *Hemanta:* what an appetite! Milk, sesame, laḍḍūs.
+❄️ *Śiśira:* dry cold. Time for tiḷgūḷ …
 
-Here is a lovely example. At the start of spring, on Gudi Padwa, many families eat neem leaves with jaggery. In spring Kapha melts and rises, so the classical rule is to take bitter tastes just before it. We do it as custom, but there is a calculation behind it.
+Now you know why nobody feels like ḍiṅk laḍḍūs in May. 😄
 
-One more rule: at the junction of two seasons, the *ṛtu-sandhi*, change your diet gradually over about fifteen days, not overnight.`,
-      thought: 'Which dish does your family make in only one season, and did your grandmother know the reason?',
+And a lovely rule: when the season changes, take *fourteen days.* Let go of the old slowly, take up the new slowly.
+
+Isn’t that a good rule not only for food but *for every change?* 🌱`,
+      thought: 'Which dish is always made in your home in this season?',
     },
   },
+
 
   '/lifestyle/ashrama/': {
     mr: {
       title: 'आश्रम',
-      tagline: 'आयुष्याचे चार टप्पे, आणि प्रत्येकाचं स्वतःचं काम.',
-      body: `वैदिक प्रार्थना सांगते: "पश्येम शरदः शतम्", म्हणजे आम्हाला शंभर शरद ऋतू पाहायला मिळोत. शंभर वर्षांचं आयुष्य, आणि त्याची चार भागांत वाटणी. हीच *आश्रम* कल्पना.
+      tagline: 'किल्ली कधी सोपवायची?',
+      body: `घराची किल्ली कोणाकडे आहे? 🔑
 
-१. *ब्रह्मचर्य*: शिकण्याचा काळ, गुरूकडे.
-२. *गार्हस्थ्य*: संसार, कमाई, मुलंबाळं.
-३. *वानप्रस्थ*: जबाबदारी पुढच्या पिढीकडे सोपवून हळूहळू मागे सरणं.
-४. *संन्यास*: सर्व सोडून फक्त मोक्षाचा ध्यास.
+जुन्या ग्रंथांत आयुष्याचे चार टप्पे:
 
-यामागे *ऋणत्रय* ही कल्पना आहे. माणूस जन्मतः तीन ऋणं घेऊन येतो: ऋषींचं (अभ्यासाने फेडायचं), पितरांचं (पुढची पिढी घडवून) आणि देवांचं (यज्ञ-उपासनेने). ही फेडल्याशिवाय संन्यास घेणं म्हणजे पळवाट, असं मानलं गेलं.
+📖 *विद्यार्थी:* हातात पोथी
+🏠 *गृहस्थ:* खांद्यावर अख्खं घर
+🔑 *वानप्रस्थ:* किल्ली सोपवायची
+🥣 *संन्यासी:* फक्त एक भिक्षापात्र
 
-महाभारत गृहस्थाश्रमाला सर्वांत श्रेष्ठ म्हणतं, कारण बाकी तिन्ही आश्रमांना तोच अन्न आणि आधार देतो. प्रत्येकाने चारही घ्यावेत असा आग्रह नाही. मुद्दा एवढाच की एका वयाचं ध्येय दुसऱ्या वयात अडथळा ठरू शकतं.`,
-      thought: 'आयुष्याच्या आजच्या टप्प्यावर तुम्हाला सर्वांत जास्त काय शिकायचं आहे, आणि काय सोडायचं आहे?',
+मनू म्हणतात, सुरकुत्या पडल्या, केस पिकले आणि नातवंडं दिसली, की *किल्ली द्या!* 😄 सांगणं सोपं, करणं …?
+
+आणि आता एक आश्चर्य. सर्वांत जुन्या ग्रंथांत या *पायऱ्या नव्हत्याच.* त्या होत्या *चार वाटा!* शिक्षण झालं, की एक निवडायची, आयुष्यभरासाठी. नंतर कोणीतरी म्हणालं, निवड कशाला? *एकामागून एक सगळ्याच घ्या!* 💡
+
+⚠️ हे ग्रंथ पुरुषांबद्दलच बोलतात. पण प्रश्न सगळ्यांचाच आहे: *आता काय सोडायचं, आणि काय धरायचं?*`,
+      thought: 'तुम्ही आज कोणत्या टप्प्यावर आहात? आणि पुढे काय सोपवायला आवडेल?',
     },
     en: {
       title: 'Āśrama',
-      tagline: 'Four stages of life, each with its own work.',
-      body: `A Vedic prayer says: "paśyema śaradaḥ śatam", may we see a hundred autumns. A hundred-year life, divided into four parts. That is the idea of *āśrama*.
+      tagline: 'When do you hand over the key?',
+      body: `Who has the key to the house? 🔑
 
-1️⃣ *Brahmacarya*: the years of learning under a teacher.
-2️⃣ *Gārhasthya*: the householder's years of work, family and children.
-3️⃣ *Vānaprastha*: handing responsibility to the next generation and stepping back by degrees.
-4️⃣ *Sannyāsa*: letting go of everything for the sake of liberation alone.
+The old books see four stages in a life:
 
-Behind this lies *ṛṇa-traya*, the three debts one is born owing: to the sages (repaid by study), to the ancestors (repaid by raising the next generation) and to the gods (repaid by ritual and worship). Renouncing before these are settled was seen as escape, not renunciation.
+📖 *Student:* a manuscript in the hand
+🏠 *Householder:* a whole house on the shoulders
+🔑 *Forest-dweller:* time to hand over the key
+🥣 *Renouncer:* only a bowl
 
-The Mahābhārata calls the householder stage the greatest, since it feeds and supports the other three. Nobody is told they must live all four. The point is that the goal of one age can become an obstacle in another.`,
-      thought: 'At your present stage of life, what do you most need to learn, and what do you need to let go?',
+When wrinkles come, the hair turns grey and grandchildren arrive, says Manu, *give up the key!* 😄 Easy to say. And to do …?
+
+And now a surprise. In the oldest texts these *weren’t steps at all.* They were *four paths!* After your studies you chose one, for life. Then someone said: why choose? *Take them all, one after the other!* 💡
+
+⚠️ These books speak only of men. But the question is everyone’s: *what do I let go of now, and what do I hold on to?*`,
+      thought: 'Which stage are you in today? And what would you like to hand over next?',
     },
   },
+
 
   '/lifestyle/purushartha/': {
     mr: {
       title: 'पुरुषार्थ',
-      tagline: 'जगण्याची चार ध्येयं, आणि त्यांचा योग्य क्रम.',
-      body: `एक प्रश्न विचारा: माणसाने आयुष्यात काय मिळवावं? भारतीय परंपरेचं उत्तर आश्चर्यकारक आहे. फक्त त्याग नाही. चार गोष्टी योग्य ध्येयं मानल्या आहेत.
+      tagline: 'तीन पायांचं टेबल',
+      body: `एक टेबल. तीन पाय. 🪑
 
-१. *धर्म*: योग्य आचरण, कर्तव्य.
-२. *अर्थ*: संपत्ती, सुरक्षितता, जगण्याची साधनं.
-३. *काम*: आनंद, इच्छा, कला आणि सौंदर्याचा आस्वाद.
-४. *मोक्ष*: बंधनातून मुक्ती.
+⚖️ *धर्म:* योग्य वागणं
+💰 *अर्थ:* पुरेसं मिळवणं
+❤️ *काम:* आनंद, प्रेम, सौंदर्य
 
-पैसा आणि सुख मिळवणं चुकीचं नाही, असं ही परंपरा उघडपणे सांगते. फक्त क्रम महत्त्वाचा. धर्म हा चौकट आहे, ज्यात अर्थ आणि काम साधायचे. मोक्ष हे या तिन्हींच्या पलीकडचं अंतिम ध्येय.
+आता एक पाय काढून बघा!
 
-जो फक्त काम साधतो आणि धर्म सोडतो, त्याचं आयुष्य कोसळतं. जो फक्त मोक्षाकडे पाहतो, तो जगण्याचा बहुतेक अनुभव गमावतो.
+*धर्म* काढला? पैसा आहे, मजा आहे, पण विश्वास नाही. धडाम! 💥
+*अर्थ* काढला? हेतू चांगला, पण डबा रिकामा.
+*काम* काढला? सगळं बरोबर, पण आयुष्य *रुक्ष.*
 
-अभ्यासक सांगतात की सुरुवातीला धर्म, अर्थ, काम हे *त्रिवर्ग* म्हणून गणले जात. नंतर मोक्ष चौथं ध्येय म्हणून मांडलं गेलं. प्रत्येक ध्येयासाठी स्वतंत्र शास्त्र रचलं गेलं, उदा. अर्थशास्त्र, कामसूत्र, उपनिषदं.`,
-      thought: 'आजच्या तुमच्या आठवड्यात या चारांपैकी कोणत्याला सर्वांत कमी वेळ मिळतो आहे?',
+*कौटिल्यही* म्हणतात, सुखाशिवाय राहू नये! 😊
+
+मग *मोक्ष?* तो चौथा पाय नाही. तो टेबलावरचा *दिवा* आहे. 🪔 तो विचारतो, *"टेबलाशी बसलंय कोण?"*
+
+महाभारताच्या शेवटी व्यास म्हणतात: *"हात वर करून ओरडतोय, पण माझं कोणी ऐकत नाही!"* 🙌 लेखकाचं दुःख तेव्हाही तेच होतं. 😄`,
+      thought: 'मागच्या आठवड्यात तुमच्या टेबलाचा कोणता पाय लहान पडला?',
     },
     en: {
       title: 'Puruṣārtha',
-      tagline: 'Four goals of life, and the right order among them.',
-      body: `Ask a simple question: what should a person aim for in life? The Indian answer may surprise you. It is not renunciation alone. Four things are accepted as worthy goals.
+      tagline: 'A table with three legs',
+      body: `A table. Three legs. 🪑
 
-1️⃣ *Dharma*: right conduct, duty.
-2️⃣ *Artha*: wealth, security, the means to live.
-3️⃣ *Kāma*: pleasure, desire, the enjoyment of art and beauty.
-4️⃣ *Mokṣa*: freedom from bondage.
+⚖️ *Dharma:* doing right
+💰 *Artha:* having enough
+❤️ *Kāma:* joy, love, beauty
 
-This tradition says openly that earning and enjoying are not wrong. What matters is the order. Dharma is the frame inside which artha and kāma are pursued. Mokṣa is the final end behind all three.
+Now try taking one away!
 
-A life of pure kāma without dharma collapses. A life aimed only at mokṣa skips most of what human experience offers.
+Without *dharma?* Money and fun, but no trust. Crash! 💥
+Without *artha?* Good intentions, empty lunchbox.
+Without *kāma?* Everything correct, and life is *dry.*
 
-Scholars note that in earlier texts dharma, artha and kāma were counted together as the *trivarga*, the "three-fold set". Mokṣa came to be set beside them as the fourth. Each goal has its own science: the Arthaśāstra, the Kāmasūtra, the Upaniṣads.`,
-      thought: 'In your week so far, which of these four has received the least of your time?',
+Even *Kauṭilya* says: one should not live without pleasures! 😊
+
+And *mokṣa?* That isn’t a fourth leg. It’s the *lamp* on the table. 🪔 It asks: *“Who is sitting here?”*
+
+At the end of the Mahābhārata Vyāsa says: *“With raised arms I cry out, and nobody listens to me!”* 🙌 Authors had the same trouble even then. 😄`,
+      thought: 'Which leg of your table was too short last week?',
     },
   },
+
 
   '/lifestyle/dharma/': {
     mr: {
       title: 'धर्म',
-      tagline: 'सृष्टीच्या शिस्तीचं माणसाच्या वागण्यातलं रूप.',
-      body: `भारताच्या सर्वोच्च न्यायालयाचं ब्रीदवाक्य आहे "यतो धर्मस्ततो जयः", जिथे धर्म तिथे जय. ते महाभारतातून घेतलं आहे. पण *धर्म* म्हणजे नक्की काय?
+      tagline: 'खरं बोललं, आणि चुकलं?',
+      body: `*कौशिक* नावाचा तपस्वी. त्याचं व्रत: *मी नेहमी खरंच बोलणार.* 🙏
 
-ऋग्वेदात *ऋत* ही कल्पना आहे. सूर्याचा मार्ग, ऋतूंचं चक्र, नद्यांचं वाहणं, सृष्टीची ही अचूक शिस्त. तिचंच मानवी रूप म्हणजे *सत्यम्*, म्हणजे बोलणं आणि वागणं वास्तवाशी जुळवणं. आणि वागण्याच्या अंगाने तिचंच नाव *धर्म*.
+एक दिवस काही लोक घाबरून पळत येतात, आणि त्याच्या समोर झाडीत लपतात. 🌳
 
-तैत्तिरीय उपनिषदात गुरू निरोप देताना शिष्याला सांगतात: "सत्यं वद, धर्मं चर", खरं बोल, धर्माने वाग.
+मागून येतात *दरोडेखोर.* "ते कुठे गेले?" त्यांना माहीत आहे, हा माणूस खोटं बोलत नाही.
 
-महाभारत म्हणतं, "सूक्ष्मो धर्मस्य तत्त्वम्", धर्माचं तत्त्व सूक्ष्म आहे. कारण तो प्रसंग आणि नात्यानुसार बदलतो. त्यासाठी लागते *विवेचन*, म्हणजे परिस्थिती नीट पाहून काय योग्य ते ओळखण्याची दृष्टी. अर्जुनाला गीतेत नवा नियम मिळत नाही, मिळते स्पष्ट दृष्टी.
+कौशिक खरं सांगतो. लोक मारले जातात. 😔
 
-आणखी एक ओळ: "धर्मो रक्षति रक्षितः", जो धर्म जपतो, त्याला धर्म जपतो.`,
-      thought: 'तुमच्या आयुष्यातला एखादा क्षण आठवतो का, जेव्हा नियम माहीत होता, पण योग्य काय ते ओळखायला विवेक लागला?',
+*त्याने बरोबर केलं का?*
+
+महाभारतात कृष्ण ही गोष्ट अर्जुनाला सांगतात. उत्तर: *"नाही. व्रत पाळलं, पण धर्म हुकला."*
+
+मग धर्म म्हणजे काय? *"धारणाद्धर्म इत्याहुः."* जो सगळ्यांना *धरून ठेवतो,* तो धर्म. 🤲
+
+दोन हजार वर्षांनी जर्मन तत्त्वज्ञ *कांट* यांना अगदी असाच प्रश्न विचारला गेला. त्यांचं उत्तर उलट होतं: *तरीही खोटं बोलू नये!* 🤯`,
+      thought: 'तुम्ही कौशिकाच्या जागी असता, तर काय केलं असतं?',
     },
     en: {
       title: 'Dharma',
-      tagline: 'The order of the universe, as it shows up in how we act.',
-      body: `India's Supreme Court carries the motto "yato dharmas tato jayaḥ": where there is dharma, there is victory. It is taken from the Mahābhārata. But what exactly is *dharma*?
+      tagline: 'He told the truth. Was it wrong?',
+      body: `An ascetic named *Kauśika.* His vow: *I will always speak the truth.* 🙏
 
-The Ṛgveda speaks of *ṛta*: the sun's circuit, the cycle of seasons, the flow of rivers, the exact discipline of the cosmos. Its human face is *satyam*, bringing word and deed into line with what is real. And its face in conduct is *dharma*.
+One day some frightened people come running and hide in the bushes, right in front of him. 🌳
 
-In the Taittirīya Upaniṣad a teacher's parting charge to the student is "satyaṃ vada, dharmaṃ cara": speak the truth, walk in dharma.
+Behind them come *robbers.* “Where did they go?” They know this man never lies.
 
-The Mahābhārata says "sūkṣmo dharmasya tattvam": the essence of dharma is subtle, because it shifts with situation and relationship. What it asks for is *vivecana*, the trained ability to read a moment clearly and see what is right. In the Gītā, Arjuna is not given a new rule. He is given clear sight.
+Kauśika tells the truth. The people are killed. 😔
 
-And one more line: "dharmo rakṣati rakṣitaḥ", dharma protects those who protect it.`,
-      thought: 'Can you recall a moment when you knew the rule, but still needed discernment to see what was right?',
+*Did he do right?*
+
+In the Mahābhārata Kṛṣṇa tells this story to Arjuna. His answer: *“No. He kept his vow but missed dharma.”*
+
+So what is dharma? *“It is called dharma because it holds.”* Whatever *holds everyone together.* 🤲
+
+Some two thousand years later the German philosopher *Kant* was asked almost the same question. His answer was the opposite: *even then you must not lie!* 🤯`,
+      thought: 'What would you have done in Kauśika’s place?',
     },
   },
+
 
   '/lifestyle/yoga/': {
     mr: {
       title: 'योग',
-      tagline: 'आतल्या साधनेचा मार्ग, व्यायाम नव्हे.',
-      body: `आज "योग" म्हटलं की डोळ्यांसमोर आसनं येतात. पण पतंजलींच्या योगसूत्रांत आसन हे आठपैकी फक्त तिसरं अंग आहे. आणि त्याबद्दल सूत्रं अगदी थोडी आहेत. त्यातलं एक सूत्र सांगतं: "स्थिरसुखमासनम्", आसन स्थिर आणि सुखकर असावं.
+      tagline: 'मन पळालं? परत आणा!',
+      body: `आत्ता एक मिनिट बसा. ताठ, आरामात. श्वास आत … बाहेर … 🧘
 
-योग म्हणजे जोडणं. *अष्टांग योग* हा आठ पायऱ्यांचा क्रम आहे:
+एक …
+दोन …
+"त्या मेसेजला उत्तर दिलं का मी?" 📱
 
-१. *यम*: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह.
-२. *नियम*: शौच, संतोष, तप, स्वाध्याय, ईश्वरप्रणिधान.
-३. *आसन*
-४. *प्राणायाम*
-५. *प्रत्याहार*: इंद्रियांना बाहेरच्या विषयांपासून आवरणं.
-६. *धारणा*
-७. *ध्यान*
-८. *समाधी*
+*गेलं!* मन पळालं. आता काय? स्वतःवर रागवायचं? नाही. फक्त *परत आणायचं.* 🐿️
 
-क्रम महत्त्वाचा. नैतिक पाया नसेल तर आसनांनी हवं ते फळ मिळत नाही, असं पतंजलींचं म्हणणं आहे. शरीर स्थिर झालं की श्वास आवरता येतो, श्वास शांत झाला की मन आतल्या दिशेनं वळतं.`,
-      thought: 'योगाची सुरुवात तुम्ही कधी आसनांनी केली, की शांततेनं?',
+गीता म्हणते (६.२६): *मन जिथे जिथे जाईल, तिथून तिथून त्याला परत आणा.*
+
+म्हणजे मन पळणं ही चूक नाही. *परत आणणं हीच साधना!* 💪
+
+आणि आसनं? पतंजलींच्या योगसूत्रात त्यांना मिळाली *फक्त तीन छोटी सूत्रं.* त्यातलं पहिलं: *"स्थिर आणि सुखकर बसा."* झालं! 😄
+
+शीर्षासन जमत नाही? काही हरकत नाही. आठ अंगांमधलं *पहिलं* आहे: *कोणाला इजा नको.* ते आज जमेल? ❤️`,
+      thought: 'एक मिनिट बसून पाहिलं? मन किती वेळा पळालं? खरं सांगा!',
     },
     en: {
       title: 'Yoga',
-      tagline: 'The inner practice. A path, not a workout.',
-      body: `Today "yoga" brings postures to mind. But in Patañjali's Yoga-sūtras, āsana is only the third of eight limbs, and it gets just a few lines. One of them says: "sthira-sukham āsanam", the posture should be steady and comfortable.
+      tagline: 'Has the mind run off? Bring it back!',
+      body: `Sit for one minute, right now. Upright, at ease. Breathe in … and out … 🧘
 
-The word yoga means "to yoke, to join". *Aṣṭāṅga yoga* is a sequence of eight steps:
+One …
+Two …
+“Did I reply to that message?” 📱
 
-1️⃣ *Yama*: non-injury, truth, non-stealing, continence, non-grasping.
-2️⃣ *Niyama*: purity, contentment, discipline, self-study, surrender to the supreme.
-3️⃣ *Āsana*
-4️⃣ *Prāṇāyāma*
-5️⃣ *Pratyāhāra*: drawing the senses back from outer objects.
-6️⃣ *Dhāraṇā*
-7️⃣ *Dhyāna*
-8️⃣ *Samādhi*
+*Gone!* The mind has run off. And now? Scold yourself? No. Just *bring it back.* 🐿️
 
-The order matters. Patañjali's claim is that without the ethical ground, the later steps will not give their fruit. When the body is steady, the breath can be guided. When the breath is calm, the mind turns inward.`,
-      thought: 'When you began yoga, did you begin with postures, or with stillness?',
+The Gītā says (6.26): *wherever the mind wanders, from there bring it back.*
+
+So it’s no mistake that the mind runs off. *Bringing it back is the practice!* 💪
+
+And the postures? In Patañjali’s Yoga-sūtra they get *just three short sūtras.* The first: *“Sit steadily and comfortably.”* That’s it! 😄
+
+Can’t do a headstand? Never mind. The very *first* of the eight limbs begins with: *hurt nobody.* Could you manage that today? ❤️`,
+      thought: 'Did you try the one minute? How often did the mind run off? Be honest!',
     },
   },
+
 
   '/lifestyle/ayurveda/': {
     mr: {
-      title: 'आयुर्वेद',
-      tagline: 'औषध आधी, जीवनशैली. सुरुवात ताटातून.',
-      body: `"आयुर्वेद" म्हणजे आयुष्याचं शास्त्र. चरकसंहिता सांगते की जीवन तीन खांबांवर उभं आहे: *आहार, निद्रा आणि ब्रह्मचर्य* (संयम). त्यांना *त्रयोपस्तंभ* म्हणतात.
+      title: 'आयुर्वेद घरात',
+      tagline: 'तुमच्या ताटात किती चवी?',
+      body: `आजचं ताट आठवा. 🍽️ मोजा:
 
-आयुर्वेदाचा क्रम असा:
+🍚 *गोड* (भात, दूध)
+🍋 *आंबट* (लिंबू, ताक)
+🧂 *खारट*
+🌶️ *तिखट* (आलं, मिरी)
+🥬 *कडू* (मेथी, कारलं)
+🫘 *तुरट* (डाळी, सुपारी)
 
-१. आधी *आहार* आणि दिनचर्या-ऋतुचर्या.
-२. ते पुरेसं नसेल तर *औषधी वनस्पती*.
-३. तेही पुरेसं नसेल तर *पंचकर्म* ही शुद्धीची उपचारपद्धती.
-४. शेवटी *रसायन*: शरीर पुन्हा भरून काढणारी योजना.
+कोणती राहिली? बहुतेकांची *कडू!* 😄 आणि चरकांना तीच फार महत्त्वाची वाटते.
 
-या शास्त्राचं मोजमाप असं की किती कमी लोकांना तीव्र उपचार लागतात. मूलभूत संकल्पना: *त्रिदोष* (वात, पित्त, कफ) आणि सात *धातू*. अन्नातून पहिला धातू, रस, तयार होतो, आणि तो पुढच्या धातूला जन्म देतो.
+आता एक कोडं: चरकांनी कधीच न खाल्लेली गोष्ट कोणती? *मिरची!* 🌶️ ती पोर्तुगीजांबरोबर अमेरिकेतून आली. त्याआधी तिखट म्हणजे *मिरी, पिंपळी आणि आलं.* बटाटा, टोमॅटोही नव्हते. मग वडापाव? नाही हो! 😱
 
-आयुर्वेदाचा दुसरा मोठा वारसा शस्त्रक्रियेचा. सुश्रुतसंहितेत शस्त्रक्रियेची साधनं आणि पद्धती मांडलेल्या आहेत. नाकाची पुनर्रचना हा त्यातला प्रसिद्ध उल्लेख आहे.`,
-      thought: 'तुम्ही आजच्या दिवसात कोणत्या एका सवयीने शरीराला "औषध" दिलं, आणि कोणत्यामुळे ताण दिला?',
+चरकांचं एक जबरदस्त वाक्य: *नीट वापरलं, तर विषही औषध. चुकीचं वापरलं, तर औषधही विष.* ⚖️
+
+(हा इतिहास आहे, उपचार नाही. आजारी असाल, तर डॉक्टरांकडे जा.)`,
+      thought: 'तुमची आवडती चव कोणती, आणि न आवडणारी कोणती?',
     },
     en: {
-      title: 'Āyurveda',
-      tagline: 'Lifestyle first, medicine after. It starts on your plate.',
-      body: `"Āyurveda" means the science of life. The Caraka-saṃhitā says life stands on three pillars: *food, sleep and self-restraint*, the *trayopastambha*.
+      title: 'Āyurveda at home',
+      tagline: 'How many tastes on your plate?',
+      body: `Think of today’s plate. 🍽️ Count:
 
-The order of Āyurvedic care runs like this:
+🍚 *Sweet* (rice, milk)
+🍋 *Sour* (lemon, buttermilk)
+🧂 *Salty*
+🌶️ *Pungent* (ginger, pepper)
+🥬 *Bitter* (fenugreek, bitter gourd)
+🫘 *Astringent* (pulses, betel nut)
 
-1️⃣ First, *food* and a good daily and seasonal routine.
-2️⃣ If that is not enough, *medicinal herbs*.
-3️⃣ If still not enough, the cleansing therapies of *pañcakarma*.
-4️⃣ Finally, *rasāyana*: rejuvenation to rebuild what illness and time have worn away.
+Which one is missing? For most people it’s *bitter!* 😄 And Caraka thinks highly of that one.
 
-The system measures itself by how few people need the sharper treatments. Its core ideas are the *tridoṣa* (Vāta, Pitta, Kapha) and the seven *dhātus*, the tissues. Digested food first becomes rasa, and each tissue gives rise to the next.
+And a riddle: what did Caraka never eat? *Chilli!* 🌶️ It came from America with the Portuguese. Before that, pungent meant *pepper, long pepper and ginger.* No potatoes or tomatoes either. So, vaḍā-pāv? Sorry, no! 😱
 
-Āyurveda has a second great legacy in surgery. The Suśruta-saṃhitā describes surgical instruments and methods, including the well-known account of reconstructing a nose.`,
-      thought: 'Which one habit today fed your body well, and which one stressed it?',
+A great line from Caraka: *used rightly, even poison is medicine. Used wrongly, even medicine is poison.* ⚖️
+
+(This is history, not treatment. If you’re ill, see a doctor.)`,
+      thought: 'Which taste do you love, and which one can’t you stand?',
     },
   },
+
 
   '/darshanas/': {
     mr: {

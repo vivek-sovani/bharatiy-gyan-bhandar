@@ -5908,6 +5908,51 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 @media (max-width: 800px) { .jaag-panel { min-height: 0; } }
 .maakad-panel { min-height: 10rem; }
 @media (max-width: 800px) { .maakad-panel { min-height: 0; } }
+.vartul-svg, .ghadi-svg, .rutu-svg, .jhola-svg, .mej-svg, .satya-svg, .parat-svg, .chav-svg { max-width: 25rem; }
+.ghadi-day { fill: #f1dca4; }
+.ghadi-night { fill: #2b2d48; }
+.ghadi-tick { stroke: #cfd0e4; stroke-width: 2; }
+.ghadi-moon { fill: #f3ead0; }
+.ghadi-hand { fill: #9c2b22; stroke: #fffaf0; stroke-width: 1.5; }
+.rutu-sky { fill: #dfe9e4; }
+.rutu-s1 { fill: #f6dfa8; }
+.rutu-s2 { fill: #8fa3b0; }
+.rutu-s3 { fill: #34466b; }
+.rutu-s4 { fill: #e3e0d2; }
+.rutu-s5 { fill: #cdd5dc; }
+.rutu-branch { fill: none; stroke: #7a5230; stroke-width: 6; stroke-linecap: round; }
+.rutu-l0 { fill: #8fb35c; }
+.rutu-l1 { fill: #a9a04e; }
+.rutu-l2 { fill: #3f7a45; }
+.rutu-l3 { fill: #5e8f4e; }
+.rutu-l4 { fill: #7f8f4b; }
+.rutu-bloom { fill: #c9405a; }
+.rutu-rain { stroke: #eef4f8; stroke-width: 3; stroke-linecap: round; }
+.rutu-crop { stroke: #b5852a; stroke-width: 6; stroke-linecap: round; }
+.mej-glow { fill: #f4c95d; opacity: .35; }
+.chav-plate { fill: #c9a25a; }
+.chav-0 { fill: #f3e6c0; }
+.chav-1 { fill: #d9c23c; }
+.chav-2 { fill: #b9c4cc; }
+.chav-3 { fill: #b5452c; }
+.chav-4 { fill: #4f7a3f; }
+.chav-5 { fill: #8a5a3c; }
+.vartul-panel { min-height: 9rem; }
+@media (max-width: 800px) { .vartul-panel { min-height: 0; } }
+.ghadi-panel { min-height: 9rem; }
+@media (max-width: 800px) { .ghadi-panel { min-height: 0; } }
+.rutu-panel { min-height: 9rem; }
+@media (max-width: 800px) { .rutu-panel { min-height: 0; } }
+.jhola-panel { min-height: 9rem; }
+@media (max-width: 800px) { .jhola-panel { min-height: 0; } }
+.mej-panel { min-height: 9rem; }
+@media (max-width: 800px) { .mej-panel { min-height: 0; } }
+.satya-panel { min-height: 9rem; }
+@media (max-width: 800px) { .satya-panel { min-height: 0; } }
+.parat-panel { min-height: 9rem; }
+@media (max-width: 800px) { .parat-panel { min-height: 0; } }
+.chav-panel { min-height: 9rem; }
+@media (max-width: 800px) { .chav-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }

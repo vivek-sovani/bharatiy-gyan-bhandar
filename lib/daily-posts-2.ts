@@ -867,87 +867,91 @@ This story was told to three *bored princes.* Their teacher *Viṣṇuśarman* s
 
   '/lifestyle/': {
     mr: {
-      title: 'दिनचर्या आणि जीवन',
-      tagline: 'विचार जेव्हा रोजच्या मंगळवारात उतरतात.',
-      body: `तत्त्वज्ञान ठीक, पण मंगळवारी सकाळी काय करायचं? या विभागाचा हाच विषय आहे: भारतीय परंपरेने ज्ञान जगण्यात कसं उतरवलं.
+      title: 'जीवनशैली',
+      tagline: 'एक वर्तुळ, तीन वेग',
+      body: `आज एक छोटा प्रयोग. 🙂 कागदावर एक वर्तुळ काढा.
 
-यासाठी चार "कॅलेंडरं" एकमेकांत गुंफलेली आहेत:
+🌅 पहिला फेरा: *एक दिवस.* उगवणं, डोक्यावर येणं, मावळणं.
+🌳 दुसरा फेरा: *एक वर्ष.* सहा ऋतू.
+👣 तिसरा फेरा: *एक आयुष्य.* शिकणं, संसार, मागे सरणं, सोडून देणं.
 
-1️⃣ *दिनचर्या*: एका दिवसाची रचना, सूर्योदयाआधीपासून रात्रीच्या झोपेपर्यंत.
-2️⃣ *ऋतुचर्या*: सहा ऋतूंनुसार आहार आणि वागणूक: वसंत, ग्रीष्म, वर्षा, शरद, हेमंत, शिशिर.
-3️⃣ *आश्रम*: माणसाच्या आयुष्याचे चार टप्पे: ब्रह्मचर्य, गृहस्थ, वानप्रस्थ, संन्यास.
-4️⃣ *पुरुषार्थ*: जीवनाची चार ध्येयं: धर्म, अर्थ, काम, मोक्ष.
+तेच वर्तुळ, फक्त *वेग वेगळा!*
 
-यामागची दृष्टी अशी की जीवन एक मोठी, सुसंगत रचना आहे. सकाळचं स्नान आणि आयुष्याचे टप्पे, दोन्ही एकाच तालाचे भाग.
+आणि मधोमध एक प्रश्न: *हे सगळं कशासाठी?* 🎯
 
-परंपरेत आयुष्याचा आदर्श शंभर वर्षांचा मानला गेला. वेदातली प्रार्थना:
+जुने ग्रंथ ताऱ्यांबद्दल बोलतात, देवांबद्दल बोलतात. आणि तितक्याच गांभीर्याने हेही सांगतात की *जीभ घासा, दुपारी नीट जेवा, आणि वेळेवर झोपा.* 😄
 
-पश्येम शरदः शतं जीवेम शरदः शतम् ।
-"आम्ही शंभर शरद ऋतू पाहावेत, शंभर वर्षं जगावं."
+दिवाळीचं अभ्यंगस्नान, पाडव्याचा कडुनिंब, श्रावणातला उपवास … आपण हे पाळतोच. फक्त *का,* ते विसरलोय.
 
-या विभागात दिनचर्या, ऋतुचर्या, आश्रम, पुरुषार्थ, धर्म, योग आणि आयुर्वेद, या सगळ्यांशी ओळख होईल.`,
-      thought: 'तुमच्या दिवसाची रचना तुम्ही ठरवता, की दिवसच तुम्हाला ठरवतो?',
+पुढचे सात दिवस तेच आठवूया.`,
+      thought: 'तुमच्या घरात अजूनही पाळली जाणारी एक जुनी सवय कोणती?',
     },
     en: {
-      title: 'Dinacaryā & Living',
-      tagline: 'Where ideas come down into an ordinary Tuesday.',
-      body: `Philosophy is fine, but what do you actually do on a Tuesday morning? This section is about exactly that: how the tradition brought knowledge down into living.
+      title: 'Living well',
+      tagline: 'One circle, three speeds',
+      body: `A little experiment today. 🙂 Draw a circle on a piece of paper.
 
-It uses four interlocking "calendars":
+🌅 First round: *a day.* Rising, noon, setting.
+🌳 Second round: *a year.* Six seasons.
+👣 Third round: *a life.* Learn, live with others, step back, let go.
 
-1️⃣ *Dinacaryā*: the shape of one day, from before sunrise to night's sleep.
-2️⃣ *Ṛtucaryā*: food and conduct by the six seasons: vasanta, grīṣma, varṣā, śarad, hemanta, śiśira.
-3️⃣ *Āśrama*: the four stages of a life: student, householder, forest-dweller, renunciant.
-4️⃣ *Puruṣārtha*: the four aims of life: dharma, artha, kāma, mokṣa.
+It’s the same circle, only *at a different speed!*
 
-Behind it lies the idea that life is one large, coherent pattern. The morning bath and the stages of life are beats of the same rhythm.
+And in the middle a question: *what is it all for?* 🎯
 
-The tradition's ideal span was a hundred years. A Vedic prayer says:
+The old books talk about stars and about gods. And just as seriously they say: *scrape your tongue, eat well at noon, and go to bed on time.* 😄
 
-_paśyema śaradaḥ śataṃ jīvema śaradaḥ śatam_
-"May we see a hundred autumns, may we live a hundred autumns."
+The oil bath on Dīpāvalī, neem on Pāḍvā, fasting in Śrāvaṇa … we still do it. We’ve only forgotten *why.*
 
-Here you will meet dinacaryā, ṛtucaryā, āśrama, puruṣārtha, dharma, yoga and Āyurveda.`,
-      thought: 'Do you shape your day, or does the day shape you?',
+For the next seven days let’s remember.`,
+      thought: 'Which old habit is still alive in your home?',
     },
   },
+
 
   '/lifestyle/dinacharya/': {
     mr: {
       title: 'दिनचर्या',
-      tagline: 'शरीराच्या स्वतःच्या घड्याळाप्रमाणे आखलेला दिवस.',
-      body: `आयुर्वेदानुसार दिवस हा केवळ वेळापत्रक नाही, तो शरीराच्या घड्याळाशी जुळवण्याचा क्रम आहे. वाग्भटांच्या *अष्टांगहृदयाचा* दुसरा अध्यायच दिनचर्येचा आहे.
+      tagline: '१,५०० वर्षांपूर्वीचं टाइमटेबल',
+      body: `⏰ तुमचा अलार्म किती वाजता वाजतो?
 
-परंपरेनुसार दिवसाची सुरुवात *ब्राह्म मुहूर्तावर*, म्हणजे सूर्योदयाच्या सुमारे ९६ मिनिटं आधी होते. त्यानंतरचा क्रम ठरलेला आहे:
+दीड हजार वर्षांपूर्वी *वाग्भट* नावाच्या वैद्याने पूर्ण दिवस लिहून ठेवला:
 
-1️⃣ *मुखशुद्धी*: दात घासणं, जीभ साफ करणं, तेलाचे गुळणे.
-2️⃣ *अभ्यंग*: कोमट तेलाने अंगाला मालिश.
-3️⃣ *व्यायाम*: नंतर, आंघोळीआधी.
-4️⃣ *मुख्य भोजन*: मध्यान्ही, जेव्हा पचनशक्ती सर्वात प्रबळ असते.
-5️⃣ *हलकं रात्रीचं जेवण*: संध्याकाळी लवकर, प्रदोषकाळी.
+🌌 सूर्याआधी उठा
+🪥 दात घासा, *जीभ साफ करा*, तेलाची गुळणी
+💆 अंगाला तेल
+🏋️ व्यायाम, पण *फक्त निम्म्या ताकदीने!*
+🍛 दुपारी मुख्य जेवण. पोटाचा *एक कोपरा रिकामा* ठेवा
+🌙 रात्री हलकं खा, वेळेवर झोपा
 
-व्यायामाचा नियम खास आहे: *अर्धबल*. म्हणजे आपल्या क्षमतेच्या निम्म्यापर्यंतच करायचा, दमछाक होईपर्यंत नाही. ग्रंथ खूण देतात: कपाळावर आणि काखेत घाम येऊन श्वास जडू लागला की थांबावं.
+अती व्यायाम करणाऱ्याचं काय होतं? ते म्हणतात, *हत्तीला ओढायला गेलेल्या सिंहासारखं.* 🦁🐘 जिममधल्या मित्राला पाठवा!
 
-हा क्रम "मन, तोंड, त्वचा, स्नायू" असा एकेक पायरी चढत जातो. आणि हे सर्व परंपरेतलं मार्गदर्शन आहे. आरोग्याबाबत वैयक्तिक निर्णय डॉक्टरांच्या सल्ल्याने घ्यावेत.`,
-      thought: 'तुमच्या सकाळची पहिली तासभराची दिनचर्या तुम्ही ठरवता, की फोन ठरवतो?',
+आणि त्याच यादीत पुढे काय आहे, माहीतेय? *"कठोर बोलू नका. गरजूला मदत करा."* म्हणजे चांगली दिनचर्या फक्त स्वतःपुरती नाही. ❤️
+
+🏅 २०१७ चं नोबेल *शरीराच्या घड्याळावरच्या* संशोधनाला मिळालं.`,
+      thought: 'यातली कोणती एक गोष्ट उद्यापासून कराल?',
     },
     en: {
       title: 'Dinacaryā',
-      tagline: 'A day laid out to match the body’s own clock.',
-      body: `In Āyurveda the day is not just a timetable; it is a sequence meant to match the body's own clock. The second chapter of Vāgbhaṭa's *Aṣṭāṅga-hṛdaya* is devoted to dinacaryā.
+      tagline: 'A timetable from 1,500 years ago',
+      body: `⏰ What time does your alarm go off?
 
-By tradition the day begins in the *brāhma muhūrta*, about 96 minutes before sunrise. The order that follows is set:
+Some fifteen hundred years ago a physician called *Vāgbhaṭa* wrote down a whole day:
 
-1️⃣ *Mukha-śuddhi*: brushing the teeth, scraping the tongue, oil swishing.
-2️⃣ *Abhyaṅga*: massage with warm oil.
-3️⃣ *Vyāyāma*: exercise, after oiling and before the bath.
-4️⃣ *Main meal*: at midday, when digestion is strongest.
-5️⃣ *Light supper*: early evening, in the pradoṣa hours.
+🌌 Up before the sun
+🪥 Clean your teeth, *scrape your tongue*, a mouthful of oil
+💆 Oil for the body
+🏋️ Exercise, but *only at half your strength!*
+🍛 Main meal at noon. Leave *one corner of the stomach empty*
+🌙 Something light at night, to bed on time
 
-The rule for exercise is special: *ardha-bala*, only to half one's capacity, never to exhaustion. The texts give a sign: stop when sweat appears on the forehead and underarms and the breath starts to labour.
+And whoever overdoes the exercise? Ends up, he says, *like a lion that tried to drag an elephant.* 🦁🐘 Send that to your friend at the gym!
 
-The morning thus climbs step by step: mind, mouth, skin, muscle. All this is the tradition's guidance; for personal health decisions, consult a doctor.`,
-      thought: 'Who decides the first hour of your morning: you, or your phone?',
+And do you know what comes later in the same list? *“Don’t speak harshly. Help those in need.”* So a good day isn’t only about yourself. ❤️
+
+🏅 In 2017 the Nobel Prize went to research on the *body’s inner clock.*`,
+      thought: 'Which one of these will you start tomorrow?',
     },
   },
+
 };

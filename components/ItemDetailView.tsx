@@ -69,6 +69,13 @@ import TheFruitComesBack from './TheFruitComesBack';
 import SixAnimalTeachers from './SixAnimalTeachers';
 import WhoCannotSleep from './WhoCannotSleep';
 import MonkeyAndCrocodile from './MonkeyAndCrocodile';
+import BodyClock from './BodyClock';
+import SixSeasonsOneTree from './SixSeasonsOneTree';
+import WhatYouCarry from './WhatYouCarry';
+import TableAndLamp from './TableAndLamp';
+import TruthAtTheCrossroads from './TruthAtTheCrossroads';
+import BringItBack from './BringItBack';
+import SixTastes from './SixTastes';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -134,6 +141,13 @@ const GLANCES: Record<string, ReactNode> = {
   'subhashita/chanakya': <SixAnimalTeachers />,
   'subhashita/vidura': <WhoCannotSleep />,
   'subhashita/panchatantra': <MonkeyAndCrocodile />,
+  'lifestyle/dinacharya': <BodyClock />,
+  'lifestyle/ritucharya': <SixSeasonsOneTree />,
+  'lifestyle/ashrama': <WhatYouCarry />,
+  'lifestyle/purushartha': <TableAndLamp />,
+  'lifestyle/dharma': <TruthAtTheCrossroads />,
+  'lifestyle/yoga': <BringItBack />,
+  'lifestyle/ayurveda': <SixTastes />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 
