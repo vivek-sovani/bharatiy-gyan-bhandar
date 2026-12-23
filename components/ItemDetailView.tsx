@@ -45,6 +45,9 @@ import WishInRice from './WishInRice';
 import PaintedHouse from './PaintedHouse';
 import TenDaysOfFlowers from './TenDaysOfFlowers';
 import WhoIsAtTheDoor from './WhoIsAtTheDoor';
+import SevenPerhaps from './SevenPerhaps';
+import ThreeBaskets from './ThreeBaskets';
+import VoicesInOneBook from './VoicesInOneBook';
 import WordSquare from './WordSquare';
 import StateCircle from './StateCircle';
 import TopicWorld from './TopicWorld';
@@ -86,6 +89,9 @@ const GLANCES: Record<string, ReactNode> = {
   'rangoli/mandana': <PaintedHouse />,
   'rangoli/pookalam': <TenDaysOfFlowers />,
   'rangoli/sacred-geometry': <WhoIsAtTheDoor />,
+  'parallel/jain': <SevenPerhaps />,
+  'parallel/buddhist': <ThreeBaskets />,
+  'parallel/sikh': <VoicesInOneBook />,
   'bhakti/gaudiya': <WalkTheVari />,
 };
 

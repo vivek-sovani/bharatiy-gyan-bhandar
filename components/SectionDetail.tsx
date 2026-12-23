@@ -14,6 +14,7 @@ import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
 import StoneToImage from './StoneToImage';
+import ThreeAnswers from './ThreeAnswers';
 import FourHelpers from './FourHelpers';
 import SixLimbs from './SixLimbs';
 import WhoAskedFirst from './WhoAskedFirst';
@@ -262,6 +263,7 @@ const SECTION_GLANCES: Record<string, ReactNode> = {
   'kavya-poets': <KnownByOneImage />,
   bhakti: <SaintsAtWork />,
   agamas: <StoneToImage />,
+  parallel: <ThreeAnswers />,
   upavedas: <FourHelpers />,
   vedangas: <SixLimbs />,
   sciences: <WhoAskedFirst />,
@@ -276,6 +278,7 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'kavya-poets': { en: 'The poets', mr: 'कवी' },
   bhakti: { en: 'Four streams', mr: 'चार प्रवाह' },
   agamas: { en: 'Three streams', mr: 'तीन प्रवाह' },
+  parallel: { en: 'Three answers', mr: 'तीन उत्तरे' },
   upavedas: { en: 'Who helps?', mr: 'कोण मदत करेल?' },
   vedangas: { en: 'Six limbs', mr: 'सहा अंगे' },
   sciences: { en: 'Who asked first?', mr: 'प्रश्न कोणाचा?' },

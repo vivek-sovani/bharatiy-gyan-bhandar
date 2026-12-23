@@ -5664,6 +5664,39 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .taalman-limb { fill: none; stroke: var(--gold-deep); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
 .taalman-panel { min-height: 9rem; }
 @media (max-width: 800px) { .taalman-panel { min-height: 0; } }
+.tighe-books { flex: 1 1 18rem; min-width: 0; display: grid; gap: 0.7rem; align-content: center; min-height: 17rem; }
+.tighe-book { padding: 0.75rem 1rem; border-radius: 8px; border-left: 6px solid var(--maroon); background: var(--paper-elev); }
+.tighe-book.is-2 { border-color: var(--gold-deep); }
+.tighe-book.is-3 { border-color: var(--ac-classical); }
+.tighe-book strong { color: var(--ink); }
+.tighe-book p { margin: 0.2rem 0 0; color: var(--ink-soft); }
+.tighe-panel { min-height: 9rem; }
+@media (max-width: 800px) { .tighe-panel { min-height: 0; } }
+.syat-svg, .awaz-svg, .tokari-svg { max-width: 30rem; }
+.syat-shelf { stroke: var(--gold-deep); stroke-width: 5; stroke-linecap: round; }
+.syat-pot { fill: #b5603a; stroke: #7c3a1e; stroke-width: 3; stroke-linejoin: round; }
+.syat-ghost { fill: none; stroke: var(--ink-faint); stroke-width: 2.5; stroke-dasharray: 5 5; }
+.syat-cloud { fill: var(--paper-elev); fill-opacity: 0.72; stroke: var(--rule-strong); }
+.syat-q { fill: var(--maroon); font-size: 48px; font-weight: 700; text-anchor: middle; }
+.syat-panel { min-height: 9rem; }
+@media (max-width: 800px) { .syat-panel { min-height: 0; } }
+.tokari-body { fill: var(--gold); fill-opacity: 0.5; stroke: var(--gold-deep); stroke-width: 2; }
+.tokari-weave { fill: none; stroke: var(--gold-deep); stroke-width: 1; }
+.tokari-leaf { fill: var(--paper-elev); stroke: var(--gold-deep); }
+.tokari-one text { fill: var(--ink-soft); font-family: var(--font-deva); font-size: 14px; font-weight: 600; text-anchor: middle; }
+.tokari-one.is-open .tokari-body { fill-opacity: 1; stroke: var(--maroon); }
+.tokari-one.is-open text { fill: var(--maroon); }
+.tokari-panel { min-height: 11rem; }
+@media (max-width: 800px) { .tokari-panel { min-height: 0; } }
+.awaz-page { fill: var(--paper-elev); stroke: var(--gold-deep); stroke-width: 2; }
+.awaz-spine { stroke: var(--gold-deep); stroke-width: 1; }
+.awaz-voice circle { fill: var(--gold); fill-opacity: 0.55; stroke: var(--gold-deep); }
+.awaz-voice text { fill: var(--ink); font-family: var(--font-deva); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.awaz-voice.is-now circle { fill: var(--maroon); fill-opacity: 0.85; stroke: var(--maroon); }
+.awaz-voice.is-now text { fill: var(--maroon); }
+.awaz-voice.is-now:nth-of-type(-n+3) text { fill: var(--paper); }
+.awaz-panel { min-height: 11rem; }
+@media (max-width: 800px) { .awaz-panel { min-height: 0; } }
 .purse-svg { max-width: 24rem; }
 .purse-coin { fill: currentColor; fill-opacity: 0.45; stroke: currentColor; stroke-width: 1.5; }
 .purse-coin.is-on { fill-opacity: 0.95; }
