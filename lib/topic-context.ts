@@ -392,30 +392,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'arthashastra/kautilya': {
     hook: 'Your neighbour is your rival, and your neighbour’s neighbour is your friend. From that one idea the Arthaśāstra builds a circle of twelve kings. Choose one to see whose side they are likely to be on.',
+    intro: {
+      title: 'Is the king next door a friend or an enemy?',
+      paras: [
+        'The king next door is a natural rival. And the king beyond him? He is that rival’s neighbour, and therefore he is your friend!',
+        'From this one simple thought the Arthaśāstra built a circle of twelve kings. It is called the maṇḍala.',
+        'It helps us to see who is likely to take whose side. Choose a king in the picture above and find out.',
+      ],
+    },
     story: [
       {
         figure: 'surrounded',
         label: 'The problem',
         title: 'How does a kingdom survive among rivals?',
-        body: 'The Arthaśāstra speaks to a king who has neighbours on every side, officials who may steal, and a treasury that must be filled every year. It wants him to win, but it starts at home: train the prince, choose and test the ministers, get the fields and mines working. Only then does it turn to war.',
+        body: 'The Arthaśāstra speaks to a king who has rivals on every side. His officials may steal, and the treasury has to be filled every year. The book wants him to win, but it begins at home. First the prince must be educated, the ministers must be tested, and the fields and mines must be managed well. Only after that does it turn to war.',
       },
       {
         figure: 'strata',
         label: 'The people',
         title: 'One name, many teachers',
-        body: 'The book opens by saying that it gathers the treatises of earlier teachers into one. It quotes them, disagrees with them, and then gives the view of “Kauṭilya”. Tradition knows him as Cāṇakya, the minister who helped Candragupta Maurya to the throne. Many modern scholars see a later author, and editors after him.',
+        body: 'In its very first sentence the book says that it was made by bringing together the works of earlier teachers. It gives their opinions, argues with them, and then states the view of Kauṭilya. According to tradition Kauṭilya is Cāṇakya, the minister who put Candragupta on the throne. But many modern scholars believe that the author lived later.',
       },
       {
         figure: 'limbs',
         label: 'The breakthrough',
         title: 'The state as a system of seven parts',
-        body: 'King, ministers, land and people, fort, treasury, army and ally: the book treats these seven as parts of one whole, where weakness in one harms the rest. Foreign policy becomes a choice among six courses: make peace, wage war, wait, march, seek shelter, or make peace with one king while fighting another. The weaker king should make peace, the stronger may fight, and one who is neither should wait.',
+        body: 'The seven limbs of the state are the king, the ministers, the land and its people, the fort, the treasury, the army and the ally. If one of them becomes weak, the others suffer too. There are six courses in foreign policy: making peace, waging war, waiting, marching, seeking shelter, and making peace with one king while fighting another. The weak are advised to make peace, and the strong may fight.',
       },
       {
         figure: 'rediscovery',
         label: 'The impact',
         title: 'Quoted for centuries, lost, then found',
-        body: 'Kāmandaka turned its teaching into verse, and storytellers made Cāṇakya a legend. The full text dropped out of sight. Then a pandit from Tanjore district handed a palm-leaf copy to the Mysore Oriental Library, where the librarian R. Shamasastry recognised it in 1905. He printed the Sanskrit in 1909 and a full English translation in 1915.',
+        body: 'Kāmandaka put this teaching into verse, and storytellers turned Cāṇakya into a legend. But the book itself disappeared. Then a pandit from Tanjore district gave a palm-leaf copy to the library in Mysore. Shamasastry recognised it in 1905. The Sanskrit text was printed in 1909 and the complete English translation in 1915.',
       },
     ],
     forces: [
@@ -423,7 +431,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Politics',
         weight: 3,
-        headline: 'Many kings, none of them safe',
+        headline: 'Many kings, none of them safe', prose: ['The circle of twelve kings and the six policies show a world in which many kingdoms were competing. Today’s friend could be tomorrow’s enemy.', 'The book mentions neither the Mauryas nor Pāṭaliputra. It was therefore probably thinking of a regional kingdom rather than an empire. But there were spies both at home and abroad.'],
         points: [
           { text: 'The circle of twelve kings and the six policies assume a world of competing kingdoms, where today’s ally may be tomorrow’s rival.', evidence: 'documented' },
           { text: 'The book does not mention the Mauryas or their capital Pāṭaliputra. That suggests its model was a regional kingdom rather than an empire.', evidence: 'inferred' },
@@ -434,7 +442,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade & economy',
         weight: 3,
-        headline: 'A treasury fed by mines, fields and roads',
+        headline: 'A treasury fed by mines, fields and roads', prose: ['Mines that cost a great deal should be leased out, it says, and those that are easy to work should be run by the state itself. It prefers the southern road, because diamonds, pearls, shells and gold come from there.', 'Coral is among the precious things in the treasury. Trade of this kind with the Mediterranean is one reason why some scholars place the text around the first century.'],
         points: [
           { text: 'Costly mines are to be leased out for a share or a rent, while those that are cheap to work are run by the state itself.', evidence: 'documented' },
           { text: 'It prefers land routes to sea routes as safer to defend, and the southern road for its shells, diamonds, gems, pearls and gold.', evidence: 'documented' },
@@ -445,7 +453,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'A society ranked by law',
+        headline: 'A society ranked by law', prose: ['The laws accept slavery and give rules for it. They protect Āryas from being made slaves, but they do not protect everybody equally.', 'And in the same book we read that the king’s happiness lies in the happiness of his subjects. We have to accept that compassion and injustice can stand in one book.'],
         points: [
           { text: 'The laws accept slavery and bondage and set rules for them. They protect Āryas from being made slaves, but not everyone equally.', evidence: 'documented' },
           { text: 'The king’s day is measured against his people: “In the happiness of his subjects lies his happiness.”', evidence: 'documented' },
@@ -456,7 +464,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Science & debate',
         weight: 2,
-        headline: 'Politics argued as a subject of its own',
+        headline: 'Politics argued as a subject of its own', prose: ['There was a debate at that time about how many branches of knowledge there are. Some said one and some said two, and Kauṭilya accepts four.', 'One of them is ānvīkṣikī, critical inquiry. He calls it the lamp of all the sciences. How good it is to expect that whoever governs must be able to think!'],
         points: [
           { text: 'It reports a debate over what counts as knowledge. The followers of Bṛhaspati accept two sciences and those of Uśanas only one. Kauṭilya accepts four.', evidence: 'documented' },
           { text: 'One of the four is critical inquiry (ānvīkṣikī), under which it places Sāṃkhya, Yoga and Lokāyata. It calls this the lamp of all the sciences.', evidence: 'documented' },
@@ -467,7 +475,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Faith & ritual',
         weight: 1,
-        headline: 'Dharma present, but perhaps added later',
+        headline: 'Dharma present, but perhaps added later', prose: ['The book begins by bowing to Śukra and Bṛhaspati, the teachers of the asuras and of the gods.', 'The scholar Mark McClish thinks that the original work was practical and that the parts which place the king under dharma came later. And some of its spies go about dressed as holy men, which does not trouble the book at all.'],
         points: [
           { text: 'The text begins by saluting Śukra and Bṛhaspati, the teachers of the demons and of the gods.', evidence: 'documented' },
           { text: 'Mark McClish argues that the original work was practical and left dharma aside, and that the passages placing the king under sacred law came with a later revision.', evidence: 'debated' },
@@ -478,7 +486,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land & seasons',
         weight: 2,
-        headline: 'Rain, water and the king’s share',
+        headline: 'Rain, water and the king’s share', prose: ['The chapter on farming gives figures for different regions, which are usually understood as rainfall. But one scholar took them to be a share of the crop.', 'The tax depended on how the water was raised. It was a fifth of the crop if it was drawn by hand, a quarter if it was carried on the shoulders, and a third if it was lifted by a machine. A state that lives on crops always keeps an eye on the sky.'],
         points: [
           { text: 'The chapter on farming lists quantities for different regions: 16 droṇas for dry country, 13½ for Aśmaka, 23 for Avanti. This is usually read as rainfall, though one critic took it as a share of the crop.', evidence: 'debated' },
           { text: 'Water was charged by how it was raised: a fifth of the crop if lifted by hand, a quarter if carried on the shoulders, a third if raised by a water-lift.', evidence: 'documented' },
@@ -487,6 +495,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'There were rivals on every border, the army and the officials cost money every year, and trade, mines and farming were growing. The thought that came out of this was that a state is a machine with many parts, and that a trained king can understand it. But we should not take the book as a simple description of the Mauryan state. It says what a king should do and not what a particular king did. Max Weber said that Machiavelli’s book is harmless beside this one. It is true that there are spies and deceit in it. But there are also courts, irrigation and wages. Can you see such a circle at your workplace or in your housing society? Draw it on paper once!',
       pressures: [
         'Rival kingdoms on every border',
         'Armies and officials that cost money every year',
@@ -13799,21 +13808,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'dharmashastra/yajnavalkya': {
     hook: 'The baby is three days old and can’t even hold up his head yet. And already a part of the field belongs to him. So says the Mitākṣarā.',
+    intro: {
+      title: 'How can a three-day-old baby own land?',
+      paras: [
+        'The baby is three days old. He cannot hold up his head, and he can hardly open his eyes. And yet he already has a share in his father’s field!',
+        'A commentary called the Mitākṣarā says so. As soon as a son is born, he becomes a partner in the family land.',
+        'And a daughter? She had to wait until the year 2005 before the law gave her the same right.',
+      ],
+    },
     story: [
-      { figure: 'limbs', label: 'The problem', title: 'Too long, too muddled', body: 'Whoever wanted to look something up in Manu had to search. Yājñavalkya puts it in order: life, court, atonement.' },
-      { figure: 'court', label: 'The people', title: 'A commentator at court', body: 'Vijñāneśvara lives in Kalyāṇī under Vikramāditya VI. He calls his commentary modestly “the measured one” in words.' },
-      { figure: 'routes', label: 'The new idea', title: 'Two halves of India', body: 'Bengal and Assam follow the Dāyabhāga, almost everybody else the Mitākṣarā. In 1810 Colebrooke translates both for the courts.' },
-      { figure: 'balance', label: 'What happened next', title: 'The daughters’ turn', body: 'Ambedkar’s Hindu Code Bill is blocked, and he resigns in 1951. In 1955–56 parts of it come after all, in 2005 equality for daughters.' },
+      { figure: 'limbs', label: 'The problem', title: 'Too long, too muddled', body: 'It took a long time to find anything in the Manusmṛti, because everything was mixed together. The Yājñavalkya-smṛti solved this difficulty. It made three parts: daily conduct, matters of the court, and penance for wrongs. It was as if somebody had put three shelves into an untidy cupboard.' },
+      { figure: 'court', label: 'The people', title: 'A commentator at court', body: 'Then, around the beginning of the twelfth century, Vijñāneśvara wrote a commentary on it in the city of Kalyāṇī. He lived in the kingdom of the Cālukya ruler Vikramāditya VI. He named it Mitākṣarā, which means “of measured words”. In fact it is quite long! But because it was so clear, it was used throughout the country.' },
+      { figure: 'routes', label: 'The new idea', title: 'Two halves of India', body: 'India was divided into two parts over the question of inheritance. Bengal and Assam followed the Dāyabhāga. By that book the land belonged to the father as long as he lived. Most other regions followed the Mitākṣarā, which gave the son a right from birth. In 1810 Colebrooke translated both into English, and the courts began to use them.' },
+      { figure: 'balance', label: 'What happened next', title: 'The daughters’ turn', body: 'The daughters’ turn came very late. Dr Ambedkar tried to give rights to women in the Hindu Code Bill. It was blocked, and in 1951 he resigned as a minister. In 1955 and 1956 some parts of it became law after all. And in 2005 the daughter became a partner from birth, just like the son.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'Cālukyas of Kalyāṇī', points: [{ text: 'A strong kingdom in the Deccan. Vijñāneśvara praises city, king and himself.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 3, headline: 'Land that stays together', points: [{ text: 'Shared property protects the family from a father who wastes it. It also makes it hard to sell.', evidence: 'documented' }] },
-      { id: 'social', label: 'Society', weight: 3, headline: 'Half the family missing', points: [{ text: 'Daughters were given a wedding and upkeep instead of land.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Short as a sūtra', points: [{ text: 'A thousand verses, easy to learn and to comment on.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Śrāddha and inheritance', points: [{ text: 'In the Dāyabhāga, whoever can make the offering for the dead inherits.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 3, headline: 'Kalyāṇī, Mithilā, Varanasi, Bengal', points: [{ text: 'Regional schools of law take shape.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Cālukyas of Kalyāṇī', prose: ['The Cālukyas of Kalyāṇī were powerful kings of the Deccan. At the end of his commentary Vijñāneśvara praises the city, the king and himself.', 'He says that there is no city like Kalyāṇa, no king like Vikramārka and no scholar like Vijñāneśvara. He seems to have put all his modesty into the title!'], points: [{ text: 'A strong kingdom in the Deccan. Vijñāneśvara praises city, king and himself.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Land that stays together', prose: ['When the land belongs to everybody together, one wasteful father cannot put the family out on the street.', 'But if anyone wants to sell it, everybody has to agree. Protection and difficulty thus came from the same rule.'], points: [{ text: 'Shared property protects the family from a father who wastes it. It also makes it hard to sell.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Half the family missing', prose: ['Instead of land a daughter received the cost of her wedding and her upkeep. The land stayed with her brothers.', 'Half of the family did not even appear in the deed of partition. For centuries this rule seemed so natural that many people never questioned it.'], points: [{ text: 'Daughters were given a wedding and upkeep instead of land.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Short as a sūtra', prose: ['The Yājñavalkya-smṛti has about a thousand verses. The Manusmṛti is much longer.', 'Because it was short, it was easy to learn by heart and convenient to comment on. To say something briefly is a great art.'], points: [{ text: 'A thousand verses, easy to learn and to comment on.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Śrāddha and inheritance', prose: ['In the Dāyabhāga inheritance is connected with the rites for the dead. Whoever can make the offering to the ancestors is the heir.', 'Land and memory were thus tied together. The idea was that the field should go to those who would keep the memory.'], points: [{ text: 'In the Dāyabhāga, whoever can make the offering for the dead inherits.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Kalyāṇī, Mithilā, Varanasi, Bengal', prose: ['Different schools of law grew up in places such as Kalyāṇī, Mithilā, Kāśī and Bengal.', 'The books were the same, but each region interpreted them according to its own way of life. The law changed as one moved across the map.'], points: [{ text: 'Regional schools of law take shape.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Manu is unwieldy', 'Family land and disputes', 'A court that values scholars'], idea: 'Law must be so clear that one can judge by it', changed: ['Mitākṣarā as law for most of India', 'Two schools of inheritance', 'A long road to daughters’ rights'] },
+    chain: {
+      text: 'The Manusmṛti was difficult to use, people were quarrelling over family land, and scholars were honoured at the court of Kalyāṇī. The thought that came out of this was that the law must be so clear that cases can really be decided by it. Did women own nothing at all? They had strīdhana, their jewellery and gifts, and Vijñāneśvara interpreted this term generously. But land remained another matter. Is this the Yājñavalkya of the Upaniṣads? Probably not, for many centuries seem to lie between them. Ask one question at home today. Whose names are on the papers of our house or our land? And whose names are missing?', pressures: ['Manu is unwieldy', 'Family land and disputes', 'A court that values scholars'], idea: 'Law must be so clear that one can judge by it', changed: ['Mitākṣarā as law for most of India', 'Two schools of inheritance', 'A long road to daughters’ rights'] },
     timeline: {
       title: 'Who gets the field?', note: '', range: [300, 2010],
       lives: [
@@ -13848,21 +13866,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'dharmashastra/narada': {
     hook: '“Did you see it yourself, or were you told?” Every judge asks that. Nārada asked it some fifteen hundred years ago.',
+    intro: {
+      title: 'Did you see it yourself, or did you hear it from someone?',
+      paras: [
+        'If somebody says “He stole it!”, what does a good judge ask first? “Did you see it yourself, or did you hear it from someone?”',
+        'This question is asked today in every court. The Nārada-smṛti asked it about fifteen hundred years ago.',
+        'The book is almost entirely about the court. Its concern is not only what is right but also how to find out what really happened.',
+      ],
+    },
     story: [
-      { figure: 'balance', label: 'The problem', title: 'Paradise is over', body: 'Once people were honest, says the book, and there was no need of courts. Now there’s greed and hatred. So we need procedure.' },
-      { figure: 'pen', label: 'The people', title: 'Only law', body: 'Nārada leaves out bathing, food and penance and concentrates on lawsuits. That’s new.' },
-      { figure: 'names', label: 'The new idea', title: 'Rules for judges too', body: 'They’re not to take gifts, not to speak in private with one side, and not to stay silent when the king errs.' },
-      { figure: 'rediscovery', label: 'What happened next', title: 'Found again', body: 'In 1876 Julius Jolly publishes a translation. Lariviere’s critical edition of 1989 compares manuscripts from Nepal and the far south.' },
+      { figure: 'balance', label: 'The problem', title: 'Paradise is over', body: 'The book begins a little sadly. Once people spoke the truth, and there was no need of courts. Then greed and hatred came, and so lawsuits began. Every generation believes that people used to be better. It makes us smile to read that they thought so fifteen hundred years ago as well.' },
+      { figure: 'pen', label: 'The people', title: 'Only law', body: 'Nārada did something bold. He put aside how to bathe, what to eat and how to do penance. He paid attention only to disputes and how they are decided. They are about debts, deposits, partnerships, wages and boundaries. It was as if somebody had taken only the court file out of all the papers in the house.' },
+      { figure: 'names', label: 'The new idea', title: 'Rules for judges too', body: 'There were rules not only for those who quarrelled but also for those who judged. A judge should not speak alone with one side. He should not accept gifts. And he should not remain silent when the king makes a mistake. Whoever sits in the assembly, sees an injustice and does not speak is also guilty.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Found again', body: 'Later only a few people knew the book. In 1876 the German scholar Julius Jolly translated it into English. Then in 1989 Richard Lariviere compared manuscripts from Nepal and from the south and published a careful edition. There are people who travel so far for a single book.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'The king’s court', points: [{ text: 'The king presides or appoints a judge. Below him guilds and village assemblies decide.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 3, headline: 'Loans, wages, partners', points: [{ text: 'The longest chapter is about debts.', evidence: 'documented' }] },
-      { id: 'social', label: 'Society', weight: 2, headline: 'Not all witnesses counted alike', points: [{ text: 'Birth, gender and trade played a part. There the book is a child of its age.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Theory of proof', points: [{ text: 'Document before witness, witness before inference, inference before ordeal.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Oath and ordeal', points: [{ text: 'If there was nothing else: fire, water, scales. That was already debated then.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'Handed down widely', points: [{ text: 'Manuscripts from Nepal and from the far south.', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'The king’s court', prose: ['The king judged himself or appointed a judge. Below him the guilds and the village assemblies decided cases.', 'Not every quarrel went as far as the king. Most matters were probably settled under the village tree.'], points: [{ text: 'The king presides or appoints a judge. Below him guilds and village assemblies decide.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Loans, wages, partners', prose: ['The longest chapter is about debts. It explains who has to repay, how much interest there may be, and what a son must do if his father has died.', 'This tells us what people quarrelled about. Times have changed, but lending money is still a test of friendship.'], points: [{ text: 'The longest chapter is about debts.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Not all witnesses counted alike', prose: ['Not everybody’s testimony was given the same weight. Differences were made according to birth, occupation, and whether the witness was a man or a woman.', 'A book that spoke so carefully about evidence could not rise above its own time here.'], points: [{ text: 'Birth, gender and trade played a part. There the book is a child of its age.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Theory of proof', prose: ['A document counts for more than a witness, and a witness for more than an inference. Only if there is nothing else should an ordeal be used.', 'This ladder of evidence reminds us of a modern court. We should put our feelings aside and first show the paper.'], points: [{ text: 'Document before witness, witness before inference, inference before ordeal.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Oath and ordeal', prose: ['An ordeal meant testing the truth by fire, by water or by scales. People believed that God would save whoever was telling the truth.', 'It seems cruel to us today, and it was. But it is mentioned as a last resort, and even at that time people argued about it.'], points: [{ text: 'If there was nothing else: fire, water, scales. That was already debated then.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Handed down widely', prose: ['Manuscripts of the text are found from Nepal to the south of India.', 'People at the foot of the Himālaya and people by the sea were looking for answers to the same question. After all, there are liars everywhere!'], points: [{ text: 'Manuscripts from Nepal and from the far south.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['More trade, more disputes', 'Kings want a reliable court', 'Manu mixes everything up'], idea: 'Not only what is right matters, but also how one finds it out', changed: ['Procedure as a subject of its own', 'Duties of judges', 'A model for later digests'] },
+    chain: {
+      text: 'Trade had grown, and disputes had grown with it. Kings wanted a court that could be trusted, and the Manusmṛti mixed everything together. The thought that came out of this was that it is not enough to know what is right. It also matters how we find out what is true. Was everybody equal before the law? No, that principle came with the Constitution. But the demand that a judge should be impartial is very old. If something bad about a person reaches you on WhatsApp today, ask yourself Nārada’s question before you forward it. Did I see this myself?', pressures: ['More trade, more disputes', 'Kings want a reliable court', 'Manu mixes everything up'], idea: 'Not only what is right matters, but also how one finds it out', changed: ['Procedure as a subject of its own', 'Duties of judges', 'A model for later digests'] },
     timeline: {
       title: 'A book for judges', note: '', range: [350, 2000],
       lives: [
@@ -13895,21 +13922,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'dharmashastra/brihaspati': {
     hook: 'A thief is found, holding the stolen necklace. The law book is clear. But wait, says Bṛhaspati: what if someone put it into his hand?',
+    intro: {
+      title: 'Is a man a thief because he is holding the necklace?',
+      paras: [
+        'A stolen necklace is found in a man’s hand. The book says that whoever is found with stolen goods is a thief. Should he be punished, then?',
+        'Bṛhaspati tells us to wait. What if somebody put the necklace into his hand on purpose?',
+        'He says that a decision should not be based on the śāstra alone, because dharma is harmed when a judgement is given without thinking.',
+      ],
+    },
     story: [
-      { figure: 'sealed', label: 'The problem', title: 'A book disappears', body: 'It must have been well known, for all the later ones quote it. Yet no manuscript has survived.' },
-      { figure: 'scales', label: 'The people', title: 'Thinking along', body: 'One mustn’t judge by the letter alone. He recalls the sage Māṇḍavya, who was taken for a thief because stolen goods lay near him.' },
-      { figure: 'fish', label: 'The new idea', title: 'Merchants need paper', body: 'He describes deeds of gift, sale, loan, partnership. A guild shares profit and loss by the share each has put in.' },
-      { figure: 'rediscovery', label: 'What happened next', title: 'Put together from quotations', body: 'In 1941 K. V. Rangaswami Aiyangar publishes a reconstruction, from hundreds of quotations.' },
+      { figure: 'sealed', label: 'The problem', title: 'A book disappears', body: 'The Bṛhaspati-smṛti was once very famous. All the later writers quote its verses. But not a single manuscript of the original book can be found today. It is like a person about whom everybody talks but who never appears.' },
+      { figure: 'scales', label: 'The people', title: 'Thinking along', body: 'Why should we not judge by the book alone? Bṛhaspati reminds us of the sage Māṇḍavya. He was sitting in silent meditation when thieves threw down their stolen goods near him. Because he did not say anything, he himself was taken for the thief and punished. There was evidence, but the truth was different.' },
+      { figure: 'fish', label: 'The new idea', title: 'Merchants need paper', body: 'Merchants wanted paper and not only words. Bṛhaspati describes deeds of gift, deeds of sale, loan documents and partnership agreements. When people trade together, each shares in the profit and in the loss according to the capital that they have put in. We can read the same rule in partnership agreements today.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Put together from quotations', body: 'In the twentieth century a scholar named Rangaswami Aiyangar took up a difficult task. He collected hundreds of quotations from Bṛhaspati in the old books and put them together, and in 1941 the work was printed in Baroda. The lost book stood up again, as when we join the pieces of a broken pot.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 2, headline: 'Courts on several levels', points: [{ text: 'Family, guild, village assembly, royal judge. One could go one level higher.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Economy', weight: 3, headline: 'Guilds and partnerships', points: [{ text: 'Goldsmiths, traders, builders, musicians: he explains how they share.', evidence: 'documented' }] },
-      { id: 'social', label: 'Society', weight: 2, headline: 'A widow’s share', points: [{ text: 'Bṛhaspati argues for the widow as heir: half the husband’s body lives on in her.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Forged documents', points: [{ text: 'Handwriting, seal and custom of the place are to be compared.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little ritual', points: [{ text: 'What survives deals mostly with law.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'Trading towns', points: [{ text: 'The rules sound of ports, markets and caravans.', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Courts on several levels', prose: ['First came the elders of the family, then the guild, then the village assembly, and finally the king’s judge. Whoever did not find justice in one place could go one step higher.', 'Today we go from a lower court to a higher one. This arrangement reminds us of it.'], points: [{ text: 'Family, guild, village assembly, royal judge. One could go one level higher.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Guilds and partnerships', prose: ['Goldsmiths, traders, builders and also musicians worked together. Bṛhaspati explains how they should divide what they earned.', 'It is amusing to read that even the accounts of a troupe of dancers and singers appear in the law. That artists should be paid on time is an old concern.'], points: [{ text: 'Goldsmiths, traders, builders, musicians: he explains how they share.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'A widow’s share', prose: ['When a husband dies, half of his body lives on in his wife. Bṛhaspati asks how somebody else could inherit while she is alive.', 'This was a very important argument at that time. Not everybody accepted it, but later it helped those who spoke up for widows.'], points: [{ text: 'Bṛhaspati argues for the widow as heir: half the husband’s body lives on in her.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Forged documents', prose: ['A document can be false. He therefore says that the handwriting, the seal and the local way of writing should be compared.', 'We see from this that forged papers are not a problem of today alone. As soon as there were documents, there were false documents too.'], points: [{ text: 'Handwriting, seal and custom of the place are to be compared.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little ritual', prose: ['The verses that have survived say very little about worship and ritual. Most of them are about law and business.', 'Perhaps there was also a part about ritual that nobody quoted. We shall never know completely what has been lost.'], points: [{ text: 'What survives deals mostly with law.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Trading towns', prose: ['When we read these rules, we see ports, markets and caravans of oxen before our eyes.', 'A merchant who travelled far had to trust strangers. The law was there to support this trust.'], points: [{ text: 'The rules sound of ports, markets and caravans.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['Trade over long distances', 'Books are followed blindly', 'Nārada’s rules of procedure'], idea: 'A text can’t think. The judge has to', changed: ['Reason as a principle of law', 'Clear rules for contracts', 'Arguments for widows’ rights'] },
+    chain: {
+      text: 'Long-distance trade was growing, people were following books blindly, and Nārada had described how a court should proceed. A bold thought came out of this. A book cannot think. The judge has to do it. How reliable is the reconstructed work? The verses are well supported, but we cannot be certain about their order or whether they all come from one author. Is this Bṛhaspati, the teacher of the gods? No, the author took that name, and we do not know his real one. The next time somebody shows you a rule and says “This is what is written”, ask what really happened here.', pressures: ['Trade over long distances', 'Books are followed blindly', 'Nārada’s rules of procedure'], idea: 'A text can’t think. The judge has to', changed: ['Reason as a principle of law', 'Clear rules for contracts', 'Arguments for widows’ rights'] },
     timeline: {
       title: 'Lost, quoted, put together', note: '', range: [500, 2000],
       lives: [
@@ -13942,21 +13978,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'arthashastra': {
     hook: '“It’s as hard to know when an official takes money as to know when a fish in the water is drinking.” That was written some two thousand years ago.',
+    intro: {
+      title: 'Who can say when a fish drinks water?',
+      paras: [
+        'Can we see when a fish that swims in the water is drinking? It is just as difficult, says the Arthaśāstra, to see when an official takes money.',
+        'This sentence is about two thousand years old. When we read it, it seems to come from yesterday’s newspaper.',
+        'Arthaśāstra is the science of running a state. There are few dreams in it and many accounts.',
+      ],
+    },
     story: [
-      { figure: 'aims', label: 'The problem', title: 'Dharma alone isn’t enough', body: 'Good intentions don’t build irrigation canals and don’t stop an enemy. Someone has to count, plan and check.' },
-      { figure: 'polygon', label: 'The people', title: 'A science of its own', body: 'Kauṭilya names older teachers and contradicts them, politely but firmly. So there was already a debate.' },
-      { figure: 'court', label: 'The new idea', title: 'It gets shorter and more pious', body: 'Kāmandaka makes verses of it, Somadeva the Jain short sentences. In Marathi Rāmcandrapant Amātya writes the Ājñāpatra for the Marathas.' },
-      { figure: 'sealed', label: 'What happened next', title: 'Lost and found again', body: 'In 1905 a palm-leaf manuscript comes to the library in Mysore. R. Shamasastry recognises it. In 1909 the text is printed.' },
+      { figure: 'aims', label: 'The problem', title: 'Dharma alone isn’t enough', body: 'It is not enough for a king to be good. Good intentions do not dig canals, and they do not make an enemy turn back. Somebody has to count, plan and check. A separate science called artha therefore arose beside dharma. Both a good purpose and a good system are needed.' },
+      { figure: 'polygon', label: 'The people', title: 'A science of its own', body: 'Kauṭilya names earlier teachers and then calmly says “neti Kauṭilyaḥ”, which means that Kauṭilya does not agree. We learn from this that politics had already been debated for a long time. This book was not composed in a single night by one clever man.' },
+      { figure: 'court', label: 'The new idea', title: 'It gets shorter and more pious', body: 'Later this science became shorter and a little gentler. Kāmandaka put it into verse. Somadeva, a Jain teacher, wrote short sentences on good policy. And in the Maratha kingdom Rāmcandrapant Amātya wrote the Ājñāpatra. It is concerned with forts and the navy, and even with the trees of the farmers.' },
+      { figure: 'sealed', label: 'What happened next', title: 'Lost and found again', body: 'Then the original Arthaśāstra disappeared from sight. In 1905 a pandit brought a palm-leaf manuscript to the library in Mysore. The librarian, Shamasastry, read it and understood what he had in his hands. In 1909 it was printed. Those who had said that Indians knew nothing of politics had received their answer.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'Seven limbs', points: [{ text: 'King, ministers, land and people, fortress, treasury, army, ally. If one falls ill, all suffer.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 3, headline: 'Treasury first', points: [{ text: '“All undertakings depend on the treasury.” But one plucks taxes like ripe fruit, never unripe.', evidence: 'documented' }] },
-      { id: 'social', label: 'Society', weight: 2, headline: 'Everybody is watched', points: [{ text: 'Spies as monks, merchants, students. And the poor, old and orphaned are to be looked after by the king.', evidence: 'inferred' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Counting and measuring', points: [{ text: 'Weights, wages, mines, elephants, calendars, laws: all with numbers.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Dharma isn’t forgotten', points: [{ text: 'But it comes from artha, says Kauṭilya: without means there’s no giving.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 3, headline: 'Land is wealth', points: [{ text: 'Water, forests, mines and roads make a country strong.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Seven limbs', prose: ['A state has seven limbs: the king, the ministers, the land and its people, the fort, the treasury, the army and the ally.', 'If one limb is ill, the whole body suffers. What use is a brave king if the treasury is empty?'], points: [{ text: 'King, ministers, land and people, fortress, treasury, army, ally. If one falls ill, all suffer.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Treasury first', prose: ['Kauṭilya says that all undertakings depend on the treasury. The king should therefore look after it first.', 'But how should taxes be collected? They should be plucked like ripe fruit. If the fruit is plucked unripe, it is lost, and the tree is hurt as well.'], points: [{ text: '“All undertakings depend on the treasury.” But one plucks taxes like ripe fruit, never unripe.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Everybody is watched', prose: ['Spies went everywhere, disguised as monks, merchants and students. The king is told to watch even his own ministers.', 'And the same book says that the king should support orphans, the old and the sick. Care and suspicion sit together on the same page.'], points: [{ text: 'Spies as monks, merchants, students. And the poor, old and orphaned are to be looked after by the king.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Counting and measuring', prose: ['Weights, wages, mines, elephants and the calendar are all described with numbers.', 'The thought behind this seems to be that we can only look after what we can measure. What we call data today was needed even then.'], points: [{ text: 'Weights, wages, mines, elephants, calendars, laws: all with numbers.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Dharma isn’t forgotten', prose: ['Dharma has not been forgotten. But Kauṭilya says that artha is the chief of the three aims, because dharma and pleasure both rest on it.', 'How can we give if there is no grain in the house? The thought sounds dry, but a hungry person understands it at once.'], points: [{ text: 'But it comes from artha, says Kauṭilya: without means there’s no giving.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Land is wealth', prose: ['The strength of a country depends on water, forests, mines and roads.', 'The king is therefore told to found new villages, to build reservoirs and to give seed to the farmers. Gold is in the fields before it is in the treasury.'], points: [{ text: 'Water, forests, mines and roads make a country strong.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Larger states with many officials', 'Costly wars', 'Older teachers of politics'], idea: 'The happiness of the people is the happiness of the king', changed: ['Handbooks for princes', 'Nīti in fables and proverbs', 'A new view of ancient India'] },
+    chain: {
+      text: 'Kingdoms were growing, wars were expensive, and there were already older teachers of politics. This science arose out of that, and its most famous sentence says that the king’s happiness lies in the happiness of his subjects. Is Kauṭilya the Machiavelli of India? Neither of them is carried away by feeling. But Kauṭilya’s book also deals with wages, forests, law and welfare, and it is much older. Does it come from the time of Candragupta? Tradition says so, but many scholars believe that its present form is later. Write down the accounts of your household for a month. Perhaps you will see where the fish is drinking.', pressures: ['Larger states with many officials', 'Costly wars', 'Older teachers of politics'], idea: 'The happiness of the people is the happiness of the king', changed: ['Handbooks for princes', 'Nīti in fables and proverbs', 'A new view of ancient India'] },
     timeline: {
       title: 'Teachers of politics', note: '', range: [-100, 2000],
       lives: [
@@ -13991,21 +14036,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'arthashastra/kamandaka': {
     hook: 'Imagine that somebody turned the tax laws into poetry for a sixteen-year-old. That’s more or less what Kāmandaka did.',
+    intro: {
+      title: 'How do you teach statecraft to a sixteen-year-old?',
+      paras: [
+        'Imagine that somebody had put all the income tax rules into poetry for a boy of sixteen! This is more or less what Kāmandaka did.',
+        'The Arthaśāstra was long and dry. But a prince had to learn quickly.',
+        'He therefore wrote the Nītisāra, the essence of statecraft. Its first lesson is not about the enemy. It is about oneself.',
+      ],
+    },
     story: [
-      { figure: 'garland', label: 'The problem', title: 'Who reads 6,000 lines of prose?', body: 'Princes had to learn statecraft. The Arthaśāstra was too much for that.' },
-      { figure: 'climb', label: 'The people', title: 'A pupil makes verses', body: 'Kāmandaka bows to Viṣṇugupta, that is Kauṭilya, who “drew the nectar of nīti from the ocean of arthaśāstra”.' },
-      { figure: 'fable', label: 'The new idea', title: 'Elephants as a warning', body: 'The deer loves music, the elephant touch, the moth light, the fish taste, the bee scent. Each perishes by one sense. And man, who has all five?' },
-      { figure: 'routes', label: 'What happened next', title: 'Across the sea', body: 'The Nītisāra was known in Java and Bali. In 1849 its printing begins in Calcutta.' },
+      { figure: 'garland', label: 'The problem', title: 'Who reads 6,000 lines of prose?', body: 'Princes had to be taught how to run a state. If the heavy prose of the Arthaśāstra had been put before them, they would probably have run off to hunt. We have sometimes felt the same when we looked at a textbook. Somebody had to make it easier.' },
+      { figure: 'climb', label: 'The people', title: 'A pupil makes verses', body: 'Kāmandaka bows to Viṣṇugupta, that is, to Kauṭilya. He says that Kauṭilya drew the nectar of good policy out of the great ocean of arthaśāstra. Then he himself put this nectar into verse. How good a habit it is to acknowledge what we owe to those before us and then to go on with the work.' },
+      { figure: 'fable', label: 'The new idea', title: 'Elephants as a warning', body: 'His most memorable lesson is about animals. The deer is tempted by music, the elephant by touch, the moth by light, the fish by taste and the bee by scent. Each of them loses its life through a single sense. What, then, will happen to human beings, who have all five?' },
+      { figure: 'routes', label: 'What happened next', title: 'Across the sea', body: 'The teaching travelled across the sea. In Java and Bali, too, the name of Kāmandaka appears in books on politics. And in India the printing of the Nītisāra began in Calcutta in 1849. Verses on palm leaves had gone out by ship, and in the end they reached the printing press.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'Small kingdoms, many neighbours', points: [{ text: 'After the Guptas there’s no great empire. Alliances are worth more than armies.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Economy', weight: 1, headline: 'Hardly any economy', points: [{ text: 'Compared with Kauṭilya that’s missing here. What remains are treasury and gifts.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 1, headline: 'For the court', points: [{ text: 'The book addresses princes, not officials or citizens.', evidence: 'inferred' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Easier to remember', points: [{ text: 'Verse, comparisons, lists of six and of seven.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'More dharma', points: [{ text: 'He recommends moderation and warns against needless war.', evidence: 'inferred' }] },
-      { id: 'land', label: 'Land', weight: 3, headline: 'South-East Asia', points: [{ text: 'Old Javanese works on politics carry his name.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Small kingdoms, many neighbours', prose: ['Many small kingdoms arose after the Gupta empire. None of them could manage by its own strength alone.', 'A good friend was therefore worth more than an army. That the small should hold together was the practical wisdom of the time.'], points: [{ text: 'After the Guptas there’s no great empire. Alliances are worth more than armies.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Hardly any economy', prose: ['Kauṭilya had written a great deal about mines, farming and wages. Kāmandaka left almost all of this out.', 'Only the treasury and gifts remained. A prince would perhaps have found the accounts of a mine boring, but it is on these that a state runs.'], points: [{ text: 'Compared with Kauṭilya that’s missing here. What remains are treasury and gifts.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'For the court', prose: ['The book is meant for a prince and not for an official or a farmer.', 'What becomes of ordinary people is left to the goodness of the king. We live in a democracy today, and so we notice the difference quickly.'], points: [{ text: 'The book addresses princes, not officials or citizens.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Easier to remember', prose: ['There are lists such as the six policies and the seven limbs, simple comparisons and the rhythm of verse. All this helps a pupil to remember.', 'A good teacher makes a difficult thing easy without making it false. This is what Kāmandaka tried to do.'], points: [{ text: 'Verse, comparisons, lists of six and of seven.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'More dharma', prose: ['He tells the king to show restraint and not to make war without need. His tone is a little gentler than Kauṭilya’s.', 'He knew that even the winner loses a great deal in a war. If talking is enough, the sword is better left in its sheath.'], points: [{ text: 'He recommends moderation and warns against needless war.', evidence: 'inferred' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'South-East Asia', prose: ['There are books on politics in the old language of Java, and the name of Kāmandaka appears in them.', 'Spices came from there on the merchants’ ships, and thoughts about how to run a state went from here. Both kinds of goods were in demand!'], points: [{ text: 'Old Javanese works on politics carry his name.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['The Arthaśāstra is too long', 'Princes need to be educated', 'Many rival courts'], idea: 'Whoever can’t rule himself shouldn’t rule others', changed: ['Mirror for princes in verse', 'Quotations in the Hitopadeśa', 'Politics in Java and Bali'] },
+    chain: {
+      text: 'The Arthaśāstra was too long, princes had to be taught, and many small courts were competing with one another. Out of this came the main thought of the Nītisāra. Whoever cannot rule themselves should not rule others. When did Kāmandaka live? Estimates range from the time of the Guptas to the eighth century, and nothing is certain. He also gives deception a place, but only as a last resort against a stronger enemy. First we should talk, then we should give, and only then should we go further. Look at which of your senses the phone in your hand is pulling today. The moth sees a lamp, and we see a screen. The only difference is that we are able to stop.', pressures: ['The Arthaśāstra is too long', 'Princes need to be educated', 'Many rival courts'], idea: 'Whoever can’t rule himself shouldn’t rule others', changed: ['Mirror for princes in verse', 'Quotations in the Hitopadeśa', 'Politics in Java and Bali'] },
     timeline: {
       title: 'From prose to verse', note: '', range: [-100, 2000],
       lives: [
