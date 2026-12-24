@@ -83,7 +83,6 @@ export function buildWhatsAppMessage(index: number, siteUrl: string): string {
       '',
       `💭 ${post.mr.thought}`,
       '',
-      `⏱ ${toDeva(en.minutes)} मिनिटे`,
       '👉 पुढे वाचा:',
       link,
       '',
@@ -96,7 +95,6 @@ export function buildWhatsAppMessage(index: number, siteUrl: string): string {
       '',
       `💭 ${post.en.thought}`,
       '',
-      `⏱ ${en.minutes} min read`,
       '👉 Read more:',
       link,
     ].join('\n');
@@ -117,7 +115,6 @@ export function buildWhatsAppMessage(index: number, siteUrl: string): string {
     en.why,
     trimSummary(ce.summary, 32),
     '',
-    `⏱ ${toDeva(en.minutes)} मिनिटे · ${en.minutes} min read`,
     `👉 पुढे वाचा · Read more:`,
     link,
   ];

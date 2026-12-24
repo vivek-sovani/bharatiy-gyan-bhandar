@@ -22,7 +22,7 @@ _आपल्या परंपरेबद्दल आपल्याला �
 म्हणून उद्यापासून एक लहानशी सुरुवात करूया. रोज एक पोस्ट येईल, एखाद्या ग्रंथाची, विचाराची किंवा व्यक्तीची गोष्ट घेऊन. ती वाचायला दोन मिनिटं पुरतात, आणि ती स्वतःत पूर्ण आहे.
 
 *आणखी जाणून घ्यायचं असेल तर:*
-👉 पोस्टखालच्या लिंकवर क्लिक करा. त्या दिवसाचं पान उघडेल. ते वाचायला ५ ते १० मिनिटं पुरतात.
+👉 पोस्टखालच्या लिंकवर क्लिक करा. त्या दिवसाचं पान उघडेल.
 👉 पान वाचताना "अधिक खोलात" हा भाग उघडून पाहा. तिथे आणखी कथा, नावं आणि मूळ ग्रंथांतल्या ओळी वाचायला मिळतील.
 👉 वरच्या EN / मराठी बटणाने भाषा बदलता येते.
 
@@ -49,7 +49,7 @@ If we cannot, there is nothing to be ashamed of. Nobody ever taught us. Not at s
 So, a small beginning, from tomorrow. One post a day, telling the story of one text, idea or person. It takes two minutes to read, and it is complete on its own.
 
 *If you want to know more:*
-👉 Tap the link under the post. That day's page opens, for a 5 to 10 minute reading.
+👉 Tap the link under the post. That day's page opens.
 👉 While you read, open the "Go deeper" part. It holds more stories, names and lines from the original texts.
 👉 EN / मराठी at the top switches the language.
 
