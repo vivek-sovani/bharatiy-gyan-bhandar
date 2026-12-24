@@ -704,4 +704,92 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  infinity: {
+    en: {
+      ask: 'A hotel with infinitely many rooms is full. Can another guest still come?',
+      caption: 'Hilbert’s hotel shows how strangely the infinite behaves.',
+      items: [
+        { key: 'One guest', show: 'Yes', title: 'Everyone moves up by one', body: 'The guest from 1 goes to 2, from 2 to 3, and so on. Room 1 is free.' },
+        { key: 'Ten guests', show: 'Yes', title: 'Everyone moves up by ten', body: 'The same trick, only a little more carrying of suitcases.' },
+        { key: 'Infinitely many', show: 'Yes', title: 'Everyone doubles their number', body: 'From 1 to 2, from 2 to 4, from 3 to 6. All the odd rooms become free.' },
+        { key: 'All points on a line', show: 'No', title: 'Here it ends', body: 'Cantor proved that there are too many of them. This infinity is larger.' },
+      ],
+    },
+    mr: {
+      ask: 'अनंत खोल्यांचे हॉटेल भरलेले आहे. आणखी एक पाहुणा मावेल का?',
+      caption: 'अनंत किती विचित्र वागते, हे हिल्बर्टचे हॉटेल दाखवते.',
+      items: [
+        { key: 'एक पाहुणा', show: 'हो', title: 'सगळे एक खोली पुढे', body: '१ मधला २ मध्ये जातो, २ मधला ३ मध्ये, असेच पुढे. खोली १ रिकामी!' },
+        { key: 'दहा पाहुणे', show: 'हो', title: 'सगळे दहा खोल्या पुढे', body: 'तीच युक्ती, फक्त सामान जरा जास्त उचलावे लागते.' },
+        { key: 'अनंत पाहुणे', show: 'हो', title: 'सगळे दुप्पट क्रमांकावर', body: '१ मधला २ मध्ये, २ मधला ४ मध्ये, ३ मधला ६ मध्ये. सगळ्या विषम खोल्या रिकाम्या!' },
+        { key: 'रेषेवरचे सगळे बिंदू', show: 'नाही', title: 'इथे मात्र संपले', body: 'ते फारच जास्त असतात, हे कँटर यांनी सिद्ध केले. हे अनंत मोठे आहे.' },
+      ],
+    },
+  },
+  pranayama: {
+    en: {
+      ask: 'Four ways of breathing. What is each of them good for?',
+      caption: 'Practise gently, and stop at once if you feel dizzy.',
+      items: [
+        { key: 'Long out', show: '4 : 6', title: 'For every day', body: 'Breathe in while counting to four and out while counting to six. No holding, no effort.' },
+        { key: 'Alternate', show: 'left, right', title: 'Nāḍīśodhana', body: 'Through one nostril in, through the other out. The hand helps, and the thoughts become quieter.' },
+        { key: 'The bee', show: 'mmmmm', title: 'Bhrāmarī', body: 'Hum softly while breathing out. The outward breath becomes long by itself.' },
+        { key: 'Fast', show: 'Take care!', title: 'Kapālabhāti', body: 'Short pushes of the belly. Not for high blood pressure, heart trouble, epilepsy or pregnancy.' },
+      ],
+    },
+    mr: {
+      ask: 'श्वासाच्या चार रीती. कोणती कशासाठी?',
+      caption: 'हळुवार करा, आणि गरगरले तर लगेच थांबा.',
+      items: [
+        { key: 'लांब सोडा', show: '४ : ६', title: 'रोजच्यासाठी', body: 'चार मोजेपर्यंत घ्या, सहा मोजेपर्यंत सोडा. रोखायचे नाही, जोर लावायचा नाही.' },
+        { key: 'आलटून पालटून', show: 'डावी, उजवी', title: 'नाडीशोधन', body: 'एका नाकपुडीने घ्यायचा, दुसरीने सोडायचा. हात मदत करतो, आणि विचार शांत होतात.' },
+        { key: 'भुंगा', show: 'म्‌म्‌म्‌म्‌', title: 'भ्रामरी', body: 'श्वास सोडताना हलकेच गुणगुणा. सोडणे आपोआप लांबते.' },
+        { key: 'जलद', show: 'जपून!', title: 'कपालभाती', body: 'पोटाचे छोटे धक्के. रक्तदाब, हृदयविकार, अपस्मार किंवा गरोदरपण असेल तर नको.' },
+      ],
+    },
+  },
+  shatkarma: {
+    en: {
+      ask: 'What would a doctor say today?',
+      caption: 'The old name, and a careful judgement of our time.',
+      items: [
+        { key: 'Jalaneti', show: 'Yes, but…', title: 'Rinsing the nose', body: 'Only with boiled and cooled or sterile water, with salt and a clean pot.' },
+        { key: 'Trāṭaka', show: 'Harmless', title: 'Looking at a flame', body: 'It calms many people. Stop when the eyes hurt, and never look into the sun.' },
+        { key: 'Kapālabhāti', show: 'With care', title: 'Fast breathing', body: 'Not for heart trouble, high blood pressure, epilepsy or pregnancy.' },
+        { key: 'Vastradhauti', show: 'No', title: 'Swallowing cloth', body: 'There is a danger of choking and of injury. It has no place at home.' },
+      ],
+    },
+    mr: {
+      ask: 'आजचे डॉक्टर काय म्हणतील?',
+      caption: 'जुने नाव, आणि आजचे काळजीपूर्वक मत.',
+      items: [
+        { key: 'जलनेती', show: 'हो, पण…', title: 'नाक धुणे', body: 'पाणी उकळून थंड केलेले किंवा निर्जंतुकच हवे. मीठ हवे, आणि भांडे स्वच्छ.' },
+        { key: 'त्राटक', show: 'निरुपद्रवी', title: 'ज्योतीकडे पाहणे', body: 'अनेकांना शांत वाटते. डोळे दुखले की थांबा, आणि सूर्याकडे कधीच पाहू नका.' },
+        { key: 'कपालभाती', show: 'जपून', title: 'जलद श्वास', body: 'हृदयविकार, रक्तदाब, अपस्मार किंवा गरोदरपण असेल तर नको.' },
+        { key: 'वस्त्रधौती', show: 'नको', title: 'कापड गिळणे', body: 'गुदमरण्याचा आणि इजेचा धोका. घरी मुळीच नाही.' },
+      ],
+    },
+  },
+  mindfulness: {
+    en: {
+      ask: 'Look through the four windows of the Buddha. What do you notice right now?',
+      caption: 'Take ten seconds for each. You need not change anything.',
+      items: [
+        { key: 'Body', show: 'The feet', title: 'Where do they touch the ground?', body: 'Warm or cold, heavy or light. Only notice it.' },
+        { key: 'Feeling', show: 'Pleasant?', title: 'Unpleasant or neither', body: 'Behind every moment there is such a small colouring. We usually act on it at once.' },
+        { key: 'Mind', show: 'What weather?', title: 'Clear, cloudy, stormy', body: 'You are not the weather. You are looking at it.' },
+        { key: 'What appears', show: 'A thought', title: 'It comes and it goes', body: 'Where was it before? You can wait for the next one as for a bus.' },
+      ],
+    },
+    mr: {
+      ask: 'बुद्धांच्या चार खिडक्यांतून पाहा. आत्ता काय जाणवते?',
+      caption: 'प्रत्येकीला दहा सेकंद द्या. काहीही बदलायचे नाही.',
+      items: [
+        { key: 'शरीर', show: 'पाय', title: 'ते जमिनीला कुठे टेकले आहेत?', body: 'गरम की गार, जड की हलके. फक्त लक्षात घ्या.' },
+        { key: 'वेदना', show: 'छान वाटते?', title: 'नकोसे, की दोन्ही नाही', body: 'प्रत्येक क्षणाला असा हलका रंग असतो. आपण बहुधा लगेच त्याप्रमाणे वागतो.' },
+        { key: 'मन', show: 'हवा कशी आहे?', title: 'स्वच्छ, ढगाळ, वादळी', body: 'तुम्ही म्हणजे हवा नाही. तुम्ही ती पाहत आहात.' },
+        { key: 'मनात येणारे', show: 'एक विचार', title: 'येतो, आणि जातो', body: 'याआधी तो कुठे होता? बसची वाट पाहावी, तशी पुढच्याची वाट पाहा.' },
+      ],
+    },
+  },
 };

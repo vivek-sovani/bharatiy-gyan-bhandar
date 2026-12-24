@@ -16070,4 +16070,236 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Stanford King Institute: Gandhi', href: 'https://kinginstitute.stanford.edu/gandhi-mohandas-k' },
     ],
   },
+  'living-knowledge/infinity': {
+    hook: 'Take the whole away from the whole, and the whole remains. This is not a printing error but a very old verse.',
+    intro: {
+      title: 'What is the largest number?',
+      paras: [
+        'Children like this game. “A hundred!” “A thousand!” “A crore!” And then somebody says, “Your number plus one.” The game is over, and nobody has won.',
+        'Most people laugh and go home. In India some people stayed and went on thinking. Is there an end to counting? And what lies behind it?',
+        'They found names for unbelievably large numbers, and at last they found something that cannot be reached by counting at all.',
+      ],
+    },
+    story: [
+      { figure: 'climb', label: 'The problem', title: 'A staircase without a top step', body: 'Every number has a successor. So one can always climb one step higher. But is “very large” the same as “endless”? If one fills a pot with mustard seeds, the number is large but finite. What about the points on a line, or the moments of time? One needs words that keep these things apart.' },
+      { figure: 'lineage', label: 'The people', title: 'Priests, a prince and Jain monks', body: 'The Yajurveda already counts in tens up to a million millions. In the Lalitavistara the young Buddha is examined by a mathematician and names one power of ten after another, until the examiner bows down. The Jain monks went furthest. They divided numbers into enumerable, innumerable and infinite, and each of these again into several kinds.' },
+      { figure: 'polygon', label: 'The new idea', title: 'Not every infinity is the same', body: 'A straight line that begins here and never ends is infinite in one direction. If it has no beginning either, it is infinite in two. A surface can be endless, or all of space, or time. The Sthānāṅga Sūtra names five such kinds. The idea behind this is bold. One may sort the infinite, although nobody has ever seen it to the end.' },
+      { figure: 'eclipse', label: 'What happened next', title: 'Dividing by zero', body: 'In the twelfth century Bhāskara asked what comes out if one divides a number by zero. He called it khahara and compared it with the eternal God, who does not change even when worlds arise out of him and return into him. Today we say that such a division is not defined. But Bhāskara had felt that something endless was hiding there.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Numbers for a great realm', prose: ['A ruler has to count soldiers, taxes and grain. For this, however, a million is enough, and nobody needs an infinite army.', 'So the greatest numbers did not come from the office. They came from a delight in thinking.'], points: [{ text: 'Administrative texts use much smaller numbers than the religious ones.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Merchants among the Jains', prose: ['Many Jains were merchants and calculated every day. Their monks shared this love of numbers and applied it to the universe.', 'Whether the business helped the philosophy cannot be proved. But the two go well together.'], points: [{ text: 'The large share of merchants in the Jain community is well known. The influence is a conjecture.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'Thinking for its own sake', prose: ['Monks lived on alms and had time. They argued about questions whose answers brought no profit to anybody.', 'A society that feeds such people sometimes receives a gift only a thousand years later.'], points: [{ text: 'The texts came into being in monastic communities. The assessment is our own.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'From here to Cantor', prose: ['In 1874 Georg Cantor proved that there are more points on a line than whole numbers. So there really are infinities of different sizes.', 'The Jains had a similar idea but no proof of this kind. We should admire both without confusing them.'], points: [{ text: 'Cantor’s proof dates from 1874. Historians warn against equating the two.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Pūrṇam adaḥ, pūrṇam idam', prose: ['“That is full, this is full. From the full comes the full. If one takes the full from the full, the full remains.” The Īśā and the Bṛhadāraṇyaka Upaniṣad hand down this verse.', 'It speaks of brahman and not of arithmetic. But everyone who learns about infinite sets later thinks of it at once.'], points: [{ text: 'The verse is in Bṛhadāraṇyaka Upaniṣad 5.1.1.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'The sky and the sea', prose: ['A clear night, a coast without an opposite shore, a plain without a hill: there are places where the endless is almost visible.', 'One finds such places in many countries, and so they do not explain everything. But they do invite one to ask.'], points: [{ text: 'The influence of the landscape cannot be proved.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Every number had a successor, monks had time, and the universe seemed to have no edge. The thought that came out of this was that one may think about the endless and even sort it. Did the Jains discover Cantor’s mathematics, then? No. They had classes and names but no proofs in his sense. And yet it is remarkable that they did not stop where most others were afraid. In Greece Aristotle allowed the infinite only as something that one never completes. Try it out yourself. Write down 1, 2, 3, 4 and below them 2, 4, 6, 8. For each number there is exactly one even number. Are there, then, just as many even numbers as numbers in all? Welcome to the infinite.',
+      pressures: ['Numbers that always have a successor', 'Monks with time to think', 'A universe without a visible edge'], idea: 'One may think about the endless and even sort it', changed: ['Names for gigantic numbers', 'Kinds of infinity', 'A playful way of dealing with zero and the whole'] },
+    timeline: {
+      title: 'Beyond the last number', note: 'Early dates are approximate.', range: [-1000, 2000],
+      lives: [
+        { name: 'Yajurveda', from: -1000, to: -800, dates: 'c. 1000–800 BCE', note: 'powers of ten with names' },
+        { name: 'Jain canon', from: -300, to: 500, dates: 'c. 300 BCE – 500 CE', note: 'kinds of infinity' },
+        { name: 'Bhāskarācārya', from: 1114, to: 1185, dates: '1114–1185', note: 'a number divided by zero' },
+        { name: 'S. Ramanujan', from: 1887, to: 1920, dates: '1887–1920', note: '“The Man Who Knew Infinity”' },
+      ],
+      meanwhile: [
+        { year: -350, when: '4th c. BCE', text: 'Aristotle distinguishes between potential and completed infinity' },
+        { year: 1655, when: '1655', text: 'John Wallis introduces the sign ∞' },
+        { year: 1874, when: '1874', text: 'Cantor’s first proof' },
+        { year: 1924, when: '1924', text: 'Hilbert’s hotel with infinitely many rooms' },
+      ],
+    },
+    claims: [
+      { claim: 'Is infinity a number?', answer: 'Not an ordinary one. One cannot simply calculate with it as with 5 or 7. In modern mathematics, however, there are exact rules for infinite sizes.', evidence: 'documented' },
+      { claim: 'Did the Jains know different sizes of infinity?', answer: 'They distinguished between kinds, some of which they regarded as larger. A mathematical proof is not to be found in their texts.', evidence: 'debated' },
+      { claim: 'Is a number divided by zero infinite?', answer: 'Bhāskara thought so. Today one says that it is not defined, because otherwise contradictions arise.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Bṛhadāraṇyaka Upaniṣad 5.1', by: '', note: 'The verse of the full.' },
+      { name: 'Bījagaṇita', by: 'Bhāskarācārya', note: 'How zero behaves when one calculates.' },
+      { name: 'Our page on zero', by: '', note: 'The opposite and yet the neighbour of infinity.' },
+    ],
+    sources: [
+      { text: 'MacTutor: Jaina mathematics', href: 'https://mathshistory.st-andrews.ac.uk/HistTopics/Jaina_mathematics/' },
+      { text: 'Wikipedia: History of large numbers', href: 'https://en.wikipedia.org/wiki/History_of_large_numbers' },
+      { text: 'Wikipedia: Infinity', href: 'https://en.wikipedia.org/wiki/Infinity' },
+    ],
+  },
+  'living-knowledge/pranayama': {
+    hook: 'You will breathe about twenty thousand times today. How many of these breaths will you notice?',
+    intro: {
+      title: 'Who is it that breathes, you or your body?',
+      paras: [
+        'The heart beats without asking. The stomach digests without a command. You cannot simply tell either of them to go slower.',
+        'The breath is different. It runs by itself while you sleep. But if you wish, you can hold it, lengthen it and calm it.',
+        'The breath is thus a door between what happens in us and what we do. The yogis discovered this door and wanted to know where it leads.',
+      ],
+    },
+    story: [
+      { figure: 'senses', label: 'The problem', title: 'A mind like a monkey', body: 'Whoever sits down to meditate notices how the thoughts jump about. Forbidding them does not help. But people had seen something: when we are frightened, the breath becomes short, and when we are calm, it becomes long. Does it also work the other way round? Does the mind become calm if one makes the breath calm?' },
+      { figure: 'lineage', label: 'The people', title: 'From the contest to the exercise', body: 'In the Upaniṣads the senses argue about who is the most important. One after another they leave the body, and life goes on. When the breath wants to go, all the others are pulled along like tent pegs. In Patañjali breathing is the fourth limb of yoga. The Haṭhapradīpikā describes eight kinds of holding the breath, with names such as Bhrāmarī, the humming of the bee.' },
+      { figure: 'balance', label: 'The new idea', title: 'Make the outward breath long', body: 'The simplest rule is to breathe out more slowly than one breathes in. The texts count beats in the ratio 1 : 4 : 2 for breathing in, holding and breathing out, and they warn against going too fast. One tames the breath, they say, as one tames a lion or an elephant, little by little. Otherwise it kills the tamer.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'In the laboratory and in the waiting room', body: 'In 1924 Svāmī Kuvalayānanda founded an institute at Lonavala near Pune in order to measure breathing exercises with instruments. Today we know that at about six breaths a minute heartbeat and breath swing together especially well. Slow breathing can calm people and lower blood pressure a little. It does not replace any medicine.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Breathing for the nation', prose: ['During the freedom movement breathing exercises were part of the training in many schools and associations. A strong chest was regarded as a duty.', 'Later television made the exercises popular in millions of homes. Some promises made there went much too far, as when cancer was said to be curable.'], points: [{ text: 'The courts and authorities have objected to misleading promises of healing in advertising.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'The cheapest exercise', prose: ['Air costs nothing. One can practise in a palace and in a crowded local train.', 'But clean air is not distributed fairly. Whoever lives beside a main road or cooks over a smoky stove breathes in something else with every deep breath.'], points: [{ text: 'Pollution of the air indoors and outdoors is among the greatest health risks in India.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Secret or for everybody?', prose: ['Advanced exercises used to be passed on only from teacher to pupil, because they can do harm. In the twilight rite, however, many boys learned a simple form.', 'Girls were often left out. Today everybody can join in, and that is good. The advice to find an experienced teacher remains sensible.'], points: [{ text: 'Prāṇāyāma is part of the traditional sandhyā ritual.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Why does a long breath calm us?', prose: ['When we breathe in, the heart beats a little faster, and when we breathe out, a little slower. A large nerve, the vagus, plays a part in this.', 'Very fast breathing, on the other hand, can make you dizzy, because it changes the carbon dioxide in the blood. This is not an awakening but chemistry.'], points: [{ text: 'The connection between breath and heartbeat has been well studied. How much it helps against illnesses is less clear.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Prāṇa is more than air', prose: ['Prāṇa means life, power and breath in one. The texts speak of five winds and of fine channels in the body.', 'No anatomist has found these channels. As a description of what one feels when practising they can still be helpful.'], points: [{ text: 'The teaching of the five prāṇas is found in the Upaniṣads. The nāḍīs are not anatomical structures.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Morning air by the river', prose: ['The texts advise practising in a quiet, clean place without wind, smoke and insects. Heat and cold are to be avoided.', 'Cooling exercises such as Śītalī are recommended in summer and warming ones in winter.'], points: [{ text: 'Such advice is given in the Haṭhapradīpikā and the Gheraṇḍasaṁhitā.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The mind jumped about, fear made the breath short, and the breath could be guided. The thought that came out of this was that whoever calms the breath also calms the mind. Can one heal every illness with it? No. Those who have asthma, heart trouble or high blood pressure, or who are pregnant, should not hold their breath for long, and should ask a doctor first. Slow, soft breathing without holding, however, is safe for almost everybody. Try it now. Breathe in while you count to four and out while you count to six. Do this five times. It took less than a minute, and nobody around you noticed anything.',
+      pressures: ['Thoughts that jump about', 'A breath that changes with every feeling', 'Teachers who tried patiently'], idea: 'Whoever calms the breath also calms the mind', changed: ['Eight kinds of holding the breath', 'An institute that measures at Lonavala', 'A help before exams, operations and quarrels'] },
+    timeline: {
+      title: 'A breath through the ages', note: 'Early dates are approximate.', range: [-800, 2020],
+      lives: [
+        { name: 'Bṛhadāraṇyaka and Chāndogya', from: -700, to: -500, dates: 'c. 7th–6th c. BCE', note: 'the contest of the senses' },
+        { name: 'Patañjali', from: 325, to: 425, dates: 'c. 4th–5th c.', note: 'the fourth limb' },
+        { name: 'Svātmārāma', from: 1400, to: 1450, dates: 'c. 15th c.', note: 'eight kumbhakas' },
+        { name: 'Svāmī Kuvalayānanda', from: 1883, to: 1966, dates: '1883–1966', note: 'measures at Lonavala' },
+      ],
+      meanwhile: [
+        { year: 1628, when: '1628', text: 'William Harvey describes the circulation of the blood' },
+        { year: 1777, when: 'c. 1777', text: 'Lavoisier explains what we do with oxygen' },
+        { year: 1924, when: '1924', text: 'Kaivalyadhama is founded' },
+        { year: 2001, when: '2001', text: 'A study shows the effect of six breaths a minute with mantra and rosary' },
+      ],
+    },
+    claims: [
+      { claim: 'Does one absorb more oxygen by deep breathing?', answer: 'Hardly. In a healthy person the blood is almost saturated anyway. The calm comes from the rhythm and not from more oxygen.', evidence: 'documented' },
+      { claim: 'Is it dangerous?', answer: 'Slow breathing hardly ever is. Fast exercises and long holding can cause dizziness and are not suitable for everyone.', evidence: 'documented' },
+      { claim: 'Did the Buddha practise it too?', answer: 'He tried hard breath-holding and gave it up because of severe pain. After that he recommended simply watching the breath.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Haṭhapradīpikā, chapter 2', by: 'Svātmārāma', note: 'Eight kinds, and many warnings.' },
+      { name: 'Yogasūtras 2.49–53', by: 'Patañjali', note: 'Five short sentences on the breath.' },
+      { name: 'Our page on meditation', by: '', note: 'What comes after the breath.' },
+    ],
+    sources: [
+      { text: 'Slow breathing and heart rate variability: review', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6753868' },
+      { text: 'Wikipedia: Pranayama', href: 'https://en.wikipedia.org/wiki/Pranayama' },
+      { text: 'Bernardi et al. 2001: rosary, mantra and breathing', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/' },
+    ],
+  },
+  'living-knowledge/shatkarma': {
+    hook: 'One of these exercises is recommended by ear, nose and throat doctors today. Another asks you to swallow a strip of cloth several metres long. Please do not try that one.',
+    intro: {
+      title: 'How do you clean something that you cannot reach?',
+      paras: [
+        'We wash our hands, brush our teeth and rinse our plates. But what about the nose, the throat and the stomach?',
+        'The haṭha yogis asked this quite seriously. They lived on alms and slept in dusty places, and their breath was their most important tool. A blocked nose was more than a nuisance to them.',
+        'So they tried out how to clean the body from within. Some of it was clever, some of it was risky, and some of it was both.',
+      ],
+    },
+    story: [
+      { figure: 'sealed', label: 'The problem', title: 'A blocked nose ends every exercise', body: 'Breathing exercises need free passages. Whoever has a cold cannot breathe in through one nostril and out through the other. The texts therefore say that a person with too much fat and phlegm should clean the body first, and others need not. So it was a preparation for some and not a duty for all.' },
+      { figure: 'lineage', label: 'The people', title: 'Six works with strange names', body: 'Dhauti, basti, neti, trāṭaka, nauli and kapālabhāti: the Haṭhapradīpikā describes these six in the fifteenth century. The Gheraṇḍasaṁhitā adds many varieties. They were handed on from teacher to pupil and were supposed to be kept secret. Āyurveda already had similar cleansing treatments, but a physician supervised them there.' },
+      { figure: 'drop', label: 'The new idea', title: 'Salt water and a candle', body: 'Two of the six are simple. In jalaneti one lets lukewarm salt water flow into one nostril and out of the other. In trāṭaka one looks calmly at a small point or a flame without blinking until tears come. One cleans the nose, and the other gathers the attention, although it cannot improve the eyesight.' },
+      { figure: 'margin', label: 'What happened next', title: 'What the doctor accepts and what not', body: 'Rinsing the nose with salt water relieves a cold and allergies and is widely recommended today. But the water must have been boiled and cooled or be sterile. In rare cases amoebae in tap water have caused fatal infections of the brain. Swallowing cloth or drinking large amounts of salt water, on the other hand, can injure people and is not a home remedy.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Clean bodies, clean country', prose: ['In the twentieth century yoga institutes taught nasal rinsing in courses for teachers and officials. This gave the old practice a modern reputation.', 'The real progress in cleanliness came from somewhere else, from clean water, drains and toilets. No exercise can replace these.'], points: [{ text: 'The effect of clean water and sanitation on health is very well documented.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'A small pot and a big market', prose: ['A neti pot costs little and lasts for years. Salt and boiled water are found in every kitchen.', 'Expensive “detox” cures, by contrast, promise a great deal and prove little. The liver and the kidneys work free of charge.'], points: [{ text: 'There is no good evidence that detox cures remove poisons from the body.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Purity can also divide', prose: ['To be clean is pleasant. But the word “pure” was also used to separate people from one another. Whoever removed the dirt of others was himself regarded as dirty.', 'The exercises of the yogis were about their own body. We should be careful not to make a judgement about others out of them.'], points: [{ text: 'The link between ideas of purity and caste has been studied in detail. The warning is our own.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Why salt water does not sting', prose: ['Pure water burns in the nose, because it is thinner than our body fluids. With about one level teaspoon of salt to half a litre the balance is right.', 'The yogis found this out by trying. Today we call such a solution isotonic, and hospitals use it every day.'], points: [{ text: 'A solution of 0.9 per cent salt corresponds roughly to the body fluids.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A temple should be swept', prose: ['The body is called a pot that has to be fired in the fire of yoga so that it does not dissolve. Cleansing comes before the higher exercises.', 'The aim was not beauty and not a flat stomach. It was a body that no longer distracts.'], points: [{ text: 'The Gheraṇḍasaṁhitā compares the body with an unbaked clay pot.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Dust, pollen and wet months', prose: ['In dry regions dust gets into the nose, and in the rainy season phlegm and colds plague people. Rinsing was therefore useful in everyday life as well.', 'Āyurveda recommends oil drops in the nose, too, and adapts the advice to the season.'], points: [{ text: 'Nasya, the treatment through the nose, is described in the Āyurvedic texts. The link with the climate is plausible.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The nose was blocked, the breath was the most important tool, and the ascetics were curious about their own bodies. The thought that came out of this was that one should clean the instrument before one plays it. Are the six works healthy, then? Rinsing the nose is, if the water is really clean. Looking at a flame can be calming, but it does not make glasses unnecessary. Everything that is swallowed or introduced should be left to trained people, and most of us do not need it at all. The masters themselves wrote that a person whose body is in order can leave these exercises out. Boil some water tonight, let it cool down, and the next cold will find you prepared.',
+      pressures: ['A nose that is blocked', 'Breath as the most important tool', 'Curious ascetics'], idea: 'Clean the instrument before you play it', changed: ['Rinsing the nose with salt water', 'Gathering the mind with a flame', 'Warnings that still hold today'] },
+    timeline: {
+      title: 'From the ascetic’s pot to the pharmacy', note: 'Dates of the texts are approximate.', range: [100, 2020],
+      lives: [
+        { name: 'Caraka', from: 100, to: 200, dates: 'c. 1st–2nd c.', note: 'cleansing under a physician' },
+        { name: 'Svātmārāma', from: 1400, to: 1450, dates: 'c. 15th c.', note: 'the six works' },
+        { name: 'Gheraṇḍasaṁhitā', from: 1650, to: 1750, dates: 'c. 1700', note: 'many varieties' },
+        { name: 'Svāmī Kuvalayānanda', from: 1883, to: 1966, dates: '1883–1966', note: 'studies nauli and neti with instruments' },
+      ],
+      meanwhile: [
+        { year: 1846, when: '1846', text: 'Semmelweis begins work in Vienna and soon has doctors wash their hands' },
+        { year: 1861, when: '1861', text: 'Pasteur’s writings on germs' },
+        { year: 1924, when: '1924', text: 'First X-rays and pressure measurements at Lonavala' },
+        { year: 2011, when: '2011', text: 'In the USA people die of amoebae after rinsing with tap water' },
+      ],
+    },
+    claims: [
+      { claim: 'Is rinsing the nose really useful?', answer: 'For colds, allergies and inflamed sinuses it can relieve the symptoms. The evidence for chronic sinusitis is weaker.', evidence: 'documented' },
+      { claim: 'May I use tap water?', answer: 'No. Use water that was boiled for some minutes and cooled, or sterile or distilled water, and clean the pot well.', evidence: 'documented' },
+      { claim: 'Can trāṭaka replace my glasses?', answer: 'No. It can help you to concentrate, but it does not change the shape of the eye.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Haṭhapradīpikā, chapter 2', by: 'Svātmārāma', note: 'Verses 21 to 36 describe the six works.' },
+      { name: 'Gheraṇḍasaṁhitā, chapter 1', by: '', note: 'The longest list, not meant for copying.' },
+      { name: 'Our page on daily routine', by: '', note: 'What one does every morning in Āyurveda.' },
+    ],
+    sources: [
+      { text: 'CDC: How to safely rinse sinuses', href: 'https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html' },
+      { text: 'Wikipedia: Shatkarma', href: 'https://en.wikipedia.org/wiki/Shatkarma' },
+      { text: 'Wikipedia: Nasal irrigation', href: 'https://en.wikipedia.org/wiki/Nasal_irrigation' },
+    ],
+  },
+  'living-knowledge/mindfulness': {
+    hook: 'A raisin made this Indian exercise famous in America. You look at it, smell it, and chew it for three minutes.',
+    intro: {
+      title: 'Where were you while you were brushing your teeth this morning?',
+      paras: [
+        'The hand moved, the water ran, and the toothpaste tasted of mint. But you were somewhere else, at the office, in a quarrel, or in tomorrow.',
+        'We spend a large part of the day in this way. The body is here, and the mind is travelling. Often it goes to places that frighten it.',
+        'Smṛti, or sati in Pāli, means remembering. One remembers that one is here.',
+      ],
+    },
+    story: [
+      { figure: 'drop', label: 'The problem', title: 'A mind that is never at home', body: 'A thought comes, and we get in and ride along. Only three stations later do we notice where it has taken us. In this way a small worry becomes a sleepless night. One cannot stop the thoughts. But could one learn to stay on the platform and let the train go by?' },
+      { figure: 'lineage', label: 'The people', title: 'The Buddha’s four windows', body: 'In the Satipaṭṭhāna Sutta the Buddha names four places at which one can look: the body, the feelings, the mind and the things that appear in it. One breathes in and knows that one is breathing in. The Yogasūtras also know smṛti, and Jain texts praise watchfulness. In the twentieth century teachers in Burma opened the practice to lay people, and S. N. Goenka brought it back to India in 1969.' },
+      { figure: 'senses', label: 'The new idea', title: 'See it, without shaking it', body: 'The exercise sounds almost too simple. One notices what is there: “There is anger. It is hot, and it sits in the chest.” One does not push it away and does not follow it. A cloudy glass of water becomes clear if one stops stirring. This is the whole art, and it is astonishingly difficult.' },
+      { figure: 'routes', label: 'What happened next', title: 'From the monastery to the clinic', body: 'In 1979 Jon Kabat-Zinn began an eight-week course at a hospital in Massachusetts for people with pain whom medicine could no longer help much. He left out religious words but named his sources. Studies show moderate benefits for anxiety, depression and pain. Mindfulness has now become a big business, too, with apps, courses and colouring books.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Calm people or awake people?', prose: ['Companies and armies offer mindfulness courses. It can help the people there. But some critics ask whether staff are to become calm so that nobody has to change the working conditions.', 'In the old teaching mindfulness never stood alone. It belonged together with right speech, right livelihood and compassion.'], points: [{ text: 'Right mindfulness is the seventh part of the eightfold path.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'The raisin costs little, the seminar a lot', prose: ['Goenka’s ten-day courses live from donations, and nobody has to pay. Elsewhere people pay a fortune for a weekend of silence.', 'The practice itself needs nothing. This has always been its strength and the nightmare of every salesman.'], points: [{ text: 'The Vipassanā centres in Goenka’s tradition are financed by donations.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Prisoners, police and students', prose: ['In 1993 Kiran Bedi had the exercise introduced at Tihar Jail in Delhi. In 1994 about a thousand prisoners sat there in silence for ten days.', 'Not everybody becomes gentle through this. But some said that they had looked at themselves for the first time.'], points: [{ text: 'The great course in Tihar in April 1994 is documented, also in the film “Doing Time, Doing Vipassana”.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What the studies can and cannot show', prose: ['A large review of 2014 found moderate benefits for anxiety, depression and pain, about as much as other active treatments bring.', 'For some people old memories rise up strongly in the silence. Those who are seriously ill mentally should practise only with experienced help.'], points: [{ text: 'Goyal and colleagues, 2014, in JAMA Internal Medicine. Unwanted effects have been described as well.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Remembering what matters', prose: ['In Buddhism the aim was not to be less stressed. One was to see that everything changes and that clinging to it hurts.', 'In the Yogasūtras smṛti stands beside faith, energy and wisdom. The devotee, on the other hand, keeps God in mind, and in the Vārkarī path the name of Viṭṭhal serves this purpose.'], points: [{ text: 'Yogasūtra 1.20 names smṛti. The comparison with repeating the name is our own.', evidence: 'inferred' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Under a tree', prose: ['“Go to the forest, to the foot of a tree or to an empty hut,” says the old text. In a warm country one can sit outside for most of the year.', 'The rainy months forced the monks to stay in one place. Perhaps this too deepened the practice.'], points: [{ text: 'The advice is in the sutta. The influence of the rainy season is a conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The mind was never at home, worries turned into sleepless nights, and somebody sat under a tree and looked closely. The thought that came out of this was to notice what is there, without running after it or pushing it away. Is mindfulness Indian or American? The root is here. The eight-week course was formed there. Both sides can be grateful to each other. Does it help everybody? No, and it is no substitute for treatment. But it can be tried without any risk with something small. Tomorrow drink the first sip of your tea as if you had never tasted tea before. It is hot, and you are here.',
+      pressures: ['A mind that is always travelling', 'Worries that grow in the night', 'Teachers who opened the practice to all'], idea: 'Notice what is there, without running after it or pushing it away', changed: ['The four windows of the Buddha', 'Courses in clinics, schools and prisons', 'A sip of tea that one really tastes'] },
+    timeline: {
+      title: 'Two and a half thousand years of looking', note: 'The Buddha’s dates are debated.', range: [-600, 2025],
+      lives: [
+        { name: 'The Buddha', from: -480, to: -400, dates: 'c. 5th c. BCE', note: 'the four foundations' },
+        { name: 'Buddhaghosa', from: 400, to: 500, dates: 'c. 5th c.', note: 'the great handbook of practice' },
+        { name: 'S. N. Goenka', from: 1924, to: 2013, dates: '1924–2013', note: 'ten-day courses, Igatpuri' },
+        { name: 'Jon Kabat-Zinn', from: 1944, to: 2026, dates: 'born 1944', note: 'eight weeks in the hospital' },
+      ],
+      meanwhile: [
+        { year: 1881, when: '1881', text: 'T. W. Rhys Davids translates sati as “mindfulness”' },
+        { year: 1956, when: '1956', text: 'Ambedkar and hundreds of thousands become Buddhists at Nagpur' },
+        { year: 1979, when: '1979', text: 'The first course in Massachusetts' },
+        { year: 1994, when: '1994', text: 'A thousand prisoners sit in silence at Tihar' },
+      ],
+    },
+    claims: [
+      { claim: 'Does mindfulness mean thinking of nothing?', answer: 'No. Thoughts may come. One merely notices them and does not travel along with them.', evidence: 'documented' },
+      { claim: 'Is it a religious practice?', answer: 'It was, and for many people it still is. The courses in clinics do without faith. Both are possible.', evidence: 'documented' },
+      { claim: 'Can it do harm?', answer: 'For most people it does not. Long periods of silence can, however, bring up unpleasant things. Then one should stop and seek help.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Satipaṭṭhāna Sutta', by: '', note: 'The basic text on the four windows.' },
+      { name: 'Full Catastrophe Living', by: 'Jon Kabat-Zinn', note: 'How the exercise came into the hospital.' },
+      { name: 'Our page on meditation', by: '', note: 'What comes when attention remains.' },
+    ],
+    sources: [
+      { text: 'Satipaṭṭhāna Sutta (Access to Insight)', href: 'https://www.accesstoinsight.org/tipitaka/mn/mn.010.than.html' },
+      { text: 'Goyal et al. 2014: review of meditation studies', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4142584/' },
+      { text: 'Wikipedia: Mindfulness', href: 'https://en.wikipedia.org/wiki/Mindfulness' },
+    ],
+  },
 };
