@@ -352,4 +352,92 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  'surya-namaskar': {
+    en: {
+      ask: 'Do you breathe in or out? Follow half a round.',
+      caption: 'Schools differ in details. The rule of thumb is: open and breathe in, fold and breathe out.',
+      items: [
+        { key: 'Hands folded', show: 'breathe out', title: 'Stand quietly', body: 'Feet together, palms together. Arrive before you begin.' },
+        { key: 'Stretch up', show: 'breathe in', title: 'The front opens', body: 'The arms rise, the chest widens, and the body becomes long.' },
+        { key: 'Bend forward', show: 'breathe out', title: 'The back is stretched', body: 'Go only as far as it feels good. You may bend your knees.' },
+        { key: 'Raise the chest', show: 'breathe in', title: 'The cobra', body: 'From the floor the chest rises, and the shoulders stay low.' },
+      ],
+    },
+    mr: {
+      ask: 'श्वास घ्यायचा की सोडायचा? अर्धा नमस्कार करून पाहा.',
+      caption: 'शाळेशाळेत थोडा फरक असतो. सोपा नियम असा: उघडताना श्वास घ्या, मिटताना सोडा.',
+      items: [
+        { key: 'हात जोडा', show: 'श्वास सोडा', title: 'शांत उभे राहा', body: 'पाय जुळलेले, तळवे जुळलेले. सुरू करण्याआधी मनाने तिथे पोहोचा.' },
+        { key: 'वर ताणा', show: 'श्वास घ्या', title: 'छाती उघडते', body: 'हात वर जातात, छाती रुंदावते, आणि शरीर लांब होते.' },
+        { key: 'पुढे वाका', show: 'श्वास सोडा', title: 'पाठ ताणली जाते', body: 'बरे वाटेल तेवढेच वाका. गुडघे वाकवले तरी चालते.' },
+        { key: 'छाती उचला', show: 'श्वास घ्या', title: 'भुजंगासन', body: 'जमिनीवरून छाती वर येते, आणि खांदे मात्र खालीच राहतात.' },
+      ],
+    },
+  },
+  kalaripayattu: {
+    en: {
+      ask: 'A pupil’s way takes years. What comes first and what comes last?',
+      caption: 'This is the usual order in the northern style.',
+      items: [
+        { key: '1. The body', show: 'Meyttāri', title: 'Leaps and low stances', body: 'Kicks, jumps, turns and the postures of eight animals. The body becomes supple and strong.' },
+        { key: '2. The wood', show: 'Kōlttāri', title: 'Sticks, long and short', body: 'Now there is somebody opposite. One learns distance and rhythm without getting badly hurt.' },
+        { key: '3. The metal', show: 'Aṅkattāri', title: 'Dagger, sword, shield, urumi', body: 'Only those who can stay calm are given sharp weapons.' },
+        { key: '4. The hand', show: 'Veṟumkai', title: 'Empty-handed and healing', body: 'Right at the end come the vital points, for defending and for treating.' },
+      ],
+    },
+    mr: {
+      ask: 'शिष्याची वाट काही वर्षांची असते. आधी काय, आणि शेवटी काय?',
+      caption: 'उत्तरेकडच्या शैलीत साधारण असा क्रम असतो.',
+      items: [
+        { key: '१. शरीर', show: 'मेय्त्तारी', title: 'झेपा आणि खोल बैठका', body: 'लाथा, उड्या, गिरक्या आणि आठ प्राण्यांच्या स्थिती. अंग लवचिक आणि बळकट होते.' },
+        { key: '२. लाकूड', show: 'कोल्त्तारी', title: 'लांब आणि आखूड काठ्या', body: 'आता समोर कोणीतरी आहे. फार इजा न होता अंतर आणि लय शिकता येते.' },
+        { key: '३. धातू', show: 'अंकत्तारी', title: 'खंजीर, तलवार, ढाल, उरुमी', body: 'ज्याला डोके शांत ठेवता येते, त्यालाच धारदार शस्त्र मिळते.' },
+        { key: '४. हात', show: 'वेरुंकै', title: 'रिकामा हात, आणि उपचार', body: 'अगदी शेवटी मर्मे. बचावासाठी, आणि बरे करण्यासाठीही.' },
+      ],
+    },
+  },
+  'vasudhaiva-kutumbakam': {
+    en: {
+      ask: 'The same sentence is spoken by three different people. Whom would you believe?',
+      caption: 'Beautiful words are only half of it. The other half is what somebody does.',
+      items: [
+        { key: 'The sage', show: 'Freedom', title: 'Mahā Upaniṣad', body: 'He wants nothing from anybody. The sentence describes how the world looks to him.' },
+        { key: 'The jackal', show: 'Hunger', title: 'Hitopadeśa', body: 'He says it to move in with the deer, and he hopes that the deer will soon be caught in a net. The crow sees through him.' },
+        { key: 'The kind friend', show: 'Affection', title: 'Pañcatantra', body: 'He says it so that the fourth friend, who has no learning, may come along. In the end that friend is the only sensible one.' },
+        { key: 'You', show: '?', title: 'Today', body: 'When did you last count somebody as family who is not in any family tree of yours?' },
+      ],
+    },
+    mr: {
+      ask: 'एकच वाक्य तीन वेगळे जण म्हणतात. तुम्ही कोणावर विश्वास ठेवाल?',
+      caption: 'गोड शब्द ही अर्धीच गोष्ट. उरलेली अर्धी म्हणजे माणूस काय करतो.',
+      items: [
+        { key: 'ज्ञानी', show: 'मुक्ती', title: 'महोपनिषद', body: 'त्याला कोणाकडून काहीच नको आहे. त्याला जग कसे दिसते, तेच तो सांगतो.' },
+        { key: 'कोल्हा', show: 'भूक', title: 'हितोपदेश', body: 'हरणाच्या घरात शिरायला तो हे म्हणतो. हरीण लवकरच जाळ्यात सापडेल, अशी त्याला आशा असते. कावळा मात्र त्याला ओळखतो.' },
+        { key: 'दयाळू मित्र', show: 'माया', title: 'पंचतंत्र', body: 'अडाणी असलेल्या चौथ्या मित्रालाही सोबत घ्यावे, म्हणून तो हे म्हणतो. आणि शेवटी तो चौथाच सर्वांत शहाणा ठरतो!' },
+        { key: 'तुम्ही', show: '?', title: 'आज', body: 'नात्यात नसलेल्या कोणाला तुम्ही शेवटचे केव्हा घरचे मानले होते?' },
+      ],
+    },
+  },
+  fasting: {
+    en: {
+      ask: 'What do people leave out, and what do they gain?',
+      caption: 'The customs differ from family to family.',
+      items: [
+        { key: 'Ekādaśī', show: 'Grain', title: 'And a night of singing', body: 'Many eat fruit, sago or nothing at all. The evening belongs to Viṭṭhal.' },
+        { key: 'Ramzān', show: 'Food and water', title: 'And sunset together', body: 'From dawn to sunset nothing passes the lips. Then people break the fast together and share.' },
+        { key: 'Paryuṣaṇ', show: 'Food, and grudges', title: 'And forgiveness', body: 'At the end people say micchāmi dukkaḍaṁ: may the wrong that I have done be forgiven.' },
+        { key: 'Your own', show: '?', title: 'What could it be?', body: 'The telephone after nine o’clock, sugar in the tea or the last word in every quarrel.' },
+      ],
+    },
+    mr: {
+      ask: 'लोक काय सोडतात, आणि त्यांना काय मिळते?',
+      caption: 'रीती घराघरांत वेगळ्या असतात.',
+      items: [
+        { key: 'एकादशी', show: 'धान्य', title: 'आणि रात्रभर भजन', body: 'कोणी फळे खातो, कोणी साबुदाणा, कोणी काहीच नाही. संध्याकाळ मात्र विठ्ठलाची.' },
+        { key: 'रमझान', show: 'अन्न आणि पाणी', title: 'आणि सगळ्यांसोबतचा सूर्यास्त', body: 'पहाटेपासून सूर्यास्तापर्यंत घोटभर पाणीही नाही. मग सगळे मिळून रोजा सोडतात, आणि वाटून खातात.' },
+        { key: 'पर्युषण', show: 'अन्न, आणि राग', title: 'आणि क्षमा', body: 'शेवटी सगळे एकमेकांना म्हणतात, मिच्छामि दुक्कडम्. माझ्या हातून झालेल्या चुकांची क्षमा असावी.' },
+        { key: 'तुमचा उपवास', show: '?', title: 'कशाचा करता येईल?', body: 'नऊनंतर मोबाइलचा, चहातल्या साखरेचा, किंवा प्रत्येक भांडणातल्या शेवटच्या शब्दाचा.' },
+      ],
+    },
+  },
 };

@@ -15142,4 +15142,236 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Koh-i-Noor', href: 'https://en.wikipedia.org/wiki/Koh-i-Noor' },
     ],
   },
+  'living-knowledge/surya-namaskar': {
+    hook: 'Millions of people think that the sun salutation is thousands of years old. Its best-known promoter was a king from Satara district who died in 1951.',
+    intro: {
+      title: 'Is it a prayer or gymnastics?',
+      paras: [
+        'You stand in the first light of the day with your hands folded. You stretch upwards, bend down, step back, go to the floor, raise your chest, and return to standing. You are breathing evenly the whole time.',
+        'Twelve positions flow into one another as if they were a single movement. The whole body has had something to do, and it has taken less than a minute.',
+        'People still argue whether this is worship or exercise. Perhaps the beautiful thing about it is that it can be both.',
+      ],
+    },
+    story: [
+      { figure: 'limbs', label: 'The problem', title: 'An exercise that needs nothing', body: 'A gymnasium costs money, a wrestling pit needs partners, and a horse needs feed. But what can a clerk do who sits all day, or a girl who is not allowed to go to the wrestling pit, or a school without a playground? One needs an exercise for which a space as large as a mat is enough.' },
+      { figure: 'court', label: 'The people', title: 'The Raja of Aundh', body: 'People had bowed to the sun for a very long time, and wrestlers knew similar exercises called daṇḍa. In Maharashtra tradition connects them with Rāmdās. Bhavānrāv Pantpratinidhi, the ruler of the small state of Aundh, made a clear sequence out of this. He practised it every day with his family and in 1928 he wrote a book about it.' },
+      { figure: 'climb', label: 'The new idea', title: 'Bowing becomes a flow', body: 'The thought was to link the single positions with one another and with the breath. One bends forward and backward in turn, so that no part of the body is strained on one side only. The end of one round is the beginning of the next. One can do three rounds or a hundred, just as one likes.' },
+      { figure: 'routes', label: 'What happened next', title: 'From Aundh into the whole world', body: 'The Raja introduced the exercise into the schools of his state, for girls as well. In 1936 an English journalist, Louise Morgan, wrote enthusiastically about it, and his book sold well in England. In Mysore, Krishnamacharya and his pupils taught similar flowing sequences. From there they travelled into yoga classes all over the world.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Strong bodies for a free country', prose: ['Under foreign rule many people believed that a weak nation could not become free. Exercise was thus also a kind of politics.', 'The Raja went further than others. In 1939 he handed over much of his power to the villages, with advice from Gandhi. Later the exercise itself was argued about, when some schools wanted to make it compulsory.'], points: [{ text: 'Aundh received a constitution in 1939 that gave power to elected villagers.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'It costs nothing', prose: ['You need no equipment, no hall and no fee. This is perhaps the main reason why it spread so quickly.', 'Around the same exercise there is a large business today, with mats, clothing and courses. The sun, however, still rises free of charge.'], points: [{ text: 'The Raja recommends it expressly as an exercise without any cost.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Women on the mat too', prose: ['In his state girls and women practised as well. The Rani wrote about it from her own experience. This was not a matter of course at that time.', 'Even so, not everybody feels at home with it. Some Muslims and Christians do not wish to bow to the sun. Many of them do the movements without the mantras, and this is perfectly fine.'], points: [{ text: 'Photographs in the books show members of the family, women among them.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'What the exercise does', prose: ['The heart beats faster, and the back, the shoulders and the legs are stretched and strengthened. Small studies show benefits for stamina and mobility.', 'It is no miracle cure. Those who have back pain, high blood pressure or are pregnant should first ask a doctor or an experienced teacher.'], points: [{ text: 'Studies exist, but many of them are small.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Twelve names of the sun', prose: ['With each position many people speak one of the names of the sun: Mitra, Ravi, Sūrya, Bhānu and so on. Sound, breath and movement come together.', 'The worship of the sun is as old as the Vedas. But we should not conclude from this that the twelve positions are just as old.'], points: [{ text: 'The hymns are ancient. The present sequence is described in detail only in the twentieth century.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'The morning light', prose: ['In India the early morning is the coolest time of the day. Whoever practises then avoids the heat and has done something good before breakfast.', 'Morning light also helps our inner clock. In this respect, too, it is a wise time.'], points: [{ text: 'Aundh lies in the dry region of Satara. The link with the climate is our own thought.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'There was an old reverence for the sun, there were the exercises of the wrestlers, and there was a time that wanted strong and healthy people. The thought that came out of this was to turn bowing into a single flowing movement. Is Sūrya Namaskāra ancient, then? The worship is, but the sequence that we practise today is hardly more than a hundred years old. The Raja himself said that he had not invented it. Is it less valuable because of that? Certainly not. A good idea does not need a false birth certificate. Try three rounds tomorrow morning, slowly and in your own rhythm. Notice how your breath sounds afterwards.',
+      pressures: ['Reverence for the sun', 'The daṇḍa of the wrestlers', 'A time that wanted strong bodies'], idea: 'Turn bowing into one flowing movement', changed: ['An exercise for schools and homes', 'The flowing styles of yoga around the world', 'A beginning of the day without any equipment'] },
+    timeline: {
+      title: 'The young history of an old gesture', note: 'What was practised before 1900 is hardly documented.', range: [1600, 2020],
+      lives: [
+        { name: 'Rāmdās', from: 1608, to: 1681, dates: '1608–1681', note: 'tradition connects him with the exercise' },
+        { name: 'Bhavānrāv Pantpratinidhi', from: 1868, to: 1951, dates: '1868–1951', note: 'the Raja of Aundh, book of 1928' },
+        { name: 'T. Krishnamacharya', from: 1888, to: 1989, dates: '1888–1989', note: 'teaches flowing sequences at Mysore' },
+        { name: 'K. Pattabhi Jois', from: 1915, to: 2009, dates: '1915–2009', note: 'carries them into the world' },
+      ],
+      meanwhile: [
+        { year: 1928, when: '1928', text: 'The Raja’s book appears' },
+        { year: 1939, when: '1939', text: 'Aundh gives its villages self-government' },
+        { year: 1966, when: '1966', text: 'B. K. S. Iyengar’s Light on Yoga is published' },
+        { year: 2015, when: '2015', text: 'The first International Day of Yoga' },
+      ],
+    },
+    claims: [
+      { claim: 'Is the sun salutation described in the old yoga books?', answer: 'No. The worship of the sun is old, and single positions are found in older books. But the flowing sequence with twelve positions is described only in modern times.', evidence: 'documented' },
+      { claim: 'Did the Raja of Aundh invent it?', answer: 'He gave it a clear form and made it known. He himself said that the practice was older.', evidence: 'documented' },
+      { claim: 'Must one speak the mantras?', answer: 'No. The movement works without them as well. For many people, however, they are the heart of the exercise.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Sūrya-namaskār', by: 'Bhavānrāv Pantpratinidhi', note: 'The book of 1928, later also in English.' },
+      { name: 'The Path of Modern Yoga', by: 'Elliott Goldberg', note: 'How yoga became what we know today.' },
+      { name: 'Our page on yoga in daily life', by: '', note: 'What the oldest manual says about the postures.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Sun Salutation', href: 'https://en.wikipedia.org/wiki/Sun_Salutation' },
+      { text: 'Wellcome Collection: Sun salutations and yoga synthesis', href: 'https://wellcomecollection.org/stories/sun-salutations-and-yoga-synthesis-in-india' },
+      { text: 'Live History India: The Raja of Aundh', href: 'https://www.livehistoryindia.com/story/people/raja-of-aundh-the-king-who-gave-away-his-power' },
+    ],
+  },
+  'living-knowledge/kalaripayattu': {
+    hook: 'Its strangest weapon is a sword that is worn as a belt. And the master who teaches you to strike will also set your broken bones.',
+    intro: {
+      title: 'Why does a fighter learn to heal?',
+      paras: [
+        'The arena lies a little below the ground. It is cool and dim, and the floor is of red earth. A pupil enters with the right foot first, touches the ground and then the forehead.',
+        'Here he learns to jump like a lion and to crouch like a boar. He learns to use the stick, the dagger, the sword and the shield. But he also learns where a blow would kill.',
+        'Whoever knows this also knows where a hand can help. In Kerala, fighting and healing have therefore grown in the same house.',
+      ],
+    },
+    story: [
+      { figure: 'surrounded', label: 'The problem', title: 'A land full of small wars', body: 'In the Middle Ages Kerala was divided among many small rulers. Quarrels over land, honour and pepper were settled with weapons, sometimes in a duel fought in public between two hired fighters. A family needed somebody who could protect it. And whoever had been wounded needed quick help.' },
+      { figure: 'lineage', label: 'The people', title: 'The gurukkal and the kaḷari', body: 'Almost every larger village had a kaḷari, a training place. The master is called gurukkal. Boys and also girls began at about seven years of age. Songs from north Malabar praise the heroine Uṇṇiyārca, who defended herself against a whole gang with her flexible sword. Nāyar families were well known for the art, but Tiyyar, Christians and Muslims practised it too.' },
+      { figure: 'climb', label: 'The new idea', title: 'The body becomes an eye', body: 'The masters have a saying that the whole body should become an eye. First come the exercises that make the body supple and strong, for months and years. After them come the wooden weapons, then the metal ones, and only at the end the empty hand. Whoever has learned to handle a sword finds the hand easy.' },
+      { figure: 'sealed', label: 'What happened next', title: 'Forbidden and carried on in secret', body: 'At the beginning of the nineteenth century Pazhassi Rājā fought against the British in the hills of Malabar. After that weapons were collected, and training was forbidden. The art survived in a few houses. From the 1920s on masters around Thalassery brought it back to the public, and Kottakkal Kanaran Gurukkal passed on much of the old knowledge.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Rulers, duels and a ban', prose: ['Fighters were bound to their lords. A duel, aṅkam, could decide a dispute, and the fighters often paid for it with their lives.', 'The colonial power saw a danger in armed villages. When the weapons disappeared, many kaḷaris lost their purpose.'], points: [{ text: 'The disarming of Malabar after the Pazhassi wars at the beginning of the nineteenth century is documented.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Pepper paid for it', prose: ['The rulers of the coast became rich through the pepper trade. They could afford guards, and there was something to fight over.', 'Today some masters live from performances for tourists and from massages. That keeps the art alive, but it also changes it.'], points: [{ text: 'The pepper trade shaped politics on the Malabar Coast. The link with the art itself is indirect.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Who was allowed to learn?', prose: ['Many communities had fighters of their own, and in the songs women fight as well. This is remarkable.', 'But the pupils were not all equal. Caste often decided who learned from whom. Today boys and girls of all communities train next to each other in many kaḷaris. In 2017 Meenakshi Amma, a teacher well over seventy, was honoured with the Padma Shri.'], points: [{ text: 'The Padma Shri for Meenakshi Raghavan was awarded in 2017.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'The map of the vital points', prose: ['The masters know points on the body where a blow is especially dangerous. They call them marma. The number given is not the same in all the traditions.', 'The same knowledge helps in treating sprains and fractures. Oil massage with the feet belongs to it, and so do bandages with herbs. For serious injuries, of course, one goes to a hospital.'], points: [{ text: 'Texts and masters pass on lists of vital points. Not all the claims about them have been examined scientifically.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'A temple of earth', prose: ['In one corner there is a platform with seven steps, the pūttaṟa. A lamp burns there, and flowers are laid on it before the training.', 'Greeting the ground, the teacher and the weapons is the first lesson. It says that strength without respect is dangerous.'], points: [{ text: 'The pūttaṟa and the salutations belong to every traditional kaḷari of the north.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Rain, oil and red earth', prose: ['Much training takes place in the monsoon. The air is damp then, and the body becomes supple more easily with oil massage.', 'The arena is dug into the ground, so that it stays cool and no wind disturbs it. North and south Kerala also have styles that differ from each other.'], points: [{ text: 'Kerala Tourism describes the northern and the southern style and the sunken arena.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'Small rulers quarrelled, villages needed protection, and the wounded needed help. The thought that came out of this was that whoever can hurt must also be able to heal. Is Kalaripayattu the mother of all martial arts? You often hear that Bodhidharma took it from India to the Shaolin monastery. It is a popular story, but historians have not found any proof of it. The oldest Chinese sources about him do not mention fighting. The art does not need this story. Try something from it today. Stand on one leg like a peacock, close your eyes and count. You will notice how much of your body has to become an eye.',
+      pressures: ['Many small wars', 'Duels for honour and pepper', 'Wounded people who needed help'], idea: 'Whoever can hurt must also be able to heal', changed: ['An art of fighting with its own medicine', 'Movements in the dance and theatre of Kerala', 'Girls and boys training side by side again'] },
+    timeline: {
+      title: 'From the duel to the stage', note: 'How old the art is remains disputed. The present form probably arose in the Middle Ages.', range: [1000, 2025],
+      lives: [
+        { name: 'Fighters of the northern songs', from: 1500, to: 1700, dates: 'c. 16th–17th c.', note: 'Uṇṇiyārca and Ārōmal Cēkavar' },
+        { name: 'Pazhassi Rājā', from: 1753, to: 1805, dates: '1753–1805', note: 'resistance in Malabar' },
+        { name: 'Kottakkal Kanaran Gurukkal', from: 1850, to: 1935, dates: 'c. 1850–1935', note: 'saves the old knowledge' },
+        { name: 'Meenakshi Amma', from: 1941, to: 2025, dates: 'born c. 1941', note: 'teaches until old age' },
+      ],
+      meanwhile: [
+        { year: 1498, when: '1498', text: 'Vasco da Gama reaches Calicut' },
+        { year: 1804, when: 'c. 1804', text: 'Weapons and training are forbidden in Malabar' },
+        { year: 1920, when: 'from the 1920s', text: 'Revival around Thalassery' },
+        { year: 2017, when: '2017', text: 'The Padma Shri for Meenakshi Amma' },
+      ],
+    },
+    claims: [
+      { claim: 'Is it the oldest martial art in the world?', answer: 'Nobody can prove this. People have practised fighting everywhere. The present form of Kalaripayattu can be traced back to the Middle Ages, and that is old enough.', evidence: 'documented' },
+      { claim: 'Did Bodhidharma carry it to Shaolin?', answer: 'This is a legend that arose late. There is no early source for it.', evidence: 'documented' },
+      { claim: 'Is the flexible sword really used?', answer: 'Yes, but only by advanced pupils. The urumi can wound the person who swings it just as easily as the opponent.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'When the Body Becomes All Eyes', by: 'Phillip Zarrilli', note: 'The thorough study by a scholar who practised it himself.' },
+      { name: 'Vaṭakkan Pāṭṭukaḷ', by: '', note: 'The northern ballads with their heroines and heroes.' },
+      { name: 'Our page on Dhanurveda', by: '', note: 'How armies were arranged in the old days.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Kalaripayattu', href: 'https://en.wikipedia.org/wiki/Kalaripayattu' },
+      { text: 'Kerala Tourism: Styles of Kalaripayattu', href: 'https://www.keralatourism.org/kalaripayattu/training/styles' },
+    ],
+  },
+  'living-knowledge/vasudhaiva-kutumbakam': {
+    hook: '“The whole world is a family.” The sentence is quoted at great conferences. In one famous old book, however, it is spoken by a jackal who wants to eat his new friend.',
+    intro: {
+      title: 'What does a small sentence with a large heart mean?',
+      paras: [
+        '“This one is mine, and that one is a stranger.” This is how small minds count, says the verse. For those with a noble heart the whole earth is a family.',
+        'It is easy to like this sentence. It is harder to live by it. For who sits at my table, whom do I help, and at whose funeral do I weep?',
+        'Its history is more exciting than most speeches tell us. It has been used as wisdom, as a warning and as a trick.',
+      ],
+    },
+    story: [
+      { figure: 'masks', label: 'The problem', title: 'Who belongs to us?', body: 'People live in families, castes, villages and countries. This gives them warmth and protection. But every “we” also draws a line, and somebody stands on the other side of it. At the border hospitality ends and distrust begins. Is there a way of thinking that does not need this line?' },
+      { figure: 'fable', label: 'The people', title: 'A sage, a jackal and four friends', body: 'In the Mahā Upaniṣad the verse describes a person who has become free inside. In the Hitopadeśa a cunning jackal uses it to win the trust of a deer. In the Pañcatantra a kind-hearted Brahmin says it, because he does not want to exclude the friend who has no learning. We do not know who was the first to say it.' },
+      { figure: 'mirror', label: 'The new idea', title: 'Do not count, but look', body: 'The verse does not say, “Love everyone equally.” It asks how we count. A small mind goes through the world with a list: mine, not mine. A wide heart has put the list away. The change does not take place out there in the world but in the person who is looking at it.' },
+      { figure: 'routes', label: 'What happened next', title: 'From the fable to the world stage', body: 'For a long time the verse was a proverb among many. In modern times thinkers and politicians made it a motto for India’s view of the world. It can be read in the Parliament building in Delhi, and in 2023 the G20 meeting in India took its theme from it: One Earth, One Family, One Future.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A sentence for great halls', prose: ['States like to quote it, for it sounds generous. But a family also shares its bread. Visas, borders and wars show how far the way still is.', 'A motto is not a lie because we do not live up to it. But we may remind those who quote it of its meaning.'], points: [{ text: 'The theme of India’s G20 presidency in 2023 referred to the verse.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Trade makes neighbours', prose: ['Merchants from India lived in Arabia, East Africa and South-East Asia. They needed trust beyond language and faith.', 'Those who trade with strangers soon learn that “not mine” can become a friend. Perhaps that is why the fables with their merchants liked the verse.'], points: [{ text: 'The connection between trade and this verse is an assumption.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'A family with closed doors', prose: ['The same society that loved this verse did not let some people draw water from the well. This contradiction has to be named.', 'The saints asked the question that belongs to it. Tukārām says that we should recognise as a holy man the one who takes the wretched and the oppressed to his heart.'], points: [{ text: 'The abhaṅga “Je kā rañjale gāñjale” by Tukārām is known throughout Maharashtra.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'One earth, seen from outside', prose: ['Biology says today that all human beings are closely related. We all come from Africa, and that is not even so very long ago.', 'Rakesh Sharma and other astronauts saw a planet without lines. Science does not prove the verse, but it goes well with it.'], points: [{ text: 'The common origin of present-day humans in Africa is well supported.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The same self in all', prose: ['The Upaniṣads teach that the same self lives in all beings. If this is so, there is really no stranger.', 'Similar thoughts are found elsewhere. The Tamil poet Kaṇiyan Pūṅkuṉṟaṉār wrote, “Every town is our town, everyone is our kin,” perhaps two thousand years ago.'], points: [{ text: 'The poem is number 192 in the Tamil anthology Puṟanāṉūṟu.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Vasudhā, she who holds the treasures', prose: ['The verse does not simply say “world”. It says vasudhā, the earth that bears treasures. The family lives in a house that it owns together.', 'Today we may also include animals, forests and seas. The verse does not say this expressly, but it leaves the door open.'], points: [{ text: 'Vasudhā is one of the old names of the earth. The ecological reading is modern.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'People drew lines, travellers and merchants crossed them, and the sages asked who it is that counts at all. The thought that came out of this was that the line is in our heads. But why does the jackal say this of all things? The teller of the fable is warning us. Beautiful words are no proof of a good heart, so look at what somebody does. In the Pañcatantra the kindness does not end well either, though that is because of the friends who brought a dead lion back to life. Does this take the value from the verse? No, it makes it more grown-up. We may trust it and still keep our eyes open. Today, give the person whose name you do not know, though you see them every day, a greeting and a question. The family can begin there.',
+      pressures: ['Lines between “us” and “them”', 'Travellers and merchants among strangers', 'The teaching of the one self'], idea: 'The line between mine and yours is in our heads', changed: ['A motto for speeches and conferences', 'A measure by which we can test ourselves', 'A fable that teaches us to look closely'] },
+    timeline: {
+      title: 'The journey of a verse', note: 'The early dates are very uncertain.', range: [-100, 2030],
+      lives: [
+        { name: 'Kaṇiyan Pūṅkuṉṟaṉār', from: 1, to: 200, dates: 'c. 1st–2nd c.', note: '“Every town is our town”' },
+        { name: 'Author of the Pañcatantra', from: 250, to: 400, dates: 'c. 3rd–4th c.', note: 'the verse in the tale of the lion' },
+        { name: 'Nārāyaṇa', from: 850, to: 1300, dates: 'c. 9th–13th c.', note: 'the jackal in the Hitopadeśa' },
+        { name: 'Tukārām', from: 1608, to: 1649, dates: '1608–1649', note: 'whom may we call a holy man?' },
+      ],
+      meanwhile: [
+        { year: 1893, when: '1893', text: 'Vivekananda greets his “sisters and brothers” at Chicago' },
+        { year: 1948, when: '1948', text: 'The Universal Declaration of Human Rights' },
+        { year: 1984, when: '1984', text: 'Rakesh Sharma sees the earth from space' },
+        { year: 2023, when: '2023', text: '“One Earth, One Family, One Future” at the G20' },
+      ],
+    },
+    claims: [
+      { claim: 'Does the verse come from the Vedas?', answer: 'Not from the old collections of hymns. It is found in the Mahā Upaniṣad, which is a later Upaniṣad, and in the books of fables.', evidence: 'documented' },
+      { claim: 'Did the authors of the fables want to mock the verse?', answer: 'They mock the person who misuses it, and those who trust blindly. The verse itself was probably already well known and respected.', evidence: 'inferred' },
+      { claim: 'Is it written in the Parliament?', answer: 'Yes. It can be read there together with other Sanskrit verses.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Mahā Upaniṣad 6.71–72', by: '', note: 'The verse about a person who is free inside.' },
+      { name: 'Hitopadeśa, book 1', by: 'Nārāyaṇa', note: 'The jackal, the deer and the clever crow.' },
+      { name: 'Our page on the Pañcatantra', by: '', note: 'Why animals give the best advice.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Vasudhaiva Kutumbakam', href: 'https://en.wikipedia.org/wiki/Vasudhaiva_Kutumbakam' },
+      { text: 'The Wire: Vasudhaiva Kutumbakam and the way of the jackal', href: 'https://thewire.in/religion/vasudhaiva-kutumbakam-and-the-way-of-the-jackal' },
+      { text: 'Wikipedia: Maha Upanishad', href: 'https://en.wikipedia.org/wiki/Maha_Upanishad' },
+    ],
+  },
+  'living-knowledge/fasting': {
+    hook: 'In Marathi we say “upvās”. The word once meant to stay near. Going without food was only the way of getting there.',
+    intro: {
+      title: 'What fills us when the stomach is empty?',
+      paras: [
+        'On Ekādaśī the kitchen smells of sago and peanuts. Some people really eat nothing, some eat only fruit, and some eat more than usual, as we all know from a well-known Marathi saying.',
+        'Fasting is the oldest exercise that needs no equipment. One leaves something out. Suddenly there is time, and suddenly one notices how often the hand reaches for food by itself.',
+        'Upavāsa means to stay near. Near to what? To God, some would say. Near to oneself, others would say.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'The body always wants something', body: 'Hunger, tiredness and desire give us orders all day long. Whoever obeys every one of them is hardly free. But how can one learn to notice a wish without immediately fulfilling it? And another question comes with it: how can somebody who always has enough to eat feel what hunger is?' },
+      { figure: 'garland', label: 'The people', title: 'Everybody fasts, but differently', body: 'Vārkaris fast on Ekādaśī. Jains fast during Paryuṣaṇ, some of them for days with nothing but boiled water. Muslims do not even drink during the day in Ramzān, and Christians leave something out during Lent. Buddhist monks do not eat after noon. The custom belongs to no single religion.' },
+      { figure: 'climb', label: 'The new idea', title: 'Leaving out as an exercise', body: 'The clever idea is that a pause can teach more than an action. We do not fight against hunger, but we let it come, look at it, and see that it goes away again. Āyurveda also knows eating lightly as a remedy, when something heavy lies in the stomach. But it adds a warning straight away. Not everybody can bear it.' },
+      { figure: 'margin', label: 'What happened next', title: 'From the prayer room into politics', body: 'Gandhi made a weapon of fasting that wounds nobody else. Jatin Dās died in prison in 1929 after sixty-three days without food because he demanded decent treatment for prisoners. Irom Sharmila refused food for sixteen years and was fed by force. Today, on the other hand, fasting is also sold as a diet on every second website.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'An empty stomach against a government', prose: ['A person who fasts in public says, “I would rather suffer than strike.” This can shake a whole country.', 'It can also put pressure on others. In 1932 Gandhi fasted against separate electorates for the Dalits, and Ambedkar felt that he was forced to give in. The two sides still judge this fast very differently.'], points: [{ text: 'The Poona Pact of 1932 came about after Gandhi’s fast.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Whoever has enough can go without', prose: ['For the poor hunger is not an exercise but a danger. A fast that one has chosen and hunger that one has not chosen are not the same thing.', 'Many communities therefore connect fasting with giving. What we do not eat ourselves can feed somebody else today.'], points: [{ text: 'Giving food belongs to fasting customs in several religions.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Why is it mostly the women who fast?', prose: ['For the husband, for the sons, for a good marriage: the calendar of women’s fasts is long. Many enjoy the day with their friends, with new clothes and songs.', 'But hardly any fast exists that a man keeps for his wife. Today some couples fast together, and others give it up. Both are allowed to think about it.'], points: [{ text: 'Vaṭ Pūrṇimā, Haritālikā and Karvā Cauth are fasts kept mainly by women.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'What medicine knows', prose: ['Between two meals the body uses its stores. In small studies periods without food help some people to lose weight, about as much as other diets do.', 'In 2016 Yoshinori Ohsumi received the Nobel Prize for showing how cells recycle their own parts. He worked with yeast. That a day of fasting cleans the human body in the same way has not been proved.'], points: [{ text: 'Research on intermittent fasting is still young, and many studies are short.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Near to Viṭṭhal', prose: ['Before Āṣāḍhī Ekādaśī the Vārkaris walk to Paṇḍharpūr. On the day itself they fast, sing and stay awake. The hunger disappears in the singing.', 'For Jains fasting is a way of loosening old karma. There it is taken very seriously and is accompanied by teachers and rules.'], points: [{ text: 'Ekādaśī and Paryuṣaṇ are among the best-known fasts in Maharashtra.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'The rain and the calendar', prose: ['Many fasts fall in the four months of the monsoon. In that season digestion is considered weak, vegetables rot quickly, and travelling is difficult.', 'Did our ancestors think of health? It is a nice explanation, and it is often given. The old texts themselves mostly speak of merit and of God.'], points: [{ text: 'The accumulation in the cāturmās is evident. The explanation by health is an interpretation.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The body gave orders, people were looking for closeness to God, and the rainy season invited them to eat lightly. The thought that came out of this was that leaving out is also an action. Is fasting healthy, then? For a healthy adult a light day usually does no harm. But children, pregnant women, people with diabetes, and anyone who takes medicine or has ever had trouble with an eating disorder should not fast without medical advice. No religion demands that one should make oneself ill. And one can also fast from other things, from the telephone, from gossip, from anger. Choose one of them for this evening. Notice what comes near when it is gone.',
+      pressures: ['Desires that give orders', 'The longing to be near to God', 'A season for eating lightly'], idea: 'Leaving something out is also an action', changed: ['Days of rest for body and mind', 'A form of protest without violence', 'Giving what one does not eat'] },
+    timeline: {
+      title: 'Hunger that people chose', note: 'Early customs cannot be dated exactly.', range: [-600, 2030],
+      lives: [
+        { name: 'Mahāvīra', from: -599, to: -527, dates: 'trad. 599–527 BCE', note: 'long fasts as a path' },
+        { name: 'Caraka', from: 100, to: 200, dates: 'c. 1st–2nd c.', note: 'eating lightly as a remedy' },
+        { name: 'M. K. Gandhi', from: 1869, to: 1948, dates: '1869–1948', note: 'fasting in public life' },
+        { name: 'Irom Sharmila', from: 1972, to: 2026, dates: 'born 1972', note: 'refuses food for sixteen years' },
+      ],
+      meanwhile: [
+        { year: 1929, when: '1929', text: 'Jatin Dās dies in Lahore after 63 days' },
+        { year: 1932, when: '1932', text: 'Gandhi’s fast and the Poona Pact' },
+        { year: 2000, when: '2000', text: 'Irom Sharmila begins in Manipur, until 2016' },
+        { year: 2016, when: '2016', text: 'The Nobel Prize for Yoshinori Ohsumi' },
+      ],
+    },
+    claims: [
+      { claim: 'Does fasting “detoxify” the body?', answer: 'The liver and the kidneys do this every day. There is no good evidence that a fast is needed for it.', evidence: 'documented' },
+      { claim: 'Was the Nobel Prize given for fasting?', answer: 'No. It was given for research on how cells recycle themselves. Ohsumi studied yeast and not people who fast.', evidence: 'documented' },
+      { claim: 'Do the Yogasūtras demand hard fasting?', answer: 'They mention tapas, discipline. The Gītā warns against overdoing it: yoga is not for a person who eats too much, nor for one who does not eat at all.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Bhagavadgītā 6.16', by: '', note: 'Neither too much nor nothing at all.' },
+      { name: 'Carakasaṃhitā, Sūtrasthāna 22', by: 'Caraka', note: 'When lightening helps and when it harms.' },
+      { name: 'Our page on daily routine', by: '', note: 'How the day and the meals belong together.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Fasting', href: 'https://en.wikipedia.org/wiki/Fasting' },
+      { text: 'Nobel Prize 2016: Yoshinori Ohsumi', href: 'https://www.nobelprize.org/prizes/medicine/2016/press-release/' },
+      { text: 'Wikipedia: Ekadashi', href: 'https://en.wikipedia.org/wiki/Ekadashi' },
+      { text: 'Wikipedia: Poona Pact', href: 'https://en.wikipedia.org/wiki/Poona_Pact' },
+    ],
+  },
 };
