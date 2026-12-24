@@ -5291,30 +5291,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/vijnana-bhairava': {
     hook: 'A sneeze, a sweet, an old friend at the station. Here is a book of meditation that needs no cushion and no temple, because your ordinary day is full of doors. Walk through one from morning to night.',
+    intro: {
+      title: 'What is the Vijñāna-bhairava?',
+      paras: [
+        'The Vijñāna-bhairava is a book of meditation from the Śaiva tradition of Kashmir. It has about a hundred and sixty verses, which describe a hundred and twelve ways to meditate. Today the word vijñāna usually means science, but here it means pure awareness. Bhairava is a name of Śiva.',
+        'The methods are very simple. We may pay attention to the moment between breathing in and breathing out, or look at the open sky. We may lose ourselves completely in a song. When we meet a friend after a long time, we may remain in that joy for a while.',
+        'For this we need no temple, no special seat and no money. The book tells us that there are many doors in an ordinary day, and that any of them may open.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: '“I have heard it all, and I still doubt”',
-        body: 'So the Goddess begins. She knows the mantras, the wheels and the nine forms of Bhairava. But who is he really? He laughs with pleasure and tells her: all that is for beginners, like a sweet that a mother holds out to a child.',
+        body: 'The book begins with a complaint. The Goddess tells Bhairava that she has heard everything and that her doubt has still not gone away. She knows the mantras, the wheels and even the nine forms of Bhairava. But she does not know who he really is. Bhairava is delighted by this question. All those things are for beginners, he says. They are like the sweet that a mother holds out so that her child will walk towards her.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Two voices and no author',
-        body: 'We do not know who wrote these hundred and sixty or so verses. The text itself says that it is the essence of the Rudrayāmala. In Kashmir it was studied with great respect. Kṣemarāja began a commentary, and Śivopādhyāya finished the work in the eighteenth century.',
+        body: 'We do not know who wrote this book. It tells us only that it is the essence of a larger Tantra called the Rudrayāmala. It was greatly respected in Kashmir. Kṣemarāja began to write a commentary on it in the eleventh century. The rest of the work was completed seven hundred years later, in the eighteenth century, by Śivopādhyāya.',
       },
       {
         figure: 'roads',
         label: 'The new idea',
         title: 'A hundred and twelve ways in',
-        body: 'Every person’s mind catches on something else. So there is no single method here. There is the breath, the empty sky, a swing, a song, a pinprick, the dark of a rainy night. Take one that suits you, and leave the rest.',
+        body: 'Everyone’s mind is drawn to something different. Some people love music, others silence, and others nature. The book therefore does not teach only one method. It offers many occasions, such as the breath, the empty sky, a swing, a song or the deep darkness of a rainy night. We should take whichever suits us and leave the rest.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Out into the world',
-        body: 'It was printed in the Kashmir Series in 1918. In 1957 an English version appeared at the end of the American book “Zen Flesh, Zen Bones”, and many Westerners met it there. Today it is one of the most translated Tantras of all.',
+        body: 'The book was printed in Kashmir in 1918. In 1957 an English version of it appeared at the end of an American book called “Zen Flesh, Zen Bones”. Many Western readers wanted to read about Zen and met the Vijñāna-bhairava in this way. Today it is one of the most frequently translated of all Tantras.',
       },
     ],
     forces: [
@@ -5322,7 +5330,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'No patron named',
+        headline: 'No patron named', prose: ['The book does not name any king, temple or donation. It did not depend on anybody’s support.', 'Because it is short, people could learn it by heart. Governments might change and monasteries might close, but nobody could take away the knowledge that people carried in their heads.'],
         points: [
           { text: 'The text mentions no king, no temple and no gift. It could be carried in one’s head.', evidence: 'documented' },
         ],
@@ -5331,7 +5339,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Cost',
         weight: 2,
-        headline: 'A path without expenses',
+        headline: 'A path without expenses', prose: ['Fire offerings and the worship of images cost money, because ghee, flowers and gifts for the priest all have to be paid for. This book changed the very meaning of worship. A steady mind is worship, it says, and giving up our narrowness is the offering.', 'In this practice there is therefore no difference between rich and poor. Both have been given the same breath.'],
         points: [
           { text: 'Fire offerings and image worship need money. Here worship means a firm mind, and offering means giving up one’s smallness.', evidence: 'documented' },
         ],
@@ -5340,7 +5348,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Food, music, friendship, love',
+        headline: 'Food, music, friendship, love', prose: ['Many spiritual paths tell us to stay away from good food, music and love. Here the practice can actually begin with them. The pleasure of eating something sweet and the joy of meeting an old friend are both doors to meditation.', 'The book does not tell us to run after pleasure, however. When joy comes, it says, we should look at where we feel it. This small difference turns an ordinary experience into meditation.'],
         points: [
           { text: 'The pleasures of a householder’s life are not put aside. Several practices start from them.', evidence: 'documented' },
         ],
@@ -5349,7 +5357,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Attention',
         weight: 3,
-        headline: 'A catalogue of small gaps',
+        headline: 'A catalogue of small gaps', prose: ['The authors had observed very carefully what happens when our attention moves from one thing to another. They took note of the moment between two breaths, the moment at the border between waking and sleep, and the moment of a sudden shock.', 'This is a collection of experiences and not of experiments. When researchers study meditation today, they ask different questions and use different methods. It would therefore be too hasty to say that science has proved the book right.'],
         points: [
           { text: 'The authors had noticed how attention behaves at a turning point: between two breaths, at the edge of sleep, in a shock.', evidence: 'documented' },
           { text: 'It is a record of experience, not of experiments. Modern research on meditation has other questions and other methods.', evidence: 'inferred' },
@@ -5359,7 +5367,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Ritual words, new meanings',
+        headline: 'Ritual words, new meanings', prose: ['At the end the Goddess asks what is meant by repeating a mantra, by worship and by a ritual bath, if all this is true. Bhairava gives each of these words a new meaning.', 'The true bath, he says, is to be immersed in our own real nature. The words of ritual remained the same, but they now spoke of an inner experience and no longer of an outward action.'],
         points: [
           { text: 'Towards the end the Goddess asks: then what is japa, what is worship, what is a bath? Bhairava gives each an inner meaning.', evidence: 'documented' },
         ],
@@ -5368,13 +5376,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Sky, wells and dark nights',
+        headline: 'Sky, wells and dark nights', prose: ['Many of the methods make use of the natural world around us. The book mentions a cloudless sky, a deep well, a bare hillside and a moonless night.', 'Where nothing stops our eyes, the mind also becomes a little freer. We all know this feeling from standing on top of a hill. The book gave that very experience a place in spiritual practice.'],
         points: [
           { text: 'Many practices use whatever is outside: a cloudless sky, a deep well, a bare hillside, a moonless night.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Rituals had become long and expensive. The Goddess was not satisfied with doctrine alone, and no two minds are the same. The book therefore showed a hundred and twelve paths. All of them come down to one thing. When we move from one experience to the next, there is a small open space in between, and pure awareness can be seen there. In this way meditation left the shrine and entered ordinary life. Anyone can try the simple methods. It is better to leave out others, such as leaning over a well, pricking the skin with a needle or holding the breath for a long time.',
       pressures: [
         'Rites that had grown long and costly',
         'A Goddess who was not satisfied with doctrine',
@@ -5434,30 +5443,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/pratyabhijna': {
     hook: 'What do you see in this picture? Look for a while. Then take the hint, and look again. Not a line has changed, and yet you see something quite different. That, says Utpaladeva, is what liberation is like.',
+    intro: {
+      title: 'What is Pratyabhijñā?',
+      paras: [
+        'Pratyabhijñā means recognition. A person may be standing in front of us without our knowing who it is. Then somebody tells us, and in an instant everything is clear. Nothing about that person has changed. What has changed is the way we see.',
+        'In the tenth century Utpaladeva of Kashmir built a whole philosophy on this experience. A human being does not become Śiva, he said, because everyone is Śiva already. We only have to recognise it.',
+        'Abhinavagupta later brought this philosophy to its height. He was one of the greatest thinkers of India, and he wrote about Tantra, philosophy, music and the theatre.',
+      ],
+    },
     story: [
       {
         figure: 'balance',
         label: 'The problem',
         title: 'If I am Śiva, why do I not know it?',
-        body: 'The Śiva-sūtra had said that the self is Śiva. But a declaration does not convince a clever opponent, and the Buddhist logicians next door were very clever. They wanted arguments. Where is this self? Show us!',
+        body: 'The Śiva-sūtras had said that the self is Śiva. But a clever opponent is not satisfied with being told that something is so, and the Buddhist logicians of Kashmir were very clever. They asked to be shown where this lasting self was. There was also a simple question. If I am Śiva, why do I not know it?',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'A line of teachers',
-        body: 'Somānanda made a start, and his pupil Utpaladeva wrote the great verses. Utpala was a householder, and he also wrote love songs to Śiva. Then came Abhinavagupta, who studied with fifteen teachers or more and mastered everything from Tantra to theatre. Kṣemarāja was his pupil.',
+        body: 'Four generations worked together on the answers. Somānanda made a beginning. His pupil Utpaladeva wrote the main work. He was a householder, and he also wrote hymns to Śiva that are full of love. After him came Abhinavagupta, who studied with fifteen teachers or even more. His pupil Kṣemarāja explained the philosophy in simple words.',
       },
       {
         figure: 'mirror',
         label: 'The new idea',
         title: 'Not to attain, but to recognise',
-        body: 'You remember yesterday, and you compare it with today. Who joins the two? There has to be one awareness which runs through both. It is free, it is what you call “I”, and it is no smaller than Śiva. You lack nothing. You only have not recognised it.',
+        body: 'Utpaladeva’s main witness is our memory. We remember what happened yesterday and compare it with something today. But yesterday’s experience is long over. Who, then, connects the two? There must be a single awareness that was there yesterday and is here today. This is what we call “I”. It is free, he says, and it is not in the least smaller than Śiva.',
       },
       {
         figure: 'court',
         label: 'What happened next',
         title: 'From the shrine into the theatre',
-        body: 'In the Tantrāloka Abhinavagupta brought all the scattered lines of teaching together. He then explained why we enjoy a sad play: for a while we forget our small self. To this day nobody can study the theory of rasa without him.',
+        body: 'In his enormous work, the Tantrāloka, Abhinavagupta brought together many scattered traditions of Tantra. Later he turned to the theatre. Why do we enjoy a sad play? His answer was that we forget our small “I” for a while as we watch it. Anyone who studies the theory of rasa still cannot do without him.',
       },
     ],
     forces: [
@@ -5465,7 +5482,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Quiet scholars, noisy court',
+        headline: 'Quiet scholars, noisy court', prose: ['While Abhinavagupta was writing, Kashmir was under the harsh rule of Queen Diddā. The court was full of plots.', 'We find very little about politics in his books, however. He praises his city and its scholars. Even in the middle of the struggle for power, the world of learning went on at its own pace.'],
         points: [
           { text: 'While Abhinavagupta was writing, Queen Diddā ruled Kashmir with an iron hand (until 1003). The court was full of intrigue.', evidence: 'documented' },
           { text: 'He himself praises his city and its learning, and says little about politics.', evidence: 'documented' },
@@ -5475,7 +5492,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and learning',
         weight: 2,
-        headline: 'A family invited to Kashmir',
+        headline: 'A family invited to Kashmir', prose: ['Abhinavagupta has told us something about his family. His ancestor Atrigupta lived in the plains of the Ganga. King Lalitāditya invited him to Kashmir and gave him a house by the river.', 'Kings thus brought scholars from far away and settled them in their own land. We may fairly say that this one decision bore fruit some two hundred and fifty years later in Abhinavagupta.'],
         points: [
           { text: 'Abhinavagupta tells us that his forefather Atrigupta was brought from the Ganges plain by King Lalitāditya and given a house by the river.', evidence: 'documented' },
         ],
@@ -5484,7 +5501,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'For everybody, he says',
+        headline: 'For everybody, he says', prose: ['Utpaladeva says at the very beginning that he wants his book to help all people. Abhinavagupta explains what is meant by “all”. It means anyone at all, and it does not matter into which caste they were born.', 'This follows from their philosophy. If the same Śiva is in everyone, how could only a few people have the right to recognise him?'],
         points: [
           { text: 'Utpaladeva wants to be of use to all people, and Abhinavagupta explains: whoever they may be, birth plays no part.', evidence: 'documented' },
         ],
@@ -5493,7 +5510,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Thought and debate',
         weight: 3,
-        headline: 'Sharpened by the Buddhists',
+        headline: 'Sharpened by the Buddhists', prose: ['The arguments of the Buddhist logicians Dignāga and Dharmakīrti were very strong. Utpaladeva answered them in their own language. He did not appeal to faith but relied on experience and reasoning.', 'This is a fine example of how an opponent can improve our own thinking. If the Buddhists had not asked such difficult questions, the philosophy of recognition would not have been worked out so precisely.'],
         points: [
           { text: 'The verses answer the Buddhist logicians Dignāga and Dharmakīrti in their own language. Memory is the main witness.', evidence: 'documented' },
         ],
@@ -5502,7 +5519,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'A teacher from the hills',
+        headline: 'A teacher from the hills', prose: ['Abhinavagupta was immensely learned, but he says that he owed his deepest experience to a teacher named Śambhunātha. This teacher was a Kaula master from Jālandhara, in the region of today’s Kangra.', 'It is worth remembering that even a man who knew all the branches of learning felt the need for a teacher. In his view learning shows the way, but something more is needed for recognition.'],
         points: [
           { text: 'Abhinavagupta owed his deepest experience to Śambhunātha, a Kaula master from Jālandhara, today’s Kangra.', evidence: 'documented' },
         ],
@@ -5511,13 +5528,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Pravarapura on the Vitastā',
+        headline: 'Pravarapura on the Vitastā', prose: ['In those days Srinagar was called Pravarapura. It lay on the banks of the Vitastā, which is now called the Jhelum.', 'Grammarians, poets, Buddhists and Śaivas probably lived within walking distance of one another. When so many different ideas come together in one small city, something new is bound to happen.'],
         points: [
           { text: 'That was the name of Srinagar on the Jhelum. Grammarians, poets, Buddhists and Śaivas all lived within walking distance.', evidence: 'inferred' },
         ],
       },
     ],
     chain: {
+      text: 'The Śiva-sūtras had made a statement but had not proved it, and Buddhist thinkers were asking for proof. The philosophy of recognition answered that we already are what we are looking for. All that is missing is that we recognise it. Does this mean that we need not do anything? People who have truly recognised it have nothing left to do. But the head understands quickly, and the heart needs more time. That is why Abhinavagupta wrote the thirty-seven chapters of the Tantrāloka. It is like looking for our glasses all over the house and finding them on our own forehead.',
       pressures: [
         'Buddhist arguments against a lasting self',
         'Sūtras that declared but did not prove',
@@ -5580,30 +5598,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/saundarya-lahari': {
     hook: 'She looks at Śiva with love, at the river in his hair with anger, and at his snakes with fright. A single verse holds eight glances. Choose whom she looks at, and see to whom the last one goes.',
+    intro: {
+      title: 'What is the Saundarya-laharī?',
+      paras: [
+        'Saundarya-laharī means “the wave of beauty”. It is a Sanskrit hymn of a hundred verses in praise of the Goddess. According to tradition it was composed by Śaṅkarācārya. In southern India it is still regularly recited in many homes and temples.',
+        'It has two parts. The first forty-one verses deal with the power of the Goddess, with the diagram called the Śrī-cakra and with the secrets of spiritual practice. In the second part the poet describes how she looks. He starts with her crown and ends at her feet.',
+        'It is thus a poem, a prayer and a guide to practice, all at the same time. Some people read it for its beautiful comparisons, some recite it with faith, and others search for its hidden meaning.',
+      ],
+    },
     story: [
       {
         figure: 'balance',
         label: 'The problem',
         title: 'Is beauty a hindrance?',
-        body: 'Teachers of renunciation warned against beauty, because it binds. The worshippers of the Goddess had a different feeling. If the whole world comes from her, then beauty too comes from her. Why look away?',
+        body: 'Many teachers of renunciation said that beauty binds people and that we should therefore keep away from it. The devotees of the Goddess did not agree. If the whole world has come from her, then beauty belongs to her too. Why should we turn our back on it? Might it not be possible to reach her through beauty itself?',
       },
       {
         figure: 'pen',
         label: 'The people',
         title: 'A poet whom tradition calls Śaṅkara',
-        body: 'Tradition says that Śaṅkarācārya wrote the hundred verses. Many scholars doubt it, because the language and the ideas differ from his commentaries. Whoever it was knew the secrets of worship and was also a master of poetry. The two are rarely found in one person.',
+        body: 'Tradition firmly holds that Śaṅkarācārya composed the hymn. Many scholars have doubts, because its language and its ideas differ from those of his other works. Whoever the poet was, he had two gifts. He knew the secrets of worship, and he was also a superb poet. It is rare to find both in one person.',
       },
       {
         figure: 'climb',
         label: 'The new idea',
         title: 'Read it as you like',
-        body: 'The first forty-one verses speak of Śakti, of the Śrī-cakra and of the power that rises through the body. Then the poet starts at her crown and ends at her feet. You can take it as poetry, as a prayer, or as a coded manual. It works in every way.',
+        body: 'The poet makes a bold statement in the very first verse. Śiva can act only when Śakti is with him. Without her he cannot even stir. In another famous verse he describes nothing but the glances of the Goddess. She looks at Śiva with love, at the river Ganga in his hair with anger, and at his snakes with fear. And how does she look at her devotee? She looks at him with compassion.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'A hymn that sings',
-        body: 'It has dozens of commentaries, and there are painted manuscripts too, with a yantra for each verse. It was translated into Tamil early on. It is sung in homes and temples all over the south, and dancers love it for its glances.',
+        body: 'Many commentaries were written on this hymn. In some illustrated manuscripts there is a yantra, a sacred diagram, with every verse. It was translated into Tamil quite early. Dancers love it as well, for one verse contains eight different glances, and it is a great challenge to show them all with nothing but the eyes.',
       },
     ],
     forces: [
@@ -5611,7 +5637,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'Kings as commentators’ patrons',
+        headline: 'Kings as commentators’ patrons', prose: ['The best-known commentator on the hymn was Lakṣmīdhara. He is connected with the court of the Gajapati kings of Odisha.', 'Such a text was thus studied at a royal court. This shows how much the worship known as Śrī-vidyā was respected in the upper levels of society too.'],
         points: [
           { text: 'The well-known commentator Lakṣmīdhara is linked with the court of the Gajapati kings of Odisha.', evidence: 'documented' },
         ],
@@ -5620,7 +5646,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and craft',
         weight: 2,
-        headline: 'Jewels in every verse',
+        headline: 'Jewels in every verse', prose: ['Rubies, pearls, saffron, camphor and betel leaves are mentioned again and again in the hymn. The poet was probably familiar with the work of jewellers and with rich markets.', 'In describing the Goddess he offers her the finest things of his time. As we read the hymn, we therefore also catch a glimpse of the wealth of that age.'],
         points: [
           { text: 'Rubies, pearls, saffron, camphor and betel fill the poem. It knows the workshops and markets of a rich country.', evidence: 'inferred' },
         ],
@@ -5629,7 +5655,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'A Goddess with a family',
+        headline: 'A Goddess with a family', prose: ['This Goddess is the queen of the universe, but she is also a wife, a mother and a friend. She can feel jealous, she can laugh, and sometimes she is angry.', 'For this reason she does not seem far away. She has the same feelings that we see in the people in our own homes, and so her devotees can speak to her freely.'],
         points: [
           { text: 'She is queen of the universe, and also a wife, a mother and a friend, who can be jealous and can laugh.', evidence: 'documented' },
         ],
@@ -5638,7 +5664,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Poetry and geometry',
         weight: 3,
-        headline: 'The art of comparison',
+        headline: 'The art of comparison', prose: ['The poet uses all the skill of Sanskrit poetry. He offers a beautiful comparison and then tells us at once that even this is not good enough for her.', 'In the eleventh verse we suddenly meet mathematics. It counts the triangles, petals and circles of the Śrī-cakra. Geometry has thus found a natural place in a hymn of devotion.'],
         points: [
           { text: 'The poet uses the full classical art of comparison, and then says that no comparison is good enough for her.', evidence: 'documented' },
           { text: 'Verse 11 gives the count of the triangles and rings of the Śrī-cakra. So geometry also has a place in a hymn.', evidence: 'documented' },
@@ -5648,7 +5674,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Śrī-vidyā',
+        headline: 'Śrī-vidyā', prose: ['The worship behind this hymn is called Śrī-vidyā. In it the Goddess Tripurasundarī is worshipped with a mantra of fifteen syllables and with the Śrī-cakra. Pupils receive both the mantra and the worship from a teacher.', 'The hymn wraps this secret worship in beautiful words and places it before everyone. Those who know the secret can see it there. Those who do not know it can still enjoy the poetry.'],
         points: [
           { text: 'Worship of the Goddess Tripura-sundarī through a mantra of fifteen syllables and the Śrī-cakra. Pupils receive both from a teacher.', evidence: 'documented' },
         ],
@@ -5657,13 +5683,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'A southern child?',
+        headline: 'A southern child?', prose: ['The seventy-fifth verse mentions a “Dravidian child”, a child from the land of the south. The Goddess gave him her own milk to drink, it says, and he became a great poet.', 'Who is this child? Some believe that the poet is speaking about himself. Others think of the Tamil saint Sambandar, because a similar story is told about him. In any case we can feel here how closely the hymn is connected with the south.'],
         points: [
           { text: 'Verse 75 speaks of a “Dravidian child” who drank the Goddess’s milk and became a poet. Some think of the poet himself, others of Sambandar.', evidence: 'debated' },
         ],
       },
     ],
     chain: {
+      text: 'People who taught renunciation were suspicious of beauty. The devotees of the Goddess loved her like a mother, and their secret worship needed words. The Saundarya-laharī brought all of this together. It tells us that even Śiva cannot stir without Śakti, and that beauty is a way to reach her. In this way a single work became both a poem and a spiritual practice. Anyone may recite it as a hymn. The mantra that is hidden in it, however, is by tradition learnt only from a teacher.',
       pressures: [
         'Teachers who mistrusted beauty',
         'A secret worship that needed a language',
@@ -5723,30 +5750,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/kaula-tantras': {
     hook: 'The donkey goes naked, the deer lives on leaves, and the fish bathes in the Gaṅgā all day. Are they all yogis? One of the most respected Tantras starts with this joke, and it is deadly serious. Choose a claim.',
+    intro: {
+      title: 'What are the Kaula Tantras?',
+      paras: [
+        'The word kula means family. Practitioners who regard themselves as members of the family of the Goddess are called Kaulas, and their books are called the Kaula Tantras. The Kulārṇava Tantra and the Mahānirvāṇa Tantra are two especially well-known ones.',
+        'When people feel fear or curiosity about Tantra, the source is usually this tradition. It is true that forbidden things such as wine and meat were used in some Kaula rites. But this is not the whole of the Kaula tradition.',
+        'Its main point is a different one. It says that it is one thing to look religious from the outside and another to be changed from within. In saying this it makes good use of humour and of sharp words.',
+      ],
+    },
     story: [
       {
         figure: 'masks',
         label: 'The problem',
         title: 'Religion as a costume',
-        body: 'Ash, matted hair, fasting, loud recitation. The Kulārṇava looks around and sees a great deal of theatre. People argue about scripture as if a lamp could be lit by talking about lamps. Meanwhile life runs away like water from a cracked pot.',
+        body: 'The criticism in the Kulārṇava Tantra still sounds fresh. If wearing no clothes is a sign of renunciation, then a donkey must be called a renouncer. If living on leaves is a penance, then the deer is an ascetic. And if people were freed by living in the Ganga, the fish would have been free long ago. People sit and argue about the scriptures. But the dark does not go away when we talk about a lamp, and meanwhile our life leaks away like water from a cracked pot.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'The family of the Goddess',
-        body: 'Kula means family. The Kaulas traced their line to Matsyendra, the Fisherman, who is said to have heard the teaching in the belly of a fish. They met in small circles. People of all castes sat there side by side, and women were honoured as teachers.',
+        body: 'The Kaulas trace their tradition back to Matsyendranāth. A beautiful legend says that he sat in the belly of a fish and overheard the teaching that Śiva was giving to Pārvatī. He is also honoured as a first guru in the Nāth tradition of Maharashtra. The Kaulas met in small circles. People of all castes sat there together, and women too were honoured as teachers.',
       },
       {
         figure: 'strata',
         label: 'The new idea',
         title: 'The body is the temple',
-        body: 'If everything is Śiva and Śakti, nothing can be impure in itself. What binds one person can free another, provided that he knows what he is doing. That is a dangerous sentence, and the texts know it.',
+        body: 'If everything is a form of Śiva and Śakti, then nothing can be impure in itself. The body is not impure either. In fact it is the temple. From this the Kaulas drew a bold conclusion. The very thing that binds one person can set another free, but that person must be fully aware of what he is doing. This is a dangerous sentence, and the texts knew that it was.',
       },
       {
         figure: 'scales',
         label: 'What happened next',
         title: 'Admired, feared, rewritten',
-        body: 'Outsiders told horror stories, and some insiders gave them reason to. Many lineages turned the disputed rites into inward ones. In Bengal, probably in the eighteenth century, the Mahānirvāṇa Tantra appeared, much milder and full of good conduct. In 1913 it was the first to reach English readers.',
+        body: 'Outsiders spread terrible stories about these circles, and the behaviour of some practitioners gave them a reason to do so. Later many lineages gave the disputed rites an inner, symbolic meaning. The Mahānirvāṇa Tantra was composed in Bengal, probably in the eighteenth century. It is much milder and stresses good conduct. An English translation of it appeared in 1913 and introduced Western readers to Tantra.',
       },
     ],
     forces: [
@@ -5754,7 +5789,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Wanted and mistrusted',
+        headline: 'Wanted and mistrusted', prose: ['Kings probably had mixed feelings about the Kaulas. They wanted the power of the fierce goddesses in war. But they may also have feared that circles which met in secret would disturb the order of the kingdom.', 'The Mahānirvāṇa Tantra contains detailed rules about inheritance and marriage. The legal scholar Derrett believed that it was written in the time of the British courts. Not everyone agrees with him.'],
         points: [
           { text: 'Rulers wanted the power of the fierce goddesses for war, and at the same time feared for public order.', evidence: 'inferred' },
           { text: 'The Mahānirvāṇa deals at length with inheritance and marriage. The legal scholar Derrett took it for a work of the time of British courts.', evidence: 'debated' },
@@ -5764,7 +5799,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 1,
-        headline: 'Teaching is not for sale',
+        headline: 'Teaching is not for sale', prose: ['The Kulārṇava speaks very plainly about gurus and money. There are many gurus who take away a pupil’s wealth, it says, but a guru who takes away the pupil’s sorrow is rare.', 'This tells us that people had met with false gurus even many hundreds of years ago. Everyone on a spiritual path would still do well to remember this sentence.'],
         points: [
           { text: 'The Kulārṇava warns: gurus who take the pupil’s money are many, those who take away his sorrow are few.', evidence: 'documented' },
         ],
@@ -5773,7 +5808,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Caste stops at the circle',
+        headline: 'Caste stops at the circle', prose: ['While the circle is sitting in worship, all castes are equal, say the texts. But when it broke up, everyone returned to their own caste. It was a freedom that lasted for one night, and not a social revolution.', 'Women could receive initiation, and they could also give it. But we do not know how many women really became gurus. Scholars also ask whether women were merely used as instruments in some of the rites.'],
         points: [
           { text: 'While the circle sits, all castes are equal, say the texts. When it breaks up, everybody goes back to his own. So it was freedom for one night, and no revolution.', evidence: 'documented' },
           { text: 'Women could be initiated and could initiate. How many really did so we do not know.', evidence: 'debated' },
@@ -5783,7 +5818,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Thought',
         weight: 2,
-        headline: 'A doctor’s argument',
+        headline: 'A doctor’s argument', prose: ['The Kaula texts explained their position by the example of a physician. A physician uses even poison as medicine. But the dose has to be exact, and the person who gives it has to know what he is doing.', 'In the same way, they said, people can rise with the help of the very thing that makes them fall. The example is persuasive, but it also contains a warning. If the dose is wrong, the medicine becomes poison again.'],
         points: [
           { text: 'By the very thing through which people fall, they can rise. Physicians too use poison as medicine, in the right dose.', evidence: 'documented' },
         ],
@@ -5792,7 +5827,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'The five Ms',
+        headline: 'The five Ms', prose: ['Five things used in Kaula rites have Sanskrit names that begin with the letter M. They are wine, meat, fish, parched grain and the union of man and woman. In a small number of circles they were actually used, but these rites were highly secret and followed strict rules.', 'Many other lineages used substitutes such as coconut water, or gave all five a purely inner meaning. It is the Kulārṇava itself that says mockingly: if people became perfect by drinking wine, every drunkard would be perfect.'],
         points: [
           { text: 'Wine, meat, fish, parched grain and sexual union: a few circles used the real things in strictly guarded rites. Others used substitutes such as coconut water, or took it all inwardly.', evidence: 'documented' },
         ],
@@ -5801,13 +5836,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Kāmarūpa, Bengal, Kashmir, Kerala',
+        headline: 'Kāmarūpa, Bengal, Kashmir, Kerala', prose: ['The Kaula tradition is believed to have begun in Kāmarūpa, which is now part of Assam. In Kashmir Abhinavagupta gave it the highest place.', 'Kaula forms of worship are still practised in Bengal, Assam, Nepal and Kerala. It is therefore not just something found in old books. Its forms, however, are different in each place.'],
         points: [
           { text: 'Tradition looks for its origin in Kāmarūpa in Assam. Kaula rites are still alive in Bengal, Assam, Nepal and Kerala.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Religion had often become no more than an outward costume. The rules of purity kept many people away, and the body was regarded as an enemy. The Kaulas replied that nothing is impure in itself and that this very body is the temple. Out of this grew small circles that forgot about caste for a time. At the same time there was a danger of misuse, and the tradition gained a bad name. For this reason the texts tell us to test a guru, for a whole year if necessary. We should not follow anyone who demands money, asks for silence or claims a right over our body.',
       pressures: [
         'Holiness that was only on the outside',
         'Rules of purity that shut many people out',
