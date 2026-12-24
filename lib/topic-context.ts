@@ -14736,4 +14736,177 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Sugar', href: 'https://en.wikipedia.org/wiki/Sugar' },
     ],
   },
+  'living-knowledge/cotton-indigo': {
+    hook: 'The English words calico, chintz, dungaree and pyjama all came from India. The cloth had conquered the wardrobes of Europe long before the trading company conquered the country.',
+    intro: {
+      title: 'What makes a colour stay in the cloth?',
+      paras: [
+        'Spill tea on a cotton shirt, and you will be annoyed about the stain. But try to dye the shirt evenly with tea, and after a few washes the colour is gone.',
+        'Cotton does not hold colour well. This is exactly where the art of Indian dyers lay. They knew how to join colour and thread so firmly that they stayed together for years.',
+        'With such cloth India clothed half the world for centuries. This is a story of beauty and also of injustice.',
+      ],
+    },
+    story: [
+      { figure: 'seed', label: 'The problem', title: 'A plant full of white wool', body: 'Wool is too warm in the Indian summer, and silk is too expensive. But a bush grows here that carries white tufts. People collected them more than seven thousand years ago at Mehrgarh, in what is now Pakistan. But how does one make a long, strong thread from short, soft hairs? And how does one bring colour into it?' },
+      { figure: 'garland', label: 'The people', title: 'Many hands for a single cloth', body: 'A farmer grows the cotton. Women spin it at home, often in the early morning, when the air is damp and the thread does not break. Weavers sit at the loom, dyers stand at the vat, and printers cut patterns in wood. The fine muslin of Dhaka was so thin that poets compared it with running water.' },
+      { figure: 'drop', label: 'The new idea', title: 'First the salt, then the colour', body: 'A dyer paints the cloth with a solution of alum or iron, and nothing can be seen yet. Then he puts it into the red dye. The colour stays only where the solution has been, and everything else is washed white again. Indigo works in another way. The cloth comes out of the vat greenish, and it turns blue in the air before one’s eyes!' },
+      { figure: 'margin', label: 'What happened next', title: 'From the world’s weaver to the buyer of cloth', body: 'In the seventeenth century Europe was mad about Indian cotton prints. England and France restricted them to protect their own weavers. Then machines in Manchester spun cheap yarn, and in the nineteenth century their cloth filled the Indian markets. Many weavers lost their work. In Bengal and Bihar farmers were made to grow indigo.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Laws against a flower pattern', prose: ['England banned most printed Indian cottons with two laws, in 1700 and in 1721. France had banned them even earlier.', 'Later the tables were turned. British cloth came into India at low duties, while Indian cloth had met high barriers in Britain.'], points: [{ text: 'The English Calico Acts date from 1700 and 1721.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Cloth as good as money', prose: ['Indian cloth was wanted in Indonesia, where it was exchanged for spices. It was wanted in Arabia, in East Africa and in Europe.', 'It was also used to pay for people who were sold into slavery in West Africa. The beautiful cloth has this dark side too.'], points: [{ text: 'The Indian Ocean trade in cotton cloth is documented by finds in Egypt and Indonesia.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'The blue that made farmers rebel', prose: ['Planters forced farmers in Bengal to grow indigo instead of rice and kept them in debt. In 1859 the farmers refused.', 'Dīnabandhu Mitra wrote the play Nīl Darpaṇ about it. In 1917 Gandhi came to Champaran in Bihar because of the same misery.'], points: [{ text: 'The indigo revolt, the play and the Champaran campaign are well documented.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Chemistry with the nose and the tongue', prose: ['The dyer had no formulas. He smelled the vat, tasted it and looked at the foam, and then he knew whether it was ready.', 'Metal salts that bind the dye to the fibre are called mordants today. In India they were used very early.'], points: [{ text: 'A piece of dyed cotton from Mohenjo-daro is often mentioned as the oldest evidence.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'New cloth for a new day', prose: ['At Divali and at weddings people wear new clothes. Before a deity’s image, too, cloth is laid as an offering.', 'Colours have a meaning, but it is not the same everywhere. In some communities certain people avoided indigo, because its making was regarded as impure.'], points: [{ text: 'Some law books contain rules that restrict blue cloth and the trade in indigo.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Black soil and clear rivers', prose: ['The black soil of the Deccan holds water for a long time, and cotton likes this. In Gujarat and on the south-eastern coast there were ports close to the fields.', 'The dyers also needed good water. They said that the red of one river was more beautiful than that of another.'], points: [{ text: 'Important dyeing centres lay near rivers and ports.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Wool was too warm, cotton did not hold colour, and buyers on many coasts waited for bright cloth. The thought that came out of this was to prepare the thread first, so that it holds the colour. Did the British cut off the thumbs of the weavers of Dhaka? The story is told often, but there is no reliable evidence for it. A report from the eighteenth century says that winders of silk cut off their own thumbs in order to escape forced work. The truth is terrible enough. High taxes, pressure and cheap machine cloth ruined whole villages. Look at the label of your shirt today. Think of the many hands that a thread passes through, even now.',
+      pressures: ['A hot country without cheap wool', 'A thread that did not hold colour', 'Buyers on every coast'], idea: 'Prepare the thread first, and then it holds the colour', changed: ['Bright cloth that can be washed', 'Fashion and factories in Europe', 'Khādī as a sign of freedom'] },
+    timeline: {
+      title: 'A thread through seven thousand years', note: 'Early dates come from excavations.', range: [-3000, 2000],
+      lives: [
+        { name: 'Dyers of Mohenjo-daro', from: -2500, to: -1900, dates: 'c. 2500–1900 BCE', note: 'the oldest dyed cotton of the region' },
+        { name: 'Weavers of Dhaka', from: 1550, to: 1800, dates: 'c. 16th–18th c.', note: 'the finest muslin' },
+        { name: 'Dīnabandhu Mitra', from: 1830, to: 1873, dates: '1830–1873', note: 'writes Nīl Darpaṇ' },
+        { name: 'M. K. Gandhi', from: 1869, to: 1948, dates: '1869–1948', note: 'Champaran and the spinning wheel' },
+      ],
+      meanwhile: [
+        { year: 50, when: 'c. 50', text: 'A Greek handbook for merchants names Indian cotton ports' },
+        { year: 1721, when: '1721', text: 'England forbids most printed cotton cloth' },
+        { year: 1859, when: '1859', text: 'The indigo revolt in Bengal' },
+        { year: 1897, when: '1897', text: 'A German company sells artificial indigo' },
+      ],
+    },
+    claims: [
+      { claim: 'Did Indians invent cotton cloth?', answer: 'Cotton was spun independently in South America too. In the Old World the oldest finds come from Mehrgarh and from the Indus region.', evidence: 'documented' },
+      { claim: 'Is blue in jeans connected with India?', answer: 'In its name and in its history, yes. The word “indigo” means the Indian one, and dungaree comes from Ḍoṅgrī in Mumbai. Today the dye is made in factories.', evidence: 'documented' },
+      { claim: 'Did England alone destroy Indian weaving?', answer: 'Rule, taxes and tariffs had a great share in it, and so did the machines. How the shares should be weighed is debated. Handloom weaving never disappeared completely.', evidence: 'debated' },
+    ],
+    texts: [
+      { name: 'Nīl Darpaṇ', by: 'Dīnabandhu Mitra', note: 'The play about the indigo farmers, 1860.' },
+      { name: 'Empire of Cotton', by: 'Sven Beckert', note: 'How a plant changed the whole world.' },
+      { name: 'Our page on Gandhi', by: '', note: 'Why he took up the spinning wheel.' },
+    ],
+    sources: [
+      { text: 'The Met: Indian Textiles, Trade and Production', href: 'https://www.metmuseum.org/toah/hd/intx/hd_intx.htm' },
+      { text: 'Indian Culture: History of textiles', href: 'https://indianculture.gov.in/textiles-and-fabrics-of-india/history' },
+      { text: 'Wikipedia: Indigo revolt', href: 'https://en.wikipedia.org/wiki/Indigo_revolt' },
+      { text: 'Wikipedia: Calico Acts', href: 'https://en.wikipedia.org/wiki/Calico_Acts' },
+    ],
+  },
+  'living-knowledge/jantar-mantar': {
+    hook: 'The world’s largest stone sundial stands in Jaipur. Its shadow moves so fast that you can watch it walk.',
+    intro: {
+      title: 'Why would anybody build an instrument as high as a house?',
+      paras: [
+        'A small sundial shows the hour. The shadow creeps along so slowly that nobody can read a minute on it, let alone a second.',
+        'Now imagine a sundial that is as high as a house of eight or nine storeys. The shadow falls on a huge curved scale and moves about six centimetres every minute. Suddenly we can see time passing.',
+        'A king had this idea about three hundred years ago. He loved the stars, and he no longer trusted the tables of his time.',
+      ],
+    },
+    story: [
+      { figure: 'eclipse', label: 'The problem', title: 'The tables did not agree with the sky', body: 'Sawāī Jaisingh compared the planets in the sky with what the tables said. They did not fit. He checked Sanskrit works, he checked Persian and Arabic ones, and he even had tables brought from Europe, but there were errors in them all. If an eclipse comes too late, the festivals and the travelling days are wrong as well.' },
+      { figure: 'court', label: 'The people', title: 'A king with a team from many lands', body: 'Jaisingh was a commander and an administrator of the Mughals. But he also gathered scholars around him. Paṇḍit Jagannātha translated Euclid and Ptolemy from Arabic into Sanskrit. Muslim astronomers worked with him, and so did Jesuits from Europe. In his observatory people of many faiths looked at the same sky.' },
+      { figure: 'scales', label: 'The new idea', title: 'Large, heavy and firm', body: 'Instruments of brass wear out at the axis. They bend and tremble, and their scales are tiny. So the king thought of building them in stone and lime. An instrument that does not move cannot shake. And the larger it is, the finer the divisions that can be cut into its edge.' },
+      { figure: 'sealed', label: 'What happened next', title: 'Five observatories and a new book of tables', body: 'He had observatories built at Delhi, Jaipur, Ujjain, Mathurā and Vārāṇasī. The results went into tables that he dedicated to the emperor Muhammad Shah. After his death in 1743 hardly anybody continued the work. In Europe the telescope had long opened a new path. Four of the five observatories can still be seen.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A king who wanted order', prose: ['In Jaisingh’s time the Mughal empire was becoming weak. He founded a new city, Jaipur, with straight streets, and he had the calendar corrected.', 'Order in the city and order in the sky probably belonged together for him. Good tables also brought him honour at the emperor’s court.'], points: [{ text: 'He dedicated his tables to the emperor Muhammad Shah.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Stone costs less than brass, but still a fortune', prose: ['Large instruments of metal would have been hardly affordable. Stone, lime and good masons, on the other hand, were at hand in Rajasthan.', 'Even so, only a wealthy king could pay for five observatories. When the money and the interest were gone, the scales began to crumble.'], points: [{ text: 'The buildings consist of masonry with lime plaster and marble scales.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Everybody may look at them', prose: ['A brass instrument lies in a box, and one person looks through it. The buildings of Jaisingh stand in the open air, and many can read them at the same time.', 'He is said to have wanted ordinary people to check the sky for themselves. Today schoolchildren climb about there and learn the same thing.'], points: [{ text: 'The size makes it possible for several people to observe at once. His exact intention is known only in part.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Three traditions in one courtyard', prose: ['The plans draw on Sanskrit works, on Arabic and Persian astronomy and above all on the great observatory of Ulugh Beg in Samarkand.', 'Some of the instruments, however, are his own invention. In the Jaiprakāś, a bowl sunk into the ground, one walks around inside the sky itself.'], points: [{ text: 'The influence of Samarkand is mentioned in the preface to his tables.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'The right moment', prose: ['For weddings, journeys and festivals one asks for the right moment. For this one needs the exact position of the sun and the moon.', 'At Jaipur astrologers gathered at the large sundial on certain days to predict the rains. Astronomy and faith lived under one roof.'], points: [{ text: 'Such gatherings for the monsoon forecast are known from Jaipur.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'A clear sky and the right slope', prose: ['Rajasthan has many cloudless nights. This is a gift for anyone who watches the stars.', 'The great staircase of the sundial points to the pole star. Its slope is equal to the latitude of the town, and so each town needed its own instrument.'], points: [{ text: 'The angle of the gnomon is the latitude, about 27 degrees at Jaipur.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The tables did not agree with the sky, small instruments trembled, and a king had both power and curiosity. The thought that came out of this was to build the instrument so large and so firm that nothing in it can move. Was this backward, since Europe already had telescopes? In a way it was. Jaisingh knew of the telescope, but his great instruments were made for the naked eye, and the future belonged to the lens. And yet nobody has built better sundials of stone. Put a stick into the ground in the morning today and mark the tip of its shadow. Come back in ten minutes. You will see that the earth has turned a little further.',
+      pressures: ['Tables that no longer fitted', 'Brass that wore out and trembled', 'A king who loved the stars'], idea: 'Build it so large and firm that it cannot tremble', changed: ['Time that one can watch walking', 'Five observatories in five towns', 'A world heritage site where children learn'] },
+    timeline: {
+      title: 'Stone that looks at the sky', note: 'The date of completion differs a little from source to source.', range: [1390, 2015],
+      lives: [
+        { name: 'Ulugh Beg', from: 1394, to: 1449, dates: '1394–1449', note: 'the observatory in Samarkand' },
+        { name: 'Sawāī Jaisingh II', from: 1688, to: 1743, dates: '1688–1743', note: 'builds five observatories' },
+        { name: 'Jagannātha Samrāṭ', from: 1652, to: 1744, dates: 'c. 1652–1744', note: 'translates Euclid and Ptolemy' },
+      ],
+      meanwhile: [
+        { year: 1609, when: '1609', text: 'Galileo turns his telescope to the sky' },
+        { year: 1724, when: 'c. 1724', text: 'The observatory at Delhi' },
+        { year: 1734, when: 'c. 1734', text: 'The observatory at Jaipur is largely complete' },
+        { year: 2010, when: '2010', text: 'Jaipur’s observatory becomes a world heritage site' },
+      ],
+    },
+    claims: [
+      { claim: 'How exact is the great sundial?', answer: 'The scale is divided into steps of two seconds. Because the edge of the shadow is blurred, a careful observer has to help a little. An error of a few seconds is quite possible.', evidence: 'documented' },
+      { claim: 'Why does the clock on my wrist show something else?', answer: 'The sundial shows the true time of Jaipur itself. Our watches show the time for the whole of India. The difference changes in the course of the year, and there is a table for it.', evidence: 'documented' },
+      { claim: 'What does “Jantar Mantar” mean?', answer: 'Jantar comes from yantra, instrument. Mantar is probably from mantraṇā, consultation or calculation, or it was simply added as a rhyme.', evidence: 'inferred' },
+    ],
+    texts: [
+      { name: 'Zīj-i Muḥammad Shāhī', by: 'Sawāī Jaisingh', note: 'His tables, with a preface about the instruments.' },
+      { name: 'Samrāṭsiddhānta', by: 'Jagannātha', note: 'Ptolemy’s great book in Sanskrit.' },
+      { name: 'Sawai Jai Singh and His Astronomy', by: 'Virendra Nath Sharma', note: 'A thorough modern book about it.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Jantar Mantar, Jaipur', href: 'https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur' },
+      { text: 'UNESCO: The Jantar Mantar, Jaipur', href: 'https://whc.unesco.org/en/list/1338' },
+      { text: 'Sky at Night Magazine: Jantar Mantar', href: 'https://www.skyatnightmagazine.com/space-science/jantar-mantar-jaipur' },
+    ],
+  },
+  'living-knowledge/zinc-distillation': {
+    hook: 'Most metals melt in the fire and stay there. Zinc simply flies away as smoke. In the hills of Zawar people learned to catch it.',
+    intro: {
+      title: 'How do you catch a metal that flies away?',
+      paras: [
+        'If one heats copper ore with charcoal, copper is left behind in the furnace. With zinc ore nothing seems to be left. The metal turns into vapour, meets the air, and becomes white powder.',
+        'The smiths had thus made zinc again and again without ever seeing it. It had always escaped them.',
+        'At Zawar in Rajasthan people found a solution that looks almost like a magic trick. They placed the pots upside down and let the smoke run downwards.',
+      ],
+    },
+    story: [
+      { figure: 'surrounded', label: 'The problem', title: 'The metal that vanished', body: 'Zinc boils at 907 degrees. But to set it free from its ore, one needs even more heat than that. This means that it is a vapour from the first moment. As soon as this vapour touches the air, it burns. Brass, which is a mixture of copper and zinc, was known for a long time. Pure zinc was almost unknown.' },
+      { figure: 'seed', label: 'The people', title: 'The people in the hills', body: 'Near Udaipur there are mines that go back more than two thousand years. Miners dug there deep into the rock by the light of small lamps. Potters made thousands and thousands of retorts of clay, all of the same size. We know neither their names nor their songs, but whole hills there consist of their broken pots.' },
+      { figure: 'climb', label: 'The new idea', title: 'Smoke that runs downwards', body: 'The ore is put into a closed clay vessel that is shaped like an aubergine and has a long neck. It stands on its head in the furnace. Above there is a great fire, and below, under a perforated floor, it is cool. The vapour can escape only downwards. In the cool neck it becomes liquid and drips into a small pot. No air can reach it.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From Zawar to Bristol', body: 'From about the twelfth century work was done here on a large scale. In 1738 William Champion of Bristol obtained a patent for a method in which the vapour also ran downwards. Many researchers believe that he knew of the Indian way, but there is no written proof of it. Around 1800 the fires of Zawar went out in times of war and famine.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'The rulers of Mewar and their mines', prose: ['The mines lay in the kingdom of Mewar. The Mahārāṇās encouraged the work, for the metal brought in money.', 'When wars came over the region, the miners fled. A furnace that has gone out can be lit again, but a village that has left does not come back so easily.'], points: [{ text: 'Zawar belonged to Mewar. The rulers’ interest in the mines is known from local records.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Brass for the whole country', prose: ['With pure zinc one can determine exactly how golden brass will become. Lamps, pots, images of gods and coins were made from it.', 'A large part of the zinc was sold for this purpose. From about the seventeenth century much zinc also came by sea from China, and prices fell.'], points: [{ text: 'Chinese zinc, called tutenag, was an important commodity in the seventeenth and eighteenth centuries.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Miners, potters and furnace workers', prose: ['Without the potter there would have been no zinc. Every retort was used only once and then thrown away, and so new ones were always needed.', 'The work was dangerous. The smoke was harmful, and so were the narrow shafts. We should think of this too when we admire the invention.'], points: [{ text: 'Huge heaps of used retorts lie at Zawar to this day.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Almost a small factory', prose: ['One furnace held thirty-six retorts, and seven furnaces stood in a row. Everything had the same size and was heated for the same length of time.', 'Researchers therefore speak of an early industrial plant. The alchemists’ books also describe the distillation of zinc, and so the workshop and the scholar’s room knew of each other.'], points: [{ text: 'Excavations uncovered a bank of seven furnaces with thirty-six retorts each from the fourteenth century.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Temples among the slag', prose: ['Among the ruins of Zawar stand Jain and Hindu temples. Wealthy merchants and rulers had them built.', 'Some of the walls of the houses, however, were built from old retorts. The same hill thus shows both the prayer and the work.'], points: [{ text: 'Temples and houses with walls of retorts can be seen in Old Zawar.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Ore in the Arāvallī hills', prose: ['The zinc ore lies in the Arāvallī range near Udaipur. Wood for the furnaces came from the forests around it, and water came from a small river.', 'Mining is still carried on there today. Modern machines are looking for the same metal in the same hills.'], points: [{ text: 'Zawar is still one of India’s zinc mining areas.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'Brass was in great demand, the ore lay in the hills, and the metal itself flew away every time. The thought that came out of this was to turn the pot upside down and to lead the smoke into the cool. Was India the first country in which zinc was made? As far as we know today, Zawar is the oldest place where it was made on a large scale. China developed its own method later and then produced very great quantities. Did Champion copy it? It is quite possible, but it has not been proved. Put a cold lid on a pot of boiling water today. Drops form on its underside. With a glowing furnace in place of the kettle, this is what the people of Zawar did.',
+      pressures: ['A great demand for brass', 'A metal that flies away', 'Skilled potters nearby'], idea: 'Turn the pot upside down and lead the smoke into the cool', changed: ['Pure zinc in large quantities', 'Exact mixtures for brass', 'Zinc that protects iron from rust today'] },
+    timeline: {
+      title: 'The metal that was caught', note: 'Early dates come from excavations and are approximate.', range: [1000, 1950],
+      lives: [
+        { name: 'Smelters of Zawar', from: 1100, to: 1800, dates: 'c. 12th–18th c.', note: 'zinc on a large scale' },
+        { name: 'Mahārāṇā Lākhā', from: 1382, to: 1421, dates: 'c. 1382–1421', note: 'in his time the mines flourish' },
+        { name: 'William Champion', from: 1709, to: 1789, dates: '1709–1789', note: 'patent in Bristol' },
+      ],
+      meanwhile: [
+        { year: 1300, when: 'c. 1300', text: 'The Rasaratnasamuccaya describes how zinc is obtained' },
+        { year: 1637, when: '1637', text: 'A Chinese book describes the Chinese method' },
+        { year: 1738, when: '1738', text: 'Champion’s patent' },
+        { year: 1746, when: '1746', text: 'Marggraf describes zinc in Germany' },
+      ],
+    },
+    claims: [
+      { claim: 'Was the metal unknown in Europe?', answer: 'Small pieces occurred by chance, and merchants brought zinc from Asia. But it was produced in quantity in Europe only after 1738.', evidence: 'documented' },
+      { claim: 'Did Champion learn the method from India?', answer: 'Both methods lead the vapour downwards, and this is striking. Many consider a connection likely. A document that proves it has not been found.', evidence: 'debated' },
+      { claim: 'Is zinc healthy?', answer: 'The body needs tiny amounts of it, and we get them from food. The vapour from a furnace, however, makes people ill. Nobody should try this at home.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Rasaratnasamuccaya', by: 'attributed to Vāgbhaṭa', note: 'Describes how the “essence” drips down from the ore.' },
+      { name: '2000 Years of Zinc and Brass', by: 'edited by Paul Craddock', note: 'The report on the finds from Zawar.' },
+      { name: 'Our page on wootz steel', by: '', note: 'Another closed pot with a surprise inside.' },
+    ],
+    sources: [
+      { text: 'Chemistry World: The origins of chemical industry', href: 'https://chemistryworld.com/opinion/the-origins-of-chemical-industry/3008292.article' },
+      { text: 'Wikipedia: William Champion', href: 'https://en.wikipedia.org/wiki/William_Champion_(metallurgist)' },
+      { text: 'Wikipedia: Zinc, history', href: 'https://en.wikipedia.org/wiki/Zinc' },
+    ],
+  },
 };

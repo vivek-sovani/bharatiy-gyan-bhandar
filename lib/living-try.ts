@@ -200,4 +200,70 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  'cotton-indigo': {
+    en: {
+      ask: 'Which English word came from which place in India?',
+      caption: 'These words travelled with bales of cloth.',
+      items: [
+        { key: 'Kozhikode', show: 'calico', title: 'The port of Calicut', body: 'The English named the plain cotton cloth after the port, although much of it was woven elsewhere.' },
+        { key: 'A splash of colour', show: 'chintz', title: 'From chīnṭ', body: 'Chīnṭ means a drop or a spot. Cloth with a colourful print received this name.' },
+        { key: 'Mumbai', show: 'dungaree', title: 'From Ḍoṅgrī', body: 'Strong, coarse cloth was sold near the hill of Ḍoṅgrī. Work trousers were made from it later.' },
+        { key: 'From the leg', show: 'pyjama', title: 'pāy and jāma', body: 'In Persian and Hindi this is simply a garment for the legs. The English turned it into clothes for sleeping.' },
+      ],
+    },
+    mr: {
+      ask: 'कोणता इंग्रजी शब्द भारतात कुठून निघाला?',
+      caption: 'हे शब्द कापडाच्या गाठोड्यांसोबतच परदेशी गेले.',
+      items: [
+        { key: 'कोळीकोड', show: 'calico', title: 'कालिकत बंदरावरून', body: 'साध्या सुती कापडाला इंग्रजांनी या बंदराचे नाव दिले. खरे तर त्यातले बरेचसे दुसरीकडे विणलेले असे.' },
+        { key: 'रंगाचे शिंतोडे', show: 'chintz', title: 'छींट या शब्दावरून', body: 'छींट म्हणजे थेंब किंवा ठिपका. रंगीत छापील कापडाला हेच नाव पडले.' },
+        { key: 'मुंबई', show: 'dungaree', title: 'डोंगरीवरून', body: 'डोंगरी भागात जाडेभरडे, टिकाऊ कापड विकले जाई. पुढे त्याच्या कामाच्या विजारी झाल्या.' },
+        { key: 'पायाचे वस्त्र', show: 'pyjama', title: 'पाय आणि जामा', body: 'मुळात अर्थ साधा आहे, पायांत घालायचे वस्त्र. इंग्रजांनी त्याचे झोपायचे कपडे केले!' },
+      ],
+    },
+  },
+  'jantar-mantar': {
+    en: {
+      ask: 'How far does the shadow move in one minute? It depends on the size of the sundial.',
+      caption: 'The figures are rounded.',
+      items: [
+        { key: 'In the garden', show: '0.4 mm', title: 'A disc as wide as a plate', body: 'With a radius of ten centimetres nobody can see the shadow moving.' },
+        { key: 'On a wall', show: '4 mm', title: 'A radius of one metre', body: 'If we look carefully and wait a little, we notice the movement.' },
+        { key: 'In Jaipur', show: '6 cm', title: 'A radius of about fifteen metres', body: 'The shadow moves about one millimetre in a second. We can really watch it walk.' },
+        { key: 'For comparison', show: '1 minute', title: 'A quarter of a degree', body: 'The earth turns by the same angle everywhere. Only the size of the instrument makes it visible.' },
+      ],
+    },
+    mr: {
+      ask: 'एका मिनिटात सावली किती सरकते? ते घड्याळाच्या आकारावर अवलंबून आहे.',
+      caption: 'आकडे पूर्णांकात दिले आहेत.',
+      items: [
+        { key: 'बागेत', show: '०.४ मिमी', title: 'ताटलीएवढी तबकडी', body: 'त्रिज्या दहा सेंटिमीटर असेल, तर सावली हललेली कोणालाच दिसत नाही.' },
+        { key: 'भिंतीवर', show: '४ मिमी', title: 'एक मीटर त्रिज्या', body: 'नीट पाहिले आणि थोडे थांबले, की ती सरकल्याचे कळते.' },
+        { key: 'जयपूरला', show: '६ सेंमी', title: 'सुमारे पंधरा मीटर त्रिज्या', body: 'सावली सेकंदाला सुमारे एक मिलिमीटर सरकते. ती खरोखर चालताना दिसते!' },
+        { key: 'तुलनेसाठी', show: '१ मिनिट', title: 'पाव अंश', body: 'पृथ्वी सगळीकडे तेवढ्याच कोनातून फिरते. उपकरण मोठे असले, की ते डोळ्यांना दिसते, एवढेच.' },
+      ],
+    },
+  },
+  'zinc-distillation': {
+    en: {
+      ask: 'Follow the metal through the upside-down pot, from top to bottom.',
+      caption: 'Fire above and coolness below. This was the whole secret.',
+      items: [
+        { key: '1. The fire', show: '1100 °C', title: 'Far above the boiling point', body: 'Ore and charcoal glow in the closed pot. The zinc is set free and is at once a vapour.' },
+        { key: '2. The way', show: '↓', title: 'Only downwards', body: 'The pot is closed at the top. The vapour has to go down through the neck, and no air can come in.' },
+        { key: '3. The cool', show: 'below 907 °C', title: 'Vapour becomes liquid', body: 'The neck reaches down through the floor of the furnace into a cooler chamber.' },
+        { key: '4. The drops', show: 'Zn', title: 'Bright metal at last', body: 'It drips into a small vessel and becomes solid. The metal has been caught.' },
+      ],
+    },
+    mr: {
+      ask: 'उलट्या भांड्यातून धातू वरून खाली कसा येतो, ते पाहा.',
+      caption: 'वर आग, आणि खाली थंडावा. सगळे गुपित एवढेच होते.',
+      items: [
+        { key: '१. आग', show: '११०० °से', title: 'उत्कलनबिंदूच्या कितीतरी वर', body: 'बंद भांड्यात खनिज आणि कोळसा धगधगतात. जस्त सुटते, आणि सुटताच त्याची वाफ होते.' },
+        { key: '२. वाट', show: '↓', title: 'फक्त खालीच', body: 'भांडे वरून बंद आहे. वाफेला नळीतून खालीच जावे लागते, आणि हवा आत येऊ शकत नाही.' },
+        { key: '३. थंडावा', show: '९०७ °से च्या खाली', title: 'वाफेचा द्रव होतो', body: 'नळी भट्टीच्या तळातून खालच्या थंड खोलीत उतरते.' },
+        { key: '४. थेंब', show: 'Zn', title: 'शेवटी चमकता धातू', body: 'तो छोट्या भांड्यात ठिबकतो आणि घट्ट होतो. धातू हाती आला!' },
+      ],
+    },
+  },
 };
