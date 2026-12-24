@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Glyph } from './Ornaments';
 import { JOURNEYS as JOURNEYS_EN } from '@/lib/journeys-data';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
+import { duration, num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import { isStepVisited, journeyStats, resetJourney } from '@/lib/journey-progress';
 import RouteGlance from './RouteGlance';
@@ -69,8 +70,8 @@ export default function JourneyDetail({ id }: { id: string }) {
             <p style={{ color: 'var(--ink-faint)', fontStyle: 'italic', marginTop: '0.5rem' }}>{journey.audience}</p>
             <div className="jrn-card-meta" style={{ marginTop: '1rem' }}>
               {t('jrn.steps_min')
-                .replace('{steps}', String(journey.steps.length))
-                .replace('{minutes}', String(totalMinutes))}
+                .replace('{steps}', num(journey.steps.length, lang === 'mr'))
+                .replace('{minutes}', duration(totalMinutes, lang === 'mr'))}
             </div>
             {stats && stats.isStarted && (
               <>
@@ -96,7 +97,7 @@ export default function JourneyDetail({ id }: { id: string }) {
                     <span className="jrn-step-body">
                       <span className="jrn-step-title">{step.title}</span>
                       <span className="jrn-step-why">{step.why}</span>
-                      <span className="jrn-step-min">{t('jrn.min_short').replace('{n}', String(step.minutes))}</span>
+                      <span className="jrn-step-min">{t('jrn.min_short').replace('{n}', num(step.minutes, lang === 'mr'))}</span>
                     </span>
                     <span className="jrn-step-arrow" aria-hidden>→</span>
                   </Link>

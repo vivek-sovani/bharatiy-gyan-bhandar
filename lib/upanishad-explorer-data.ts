@@ -27,8 +27,8 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     name: { en: 'Ṛgveda', mr: 'ऋग्वेद' },
     deva: 'ऋग्वेद',
     blurb: {
-      en: 'Awareness before everything else: the one Upaniṣad of the oldest Veda asks what the self is and answers that consciousness is the ground of the world.',
-      mr: 'सर्वांच्या आधी चैतन्य: सर्वात प्राचीन वेदाचे हे उपनिषद आत्मा म्हणजे काय हे विचारते आणि चैतन्य हेच जगाचे अधिष्ठान असल्याचे सांगते.',
+      en: 'Awareness before everything else: the one principal Upaniṣad of the oldest Veda asks what the self is and answers that consciousness is the ground of the world.',
+      mr: 'ऋग्वेदाचे मुख्य उपनिषद एकच आहे, ऐतरेय. आत्मा म्हणजे काय, असे ते विचारते, आणि सगळे जग चैतन्यावर उभे आहे, असे उत्तर देते.',
     },
     texts: [{ id: 'aitareya', a: -700, b: -500 }],
     seers: [
@@ -36,7 +36,7 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     ],
     ideas: {
       en: ['Prajñānaṃ brahma — consciousness is Brahman', 'The self as source of the world', 'Three births of the self'],
-      mr: ['प्रज्ञानं ब्रह्म — चैतन्य हेच ब्रह्म', 'आत्मा — जगाचा उगम', 'आत्म्याचे तीन जन्म'],
+      mr: ['प्रज्ञानं ब्रह्म: चैतन्य हेच ब्रह्म', 'जग आत्म्यातून निर्माण झाले', 'आत्म्याचे तीन जन्म'],
     },
   },
   {
@@ -47,7 +47,7 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     deva: 'यजुर्वेद',
     blurb: {
       en: 'The largest group, from the great Bṛhadāraṇyaka dialogues to the compact Īśa: the self, action and renunciation, and the question of death.',
-      mr: 'सर्वात मोठा गट — बृहदारण्यकातील मोठ्या संवादांपासून लहानशा ईशोपनिषदापर्यंत: आत्मा, कर्म आणि त्याग, आणि मृत्यूचा प्रश्न.',
+      mr: 'हा सर्वांत मोठा गट आहे. बृहदारण्यकातल्या लांब संवादांपासून छोट्या ईश उपनिषदापर्यंत आत्मा, कर्म, त्याग आणि मृत्यू यांचा विचार त्यात आहे.',
     },
     texts: [
       { id: 'brihad', a: -800, b: -600 },
@@ -63,7 +63,7 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     ],
     ideas: {
       en: ['Neti neti — not this, not this', 'Aham brahmāsmi', 'Īśāvāsyam — the world enveloped by the divine', 'Naciketas and the question of death'],
-      mr: ['नेति नेति — हे नव्हे, हे नव्हे', 'अहं ब्रह्मास्मि', 'ईशावास्यम् — जग ईश्वराने व्यापलेले', 'नचिकेता आणि मृत्यूचा प्रश्न'],
+      mr: ['नेति नेति: हे नव्हे, हे नव्हे', 'अहं ब्रह्मास्मि', 'ईशावास्यम्: सगळ्या जगात ईश्वर आहे', 'नचिकेता आणि मृत्यूचा प्रश्न'],
     },
   },
   {
@@ -74,7 +74,7 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     deva: 'सामवेद',
     blurb: {
       en: 'Chant and being: Oṃ as the essence of sound, and the teaching that the self within is the same as the reality of the world.',
-      mr: 'नाद आणि अस्तित्व: ओंकार हे ध्वनीचे सार, आणि अंतरातील आत्मा जगाच्या सत्याशी एकरूप असल्याची शिकवण.',
+      mr: 'छांदोग्य उपनिषद ओंकाराच्या उपासनेपासून सुरू होते. आपल्यातला आत्मा आणि जगाच्या मुळाशी असलेले सत्य एकच आहे, अशी शिकवण त्यात येते. मनाला चालवणारे कोण, असे केन उपनिषद विचारते.',
     },
     texts: [
       { id: 'chandogya', a: -800, b: -600 },
@@ -87,7 +87,7 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     ],
     ideas: {
       en: ['Tat tvam asi — you are that', 'Oṃ as udgītha', 'The self behind the mind (Kena)', 'Sad-vidyā — the knowledge of being'],
-      mr: ['तत्त्वमसि — तूच ते', 'ओंकार — उद्गीथ', 'मनामागील आत्मा (केन)', 'सद्विद्या — अस्तित्वाचे ज्ञान'],
+      mr: ['तत्त्वमसि: ते तूच आहेस', 'ओंकाराची उपासना (उद्गीथ)', 'मनामागील आत्मा (केन)', 'सद्विद्या: जे आहे, त्याचे ज्ञान'],
     },
   },
   {
@@ -97,8 +97,8 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     name: { en: 'Atharvaveda', mr: 'अथर्ववेद' },
     deva: 'अथर्ववेद',
     blurb: {
-      en: 'Questions and answers on knowing: higher and lower knowledge, the four states of consciousness, and the sage’s six great questions.',
-      mr: 'जाणण्याबद्दल प्रश्न आणि उत्तरे: परा आणि अपरा विद्या, चेतनेच्या चार अवस्था, आणि ऋषींचे सहा महान प्रश्न.',
+      en: 'Questions and answers on knowing: higher and lower knowledge, the four states of consciousness, and six students’ questions to a sage.',
+      mr: 'खरे ज्ञान कोणते, हा या उपनिषदांचा प्रश्न आहे. परा आणि अपरा विद्या, जाणिवेच्या चार अवस्था आणि सहा शिष्यांचे सहा प्रश्न त्यांत येतात.',
     },
     texts: [
       { id: 'mundaka', a: -500, b: -200 },
@@ -112,18 +112,18 @@ export const UPANISHAD_GROUPS: UpanishadGroup[] = [
     ],
     ideas: {
       en: ['Parā and aparā vidyā', 'Two birds on one tree', 'The four states of consciousness (Māṇḍūkya)', 'Satyam eva jayate'],
-      mr: ['परा आणि अपरा विद्या', 'एकाच झाडावरचे दोन पक्षी', 'चेतनेच्या चार अवस्था (माण्डूक्य)', 'सत्यमेव जयते'],
+      mr: ['परा आणि अपरा विद्या', 'एकाच झाडावरचे दोन पक्षी', 'जाणिवेच्या चार अवस्था (मांडूक्य)', 'सत्यमेव जयते'],
     },
   },
 ];
 
 export const UPANISHAD_SEERS_MR: Record<string, { name: string; note: string }> = {
-  mahidasa: { name: 'महीदास ऐतरेय', note: 'ऐतरेय ब्राह्मण, आरण्यक व उपनिषदाशी जोडले जाणारे पारंपरिक ऋषी.' },
-  naciketas: { name: 'नचिकेता', note: 'कठोपनिषदात यमाला मृत्यूनंतर काय होते हे विचारणारा तरुण जिज्ञासू.' },
-  uddalaka: { name: 'उद्दालक आरुणि', note: 'छांदोग्य उपनिषदातील “तत्त्वमसि” या उपदेशाचे आचार्य.' },
-  shvetaketu: { name: 'श्वेतकेतु', note: 'उद्दालकाचा पुत्र व शिष्य — त्या उपदेशाचा श्रोता.' },
-  satyakama: { name: 'सत्यकाम जाबाल', note: 'पित्याचे नाव अज्ञात असूनही सत्यनिष्ठेमुळे गुरू मिळवणारा शिष्य, छांदोग्यात.' },
-  angiras: { name: 'अङ्गिरस्', note: 'मुंडक उपनिषदात शौनकाला परा आणि अपरा विद्या शिकवणारे ऋषी.' },
-  shaunaka: { name: 'शौनक', note: 'ज्या एकाच्या ज्ञानाने सर्व ज्ञात होते त्याबद्दल विचारणारा गृहस्थ.' },
-  pippalada: { name: 'पिप्पलाद', note: 'प्रश्न उपनिषदात सहा शिष्यांच्या प्रश्नांना उत्तर देणारे ऋषी.' },
+  mahidasa: { name: 'महीदास ऐतरेय', note: 'ऐतरेय ब्राह्मण, आरण्यक आणि उपनिषद यांच्याशी परंपरा ज्यांचे नाव जोडते ते ऋषी.' },
+  naciketas: { name: 'नचिकेता', note: 'मेल्यानंतर काय होते, असे कठोपनिषदात थेट यमालाच विचारणारा मुलगा.' },
+  uddalaka: { name: 'उद्दालक आरुणी', note: 'छांदोग्य उपनिषदात ‘तत्त्वमसि’ हा उपदेश करणारे आचार्य.' },
+  shvetaketu: { name: 'श्वेतकेतू', note: 'उद्दालकांचा मुलगा आणि शिष्य. तो उपदेश त्यालाच केलेला आहे.' },
+  satyakama: { name: 'सत्यकाम जाबाल', note: 'वडिलांचे गोत्र माहीत नाही, हे त्याने गुरूंना खरे सांगितले. त्या खरेपणामुळेच गुरूंनी त्याला शिष्य केले.' },
+  angiras: { name: 'अंगिरस', note: 'मुंडक उपनिषदात शौनकांना परा आणि अपरा विद्या शिकवणारे ऋषी.' },
+  shaunaka: { name: 'शौनक', note: '‘काय कळले की सगळे कळते?’ असे विचारणारे गृहस्थ.' },
+  pippalada: { name: 'पिप्पलाद', note: 'प्रश्न उपनिषदात सहा शिष्यांच्या सहा प्रश्नांना उत्तरे देणारे ऋषी.' },
 };

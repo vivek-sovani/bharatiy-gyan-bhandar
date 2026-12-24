@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Glyph } from './Ornaments';
 import { JOURNEYS as JOURNEYS_EN, COMPLETE_PATH_ID } from '@/lib/journeys-data';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
+import { duration, num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import { journeyStats } from '@/lib/journey-progress';
 
@@ -33,7 +34,7 @@ export default function JourneysListView() {
               {t('jrn.list.title')}
             </h1>
           </div>
-          <div className="meta">{t('jrn.meta').replace('{count}', String(JOURNEYS.length))}</div>
+          <div className="meta">{t('jrn.meta').replace('{count}', num(JOURNEYS.length, lang === 'mr'))}</div>
         </div>
 
         {spine && (() => {
@@ -42,7 +43,7 @@ export default function JourneysListView() {
             ? t('spine.begin')
             : stats.isComplete
               ? t('jrn.complete_badge')
-              : t('spine.continue').replace('{n}', String(stats.nextIndex + 1));
+              : t('spine.continue').replace('{n}', num(stats.nextIndex + 1, lang === 'mr'));
           return (
             <Link
               className="jrn-spine-feature"
@@ -55,8 +56,8 @@ export default function JourneysListView() {
                 <p>{spine.tagline}</p>
                 <div className="jrn-card-meta">
                   {t('jrn.steps_min')
-                    .replace('{steps}', String(spine.steps.length))
-                    .replace('{minutes}', String(spine.steps.reduce((s, x) => s + x.minutes, 0)))}
+                    .replace('{steps}', num(spine.steps.length, lang === 'mr'))
+                    .replace('{minutes}', duration(spine.steps.reduce((s, x) => s + x.minutes, 0), lang === 'mr'))}
                 </div>
                 {stats && stats.isStarted && (
                   <div className="jrn-progress" aria-hidden>
@@ -77,7 +78,7 @@ export default function JourneysListView() {
               ? t('jrn.begin')
               : stats.isComplete
                 ? t('jrn.complete_badge')
-                : t('jrn.continue').replace('{n}', String(stats.nextIndex + 1));
+                : t('jrn.continue').replace('{n}', num(stats.nextIndex + 1, lang === 'mr'));
 
             return (
               <Link
@@ -92,8 +93,8 @@ export default function JourneysListView() {
                 <div className="jrn-card-audience">{j.audience}</div>
                 <div className="jrn-card-meta">
                   {t('jrn.steps_min')
-                    .replace('{steps}', String(j.steps.length))
-                    .replace('{minutes}', String(totalMinutes))}
+                    .replace('{steps}', num(j.steps.length, lang === 'mr'))
+                    .replace('{minutes}', duration(totalMinutes, lang === 'mr'))}
                 </div>
                 {stats && stats.isStarted && (
                   <div className="jrn-progress" aria-hidden>

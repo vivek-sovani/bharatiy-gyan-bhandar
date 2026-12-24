@@ -86,6 +86,9 @@ cd android && ./gradlew bundleRelease
 - No comments unless WHY is non-obvious
 - No Tailwind classes, no inline style objects for layout (use CSS vars for dynamic values)
 
+### Reading times
+- `npm run build` measures every page and rewrites `lib/reading-minutes.json`. Commit it with the text change; never type minutes by hand
+
 ---
 
 ## Section IDs (the 28 corpus sections)
@@ -124,7 +127,9 @@ cd android && ./gradlew bundleRelease
 
 ## Verse Rotation
 
-`lib/useRandomVerse.ts` — picks random verse post-mount (SSR-safe, avoids hydration mismatch). Used by Hero (Mahāvākyas) and DailyStrip (Subhāṣitas). Both open a `VerseModal` for full explanation.
+`lib/useRandomVerse.ts` — picks random verse post-mount (SSR-safe, avoids hydration mismatch). Used by Hero (Mahāvākyas) and DailyStrip (Subhāṣitas). Both open a `VerseModal`, which links to the verse's own page.
+
+Verse pages live in `lib/verses/` (collected in `lib/verses.ts`); share cards in `lib/verse-cards.ts`. A card's text matches its page.
 
 ---
 

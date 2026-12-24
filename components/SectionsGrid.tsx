@@ -6,6 +6,7 @@ import { CornerOrn, Glyph, Emblem } from './Ornaments';
 import { SECTIONS as SECTIONS_EN, FILTERS as FILTERS_EN, type FilterOption } from '@/lib/data';
 import { SECTIONS as SECTIONS_MR, FILTERS as FILTERS_MR } from '@/lib/data_mr';
 import { sectionPath } from '@/lib/routes';
+import { num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import { saveScroll, useScrollRestoration } from '@/lib/scroll';
 
@@ -28,7 +29,7 @@ export const ERAS_META: EraMeta[] = [
     period: 'c. 1500 – 500 BCE',
     periodDeva: 'इ.स.पूर्व १५०० – ५००',
     gloss: 'The foundational era of revelation, oral chanting, and linguistic structure — the Vedas and the disciplines that make them intelligible.',
-    glossDeva: 'सृष्टीचा प्रारंभ, मंत्रांचे सस्वर मौखिक पठण आणि भाषिक नियमांचा पाया घालणारा मूलभूत कालखंड — वेद आणि त्यांचा अर्थ स्पष्ट करणाऱ्या विद्या.',
+    glossDeva: 'वेद रचले आणि पाठांतराने जपले गेले, तो हा काळ. त्यांचे उच्चार आणि अर्थ समजावणारी शास्त्रेही याच काळात घडू लागली.',
   },
   {
     id: 'classical',
@@ -37,7 +38,7 @@ export const ERAS_META: EraMeta[] = [
     period: 'c. 500 BCE – 800 CE',
     periodDeva: 'इ.स.पूर्व ५०० – इ.स. ८००',
     gloss: 'The flowering of philosophy, logic, civil law, statecraft, literature, mathematics, and temple ritual — the great age of śāstra, kāvya, darśana, and itihāsa.',
-    glossDeva: 'दर्शने, तर्कशास्त्र, नागरिक कायदे, राजधर्म, नाटक-महाकाव्य, गणित आणि मंदिर विधी प्रणालींचा सुवर्णकाळ.',
+    glossDeva: 'दर्शने, नाटके, महाकाव्ये, गणित आणि कायद्याचे ग्रंथ या काळात लिहिले गेले. मंदिरातल्या पूजाविधींनाही याच काळात आकार आला.',
   },
   {
     id: 'medieval',
@@ -46,7 +47,7 @@ export const ERAS_META: EraMeta[] = [
     period: 'c. 800 – 1800 CE',
     periodDeva: 'इ.स. ८०० – १८००',
     gloss: 'The shift toward personal devotion, vernacular poetry, and the integration of parallel spiritual lines — the bhakti movement and the parallel canons of Jainism, Buddhism, and Sikhism.',
-    glossDeva: 'स्थानिक लोकभाषांमध्ये व्यक्त झालेली वैयक्तिक भक्ती, संतांचे वाङ्मय आणि समांतर आध्यात्मिक मार्गांचा उदय.',
+    glossDeva: 'संतांनी आपली भक्ती लोकांच्या भाषेत गायली, तो हा काळ. मराठी, हिंदी, तमिळ, बंगाली अशा भाषांत संतसाहित्य बहरले.',
   },
   {
     id: 'modern',
@@ -55,16 +56,16 @@ export const ERAS_META: EraMeta[] = [
     period: 'c. 1800 CE – Present',
     periodDeva: 'इ.स. १८०० – वर्तमान',
     gloss: 'The critical re-reading, interpretation, and revival of the Indic corpus in the modern world — reformers, mystics, poets, jurists, and activists who remade the tradition for a republic.',
-    glossDeva: 'आधुनिक जगामध्ये प्राचीन भारतीय ज्ञानप्रणालीचे नवीन संदर्भात केलेले पुनरुज्जीवन आणि विश्लेषण.',
+    glossDeva: 'जुने ग्रंथ आणि विचार या काळात नव्याने वाचले गेले. त्यांतले काय ठेवायचे आणि काय बदलायचे, यावर मोठी चर्चा झाली.',
   },
   {
     id: 'all',
     label: 'Across All Eras',
     deva: 'सर्व कालखंडात',
     period: 'Timeless · ongoing',
-    periodDeva: 'कालातीत · सतत',
+    periodDeva: 'प्राचीन काळापासून आजपर्यंत',
     gloss: 'Field guides, living disciplines, and traditions that span the full chronological arc — texts and practices that do not belong to one period alone.',
-    glossDeva: 'सर्व कालखंडांमध्ये पसरलेल्या मार्गदर्शिका, जिवंत साधना-पद्धती आणि समांतर परंपरा — जे एका विशिष्ट काळापुरते मर्यादित नाही.',
+    glossDeva: 'हे विभाग एका काळापुरते नाहीत. रोजच्या जगण्यातल्या पद्धती, लोककला आणि इतर परंपरा यांत येतात.',
   },
 ];
 
@@ -162,8 +163,8 @@ export default function SectionsGrid() {
           </div>
           <div className="meta">
             {t('grid.showing')
-              .replace('{count}', totalVisible.toString())
-              .replace('{total}', SECTIONS.length.toString())}
+              .replace('{count}', num(totalVisible, lang === 'mr'))
+              .replace('{total}', num(SECTIONS.length, lang === 'mr'))}
           </div>
         </div>
 

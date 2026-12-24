@@ -5,17 +5,18 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useGuided } from '@/lib/guided';
 import { enterLibrary } from '@/lib/home-mode';
+import { num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import LangControl from './LangControl';
 import ThemeControl from './ThemeControl';
 
-const fill = (s: string, vars: Record<string, string | number>) =>
-  Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, String(v)), s);
+const fill = (s: string, vars: Record<string, string | number>, mr = false) =>
+  Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, typeof v === 'number' ? num(v, mr) : v), s);
 
 // Fixed bar that replaces the site header while a path is active.
 export function GuidedBar() {
   const g = useGuided();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [trailOpen, setTrailOpen] = useState(false);
   const barRef = useRef<HTMLDivElement>(null);
   const showing = g.active && !!g.journey && !!g.step;
@@ -47,7 +48,7 @@ export function GuidedBar() {
 
         <button type="button" className="guided-title" aria-expanded={trailOpen} onClick={() => setTrailOpen((v) => !v)}>
           <span className="guided-title-name">{journey.title}</span>
-          <span className="guided-title-step">{fill(t('gd.step_of'), { n: index + 1, total })} <span aria-hidden>▾</span></span>
+          <span className="guided-title-step">{fill(t('gd.step_of'), { n: index + 1, total }, lang === 'mr')} <span aria-hidden>▾</span></span>
         </button>
 
         <div className="guided-nav">
@@ -85,7 +86,7 @@ export function GuidedBar() {
                   <>
                     <span className="guided-trail-n">{done ? '✓' : open ? i + 1 : '🔒'}</span>
                     <span className="guided-trail-t">{s.title}</span>
-                    <span className="guided-trail-m">{fill(t('gd.min'), { n: s.minutes })}</span>
+                    <span className="guided-trail-m">{fill(t('gd.min'), { n: s.minutes }, lang === 'mr')}</span>
                   </>
                 );
                 return (
@@ -109,13 +110,13 @@ export function GuidedBar() {
 // The "why this step, why now" line that opens each step.
 export function GuidedIntro() {
   const g = useGuided();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   if (!g.active || !g.onStep || !g.step || !g.journey) return null;
   return (
     <div className="guided-intro guided-shell">
       <div className="shell">
         <div className="eyebrow">
-          {fill(t('gd.step_of'), { n: g.index + 1, total: g.journey.steps.length })} · {fill(t('gd.min'), { n: g.step.minutes })}
+          {fill(t('gd.step_of'), { n: g.index + 1, total: g.journey.steps.length }, lang === 'mr')} · {fill(t('gd.min'), { n: g.step.minutes }, lang === 'mr')}
         </div>
         <p><strong>{t('gd.why')}:</strong> {g.step.why}</p>
       </div>
@@ -126,7 +127,7 @@ export function GuidedIntro() {
 // The one way forward, at the end of the step.
 export function GuidedNext() {
   const g = useGuided();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const router = useRouter();
   if (!g.active || !g.onStep || !g.journey) return null;
   const { journey, index } = g;
@@ -138,7 +139,7 @@ export function GuidedNext() {
         {next ? (
           <Link href={g.hrefFor(index + 1)} className="guided-next-card">
             <span>
-              <span className="guided-next-kicker">{t('gd.next')} · {fill(t('gd.min'), { n: next.minutes })}</span>
+              <span className="guided-next-kicker">{t('gd.next')} · {fill(t('gd.min'), { n: next.minutes }, lang === 'mr')}</span>
               <span className="guided-next-title">{next.title}</span>
             </span>
             <span className="guided-next-arrow" aria-hidden>→</span>
@@ -171,7 +172,7 @@ export function GuidedToast() {
 
 // Material beyond the step itself. Plain content on the normal site; a closed panel in guided mode.
 export function GuidedDeeper({ children }: { children: React.ReactNode }) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const show = () => setOpen(true);

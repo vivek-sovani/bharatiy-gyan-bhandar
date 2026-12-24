@@ -1484,16 +1484,16 @@ export const SECTION_DETAILS: Record<string, SectionDetail> = {
       {
         id: 'kerala', title: 'Kerala school', deva: 'केरल-गणित-सम्प्रदायः', epithet: 'Mādhava and his lineage',
         meta: ['14th – 16th c. CE', 'Mādhava · Nīlakaṇṭha · Jyeṣṭhadeva', 'Yuktibhāṣā'],
-        summary: 'A lineage of mathematicians in fourteenth-to-sixteenth-century Kerala — Mādhava of Saṅgamagrāma and his students — who derived the infinite-series expansions for sine, cosine and arctangent two centuries before Newton and Leibniz. The Yuktibhāṣā is the first known prose mathematics in any Indic language.',
+        summary: 'A lineage of mathematicians in fourteenth-to-sixteenth-century Kerala — Mādhava of Saṅgamagrāma and his students — who derived the infinite-series expansions for sine, cosine and arctangent two centuries before Newton and Leibniz. The Yuktibhāṣā explains the proofs in Malayalam prose.',
         facets: ['Infinite series', 'sin · cos · arctan', 'Yuktibhāṣā'],
         explanation: [
           'The Kerala school is the most remarkable single chapter in pre-modern Indic mathematics. A lineage of teachers and students centred on Mādhava of Saṅgamagrāma (c. 1340–1425) — and continued by Parameśvara, Nīlakaṇṭha, Jyeṣṭhadeva and Acyuta Piṣārati — independently derived the infinite-series expansions for the sine, cosine and arctangent functions almost two centuries before Newton and Leibniz arrived at the same results in Europe.',
-          'The Mādhava–Leibniz series π/4 = 1 − 1/3 + 1/5 − 1/7 + … is the most famous single result; it appears explicitly in Mādhava’s work, demonstrated with what Jyeṣṭhadeva’s 1530 Yuktibhāṣā treats as a complete rigorous proof. The Yuktibhāṣā itself is unique in another way: it is the first surviving mathematical text composed in prose rather than sūtra-verse, and the first in any Indic vernacular (Malayalam).',
+          'The Mādhava–Leibniz series π/4 = 1 − 1/3 + 1/5 − 1/7 + … is the most famous single result; it appears explicitly in Mādhava’s work, demonstrated with what Jyeṣṭhadeva’s 1530 Yuktibhāṣā treats as a complete rigorous proof. The Yuktibhāṣā is unusual in another way: it sets out its reasoning in plain Malayalam prose, where most of the school’s works are in Sanskrit verse.',
         ],
         aspects: [
           { name: 'Mādhava', deva: 'माधव', desc: 'The founder of the lineage — “the one who saw the moon’s motion through the eye of mathematics.” The infinite-series results for sine, cosine and π are attributed to him, though most survive only through his students’ citations.' },
-          { name: 'Nīlakaṇṭha · Tantra-saṅgraha', deva: 'नीलकण्ठ · तन्त्र-सङ्ग्रह', desc: 'Nīlakaṇṭha Somayāji’s 1500 CE Tantra-saṅgraha is the most important single text of the school after Mādhava — sets out a partially-heliocentric model of the inner planets two centuries before Tycho Brahe.' },
-          { name: 'Yuktibhāṣā', deva: 'युक्तिभाषा', desc: 'Jyeṣṭhadeva’s 1530 prose treatise — the first major mathematical work in any Indian vernacular, written in Malayalam. Provides rigorous demonstrations (yukti) of the Kerala school’s analytical results.' },
+          { name: 'Nīlakaṇṭha · Tantra-saṅgraha', deva: 'नीलकण्ठ · तन्त्र-सङ्ग्रह', desc: 'Nīlakaṇṭha Somayāji’s 1500 CE Tantra-saṅgraha is the most important single text of the school after Mādhava — sets out a partially-heliocentric model of the inner planets about ninety years before Tycho Brahe’s.' },
+          { name: 'Yuktibhāṣā', deva: 'युक्तिभाषा', desc: 'Jyeṣṭhadeva’s 1530 prose treatise — an early major mathematical work in a regional language, Malayalam. Provides rigorous demonstrations (yukti) of the Kerala school’s analytical results.' },
           { name: 'Pre-Newtonian calculus', deva: 'पूर्व-कलन', desc: 'The infinite-series treatment of trigonometric functions, term-by-term, with explicit error-bound estimates — recognisably the mathematics of the calculus, two centuries before its European formulation.' },
         ],
       },

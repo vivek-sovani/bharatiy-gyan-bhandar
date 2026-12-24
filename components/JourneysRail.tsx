@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { JOURNEYS as JOURNEYS_EN, COMPLETE_PATH_ID } from '@/lib/journeys-data';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
+import { duration, num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import { journeyStats } from '@/lib/journey-progress';
 import { MiniRoute } from './RouteGlance';
@@ -27,7 +28,7 @@ export default function JourneysRail() {
   const resumeIndex = spineStats && spineStats.isStarted && !spineStats.isComplete ? spineStats.nextIndex : 0;
   const spineCta = spine && (!spineStats || !spineStats.isStarted || spineStats.isComplete)
     ? t('spine.begin')
-    : t('spine.continue').replace('{n}', String(resumeIndex + 1));
+    : t('spine.continue').replace('{n}', num(resumeIndex + 1, lang === 'mr'));
 
   return (
     <section id="journeys" className="frame">
@@ -59,8 +60,8 @@ export default function JourneysRail() {
                 </span>
                 <span className="reading-spine-count">
                   {t('spine.walked')
-                    .replace('{n}', String(spineStats.visitedCount))
-                    .replace('{total}', String(spineStats.total))}
+                    .replace('{n}', num(spineStats.visitedCount, lang === 'mr'))
+                    .replace('{total}', num(spineStats.total, lang === 'mr'))}
                 </span>
               </div>
             )}
@@ -80,7 +81,7 @@ export default function JourneysRail() {
 
         <div className="jrn-themed-label">
           <span className="jrn-themed-tag">{t('jrn.themed_heading')}</span>
-          <span className="meta">{t('jrn.meta').replace('{count}', String(JOURNEYS.length))}</span>
+          <span className="meta">{t('jrn.meta').replace('{count}', num(JOURNEYS.length, lang === 'mr'))}</span>
         </div>
 
         <div className="jrn-cards">
@@ -91,7 +92,7 @@ export default function JourneysRail() {
               ? t('jrn.begin')
               : stats.isComplete
                 ? t('jrn.complete_badge')
-                : t('jrn.continue').replace('{n}', String(stats.nextIndex + 1));
+                : t('jrn.continue').replace('{n}', num(stats.nextIndex + 1, lang === 'mr'));
 
             const resume = stats && stats.isStarted && !stats.isComplete ? stats.nextIndex : 0;
             const beginHref = stats?.isComplete ? `/journeys/${j.id}/` : `${j.steps[resume].path}?j=${j.id}&s=${resume}`;
@@ -107,8 +108,8 @@ export default function JourneysRail() {
                 <p>{j.tagline}</p>
                 <div className="jrn-card-meta">
                   {t('jrn.steps_min')
-                    .replace('{steps}', String(j.steps.length))
-                    .replace('{minutes}', String(totalMinutes))}
+                    .replace('{steps}', num(j.steps.length, lang === 'mr'))
+                    .replace('{minutes}', duration(totalMinutes, lang === 'mr'))}
                 </div>
                 <MiniRoute journey={j} />
                 {stats && stats.isStarted && (

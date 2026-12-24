@@ -6,6 +6,34 @@ Where a day says "from the source", the claim comes from the site's own page tex
 
 ## Checked on 24 December 2026
 
+These points from the lists below have now been confirmed.
+
+| Day or page | Confirmed | Source |
+|---|---|---|
+| Rammohan Roy | Died 27 September 1833 at Stapleton, Bristol. Reburied at Arnos Vale in 1843. | [Arnos Vale](https://arnosvale.org.uk/the-raja-reformer-radical-and-religious/) |
+| 158 | Mahad march 20 March 1927. Manusmṛti burned 25 December 1927. | [Mahad Satyagraha](https://en.wikipedia.org/wiki/Mahad_Satyagraha) |
+| 158 | Ambedkar's Columbia PhD was awarded in 1927. | [Columbia University](https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content05.html) |
+| Krishnamurti | Order of the Star dissolved 3 August 1929 at Ommen. | [KFA timeline](https://thelifeofkrishnamurti.kfa.org/timelines/timeline-1925-1934/) |
+| 155 | Sāvitrī has about 24,000 lines. | [Savitri](https://en.wikipedia.org/wiki/Savitri:_A_Legend_and_a_Symbol) |
+| Suśruta | The nose operation was reported in the Gentleman's Magazine, October 1794. | [Royal College of Physicians](https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique) |
+| Prosody | Virahāṅka is placed between 600 and 800 CE. | [Singh, 1985](https://courses.cs.cornell.edu/cs2110/2017fa/L25-Fibonacci/Singh-so-called-Fibs.pdf) |
+| Madhva | 37 works. The two-year turn at Uḍupi was begun by Vādirāja. | [Sode Matha](https://sodematha.in/history) |
+
+Corrected on the site in the same round, in both languages:
+
+- **Authors by tradition:** Vyāsa, Vālmīki, Manu and others are now described as authors according to tradition, with the scholarly view beside it.
+- **Patañjali:** the grammarian and the author of the Yogasūtras are treated as two people.
+- **Science claims removed or toned down:** Āryabhaṭa compared with Copernicus, Bhāskara compared with Newton, Kaṇāda compared with Dalton.
+- **Tukārām:** about 4,500 abhaṅgas are attributed to him.
+- **Rāmdās and Śivājī:** when they first met, and whether Rāmdās was his guru earlier, is disputed.
+- **Tilak:** his theory of an Arctic home is not accepted today.
+- **Satī:** the 1829 ban covered the Bengal Presidency first.
+- **Popular quotations:** the note on each verse page says when the original source is unknown (for example "sarve bhavantu sukhinaḥ") or when a famous English version is freer than the Sanskrit ("Arise, awake, and stop not").
+
+Stories on the verse pages that were written from memory and not compared with a printed edition: Aṣṭāvakra at Janaka's court, Yavakrīta, the middle steps of the dead-mouse Jātaka, Gārgya and Ajātaśatru, Brahmā hiding the calves, and Arjuna shooting in the dark.
+
+## Checked on 24 December 2026
+
 Corrected on the site:
 
 - "sarvamaṅgalamāṅgalye" is Devī Māhātmya 11.10 (the site said 11.3).

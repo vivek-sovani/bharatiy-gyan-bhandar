@@ -38,56 +38,56 @@ export const SCHOOL_EDGES: SchoolEdge[] = [
   {
     a: 'nyaya', b: 'vaisheshika', kind: 'pair',
     en: 'Sister schools: Nyāya supplies the logic and debate, Vaiśeṣika the atomist physics; later fused as Navya-Nyāya.',
-    mr: 'भगिनी-दर्शने: न्याय तर्क व वादपद्धती देतो, वैशेषिक परमाणुवादी भौतिकी; पुढे नव्य-न्यायात एकत्र.',
+    mr: 'ही दोन्ही जोडीची दर्शने आहेत. न्याय तर्क आणि वाद कसा करायचा ते सांगते, वैशेषिक जग परमाणूंचे आहे असे मांडते. पुढे ती नव्य-न्यायात एकत्र आली.',
   },
   {
     a: 'sankhya', b: 'yoga', kind: 'pair',
     en: 'Same map of reality (puruṣa and prakṛti, the guṇas); Sāṅkhya gives the theory, Yoga the discipline and a place for Īśvara.',
-    mr: 'वास्तवाचा एकच नकाशा (पुरुष-प्रकृती, गुण); सांख्य सिद्धांत देते, योग साधना व ईश्वराला स्थान.',
+    mr: 'पुरुष, प्रकृती आणि तीन गुण ही मांडणी दोघांची एकच आहे. सांख्य विचार मांडते, तर योग साधना सांगतो आणि ईश्वरालाही स्थान देतो.',
   },
   {
     a: 'mimamsa', b: 'vedanta', kind: 'pair',
     en: 'Pūrva (earlier) and Uttara (later) Mīmāṃsā: the Veda read as ritual duty, and the same Veda read as knowledge of Brahman.',
-    mr: 'पूर्व व उत्तर मीमांसा: वेद कर्तव्यरूप विधी म्हणून, आणि तोच वेद ब्रह्मज्ञान म्हणून.',
+    mr: 'मीमांसा वेदात कर्तव्य कोणते सांगितले आहे ते पाहते. वेदांत त्याच वेदात ब्रह्माचे ज्ञान शोधतो, म्हणून त्याला उत्तर मीमांसा म्हणतात.',
   },
   {
     a: 'nyaya', b: 'bauddha', kind: 'debate',
     en: 'Centuries of debate over perception, inference and universals — Dignāga and Dharmakīrti against Uddyotakara and later Naiyāyikas.',
-    mr: 'प्रत्यक्ष, अनुमान व सामान्य यांवर शतकानुशतके वाद — दिङ्नाग-धर्मकीर्ती विरुद्ध उद्योतकर व पुढील नैयायिक.',
+    mr: 'ज्ञान कसे होते, यावर हा वाद अनेक शतके चालला. एका बाजूला दिङ्नाग आणि धर्मकीर्ती होते, दुसऱ्या बाजूला उद्योतकर आणि त्यांच्यानंतरचे नैयायिक.',
   },
   {
     a: 'nyaya', b: 'carvaka', kind: 'debate',
     en: 'Cārvāka accepts only perception and rejects inference; Nyāya builds its whole method on defending inference.',
-    mr: 'चार्वाक केवळ प्रत्यक्ष मानतो व अनुमान नाकारतो; न्यायाची संपूर्ण पद्धती अनुमानाच्या समर्थनावर उभी आहे.',
+    mr: 'चार्वाक फक्त प्रत्यक्ष दिसणारे मानतो आणि अनुमान नाकारतो. न्यायाची सगळी पद्धत मात्र अनुमानावरच उभी आहे.',
   },
   {
     a: 'mimamsa', b: 'bauddha', kind: 'debate',
     en: 'Kumārila and Prabhākara defend the Veda\'s authority and ritual against the Buddhist rejection of both.',
-    mr: 'कुमारिल व प्रभाकर वेदप्रामाण्य व यज्ञाचे समर्थन करतात; बौद्ध दोन्ही नाकारतात.',
+    mr: 'बौद्धांना वेदांचे प्रमाण आणि यज्ञ दोन्ही मान्य नाहीत. कुमारिल आणि प्रभाकर यांनी दोन्हींची बाजू मांडली.',
   },
   {
     a: 'mimamsa', b: 'jaina', kind: 'debate',
     en: 'Jaina ahiṃsā challenges Vedic animal sacrifice; Mīmāṃsā answers by defending the ritual tradition.',
-    mr: 'जैन अहिंसा वैदिक पशुयज्ञाला आव्हान देते; मीमांसा यज्ञपरंपरेचे समर्थन करते.',
+    mr: 'यज्ञातल्या पशुबळीला जैनांनी अहिंसेच्या आधारे विरोध केला. मीमांसकांनी यज्ञपरंपरेची बाजू मांडली.',
   },
   {
     a: 'vedanta', b: 'bauddha', kind: 'debate',
     en: 'Ātman against anātman, and Brahman against emptiness (śūnyatā) — a long and mutually shaping dialogue.',
-    mr: 'आत्मा विरुद्ध अनात्मा, ब्रह्म विरुद्ध शून्यता — परस्परांना आकार देणारा दीर्घ संवाद.',
+    mr: 'वेदांत आत्मा आणि ब्रह्म मानतो, बौद्ध अनात्म आणि शून्यता सांगतात. या लांबलेल्या वादातून दोघांचेही विचार घडत गेले.',
   },
   {
     a: 'sankhya', b: 'vedanta', kind: 'influence',
     en: 'Vedānta inherits Sāṅkhya\'s vocabulary (guṇas, puruṣa, prakṛti) while rejecting its dualism — Śaṅkara argues against the pradhāna directly.',
-    mr: 'वेदान्त सांख्याची परिभाषा (गुण, पुरुष, प्रकृती) घेतो पण द्वैत नाकारतो — शंकर प्रधानवादाचे थेट खंडन करतात.',
+    mr: 'गुण, पुरुष आणि प्रकृती हे शब्द वेदांताने सांख्याकडून घेतले, पण त्यांचे द्वैत नाकारले. शंकराचार्यांनी सांख्यांच्या प्रधानवादाचे थेट खंडन केले आहे.',
   },
   {
     a: 'yoga', b: 'bauddha', kind: 'influence',
     en: 'Shared meditative technique (dhyāna, samādhi) and ethical restraints; the traditions drew on a common contemplative culture.',
-    mr: 'ध्यान, समाधी व नैतिक संयम यांतील समान साधना; दोन्ही परंपरा समान चिंतनशील संस्कृतीतून घडल्या.',
+    mr: 'ध्यान, समाधी आणि संयम या गोष्टी दोन्हींत सारख्या आहेत. साधनेची एक समान परंपरा दोघांच्या मागे दिसते.',
   },
   {
     a: 'yoga', b: 'jaina', kind: 'influence',
     en: 'Yama and niyama echo Jaina vows — ahiṃsā and aparigraha appear in both.',
-    mr: 'यम-नियम जैन व्रतांशी जुळतात — अहिंसा व अपरिग्रह दोन्हींत आढळतात.',
+    mr: 'योगातले यम आणि जैनांची व्रते यांत साम्य आहे. अहिंसा आणि अपरिग्रह दोन्हींकडे आहेत.',
   },
 ];

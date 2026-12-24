@@ -236,7 +236,7 @@ export const SCIENCES: ScienceItem[] = [
     era: '14th–16th c. CE',
     tldr: 'The exact infinite series for π that Europe would credit to Leibniz — derived, proved, and numerically refined in Kerala two hundred years earlier.',
     narrative: [
-      'Mādhava of Saṅgamagrāma (c. 1340–1425) and the lineage of mathematicians who followed him — Parameśvara, Nīlakaṇṭha, and Jyeṣṭhadeva, who wrote it all up in the 1530 Yuktibhāṣā — derived infinite-series expansions for sine, cosine, and the arctangent function. Set θ = 1 in the arctangent series and it collapses to a beautifully simple formula for π.',
+      'Mādhava of Saṅgamagrāma (c. 1340–1425) and the lineage of mathematicians who followed him — Parameśvara, Nīlakaṇṭha, and Jyeṣṭhadeva, who wrote it all up in the 1530 Yuktibhāṣā — derived infinite-series expansions for sine, cosine, and the arctangent function. Set tan θ = 1 in the arctangent series and it collapses to a beautifully simple formula for π.',
       'The series converges slowly — reaching a good approximation from raw partial sums alone takes a great many terms. What is remarkable is that Mādhava did not stop there: the Yuktibhāṣā works out correction terms for the tail of the series, converting a slow trickle of digits into a fast, controlled approximation. The Yuktibhāṣā is also unusual in its form: it sets out the reasoning in Malayalam prose, where most of the school’s works are in Sanskrit verse.',
     ],
     theMath: [

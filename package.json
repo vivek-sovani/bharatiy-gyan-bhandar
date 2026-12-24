@@ -5,7 +5,7 @@
   "description": "Bhāratīya Jñāna Bhaṇḍāra — a digital library of the Indic knowledge systems.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/reading-minutes.mjs",
     "start": "next start",
     "lint": "next lint"
   },

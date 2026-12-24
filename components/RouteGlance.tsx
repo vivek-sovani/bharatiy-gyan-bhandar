@@ -1,5 +1,6 @@
 'use client';
 
+import { duration, num } from '@/lib/numbers';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ERAS, eraOfPath } from '@/lib/eras';
@@ -8,16 +9,6 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const fill = (s: string, vars: Record<string, string | number>) =>
   Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, String(v)), s);
-
-const DEVA_DIGITS = '०१२३४५६७८९';
-const num = (n: number, mr: boolean) => (mr ? String(n).replace(/\d/g, (d) => DEVA_DIGITS[+d]) : String(n));
-
-function duration(total: number, mr: boolean): string {
-  const h = Math.floor(total / 60);
-  const m = total % 60;
-  if (!h) return mr ? `${num(m, true)} मिनिटे` : `${m} min`;
-  return mr ? `${num(h, true)} तास ${num(m, true)} मिनिटे` : `${h} h ${m} min`;
-}
 
 // A small picture of where a path travels, shown before the reader commits to it.
 export default function RouteGlance({ journey, startIndex, started }: { journey: Journey; startIndex: number; started: boolean }) {
