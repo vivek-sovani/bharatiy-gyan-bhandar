@@ -47,30 +47,38 @@ export type TopicContext = {
 export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   kerala: {
     hook: 'Add up twenty terms of Mādhava’s series and only the 3 of π comes out right. Add one small correction, also from his school, and the same twenty terms give eight correct decimal places.',
+    intro: {
+      title: 'How do we add up a sum that never ends?',
+      paras: [
+        'The circumference of a circle is a little more than three times its diameter. How many times exactly? We call this number pi, or π. Its digits after the decimal point never end, and so it can never be written out completely.',
+        'In the fourteenth century Mādhava, who lived in Kerala, showed something remarkable. If we go on adding and subtracting the terms of one simple sum, we can come as close to this number as we like. The same sum was found in Europe more than two hundred years later.',
+        'Mādhava and his pupils were not at any great university. They lived in the villages of Kerala and taught one another. They wanted to understand the sky exactly, and this mathematics was born from their efforts.',
+      ],
+    },
     story: [
       {
         figure: 'eclipse',
         label: 'The problem',
         title: 'The sky had moved away from the tables',
-        body: 'Astronomers in Kerala computed the heavens with the Parahita system, set out by Haridatta around 683 CE on the foundation of Āryabhaṭa. Small errors grow over centuries. From 1393 Parameśvara watched eclipse after eclipse and compared them with the predictions. In 1431 he published the Dṛggaṇita, a system with revised planetary values. Its name joins seeing (dṛk) and computing (gaṇita).',
+        body: 'In Kerala the positions of the planets were calculated by a method called Parahita. Haridatta had created it around 683 on the basis of Āryabhaṭa’s work. But small errors become large ones after centuries. The time that was calculated for an eclipse no longer agreed with the eclipse itself. From 1393 onwards Parameśvara watched many eclipses and compared them with the calculations. In 1431 he presented an improved method called Dṛggaṇita. Dṛk means seeing, and gaṇita means calculating.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'A chain of teachers',
-        body: '“Kerala school” is a modern name. There was no single campus; there was a line of teachers and pupils, many of them living in villages near one another. Mādhava stands at its head. Parameśvara, his son Dāmodara, then Nīlakaṇṭha, Jyeṣṭhadeva and Śaṅkara Vāriyar carried the work on for about two centuries.',
+        body: 'We ourselves have given it the name “Kerala school”. It had no university building. It consisted of teachers and pupils who lived in villages near one another. The tradition began with Mādhava. Parameśvara, his son Dāmodara, Nīlakaṇṭha, Jyeṣṭhadeva and Śaṅkara Vāriyar carried it on for about two hundred years.',
       },
       {
         figure: 'polygon',
         label: 'The breakthrough',
         title: 'A sum that never ends, and how to finish it',
-        body: 'Better astronomy needs better sines, and better sines need the circle. The school wrote the circumference as an endless sum, then asked a more modern question: if we stop here, how much is left over? Their answer was a correction for the missing tail, which turns a very slow series into a practical one.',
+        body: 'If the mathematics of the sky is to be exact, the mathematics of the circle must be exact as well. They therefore wrote the circumference as a sum that never ends. But this sum approaches the answer very slowly. They then asked a clever question. If we stop here, how much is still missing? They found a small correction for the missing part. When it is added, we get a very exact answer after only a few steps.',
       },
       {
         figure: 'rediscovery',
         label: 'The impact',
         title: 'Written down, then overlooked',
-        body: 'Jyeṣṭhadeva’s Yuktibhāṣā explained the reasoning step by step in Malayalam prose. Charles Whish, an East India Company official, described the series to a European audience in a paper read in 1832 and printed in 1834. Historians of mathematics paid it little attention until the 1940s.',
+        body: 'Jyeṣṭhadeva explained all this step by step in Malayalam in a book called the Yuktibhāṣā. Charles Whish of the East India Company introduced it to Europe in an article that was printed in 1834. But most people paid no attention. Only after 1940 did historians gradually come to understand how important this work was.',
       },
     ],
     forces: [
@@ -78,7 +86,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Politics',
         weight: 1,
-        headline: 'Several small kingdoms, no single court',
+        headline: 'Several small kingdoms, no single court', prose: ['When the Chera kingdom broke up, several states arose in Kerala, among them Kozhikode, Kolathunadu and Venad. The scholars therefore did not depend on one great king.', 'Nīlakaṇṭha was supported by Netranārāyaṇa, the head of the Nambūdiri community. Since learning lived in homes and with teachers, it probably survived even when a kingdom fell.'],
         points: [
           { text: 'After the Chera kingdom broke up, power in Kerala was shared among several polities, among them Kozhikode, Kolathunadu and Venad.', evidence: 'documented' },
           { text: 'The patron named for Nīlakaṇṭha’s great commentary on Āryabhaṭa is Netranārāyaṇa, head of the Nambūdiri community, rather than an emperor.', evidence: 'documented' },
@@ -89,7 +97,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade & economy',
         weight: 1,
-        headline: 'A coast at the centre of the pepper trade',
+        headline: 'A coast at the centre of the pepper trade', prose: ['Pepper and spices were shipped from the port of Calicut to distant countries. Arab merchants came there, and so did Chinese ships. The ruler, who was called the Zamorin, had a large income from this trade.', 'It is easier to support learning in a wealthy region. But we have not found any record of a merchant who paid for this mathematics.'],
         points: [
           { text: 'Calicut exported pepper and other spices, and its ruler, the Zamorin, drew much of his revenue from taxing that trade. Arab merchants and Chinese fleets called there.', evidence: 'documented' },
           { text: 'A wealthy region can support scholars, but we have found no record of merchants paying for this mathematics.', evidence: 'inferred' },
@@ -99,7 +107,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Landed households and lines of teachers',
+        headline: 'Landed households and lines of teachers', prose: ['Many scholars of this tradition were Nambūdiri Brahmins. They owned land, and the property of the family went to the eldest son. The younger sons were supported from the income, and so some of them probably had time to study.', 'But this learning did not remain with them alone. Śaṅkara Vāriyar came from a family that served in a temple, and he became one of the most important commentators of the tradition.'],
         points: [
           { text: 'Many of the school’s scholars were Nambūdiri Brahmins, a community that held much of the land and controlled many temples.', evidence: 'documented' },
           { text: 'The circle was not limited to them. Śaṅkara Vāriyar came from a family of temple assistants and became one of its main commentators.', evidence: 'documented' },
@@ -110,7 +118,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Science',
         weight: 3,
-        headline: 'Āryabhaṭa’s tradition, tested against the sky',
+        headline: 'Āryabhaṭa’s tradition, tested against the sky', prose: ['These scholars respected Āryabhaṭa, but they were not afraid to check his figures. When the book and the sky did not agree, they corrected the calculation.', 'According to Nīlakaṇṭha the planets move around the sun, and the sun moves around the earth. About a hundred years later Tycho Brahe put forward a similar idea in Europe.'],
         points: [
           { text: 'The school worked inside a living tradition: Āryabhaṭa’s astronomy, the Parahita system built on it, and commentaries on both.', evidence: 'documented' },
           { text: 'Parameśvara’s dated eclipse observations led to revised planetary values in the Dṛggaṇita of 1431.', evidence: 'documented' },
@@ -121,7 +129,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Ritual & calendar',
         weight: 2,
-        headline: 'Rites need the right moment',
+        headline: 'Rites need the right moment', prose: ['The right time for religious rites was found by calculation. Interestingly, people went on using the old Parahita method for this, although they used the new Dṛggaṇita for other purposes.', 'People do not like changes in matters of faith. But those who could calculate the auspicious time were always needed, and this is probably why astronomy remained a respected profession for generations.'],
         points: [
           { text: 'Auspicious times for rituals were set by astronomical calculation. The older Parahita system stayed in use for this even after Dṛggaṇita was adopted for other computation.', evidence: 'documented' },
           { text: 'Steady demand for reliable timings probably helped keep astronomy a respected and continuous profession.', evidence: 'inferred' },
@@ -131,7 +139,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land & monsoon',
         weight: 1,
-        headline: 'A farming year ruled by rain',
+        headline: 'A farming year ruled by rain', prose: ['There are two rainy seasons a year in Kerala, and farming depends on them. A correct calendar was useful to every farmer there.', 'But we have not found any text that says that this mathematics was done for the sake of farming. We should therefore remember that this is only the background and not the reason.'],
         points: [
           { text: 'Kerala’s farming follows two monsoons, so a dependable calendar had everyday value.', evidence: 'inferred' },
           { text: 'We have not found a text from the school that gives farming as its reason for doing this mathematics. Treat this link as background.', evidence: 'inferred' },
@@ -139,6 +147,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Calculations and eclipses no longer agreed, the rites needed an exact time, and a line of teachers had the leisure and support to study. This led to the idea of looking at the circle as a sum that never ends, and also of measuring how much is left when we stop. Should we call this calculus? They had some of its great ideas, but not a complete theory for all kinds of curves. Nor has any proof been found that this knowledge went from Kerala to Europe. But this does not make their work less important. To sit in a small village and think about infinity is a great thing in itself.',
       pressures: [
         'Predictions that no longer matched the eclipses',
         'Rituals that depended on exact timing',
@@ -8019,50 +8028,59 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'sciences/bhaskara': {
     hook: 'Bees, jasmine and a lotus that has closed for the night. This is a sum from a schoolbook of 1150. Guess how many bees there are.',
+    intro: {
+      title: 'Why did the Līlāvatī become so popular?',
+      paras: [
+        'In 1150, when he was thirty-six years old, Bhāskara completed a great work called the Siddhānta-śiromaṇi. The Līlāvatī is its first part. It teaches arithmetic, but when we read it we feel that we are reading a book of stories.',
+        'Its problems are about bees, lotuses, monkeys and peacocks. Sometimes the reader is addressed as a friend, and sometimes a girl is asked a question. When somebody teaches with affection, even a difficult subject seems easy.',
+        'But Bhāskara was more than a good teacher. He was also one of the great mathematicians and astronomers of his time. On this page we shall look at both sides of him.',
+      ],
+    },
     story: [
       {
         figure: 'charm',
         label: 'The problem',
         title: 'Rules alone put you to sleep',
-        body: 'By the twelfth century mathematics in India was a large subject. But who wants to learn it if the book reads like a list of instructions?',
+        body: 'By the twelfth century mathematics in India had grown into a large subject. Its rules were scattered over many books. But if a book contains nothing but one rule after another, the pupils soon lose interest. Children today know this difficulty very well.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Taught by his father',
-        body: 'Bhāskara was born in 1114, and he names his father Maheśvara as his teacher. He calls his home Vijjaḍaviḍa, near the Sahyādri. His son and grandson served the Yādava kings as scholars.',
+        body: 'Bhāskara was born in 1114. He tells us that his father Maheśvara was his teacher, and that his home was Vijjaḍaviḍa near the Sahyādri mountains. Later his son and his grandson served the Yādava kings as scholars. Learning was passed down in this family like an inheritance.',
       },
       {
         figure: 'seed',
         label: 'The new idea',
         title: 'A sum should be a small story',
-        body: 'A monkey jumps from a tree. A lotus is pushed by the wind and dips under the water. A peacock pounces on a snake. Whoever wants to know how it ends has to calculate.',
+        body: 'In one problem the wind bends a lotus until it goes under the water, and we have to find the depth of the lake. In another a peacock on a pillar swoops down on a snake that is making for its hole. Where will the two meet? If we want to know how the story ends, we have to calculate. The curiosity of his readers was his greatest helper.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From the Deccan to the emperor’s court',
-        body: 'His grandson founded a college at Patne in Khandesh in 1207 for the study of his books. In 1587 Faizi translated the Līlāvatī into Persian for Akbar, and in 1817 Colebrooke’s English version appeared.',
+        body: 'In 1207 his grandson founded a school at Patne in Khandesh, where his books were taught. In 1587 Faizi, who lived at the court of Akbar, translated the Līlāvatī into Persian. In 1817 Colebrooke brought it into English. In this way a book from the Deccan reached readers in distant lands.',
       },
     ],
     forces: [
-      { id: 'political', label: 'Court', weight: 2, headline: 'With the Yādavas of Devagiri',
+      { id: 'political', label: 'Court', weight: 2, headline: 'With the Yādavas of Devagiri', prose: ['An inscription at Patne gives the name of his grandson as Caṅgadeva. He was the chief astrologer of the Yādava king Siṅghaṇa.', 'The Yādavas of Devagiri valued scholars. Thanks to this, Bhāskara’s work was preserved and taught even after his death.'],
         points: [{ text: 'An inscription at Patne calls his grandson Caṅgadeva chief astrologer of King Siṅghaṇa.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Market', weight: 2, headline: 'Interest, gold and pearls',
+      { id: 'economic', label: 'Market', weight: 2, headline: 'Interest, gold and pearls', prose: ['The Līlāvatī is not only about bees and lotuses. It also has problems about measures and coins, interest on loans, the purity of gold and the price of fruit.', 'A pupil who had studied this book must have done well in the market too. When we see that mathematics is useful in daily life, we also feel like learning it.'],
         points: [{ text: 'The Līlāvatī also teaches measures and coins, interest, alloys and the price of fruit.', evidence: 'documented' }] },
-      { id: 'social', label: 'Teaching', weight: 3, headline: 'Six generations and one school',
+      { id: 'social', label: 'Teaching', weight: 3, headline: 'Six generations and one school', prose: ['The inscription at Patne lists the scholars of several generations of this family. It also records what people donated so that the school could continue.', 'A book does not survive for centuries merely because it is good. It also needs people who teach it and a society that supports them.'],
         points: [{ text: 'The inscription lists the family’s scholars before and after him. It also records the gifts that kept the college going.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'The motion of a moment',
+      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'The motion of a moment', prose: ['A planet moves sometimes faster and sometimes more slowly. What exactly is its speed at one particular moment? To find this, he used a rule that we would call the derivative of the sine today.', 'He solved another difficult riddle as well. Multiply the square of a number by 61 and add one. The result has to be a perfect square again. Even the smallest number that works has nine digits! In 1657 the French mathematician Fermat set the scholars of Europe the same riddle, but Bhāskara had solved it five hundred years earlier.'],
         points: [
           { text: 'To find a planet’s speed at a particular moment, he uses a rule that corresponds to what is today called the derivative of the sine.', evidence: 'documented' },
           { text: 'He gives the smallest answer to 61x² + 1 = y². It has nine and ten digits. Fermat set Europe the same sum in 1657.', evidence: 'documented' },
         ] },
-      { id: 'ritual', label: 'Belief and tradition', weight: 2, headline: 'A number like Viṣṇu',
+      { id: 'ritual', label: 'Belief and tradition', weight: 2, headline: 'A number like Viṣṇu', prose: ['What happens when a number is divided by zero? He said that such a number does not change, however much we add to it or take away from it.', 'To explain this he compared it with Viṣṇu. Worlds arise from him and dissolve in him again, and yet he remains infinite. He expressed a mathematical idea in the language of devotion, and it touches us at once.'],
         points: [{ text: 'A number divided by zero, he says, does not change, whatever you add or take away. So it is with the endless Viṣṇu when worlds arise and pass away.', evidence: 'documented' }] },
-      { id: 'land', label: 'Place', weight: 1, headline: 'At the foot of the Sahyādri',
+      { id: 'land', label: 'Place', weight: 1, headline: 'At the foot of the Sahyādri', prose: ['Scholars do not agree about where exactly Vijjaḍaviḍa was. Some think that it was near Patne in Khandesh, others that it was near Bijapur in Karnataka.', 'Both regions regard him as their own. We do not know for certain which place was the home of this great man, but he himself tells us that it lay near the Sahyādri.'],
         points: [{ text: 'Where Vijjaḍaviḍa lay is disputed. Some look for it near Patne in Khandesh, others near Bijapur in Karnataka.', evidence: 'debated' }] },
     ],
     chain: {
+      text: 'Many rules had been collected in six hundred years, but they were scattered. Pupils found them boring, and the court wanted exact astronomy. Bhāskara put everything in order and gave each problem a little story. This is why his book was taught for centuries. People tell a touching tale that Līlāvatī was his daughter. It first appears in the Persian translation, four hundred years later, and we therefore cannot say whether it is true. But whoever she was, we can still solve the questions that he asked her.',
       pressures: ['Six hundred years of scattered rules', 'Pupils who found it dull', 'A court that wanted good astronomy'],
       idea: 'Put everything in order, and tell each sum so that people want to know the answer',
       changed: ['A textbook used for centuries', 'The best solution of a very hard equation', 'Translations into Persian and English'],
@@ -8106,50 +8124,59 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'sciences/pingala': {
     hook: 'Clap short and long. How many different rhythms can you make with three claps? With four? Pile them up, and a famous triangle appears.',
+    intro: {
+      title: 'How did people discover mathematics while counting metres?',
+      paras: [
+        'When we recite a poem, we say some syllables quickly and draw others out. A short syllable is called laghu, and a long one is called guru. The Sanskrit metres are made from these two kinds of syllable.',
+        'Piṅgala wrote a book on these metres called the Chandaḥ-sūtra. While he was working on it, a simple question arose. In how many different ways can short and long syllables be arranged in a line of four?',
+        'The answer is sixteen. But Piṅgala did not stop there. He found a method that works for any number of syllables. In this way mathematics was born from the study of poetry.',
+      ],
+    },
     story: [
       {
         figure: 'charm',
         label: 'The problem',
         title: 'Have we missed one?',
-        body: 'A syllable is short (laghu) or long (guru). Poets use many patterns. But are those all there are? Whoever writes them down at random will forget some.',
+        body: 'A poet writes down as many patterns as come to mind. But how can the poet know that these are all of them? One may have been forgotten, and another may have been written twice. The more syllables there are, the greater is this danger. A line of eight syllables has 256 patterns, and it is impossible to write them all down by chance.',
       },
       {
         figure: 'pen',
         label: 'The people',
         title: 'A name and little else',
-        body: 'Piṅgala wrote the Chandaḥ-sūtra, the basic book of Sanskrit metre. Later tradition makes him a younger brother of Pāṇini. Nobody can prove that, and even his century is an estimate.',
+        body: 'We know little about Piṅgala beyond his name. Later tradition says that he was the younger brother of Pāṇini, but this cannot be proved. Even his date is only an estimate. He is usually placed in the third or second century BCE.',
       },
       {
         figure: 'polygon',
         label: 'The new idea',
         title: 'Put them in order',
-        body: 'He gives a rule for writing out all the patterns, one after the other, with none left out and none written twice. Then he can say what the hundredth looks like without writing the other ninety-nine.',
+        body: 'He gave a rule for writing all the patterns in a fixed order. If we follow it, none is left out and none appears twice. What is even more beautiful is that we can say what the hundredth pattern looks like without writing down the other ninety-nine. It is as if every pattern had received its own number.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'Two signs are enough',
-        body: 'Later teachers of metre unfolded his short sayings: the “Mount Meru” triangle and the series 1, 2, 3, 5, 8. Today every computer works with two signs. There is no known path from Piṅgala to it. The same idea simply came twice.',
+        body: 'His sūtras were very short, and later scholars unfolded them. From them came a triangle of numbers that was called the meru-prastāra, the arrangement of Mount Meru. The computer of today also works with only two signs. But no path has been found that leads from Piṅgala to it. We can only say that the same beautiful idea occurred to people twice.',
       },
     ],
     forces: [
-      { id: 'political', label: 'Court', weight: 1, headline: 'Poems for kings',
+      { id: 'political', label: 'Court', weight: 1, headline: 'Poems for kings', prose: ['Some of the great later works on metre were written at royal courts. The Jain scholar Hemacandra was supported by the Caulukya kings of Gujarat.', 'A king wanted good poets, and poets needed to know about metre. The poetry of the courts therefore supported this mathematics as well.'],
         points: [{ text: 'Later works on metre were written at courts. Hemacandra worked under the Caulukya kings of Gujarat.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Writing', weight: 1, headline: 'A tablet is enough',
+      { id: 'economic', label: 'Writing', weight: 1, headline: 'A tablet is enough', prose: ['The rules suggest that the patterns were written one below the other. People probably wrote them in sand or on a board that could be wiped clean.', 'This research therefore cost almost nothing. All that it needed was curiosity and plenty of time.'],
         points: [{ text: 'The rules speak of writing patterns one below the other. For that one needs a surface that can be wiped.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Poets', weight: 3, headline: 'Everyone had to know metre',
+      { id: 'social', label: 'Poets', weight: 3, headline: 'Everyone had to know metre', prose: ['In those days it was not only poems that were written in verse. Works on medicine, astronomy and law were composed in verse too.', 'Almost every scholar therefore had to know about short and long syllables. When a subject is useful to everyone, there will also be people who think deeply about it.'],
         points: [{ text: 'Whoever wrote verse, sacred or worldly, needed the long and short of it. Science too was written in verse.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'Halve, and note it down',
+      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'Halve, and note it down', prose: ['He gave a clever method for finding the total number of patterns. The number of syllables is halved again and again, and we then work our way back to the answer. Even a very large number can be reached in a few steps.', 'In this rule the word śūnya appears as a mark. It is one of the oldest occurrences of the word in a calculation.'],
         points: [
           { text: 'To find how many patterns there are, the number is halved again and again. So sixty-four comes out after only a few steps.', evidence: 'documented' },
           { text: 'In this rule the word śūnya stands as a mark. It is one of its oldest appearances in a calculation.', evidence: 'documented' },
         ] },
-      { id: 'ritual', label: 'Veda', weight: 2, headline: 'One limb of the Veda',
+      { id: 'ritual', label: 'Veda', weight: 2, headline: 'One limb of the Veda', prose: ['Metre is one of the six limbs of the Veda. People believed that a rite would fail if a mantra was recited in the wrong metre.', 'Counting short and long syllables was therefore a religious need at first. Later it became mathematics and went far beyond its original purpose.'],
         points: [{ text: 'Metre is one of the six Vedāṅgas. Whoever recites with the wrong metre, it was said, spoils the rite.', evidence: 'documented' }] },
-      { id: 'land', label: 'Language', weight: 2, headline: 'Sanskrit keeps time',
+      { id: 'land', label: 'Language', weight: 2, headline: 'Sanskrit keeps time', prose: ['In English we stress certain parts of a word, and this creates the rhythm. In Sanskrit the length of the syllable is what matters.', 'This is why a Sanskrit metre can be written with only two signs. If the language had been different, perhaps nobody would have asked this question.'],
         points: [{ text: 'In Sanskrit it is length that counts, not stress as in English. That is why verse can be written with two signs.', evidence: 'documented' }] },
     ],
     chain: {
+      text: 'There were many metres but no complete list of them. There were only two kinds of syllable, and the rules had to be short enough to learn by heart. Piṅgala therefore gave every pattern its own place, and he began to calculate instead of searching. Later the triangle of Mount Meru came out of this, and so did the series 1, 2, 3, 5, 8. You can try an experiment yourself. Make all the patterns of four claps, using short claps and long ones. When you have sixteen, you can stop. This is exactly what Piṅgala did more than two thousand years ago.',
       pressures: ['Many metres, no overview', 'Two kinds of syllable, short and long', 'Rules that had to be short enough to memorise'],
       idea: 'Give every pattern a place in a row, and calculate instead of hunting',
       changed: ['A list with nothing missing', 'A triangle of numbers, later called Mount Meru', 'The series 1, 2, 3, 5, 8 in the counting of beats'],
@@ -8192,21 +8219,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/zero': {
     hook: 'Somebody owes you 305 rupees and pays 35, because the paper shows an empty gap between the digits. A small dot could have prevented that. Choose a number and see.',
+    intro: {
+      title: 'Why do we need a sign for nothing?',
+      paras: [
+        'If you have three mangoes, you can write that down. But if you have no mango at all, why write anything? For thousands of years most people thought so. If there is nothing, what do we need a sign for?',
+        'But when we write large numbers, we soon notice the need. Suppose that we want to write three hundred and five. There is nothing in the place for the tens. If we simply leave it empty, the reader may read thirty-five. Such a small mistake would cost two hundred and seventy rupees!',
+        'The story of zero took place in two steps. At first it was only a sign for an empty place. Later it became a number itself. The second step was completed in India, and we still learn its rules at school.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'A gap that nobody sees', body: 'Whoever counts with pebbles in columns can leave a column empty. On paper the gap shrinks, and soon no one knows whether there was one.' },
-      { figure: 'limbs', label: 'The people', title: 'Clerks and calculators', body: 'We don’t know who first put a dot there. It was probably not one genius but many people who had to write down numbers every day.' },
-      { figure: 'seed', label: 'The new idea', title: 'From sign to number', body: 'A dot that keeps a place is useful. The great step comes later: the dot itself can be added, subtracted and multiplied. Brahmagupta wrote down the rules in 628.' },
-      { figure: 'roads', label: 'What happened next', title: 'Śūnya becomes “zero”', body: 'In Arabic śūnya, “empty”, was translated as ṣifr. From this came the Latin zephirum, and then our zero. The word cipher has the same source.' },
+      { figure: 'charm', label: 'The problem', title: 'A gap that nobody sees', body: 'When we count with pebbles, we can leave a column empty. Everyone can see it, and there is no confusion. But when the same number is written on paper, the empty space shrinks. After a while even the person who wrote it does not remember whether there was a gap.' },
+      { figure: 'limbs', label: 'The people', title: 'Clerks and calculators', body: 'We do not know who first put a dot in that place. It was probably not the work of one great man. Clerks, merchants and astronomers wrote down numbers every day, and they may have found this solution little by little. Nobody recorded their names.' },
+      { figure: 'seed', label: 'The new idea', title: 'From sign to number', body: 'A dot that keeps a place is certainly useful. But the great step came after that. Can we also add, subtract and multiply with this dot? In 628 Brahmagupta wrote down the rules. If we add zero to a number, it does not change, and if we multiply by zero, the answer is zero.' },
+      { figure: 'roads', label: 'What happened next', title: 'Śūnya becomes “zero”', body: 'Śūnya means “empty”. The Arabs translated the word as ṣifr. In Latin it became zephirum, and from this came “zero”. The English word “cipher” has the same origin. When we say “zero” today, we are using the name of an old Indian idea.' },
     ],
     forces: [
-      { id: 'political', label: 'State', weight: 1, headline: 'A garden in Gwalior', points: [{ text: 'In 876 a temple inscription at Gwalior records gifts of land and flowers. In the numbers 270 and 50 there is a clear round zero.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Trade', weight: 3, headline: 'Accounts need places', points: [{ text: 'The Bakhshālī manuscript is a book of sums, with prices, wages and shares. In it the dot stands for the empty place.', evidence: 'documented' }] },
-      { id: 'social', label: 'Schools', weight: 2, headline: 'Easy to learn', points: [{ text: 'With ten signs one can write any number. That is within reach of children and shopkeepers, not only of scholars.', evidence: 'inferred' }] },
-      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'Place gives the value', points: [{ text: 'In 499 Āryabhaṭa describes the places, each ten times the one before.', evidence: 'documented' }, { text: 'Without a sign for “none”, columns cannot safely be written down.', evidence: 'inferred' }] },
-      { id: 'ritual', label: 'Philosophy', weight: 1, headline: 'A word already there', points: [{ text: 'Śūnya was an important word among Buddhists. Whether philosophy really led to the number nobody has been able to show.', evidence: 'debated' }] },
-      { id: 'land', label: 'Reach', weight: 2, headline: 'As far as Cambodia', points: [{ text: 'One of the oldest dated zeros in the world stands on a stone in Cambodia: the Śaka year 605, that is 683 CE.', evidence: 'documented' }] },
+      { id: 'political', label: 'State', weight: 1, headline: 'A garden in Gwalior', prose: ['In a temple at the fort of Gwalior there is an inscription from the year 876. It records gifts of land for the temple and of garlands of flowers for every day.', 'In the numbers 270 and 50 we can see a round zero that looks just like ours. One of the most famous zeros in the world was thus carved for an account of flowers.'], points: [{ text: 'In 876 a temple inscription at Gwalior records gifts of land and flowers. In the numbers 270 and 50 there is a clear round zero.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Trade', weight: 3, headline: 'Accounts need places', prose: ['The Bakhshālī manuscript is a book of problems. It deals with prices, wages and shares, and it uses a dot for an empty place.', 'When there is a mistake in an account, a quarrel soon follows. It was probably the merchants who felt most strongly that an empty place had to be shown clearly.'], points: [{ text: 'The Bakhshālī manuscript is a book of sums, with prices, wages and shares. In it the dot stands for the empty place.', evidence: 'documented' }] },
+      { id: 'social', label: 'Schools', weight: 2, headline: 'Easy to learn', prose: ['Whoever has learnt ten signs can write any number in the world. Nobody needs to be a great scholar for this.', 'The art of calculating therefore reached children and small shopkeepers as well. We can also tell how great a discovery is by the number of people who are able to use it.'], points: [{ text: 'With ten signs one can write any number. That is within reach of children and shopkeepers, not only of scholars.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Mathematics', weight: 3, headline: 'Place gives the value', prose: ['In 499 Āryabhaṭa wrote that each place is worth ten times as much as the one before it. The digit 5 therefore stands for five in one place and for five hundred in another.', 'But if this method is to work on paper, an empty place needs a sign. Without zero the other nine digits would have been confused as well.'], points: [{ text: 'In 499 Āryabhaṭa describes the places, each ten times the one before.', evidence: 'documented' }, { text: 'Without a sign for “none”, columns cannot safely be written down.', evidence: 'inferred' }] },
+      { id: 'ritual', label: 'Philosophy', weight: 1, headline: 'A word already there', prose: ['Śūnya was an important word for Buddhist philosophers. They taught that nothing has a separate and permanent existence of its own.', 'Did the zero of mathematics come from this thought? The idea is attractive, but nobody has been able to prove it. It is no proof that both use the same word.'], points: [{ text: 'Śūnya was an important word among Buddhists. Whether philosophy really led to the number nobody has been able to show.', evidence: 'debated' }] },
+      { id: 'land', label: 'Reach', weight: 2, headline: 'As far as Cambodia', prose: ['One of the oldest dated zeros in the world is not in India but in Cambodia. A stone there gives the Śaka year 605, which is 683 CE, and the zero in the middle is written as a dot.', 'Indian digits, the Śaka era and the Sanskrit language had crossed the sea. A little dot travelled along with the merchants and scholars.'], points: [{ text: 'One of the oldest dated zeros in the world stands on a stone in Cambodia: the Śaka year 605, that is 683 CE.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Numbers with empty places', 'Merchants and astronomers who write a lot', 'A counting system in tens'], idea: 'Give even “nothing” a sign, and then treat this sign like any other number', changed: ['Every number can be written with ten signs', 'Written sums instead of counting boards', 'Minus numbers, algebra and in the end 0 and 1 in the computer'] },
+    chain: {
+      text: 'Numbers had empty places, merchants and astronomers wrote a great deal, and people counted in tens. This led to the idea of giving a sign even to “nothing”, and later it became possible to calculate with that sign as well. Zero was not discovered by one person. The Babylonians and the Maya also had a sign for an empty place. But as far as we know today, its rules were first written down in India. Every picture and every song on our phones is stored with ones and zeros. How much has been made possible by something that is nothing!', pressures: ['Numbers with empty places', 'Merchants and astronomers who write a lot', 'A counting system in tens'], idea: 'Give even “nothing” a sign, and then treat this sign like any other number', changed: ['Every number can be written with ten signs', 'Written sums instead of counting boards', 'Minus numbers, algebra and in the end 0 and 1 in the computer'] },
     timeline: {
       title: 'A dot grows round', note: 'Babylonians and Maya also had signs for an empty place. Reckoning with it as a number begins, as far as we know, in India.', range: [-400, 1700],
       lives: [
@@ -8241,21 +8277,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/eclipses': {
     hook: 'Every month the moon passes between us and the sun, and yet the sun hardly ever goes dark. Why? Move the moon and find out.',
+    intro: {
+      title: 'What exactly is an eclipse?',
+      paras: [
+        'It is the middle of the day. Suddenly the light begins to fade. The birds return to their nests, the air grows cool, and before long the sun has disappeared. Anyone who does not know the reason would be frightened.',
+        'An eclipse is a play of shadows. When the moon comes between us and the sun, there is an eclipse of the sun. When the shadow of the earth falls on the moon, there is an eclipse of the moon. Āryabhaṭa said this in clear words in 499.',
+        'But in India the story of Rāhu remained just as popular. On this page we shall see how the story and the mathematics went on side by side for centuries.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'The sun disappears at noon', body: 'Birds fall silent, it turns cold, stars come out. Whoever does not know what is happening is frightened. The Ṛgveda says that a demon called Svarbhānu struck the sun with darkness.' },
-      { figure: 'limbs', label: 'The people', title: 'Watchers with tables', body: 'In the same hymn it is the seer Atri who brings the sun back. Later families of astronomers wrote down eclipse after eclipse, and compared them with their calculations.' },
-      { figure: 'eclipse', label: 'The new idea', title: 'It is only a shadow', body: '“The moon covers the sun, and the great shadow of the earth covers the moon.” With this half-verse Āryabhaṭa explains it all in 499.' },
-      { figure: 'rediscovery', label: 'What happened next', title: 'Rāhu gets a new job', body: 'Astronomers did not drive Rāhu away. They gave his name, and Ketu’s, to the two points where the moon’s path crosses the sun’s. Only near them can an eclipse happen. That is still so in every almanac.' },
+      { figure: 'charm', label: 'The problem', title: 'The sun disappears at noon', body: 'An old hymn of the Ṛgveda says that a demon called Svarbhānu covered the sun with darkness and that the whole world was bewildered. It sounds as if the hymn were describing a real eclipse. People told what they had experienced in their own language and through their own imagination.' },
+      { figure: 'limbs', label: 'The people', title: 'Watchers with tables', body: 'In the same hymn the seer Atri brings the sun back. Later many generations of astronomers kept records of eclipses. At each one they checked whether their calculations were correct. Little by little observation took the place of fear.' },
+      { figure: 'eclipse', label: 'The new idea', title: 'It is only a shadow', body: 'Āryabhaṭa explained everything in half a verse. The moon covers the sun, and the great shadow of the earth covers the moon. But the moon passes near the sun every month. Why, then, is there not an eclipse every month? The reason is that its path is slightly tilted. Most of the time it passes a little above the sun or a little below it.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Rāhu gets a new job', body: 'The astronomers did not drive Rāhu away but gave him a new task. The path of the moon crosses the path of the sun at two points. They called these two points Rāhu and Ketu. An eclipse can take place only near them. Every almanac still uses these names in the same sense today.' },
     ],
     forces: [
-      { id: 'political', label: 'Court', weight: 2, headline: 'A test in public', points: [{ text: 'Whoever announced an eclipse to the king and was right had made his name. Whoever was wrong had too.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Gifts', weight: 1, headline: 'A day for giving', points: [{ text: 'Many inscriptions record land given away on the day of an eclipse. For historians these are a great help in fixing dates.', evidence: 'documented' }] },
-      { id: 'social', label: 'Belief', weight: 3, headline: 'Two stories side by side', points: [{ text: 'People bathed and fasted because of Rāhu, and the almanac calculated the shadow. Both went on together for centuries.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Astronomy', weight: 3, headline: 'Predicting a shadow', points: [{ text: 'One needs the size of the earth’s shadow, the distance of the moon and its place on its path.', evidence: 'documented' }, { text: 'Varāhamihira gives a neat proof that it is no demon: in an eclipse of the moon the darkness begins on the eastern side, in one of the sun on the western.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Rite', weight: 2, headline: 'The right hour', points: [{ text: 'The time of an eclipse was considered good for bathing, gifts and mantras. So one had to know exactly when it begins and ends.', evidence: 'documented' }] },
-      { id: 'land', label: 'Sky', weight: 1, headline: 'Not everywhere the same', points: [{ text: 'An eclipse of the sun looks different from place to place. The calculation has to take the place into account.', evidence: 'documented' }] },
+      { id: 'political', label: 'Court', weight: 2, headline: 'A test in public', prose: ['To tell the king beforehand when an eclipse would come was an examination in public. If the answer was right, it brought honour. If it was wrong, everybody saw that too.', 'Astronomers must therefore have had to keep improving their calculations. The sky does not take anyone’s side, not even that of a king.'], points: [{ text: 'Whoever announced an eclipse to the king and was right had made his name. Whoever was wrong had too.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Gifts', weight: 1, headline: 'A day for giving', prose: ['It was considered meritorious to give gifts on the day of an eclipse. Many kings therefore gave away land on such a day, and this is recorded in inscriptions on stone and copper.', 'These records are very useful to historians today. We can calculate when the eclipse took place, and in this way we can fix the date of the inscription.'], points: [{ text: 'Many inscriptions record land given away on the day of an eclipse. For historians these are a great help in fixing dates.', evidence: 'documented' }] },
+      { id: 'social', label: 'Belief', weight: 3, headline: 'Two stories side by side', prose: ['On the day of an eclipse people fasted and bathed because of Rāhu. At the same time the maker of the almanac was calculating the shadow.', 'Both lived in the same village, and perhaps they were even the same person. There is room in the human mind for stories as well as for mathematics.'], points: [{ text: 'People bathed and fasted because of Rāhu, and the almanac calculated the shadow. Both went on together for centuries.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Astronomy', weight: 3, headline: 'Predicting a shadow', prose: ['To predict an eclipse one must know the size of the earth’s shadow, the distance of the moon and its position.', 'Varāhamihira reports a beautiful observation. In an eclipse of the moon the darkness begins on the eastern side, but in an eclipse of the sun it begins on the western side. If the same demon were swallowing them, why would he start from a different side each time?'], points: [{ text: 'One needs the size of the earth’s shadow, the distance of the moon and its place on its path.', evidence: 'documented' }, { text: 'Varāhamihira gives a neat proof that it is no demon: in an eclipse of the moon the darkness begins on the eastern side, in one of the sun on the western.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Rite', weight: 2, headline: 'The right hour', prose: ['The time of an eclipse was considered good for bathing, giving and reciting mantras. For this people had to know exactly when it would begin and when it would end.', 'In this way faith too needed exact science. Even those who worshipped Rāhu depended on the calculation of the shadow.'], points: [{ text: 'The time of an eclipse was considered good for bathing, gifts and mantras. So one had to know exactly when it begins and ends.', evidence: 'documented' }] },
+      { id: 'land', label: 'Sky', weight: 1, headline: 'Not everywhere the same', prose: ['An eclipse of the moon looks almost the same wherever the moon can be seen. But an eclipse of the sun changes from place to place. In one city the sun is covered completely, while in another only a piece of it is hidden.', 'The calculation therefore had to take into account where on the earth we are standing. To understand the sky, we must first know our own place.'], points: [{ text: 'An eclipse of the sun looks different from place to place. The calculation has to take the place into account.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Fear of a dark sun', 'Rites that need the exact time', 'Eclipses noted over a long time'], idea: 'Don’t ask who is swallowing the sun. Ask what is standing in front of it', changed: ['Eclipses calculated beforehand', 'Rāhu and Ketu as points in the sky', 'Trust that the sky keeps to rules'] },
+    chain: {
+      text: 'People were frightened when it grew dark at noon, the rites needed an exact time, and old records of eclipses were accumulating. Then the astronomers changed the question. They did not ask who was swallowing the sun. They asked what had come in front of it. After that it became possible to predict eclipses. When the next one comes, be sure to watch it. An eclipse of the moon can be seen with the naked eye. For an eclipse of the sun, however, you must have proper eclipse glasses, because looking straight at the sun can damage the eyes for ever. And there is no evidence that food goes bad during an eclipse.', pressures: ['Fear of a dark sun', 'Rites that need the exact time', 'Eclipses noted over a long time'], idea: 'Don’t ask who is swallowing the sun. Ask what is standing in front of it', changed: ['Eclipses calculated beforehand', 'Rāhu and Ketu as points in the sky', 'Trust that the sky keeps to rules'] },
     timeline: {
       title: 'From demon to shadow', note: 'The shadow was discovered in more than one country. In Greece Anaxagoras spoke of it in the fifth century BCE.', range: [-1500, 2000],
       lives: [
@@ -8290,21 +8335,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'vedangas': {
     hook: 'The Veda was already so old that people no longer understood every word of it. So six sciences grew up around it. Tradition paints them as the limbs of one body. Tap a name.',
+    intro: {
+      title: 'What are the Vedāṅgas?',
+      paras: [
+        'The word aṅga means a limb of the body. Tradition imagines the Vedāṅgas as the six limbs of the Veda. They are six sciences that arose so that the Veda could be recited correctly, understood, and used at the right time.',
+        'Śikṣā deals with pronunciation, vyākaraṇa with the structure of words, nirukta with their meaning, and chandas with metre. Jyotiṣa tells us the right time, and kalpa explains how a rite is performed.',
+        'This list may sound dry. But from it came the grammar of Pāṇini, the beginnings of Indian astronomy and the first written rules of geometry. All this grew out of the effort to preserve an old text.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'Old words, new mouths', body: 'Language changes. After a few centuries the hymns sounded foreign, even to those who recited them each day. One wrong sound, it was believed, and the rite fails.' },
-      { figure: 'lineage', label: 'The people', title: 'Families who specialised', body: 'Each Vedic school had its own way of reciting and its own rules of ritual. From these notes came books, and from the books subjects.' },
-      { figure: 'limbs', label: 'The new idea', title: 'Six questions, six sciences', body: 'How is it said? How is the word formed? What does it mean? In which metre? When? And what is to be done? Nobody could answer all of these at once.' },
-      { figure: 'seed', label: 'What happened next', title: 'The helpers grow up', body: 'Grammar, astronomy and metre began as servants of the rite. Later each went its own way, and became a science for everyone.' },
+      { figure: 'charm', label: 'The problem', title: 'Old words, new mouths', body: 'Language is always changing. We no longer understand some of the words that our great-grandmothers used. After a few centuries the hymns of the Veda also began to sound unfamiliar. Even those who recited them every day did not know the meaning of every word. And people believed that a rite would fail if a single sound was wrong. What was to be done?' },
+      { figure: 'lineage', label: 'The people', title: 'Families who specialised', body: 'Each Vedic school had its own way of reciting and its own rules for the rites. The teachers explained them to their pupils. Little by little these explanations became sūtras, the sūtras became books, and separate subjects grew out of the books.' },
+      { figure: 'limbs', label: 'The new idea', title: 'Six questions, six sciences', body: 'They divided the great task into six questions. How do we pronounce the word? How is it formed? What does it mean? In what rhythm should it be recited? When should the rite be performed, and how? One person could not have answered all of these. But for each question there came to be experts.' },
+      { figure: 'seed', label: 'What happened next', title: 'The helpers grow up', body: 'At first grammar, metre and astronomy were there to help the rites. But as children grow up and leave home, these sciences later became independent. Pāṇini also describes the grammar of everyday speech. They no longer belonged to the priests alone.' },
     ],
     forces: [
-      { id: 'political', label: 'Patrons', weight: 1, headline: 'Rites for kings', points: [{ text: 'Great royal sacrifices needed many priests and an exact order of events.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Livelihood', weight: 1, headline: 'Knowing fed a family', points: [{ text: 'Whoever knew the rites received gifts. That gave families a reason to train their sons for years.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Schools', weight: 3, headline: 'Teacher and pupil', points: [{ text: 'Everything was learnt by ear. That is why the rules are so short: a sūtra must fit in the memory.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Method', weight: 3, headline: 'Observe and sort', points: [{ text: 'Sounds were sorted by the place in the mouth where they arise. That is good science in any age.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Rite', weight: 3, headline: 'Nothing may go wrong', points: [{ text: 'The right word, at the right time, in the right order: from this wish came all six.', evidence: 'documented' }] },
-      { id: 'land', label: 'Regions', weight: 1, headline: 'Schools across the north', points: [{ text: 'Different schools were at home in different regions, and their recitation still differs today.', evidence: 'documented' }] },
+      { id: 'political', label: 'Patrons', weight: 1, headline: 'Rites for kings', prose: ['The great sacrifices of a king were very complicated events. Many priests took part in them, and the task and the order were fixed for each one.', 'If so many people are to work together without a mistake, they need clear rules, even if these are not written down. The prestige of the king gave importance to these sciences as well.'], points: [{ text: 'Great royal sacrifices needed many priests and an exact order of events.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Livelihood', weight: 1, headline: 'Knowing fed a family', prose: ['Those who knew the rites received gifts. Such families could therefore afford to teach their sons for many years.', 'We too let our children learn a difficult profession because we hope that they will be able to live from it. It was not very different then.'], points: [{ text: 'Whoever knew the rites received gifts. That gave families a reason to train their sons for years.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Schools', weight: 3, headline: 'Teacher and pupil', prose: ['All knowledge was learnt by listening. The sūtras were therefore very short, so that they would stay in the memory.', 'But this learning was not open to everybody. Most women and many communities were kept away from it. When we speak of such a great achievement, we must say this as well.'], points: [{ text: 'Everything was learnt by ear. That is why the rules are so short: a sūtra must fit in the memory.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Method', weight: 3, headline: 'Observe and sort', prose: ['Those who studied pronunciation discovered where in the mouth each sound is produced. They arranged the letters according to the throat, the palate, the teeth and the lips.', 'When we learn the alphabet today, we still learn it in the order ka, ca, ṭa, ta, pa. This order comes from that observation. Every child in Maharashtra thus learns a small piece of the Vedāṅgas at school.'], points: [{ text: 'Sounds were sorted by the place in the mouth where they arise. That is good science in any age.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Rite', weight: 3, headline: 'Nothing may go wrong', prose: ['The right word should come at the right time and in the right order. This one wish is at the root of all six sciences.', 'Faith made people precise, and from this precision grew the habit of science. It began for the sake of the gods, but everyone benefited from it.'], points: [{ text: 'The right word, at the right time, in the right order: from this wish came all six.', evidence: 'documented' }] },
+      { id: 'land', label: 'Regions', weight: 1, headline: 'Schools across the north', prose: ['The different Vedic schools lived in different regions. The same Veda is therefore recited in a different way from region to region.', 'If we listen to a recitation from Kerala and one from Maharashtra today, we notice the difference at once. The words are the same, but the voice belongs to its own soil.'], points: [{ text: 'Different schools were at home in different regions, and their recitation still differs today.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Hymns in an ageing language', 'Rites with exact times', 'Knowledge without writing'], idea: 'Divide the task into six parts, and master each one completely', changed: ['A text preserved almost sound for sound', 'Pāṇini’s grammar', 'The beginnings of Indian astronomy and geometry'] },
+    chain: {
+      text: 'The language of the hymns was growing old, the rites needed an exact time, and everything had to be preserved without writing. This great task was divided into six parts, and experts spent their lives on each of them. As a result a text has survived for about three thousand years with almost every sound intact, and several sciences were born along the way. On the following pages we shall meet these limbs one by one. But please remember that Jyotiṣa does not mean fortune-telling here. In the old text it is only a calendar of the sun, the moon and the days.', pressures: ['Hymns in an ageing language', 'Rites with exact times', 'Knowledge without writing'], idea: 'Divide the task into six parts, and master each one completely', changed: ['A text preserved almost sound for sound', 'Pāṇini’s grammar', 'The beginnings of Indian astronomy and geometry'] },
     timeline: {
       title: 'Limbs of the Veda', note: 'Nearly all of these dates are estimates, often disputed.', range: [-1500, 200],
       lives: [
