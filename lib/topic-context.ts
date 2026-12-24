@@ -4666,30 +4666,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'agamas/shakta': {
     hook: 'At first sight she is terrifying. A sword, a garland of heads, a tongue hanging out. But to her worshippers this picture is a page of writing. Touch the signs and read it.',
+    intro: {
+      title: 'What are the Śākta Āgamas?',
+      paras: [
+        'People who regard the Goddess as the highest reality are called Śāktas. The name comes from the word śakti, which means power. The Śākta Āgamas are the books that explain her worship, her mantras and the philosophy behind them. They are usually called Tantras.',
+        'The Goddess is one, but she has many forms. She may be the calm and beautiful Lalitā, Durgā riding on a lion, or Kālī with a garland of heads around her neck. In Maharashtra people know her as Bhavānī of Tuljāpūr, as Mahālakṣmī and as Reṇukā.',
+        'A person who sees a picture of Kālī for the first time may well be frightened. Her devotees, however, see a mother in it. To understand how this is possible, we should first look at the question with which they began.',
+      ],
+    },
     story: [
       {
         figure: 'seed',
         label: 'The problem',
         title: 'A still God and a moving world',
-        body: 'If the highest reality is calm and unchanging, where does all this movement come from? Seeds sprout, hearts beat, stars burn. Something must be at work. And why do most descriptions of that something sound male?',
+        body: 'Many philosophers had said that the highest reality is calm and never changes. Where, then, does all the movement in the world come from? Seeds sprout, hearts beat and stars burn. Some power must be at work behind all this. There was a second question as well. Why do people nearly always imagine something male when they describe the highest reality?',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Village goddesses, yogis and scholars',
-        body: 'Every village had its own mother, who protected it and who could be angry. Yogis at cremation grounds and scholars in Kashmir, Bengal, Assam and the south found the one behind the many. Kings chose her as the guardian of their house.',
+        body: 'Almost every village had its own goddess. She protected the village, and sometimes she was angry with it. Yogis who practised in cremation grounds, and scholars in Kashmir, Bengal, Assam and the south, put forward a larger idea. They taught that these many goddesses are different forms of a single Goddess. Kings also chose her as the guardian of their family.',
       },
       {
         figure: 'eclipse',
         label: 'The new idea',
         title: 'She is the power, and power is everything',
-        body: 'Śakti means the ability to do. Fire and its heat cannot be separated, and it is the same with Śiva and Śakti. The world, then, is no trap and no illusion. It is her body. So the body, the senses and ordinary life can also become a way to freedom.',
+        body: 'Śakti means the ability to do something. Fire cannot be separated from its heat, and in the same way Śiva cannot be separated from Śakti. An important thought follows from this. If the world is itself a form of the Goddess, how could it be false, or something to be thrown away? The Śāktas therefore held that the body, the senses and everyday life can also be a path to freedom.',
       },
       {
         figure: 'routes',
         label: 'What happened next',
         title: 'From the cremation ground to the living room',
-        body: 'Fierce rites became a meditation, and the goddess became Mā. In eighteenth-century Bengal Rāmprasād scolded her in his songs like a cross child. Durgā Pūjā and Navarātra became festivals for everybody.',
+        body: 'Some of the early rites were fierce. In the course of time they were turned into meditation, and the terrible goddess became everybody’s mother. In eighteenth-century Bengal the poet Rāmprasād Sen sulked, scolded her in his songs and then went back to her again. People still sing these songs. Durgā Pūjā and Navarātra have become festivals for the whole town.',
       },
     ],
     forces: [
@@ -4697,7 +4705,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'The sword from the goddess',
+        headline: 'The sword from the goddess', prose: ['A king wanted a deity who would give him strength in battle. Many royal families therefore had a goddess of their own, and weapons were worshipped on the day of Vijayādaśamī. The Marathas put their trust in Bhavānī of Tuljāpūr.', 'Later, during the struggle for freedom, the Goddess was given a new form. The song “Vande Mātaram” addresses the motherland itself as a goddess. The feeling that the country is a mother brought countless people together.'],
         points: [
           { text: 'Royal houses had their own goddess, and on Vijayādaśamī weapons were worshipped. The Marathas looked to Bhavānī of Tuljāpūr.', evidence: 'documented' },
           { text: 'In the struggle for freedom the motherland herself was sung to as a goddess, in “Vande Mātaram”.', evidence: 'documented' },
@@ -4707,7 +4715,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Land and livelihood',
         weight: 2,
-        headline: 'Sprouting seeds, spreading disease',
+        headline: 'Sprouting seeds, spreading disease', prose: ['Navarātra comes around harvest time. In Maharashtra people sow grain in soil beside the sacred pot, and tender shoots appear within nine days. Life rises out of the earth, and this shows the power of the Goddess in a very simple and beautiful way.', 'People also turned to her in times of danger. Before there was a vaccine, epidemics of smallpox killed great numbers of people. They prayed to the goddess Śītalā to protect their children. In Marathi the disease itself was called devī, “the goddess”, and this shows how deep the belief was.'],
         points: [
           { text: 'Navarātra falls around harvest time. In Maharashtra grain is sown beside the pot and sprouts in nine days.', evidence: 'documented' },
           { text: 'Goddesses such as Śītalā were asked to protect people from smallpox.', evidence: 'documented' },
@@ -4717,7 +4725,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Every woman is her form',
+        headline: 'Every woman is her form', prose: ['Many Tantras say that all women are forms of the Goddess, that nobody should harm them, and that a woman can also be a guru. These ideas were far ahead of their time.', 'But how much did they change the lives of ordinary women? Scholars do not agree about this. Most of the texts were written by men and for men. It is possible to worship the Goddess without showing respect to the women in one’s own home. We can still see this gap today.'],
         points: [
           { text: 'Tantras say that all women are forms of the Goddess, that they must not be harmed, and that they may be gurus.', evidence: 'documented' },
           { text: 'How far that changed the lives of ordinary women is another matter. The texts were mostly written by men, for men.', evidence: 'debated' },
@@ -4727,7 +4735,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Body and sound',
         weight: 3,
-        headline: 'A map of the inner body',
+        headline: 'A map of the inner body', prose: ['Śākta practitioners drew an inner map of the body for use in meditation. They gave fixed places in it to the paths of the breath, to the cakras and to the letters of the alphabet. The practitioner moved the mind from one place to the next, and this helped to concentrate it.', 'The map is not the same in all the texts, and even the number of cakras differs. We may therefore say that it is an aid to meditation and not a plan of human anatomy.'],
         points: [
           { text: 'Letters, breath and points in the body were joined into one map for meditation. Different texts draw the map differently.', evidence: 'documented' },
         ],
@@ -4736,7 +4744,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Two families',
+        headline: 'Two families', prose: ['There are two great families in the Śākta tradition. The Śrīkula worships the gentle goddess Lalitā, also called Tripurasundarī, and is found mainly in the south. The Kālīkula worships Kālī and Tārā, and is found mainly in Bengal and Assam.', 'Some groups used wine and meat in secret rites, while others used milk, ginger and flowers in their place. One reason for the misunderstandings about Tantra is that people take these few rites to be the whole of it.'],
         points: [
           { text: 'The Śrīkula worships the gentle Lalitā or Tripurasundarī, chiefly in the south. The Kālīkula worships Kālī and Tārā, chiefly in Bengal and Assam.', evidence: 'documented' },
           { text: 'Some streams used wine and meat in secret rites, and others replaced them with milk, ginger and flowers.', evidence: 'documented' },
@@ -4746,7 +4754,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 3,
-        headline: 'The whole country is her body',
+        headline: 'The whole country is her body', prose: ['There is a well-known story about Satī. It tells that parts of her body fell all over the country, and that a seat of the Goddess arose wherever a part had fallen. People usually speak of fifty-one such places, but the various lists do not agree. Through this story the whole land becomes the body of the Goddess, and distant places of pilgrimage are related to one another.', 'In the temple of Kāmākhyā in Assam there is no image of the Goddess. There is a cleft in the rock, and the water of a spring flows through it. The water that rises from the earth is itself the Goddess there.'],
         points: [
           { text: 'The story goes that Satī’s body fell in pieces all over the land, and each spot became a pīṭha. The usual number is fifty-one, but the lists differ.', evidence: 'documented' },
           { text: 'At Kāmākhyā in Assam there is no image, only a cleft in the rock with a spring.', evidence: 'documented' },
@@ -4754,6 +4762,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'There were the old goddesses of villages, forests and rivers. Kings needed a deity who would protect them, and yogis were searching for the power within the body. The Śāktas brought all of this together in one idea. A single power is behind everything that moves, grows and lives, and that power is the Goddess. As a result, the world and the body could also be seen as sacred. This is why the terrible form of Kālī does not frighten her devotees. A child runs even to an angry mother, because it knows that she is its own.',
       pressures: [
         'Old mothers of villages, forests and rivers',
         'Kings who needed a strong protector',
