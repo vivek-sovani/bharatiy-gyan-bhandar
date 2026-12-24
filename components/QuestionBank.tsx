@@ -11,9 +11,15 @@ import {
 const KEY = 'bgb-question-bank';
 
 type LangChoice = BankLang | 'both';
-// `next` is an index into the bank. It moves on when the evening post is marked as sent.
-type Progress = { next: number; log: Record<string, string>; lang: LangChoice };
-const EMPTY: Progress = { next: 0, log: {}, lang: 'mr' };
+// `day` is the day whose two posts go out next. Both move on together when the evening post is marked as posted.
+type Progress = { day: number; log: Record<string, string>; lang: LangChoice };
+const EMPTY: Progress = { day: BANK_FIRST, log: {}, lang: 'mr' };
+
+// Progress used to be stored as an index into a bank that began at day 70.
+const load = (raw: string): Progress => {
+  const { next, ...saved } = JSON.parse(raw) as Partial<Progress> & { next?: number };
+  return { ...EMPTY, ...(next === undefined ? {} : { day: 70 + next }), ...saved };
+};
 
 const LANGS: [LangChoice, string][] = [['mr', 'मराठी'], ['en', 'English'], ['both', 'Both']];
 const SLOTS: { id: BankSlot; label: string }[] = [
@@ -30,7 +36,7 @@ export default function QuestionBank() {
   useEffect(() => {
     try {
       const raw = localStorage.getItem(KEY);
-      setProg(raw ? { ...EMPTY, ...JSON.parse(raw) } : EMPTY);
+      setProg(raw ? load(raw) : EMPTY);
     } catch {
       setProg(EMPTY);
     }
@@ -43,11 +49,12 @@ export default function QuestionBank() {
 
   if (!prog) return <section className="frame"><div className="shell"><p className="vx-lede">Loading your next question…</p></div></section>;
 
-  const finished = prog.next >= QUESTION_BANK.length;
-  const shown = view ?? Math.min(prog.next, QUESTION_BANK.length - 1);
+  const next = prog.day - BANK_FIRST;
+  const finished = next >= QUESTION_BANK.length;
+  const shown = view ?? Math.min(next, QUESTION_BANK.length - 1);
   const entry = QUESTION_BANK[shown];
-  const isNext = shown === prog.next;
-  const previous = prog.next > 0 ? QUESTION_BANK[prog.next - 1] : undefined;
+  const isNext = shown === next;
+  const previous = next > 0 ? QUESTION_BANK[next - 1] : undefined;
   const previousOn = previous && prog.log[logKey(previous.day, 'evening')];
 
   const message = (slot: BankSlot) =>
@@ -61,18 +68,29 @@ export default function QuestionBank() {
     window.setTimeout(() => setCopied(null), 2200);
   };
 
-  const mark = (slot: BankSlot) => {
-    const log = { ...prog.log, [logKey(entry.day, slot)]: isoToday() };
-    save({ ...prog, log, next: slot === 'evening' && isNext ? prog.next + 1 : prog.next });
+  const toTop = () => document.getElementById('qb-top')?.scrollIntoView({ block: 'start' });
+  const markPosted = () => {
+    const today = isoToday();
+    const morning = logKey(entry.day, 'morning');
+    save({
+      ...prog,
+      day: entry.day + 1,
+      log: { ...prog.log, [morning]: prog.log[morning] ?? today, [logKey(entry.day, 'evening')]: today },
+    });
+    setView(null);
+    toTop();
   };
-  const unmark = (index: number, slot: BankSlot) => {
+  const undo = (day: number) => {
     const log = { ...prog.log };
-    delete log[logKey(QUESTION_BANK[index].day, slot)];
-    save({ ...prog, log, next: slot === 'evening' && index === prog.next - 1 ? index : prog.next });
+    delete log[logKey(day, 'morning')];
+    delete log[logKey(day, 'evening')];
+    save({ ...prog, log, day });
+    setView(null);
+    toTop();
   };
   const show = (index: number) => {
-    setView(index === prog.next ? null : index);
-    document.getElementById('qb-top')?.scrollIntoView({ block: 'start' });
+    setView(index === next ? null : index);
+    toTop();
   };
   const startOver = () => {
     if (window.confirm(`Start again from day ${BANK_FIRST}? The record of what you have posted will be cleared.`)) {
@@ -118,13 +136,12 @@ export default function QuestionBank() {
         {!isNext && !(finished && view === null) && (
           <p className="dp-preview-note">
             This is not your next question.{' '}
-            {!finished && <button type="button" className="dp-link" onClick={() => setView(null)}>Back to day {QUESTION_BANK[prog.next].day}</button>}
-            {' '}<button type="button" className="dp-link" onClick={() => { save({ ...prog, next: shown }); setView(null); }}>Make this my next</button>
+            {!finished && <button type="button" className="dp-link" onClick={() => setView(null)}>Back to day {prog.day}</button>}
+            {' '}<button type="button" className="dp-link" onClick={() => { save({ ...prog, day: entry.day }); setView(null); }}>Make this my next</button>
           </p>
         )}
 
         {SLOTS.map(({ id, label }) => {
-          const postedOn = prog.log[logKey(entry.day, id)];
           return (
             <div key={id} className="dp-slot">
               <h2>{label}</h2>
@@ -135,14 +152,8 @@ export default function QuestionBank() {
                   <a className="dp-btn" href={`https://wa.me/?text=${encodeURIComponent(message(id))}`} target="_blank" rel="noopener noreferrer">
                     Send on WhatsApp ↗
                   </a>
-                  {postedOn ? (
-                    <p className="dp-note">
-                      ✓ Posted on {fmtDate(postedOn)}. <button type="button" className="dp-link" onClick={() => unmark(shown, id)}>Undo</button>
-                    </p>
-                  ) : (
-                    <button type="button" className="dp-btn is-primary" onClick={() => mark(id)}>
-                      {id === 'evening' && isNext ? 'Mark as posted ✓ — move to next day' : 'Mark as posted ✓'}
-                    </button>
+                  {id === 'evening' && (
+                    <button type="button" className="dp-btn is-primary" onClick={markPosted}>Posted ✓</button>
                   )}
                   <Link className="dp-btn" href={bankPath(entry.day)}>Preview the link →</Link>
                   {id === 'morning' && (
@@ -158,23 +169,22 @@ export default function QuestionBank() {
           {previous && previousOn ? (
             <>
               Last completed: day {previous.day} on {fmtDate(previousOn)}.{' '}
-              <button type="button" className="dp-link" onClick={() => { unmark(prog.next - 1, 'evening'); setView(null); }}>Undo</button>
+              <button type="button" className="dp-link" onClick={() => undo(previous.day)}>Undo</button>
             </>
-          ) : 'Mark both posts as you send them. The next day appears after the evening post.'}
+          ) : 'After you have sent the evening post, tap Posted. The next day’s morning and evening posts then load together.'}
         </p>
 
         <h2 className="dp-bank-hd">All {QUESTION_BANK.length} days</h2>
         <ol className="dp-schedule">
           {QUESTION_BANK.map((d, i) => {
-            const m = prog.log[logKey(d.day, 'morning')];
-            const e = prog.log[logKey(d.day, 'evening')];
+            const postedOn = prog.log[logKey(d.day, 'evening')];
             return (
               <li key={d.day} className={i === shown ? 'is-today' : ''}>
                 <button type="button" onClick={() => show(i)}>
                   <span className="dp-s-n">{d.day}</span>
                   <span className="dp-s-t">{d.emoji} {bankStep(d.day).title}</span>
-                  <span className="dp-s-d">{m && e ? 'both posted' : m ? 'question posted' : e ? 'answer posted' : i === prog.next ? 'next' : ''}</span>
-                  <span className="dp-s-m">{m && e ? '✓✓' : m || e ? '✓' : ''}</span>
+                  <span className="dp-s-d">{postedOn ? fmtDate(postedOn) : i === next ? 'next' : ''}</span>
+                  <span className="dp-s-m">{postedOn ? '✓' : ''}</span>
                 </button>
               </li>
             );
