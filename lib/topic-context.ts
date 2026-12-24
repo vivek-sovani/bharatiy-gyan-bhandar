@@ -218,30 +218,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   ayurveda: {
     hook: 'Āyurveda’s classical texts give the body a calendar. Each of the three doṣas gathers in one season, rises in the next and settles in the one after. Turn the wheel to see the year as a physician saw it.',
+    intro: {
+      title: 'How does Āyurveda look at a person?',
+      paras: [
+        'Āyurveda means knowledge of life. It does not only tell us what to do when we have fallen ill. It places just as much weight on how to live so that we do not become ill.',
+        'Its main idea is balance. When our body, our food, the season and our habits are in harmony, we remain healthy. When this harmony is disturbed, illness comes.',
+        'On this page we shall look at the history of Āyurveda. We shall see where its ideas came from, who wrote them down and how far they travelled in the world. This is not medical advice. For treatment you should always ask a qualified doctor.',
+      ],
+    },
     story: [
       {
         figure: 'charm',
         label: 'The problem',
         title: 'From “who sent this illness?” to “what caused it?”',
-        body: 'The Atharvaveda meets disease with plants and with mantras, and often speaks to the illness as a hostile power. The later medical books still make room for rites, but they mostly ask other questions: what did the patient eat, what season is it, how do they live? How this change came about is one of the great debates in the history of Indian medicine.',
+        body: 'The Atharvaveda meets illness with both plants and mantras. It speaks to the disease as if to an enemy and tells it to go away. The later medical books asked different questions. What has the patient eaten? What season is it? How does the patient live? It was a long way from asking who sent the illness to asking what caused it. Historians still discuss how this change came about.',
       },
       {
         figure: 'strata',
         label: 'The people',
         title: 'Books written by many hands',
-        body: 'The Caraka-saṃhitā names its own layers. Agniveśa wrote down the teaching of Ātreya, Caraka revised it, and centuries later Dṛḍhabala completed the missing part. The Suśruta-saṃhitā also grew over time. Behind the books stood working healers, such as Jīvaka, the physician remembered in Buddhist texts for his cures.',
+        body: 'The great books of Āyurveda were made by many hands. The Caraka-saṃhitā tells us that Agniveśa wrote down the teaching of Ātreya, that Caraka revised it, and that Dṛḍhabala completed the missing part. The Suśruta-saṃhitā also grew gradually in this way. Behind these books stood physicians who worked with patients. Buddhist texts tell stories about one of them, a skilled healer called Jīvaka.',
       },
       {
         figure: 'balance',
         label: 'The breakthrough',
         title: 'Health as a balance that can be managed',
-        body: 'The texts explain health through three doṣas: vāta, pitta and kapha. Food, season, conduct and constitution shift them, so all of these become part of treatment. Good care rests on four supports: physician, medicine, attendant and patient. Suśruta adds the surgeon’s side, with 101 blunt and 20 sharp instruments, and the study of the body by dissection.',
+        body: 'These works teach that there are three doṣas in the body, called vāta, pitta and kapha. Food, season and conduct change their balance, and so all of these are considered in the treatment. Suśruta described the side of surgery. His work lists 101 blunt instruments and 20 sharp ones. It also tells students to study a dead body so that they may understand how the body is made.',
       },
       {
         figure: 'routes',
         label: 'The impact',
         title: 'A medicine that travelled',
-        body: 'Medical texts in Sanskrit turned up on birch bark near Kucha, on the Silk Road. Indian works were translated in Baghdad around the 8th century, and Vāgbhaṭa’s Aṣṭāṅga-hṛdaya was translated into Tibetan. In 1794 a London magazine described a nose rebuilt by an Indian craftsman, and British surgeons began to copy the method.',
+        body: 'This knowledge did not remain in India. Medical texts in Sanskrit, written on birch bark, were found near Kucha on the Silk Road. Around the eighth century Indian works were translated in Baghdad, and Vāgbhaṭa’s Aṣṭāṅga-hṛdaya was translated into Tibetan. In 1794 a London magazine reported how a nose that had been cut off was rebuilt in India. After reading this, surgeons in England used the method as well.',
       },
     ],
     forces: [
@@ -249,7 +257,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Politics',
         weight: 1,
-        headline: 'Rulers who made care a public matter',
+        headline: 'Rulers who made care a public matter', prose: ['In the third century BCE the emperor Aśoka announced in an inscription that he had provided medical treatment for people and for animals. Healing plants were planted where there had been none.', 'The idea that the health of the people is the duty of the king is as old as this. It is also said that Caraka was the physician of King Kaniṣka, but no firm evidence for this has been found.'],
         points: [
           { text: 'Aśoka’s second Rock Edict, in the 3rd century BCE, announces medical treatment for people and for animals, and the planting of healing herbs where they were lacking.', evidence: 'documented' },
           { text: 'A tradition makes Caraka the court physician of the Kuṣāṇa king Kaniṣka. We found no firm evidence that he was.', evidence: 'debated' },
@@ -259,7 +267,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Trade & economy',
         weight: 2,
-        headline: 'Donors in the cities, plants on the move',
+        headline: 'Donors in the cities, plants on the move', prose: ['Around the year 400 the Chinese traveller Faxian came to India. In the cities of Magadha he saw houses that were run by merchants. The poor and the sick received food and medicine there.', 'Goods such as pepper and spikenard were taken from India as far as Rome. New drugs probably reached the physicians by the same routes along which the spices went out.'],
         points: [
           { text: 'The Chinese pilgrim Faxian, travelling around 400 CE, describes houses in the cities of Magadha, set up by heads of merchant (Vaiśya) families, where the poor and sick received food and medicine.', evidence: 'documented' },
           { text: 'Indian pepper and spikenard were shipped to the Roman world in bulk.', evidence: 'documented' },
@@ -270,7 +278,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Healers looked down on, and their reply',
+        headline: 'Healers looked down on, and their reply', prose: ['The Taittirīya-saṃhitā says that physicians are impure because they come into contact with all kinds of people. It also says that a Brahmin should not practise medicine.', 'The Caraka-saṃhitā answered this with pride. To complete a medical education is a second birth, and this is what makes someone a vaidya. Scholars disagree about how much Buddhist monasteries and wandering ascetics contributed to this knowledge.'],
         points: [
           { text: 'The Taittirīya-saṃhitā calls physicians impure because they move among all kinds of people, and says a Brahmin should not practise medicine.', evidence: 'documented' },
           { text: 'The Caraka-saṃhitā answers with pride in training: completing medical education is a second birth, and that is what earns the title vaidya.', evidence: 'documented' },
@@ -281,7 +289,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Science & debate',
         weight: 3,
-        headline: 'Knowledge tested by argument and by hand',
+        headline: 'Knowledge tested by argument and by hand', prose: ['The Caraka-saṃhitā considers that we also gain knowledge by discussing with other experts. It therefore gives rules for conducting a debate.', 'The Suśruta-saṃhitā tells the student to look at a body that has been softened in running water, layer by layer, and to learn surgery only after that. It insisted that it is not enough to read a book and that we must see with our own eyes.'],
         points: [
           { text: 'The Caraka-saṃhitā treats discussion with other experts as a way of gaining knowledge, and gives rules for debating well.', evidence: 'documented' },
           { text: 'The Suśruta-saṃhitā tells students to study a body softened in flowing water, layer by layer, before they practise surgery.', evidence: 'documented' },
@@ -292,7 +300,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Faith & ritual',
         weight: 2,
-        headline: 'Close to the Veda, but not the same thing',
+        headline: 'Close to the Veda, but not the same thing', prose: ['Tradition connects Āyurveda with the Atharvaveda, because that Veda contains healing plants and healing mantras.', 'The rites did not disappear completely. One of the eight branches of Āyurveda is bhūtavidyā, which deals with spirits. The link with the Veda may also have helped physicians to answer those who looked down on them.'],
         points: [
           { text: 'Tradition attaches Āyurveda to the Atharvaveda, whose hymns include healing plants and charms.', evidence: 'documented' },
           { text: 'Rites did not disappear. Bhūtavidyā, which deals with affliction by spirits, is one of the eight branches.', evidence: 'documented' },
@@ -303,7 +311,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Land & seasons',
         weight: 2,
-        headline: 'Six seasons and the plants of each region',
+        headline: 'Six seasons and the plants of each region', prose: ['India has six seasons, and each of them has its own character. A whole chapter of the Caraka-saṃhitā explains what to eat and how to live in each season.', 'Some drugs bear the name of their region. Long pepper is called māgadhī, which means “from Magadha”. This science grew by paying attention to the land and the climate.'],
         points: [
           { text: 'The Caraka-saṃhitā gives a whole chapter to living by the six seasons, with food and habits for each.', evidence: 'documented' },
           { text: 'Some drugs carry the name of their region. Long pepper is called māgadhī, “from Magadha”.', evidence: 'documented' },
@@ -312,6 +320,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       },
     ],
     chain: {
+      text: 'Physicians had skill but little honour. There were donors in the cities who wanted the sick to be cared for, and the weather kept changing through six seasons. In these circumstances the idea of balance came to the fore. Food, season and conduct disturb it, and a trained person can restore it. Is Āyurveda useful today? The evidence differs from treatment to treatment, and for many of them it is still insufficient. A study of 2008 found lead, mercury or arsenic in about one in five products that were sold online. We can be proud of this history, but we should ask a doctor before we take a medicine.',
       pressures: [
         'Healers with skill but low ritual standing',
         'Cities and donors who wanted care for the sick',
@@ -8736,21 +8745,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/panini-grammar': {
     hook: 'How do you say “all nine vowels” in a single syllable? Pāṇini could do it. Press on ac and see how his shorthand works.',
+    intro: {
+      title: 'Why is Pāṇini’s grammar so famous?',
+      paras: [
+        'Is it possible to describe the rules of an entire language in about four thousand short sūtras? Pāṇini did it. His work is called the Aṣṭādhyāyī, “the book of eight chapters”.',
+        'These sūtras are so short that a beginner understands nothing at all. The reason is that Pāṇini first created his own shorthand and then wrote the grammar in it.',
+        'Linguists and computer scientists of today also read this work with admiration. In a book that is more than two thousand years old they recognise the way in which they themselves work.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'A grammar that must fit in the head', body: 'No paper and no index: whoever wants to use the rules has to know them by heart. So every syllable too many is a burden.' },
-      { figure: 'names', label: 'The people', title: 'A man from Śalātura', body: 'Pāṇini came from the north-west, near today’s Attock in Pakistan. Of his life we know almost nothing. A fable says that a lion killed him, and in the seventh century the Chinese pilgrim Xuanzang heard of a statue of him in his home town.' },
-      { figure: 'scales', label: 'The new idea', title: 'Short names, clear order', body: 'He puts the sounds in a clever order and names whole groups by their ends. He leaves out what follows from the rule before. And he lays down what happens when two rules want the same word.' },
-      { figure: 'rediscovery', label: 'What happened next', title: 'From the palm leaf to the computer', body: 'European linguists learnt from him in the nineteenth century. Leonard Bloomfield called the work “one of the greatest monuments of human intelligence”. Today people try to turn its rules into programs.' },
+      { figure: 'charm', label: 'The problem', title: 'A grammar that must fit in the head', body: 'In those days a student had no printed book and no index at the back of it. Whoever wanted to use the rules had to know all of them by heart. Every unnecessary syllable was therefore an additional burden for the student’s memory. To be as brief as possible was the first condition that Pāṇini set for himself.' },
+      { figure: 'names', label: 'The people', title: 'A man from Śalātura', body: 'Pāṇini came from Śalātura, which is near Attock in today’s Pakistan. We know almost nothing about his life. An old verse says that he was killed by a lion. In the seventh century the Chinese traveller Xuanzang visited his home town and was told that there was a statue of him there. Even after a thousand years the place had not forgotten him.' },
+      { figure: 'scales', label: 'The new idea', title: 'Short names, clear order', body: 'He first arranged all the sounds in a special order. Then he combined the first sound of a group with a marker at its end, and in this way he gave the whole group a short name. When we say ac, we mean all the vowels. What has been said in one rule is not repeated in the next. And he also laid down which rule should win if two of them apply at the same time.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From the palm leaf to the computer', body: 'In the nineteenth century linguists in Europe studied Pāṇini, and their way of looking at language changed. The American linguist Leonard Bloomfield called his work one of the greatest monuments of human intelligence. Today some researchers are turning the same rules into computer programs.' },
     ],
     forces: [
-      { id: 'political', label: 'Border country', weight: 1, headline: 'Between two empires', points: [{ text: 'The north-west belonged for a time to the Persian empire. Pāṇini knows the word yavana, for the Greeks and their writing.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Trade', weight: 1, headline: 'Words from the market', points: [{ text: 'His examples and rules mention coins, weights, tolls and trades. For historians the grammar is a treasure-house.', evidence: 'documented' }] },
-      { id: 'social', label: 'Schools', weight: 2, headline: 'Learning by heart', points: [{ text: 'The brevity makes sense only if pupils were to carry the whole work in their heads.', evidence: 'inferred' }] },
-      { id: 'scientific', label: 'Method', weight: 3, headline: 'Rules about rules', points: [{ text: 'Some sūtras say nothing about the language but only how the others are to be read. Today one speaks of a metalanguage.', evidence: 'documented' }, { text: 'He names ten earlier grammarians. He did not start from zero.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Veda', weight: 2, headline: 'Two kinds of Sanskrit', points: [{ text: 'He describes the spoken language of his time and marks separately what is found only in the Veda.', evidence: 'documented' }] },
-      { id: 'land', label: 'Regions', weight: 2, headline: 'What the easterners say', points: [{ text: 'He notes differences between east and north, down to the names of rivers and villages.', evidence: 'documented' }] },
+      { id: 'political', label: 'Border country', weight: 1, headline: 'Between two empires', prose: ['The north-west of India belonged for some time to the Persian empire. Different peoples and languages met there.', 'Pāṇini knew the word yavana, which was used for the Greeks. When we hear many languages around us, we become more aware of what is special about our own. Perhaps he felt this as well.'], points: [{ text: 'The north-west belonged for a time to the Persian empire. Pāṇini knows the word yavana, for the Greeks and their writing.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Trade', weight: 1, headline: 'Words from the market', prose: ['His rules mention coins, weights, tolls and various trades.', 'For historians this grammar is therefore also a picture of the markets of his time. While he was explaining the rules for words, Pāṇini also told us, without intending to, about the life around him.'], points: [{ text: 'His examples and rules mention coins, weights, tolls and trades. For historians the grammar is a treasure-house.', evidence: 'documented' }] },
+      { id: 'social', label: 'Schools', weight: 2, headline: 'Learning by heart', prose: ['If we look at the students, we understand why the work is so brief. They carried the whole of it in their heads.', 'In some traditional schools children still learn all the sūtras by heart first and study the meaning later. Once the text is in the memory, it stays with them for life.'], points: [{ text: 'The brevity makes sense only if pupils were to carry the whole work in their heads.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Method', weight: 3, headline: 'Rules about rules', prose: ['Some of the sūtras say nothing at all about the language. They only explain how the other sūtras should be read. They are rules about rules.', 'He did not discover everything alone. He himself names ten grammarians who came before him. Even a great person stands on somebody else’s shoulders.'], points: [{ text: 'Some sūtras say nothing about the language but only how the others are to be read. Today one speaks of a metalanguage.', evidence: 'documented' }, { text: 'He names ten earlier grammarians. He did not start from zero.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Veda', weight: 2, headline: 'Two kinds of Sanskrit', prose: ['He mainly describes the language that was spoken in his own time. He marks separately whatever is found only in the Vedas.', 'While he respected the Vedas, he thus accepted clearly that the language of his day was different. He gave both the old and the new their proper place.'], points: [{ text: 'He describes the spoken language of his time and marks separately what is found only in the Veda.', evidence: 'documented' }] },
+      { id: 'land', label: 'Regions', weight: 2, headline: 'What the easterners say', prose: ['He noted that people in the east say certain things in a different way. He also noticed differences in the names of rivers and villages.', 'Nobody learns such details from books alone. He must have travelled himself, or listened attentively to people from distant regions.'], points: [{ text: 'He notes differences between east and north, down to the names of rivers and villages.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['A living language with countless forms', 'Knowledge carried in the head', 'Earlier grammarians to build on'], idea: 'Do not list the words. Give the rules by which they arise, as briefly as you can', changed: ['About four thousand rules for a whole language', 'A model for modern linguistics', 'Ideas that programmers find familiar'] },
+    chain: {
+      text: 'The language had countless forms, knowledge had to be kept in the memory, and the work of earlier grammarians was at hand. A great idea came out of this. Do not make a list of the words, but describe as briefly as possible the rules by which they are formed. We often hear that Sanskrit is the best language for computers. That is an exaggeration, and no computer runs on Sanskrit for this reason. But Pāṇini does not need such false praise. He described a living language with rules that work step by step. That is astonishing enough.', pressures: ['A living language with countless forms', 'Knowledge carried in the head', 'Earlier grammarians to build on'], idea: 'Do not list the words. Give the rules by which they arise, as briefly as you can', changed: ['About four thousand rules for a whole language', 'A model for modern linguistics', 'Ideas that programmers find familiar'] },
     timeline: {
       title: 'A book that kept on working', note: 'Pāṇini’s date is estimated from the coins, places and words he mentions.', range: [-600, 2030],
       lives: [
@@ -8785,21 +8803,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/charaka-medicine': {
     hook: 'Who heals the sick? The physician alone, one would think. Caraka counts four, and one of them is you. Take away a leg and see what happens.',
+    intro: {
+      title: 'Who heals the sick?',
+      paras: [
+        'When we fall ill, we go to the doctor and trust that the doctor will make us well. But the Caraka-saṃhitā says that treatment stands on four legs. They are the physician, the medicine, the person who nurses, and the patient. If one leg is missing, the treatment wobbles.',
+        'This thought is almost two thousand years old, and yet it still sounds true. Even with good medicine it is hard to recover if the patient does not take it or if there is nobody at home who cares.',
+        'On this page we shall look at Caraka’s way of thinking. Please remember that this is history and not medical advice.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'Why does he recover and she doesn’t?', body: 'Two people with the same fever get the same medicine. One gets well, the other doesn’t. Was it luck, fate, or did somebody overlook something?' },
-      { figure: 'lineage', label: 'The people', title: 'Many hands, one book', body: 'Ātreya taught, his pupil Agniveśa wrote it down, Caraka revised it, and centuries later Dṛḍhabala filled the gaps. So the book is the work of generations.' },
-      { figure: 'balance', label: 'The new idea', title: 'See the whole person', body: 'What does this person eat? How do they sleep? How strong are they, which season is it, where do they live? The same illness needs a different treatment in a different person.' },
-      { figure: 'roads', label: 'What happened next', title: 'From the Indus to Baghdad', body: 'The work was translated into Persian and Arabic around the eighth century. In India it is still studied today at colleges of Āyurveda.' },
+      { figure: 'charm', label: 'The problem', title: 'Why does he recover and she doesn’t?', body: 'Two people had the same fever. Both were given the same medicine. One of them recovered, and the other did not. Why did this happen? Should we call it fate, or did somebody overlook something? The Caraka-saṃhitā begins with questions of this kind.' },
+      { figure: 'lineage', label: 'The people', title: 'Many hands, one book', body: 'This book was not written by one person. Ātreya taught, his pupil Agniveśa wrote the teaching down, and Caraka revised and rearranged it. Some centuries later Dṛḍhabala completed the part that had been lost. The experience of many generations of physicians has thus come together in one work.' },
+      { figure: 'balance', label: 'The new idea', title: 'See the whole person', body: 'Caraka asks us to look at the person before we look at the illness. What does this person eat? How does this person sleep? How strong is the patient? What season is it now, and where does the patient live? Even if the illness is the same, a different person may need a different treatment.' },
+      { figure: 'roads', label: 'What happened next', title: 'From the Indus to Baghdad', body: 'Around the eighth century the work was translated into Persian and Arabic, and it reached physicians in the west. It is still taught today at the colleges of Āyurveda in India.' },
     ],
     forces: [
-      { id: 'political', label: 'Court', weight: 1, headline: 'Physicians of kings', points: [{ text: 'Physicians attended kings and armies. A Chinese tradition places a physician Caraka at Kaniṣka’s court, but whether it is the same man is unclear.', evidence: 'debated' }] },
-      { id: 'economic', label: 'Fees', weight: 2, headline: 'Healing is not a trade', points: [{ text: 'Caraka says: whoever sells treatment like goods chases a heap of dust and lets the gold go.', evidence: 'documented' }] },
-      { id: 'social', label: 'Trust', weight: 3, headline: 'The physician’s oath', points: [{ text: 'The pupil vows not to harm the sick, not to gossip about what he sees in the house, and to work for the patient even at the cost of his own life.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Method', weight: 3, headline: 'Look, ask, conclude', points: [{ text: 'He speaks of three sources: reliable teaching, one’s own observation and inference. And he describes how physicians should debate with each other.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Belief', weight: 2, headline: 'From charm to reason', points: [{ text: 'Mantras and offerings are mentioned too. But the weight lies on treatment by reasoning, yukti.', evidence: 'documented' }] },
-      { id: 'land', label: 'Climate', weight: 2, headline: 'Medicine from the neighbourhood', points: [{ text: 'Dry land, marshland, ordinary land: food and plants are judged by where they come from. In doubt, says the book, ask herdsmen and forest people about plants.', evidence: 'documented' }] },
+      { id: 'political', label: 'Court', weight: 1, headline: 'Physicians of kings', prose: ['There were physicians in the service of the king and with the army. The health of the king was regarded as the safety of the kingdom.', 'According to a Chinese tradition Caraka was a physician at the court of Kaniṣka. But it is not clear whether that Caraka and the one of our book were the same man.'], points: [{ text: 'Physicians attended kings and armies. A Chinese tradition places a physician Caraka at Kaniṣka’s court, but whether it is the same man is unclear.', evidence: 'debated' }] },
+      { id: 'economic', label: 'Fees', weight: 2, headline: 'Healing is not a trade', prose: ['Caraka says that whoever sells treatment like goods lets the gold go and runs after a heap of dust.', 'This does not mean that a physician should never accept money. But he expected that a suffering person should not be regarded merely as a customer. This is just as important today.'], points: [{ text: 'Caraka says: whoever sells treatment like goods chases a heap of dust and lets the gold go.', evidence: 'documented' }] },
+      { id: 'social', label: 'Trust', weight: 3, headline: 'The physician’s oath', prose: ['The pupil had to make a vow. He must not harm the patient, he must not tell others what he sees in the patient’s house, and he must work for the patient even if his own life is in danger.', 'But the vow also contains conditions that we no longer accept. One of them is that the king’s enemies should not be treated. When we take what is good from an old book, we should not hide this.'], points: [{ text: 'The pupil vows not to harm the sick, not to gossip about what he sees in the house, and to work for the patient even at the cost of his own life.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Method', weight: 3, headline: 'Look, ask, conclude', prose: ['How do we know what is true? Caraka speaks of three ways. We learn from reliable people, we observe for ourselves, and we draw conclusions.', 'He also gave rules for discussions between physicians. He seems to have felt that a colleague who points out our mistake is part of the treatment too.'], points: [{ text: 'He speaks of three sources: reliable teaching, one’s own observation and inference. And he describes how physicians should debate with each other.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Belief', weight: 2, headline: 'From charm to reason', prose: ['The book also mentions mantras and offerings. But it lays more weight on yukti, which means treatment that has been carefully thought out.', 'He accepted that faith gives people courage. At the same time he insisted that the cause of the illness must be found.'], points: [{ text: 'Mantras and offerings are mentioned too. But the weight lies on treatment by reasoning, yukti.', evidence: 'documented' }] },
+      { id: 'land', label: 'Climate', weight: 2, headline: 'Medicine from the neighbourhood', prose: ['He distinguished between dry land, marshy land and land that lies between the two. The qualities of food and plants were judged by the place from which they came.', 'If you are in doubt about a plant, says the book, ask the herdsmen and the people who live in the forest. It is touching that such great scholars had this respect for the knowledge of simple people.'], points: [{ text: 'Dry land, marshland, ordinary land: food and plants are judged by where they come from. In doubt, says the book, ask herdsmen and forest people about plants.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Illnesses that charms did not cure', 'Wandering physicians with much experience', 'Teaching handed on from many schools'], idea: 'Look for causes, and treat the person, not only the illness', changed: ['Diagnosis in clear steps', 'Rules for the physician’s conduct', 'A textbook for nearly two thousand years'] },
+    chain: {
+      text: 'There were illnesses that did not yield to mantras, there was the experience of physicians who travelled from village to village, and the teaching of many masters had been collected. A simple but deep idea came out of this. Look for the cause of the illness, and treat the person and not only the disease. Does everything in this book still apply today? No. Rest, suitable food and a clean room are as important as ever, but much has been superseded. For a serious illness we must go to a doctor. And if somebody you know is ill, sit with them for a while. In Caraka’s view the person who cares is also one of the four legs of the treatment.', pressures: ['Illnesses that charms did not cure', 'Wandering physicians with much experience', 'Teaching handed on from many schools'], idea: 'Look for causes, and treat the person, not only the illness', changed: ['Diagnosis in clear steps', 'Rules for the physician’s conduct', 'A textbook for nearly two thousand years'] },
     timeline: {
       title: 'A book of many hands', note: 'When Caraka himself lived is uncertain. Most think of the first two centuries CE.', range: [-600, 2000],
       lives: [
@@ -8834,21 +8861,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'upavedas': {
     hook: 'Hymns alone don’t set a broken leg or roof a house. Something happens in the village: at whose door do you knock?',
+    intro: {
+      title: 'What are the Upavedas?',
+      paras: [
+        'The Vedas give us hymns. But if somebody in the village breaks a leg, a hymn is not enough. A physician is needed. If the roof leaks, we need somebody who knows how to build. If there is to be music at a wedding, we need musicians.',
+        'Tradition gave the name Upaveda to four such branches of knowledge that are useful for life. Āyurveda deals with health, Dhanurveda with the art of war, Gāndharvaveda with music, and Sthāpatyaveda with building.',
+        'These are the skills of people who work with their hands. It says a great deal that they were given a place beside the Veda. On this page we shall see why they received it, and whether they were really honoured so much in everyday life.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'Life asks for more', body: 'Someone has a fever, bandits are coming, the bride’s family wants music, the roof leaks. For this you need people with skill in their hands.' },
-      { figure: 'lineage', label: 'The people', title: 'Craft passed from hand to hand', body: 'Healers, archers, musicians and builders had their own teachers and their own rules long before anyone wrote them down.' },
-      { figure: 'limbs', label: 'The new idea', title: 'A place beside the Veda', body: 'Tradition gave these four a noble name: upaveda, “knowledge beside the Veda”. That meant: this too is worth learning properly.' },
-      { figure: 'roads', label: 'What happened next', title: 'Four roads into the present', body: 'The physician’s book is still studied, rāgas are heard every evening, builders still consult the old measures. Only the bow has become a sport.' },
+      { figure: 'charm', label: 'The problem', title: 'Life asks for more', body: 'Imagine a single day in a village. In one house a child is burning with fever. Bandits have been seen outside the village. There is a wedding in the evening, and the rain has damaged a wall. Each time we knock at a different person’s door. That person needs skill in the hands as much as knowledge from books.' },
+      { figure: 'lineage', label: 'The people', title: 'Craft passed from hand to hand', body: 'Physicians, archers, musicians and builders had their own teachers. A father taught his son, and a master taught his apprentice. This knowledge was passed from hand to hand long before anybody wrote it down.' },
+      { figure: 'limbs', label: 'The new idea', title: 'A place beside the Veda', body: 'Tradition gave these four arts the noble name of Upaveda, which means knowledge that is close to the Veda. The name carried a message. This knowledge too is worth learning properly, and it too has its rules and its teachers.' },
+      { figure: 'roads', label: 'What happened next', title: 'Four roads into the present', body: 'Much of it is still alive. There are colleges of Āyurveda, a rāga is sung somewhere every evening, and the builders of temples still consult the old measurements. Only the bow is no longer seen in war but on the sports ground.' },
     ],
     forces: [
-      { id: 'political', label: 'State', weight: 2, headline: 'Kings needed all four', points: [{ text: 'Physicians for the army, archers, court musicians and builders: the Arthaśāstra has paid posts for such people.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Livelihood', weight: 3, headline: 'A trade feeds a family', points: [{ text: 'Skilled craftsmen worked in guilds and families, and passed the knowledge on within them.', evidence: 'documented' }] },
-      { id: 'social', label: 'Standing', weight: 3, headline: 'Honoured in the book, less so in life', points: [{ text: 'Law-books often gave physicians, actors and craftsmen a low rank. The name “upaveda” speaks a different language.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Experience', weight: 2, headline: 'What works remains', points: [{ text: 'All four live from trying out, measuring and correcting.', evidence: 'inferred' }] },
-      { id: 'ritual', label: 'Veda', weight: 2, headline: 'Sheltered by a great name', points: [{ text: 'Whoever connects his art with the Veda makes it respectable. That is probably one reason for these pairings.', evidence: 'inferred' }] },
-      { id: 'land', label: 'Region', weight: 1, headline: 'Different soil, different methods', points: [{ text: 'Plants, wood, stone and modes of song differ by region. That is why there are many handbooks and not just one.', evidence: 'inferred' }] },
+      { id: 'political', label: 'State', weight: 2, headline: 'Kings needed all four', prose: ['The king needed all four kinds of knowledge. He needed physicians for the army, archers for battle, musicians for the court and builders for the forts.', 'Kauṭilya’s Arthaśāstra even considers the salaries of such people. Ministers alone were not enough to run a kingdom. It needed skilled hands as well.'], points: [{ text: 'Physicians for the army, archers, court musicians and builders: the Arthaśāstra has paid posts for such people.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Livelihood', weight: 3, headline: 'A trade feeds a family', prose: ['A good skill feeds a family. Craftsmen therefore guarded their knowledge within the family or within their guild.', 'This is how it survived for generations. But sometimes the last person who knew a secret died, and the knowledge was lost as well.'], points: [{ text: 'Skilled craftsmen worked in guilds and families, and passed the knowledge on within them.', evidence: 'documented' }] },
+      { id: 'social', label: 'Standing', weight: 3, headline: 'Honoured in the book, less so in life', prose: ['In books these arts were given a noble name. But in real life many law-books assigned a low position to physicians, actors and craftsmen.', 'People needed their work, but they were not ready to sit beside them. Here we may ask ourselves how we treat those who work with their hands today.'], points: [{ text: 'Law-books often gave physicians, actors and craftsmen a low rank. The name “upaveda” speaks a different language.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Experience', weight: 2, headline: 'What works remains', prose: ['All four arts are based on trying things out. When a wall falls down, we know that the measurement was wrong. When an arrow misses, the grip has to be changed.', 'What was useful survived, and what was wrong was given up. Even if people did not call it by that name, this is the scientific way of learning.'], points: [{ text: 'All four live from trying out, measuring and correcting.', evidence: 'inferred' }] },
+      { id: 'ritual', label: 'Veda', weight: 2, headline: 'Sheltered by a great name', prose: ['When an art is connected with the Veda, people respect it more. This may have been one of the reasons for the name.', 'But it also had a good effect. Skilled workers came to feel that their knowledge was sacred, and it was taught with devotion.'], points: [{ text: 'Whoever connects his art with the Veda makes it respectable. That is probably one reason for these pairings.', evidence: 'inferred' }] },
+      { id: 'land', label: 'Region', weight: 1, headline: 'Different soil, different methods', prose: ['Soil, wood, stone and plants differ from region to region. A house in Kerala cannot be built like a house in Rajasthan.', 'One book was therefore not enough for everybody. Many works arose in different places, and each of them contained the experience of its own soil.'], points: [{ text: 'Plants, wood, stone and modes of song differ by region. That is why there are many handbooks and not just one.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['Illness, war, festivals and rain', 'Crafts without a high rank', 'The wish to belong to the Veda'], idea: 'Place practical knowledge beside sacred knowledge', changed: ['Crafts receive textbooks', 'Teachers and pupils over many generations', 'Living traditions in healing, music and building'] },
+    chain: {
+      text: 'Illness, war, festivals and rain made people turn to those who had skill. But such people did not have a high position in society. When their knowledge was placed beside the Veda, it received textbooks and a tradition of teachers and pupils. The old lists do not agree, however, about which Upaveda belongs to which Veda. And why is farming not among the four? There was even a book on farming, called the Kṛṣi-parāśara! Perhaps there was no farmer among those who made the list. Whenever we look at a list, we should also ask what has been left out of it.', pressures: ['Illness, war, festivals and rain', 'Crafts without a high rank', 'The wish to belong to the Veda'], idea: 'Place practical knowledge beside sacred knowledge', changed: ['Crafts receive textbooks', 'Teachers and pupils over many generations', 'Living traditions in healing, music and building'] },
     timeline: {
       title: 'Four arts, many centuries', note: 'The books are younger than the crafts. Each collects much that is older.', range: [-600, 1700],
       lives: [
@@ -8884,21 +8920,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'dhanurveda': {
     hook: 'An army is marching through strange country. Where does the attack come from: ahead, behind, the sides? For each danger there was a different shape.',
+    intro: {
+      title: 'Can there be rules even in war?',
+      paras: [
+        'Dhanurveda is the science of the bow. But it does not only explain how to shoot an arrow. It also deals with how to stand, how to hold the breath, how to arrange an army, and whom one must not attack.',
+        'No separate Dhanurveda from ancient times has survived. We get an idea of it from some chapters of the Agni Purāṇa, from part of the Arthaśāstra and from a few later books.',
+        'War is terrible, and there is no need to glorify it. But it is worth understanding why some people felt that there should be discipline and limits even in war.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'Courage is not enough', body: 'A crowd of brave men loses against a small troop that knows where each man stands. And whoever pulls a bow wrongly hits nothing but his own arm.' },
-      { figure: 'lineage', label: 'The people', title: 'Teachers of the bow', body: 'Droṇa in the Mahābhārata is the best-known of them. The epic also tells of Ekalavya, who as a forest boy was not accepted and had to give his thumb. That question still hurts.' },
-      { figure: 'stage', label: 'The new idea', title: 'Stand, breathe, aim', body: 'The books begin with the feet. How far apart, which knee bent? Only then come grip, draw and aim. First the big target, then the small one, and in the end the moving one.' },
-      { figure: 'roads', label: 'What happened next', title: 'From battlefield to sport', body: 'Gunpowder made the bow superfluous in war. What lives on are kaḷarippayaṟṟu in Kerala, wrestling, malkhamb in Maharashtra, and archery as a sport.' },
+      { figure: 'charm', label: 'The problem', title: 'Courage is not enough', body: 'A crowd of a thousand brave men can lose to a small, disciplined troop, because in the troop everyone knows his place. It is the same with a bow. If the string is drawn in the wrong way, the arrow does not reach the target, and the string strikes the archer’s own arm. Training is therefore as necessary as courage.' },
+      { figure: 'lineage', label: 'The people', title: 'Teachers of the bow', body: 'Droṇa in the Mahābhārata is the most famous teacher of archery. In his story we also meet Ekalavya. He was a boy who lived in the forest, and for this reason he was not accepted as a pupil. He taught himself, and even so he had to give his thumb as a gift to the teacher. This story still disturbs us when we read it, and it should.' },
+      { figure: 'stage', label: 'The new idea', title: 'Stand, breathe, aim', body: 'The books on archery do not begin with the hands but with the feet. How far apart should they be, and which knee should be bent? Only when this has been mastered do the grip, the draw and the aim follow. The pupil first shoots at a large target, then at a small one, and last of all at one that moves. Every art can be learnt step by step in this way.' },
+      { figure: 'roads', label: 'What happened next', title: 'From battlefield to sport', body: 'When guns and cannon arrived, the bow was no longer needed in war. But the tradition of training body and mind has survived in various forms. Among them are kaḷarippayaṟṟu in Kerala, wrestling and mallakhamb in Maharashtra, and the archery competitions of today.' },
     ],
     forces: [
-      { id: 'political', label: 'Kingdoms', weight: 3, headline: 'Rivals on every side', points: [{ text: 'The Arthaśāstra devotes a whole part to battle and formations, and weighs up which arrangement breaks which other.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Resources', weight: 2, headline: 'Horses and elephants cost', points: [{ text: 'An elephant needs years of training and mountains of fodder. Elephant forests were guarded property of the state.', evidence: 'documented' }] },
-      { id: 'social', label: 'Status', weight: 3, headline: 'Who may carry arms?', points: [{ text: 'The books assign the bow above all to warriors. Yet armies also had forest people, guild soldiers and hired men.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Body and material', weight: 2, headline: 'Bamboo, horn and sinew', points: [{ text: 'Composite bows of horn and sinew are strong and short. Megasthenes’ successors describe Indian long-bows as tall as a man.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Discipline', weight: 2, headline: 'Mantra and practice', points: [{ text: 'The bow was honoured, the teacher asked for permission, and an auspicious day chosen.', evidence: 'documented' }] },
-      { id: 'land', label: 'Terrain', weight: 2, headline: 'Plain, forest, river', points: [{ text: 'Chariots need level ground, elephants forest and water. The terrain decides the shape of the army.', evidence: 'documented' }] },
+      { id: 'political', label: 'Kingdoms', weight: 3, headline: 'Rivals on every side', prose: ['There were constant conflicts between many small kingdoms. A king therefore had to maintain a good army.', 'A whole part of the Arthaśāstra is about war. It considers, almost as in a game of chess, which formation can break which other one.'], points: [{ text: 'The Arthaśāstra devotes a whole part to battle and formations, and weighs up which arrangement breaks which other.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Resources', weight: 2, headline: 'Horses and elephants cost', prose: ['Horses and elephants needed enormous quantities of fodder, and it took years to train an elephant.', 'The state therefore guarded the forests where elephants lived. We should not forget that behind every war there is the grain of the farmer and the money of those who pay taxes.'], points: [{ text: 'An elephant needs years of training and mountains of fodder. Elephant forests were guarded property of the state.', evidence: 'documented' }] },
+      { id: 'social', label: 'Status', weight: 3, headline: 'Who may carry arms?', prose: ['The books say that bearing arms is mainly the task of the Kṣatriyas. But real armies also had people from the forests, soldiers from the guilds and paid men.', 'When there is danger, everyone’s courage is welcome. But when peace returns, only a few receive the honour. This is what the story of Ekalavya tells us.'], points: [{ text: 'The books assign the bow above all to warriors. Yet armies also had forest people, guild soldiers and hired men.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Body and material', weight: 2, headline: 'Bamboo, horn and sinew', prose: ['Bows were made by combining bamboo, horn and the sinews of animals. Such a bow was very powerful although it was small.', 'Greek authors describe Indian bows that were as tall as a man. When they were used, one end had to rest on the ground. The craftsman who knew how far each wood would bend was as important as the warrior.'], points: [{ text: 'Composite bows of horn and sinew are strong and short. Megasthenes’ successors describe Indian long-bows as tall as a man.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Discipline', weight: 2, headline: 'Mantra and practice', prose: ['Before the training began, people chose an auspicious day, worshipped the bow and asked for the teacher’s permission.', 'We still worship weapons and tools at Dasarā. This reminds us that a thing that has great power should be handled with responsibility.'], points: [{ text: 'The bow was honoured, the teacher asked for permission, and an auspicious day chosen.', evidence: 'documented' }] },
+      { id: 'land', label: 'Terrain', weight: 2, headline: 'Plain, forest, river', prose: ['Chariots need level ground, while elephants need forest and water. Different kinds of troops are useful on a river bank, in the mountains and on the plain.', 'Remember how the small army of Shivaji Maharaj held out against large forces in the Sahyādri. In war it matters a great deal whose side the land is on.'], points: [{ text: 'Chariots need level ground, elephants forest and water. The terrain decides the shape of the army.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Many small kingdoms at war', 'Weapons that need long practice', 'Mixed armies of foot, horse, chariot and elephant'], idea: 'Teach fighting step by step, like a language: stance, grip, target, formation', changed: ['Textbooks for bow and sword', 'Formations with names', 'Rules about whom one must not kill'] },
+    chain: {
+      text: 'Many kingdoms were fighting one another, weapons required long practice, and armies consisted of foot soldiers, horsemen, chariots and elephants. Fighting therefore became a skill that was taught step by step, like a language. Rules came with it as well. Nobody should strike a person who is unarmed, asleep or running away. But were these rules kept? In the Mahābhārata itself they are broken one after another. Perhaps this is why that work does not end with the joy of victory. Even to those who win the war, it seems empty in the end.', pressures: ['Many small kingdoms at war', 'Weapons that need long practice', 'Mixed armies of foot, horse, chariot and elephant'], idea: 'Teach fighting step by step, like a language: stance, grip, target, formation', changed: ['Textbooks for bow and sword', 'Formations with names', 'Rules about whom one must not kill'] },
     timeline: {
       title: 'The long life of the bow', note: 'An ancient Dhanurveda has not survived. What we have are chapters in other works, and late handbooks.', range: [-1300, 2000],
       lives: [
@@ -8934,21 +8979,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'gandharvaveda': {
     hook: 'Sa, Ri, Ga, Ma, Pa, Dha, Ni. Between them the old masters heard twenty-two tiny steps. Turn up the sound and tap a note.',
+    intro: {
+      title: 'Where does Sa Re Ga Ma come from?',
+      paras: [
+        'Sa, Re, Ga, Ma, Pa, Dha, Ni. Even people who have never studied music know these seven notes. But how many places are there between them? Bharata listened carefully and said that there are twenty-two. These tiny steps are called śrutis.',
+        'Gāndharvaveda is the science of music. No separate old book of this name has been found. But the knowledge has been preserved in works such as the Nāṭyaśāstra and the Saṅgīta-ratnākara.',
+        'Music fades away in the air. How did people measure it at a time when sounds could not be recorded? And how did they hand it down for so long? This is what we shall see on this page.',
+      ],
+    },
     story: [
-      { figure: 'charm', label: 'The problem', title: 'A song without paper', body: 'A voice rises, and the next moment it is gone. How do you describe a note to someone who hasn’t heard it? And how does he know whether he is singing it right?' },
-      { figure: 'lineage', label: 'The people', title: 'Bharata and Śārṅgadeva', body: 'The Nāṭyaśāstra devotes several chapters to music, because no play was without it. A thousand years later Śārṅgadeva, an accountant at the Yādava court in Devagiri, wrote the Saṅgīta-ratnākara.' },
-      { figure: 'lute', label: 'The new idea', title: 'Two vīṇās, one test', body: 'Bharata suggests: tune two vīṇās exactly alike. Lower one step by step and compare with the other. The ear is the measuring instrument! That is how he arrives at twenty-two.' },
-      { figure: 'roads', label: 'What happened next', title: 'From temple to radio', body: 'Later the paths divided into Hindustani and Carnatic music. The old scales are no longer sung as they were, but Sa Ri Ga Ma is what every child still begins with.' },
+      { figure: 'charm', label: 'The problem', title: 'A song without paper', body: 'Somebody sings a beautiful note, and a moment later it is gone. How can we describe it to a person who was not there? It is not enough to say “a little higher” or “a little lower”. Learners too need something to hold on to, so that they know whether they are singing correctly.' },
+      { figure: 'lineage', label: 'The people', title: 'Bharata and Śārṅgadeva', body: 'The Nāṭyaśāstra has several chapters on music, because no play was performed without it. About a thousand years later Śārṅgadeva wrote a great work called the Saṅgīta-ratnākara. He was an official in charge of accounts at the court of the Yādavas of Devagiri. We may imagine that he spent his days with numbers and his evenings with music.' },
+      { figure: 'lute', label: 'The new idea', title: 'Two vīṇās, one test', body: 'Bharata describes a simple experiment. Take two vīṇās and tune them exactly alike. Leave one of them as it is, and lower the other little by little. Each time, listen to which notes agree with each other. He had no instrument for measuring, and the ear was his scale. This experiment gave him the twenty-two śrutis.' },
+      { figure: 'roads', label: 'What happened next', title: 'From temple to radio', body: 'Later Indian music took two paths, Hindustani in the north and Carnatic in the south. The old scales are no longer sung in the same way. But whenever a child sits down to learn singing, the lesson still begins with Sa Re Ga Ma.' },
     ],
     forces: [
-      { id: 'political', label: 'Court', weight: 3, headline: 'Patrons with an ear', points: [{ text: 'Śārṅgadeva served King Siṅghaṇa in Devagiri, near today’s Chhatrapati Sambhajinagar.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Livelihood', weight: 2, headline: 'Musicians needed patrons', points: [{ text: 'Courts, temples and festivals paid singers and dancers. Inscriptions name them and their land.', evidence: 'documented' }] },
-      { id: 'social', label: 'Standing', weight: 2, headline: 'Loved and looked down upon', points: [{ text: 'The song was praised, the singer often despised. Women of music families bore this most of all.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Hearing', weight: 3, headline: 'Measuring with the ear', points: [{ text: 'How far apart are two notes? Without instruments for frequency Bharata found a method that can be repeated.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Sāmaveda', weight: 2, headline: 'Song in the sacrifice', points: [{ text: 'Bharata says that song came from the Sāmaveda. The melodies of the Sāman are the oldest of which we know anything.', evidence: 'documented' }] },
-      { id: 'land', label: 'Region', weight: 2, headline: 'Mārga and deśī', points: [{ text: 'Beside the old, strict music the books place deśī: what people in each region sing for their own delight.', evidence: 'documented' }] },
+      { id: 'political', label: 'Court', weight: 3, headline: 'Patrons with an ear', prose: ['Śārṅgadeva was in the service of King Siṅghaṇa of Devagiri, which is near today’s Chhatrapati Sambhajinagar.', 'The grandson of the mathematician Bhāskara was at the court of the same king. Music and mathematics flourished together at one court, and Maharashtra can certainly be proud of this.'], points: [{ text: 'Śārṅgadeva served King Siṅghaṇa in Devagiri, near today’s Chhatrapati Sambhajinagar.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Livelihood', weight: 2, headline: 'Musicians needed patrons', prose: ['Singers, musicians and dancers found work with kings, in temples and at festivals. Inscriptions record their names and the land that they received.', 'Art needs people who enjoy it, but artists also need food. When support comes to an end, a beautiful tradition can disappear within one generation.'], points: [{ text: 'Courts, temples and festivals paid singers and dancers. Inscriptions name them and their land.', evidence: 'documented' }] },
+      { id: 'social', label: 'Standing', weight: 2, headline: 'Loved and looked down upon', prose: ['People loved songs, but they often looked down on those who sang them. The women of the families of singers and dancers suffered most from this.', 'Many of the beautiful compositions that we hear today were preserved by them. The history of Indian music is not complete unless we mention them.'], points: [{ text: 'The song was praised, the singer often despised. Women of music families bore this most of all.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Hearing', weight: 3, headline: 'Measuring with the ear', prose: ['Today we have instruments that measure the distance between two notes. Bharata did not have them. Yet he gave a method that anybody can repeat.', 'An experiment should be described in such a way that others can check it. This is a rule of science, and here we find it in music.'], points: [{ text: 'How far apart are two notes? Without instruments for frequency Bharata found a method that can be repeated.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Sāmaveda', weight: 2, headline: 'Song in the sacrifice', prose: ['Bharata says that song was taken from the Sāmaveda. The mantras of the Sāmaveda are not merely recited but sung.', 'They are the oldest melodies of India of which we know anything. Notes that were sung for the gods later reached the theatre and the court as well.'], points: [{ text: 'Bharata says that song came from the Sāmaveda. The melodies of the Sāman are the oldest of which we know anything.', evidence: 'documented' }] },
+      { id: 'land', label: 'Region', weight: 2, headline: 'Mārga and deśī', prose: ['The books distinguish two kinds of music. The old music with strict rules is called mārga, and what the people of each region sing for their own pleasure is called deśī.', 'Even great scholars gave the songs of the people a place in their books. The names of many rāgas still remind us of a region.'], points: [{ text: 'Beside the old, strict music the books place deśī: what people in each region sing for their own delight.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Notes that fade away', 'Theatre that needs moods', 'Songs from many regions'], idea: 'Listen closely, name the steps, and say how they are combined', changed: ['Seven names that everyone knows', 'Rāga and tāla as a common language', 'Two great living traditions of music'] },
+    chain: {
+      text: 'Notes faded away, the theatre needed different moods, and every region had its own songs. People therefore began to listen carefully, to give names to the steps, and to describe how they can be combined. Are there really exactly twenty-two śrutis in an octave? It is still disputed whether they were all equal. Singers do not count them, for their voice glides gently from one place to another. Listen to a rāga this evening and pay attention to the space between two notes. It is there that the real magic of Indian music lies.', pressures: ['Notes that fade away', 'Theatre that needs moods', 'Songs from many regions'], idea: 'Listen closely, name the steps, and say how they are combined', changed: ['Seven names that everyone knows', 'Rāga and tāla as a common language', 'Two great living traditions of music'] },
     timeline: {
       title: 'Listening through the ages', note: 'The dates of the early books are estimates.', range: [-1200, 2000],
       lives: [
