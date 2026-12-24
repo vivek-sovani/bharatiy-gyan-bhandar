@@ -103,7 +103,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
                 <div className="ord" style={{ marginBottom: '0.5rem' }}>
                   <span>№ {String(i + 1).padStart(2, '0')}</span>
                 </div>
-                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
+                <h4 aria-level={3} style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
                   {text.name}
                 </h4>
                 <div className="byline" style={{ fontSize: '0.85rem', color: 'var(--maroon)', margin: '0.2rem 0 0.5rem 0' }}>
@@ -198,7 +198,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4>{lang === 'mr' ? 'इतर पुराणे पहा' : 'Explore Other Purāṇa Groups'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर पुराणे पहा' : 'Explore Other Purāṇa Groups'}</h4>
           <div className="see-grid">
             {otherPuranaGroups.map((p) => (
               <Link key={p.id} className="see-link" href={`/puranas/${p.id}/`}>

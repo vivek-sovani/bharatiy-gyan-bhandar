@@ -110,7 +110,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Ṛgveda (with ṛta)',
         href: '/vedas/',
         explainer:
-          'In the Ṛgveda, satya appears most characteristically beside ṛta — "ṛtaṃ ca satyaṃ ca" (cosmic order and truth) is a recurring pairing in hymns invoking the great order of things. Satya here is the moral and verbal face of ṛta: while ṛta is the objective cosmic regularity, satya is the truthful speech and action that aligns the human person with it. To speak satya is not merely to state facts but to be in accord with the real order of things — a mode of participation in the cosmic. False speech (anṛta) is not merely wrong but a transgression against the order of the world itself.',
+          'In the Ṛgveda, satya appears most characteristically beside ṛta — "ṛtaṃ ca satyaṃ ca" (cosmic order and truth) opens a hymn of the tenth book (Ṛgveda X.190), which says that both were born of kindled heat (tapas) before the rest of the world. Satya here is the moral and verbal face of ṛta: while ṛta is the objective cosmic regularity, satya is the truthful speech and action that aligns the human person with it. To speak satya is not merely to state facts but to be in accord with the real order of things — a mode of participation in the cosmic. False speech (anṛta) is not merely wrong but a transgression against the order of the world itself.',
       },
       references: [
         {
@@ -202,7 +202,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads',
         href: '/upanishads/',
         explainer:
-          'The Bṛhadāraṇyaka is the primary locus. Yājñavalkya, instructing his wife Maitreyī, strips away everything the self is not — body, breath, mind — until what remains is the pure witness who cannot itself be known as an object, and declares "ahaṃ brahmāsmi" — I am brahman. The Chāndogya gives the complementary approach: Uddālaka Āruṇi shows his son Śvetaketu, through examples of salt dissolved in water and the seed within a fig, that the subtle ātman pervades all things — and "tat tvam asi," that art thou. The Kaṭha Upaniṣad dramatises the teaching as Death (Yama) instructing Naciketa: the ātman is "subtler than the subtle, greater than the great," and it cannot be reached by learning or sharp intellect alone — only by the grace of what it itself is.',
+          'The Bṛhadāraṇyaka is the primary locus. Yājñavalkya, instructing his wife Maitreyī, strips away everything the self is not — body, breath, mind — until what remains is the pure witness who cannot itself be known as an object. The saying "ahaṃ brahmāsmi" — I am brahman — comes in an earlier chapter of the same Upaniṣad (1.4.10), not in this dialogue. The Chāndogya gives the complementary approach: Uddālaka Āruṇi shows his son Śvetaketu, through examples of salt dissolved in water and the seed within a fig, that the subtle ātman pervades all things — and "tat tvam asi," that art thou. The Kaṭha Upaniṣad dramatises the teaching as Death (Yama) instructing Naciketa: the ātman is "subtler than the subtle, greater than the great," and it cannot be reached by learning or sharp intellect alone — it is won only by the one whom it chooses.',
       },
       references: [
         {
@@ -248,14 +248,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads (Śvetāśvatara)',
         href: '/upanishads/',
         explainer:
-          'The Śvetāśvatara Upaniṣad is the first text to use māyā in a philosophically systematic way. It declares "māyāṃ tu prakṛtiṃ vidyāt māyinaṃ tu maheśvaram" — know that prakṛti is māyā, and the lord is the possessor of māyā. Here māyā is the creative power of the supreme deity through which the world of appearance arises; it is not yet the full Advaita concept, but the crucial move is made: māyā links the supreme deity to the produced world, making the world neither fully real nor simply non-existent. Earlier Upaniṣads use māyā in the simpler sense of "magic" or "creative power" — it is the Śvetāśvatara that begins the technical transformation.',
+          'The Śvetāśvatara Upaniṣad is the first text to use māyā in a philosophically systematic way. It declares "māyāṃ tu prakṛtiṃ vidyāt māyinaṃ tu maheśvaram" — know that prakṛti is māyā, and the lord is the possessor of māyā. Here māyā is the creative power of the supreme deity through which the world arises; it is not yet the full Advaita concept, but the crucial move is made: māyā links the supreme deity to the produced world. The idea that the world is neither fully real nor simply non-existent belongs to later Advaita. Earlier Upaniṣads use māyā in the simpler sense of "magic" or "creative power" — it is the Śvetāśvatara that begins the technical transformation.',
       },
       references: [
         {
           label: 'Darśanas (Advaita Vedānta)',
           href: '/darshanas/',
           explainer:
-            'Śaṅkara\'s Advaita gives māyā its definitive philosophical treatment. Māyā is the power by which brahman appears as the manifold world of names and forms — not a second reality alongside brahman, but brahman\'s inexplicable appearance-making capacity. Its two functions are āvaraṇa (veiling the real — concealing the knowledge that brahman alone is) and vikṣepa (projection — superimposing the apparent world on the undivided ground). The classic illustration is the rope mistaken for a snake in dim light: the snake has no independent existence, yet the fear it generates is experienced as fully real. The world stands to brahman as the snake to the rope — empirically real (vyāvahārika), not ultimately so (pāramārthika). Māyā is the hinge that allows Advaita to hold both levels of truth simultaneously without collapsing into either nihilism or naive realism.',
+            'Advaita Vedānta gives māyā its fullest philosophical treatment; Śaṅkara himself speaks more often of avidyā (ignorance). Māyā is the power by which brahman appears as the manifold world of names and forms — not a second reality alongside brahman, but brahman\'s inexplicable appearance-making capacity. Later Advaita teachers describe two functions: āvaraṇa (veiling the real — concealing the knowledge that brahman alone is) and vikṣepa (projection — superimposing the apparent world on the undivided ground). The classic illustration is the rope mistaken for a snake in dim light: the snake has no independent existence, yet the fear it generates is experienced as fully real. The world stands to brahman as the snake to the rope — empirically real (vyāvahārika), not ultimately so (pāramārthika). Māyā is the hinge that allows Advaita to hold both levels of truth simultaneously without collapsing into either nihilism or naive realism.',
         },
       ],
     },
@@ -290,7 +290,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Vedas (ṛta → dharman)',
         href: '/vedas/',
         explainer:
-          'In the Ṛgveda the word dharman (neuter) appears as an adjective meaning "supporting" or "holding in place" — the sustaining-function associated with the great gods, especially Varuṇa and Mitra. The later Vedic literature (Brāhmaṇas, Āraṇyakas) begins to shift toward dharma as a noun denoting right ritual order and correct religious procedure. The conceptual move is precise: the word inherits the content of ṛta — the order that upholds both nature and society — and applies it specifically to human obligation. By the time of the Dharma Sūtras, dharma has settled into its classical range: what one ought to do as a member of a particular community, station and stage of life.',
+          'In the Ṛgveda the word dharman (neuter) is a noun meaning "support" or "that which holds in place" — the sustaining-function associated with the great gods, especially Varuṇa and Mitra. The later Vedic literature (Brāhmaṇas, Āraṇyakas) begins to use it for right ritual order and correct religious procedure. The conceptual move is precise: the word inherits the content of ṛta — the order that upholds both nature and society — and applies it specifically to human obligation. By the time of the Dharma Sūtras, dharma has settled into its classical range: what one ought to do as a member of a particular community, station and stage of life.',
       },
       references: [
         {
@@ -336,7 +336,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads (Bṛhadāraṇyaka)',
         href: '/upanishads/',
         explainer:
-          'The Bṛhadāraṇyaka Upaniṣad gives karma its first systematic statement. Yājñavalkya teaches: "as one acts, as one conducts oneself, so one becomes — the doer of good becomes good, the doer of evil becomes evil." This moral principle is then joined to rebirth: the self travels after death by a path determined by the residue of its deeds — those of good conduct rise to good births, those of harmful conduct to bad ones. The Chāndogya Upaniṣad develops the same link through a different image: pleasant conduct leads to a pleasant womb (a brahmin\'s, kṣatriya\'s or vaiśya\'s), foul conduct to a foul womb. Here, for the first time, karma and rebirth are explicitly connected into the single mechanism that will define Indian soteriology.',
+          'The Bṛhadāraṇyaka Upaniṣad gives one of the earliest clear statements of karma. Yājñavalkya teaches: "as one acts, as one conducts oneself, so one becomes — the doer of good becomes good, the doer of evil becomes evil." This moral principle is then joined to rebirth: the self travels after death by a path determined by the residue of its deeds — those of good conduct rise to good births, those of harmful conduct to bad ones. The Chāndogya Upaniṣad develops the same link through a different image: pleasant conduct leads to a pleasant womb (a brahmin\'s, kṣatriya\'s or vaiśya\'s), foul conduct to a foul womb (a dog\'s, a pig\'s or a caṇḍāla\'s) — a passage that plainly reflects the birth-based hierarchy of its time. These are among the earliest texts in which karma and rebirth are explicitly connected into the single mechanism that will define Indian soteriology.',
       },
       references: [
         {
@@ -388,7 +388,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas · Dharma-śāstra',
         href: '/darshanas/',
         explainer:
-          'The puruṣārtha framework does not appear fully formed in any single foundational text — it crystallises gradually across the Dharma Sūtras and Dharma Śāstras. The Āpastamba Dharma Sūtra already codifies the relation between dharma, artha and kāma; Kauṭilya\'s Arthaśāstra presupposes the framework when it insists on the legitimacy of artha and kāma within dharma. The term puruṣārtha ("the proper aim of the person") emerges as the tradition reflects on what a human life is for and finds not one answer but four, held in ordered relationship. By the time of Manu\'s Dharmaśāstra, the fourfold scheme is treated as foundational common ground, not a contested position.',
+          'The puruṣārtha framework does not appear fully formed in any single foundational text — it crystallises gradually across the Dharma Sūtras and Dharma Śāstras. The Āpastamba Dharma Sūtra already codifies the relation between dharma, artha and kāma; Kauṭilya\'s Arthaśāstra discusses the same three and gives the first place to artha. The term puruṣārtha ("the proper aim of the person") emerges as the tradition reflects on what a human life is for and finds more than one answer. The older texts, Manu and the Arthaśāstra included, usually speak of a group of three (trivarga: dharma, artha and kāma); mokṣa was joined to them as the fourth aim over time.',
       },
       references: [
         {
@@ -430,7 +430,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads (Bṛhadāraṇyaka)',
         href: '/upanishads/',
         explainer:
-          'Saṃsāra as a doctrine first receives systematic treatment in the Bṛhadāraṇyaka Upaniṣad. Yājñavalkya teaches the "two paths" after death: those with full knowledge travel the path of the gods (devayāna) to brahman and do not return; those who perform only ritual action go by the path of the ancestors (pitṛyāna) to the lunar world, exhaust their merit and return to earth to be reborn. The Chāndogya Upaniṣad develops this into a complete rebirth account: the soul returns through rain, enters the food chain, passes from male to female, and is born again — and the quality of that rebirth is determined by the conduct of the previous life. The key move: the beginningless cycle is made morally intelligible, its turning-mechanism identified as karma.',
+          'Saṃsāra as a doctrine receives one of its earliest full treatments in the Bṛhadāraṇyaka Upaniṣad. King Pravāhaṇa Jaivali teaches Uddālaka Āruṇi the "two paths" after death: those with full knowledge travel the path of the gods (devayāna) to brahman and do not return; those who perform only ritual action go by the path of the ancestors (pitṛyāna) to the lunar world, exhaust their merit and return to earth to be reborn. The Chāndogya Upaniṣad tells the same teaching in more detail: the soul returns through rain, enters the food chain, passes from male to female, and is born again — and the quality of that rebirth is determined by the conduct of the previous life. The key move: the beginningless cycle is made morally intelligible, its turning-mechanism identified as karma.',
       },
       references: [
         {
@@ -443,7 +443,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Itihāsa (Bhagavad-Gītā)',
           href: '/itihasa/',
           explainer:
-            'The Gītā treats saṃsāra not as an abstract metaphysical backdrop but as the immediate stakes of every moment of consciousness. In chapter 8, Kṛṣṇa describes the two paths — the path of no return (through brahman) and the path of return (the cycle) — framing the entire spiritual enterprise as a fork that one\'s final thought at death determines. In chapter 9, he describes how those devoted to lesser goals return to them after death and thus to rebirth; only those who remember him at the moment of death reach him and do not return. Saṃsāra is thus not an impersonal mechanism but a direct consequence of what the practitioner truly loves — and can be broken by a shift in that deepest devotion.',
+            'The Gītā treats saṃsāra not as an abstract metaphysical backdrop but as the immediate stakes of every moment of consciousness. In chapter 8, Kṛṣṇa describes the two paths — the path of no return (through brahman) and the path of return (the cycle). The same chapter says that a person goes to whatever they remember at the moment of death, and that those who remember him reach him. In chapter 9, he says that those who worship the gods go to the gods, and those who worship him come to him. Saṃsāra is thus not an impersonal mechanism but a direct consequence of what the practitioner truly loves — and can be broken by a shift in that deepest devotion.',
         },
       ],
     },
@@ -476,7 +476,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads',
         href: '/upanishads/',
         explainer:
-          'Mokṣa as a named concept crystallises in the later Upaniṣads, but its content is established earlier. Yājñavalkya teaches Janaka in the Bṛhadāraṇyaka that the self, when fully known, is not born again — the doctrine in substance, before the canonical term arrives. The Kaṭha Upaniṣad names the goal as "mukti" and describes the liberated soul as freed from the mouth of death itself. The Muṇḍaka states it most compactly: "the knower of brahman becomes brahman" — liberation is not a reward for knowing but the very act of knowing, because what one truly is was never bound. By the time of the Gītā, mokṣa is the established fourth and highest puruṣārtha — the aim that gives the other three their final meaning.',
+          'Mokṣa as a named concept crystallises in the later Upaniṣads, but its content is established earlier. Yājñavalkya teaches Janaka in the Bṛhadāraṇyaka that the self, when fully known, is not born again — the doctrine in substance, before the canonical term arrives. The Kaṭha Upaniṣad describes the one who knows the self as freed from the mouth of death itself. The Muṇḍaka states it most compactly: "the knower of brahman becomes brahman" — liberation is not a reward for knowing but the very act of knowing, because what one truly is was never bound. The word mokṣa itself appears in the Śvetāśvatara Upaniṣad; its place as the fourth puruṣārtha, beside dharma, artha and kāma, became standard later.',
       },
       references: [
         {
@@ -535,7 +535,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Itihāsa (Bhagavad-Gītā)',
           href: '/itihasa/',
           explainer:
-            'The Gītā broadens the meaning of yoga decisively. Kṛṣṇa uses the word not for one specific technique but for any disciplined path walked with full inner commitment: karma-yoga (the yoga of action without attachment), jñāna-yoga (the yoga of liberating knowledge) and bhakti-yoga (the yoga of devotion). Chapter 6 describes the practice of meditation — sitting still, mind steadied on the self, breath controlled, neither too tense nor too slack — in terms that echo Patañjali without adopting his full system. Kṛṣṇa\'s culminating statement reorients the entire tradition: "a yogi is greater than the ascetic, greater than the man of knowledge, greater than the man of ritual action — therefore be a yogi." The Gītā moves yoga from the renunciant\'s forest to the centre of ordinary engaged life.',
+            'The Gītā broadens the meaning of yoga decisively. Kṛṣṇa uses the word not for one specific technique but for any disciplined path walked with full inner commitment: karma-yoga (the yoga of action without attachment), jñāna-yoga (the yoga of liberating knowledge) and bhakti-yoga (the yoga of devotion). Chapter 6 describes the practice of meditation — sitting still, mind steadied on the self, breath controlled, neither too tense nor too slack — in terms close to those of the Yoga Sūtras, which many scholars date later than the Gītā. Kṛṣṇa\'s culminating statement reorients the entire tradition: "a yogi is greater than the ascetic, greater than the man of knowledge, greater than the man of ritual action — therefore be a yogi." The Gītā moves yoga from the renunciant\'s forest to the centre of ordinary engaged life.',
         },
       ],
     },
@@ -558,8 +558,8 @@ export const CONCEPTS: Concept[] = [
         'Tapas — from the root tap, to heat or to burn — names the heat generated by rigorous self-discipline: voluntary privation, bodily restraint, prolonged silence, exposure to extremes of heat and cold, fasting and sustained concentration. From the earliest Vedic hymns through the Yoga Sūtras to the Purāṇas, tapas is both the method of purification and a concentrated power that the ascetic accumulates and deploys.',
       aspects: [
         'Cosmological tapas: the Ṛgveda and Atharvaveda describe primordial heat (tapas) as the force by which the Creator brought the universe into being — the cosmos itself is the fruit of divine austerity. Ascetics who practise tapas are, in this vision, recapitulating the creative act.',
-        'Purificatory tapas: the Yoga Sūtras list tapas first among the niyamas (personal observances): "svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ" — tapas, self-study, and surrender to Īśvara constitute kriyā-yoga. Tapas is the first move because it burns away (kṣaya) the impurities that cloud perception.',
-        'The tradition carefully regulates tapas: the Gītā warns against "torturing the elements of the body" out of pride — tāmasa tapas driven by egoism or desire to harm others is condemned. Sāttvika tapas is disciplined, purposeful and non-violent toward the self.',
+        'Purificatory tapas: the Yoga Sūtras list tapas third among the five niyamas (personal observances), and separately say: "tapaḥ-svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ" — tapas, self-study, and surrender to Īśvara constitute kriyā-yoga. Tapas burns away (kṣaya) the impurities that cloud perception.',
+        'The tradition carefully regulates tapas: the Gītā warns against "torturing the elements of the body" out of pride. It calls tapas done for show rājasa, and tapas done by tormenting oneself or to harm others tāmasa. Sāttvika tapas is disciplined, purposeful and non-violent toward the self.',
       ],
       significance:
         'Tapas is the tradition\'s answer to the question of how transformation is possible. Knowledge alone, without the willingness to undergo something — to restrict, to endure, to burn away habit — remains theoretical. Tapas is the somatic and volitional dimension of every path: even jñāna-yoga requires the tapas of sustained, undistracted attention. It also represents the tradition\'s honest acknowledgement that the path is hard, that the instrument (body-mind) requires preparation, and that some things cannot be understood without first being lived.',
@@ -567,7 +567,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Ṛgveda & Atharvaveda',
         href: '/vedas/',
         explainer:
-          'Tapas appears in the Ṛgveda already as a power associated with ṛṣis and cosmic creation. The famous Nāsadīya Sūkta (Ṛgveda X.129) describes the One that breathed without breath in the primordial darkness, and how "that which became was born through the power of tapas." The Atharvaveda extends this: the cosmic brahman itself is born of tapas. The figure of the long-haired munis (Ṛgveda X.136) who "ride the wind" and endure heat and cold suggests an early ascetic practice contemporaneous with the sacrificial religion. By the time of the Upaniṣads and the forest traditions, tapas had become the central practice of those seeking liberation outside the Vedic sacrificial framework.',
+          'Tapas appears in the Ṛgveda already as a power associated with ṛṣis and cosmic creation. The famous Nāsadīya Sūkta (Ṛgveda X.129) describes the One that breathed without breath in the primordial darkness, and how that One "was born through the power of tapas." The Atharvaveda also speaks of creation arising from tapas. The figure of the long-haired munis (Ṛgveda X.136) who "ride the wind" suggests an early ascetic practice contemporaneous with the sacrificial religion. By the time of the Upaniṣads and the forest traditions, tapas had become the central practice of those seeking liberation outside the Vedic sacrificial framework.',
       },
       references: [
         {
@@ -598,7 +598,7 @@ export const CONCEPTS: Concept[] = [
       aspects: [
         'Avidyā (ignorance of the true nature of the self) is the root of all five kleśas: without the misidentification of ātman with what is not-self, the others cannot arise. The other four are all elaborations of what avidyā generates.',
         'The kleśas operate in four modes of intensity: dormant (prasuptas), attenuated (tanus, as in the advanced practitioner whose kleśas are thinning), interrupted (vicchinna, temporarily suppressed), and fully active (udāra). Yoga aims at the attenuated or destroyed state, not merely the interrupted one.',
-        'The antidote is specific: tapas, svādhyāya and Īśvara-praṇidhāna thin (tanukaroti) the kleśas; the higher samādhis burn them entirely (dagdhavīja — "seeds scorched"). The liberated person acts in the world with kleśas reduced to inert seeds that cannot germinate.',
+        'The antidote is specific: tapas, svādhyāya and Īśvara-praṇidhāna thin the kleśas (tanūkaraṇa, II.2); the commentators say that discriminating insight then leaves them like scorched seeds (dagdhabīja). The liberated person acts in the world with kleśas reduced to inert seeds that cannot germinate.',
       ],
       significance:
         'The kleśa doctrine is yoga psychology\'s precise diagnosis of what binds: not sin in a moral sense, not the body itself, but five identifiable cognitive-affective structures that distort perception and generate the reactive patterns that drive karma. This makes liberation a therapeutic project as much as a metaphysical one — a systematic dismantling of identifiable distortions, not a vague aspiration toward transcendence. It also explains why the path is gradual: kleśas operate at different depths, and the deeper ones (avidyā, abhiniveśa) can only be reached after the grosser ones are thinned.',
@@ -648,7 +648,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Sāṅkhya (Sāṅkhya Kārikā)',
         href: '/darshanas/',
         explainer:
-          'The puruṣa–prakṛti dualism is the foundational teaching of the Sāṅkhya darśana, and its earliest systematic exposition is the Sāṅkhya Kārikā of Īśvarakṛṣṇa. Its opening verse states the project: to overcome the three kinds of suffering (ādhyātmika, ādhibhautika and ādhidaivika — internal, external and cosmic). Its answer is discriminative knowledge (viveka-khyāti): seeing clearly that puruṣa, pure witnessing consciousness, is not prakṛti. The Kārikā then unfolds the twenty-five tattvas (principles of existence): from avyakta (unmanifest prakṛti), through buddhi, ahaṃkāra, the eleven sense-faculties, five subtle essences (tanmātras) and five gross elements — all of it the self-evolution of prakṛti, with puruṣa standing entirely apart as silent witness throughout.',
+          'The puruṣa–prakṛti dualism is the foundational teaching of the Sāṅkhya darśana, and its earliest surviving systematic exposition is the Sāṅkhya Kārikā of Īśvarakṛṣṇa. Its opening verse states the project: to overcome the three kinds of suffering (ādhyātmika, ādhibhautika and ādhidaivika — from one\'s own body and mind, from other beings, and from divine or natural forces). Its answer is discriminative knowledge of the manifest, the unmanifest and the knower: seeing clearly that puruṣa, pure witnessing consciousness, is not prakṛti. The Kārikā then unfolds the twenty-five tattvas (principles of existence): from avyakta (unmanifest prakṛti), through buddhi, ahaṃkāra, the eleven sense-faculties, five subtle essences (tanmātras) and five gross elements — all of it the self-evolution of prakṛti, with puruṣa standing entirely apart as silent witness throughout.',
       },
       references: [
         {
@@ -701,7 +701,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Upavedas (Āyurveda)',
           href: '/upavedas/',
           explainer:
-            'Āyurveda takes the guṇa framework and applies it as the practical foundation of medicine and dietetics. The three doṣas are constituted by guṇa-combinations operating through the five elements: pitta is predominantly rajasic (hot, sharp, penetrating), vāta involves rajas and tamas (light, mobile, dry), kapha is predominantly sattvic-tamasic (heavy, slow, stable). Food, herbs, seasons and activities are classified by their guṇa-effects on the body-mind system. A practitioner aims to maintain the guṇa-balance appropriate to the patient\'s constitution. The guṇa framework thus travels directly from Sāṅkhya metaphysics into clinical medicine.',
+            'In Āyurveda, vāta, pitta and kapha are the three doṣas of the body, while rajas and tamas are named as the doṣas of the mind; sattva is the mind\'s healthy state. Later texts such as the Śārṅgadhara Saṃhitā also link the bodily doṣas to the guṇas: rajas predominates in vāta, sattva in pitta and tamas in kapha. In judging food and medicines, however, physicians work mainly with a different set of twenty guṇas, meaning properties such as heavy and light, cold and hot.',
         },
       ],
     },
@@ -734,7 +734,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Taittirīya Upaniṣad · Sāṅkhya Kārikā',
         href: '/upanishads/',
         explainer:
-          'The five-element analysis first appears as cosmology in the Taittirīya Upaniṣad, which describes a cascade from subtlest to most gross: from ākāśa (ether/space) arises vāyu (air), from vāyu arises agni (fire/heat), from agni arises āpas (water), from āpas arises pṛthvī (earth). The Taittirīya also names the outermost sheath of the self the annamaya kośa — "made of food" — implying that the physical body is constituted by the gross elements of the material world. The Sāṅkhya Kārikā systematises this fully: the five gross elements evolve from five subtle essences (tanmātras — sound, touch, form, taste, smell), which in turn evolve from the cosmic ego (ahaṃkāra), locating the elements precisely within the twenty-five-tattva cosmological framework.',
+          'One of the earliest accounts of the five elements is in the Taittirīya Upaniṣad, which describes a cascade from subtlest to most gross: from the self (ātman) arises ākāśa (ether/space), from ākāśa arises vāyu (air), from vāyu arises agni (fire/heat), from agni arises āpas (water), from āpas arises pṛthvī (earth). The Taittirīya also names the outermost sheath of the self the annamaya kośa — "made of food" — implying that the physical body is constituted by the gross elements of the material world. The Sāṅkhya Kārikā systematises this fully: the five gross elements evolve from five subtle essences (tanmātras — sound, touch, form, taste, smell), which in turn evolve from the cosmic ego (ahaṃkāra), locating the elements precisely within the twenty-five-tattva cosmological framework.',
       },
       references: [
         {
@@ -747,7 +747,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Vedāṅgas · Purāṇas (Vāstu)',
           href: '/vedangas/',
           explainer:
-            'Beyond medicine, the pañca-mahābhūta underlie sacred architecture (vāstu-śāstra) and cosmology. In vāstu, the five elements are mapped onto directions and zones of the built space — earth governs the centre, water the north-east, fire the south-east, air the north-west and ether the vertical axis. The layout of a temple or house is planned so the elemental character of each zone reinforces its function: the north-east (water, clarity) is suited to prayer, the south-east (fire, heat) to cooking. In the Purāṇas, the same five elements describe the structure of cosmic geography — the concentric continents, the seven oceans — scaling the bhūta-scheme from the individual body to the body of the cosmos.',
+            'Beyond medicine, the pañca-mahābhūta underlie sacred architecture (vāstu-śāstra) and cosmology. In the vāstu scheme commonly followed today, water is placed in the north-east, fire in the south-east, earth in the south-west, air in the north-west and ether at the centre. The north-east is therefore considered suited to prayer and the south-east to cooking. In the Purāṇas the universe is pictured as a cosmic egg; the Viṣṇu Purāṇa describes it as wrapped in successive sheaths of water, fire, air and ether.',
         },
       ],
     },
@@ -780,20 +780,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Purāṇas (Viṣṇu · Bhāgavata)',
         href: '/puranas/',
         explainer:
-          'The fully articulated yuga-cycle with precise numerical durations appears most systematically in the Viṣṇu Purāṇa and the Bhāgavata Purāṇa. The Viṣṇu Purāṇa establishes the canonical figures: the Kṛta/Satya yuga lasts 1,728,000 human years, Tretā 1,296,000, Dvāpara 864,000 and Kali 432,000 — a 4:3:2:1 ratio reflecting progressive decline. A complete mahāyuga is 4,320,000 years; a kalpa (a day of Brahmā) is 1,000 mahāyugas. The Bhāgavata Purāṇa adds the doctrine that Viṣṇu descends as an avatāra in each age in response to the degree of dharma\'s decline — each avatāra is calibrated to the needs of the yuga in which it appears. The scale is not mythological embellishment but systematic cosmological calculation.',
+          'The fully articulated yuga-cycle with precise numerical durations appears most systematically in the Viṣṇu Purāṇa and the Bhāgavata Purāṇa. The Viṣṇu Purāṇa gives the four ages as 12,000 divine years in all; at 360 human years to one divine year, the Kṛta/Satya yuga lasts 1,728,000 human years, Tretā 1,296,000, Dvāpara 864,000 and Kali 432,000 — a 4:3:2:1 ratio reflecting progressive decline. A complete mahāyuga is 4,320,000 years; a kalpa (a day of Brahmā) is 1,000 mahāyugas. The Bhāgavata Purāṇa adds the doctrine that Viṣṇu descends as an avatāra in each age in response to the degree of dharma\'s decline — each avatāra is calibrated to the needs of the yuga in which it appears.',
       },
       references: [
         {
           label: 'Vedāṅgas (Jyotiṣa)',
           href: '/vedangas/',
           explainer:
-            'The cyclic time scheme receives precise astronomical grounding in Jyotiṣa. Āryabhaṭa\'s Āryabhaṭīya (499 CE) places the beginning of the current Kali yuga at 3102 BCE — a date correlating with a calculated conjunction of the planets at the starting meridian. Jyotiṣa uses nested astronomical cycles — the nakṣatras (lunar mansions), the sidereal year, the synodic periods of the planets, the mahāyuga — to construct a chronological framework of extraordinary scope. The yuga scheme is not purely narrative: it is embedded in a technical astronomy that tracks celestial cycles in order to establish the sacred calendar (pañcāṅga) and determine the auspicious times for rites and festivals.',
+            'Indian astronomers used the yuga scheme to set up their planetary calculations. In the Āryabhaṭīya, Āryabhaṭa says he was twenty-three when 3,600 years of the Kali age had passed, which gives 499 CE and places the start of the Kali yuga in 3102 BCE. The planets were assumed to have been together at the beginning of the zodiac at that moment; this was a computed starting point, not a recorded observation. Unlike the Purāṇas, Āryabhaṭa made the four yugas equal in length. Jyotiṣa also uses the nakṣatras, the sidereal year and the periods of the planets to prepare the calendar (pañcāṅga) and fix the times of rites and festivals.',
         },
         {
           label: 'Itihāsa (Mahābhārata)',
           href: '/itihasa/',
           explainer:
-            'The Mahābhārata locates its narrative at the cusp of Dvāpara and Kali yugas — the death of Kṛṣṇa marks the onset of the Kali age in epic chronology. The Śānti Parvan makes the yuga-theory explicit: in the Kṛta age dharma stands on all four legs; in Tretā, three; in Dvāpara, two; in Kali, one. The epic\'s own tragic arc — the fratricidal war, the destruction of both lineages, Kṛṣṇa\'s final departure — enacts this transition in narrative form. The Gītā is delivered at the close of the Dvāpara age, its teaching of niṣkāma-karma designed precisely for beings who must act in a declining world without perfect knowledge of outcomes.',
+            'The Mahābhārata places its war at the junction of the Dvāpara and Kali yugas. The Purāṇas add that the Kali age began on the day Kṛṣṇa departed. The Śānti Parvan describes dharma as standing on all four legs in the Kṛta age and losing one in each age that follows, so that only one is left in Kali. The war ends the Kaurava line, only Parikṣit survives to continue the Pāṇḍava line, and the Yādavas later destroy one another; the story carries the sense of an age coming to its end.',
         },
       ],
     },
@@ -828,20 +828,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Nyāya Sūtras (Gautama)',
         href: '/darshanas/',
         explainer:
-          'Pramāṇa theory receives its first fully systematic treatment in the Nyāya Sūtras of Gautama (c. 2nd century BCE – 2nd century CE), which open by stating that liberation comes through right knowledge — and that right knowledge requires valid means of knowing. Gautama accepts four pramāṇas: pratyakṣa (direct perception), anumāna (inference), upamāna (analogical comparison) and śabda (testimony of a reliable speaker). He analyses each exhaustively. Anumāna receives the most attention: a valid Nyāya inference has five steps — thesis, reason, rule, example and conclusion — structuring the form that became the standard for all subsequent Indian debate. The Nyāyasūtras also inaugurate the systematic analysis of fallacies (hetvābhāsas), the conditions under which an inference appears valid but fails.',
+          'Pramāṇa theory receives an early and influential systematic treatment in the Nyāya Sūtras of Gautama (c. 2nd century BCE – 2nd century CE), which open by stating that liberation comes through right knowledge — and that right knowledge requires valid means of knowing. Gautama accepts four pramāṇas: pratyakṣa (direct perception), anumāna (inference), upamāna (analogical comparison) and śabda (testimony of a reliable speaker). He analyses each exhaustively. Anumāna receives the most attention: a valid Nyāya inference has five steps — thesis, reason, example (with the general rule), application and conclusion — structuring the form that became the standard for all subsequent Indian debate. The Nyāyasūtras also give a systematic analysis of fallacies (hetvābhāsas), the conditions under which an inference appears valid but fails.',
       },
       references: [
         {
           label: 'Darśanas (all schools)',
           href: '/darshanas/',
           explainer:
-            'Every Indian school defines itself partly by which pramāṇas it accepts, and the disagreements are philosophically consequential. Sāṅkhya accepts three (dropping upamāna). Mīmāṃsā and Advaita Vedānta add arthāpatti (postulation — if it is daytime and Devadatta is not home, he must be outside) and abhāva (non-perception as a pramāṇa for the knowledge of absence). The Cārvāka materialists accept only pratyakṣa, rejecting inference as unreliable for unobserved entities — a position that forced all other schools to rigorously justify anumāna. The sheer range of these positions means that pramāṇa theory was not a preliminary to Indian philosophy but its constant engine, driving each school to articulate and defend its epistemological foundations.',
+            'Every Indian school defines itself partly by which pramāṇas it accepts, and the disagreements are philosophically consequential. Sāṅkhya accepts three (dropping upamāna). Bhāṭṭa Mīmāṃsā and Advaita Vedānta add arthāpatti (postulation — if Devadatta is alive and is not at home, he must be somewhere outside) and anupalabdhi, also called abhāva (non-perception as a pramāṇa for the knowledge of absence). The Cārvāka materialists accept only pratyakṣa, rejecting inference as unreliable for unobserved entities — a position that forced all other schools to rigorously justify anumāna. The sheer range of these positions means that pramāṇa theory was not a preliminary to Indian philosophy but its constant engine, driving each school to articulate and defend its epistemological foundations.',
         },
         {
           label: 'Nāstika Darśanas (Bauddha pramāṇa)',
           href: '/nastika-darshanas/',
           explainer:
-            'The Buddhist tradition developed its own rigorous pramāṇa theory in Dignāga\'s Pramāṇa-samuccaya (c. 5th century CE) and Dharmakīrti\'s Pramāṇavārttika (c. 7th century CE). Dignāga accepts only two pramāṇas — perception and inference — and argues these are sufficient for all valid knowledge. His theory of apoha (exclusion) holds that a concept like "cow" does not pick out a real universal but works by excluding everything that is non-cow — a nominalist challenge to Nyāya realism. Dharmakīrti refines this against Brahmanical objections with extraordinary logical precision. The resulting Nyāya–Buddhist debate over the nature of universals, the validity of inference and the conditions for valid testimony constitutes the most technically sophisticated epistemological exchange in premodern philosophy.',
+            'The Buddhist tradition developed its own rigorous pramāṇa theory in Dignāga\'s Pramāṇa-samuccaya (c. 5th–6th century CE) and Dharmakīrti\'s Pramāṇavārttika (c. 7th century CE). Dignāga accepts only two pramāṇas — perception and inference — and argues these are sufficient for all valid knowledge. His theory of apoha (exclusion) holds that a concept like "cow" does not pick out a real universal but works by excluding everything that is non-cow — a nominalist challenge to Nyāya realism. Dharmakīrti refines this against Brahmanical objections with extraordinary logical precision. The resulting Nyāya–Buddhist debate over the nature of universals, the validity of inference and the conditions for valid testimony continued for several centuries.',
         },
       ],
     },
@@ -868,7 +868,7 @@ export const CONCEPTS: Concept[] = [
       aspects: [
         'Includes obvious pain, the suffering of change, and the deep unease built into all conditioned things.',
         'Its cause is identified as craving (tṛṣṇā/taṇhā); its cessation is nirvāṇa.',
-        'The Four Noble Truths form a medical structure: diagnosis, cause, prognosis, cure.',
+        'The Four Noble Truths are often compared to a physician\'s method: diagnosis, cause, prognosis, cure.',
       ],
       significance:
         'Duḥkha sets the whole Buddhist project in motion — a clear-eyed naming of the problem that the Eightfold Path is designed to dissolve.',
@@ -876,20 +876,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Bauddha darśana (First Sermon at Sarnath)',
         href: '/nastika-darshanas/',
         explainer:
-          'The Buddha\'s first teaching after his enlightenment — the Dhammacakkappavattana Sutta, "Setting the Wheel of Dhamma in Motion" — announces duḥkha as the first of the Four Noble Truths. The statement is precise: birth is duḥkha, aging, death, sorrow, lamentation, pain, grief and despair are duḥkha; union with the unloved and separation from the loved are duḥkha; not getting what one wants is duḥkha; and in brief, the five aggregates of clinging are duḥkha. This is not pessimism but diagnosis: the recognition that unsatisfactoriness pervades conditioned existence is the necessary first step toward the cessation (nirodha) that the Noble Eightfold Path produces. The Four Noble Truths are modelled on the ancient Indian medical format: name the disease, identify its cause, state the prognosis, prescribe the cure.',
+          'The Buddha\'s first teaching after his enlightenment — the Dhammacakkappavattana Sutta, "Setting the Wheel of Dhamma in Motion" — announces duḥkha as the first of the Four Noble Truths. The statement is precise: birth is duḥkha, aging, death, sorrow, lamentation, pain, grief and despair are duḥkha; union with the unloved and separation from the loved are duḥkha; not getting what one wants is duḥkha; and in brief, the five aggregates of clinging are duḥkha. This is not pessimism but diagnosis: the recognition that unsatisfactoriness pervades conditioned existence is the necessary first step toward the cessation (nirodha) that the Noble Eightfold Path produces. Buddhist writers compare the Four Noble Truths to a physician\'s work: name the disease, identify its cause, state the prognosis, prescribe the cure. There is no firm evidence, however, that they were modelled on an existing medical scheme.',
       },
       references: [
         {
           label: 'Nāstika Darśanas (Bauddha Abhidharma)',
           href: '/nastika-darshanas/',
           explainer:
-            'Buddhist philosophy, especially in the Abhidharma literature, develops the analysis of duḥkha into three distinct layers. The first is duḥkha-duḥkha — obvious suffering: pain, grief, physical and mental anguish. The second is vipariṇāma-duḥkha — the suffering of change: even pleasures are a form of duḥkha because they are impermanent, and their inevitable loss causes pain. The third and subtlest is saṃkhāra-duḥkha — the pervasive unease inherent in all conditioned existence, because it is compounded, impermanent and without a fixed self. This analysis shows that the first noble truth is not a claim that everything is always painful — it is the claim that nothing conditioned can provide the stable, complete satisfaction that craving seeks.',
+            'Buddhist texts distinguish three layers of duḥkha. They are already named in the early discourses and are explained at length in later Abhidharma works. The first is duḥkha-duḥkha — obvious suffering: pain, grief, physical and mental anguish. The second is vipariṇāma-duḥkha — the suffering of change: even pleasures are a form of duḥkha because they are impermanent, and their inevitable loss causes pain. The third and subtlest is saṃkhāra-duḥkha — the pervasive unease inherent in all conditioned existence, because it is compounded, impermanent and without a fixed self. This analysis shows that the first noble truth is not a claim that everything is always painful — it is the claim that nothing conditioned can provide the stable, complete satisfaction that craving seeks.',
         },
         {
           label: 'Upaniṣads (parallel in śoka)',
           href: '/upanishads/',
           explainer:
-            'While duḥkha is distinctively a Buddhist category, it resonates with the Upaniṣadic starting-point of inquiry. The Chāndogya Upaniṣad\'s dialogue between Nārada and Sanatkumāra begins with Nārada confessing: "I have learned all the scriptures but know only words, not the self — I am in sorrow (śoce)." The Kaṭha Upaniṣad\'s teaching to Naciketa and the Bṛhadāraṇyaka\'s analysis of the self both proceed from the recognition that ordinary life — driven by desire for finite goods — is ultimately unsatisfying. Both traditions begin with the same diagnosis of dissatisfaction; they differ on its mechanism and its remedy: the Upaniṣads prescribe ātma-jñāna, Buddhism prescribes the insight into anātman and the cessation of craving.',
+            'While duḥkha is distinctively a Buddhist category, it resonates with the Upaniṣadic starting-point of inquiry. The Chāndogya Upaniṣad\'s dialogue between Nārada and Sanatkumāra begins with Nārada confessing: "I know only the mantras, not the self. I am in sorrow (śocāmi); take me beyond it." The Kaṭha Upaniṣad\'s teaching to Naciketa and the Bṛhadāraṇyaka\'s analysis of the self both proceed from the recognition that ordinary life — driven by desire for finite goods — is ultimately unsatisfying. Both traditions begin with the same diagnosis of dissatisfaction; they differ on its mechanism and its remedy: the Upaniṣads prescribe ātma-jñāna, Buddhism prescribes the insight into anātman and the cessation of craving.',
         },
       ],
     },
@@ -922,7 +922,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Bauddha darśana (Anattalakkhana Sutta)',
         href: '/nastika-darshanas/',
         explainer:
-          'The anātman teaching is set out in the Pali Anattalakkhana Sutta — delivered as the second discourse after the First Sermon. The Buddha applies a single test to each of the five aggregates (form, feeling, perception, volition, consciousness): "Is this self? If it were self, it would not lead to affliction, and one could say of it: let it be thus, let it not be thus — but since it leads to affliction and one cannot command it, it is not self." The method is not metaphysical assertion but therapeutic analysis. Crucially, the Buddha consistently declines both to say "there is a self" (eternalism) and "there is no self" (nihilism) — anātman is the rejection of clinging to any view of self, not the positive assertion of its non-existence.',
+          'The anātman teaching is set out in the Pali Anattalakkhana Sutta — delivered as the second discourse after the First Sermon. The Buddha applies a single test to each of the five aggregates (form, feeling, perception, volition, consciousness): "Is this self? If it were self, it would not lead to affliction, and one could say of it: let it be thus, let it not be thus — but since it leads to affliction and one cannot command it, it is not self." The method is not metaphysical assertion but therapeutic analysis. In another discourse, when the wanderer Vacchagotta asks whether there is a self, the Buddha stays silent. Interpreters therefore still discuss whether the teaching denies a self outright, as most later Buddhist schools hold, or asks us to give up clinging to any view of self.',
       },
       references: [
         {
@@ -968,7 +968,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Bauddha darśana (Saṃyutta Nikāya)',
         href: '/nastika-darshanas/',
         explainer:
-          'Pratītya-samutpāda is stated in its most compressed form in the Pali Saṃyutta Nikāya: "imasmiṃ sati idaṃ hoti — when this is, that is; from the arising of this, that arises; when this is not, that is not; from the cessation of this, that ceases." This four-part formula is the deepest structure of the teaching — not a temporal causal sequence but a statement about the mutual conditionality of all existing things. It is then spelled out in the twelve-linked chain (dvādaśa-nidāna): from ignorance (avidyā) arise volitional formations (saṃskāra); from these, consciousness; from consciousness, name-and-form; then the six sense-bases, contact, feeling, craving, clinging, becoming, birth, and finally aging-and-death with all their suffering. The chain traces the entire mechanism of saṃsāra with surgical precision.',
+          'Pratītya-samutpāda is stated in its most compressed form in the Pali Saṃyutta Nikāya: "imasmiṃ sati idaṃ hoti — when this is, that is; from the arising of this, that arises; when this is not, that is not; from the cessation of this, that ceases." The formula states the general principle. It is then spelled out in the twelve-linked chain (dvādaśa-nidāna): from ignorance (avidyā) arise volitional formations (saṃskāra); from these, consciousness; from consciousness, name-and-form; then the six sense-bases, contact, feeling, craving, clinging, becoming, birth, and finally aging-and-death with all their suffering. The Theravāda tradition commonly reads the chain as spread over three lives, while others read it as operating in every moment.',
       },
       references: [
         {
@@ -981,7 +981,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Darśanas (contrast with Sāṅkhya satkāryavāda)',
           href: '/darshanas/',
           explainer:
-            'Pratītya-samutpāda defines itself partly against Sāṅkhya\'s satkāryavāda — the teaching that effects pre-exist in their causes: a pot pre-exists in the clay, and causation is simply the manifestation of what was always already latent. For Sāṅkhya, there is no genuine novelty in the world. Buddhist dependent origination takes the opposite view: effects are genuinely new, arising in dependence on conditions — not pre-existing in those conditions, nor arising from nothing. This middle-way account of causation rejects both the absolute identity of cause and effect (Sāṅkhya) and the production of effects from sheer non-existence (which the Nyāya-Vaiśeṣika tradition at times implies). The disagreement is not merely technical — it determines whether the path to liberation can introduce genuine change or only uncover what was always there.',
+            'Later Buddhist philosophers set pratītya-samutpāda against Sāṅkhya\'s satkāryavāda — the teaching that effects pre-exist in their causes: a pot pre-exists in the clay, and causation is simply the manifestation of what was always already latent. For Sāṅkhya, there is no genuine novelty in the world. Buddhist dependent origination takes the opposite view: effects are genuinely new, arising in dependence on conditions — not pre-existing in those conditions, nor arising from nothing. This middle-way account of causation rejects both the absolute identity of cause and effect (Sāṅkhya) and the Nyāya-Vaiśeṣika view (asatkāryavāda) that the effect, though made from its material cause, did not exist in it beforehand. The disagreement is not merely technical — it determines whether the path to liberation can introduce genuine change or only uncover what was always there.',
         },
       ],
     },
@@ -1014,20 +1014,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Madhyamaka (Nāgārjuna, Mūlamadhyamaka-kārikā)',
         href: '/nastika-darshanas/',
         explainer:
-          'Śūnyatā receives its definitive philosophical treatment in Nāgārjuna\'s Mūlamadhyamaka-kārikā (MMK, c. 2nd century CE). Nāgārjuna argues by systematic deconstruction: in twenty-seven chapters he applies the same relentless argument to every metaphysical category — motion, causation, the self, time, the aggregates, nirvāṇa — showing that no thing has svabhāva (inherent, independent, self-standing existence). Each supposed independent entity dissolves when examined into a network of conditions. The crowning move of chapter 24 identifies śūnyatā with pratītya-samutpāda: to be empty is to be dependently arisen, and to be dependently arisen is to be empty. This makes emptiness not a void but a positive description of the way things exist — through mutual conditionality, without any fixed essence.',
+          'Śūnyatā already appears in the Prajñāpāramitā sūtras of the Mahāyāna and is given its classic philosophical treatment in Nāgārjuna\'s Mūlamadhyamaka-kārikā (MMK, c. 2nd–3rd century CE). Nāgārjuna argues by systematic deconstruction: in twenty-seven chapters he applies the same relentless argument to every metaphysical category — motion, causation, the self, time, the aggregates, nirvāṇa — showing that no thing has svabhāva (inherent, independent, self-standing existence). Each supposed independent entity dissolves when examined into a network of conditions. The crowning move of chapter 24 identifies śūnyatā with pratītya-samutpāda: to be empty is to be dependently arisen, and to be dependently arisen is to be empty. This makes emptiness not a void but a positive description of the way things exist — through mutual conditionality, without any fixed essence.',
       },
       references: [
         {
           label: 'Nāstika Darśanas (Candrakīrti · Tibetan reception)',
           href: '/nastika-darshanas/',
           explainer:
-            'Candrakīrti\'s Prasannapadā and Madhyamakāvatāra (c. 7th century CE) are the most influential commentarial expositions of śūnyatā. Candrakīrti defends the Prāsaṅgika position — that the Mādhyamika should use only consequence (prasaṅga) to reduce opponents\' positions to absurdity, without asserting autonomous inferences — against Bhāviveka\'s Svātantrika. This distinction determines how emptiness is understood: for Candrakīrti, even the most refined positive assertion about emptiness would still be grasping at svabhāva. The Tibetan tradition received śūnyatā through this Prāsaṅgika lens, making it the dominant reading in all four Tibetan Buddhist schools and generating the rich Madhyamaka debate that continues today.',
+            'Candrakīrti\'s Prasannapadā and Madhyamakāvatāra (c. 7th century CE) are the most influential commentarial expositions of śūnyatā. Candrakīrti defends the Prāsaṅgika position — that the Mādhyamika should use only consequence (prasaṅga) to reduce opponents\' positions to absurdity, without asserting autonomous inferences — against Bhāviveka\'s Svātantrika. This distinction determines how emptiness is understood: for Candrakīrti, even the most refined positive assertion about emptiness would still be grasping at svabhāva. The Tibetan tradition received śūnyatā largely through Candrakīrti, whose reading is especially central in the Gelug school; other schools also developed different interpretations, generating the rich Madhyamaka debate that continues today.',
         },
         {
           label: 'Darśanas (contrast with Advaita māyā)',
           href: '/darshanas/',
           explainer:
-            'Śūnyatā is often compared with the Advaita Vedānta concept of māyā, but the resemblance is surface-level and the difference philosophically fundamental. Both hold that ordinary experience misrepresents reality — Advaita says the world of multiplicity is not ultimately real, Madhyamaka says all phenomena are empty of inherent existence. But Advaita posits brahman as the one positively real substratum behind appearance — śūnyatā is what māyā veils. Nāgārjuna explicitly refuses any such positive ground: even brahman, even nirvāṇa, even śūnyatā itself is subject to the same analysis and found empty of svabhāva. Śūnyatā is not a ground but the absence of any ground — a more radical dissolution of metaphysical foundations than Advaita undertakes, and the point where the two traditions diverge most sharply.',
+            'Śūnyatā is often compared with the Advaita Vedānta concept of māyā, but the resemblance is surface-level and the difference philosophically fundamental. Both hold that ordinary experience misrepresents reality — Advaita says the world of multiplicity is not ultimately real, Madhyamaka says all phenomena are empty of inherent existence. But Advaita posits brahman as the one positively real substratum behind appearance — brahman is what māyā veils. Nāgārjuna accepts no such positive ground: even nirvāṇa and śūnyatā itself are subject to the same analysis and found empty of svabhāva. Śūnyatā is not a ground but the absence of any ground — a more radical dissolution of metaphysical foundations than Advaita undertakes, and the point where the two traditions diverge most sharply.',
         },
       ],
     },
@@ -1055,25 +1055,25 @@ export const CONCEPTS: Concept[] = [
         'Reinterpreted by Gandhi as satyāgraha — non-violence as an active political method.',
       ],
       significance:
-        'Ahiṃsā is perhaps India\'s most influential ethical export: from Mahāvīra to Gandhi to the movements of King and Mandela, it became a force in world history.',
+        'Ahiṃsā is both a rule of daily life, linked in many homes with vegetarianism, and, since the twentieth century, a method of political struggle. Gandhi\'s campaigns inspired Martin Luther King Jr. in the United States.',
       origin: {
         label: 'Jaina darśana (Ācārāṅga Sūtra)',
         href: '/nastika-darshanas/',
         explainer:
-          'The Ācārāṅga Sūtra — the oldest surviving Jaina text, recording the practices of Mahāvīra (c. 599–527 BCE) — places ahiṃsā at the very foundation of Jaina ethics. Its opening books describe with harrowing attention the pain experienced by every form of life, including earth, water, fire and air as one-sensed jīvas. The first of the five mahāvratas (great vows) taken by a Jaina monk is the vow of non-harm extended to all living beings — one-sensed (plants, elements), two-sensed, three-sensed, four-sensed and five-sensed. The intensity is unmatched elsewhere: the Jaina monk sweeps the path before each step, covers his mouth to prevent inhaling insects, and strains his drinking water. The starting principle is stated directly: all living beings desire pleasure and fear pain; to harm them is therefore to act against what one would not wish upon oneself.',
+          'The Ācārāṅga Sūtra — one of the oldest surviving Jaina texts, describing the teaching and austere life of Mahāvīra (traditionally 599–527 BCE; many scholars place him later) — places ahiṃsā at the very foundation of Jaina ethics. Its opening books describe with harrowing attention the pain experienced by every form of life, including earth, water, fire and air as one-sensed jīvas. The first of the five mahāvratas (great vows) taken by a Jaina monk is the vow of non-harm extended to all living beings — one-sensed (plants, elements), two-sensed, three-sensed, four-sensed and five-sensed. Jaina monks and nuns, with differences between sects, observe this in daily life: a monk sweeps the path before each step, covers his mouth to prevent inhaling insects, and strains his drinking water. The starting principle is stated directly: all living beings desire pleasure and fear pain; to harm them is therefore to act against what one would not wish upon oneself.',
       },
       references: [
         {
           label: 'Vedas · pan-Indic (Yoga, Mahābhārata)',
           href: '/vedas/',
           explainer:
-            'Ahiṃsā appears in the Brahmanical tradition in the Śatapatha Brāhmaṇa ("ahiṃsā sarvabhūtebhyaḥ" — non-harm to all beings), but it is in the later texts that it becomes a primary virtue. Patañjali names it the first and greatest of the five yamas — applicable to all regardless of caste, place, time or circumstance — and calls it mahāvrata. The Mahābhārata declares it the highest dharma: "ahiṃsā paramo dharmaḥ." The Gītā lists it among the divine qualities (daivī-sampat) and the highest form of austerity. The wide distribution of the term shows how ahiṃsā crossed from its Jaina technical roots into a shared norm of Indian ethical discourse, embraced by traditions that otherwise disagree on almost everything else.',
+            'The Chāndogya Upaniṣad names ahiṃsā alongside giving, uprightness and truthfulness. Patañjali places it first among the five yamas and says that the yamas, when not limited by birth, place, time or circumstance, are the "great vow" (mahāvrata). The Mahābhārata declares it the highest dharma, "ahiṃsā paramo dharmaḥ", even though the epic is about a great war and returns often to the conflict between ahiṃsā and duty. The Gītā lists it among the divine qualities (16.2) and as part of the austerity of the body (17.14).',
         },
         {
           label: 'Modern reception (Gandhi · Satyāgraha)',
           href: '/nastika-darshanas/',
           explainer:
-            'Gandhi\'s reinterpretation of ahiṃsā as satyāgraha — "truth-force" or "holding fast to truth" — is the concept\'s most influential modern transformation. Gandhi fused the Jaina absolute commitment to non-harm with the Gītā\'s teaching on fearless action without attachment to results, creating a method of active non-violent resistance. Satyāgraha does not merely refrain from violence; it confronts injustice by accepting suffering on oneself rather than inflicting it — a form of moral force that exposes the injustice of the opponent. Adopted by Martin Luther King Jr. in the American civil rights movement, by Nelson Mandela, by Cesar Chavez and others, this method makes ahiṃsā one of the most consequential ethical ideas of the twentieth century.',
+            'Gandhi\'s reinterpretation of ahiṃsā as satyāgraha — "truth-force" or "holding fast to truth" — is the concept\'s most influential modern transformation. Gandhi fused the Jaina absolute commitment to non-harm with the Gītā\'s teaching on fearless action without attachment to results, creating a method of active non-violent resistance. Satyāgraha does not merely refrain from violence; it confronts injustice by accepting suffering on oneself rather than inflicting it — a form of moral force that exposes the injustice of the opponent. Martin Luther King Jr. and Cesar Chavez used the method in the United States. In South Africa, Nelson Mandela also took part in non-violent campaigns at first, but in 1961 turned to armed struggle.',
         },
       ],
     },
@@ -1097,7 +1097,7 @@ export const CONCEPTS: Concept[] = [
         'Anekāntavāda is the Jaina teaching that reality has many aspects, and that any single statement captures only one of them. Truth is therefore always conditional on the standpoint from which it is asserted.',
       aspects: [
         'Expressed logically as syādvāda — every assertion holds "in some respect" (syāt).',
-        'Illustrated by the parable of the blind men and the elephant, each describing one part as the whole.',
+        'Illustrated by the parable of the blind men and the elephant, each describing one part as the whole. The same story is also found in Buddhist texts.',
         'A built-in corrective against dogmatism and one-sided assertion.',
       ],
       significance:
@@ -1106,7 +1106,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Jaina darśana (Tattvārtha Sūtra)',
         href: '/nastika-darshanas/',
         explainer:
-          'Anekāntavāda is systematised most rigorously in Umāsvāti\'s Tattvārtha Sūtra (c. 2nd–5th century CE), the definitive Jaina philosophical text accepted by both Digambara and Śvetāmbara sects. Umāsvāti distinguishes the substance (dravya), qualities (guṇas) and modes (paryāyas) of any entity to show that multiple apparently contradictory descriptions can be simultaneously true: a substance is permanent (with respect to its underlying nature), impermanent (with respect to its modes), both, and in one sense inexpressible. The logical technique for handling this is syādvāda — every predication is qualified by syāt ("in some respect"), preventing any single description from claiming absolute adequacy. The seven-fold predication (saptabhaṅgī) — "in some respect it is; in some respect it is not; in some respect it both is and is not; in some respect it is inexpressible" — systematises all possible truth-values for any claim about reality.',
+          'Umāsvāti\'s Tattvārtha Sūtra (c. 2nd–5th century CE), accepted by both Digambara and Śvetāmbara Jainas, lays the ground for anekāntavāda. It teaches that everything real involves arising, passing away and continuing: when a gold bangle is made into a ring, the form changes but the gold remains. Later thinkers such as Samantabhadra and Akalaṅka worked this out as syādvāda, in which every statement is qualified by syāt ("in some respect"). Combining "is", "is not" and "is inexpressible" gives seven kinds of statement, known as the saptabhaṅgī.',
       },
       references: [
         {
@@ -1142,7 +1142,7 @@ export const CONCEPTS: Concept[] = [
     href: '/upavedas/',
     detail: {
       intro:
-        'Rasa — literally "juice" or "flavour" — is the savoured emotional essence that a work of drama, poetry or music evokes. First set out by Bharata in the Nāṭyaśāstra, it is the organising idea of all Indian aesthetics.',
+        'Rasa — literally "juice" or "flavour" — is the savoured emotional essence that a work of drama, poetry or music evokes. Its oldest surviving full account is Bharata\'s Nāṭyaśāstra, it is the organising idea of all Indian aesthetics.',
       aspects: [
         'Bharata names eight (later nine) rasas — the erotic, comic, pathetic, furious, heroic, fearful, disgustful, marvellous (and the peaceful).',
         'A durable emotion (sthāyi-bhāva) in the audience is raised, by the play of the work, into relishable rasa.',
@@ -1154,20 +1154,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Nāṭyaśāstra (Bharata)',
         href: '/upavedas/',
         explainer:
-          'The Nāṭyaśāstra (c. 2nd century BCE–2nd century CE), attributed to Bharata Muni, is the foundational text of Indian dramaturgy and the first systematic treatment of rasa. Chapter 6 states the defining sūtra: "vibhāva-anubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ" — rasa arises from the combination of vibhāvas (causal determinants), anubhāvas (expressive responses) and transitory emotions (vyabhicāri-bhāvas). Bharata identifies eight rasas — śṛṅgāra (erotic), hāsya (comic), karuṇa (pathetic), raudra (furious), vīra (heroic), bhayānaka (fearful), bībhatsa (disgustful), and adbhuta (marvellous) — each associated with a permanent underlying emotion (sthāyī-bhāva) in the cultivated audience. The text describes how actor, director and poet together create conditions for rasa through character types, narrative structures, gesture (abhinaya), costume, music and verse. Crucially, rasa is not the private emotion of a character on stage but an aesthetic experience produced in the sāhṛdaya — the audience member who shares the poet\'s sensibility.',
+          'The Nāṭyaśāstra (c. 2nd century BCE–2nd century CE), attributed to Bharata Muni, is the foundational text of Indian dramaturgy and holds the oldest surviving systematic treatment of rasa. Chapter 6 states the defining sūtra: "vibhāva-anubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ" — rasa arises from the combination of vibhāvas (causal determinants), anubhāvas (expressive responses) and transitory emotions (vyabhicāri-bhāvas). Bharata identifies eight rasas — śṛṅgāra (erotic), hāsya (comic), karuṇa (pathetic), raudra (furious), vīra (heroic), bhayānaka (fearful), bībhatsa (disgustful), and adbhuta (marvellous) — each associated with a permanent underlying emotion (sthāyī-bhāva) in the cultivated audience. The text describes how actor, director and poet together create conditions for rasa through character types, narrative structures, gesture (abhinaya), costume, music and verse. Crucially, rasa is not the private emotion of a character on stage but an aesthetic experience produced in the attentive spectator, whom later critics call the sahṛdaya, one who shares the poet\'s sensibility.',
       },
       references: [
         {
           label: 'Abhinavagupta (Abhinavabhāratī)',
           href: '/upavedas/',
           explainer:
-            'Abhinavagupta\'s 10th-century commentary on the Nāṭyaśāstra, the Abhinavabhāratī, is the most philosophically sophisticated treatment of rasa. Working within his Pratyabhijñā school of Kashmiri Śaivism, Abhinavagupta asked how rasa can arise from watching suffering or strangers\' love stories. His answer: rasa is not personal emotion but a generalised (sādhāraṇīkaraṇa), impersonal aesthetic experience in which the audience\'s ego-barriers temporarily dissolve and consciousness expands into pure awareness — ānanda — akin to the bliss of brahman-recognition. He championed śānta (the peaceful) as a ninth rasa — absent in Bharata\'s original eight — and the highest of all, being the aesthetic equivalent of spiritual liberation. His reading transformed rasa from a theatrical technique into a complete philosophy of consciousness.',
+            'Abhinavagupta\'s commentary (c. 1000 CE) on the Nāṭyaśāstra, the Abhinavabhāratī, is the most philosophically sophisticated treatment of rasa. Working within his Pratyabhijñā school of Kashmiri Śaivism, Abhinavagupta asked how rasa can arise from watching suffering or strangers\' love stories. His answer: rasa is not personal emotion but a generalised, impersonal aesthetic experience (sādhāraṇīkaraṇa, an idea he took over from Bhaṭṭanāyaka) in which the audience\'s ego-barriers temporarily dissolve and consciousness expands into pure awareness — ānanda — akin to the bliss of brahman-recognition. He championed śānta (the peaceful) as a ninth rasa — absent in Bharata\'s original eight — and the highest of all, being the aesthetic equivalent of spiritual liberation. His reading transformed rasa from a theatrical technique into a complete philosophy of consciousness.',
         },
         {
           label: 'Classical Indian arts (Bharatanāṭyam · music · kāvya)',
           href: '/upavedas/',
           explainer:
-            'Rasa became the shared aesthetic criterion across all classical Indian arts. In Bharatanāṭyam the dancer\'s abhinaya is explicitly organised around the nine rasas, with codified hand gestures, facial expressions and eye movements calibrated to evoke each one. Carnatic and Hindustani musicians treat bhāva — the emotional quality that leads to rasa — as the ultimate criterion of a performance, above technical precision. Sanskrit kāvya critics — Ānandavardhana, Mammaṭa, Viśvanātha — built their poetic theories around whether a poem succeeds in evoking rasa; Viśvanātha\'s Sāhityadarpaṇa defines kāvya itself as "vākyaṃ rasātmakaṃ kāvyam" — poetry is speech that has rasa as its soul. Every classical Indian aesthetic treatise, dance manual and music text takes the rasa framework as its starting point rather than something to establish.',
+            'Rasa became the shared aesthetic criterion across all classical Indian arts. In Bharatanāṭyam the dancer\'s abhinaya is explicitly organised around the nine rasas, with codified hand gestures, facial expressions and eye movements calibrated to evoke each one. Carnatic and Hindustani musicians treat bhāva — the emotional quality that leads to rasa — as the ultimate criterion of a performance, above technical precision. Sanskrit kāvya critics — Ānandavardhana, Mammaṭa, Viśvanātha — built their poetic theories around whether a poem succeeds in evoking rasa; Viśvanātha\'s Sāhityadarpaṇa defines kāvya itself as "vākyaṃ rasātmakaṃ kāvyam" — poetry is speech that has rasa as its soul. Many later works on poetics, dance and music take the rasa framework as their starting point.',
         },
       ],
     },
@@ -1200,20 +1200,20 @@ export const CONCEPTS: Concept[] = [
         label: 'Ānandavardhana (Dhvanyāloka)',
         href: '/upavedas/',
         explainer:
-          'Ānandavardhana\'s Dhvanyāloka (c. 850 CE, Kashmir) is the founding text of dhvani theory. Before it, Sanskrit poetic theory had centred on guṇas (qualities), doṣas (faults) and alaṃkāras (ornaments/figures) as the components of excellence. Ānandavardhana argued that all these are merely means to a deeper end: the power of suggestion (dhvani or vyañjanā). He distinguished three functions of language — abhidhā (literal denotation), lakṣaṇā (extended or metaphorical meaning) and vyañjanā (resonant suggestion beyond both) — and held that the finest poetry is that in which the suggested sense, especially rasa, dominates over the expressed. His famous example: "Traveller, do not enter the Vindhya forest by night — the lion, once a noble king in a former life, has grown angry." The literal words warn of a lion; the suggested sense is the humiliation of a king reduced to beast. Ānandavardhana classified dhvani by type — rasa-dhvani (the highest), bhāva-dhvani, vastv-alaṃkāra-dhvani — and argued that all great poetry depends on dhvani even when it appears to work through direct statement.',
+          'Ānandavardhana\'s Dhvanyāloka (c. 850 CE, Kashmir) is the founding text of dhvani theory. Before it, Sanskrit poetic theory had centred on guṇas (qualities), doṣas (faults) and alaṃkāras (ornaments/figures) as the components of excellence. Ānandavardhana argued that all these are merely means to a deeper end: the power of suggestion (dhvani or vyañjanā). He distinguished three functions of language — abhidhā (literal denotation), lakṣaṇā (extended or metaphorical meaning) and vyañjanā (resonant suggestion beyond both) — and held that the finest poetry is that in which the suggested sense, especially rasa, dominates over the expressed. A famous example he quotes is a Prakrit verse in which a woman tells a holy man to wander freely, because the dog that troubled him has been killed by the lion living on the bank of the Godāvarī. The literal words invite him; the suggested sense is that he should stay away. Ānandavardhana classified dhvani by what is suggested — an idea (vastu), a figure (alaṃkāra), or rasa and the emotions (the highest) — and argued that all great poetry depends on dhvani even when it appears to work through direct statement.',
       },
       references: [
         {
           label: 'Abhinavagupta (Locana)',
           href: '/upavedas/',
           explainer:
-            'Abhinavagupta\'s commentary Locana ("the eye") on the Dhvanyāloka (c. 1000 CE) is the most philosophically complete defence of dhvani theory. Abhinavagupta grounded dhvani in his doctrine of śabda-brahman — developed in the Spanda and Trika schools, the view that language itself participates in consciousness and that the supreme form of speech (parā-vāk) transcends ordinary denotation. On this view, vyañjanā is not merely a literary device but reflects the deep structure of all language: words always carry more than they literally mean, and it is in that surplus that poetic meaning lives. Abhinavagupta also used the Locana to argue for the unity of dhvani and rasa theory: the "soul of poetry" is not dhvani as a technical mechanism but dhvani as the vehicle through which rasa — impersonal aesthetic consciousness — is transmitted from poet to audience across time.',
+            'Abhinavagupta\'s commentary Locana ("the eye") on the Dhvanyāloka (c. 1000 CE) is the most philosophically complete defence of dhvani theory. Behind it stands the Kashmiri Śaiva view, itself indebted to the grammarian Bhartṛhari, that language participates in consciousness and that the supreme form of speech (parā-vāk) transcends ordinary denotation. On this view, vyañjanā is not merely a literary device but reflects the deep structure of all language: words always carry more than they literally mean, and it is in that surplus that poetic meaning lives. Abhinavagupta also used the Locana to argue for the unity of dhvani and rasa theory: the "soul of poetry" is not dhvani as a technical mechanism but dhvani as the vehicle through which rasa — impersonal aesthetic consciousness — is transmitted from poet to audience across time.',
         },
         {
           label: 'Later poetics (Mammaṭa · Viśvanātha · alaṃkāra-vādins)',
           href: '/upavedas/',
           explainer:
-            'Dhvani theory entered a century-long debate with the alaṃkāra-vādins — critics who held that ornaments (upamā, rūpaka, anuprāsa) are the essence of poetry. Mammaṭa\'s Kāvyaprakāśa (c. 11th century) synthesised the two positions: alaṃkāras are recognised as important but subordinate to rasa and dhvani. He defined three grades of kāvya: dhvani-kāvya (the highest, where suggestion predominates), guṇī-bhūta-vyaṅgya (where expressed sense is primary but suggested sense is present), and citra-kāvya (where only ornament matters). Viśvanātha\'s Sāhityadarpaṇa (c. 14th century) sharpened the hierarchy further. This debate shaped all subsequent Sanskrit literary criticism and established dhvani — the implied, the resonant, the unsaid — as the supreme criterion that separates great poetry from competent versification.',
+            'Dhvani theory was not accepted at once: Bhaṭṭanāyaka, Kuntaka and Mahimabhaṭṭa objected to it or offered rival accounts. Mammaṭa\'s Kāvyaprakāśa (c. 11th century) gave it its standard form: alaṃkāras are recognised as important but subordinate to rasa and dhvani. He defined three grades of kāvya: dhvani-kāvya (the highest, where suggestion predominates), guṇī-bhūta-vyaṅgya (where expressed sense is primary but suggested sense is present), and citra-kāvya (where only ornament matters). Viśvanātha\'s Sāhityadarpaṇa (c. 14th century) kept only the first two grades and refused to count citra-kāvya as poetry. This debate shaped all subsequent Sanskrit literary criticism and established dhvani — the implied, the resonant, the unsaid — as the supreme criterion that separates great poetry from competent versification.',
         },
       ],
     },
@@ -1248,14 +1248,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads (Māṇḍūkya)',
         href: '/upanishads/',
         explainer:
-          'The Māṇḍūkya, shortest of the principal Upaniṣads at twelve verses, sets the four states in correspondence with the syllable Oṃ and its sounds — A (waking), U (dream), M (deep sleep) — and the silence that follows the sound, which is turīya. Each state is given a name and a "mouth" of experience, building a precise phenomenology: the same self moves through all three ordinary states yet is exhausted by none of them. The text describes turīya only by negation — not inward-knowing, not outward-knowing, not a mass of cognition, ungraspable, the cessation of the manifold, peace itself — and concludes that this fourth is the ātman, that which is to be known.',
+          'The Māṇḍūkya, shortest of the principal Upaniṣads at twelve prose passages, sets the four states in correspondence with the syllable Oṃ and its sounds — A (waking), U (dream), M (deep sleep) — and the silence that follows the sound, which is turīya. Each state is given a name and a "mouth" of experience, building a precise phenomenology: the same self moves through all three ordinary states yet is exhausted by none of them. The text describes turīya only by negation — not inward-knowing, not outward-knowing, not a mass of cognition, ungraspable, the cessation of the manifold, peace itself — and concludes that this fourth is the ātman, that which is to be known.',
       },
       references: [
         {
           label: 'Gauḍapāda (Māṇḍūkya Kārikā)',
           href: '/upanishads/',
           explainer:
-            'Gauḍapāda\'s verse commentary (c. 6th century) is the first systematic statement of Advaita. He reads the three states as equally unreal relative to turīya: just as the dream world is real only within the dream, the waking world is real only within waking, and both dissolve in the witnessing fourth. From this he develops ajātivāda — the doctrine of non-origination — arguing that nothing is ever truly born or destroyed; plurality is an appearance in the one unborn consciousness. The Kārikā turns the Māṇḍūkya\'s map of states into a full metaphysics of non-duality.',
+            'Gauḍapāda\'s verse commentary (c. 6th–7th century) is the earliest surviving systematic statement of Advaita. He argues that waking experience is no more ultimately real than dream: just as the dream world is real only within the dream, the waking world is real only within waking, and both dissolve in the witnessing fourth. From this he develops ajātivāda — the doctrine of non-origination — arguing that nothing is ever truly born or destroyed; plurality is an appearance in the one unborn consciousness. The Kārikā turns the Māṇḍūkya\'s map of states into a full metaphysics of non-duality.',
         },
         {
           label: 'Vedānta (Advaita)',
@@ -1294,14 +1294,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Sāṃkhya · the Upaniṣads',
         href: '/darshanas/',
         explainer:
-          'Sāṃkhya supplies the analytic frame: from prakṛti evolve buddhi (also called mahat), then ahaṅkāra, then manas, each a product of matter, not of puruṣa (consciousness). The Upaniṣads already use the chariot image of the Kaṭha — the self is the rider, the body the chariot, buddhi the charioteer, manas the reins and the senses the horses — to rank these inner functions and subordinate them to the self. Together they establish that what we casually call "mind" is layered machinery, with buddhi at the top as the faculty of decision.',
+          'Sāṃkhya supplies the analytic frame: from prakṛti evolve buddhi (also called mahat), then ahaṅkāra, then manas, each a product of matter, not of puruṣa (consciousness). Sāṃkhya counts only these three as the inner instrument; citta as a fourth belongs to Vedānta. The Upaniṣads already use the chariot image of the Kaṭha — the self is the rider, the body the chariot, buddhi the charioteer, manas the reins and the senses the horses — to rank these inner functions and subordinate them to the self. Together they establish that what we casually call "mind" is layered machinery, with buddhi at the top as the faculty of decision.',
       },
       references: [
         {
           label: 'Yoga (Patañjali · citta-vṛtti)',
           href: '/darshanas/',
           explainer:
-            'Patañjali frames the whole path as citta-vṛtti-nirodha — the stilling of the modifications of the citta, the mind-stuff. Yoga treats the inner instrument as something that takes the shape of whatever it perceives, like water taking the shape of its vessel; the vṛttis (waves) are these shapings. When they are stilled, the seer (puruṣa) rests in its own nature rather than being mistaken for its fluctuating instrument. Yoga thus turns the Sāṃkhya analysis into a practical psychology of attention and restraint.',
+            'Patañjali frames the whole path as citta-vṛtti-nirodha — the stilling of the modifications of the citta, the mind-stuff. Yoga treats the inner instrument as something that takes the shape of whatever it perceives, like a clear crystal taking on the colour of what is placed near it; the vṛttis (waves) are these shapings. When they are stilled, the seer (puruṣa) rests in its own nature rather than being mistaken for its fluctuating instrument. Yoga thus turns the Sāṃkhya analysis into a practical psychology of attention and restraint.',
         },
         {
           label: 'Vedānta',
@@ -1322,26 +1322,26 @@ export const CONCEPTS: Concept[] = [
     domain: 'mind',
     source: 'Sāṃkhya · Upaniṣads',
     sourceDeva: 'सांख्य · उपनिषदे',
-    blurb: 'The faculty that says "I" — that appropriates experience and ownership to a self. The Sāṃkhya\'s third evolute of prakṛti; in Vedānta, the root-knot that binds ātman to embodied existence.',
+    blurb: 'The faculty that says "I" — that appropriates experience and ownership to a self. In Sāṃkhya, the second evolute of prakṛti, after buddhi; in Vedānta, the root-knot that binds ātman to embodied existence.',
     tags: ['Ego', 'Self-sense', 'Prakṛti'],
     detail: {
-      intro: 'Ahaṃkāra — literally "I-maker," from aham (I) + kāra (making) — is the faculty that generates the sense of personal selfhood. It is the principle that translates impersonal mental activity into the felt conviction that there is a "me" who thinks, acts, suffers and achieves. Sāṃkhya names it the third evolute of prakṛti; Vedānta calls it the root of ignorance (avidyā) that binds the self to embodied existence.',
+      intro: 'Ahaṃkāra — literally "I-maker," from aham (I) + kāra (making) — is the faculty that generates the sense of personal selfhood. It is the principle that translates impersonal mental activity into the felt conviction that there is a "me" who thinks, acts, suffers and achieves. Sāṃkhya names it the second evolute of prakṛti, after buddhi; Vedānta calls it the root of ignorance (avidyā) that binds the self to embodied existence.',
       aspects: [
         'In Sāṃkhya, ahaṃkāra evolves from mahat (cosmic intellect/buddhi) and in turn produces the senses (indriyas) and the subtle elements (tanmātras). It is the "individuating principle" that generates the apparent split between subject and object within the one field of prakṛti.',
-        'Ahaṃkāra operates in three modes corresponding to the three guṇas: the sāttvika mode generates the mind (manas) and the cognitive senses; the rājasa mode provides the energising drive; the tāmasa mode generates the subtle elements from which the gross elements derive.',
+        'Ahaṃkāra operates in three modes corresponding to the three guṇas: the sāttvika mode generates the mind (manas) and the ten senses, both cognitive and active; the rājasa mode provides the energising drive; the tāmasa mode generates the subtle elements from which the gross elements derive.',
         'In Advaita Vedānta, ahaṃkāra is the knot (granthi) that binds ātman to antaḥkaraṇa — the superimposition of "I am this body-mind" onto the witness-self. Liberation is the recognition that ātman was never the ahaṃkāra; what appeared as "I" was always only an appearance.',
       ],
       significance: 'Ahaṃkāra is the pivot of the tradition\'s psychology of bondage. It is not evil but mistaken: the problem is not that there is a self but that the self is misidentified. All desire, fear, pride, shame and attachment flow from the ahaṃkāra\'s conviction that the individual is a real, bounded, persisting entity with stakes in outcomes. Every liberative discipline — from jñāna to bhakti to yoga — is, in the last analysis, a dismantling of the false I, a correction of ahaṃkāra\'s root error.',
       origin: {
         label: 'Sāṃkhya',
         href: '/darshanas/',
-        explainer: 'The Sāṃkhya system gives ahaṃkāra its most precise technical treatment. In the Sāṃkhyakārikā of Īśvarakṛṣṇa (c. 4th–5th century CE), the evolution of the twenty-five tattvas (principles) proceeds: from avyakta (unmanifest prakṛti) → mahat/buddhi → ahaṃkāra → the ten senses (five cognitive + five active) + manas, and the five tanmātras (subtle elements). Ahaṃkāra is the necessary intermediary because without it there would be only undifferentiated cosmic intelligence — no individual perceivers, no distinct centres of action. It is the ontological step from the universal to the particular.',
+        explainer: 'The Sāṃkhya system gives ahaṃkāra its most precise technical treatment. In the Sāṃkhyakārikā of Īśvarakṛṣṇa (c. 4th–5th century CE), the evolution of the twenty-five tattvas (principles) proceeds: from avyakta (unmanifest prakṛti) → mahat/buddhi → ahaṃkāra → the ten senses (five cognitive + five active) + manas, and the five tanmātras (subtle elements), from which come the five gross elements; puruṣa, consciousness, stands apart as the twenty-fifth. Ahaṃkāra is the necessary intermediary because without it there would be only undifferentiated cosmic intelligence — no individual perceivers, no distinct centres of action. It is the ontological step from the universal to the particular.',
       },
       references: [
         {
           label: 'Advaita Vedānta & the dissolution of ahaṃkāra',
           href: '/upanishads/',
-          explainer: 'For Śaṅkara, ahaṃkāra is the immediate expression of avidyā (ignorance): the superimposition of "I am the body" and "I am the mind" onto the unchanging ātman. The Vivekacūḍāmaṇi analyses how ahaṃkāra knots ātman to antaḥkaraṇa — hence the compound "I am tired," "I am happy," which misattributes the body-mind\'s states to the self. Jñāna — discriminative knowledge of the self — does not destroy ahaṃkāra in the sense of eliminating the practical sense of self needed for action; it dissolves the false identification, so that the wise person acts through the body-mind without the delusion that the body-mind is what they ultimately are.',
+          explainer: 'For Śaṅkara, ahaṃkāra is the immediate expression of avidyā (ignorance): the superimposition of "I am the body" and "I am the mind" onto the unchanging ātman. The Vivekacūḍāmaṇi, traditionally ascribed to Śaṅkara though many scholars doubt it, analyses how ahaṃkāra knots ātman to antaḥkaraṇa — hence the compound "I am tired," "I am happy," which misattributes the body-mind\'s states to the self. Jñāna — discriminative knowledge of the self — does not destroy ahaṃkāra in the sense of eliminating the practical sense of self needed for action; it dissolves the false identification, so that the wise person acts through the body-mind without the delusion that the body-mind is what they ultimately are.',
         },
       ],
     },
@@ -1362,7 +1362,7 @@ export const CONCEPTS: Concept[] = [
     href: '/upanishads/',
     detail: {
       intro:
-        'The Taittirīya Upaniṣad pictures the self as veiled in five sheaths (kośa), one within the next like the layers of a casket. The image is also a method: by recognising each layer as something one has rather than something one is, inquiry moves from the outermost body toward the innermost ground.',
+        'The Taittirīya Upaniṣad describes five selves, one within the next, from the body of food to bliss; later Vedānta calls them the five sheaths (kośa) that veil the self. The image is also a method: by recognising each layer as something one has rather than something one is, inquiry moves from the outermost body toward the innermost ground.',
       aspects: [
         'Annamaya — the sheath "made of food," the physical body sustained by and returning to matter.',
         'Prāṇamaya and manomaya — the vital-breath sheath that animates the body and the mind-sheath of sensation and emotion.',
@@ -1374,7 +1374,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads (Taittirīya)',
         href: '/upanishads/',
         explainer:
-          'In the Brahmānanda Vallī of the Taittirīya, a teacher leads the student inward sheath by sheath, each described as having the form of a bird with head, wings and tail. Beginning from the annamaya self of food, the text discloses a subtler self within each — prāṇa within food, manas within prāṇa, vijñāna within manas, ānanda within vijñāna — and at the innermost reaches an extraordinary meditation on bliss itself, measuring it in ascending degrees until it culminates in the bliss of brahman. The structure is at once cosmological, psychological and contemplative.',
+          'In the Brahmānanda Vallī of the Taittirīya, the text moves inward layer by layer, each described as having the form of a bird with head, wings and tail. Beginning from the annamaya self of food, the text discloses a subtler self within each — prāṇa within food, manas within prāṇa, vijñāna within manas, ānanda within vijñāna — and at the innermost reaches an extraordinary meditation on bliss itself, measuring it in ascending degrees until it culminates in the bliss of brahman. The structure is at once cosmological, psychological and contemplative.',
       },
       references: [
         {
@@ -1421,13 +1421,13 @@ export const CONCEPTS: Concept[] = [
           label: 'Yoga (pratyāhāra)',
           href: '/darshanas/',
           explainer:
-            'In Patañjali\'s eight limbs, pratyāhāra — the withdrawal of the senses from their objects — is the hinge between the outer limbs and the inner. When the indriyas no longer chase outward, the mind ceases to be scattered and turns available for concentration. Yoga compares the withdrawn senses to a tortoise drawing in its limbs, an image the Bhagavad Gītā also uses for the person of steady wisdom. Sense-mastery is thus not a goal in itself but the gateway to the inner disciplines of dhāraṇā and dhyāna.',
+            'In Patañjali\'s eight limbs, pratyāhāra — the withdrawal of the senses from their objects — is the hinge between the outer limbs and the inner. When the indriyas no longer chase outward, the mind ceases to be scattered and turns available for concentration. The commentary on the Yoga-sūtras compares the senses to bees that settle when their queen settles; the Bhagavad Gītā uses the image of a tortoise drawing in its limbs for the person of steady wisdom. Sense-mastery is thus not a goal in itself but the gateway to the inner disciplines of dhāraṇā and dhyāna.',
         },
         {
           label: 'Bhagavad Gītā',
           href: '/itihasa/',
           explainer:
-            'The Gītā repeatedly diagnoses bondage as the mind being dragged by the senses "as a gale carries away a ship," and prescribes not suppression but trained equanimity: acting in the world while the senses move among their objects without craving or aversion. Its ideal, the sthitaprajña, is one whose senses are under the self\'s command rather than the reverse — making indriya-mastery a cornerstone of its ethics of action.',
+            'The Gītā (2.67) warns that a mind which follows the wandering senses carries off one\'s understanding "as the wind carries away a ship on the water," and prescribes not suppression but trained equanimity: acting in the world while the senses move among their objects without craving or aversion. Its ideal, the sthitaprajña, is one whose senses are under the self\'s command rather than the reverse — making indriya-mastery a cornerstone of its ethics of action.',
         },
       ],
     },
@@ -1460,7 +1460,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Yoga (Patañjali)',
         href: '/darshanas/',
         explainer:
-          'Patañjali makes saṃskāras central to his account of the mind. Vṛttis (mental activities) leave saṃskāras, which give rise to fresh vṛttis, in a self-feeding cycle; the vāsanās are the deep reservoir of these imprints, conditioning even the kleśas (afflictions) and the shape of future births. The aim of yoga is to weaken the binding saṃskāras through practice (abhyāsa) and dispassion (vairāgya) and to cultivate a counter-imprint of restraint, until at the highest stage even that is released — a "seedless" absorption in which no new binding imprint is sown.',
+          'Patañjali makes saṃskāras central to his account of the mind. Vṛttis (mental activities) leave saṃskāras, which give rise to fresh vṛttis, in a self-feeding cycle; the vāsanās are the deep reservoir of these imprints, which surface when the karma that suits them ripens. The aim of yoga is to weaken the binding saṃskāras through practice (abhyāsa) and dispassion (vairāgya) and to cultivate a counter-imprint of restraint, until at the highest stage even that is released — a "seedless" absorption in which no new binding imprint is sown.',
       },
       references: [
         {
@@ -1495,12 +1495,12 @@ export const CONCEPTS: Concept[] = [
         'Tied intimately to the mind: where breath is agitated the mind is restless, where breath is steady the mind grows still.',
       ],
       significance:
-        'Because breath is the one bodily process that is both automatic and consciously controllable, prāṇa becomes the practical bridge of yoga — the place where regulating the body directly settles the mind. Prāṇāyāma turns a reflex into a discipline.',
+        'Because breath is one of the few bodily processes that are both automatic and consciously controllable, prāṇa becomes the practical bridge of yoga — the place where regulating the body directly settles the mind. Prāṇāyāma turns a reflex into a discipline.',
       origin: {
         label: 'Upaniṣads',
         href: '/upanishads/',
         explainer:
-          'The Upaniṣads exalt prāṇa as the chief of the vital powers. A recurring parable in the Chāndogya and Bṛhadāraṇyaka stages a contest among the faculties — speech, sight, hearing, mind and breath each depart the body in turn to prove their worth; the body survives the loss of each until prāṇa makes to leave, and the others rush to acknowledge it as the indispensable one. The Praśna Upaniṣad is devoted largely to questions about prāṇa, its origin and its fivefold operation, establishing breath as the binding life of the whole organism.',
+          'The Upaniṣads exalt prāṇa as the chief of the vital powers. A recurring parable in the Chāndogya and Bṛhadāraṇyaka stages a contest among the faculties — speech, sight, hearing, mind and breath each depart the body in turn to prove their worth; the body survives the loss of each until prāṇa makes to leave, and the others rush to acknowledge it as the indispensable one. In the Praśna Upaniṣad, the second and third of its six questions concern prāṇa, its origin and its fivefold operation, establishing breath as the binding life of the whole organism.',
       },
       references: [
         {
@@ -1525,7 +1525,7 @@ export const CONCEPTS: Concept[] = [
     domain: 'order',
     source: 'Nyāya–Vaiśeṣika',
     sourceDeva: 'न्याय–वैशेषिक',
-    blurb: 'In Nyāya–Vaiśeṣika the self is a real substance, known not directly but through its qualities — cognition, pleasure, pain, desire, aversion, effort. The mind inferred from what it does.',
+    blurb: 'In Nyāya–Vaiśeṣika the self is a real substance, known not directly but through its qualities — cognition, pleasure, pain, desire, aversion, effort. The self inferred from its signs.',
     tags: ['Self', 'Buddhi', 'Vaiśeṣika'],
     href: '/darshanas/',
     detail: {
@@ -1542,7 +1542,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas (Vaiśeṣika)',
         href: '/darshanas/',
         explainer:
-          'Kaṇāda\'s Vaiśeṣika-sūtra classifies everything real under categories, and lists qualities (guṇa) as one of them; among the twenty-four qualities, a specific cluster inheres only in the self. Because the self is imperceptible to the outer senses, Vaiśeṣika holds that its existence is established by inference: the presence of cognition, desire and effort requires a substance in which they inhere, just as smoke requires fire. The ātma-guṇas thus function as the logical bridge from observable mental life to the unobservable self that owns it.',
+          'Kaṇāda\'s Vaiśeṣika-sūtra classifies everything real under categories, and lists qualities (guṇa) as one of them; the sūtras name seventeen, which Praśastapāda later extended to twenty-four, and among them a specific cluster inheres only in the self. Because the self is imperceptible to the outer senses, Vaiśeṣika holds that its existence is established by inference: the presence of cognition, desire and effort requires a substance in which they inhere, just as smoke requires fire. The ātma-guṇas thus function as the logical bridge from observable mental life to the unobservable self that owns it.',
       },
       references: [
         {
@@ -1582,7 +1582,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Upaniṣads',
         href: '/upanishads/',
         explainer:
-          'The three terms are drawn from the Upaniṣads, though the compound itself is later. The Bṛhadāraṇyaka and Chāndogya identify brahman with satya/sat (being) and with vijñāna/cit (consciousness), and the Taittirīya famously climbs through the sheaths to ānanda, declaring that brahman is bliss (ānando brahmeti vyajānāt) and measuring its degrees. Drawing these threads together, Vedānta fused them into the single description saccidānanda — the positive pole balancing the negative theology of "not this, not this."',
+          'The three terms are drawn from the Upaniṣads, though the compound itself is later. The Chāndogya begins from sat (being), the Bṛhadāraṇyaka calls brahman knowledge and bliss (vijñānam ānandaṃ brahma), and in the Taittirīya Bhṛgu comes to know that brahman is bliss (ānando brahmeti vyajānāt). Drawing these threads together, Vedānta fused them into the single description saccidānanda — the positive pole balancing the negative theology of "not this, not this."',
       },
       references: [
         {
@@ -1622,14 +1622,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas (Yoga)',
         href: '/darshanas/',
         explainer:
-          'Patañjali gives Īśvara a precise philosophical role: a distinct puruṣa (consciousness) untouched by the afflictions, actions and their results that bind ordinary selves, and the original teacher, unconditioned by time. Devotion to Īśvara (īśvara-praṇidhāna) is offered as one direct means to absorption (samādhi), and Oṃ is named as the sound that designates him. Crucially, even atheistic-leaning systems could accommodate this functional Lord, making Yoga\'s Īśvara a bridge between disciplined practice and theistic faith.',
+          'Patañjali gives Īśvara a precise philosophical role: a distinct puruṣa (consciousness) untouched by the afflictions, actions and their results that bind ordinary selves, and the original teacher, unconditioned by time. Devotion to Īśvara (īśvara-praṇidhāna) is offered as one direct means to absorption (samādhi), and Oṃ is named as the sound that designates him. This sets Yoga apart from the closely related classical Sāṃkhya, whose Sāṃkhyakārikā gives no place to such a Lord.',
       },
       references: [
         {
           label: 'Vedānta (Advaita & Vaiṣṇava schools)',
           href: '/upanishads/',
           explainer:
-            'The Vedānta schools divide precisely over Īśvara. For Advaita, Īśvara is brahman seen through māyā — wholly real at the level of the world and worship, yet ultimately to be transcended in the realisation of the attributeless absolute. For Rāmānuja, Madhva and the Vaiṣṇava traditions, Īśvara is the highest reality itself: a personal Lord with infinite auspicious qualities, of whom souls and matter form the "body," and loving relationship with whom is the goal. The single word thus carries the central debate of Indian theism — whether the personal God is the absolute or its highest appearance.',
+            'The Vedānta schools divide precisely over Īśvara. For Advaita, Īśvara is brahman seen through māyā — wholly real at the level of the world and worship, yet ultimately to be transcended in the realisation of the attributeless absolute. For Rāmānuja, Madhva and the Vaiṣṇava traditions, Īśvara is the highest reality itself: a personal Lord with infinite auspicious qualities, and loving relationship with whom is the goal. Rāmānuja holds that souls and matter form the Lord\'s "body"; Madhva rejects this and keeps God, souls and world eternally distinct. The single word thus carries the central debate of Indian theism — whether the personal God is the absolute or its highest appearance.',
         },
       ],
     },

@@ -10,19 +10,19 @@ export default function LangControl() {
       <div className="pref-group">
         <button
           type="button"
-          className="pref-btn"
+          className="pref-btn" lang="en" aria-label="English"
           aria-pressed={lang === 'en'}
           onClick={() => setLang('en')}
-          style={{ letterSpacing: '0.08em', fontSize: '9px', fontWeight: 600 }}
+          style={{ letterSpacing: '0.08em', fontSize: '11px', fontWeight: 600 }}
         >
           EN
         </button>
         <button
           type="button"
-          className="pref-btn pref-deva"
+          className="pref-btn pref-deva" lang="mr"
           aria-pressed={lang === 'mr'}
           onClick={() => setLang('mr')}
-          style={{ fontSize: '11px' }}
+          style={{ fontSize: '13px' }}
         >
           मराठी
         </button>

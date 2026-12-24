@@ -82,7 +82,7 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
           return (
             <div key={i} className="math-panel">
               <div className="math-panel-body">
-                <h4>{block.heading}</h4>
+                <h4 aria-level={3}>{block.heading}</h4>
                 {block.body.map((p, j) => (
                   <p key={j}>{p}</p>
                 ))}
@@ -171,7 +171,7 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
       {otherItems.length > 0 && (
         <section className="see-also">
           <div className="shell">
-            <h4>{lang === 'mr' ? 'विज्ञान आणि गणितातील इतर विषय' : 'More in Sciences & Mathematics'}</h4>
+            <h4 aria-level={3}>{lang === 'mr' ? 'विज्ञान आणि गणितातील इतर विषय' : 'More in Sciences & Mathematics'}</h4>
             <div className="see-grid">
               {otherItems.map((other) => (
                 <Link key={other.id} className="see-link" href={`/sciences/${other.id}/`}>

@@ -29,9 +29,9 @@ export const metadata: Metadata = {
       'An open digital collection of the texts, sciences and ways of living rooted in the Indic knowledge systems.',
     images: [
       {
-        url: '/hero-manuscript.png',
-        width: 1200,
-        height: 900,
+        url: '/og/site.jpg',
+        width: 640,
+        height: 640,
         alt: "Bhāratīya Jñāna Bhaṇḍāra — India's open digital archive of Indic knowledge systems",
       },
     ],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: 'Indian Knowledge Bank · भारतीय ज्ञान भंडार',
     description:
       'An open digital collection of the texts, sciences and ways of living rooted in the Indic knowledge systems.',
-    images: ['/hero-manuscript.png'],
+    images: ['/og/site.jpg'],
   },
   appleWebApp: {
     capable: true,

@@ -254,7 +254,7 @@ function SeeAlso({ currentId }: { currentId: string }) {
   return (
     <section className="see-also">
       <div className="shell">
-        <h4>{t('detail.continue')}</h4>
+        <h4 aria-level={3}>{t('detail.continue')}</h4>
         <div className="see-grid">
           {others.map((s) => (
             <Link key={s.id} className="see-link" href={sectionPath(s)}>

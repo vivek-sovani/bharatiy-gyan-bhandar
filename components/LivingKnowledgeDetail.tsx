@@ -106,7 +106,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
         <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
           {[[t('lk.what'), gift.what], [t('lk.when'), gift.when], [t('lk.how'), gift.how]].map(([label, text]) => (
             <article key={label} className="sec-grid-item" style={{ minHeight: 'auto', padding: '1.5rem' }}>
-              <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>{label}</h4>
+              <h4 aria-level={3} style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>{label}</h4>
               <p style={{ fontSize: '0.98rem', color: 'var(--ink-soft)', marginTop: '0.5rem', marginBottom: 0, flex: 1 }}>{text}</p>
             </article>
           ))}
@@ -291,7 +291,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
       {/* ── Back link ────────────────────────────────── */}
       <section className="see-also">
         <div className="shell">
-          <h4>{lang === 'mr' ? 'नेव्हिगेशन' : 'Navigation'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'नेव्हिगेशन' : 'Navigation'}</h4>
           <div className="see-grid">
             <Link className="see-link" href={domainHref} onClick={enterLibrary}>
               <span>

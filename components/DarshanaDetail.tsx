@@ -119,7 +119,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
                 <div className="ord" style={{ marginBottom: '0.5rem' }}>
                   <span>№ {String(i + 1).padStart(2, '0')}</span>
                 </div>
-                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
+                <h4 aria-level={3} style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
                   {work.name}
                 </h4>
                 <div className="byline" style={{ fontSize: '0.85rem', color: 'var(--maroon)', margin: '0.2rem 0 0.5rem 0' }}>
@@ -212,7 +212,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4>{lang === 'mr' ? 'इतर दर्शने पहा' : 'Explore Other Darśanas'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर दर्शने पहा' : 'Explore Other Darśanas'}</h4>
           <div className="see-grid">
             {otherDarshanas.map((d) => (
               <Link key={d.id} className="see-link" href={`/darshanas/${d.id}/`}>

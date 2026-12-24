@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { withOg } from '@/lib/og';
 import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
 import JourneyDetail from '@/components/JourneyDetail';
@@ -19,10 +20,10 @@ export async function generateMetadata({
   const { id } = await params;
   const journey = JOURNEYS.find((j) => j.id === id);
   if (!journey) return {};
-  return {
+  return withOg('site', {
     title: `${journey.title} · ${journey.deva}`,
     description: journey.tagline,
-  };
+  });
 }
 
 export default async function JourneyPage({

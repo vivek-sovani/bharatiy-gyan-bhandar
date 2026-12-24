@@ -9,7 +9,7 @@
   --paper-deep: oklch(0.89 0.025 78);
   --ink: oklch(0.22 0.015 40);
   --ink-soft: oklch(0.22 0.015 40 / 0.82);
-  --ink-faint: oklch(0.22 0.015 40 / 0.55);
+  --ink-faint: oklch(0.22 0.015 40 / 0.72);
   --rule: oklch(0.22 0.015 40 / 0.16);
   --rule-strong: oklch(0.22 0.015 40 / 0.32);
   --maroon: oklch(0.36 0.10 25);
@@ -64,7 +64,7 @@ html[data-theme="dark"] {
   --paper-deep: oklch(0.15 0.010 38);
   --ink: oklch(0.92 0.018 75);
   --ink-soft: oklch(0.92 0.018 75 / 0.82);
-  --ink-faint: oklch(0.92 0.018 75 / 0.55);
+  --ink-faint: oklch(0.92 0.018 75 / 0.72);
   --rule: oklch(0.92 0.018 75 / 0.18);
   --rule-strong: oklch(0.92 0.018 75 / 0.35);
   --maroon: oklch(0.62 0.12 28);
@@ -80,7 +80,7 @@ html[data-theme="dark"] {
   --paper-deep: oklch(0.93 0.050 80);
   --ink: oklch(0.24 0.04 35);
   --ink-soft: oklch(0.24 0.04 35 / 0.82);
-  --ink-faint: oklch(0.24 0.04 35 / 0.55);
+  --ink-faint: oklch(0.24 0.04 35 / 0.72);
   --rule: oklch(0.24 0.04 35 / 0.18);
   --rule-strong: oklch(0.24 0.04 35 / 0.36);
   --maroon: oklch(0.50 0.16 40);
@@ -391,9 +391,10 @@ a:hover { color: var(--gold-deep); }
 }
 .prefs .pref-btn {
   appearance: none; background: transparent; border: 0;
-  font-family: var(--font-mono); font-size: 9.5px;
-  letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--ink-faint);
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-soft);
+  min-height: 34px; min-width: 34px;
   padding: 0.4rem 0.6rem;
   cursor: pointer;
   line-height: 1;
@@ -2588,7 +2589,6 @@ body::after {
   }
   .prefs .pref-btn {
     padding: 0.35rem 0.5rem;
-    font-size: 8.5px;
   }
   .hdr-mark .seal {
     width: 30px;
@@ -3876,7 +3876,7 @@ html[lang="mr"] .concept-ref-tag {
   align-self: center;
   color: var(--accent, var(--maroon));
   font-size: 1.2rem;
-  opacity: 0.45;
+  opacity: 0.8;
   transition: opacity 140ms, transform 140ms;
 }
 .jrn-step-link:hover .jrn-step-arrow { opacity: 1; transform: translateX(3px); }

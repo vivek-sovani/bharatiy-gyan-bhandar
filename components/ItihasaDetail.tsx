@@ -105,7 +105,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
                 <div className="ord" style={{ marginBottom: '0.5rem' }}>
                   <span>№ {String(i + 1).padStart(2, '0')}</span>
                 </div>
-                <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
+                <h4 aria-level={3} style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 600, color: 'var(--ink)' }}>
                   {ch.name}
                 </h4>
                 <p style={{ fontSize: '0.94rem', color: 'var(--ink-soft)', marginTop: '0.5rem', marginBottom: 0, flex: 1 }}>
@@ -195,7 +195,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4>{lang === 'mr' ? 'इतर इतिहास ग्रंथ पहा' : 'Explore Other Epics'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर इतिहास ग्रंथ पहा' : 'Explore Other Epics'}</h4>
           <div className="see-grid">
             {otherEpics.map((e) => (
               <Link key={e.id} className="see-link" href={`/itihasa/${e.id}/`}>

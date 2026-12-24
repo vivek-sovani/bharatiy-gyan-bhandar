@@ -292,8 +292,8 @@ export const MAHAVAKYAS: Mahavakya[] = [
   {
     id: 26,
     title: "अहिंसा परमो धर्मः",
-    deva: "अहिंसा परमो धर्मः सर्वप्राणभृतां वरः ॥",
-    translit: "ahiṃsā paramo dharmaḥ sarva-prāṇa-bhṛtāṃ varaḥ",
+    deva: "अहिंसा परमो धर्मः सर्वप्राणभृतां स्मृतः ॥",
+    translit: "ahiṃsā paramo dharmaḥ sarva-prāṇa-bhṛtāṃ smṛtaḥ",
     source: "महाभारत, आदिपर्व ११.१२",
     meaningEn: "\"Non-violence is the highest dharma — the foremost virtue for all living beings.\"",
     explanationEn: "This celebrated maxim from the Mahābhārata (and echoed across Jain, Buddhist, and Yogic traditions) places ahiṃsā — non-harming — at the very summit of ethics. It is not merely abstention from physical violence, but a comprehensive principle: harmlessness in thought, word, and deed toward all beings.\n\nIn Patañjali's Yogasūtra, ahiṃsā is the first of the yamas — the foundational restraints — because all other virtues rest upon it. To injure another is, at the deepest level, to deny the one Self present in all.\n\n🌐 Modern Resonance: Through Gandhi, ahiṃsā became a world-historical force — the engine of India's freedom and an inspiration to civil rights movements globally. It reframes non-violence not as weakness but as the highest moral strength: the refusal to meet harm with harm.",
@@ -390,7 +390,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
   },
   {
     id: 35,
-    title: "सुखार्थाः सर्वभूतानां",
+    title: "प्रजासुखे सुखं राज्ञः",
     deva: "प्रजासुखे सुखं राज्ञः प्रजानां च हिते हितम् ।\nनात्मप्रियं हितं राज्ञः प्रजानां तु प्रियं हितम् ॥",
     translit: "prajā-sukhe sukhaṃ rājñaḥ prajānāṃ ca hite hitam |\nnātma-priyaṃ hitaṃ rājñaḥ prajānāṃ tu priyaṃ hitam ||",
     source: "कौटिल्य अर्थशास्त्र १.१९",
@@ -401,7 +401,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
   },
   {
     id: 36,
-    title: "नाट्यं भिन्नरुचेर्जनस्य",
+    title: "लोकवृत्तानुकरणं नाट्यम्",
     deva: "नानाभावोपसम्पन्नं नानावस्थान्तरात्मकम् ।\nलोकवृत्तानुकरणं नाट्यमेतन्मया कृतम् ॥",
     translit: "nānā-bhāvopasampannaṃ nānāvasthāntarātmakam |\nloka-vṛttānukaraṇaṃ nāṭyam etan mayā kṛtam ||",
     source: "भरत नाट्यशास्त्र १.११२",
@@ -445,7 +445,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
   },
   {
     id: 40,
-    title: "तेन त्यक्तेन भुञ्जीथाः — (कर्मण्ये कुर्वन्नेवेह)",
+    title: "कुर्वन्नेवेह कर्माणि",
     deva: "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः ।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥",
     translit: "kurvann eveha karmāṇi jijīviṣec chataṃ samāḥ |\nevaṃ tvayi nānyatheto 'sti na karma lipyate nare ||",
     source: "ईशावास्य उपनिषद २",
@@ -555,7 +555,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
   },
   {
     id: 50,
-    title: "तत्त्वमसि — समारोप: ब्रह्मविद् ब्रह्मैव भवति",
+    title: "ब्रह्म वेद ब्रह्मैव भवति",
     deva: "स यो ह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति ॥",
     translit: "sa yo ha vai tat paramaṃ brahma veda brahmaiva bhavati",
     source: "मुण्डक उपनिषद ३.२.९",

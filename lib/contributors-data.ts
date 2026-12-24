@@ -41,21 +41,21 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'vedic',
     tradition: 'Śruti redaction · Itihāsa',
     traditionDeva: 'श्रुति-संपादन · इतिहास',
-    blurb: 'Divided the one Veda into four and arranged the Brāhmaṇas; composed the Mahābhārata, the Brahma-Sūtra and the eighteen Purāṇas — the architect of the canon.',
+    blurb: 'Tradition says he divided the one Veda into four, and credits him with the Mahābhārata, the Brahma-Sūtra and the eighteen Purāṇas.',
     works: ['Veda redaction', 'Mahābhārata', 'Brahma-Sūtra', '18 Purāṇas'],
     href: '/vedas/',
     detail: {
       intro:
-        'Vyāsa — literally “the compiler” — stands at the threshold of the recorded tradition. Born Kṛṣṇa Dvaipāyana, he is remembered less as a single author than as the organising intelligence who gave the inherited revelation its lasting architecture.',
+        'The name Vyāsa means “one who divides or arranges”. The Mahābhārata gives his own name as Kṛṣṇa Dvaipāyana. Modern scholars think these works grew over many generations and through many hands; tradition gathers them all under his name.',
       contributions: [
         'Divided the single primordial Veda into the four Saṃhitās — Ṛk, Yajus, Sāman and Atharvan — and assigned each to a disciple, founding the four lines of Vedic transmission.',
         'Arranged the Brāhmaṇa prose and the ritual apparatus that frames the hymns, fixing the relationship between mantra and rite.',
-        'Composed the Mahābhārata, the hundred-thousand-verse “fifth Veda” in which the Bhagavad-Gītā is set.',
-        'Condensed the teaching of the Upaniṣads into the 555 aphorisms of the Brahma-Sūtra — the text every later Vedāntin is obliged to interpret.',
+        'Tradition names him as the author of the Mahābhārata, the “fifth Veda” of about a hundred thousand verses, in which the Bhagavad-Gītā is set.',
+        'The Brahma-Sūtra sets out the teaching of the Upaniṣads in about 555 short aphorisms. It is the work of Bādarāyaṇa, whom tradition identifies with Vyāsa.',
         'Traditionally credited with the eighteen Mahāpurāṇas, the encyclopaedic narrative vehicle of popular dharma.',
       ],
       legacy:
-        'Because the very act of editing the canon is called vyāsa, every later redactor works in his shadow. The four Vedic schools, the epic tradition and the entire enterprise of Vedānta all trace their starting point to him.',
+        'The Vedas, the Mahābhārata, the Purāṇas and Vedānta all name Vyāsa when they tell of their beginnings. Guru Pūrṇimā is also called Vyāsa Pūrṇimā, and on that day people remember him along with their own teachers.',
     },
   },
   {
@@ -65,7 +65,7 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'वा',
     epithet: 'Ādi-kavi',
     epithetDeva: 'आदिकविः',
-    dates: 'Late Vedic period',
+    dates: 'Date uncertain',
     datesDeva: 'उत्तर वैदिक काल',
     era: 'vedic',
     tradition: 'Itihāsa · Sanskrit kāvya',
@@ -101,9 +101,9 @@ export const CONTRIBUTORS: Contributor[] = [
     works: ['Ṛgveda Maṇḍala VII', 'Yoga-Vāsiṣṭha (attrib.)'],
     detail: {
       intro:
-        'Vasiṣṭha is counted among the saptarṣis, the seven seers, and is the ṛṣi of the seventh maṇḍala of the Ṛgveda. He appears as the family priest (purohita) of the Ikṣvāku kings — the dynasty into which Rāma is later born.',
+        'Vasiṣṭha is counted among the saptarṣis, the seven seers. In the Ṛgveda he is the priest of King Sudās; in the Rāmāyaṇa and the Purāṇas he is the family priest of the Ikṣvāku kings, the dynasty into which Rāma is born.',
       contributions: [
-        'Seer of the entire seventh maṇḍala of the Ṛgveda, including the hymns to Varuṇa that are among the tradition’s most searching meditations on guilt and grace.',
+        'The seventh maṇḍala of the Ṛgveda is ascribed to Vasiṣṭha and his family. In its hymns to Varuṇa the seer admits his faults and asks for forgiveness.',
         'Embodies the office of the brahman purohita — the priest who binds the kingdom’s prosperity to right ritual conduct.',
         'Lends his name to the Vasiṣṭha Dharmasūtra and, in later tradition, to the Yoga-Vāsiṣṭha, a vast Advaitic dialogue addressed to Rāma.',
       ],
@@ -129,7 +129,7 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Viśvāmitra is the great exception among the seers — a king by birth who, by sheer ascetic resolve, won the rank of brahmarṣi that no warrior was thought able to reach. His rivalry with Vasiṣṭha is one of the oldest narrative threads in the tradition.',
       contributions: [
-        'Seer of the third maṇḍala of the Ṛgveda.',
+        'The third maṇḍala of the Ṛgveda is ascribed to Viśvāmitra and his family.',
         'Revealed the Gāyatrī mantra (Ṛgveda 3.62.10) — the verse to Savitṛ recited at dawn for three millennia and the heart of Vedic initiation.',
         'In the Rāmāyaṇa, the sage who takes the young Rāma and Lakṣmaṇa as his charges and arms them for their task.',
       ],
@@ -150,12 +150,12 @@ export const CONTRIBUTORS: Contributor[] = [
     tradition: 'Ṛgveda · Maṇḍala VI',
     traditionDeva: 'ऋग्वेद · षष्ठ मण्डल',
     blurb: 'Seer of the sixth maṇḍala. His gotra continues into both Āyurveda and Dhanurveda — a single line carries medicine and arms.',
-    works: ['Ṛgveda Maṇḍala VI', 'Bharadvāja Saṃhitā (Āyurveda)'],
+    works: ['Ṛgveda Maṇḍala VI', 'Bharadvāja Saṃhitā (attrib.)'],
     detail: {
       intro:
         'Bharadvāja is the seer of the sixth maṇḍala of the Ṛgveda and the founder of one of the most populous of brahmin gotras. His name marks a lineage that carries, unusually, both the healing arts and the science of arms.',
       contributions: [
-        'Seer of the sixth maṇḍala of the Ṛgveda.',
+        'The sixth maṇḍala of the Ṛgveda is ascribed to Bharadvāja and his family.',
         'Founding figure of the Bharadvāja gotra, one of the principal pravara lineages.',
         'Named as an early authority in the Āyurvedic tradition — the Caraka-Saṃhitā opens by tracing medical knowledge through Bharadvāja.',
         'Associated in later texts with the Dhanurveda, the science of archery and warfare.',
@@ -174,8 +174,8 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'vedic',
     tradition: 'Upaniṣad · Dharma · Yajurveda',
     traditionDeva: 'उपनिषद् · धर्म · यजुर्वेद',
-    blurb: 'Central voice of the Bṛhadāraṇyaka. Compiled the Śukla Yajurveda; the Yājñavalkya-Smṛti carries his name as a rule-book of dharma.',
-    works: ['Bṛhadāraṇyaka dialogues', 'Śukla Yajurveda', 'Yājñavalkya-Smṛti'],
+    blurb: 'Central voice of the Bṛhadāraṇyaka Upaniṣad. Tradition also links him with the Śukla Yajurveda, and the much later Yājñavalkya-Smṛti carries his name.',
+    works: ['Bṛhadāraṇyaka dialogues', 'Śukla Yajurveda', 'Yājñavalkya-Smṛti (attrib.)'],
     href: '/upanishads/',
     detail: {
       intro:
@@ -183,7 +183,7 @@ export const CONTRIBUTORS: Contributor[] = [
       contributions: [
         'Dominates the Bṛhadāraṇyaka Upaniṣad, where his dialogues — with Gārgī, Maitreyī and Janaka — set out the doctrine of the imperishable Self (ātman) and the method of negation, neti neti (“not this, not this”).',
         'Compiled and transmitted the Śukla (White) Yajurveda, the Vājasaneyī Saṃhitā, which tradition says he received afresh from the Sun.',
-        'Lends his name to the Yājñavalkya-Smṛti, one of the most systematic of the dharmaśāstras and a major source for later Hindu jurisprudence.',
+        'Lends his name to the Yājñavalkya-Smṛti, a systematic dharmaśāstra composed many centuries after the Upaniṣad and a major source for later Hindu law.',
         'Frames the teaching that the knower can never be made an object of knowledge — “you cannot see the seer of seeing.”',
       ],
       legacy:
@@ -202,7 +202,7 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'vedic',
     tradition: 'Upaniṣad · philosophy',
     traditionDeva: 'उपनिषद् · तत्त्वज्ञान',
-    blurb: 'At Janaka’s court she pressed Yājñavalkya with the question on which all metaphysics turns — and was the only interlocutor told to stop.',
+    blurb: 'At Janaka’s court she questioned Yājñavalkya about what the world rests on. He warned her once to stop, and she still rose to question him again.',
     works: ['Bṛhadāraṇyaka 3.6, 3.8'],
     href: '/upanishads/',
     detail: {
@@ -229,7 +229,7 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'vedic',
     tradition: 'Upaniṣad · philosophy',
     traditionDeva: 'उपनिषद् · तत्त्वज्ञान',
-    blurb: 'Refused her husband’s wealth and asked for what makes a thing dear instead. The Maitreyī dialogue opens the Upaniṣadic teaching on the Self.',
+    blurb: 'When her husband Yājñavalkya was dividing his wealth, she refused her share and asked him instead for the way to immortality.',
     works: ['Bṛhadāraṇyaka 2.4, 4.5'],
     href: '/upanishads/',
     detail: {
@@ -254,13 +254,13 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'vedic',
     tradition: 'Ṛgveda · southern transmission',
     traditionDeva: 'ऋग्वेद · दक्षिण प्रसार',
-    blurb: 'Seer credited with carrying Vedic dharma south of the Vindhyas. Lopāmudrā shares his hymns; the southern grammars and siddha lineages claim him as ādi-guru.',
-    works: ['Ṛgveda hymns (with Lopāmudrā)', 'Agastya-Saṃhitā'],
+    blurb: 'The seer said to have crossed the Vindhyas into the south. One of his hymns is a dialogue with Lopāmudrā; Tamil grammar and Siddha medicine both claim him as their first teacher.',
+    works: ['Ṛgveda hymns (one with Lopāmudrā)', 'Agastya-Saṃhitā'],
     detail: {
       intro:
-        'Agastya is the ṛṣi the tradition credits with carrying Vedic culture south across the Vindhya range — the sage of the threshold between north and south, and one of the saptarṣis of the southern sky. His wife Lopāmudrā is herself a hymn-composer of the Ṛgveda.',
+        'Tradition credits Agastya with carrying Vedic culture south across the Vindhya range, and he is honoured in both north and south. The bright southern star Canopus is also called Agastya. His wife Lopāmudrā is herself named among the seers of the Ṛgveda.',
       contributions: [
-        'Seer of Ṛgvedic hymns, several composed in dialogue with his wife Lopāmudrā — among the rare hymns voiced by a woman.',
+        'Many hymns in the first maṇḍala of the Ṛgveda are ascribed to him. One of them, 1.179, is a dialogue with his wife Lopāmudrā, among the few hymns that give a woman’s words.',
         'Remembered as the sage who first took Vedic dharma south of the Vindhyas, in legend bidding the mountain bow until his return.',
         'Claimed as ādi-guru by the Tamil grammatical tradition (the Agattiyam) and as a founder-figure by the Siddha medical lineages of the south.',
         'Lends his name to the Agastya-Saṃhitā and to a wide body of later tantric and astronomical literature.',
@@ -278,7 +278,7 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'म',
     epithet: '24th Tīrthaṅkara',
     epithetDeva: '२४वे तीर्थंकर',
-    dates: '599–527 BCE',
+    dates: '599–527 BCE (traditional)',
     datesDeva: 'इ.स.पूर्व ५९९–५२७',
     era: 'classical',
     tradition: 'Jaina darśana',
@@ -291,7 +291,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Vardhamāna Mahāvīra, the twenty-fourth and last Tīrthaṅkara of this cosmic age, is the figure who gave Jainism its enduring shape. A contemporary of the Buddha, he renounced a princely life for twelve years of extreme asceticism before teaching the path of liberation he had won.',
       contributions: [
         'Systematised the five great vows (mahāvratas): non-violence (ahiṃsā), truth, non-stealing, celibacy and non-possession (aparigraha).',
-        'Taught anekāntavāda, the doctrine of the many-sidedness of reality, and its logical expression syādvāda — that every assertion holds only “in some respect.”',
+        'The doctrine that reality has many sides (anekāntavāda), and that every assertion holds only “in some respect” (syādvāda), is traced to his teaching. Later Jaina teachers worked it out in detail.',
         'Carried ahiṃsā to its furthest reach, extending non-harm to every living being down to the most minute.',
         'Organised the fourfold community (saṅgha) of monks, nuns, laymen and laywomen, and stands behind the Āgama scriptures that preserve his teaching.',
       ],
@@ -306,7 +306,7 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'बु',
     epithet: 'Śākyamuni',
     epithetDeva: 'शाक्यमुनिः',
-    dates: 'c. 563–483 BCE',
+    dates: 'c. 563–483 BCE; debated',
     datesDeva: 'इ.स.पूर्व ५६३–४८३',
     era: 'classical',
     tradition: 'Bauddha darśana',
@@ -337,7 +337,7 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'classical',
     tradition: 'Vyākaraṇa · Vedāṅga',
     traditionDeva: 'व्याकरण · वेदाङ्ग',
-    blurb: 'The Aṣṭādhyāyī: nearly four thousand generative rules that derive every well-formed Sanskrit utterance. The most precise grammar written in any ancient language.',
+    blurb: 'The Aṣṭādhyāyī sets out the grammar of Sanskrit in nearly four thousand short rules, which show step by step how words are formed.',
     works: ['Aṣṭādhyāyī', 'Dhātupāṭha', 'Gaṇapāṭha'],
     href: '/vedangas/',
     detail: {
@@ -345,7 +345,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Pāṇini, working in the north-west around the fifth or fourth century BCE, produced in the Aṣṭādhyāyī a description of Sanskrit so complete and so economical that it has no rival in the ancient world. It is less a grammar book than a formal system for generating a language.',
       contributions: [
         'Composed the Aṣṭādhyāyī, nearly four thousand sūtras that derive every well-formed Sanskrit word and sentence from roots and affixes.',
-        'Built a metalanguage of technical markers, abbreviations and ordering conventions — a generative apparatus anticipating modern formal grammar by millennia.',
+        'Built a system of technical markers, abbreviations and ordering rules to keep the sūtras short. Modern linguists often compare it with the rules of formal grammar.',
         'Compiled the supporting Dhātupāṭha (list of verbal roots) and Gaṇapāṭha (lists of word-classes) on which the rules operate.',
         'Fixed the standard of classical Sanskrit, the language in which almost all later śāstra is written.',
       ],
@@ -385,7 +385,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Patañjali',
     deva: 'पतञ्जलिः',
     seal: 'प',
-    dates: 'c. 2nd c. BCE',
+    dates: 'Mahābhāṣya c. 2nd c. BCE; date of the Yoga-Sūtra debated',
     datesDeva: 'इ.स.पूर्व २ शतक',
     era: 'classical',
     tradition: 'Yoga · Vyākaraṇa',
@@ -395,7 +395,7 @@ export const CONTRIBUTORS: Contributor[] = [
     href: '/darshanas/',
     detail: {
       intro:
-        'Patañjali is the name attached to two foundational works in two different fields — the Yoga-Sūtra of meditative discipline and the Mahābhāṣya, the great grammatical commentary. Tradition treats them as one author; either way the name stands at the head of yoga as a system.',
+        'Two major works carry the name Patañjali: the Yoga-Sūtra, on meditation, and the Mahābhāṣya, on grammar. Tradition treats them as the work of one author; many scholars think they were two different people.',
       contributions: [
         'Compiled the Yoga-Sūtra, 196 aphorisms that organise meditative practice into the eight limbs (aṣṭāṅga) of yoga.',
         'Defined yoga as the stilling of the modifications of the mind (citta-vṛtti-nirodha) — the classic formulation of the whole tradition.',
@@ -403,7 +403,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'By tradition also the author of the Mahābhāṣya, the authoritative commentary on Pāṇini’s grammar.',
       ],
       legacy:
-        'The Yoga-Sūtra is the text on which the global practice of yoga ultimately rests. Patañjali’s eight limbs remain the reference framework for meditation, ethics and posture alike, from classical commentaries to the modern studio.',
+        'Many people still begin their study of yoga’s ideas with the Yoga-Sūtra. It says very little about postures, however. Most of the postures taught in classes today come from later haṭha yoga and from modern teachers.',
     },
   },
   {
@@ -411,7 +411,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Kapila',
     deva: 'कपिलः',
     seal: 'क',
-    dates: 'pre-classical',
+    dates: 'Date uncertain',
     datesDeva: 'पूर्व-अभिजात काल',
     era: 'classical',
     tradition: 'Sāṅkhya darśana',
@@ -423,7 +423,7 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Kapila is honoured as the founding ācārya of Sāṅkhya, the oldest of the six orthodox darśanas. Though almost nothing of his own work survives, the dualist vocabulary he is credited with became the common property of nearly every later Indian system.',
       contributions: [
-        'Founder of the Sāṅkhya school, traditionally credited with the (now lost) Sāṅkhya-Sūtra.',
+        'Honoured as the founder of the Sāṅkhya school. The Sāṅkhya-Sūtra is ascribed to him, but scholars consider the surviving text to be much later, from the medieval period.',
         'Set out the dualism of puruṣa (pure consciousness) and prakṛti (primal matter), and the unfolding of the world through the three guṇas.',
         'Provided the analytical scheme of the twenty-five tattvas, the categories by which existence is enumerated — the very word sāṅkhya means “enumeration.”',
         'Supplied the working vocabulary later taken up by the Gītā, Yoga, Āyurveda and Vedānta.',
@@ -437,7 +437,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Gautama (Akṣapāda)',
     deva: 'अक्षपाद गौतमः',
     seal: 'गौ',
-    dates: 'c. 2nd c. BCE',
+    dates: 'c. 2nd c. BCE – 2nd c. CE (debated)',
     datesDeva: 'इ.स.पूर्व २ शतक',
     era: 'classical',
     tradition: 'Nyāya darśana',
@@ -447,7 +447,7 @@ export const CONTRIBUTORS: Contributor[] = [
     href: '/darshanas/',
     detail: {
       intro:
-        'Akṣapāda Gautama is the founder of Nyāya, the school of logic and epistemology. His Nyāya-Sūtra gave Indian thought its formal tools of reasoning and debate — the apparatus that every other school would have to use to argue at all.',
+        'Akṣapāda Gautama is traditionally regarded as the founder of Nyāya, the school of logic and theory of knowledge. His date is uncertain, and many scholars think the Nyāya-Sūtra grew over time. Its tools of reasoning and debate were widely used, and challenged, by other schools.',
       contributions: [
         'Composed the Nyāya-Sūtra, the foundational text of Indian logic and theory of knowledge.',
         'Set out the four valid means of knowledge (pramāṇas): perception, inference, comparison and testimony.',
@@ -455,7 +455,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Built a theory of debate, fallacy and refutation that disciplined philosophical argument across all traditions.',
       ],
       legacy:
-        'Nyāya became the shared grammar of Indian reasoning; mastery of its categories was the price of entry to any serious debate. Its later “new logic” (Navya-Nyāya) developed a technical precision that rivals modern formal logic.',
+        'Nyāya’s method and vocabulary of debate were widely shared by other Indian schools, while Buddhist and Jaina thinkers challenged many of its positions. Some centuries later it gave rise to Navya-Nyāya, the “new logic”, known for its very precise technical language.',
     },
   },
   {
@@ -465,12 +465,12 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'क',
     epithet: 'Ulūka',
     epithetDeva: 'उलूकः',
-    dates: 'c. 2nd c. BCE',
+    dates: 'Date uncertain, c. 2nd c. BCE',
     datesDeva: 'इ.स.पूर्व २ शतक',
     era: 'classical',
     tradition: 'Vaiśeṣika darśana',
     traditionDeva: 'वैशेषिक दर्शन',
-    blurb: 'The Vaiśeṣika-Sūtra: an atomistic ontology of substance, quality and motion two thousand years before Dalton — and paired with Nyāya into a single school.',
+    blurb: 'The Vaiśeṣika-Sūtra sets out what the world is made of: substance, quality and motion, with matter built from indivisible atoms. The school later merged with Nyāya.',
     works: ['Vaiśeṣika-Sūtra'],
     href: '/darshanas/',
     detail: {
@@ -478,12 +478,12 @@ export const CONTRIBUTORS: Contributor[] = [
         'Kaṇāda, also called Ulūka, is the founder of Vaiśeṣika, the school of natural philosophy. His Vaiśeṣika-Sūtra proposes that the physical world is built from indivisible atoms (paramāṇu) — an analysis that pairs naturally with the logic of Nyāya.',
       contributions: [
         'Composed the Vaiśeṣika-Sūtra, the foundational text of Indian atomism and ontology.',
-        'Proposed that material substances are composed of eternal, indivisible atoms combining into dyads and triads.',
+        'Held that earth, water, fire and air are made of eternal, indivisible atoms. How atoms combine into dyads and triads was worked out in detail by later commentators.',
         'Classified reality into categories (padārthas) — substance, quality, action, generality, particularity and inherence.',
         'Grounded an account of the physical world that the allied Nyāya school adopted as its natural philosophy.',
       ],
       legacy:
-        'Kaṇāda’s atomism anticipates, in conceptual outline, ideas that European science would not reach until the nineteenth century. Fused with Nyāya, his Vaiśeṣika supplied classical India with its most developed philosophy of nature.',
+        'Vaiśeṣika and Nyāya later grew so close that they were studied together. Kaṇāda’s atom was reached by reasoning, not experiment, so it should not be equated with the atom of modern science.',
     },
   },
   {
@@ -491,22 +491,22 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Jaimini',
     deva: 'जैमिनिः',
     seal: 'जै',
-    dates: 'c. 3rd c. BCE',
+    dates: 'c. 4th–2nd c. BCE',
     datesDeva: 'इ.स.पूर्व ३ शतक',
     era: 'classical',
     tradition: 'Pūrva Mīmāṃsā',
     traditionDeva: 'पूर्व मीमांसा',
-    blurb: 'The Pūrva-Mīmāṃsā-Sūtra: the hermeneutics of Vedic ritual and the theory of injunction (vidhi) that later jurisprudence inherits whole.',
+    blurb: 'The Pūrva-Mīmāṃsā-Sūtra gives rules for interpreting Vedic ritual texts and the theory of injunction (vidhi). Later Dharmaśāstra drew on them heavily.',
     works: ['Pūrva-Mīmāṃsā-Sūtra'],
     href: '/darshanas/',
     detail: {
       intro:
-        'Jaimini is the founder of Pūrva Mīmāṃsā, the school devoted to the interpretation of the ritual portion of the Veda. His Mīmāṃsā-Sūtra is, in effect, the first systematic theory of how to read an authoritative text — a science of interpretation born from the need to apply Vedic injunction.',
+        'Jaimini is regarded as the founder of Pūrva Mīmāṃsā, the school devoted to interpreting the ritual portion of the Veda. His Mīmāṃsā-Sūtra is the earliest surviving text of the school, and it cites teachers before him. Tradition makes him a pupil of Vyāsa.',
       contributions: [
         'Composed the Pūrva-Mīmāṃsā-Sūtra, the foundational text of Vedic hermeneutics.',
         'Developed the theory of injunction (vidhi) — how a command is identified, qualified and applied — the heart of Mīmāṃsā.',
         'Defended the eternality and self-validity of the Veda and the inherent power of the ritual word.',
-        'Built the rules of textual interpretation that later Dharmaśāstra and Hindu jurisprudence inherited whole.',
+        'Developed rules of textual interpretation that later writers on Dharmaśāstra and Hindu law used extensively.',
       ],
       legacy:
         'Mīmāṃsā’s interpretive principles became the shared method for reading any normative text in India, from ritual manuals to law. Jaimini’s hermeneutics underlie the entire later tradition of dharma and its application.',
@@ -517,7 +517,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Bādarāyaṇa',
     deva: 'बादरायणः',
     seal: 'बा',
-    dates: 'c. 2nd c. BCE',
+    dates: 'Date uncertain, after c. 2nd c. BCE',
     datesDeva: 'इ.स.पूर्व २ शतक',
     era: 'classical',
     tradition: 'Vedānta · Uttara Mīmāṃsā',
@@ -529,9 +529,9 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Bādarāyaṇa is the author of the Brahma-Sūtra, the foundational text of Vedānta. In a few hundred terse aphorisms he organised the scattered teaching of the Upaniṣads into a single coherent system — and set the agenda for two thousand years of Indian metaphysics.',
       contributions: [
-        'Composed the Brahma-Sūtra (also called the Vedānta-Sūtra), summarising the Upaniṣads in 555 aphorisms.',
+        'Composed the Brahma-Sūtra (also called the Vedānta-Sūtra), which summarises the Upaniṣads. It has 555 aphorisms in Śaṅkara’s reading; other commentators count slightly differently.',
         'Reconciled apparently conflicting Upaniṣadic statements into a unified doctrine of Brahman, the ground of all being.',
-        'Established the Brahma-Sūtra as one of the three canonical bases (prasthāna-trayī) of Vedānta, beside the Upaniṣads and the Gītā.',
+        'The Brahma-Sūtra later came to be counted, beside the Upaniṣads and the Gītā, as one of the three canonical bases (prasthāna-trayī) of Vedānta.',
         'Framed the questions — the nature of Brahman, the self, and their relation — that every later school would answer differently.',
       ],
       legacy:
@@ -549,11 +549,11 @@ export const CONTRIBUTORS: Contributor[] = [
     tradition: 'Nāṭyaśāstra · aesthetics',
     traditionDeva: 'नाट्यशास्त्र · रससिद्धान्त',
     blurb: 'The Nāṭyaśāstra codified drama, music, dance and the eight rasas. Every classical Indian art still references it as a first source.',
-    works: ['Nāṭyaśāstra', 'Rasa-sūtra'],
+    works: ['Nāṭyaśāstra', 'Rasa-sūtra (an aphorism within the Nāṭyaśāstra)'],
     href: '/upavedas/',
     detail: {
       intro:
-        'Bharata Muni is the sage to whom the Nāṭyaśāstra is ascribed — the encyclopaedic treatise that codified the performing arts of classical India. It treats drama, music, dance and aesthetics as a single integrated science, and remains the first source for them all.',
+        'Bharata Muni is the sage to whom tradition ascribes the Nāṭyaśāstra. Many scholars think the text grew over time. It treats drama, music, dance and stagecraft together.',
       contributions: [
         'Compiled the Nāṭyaśāstra, the foundational treatise on theatre, dance, music and dramaturgy.',
         'Set out the theory of rasa — the aesthetic “flavours” a performance evokes — beginning with eight basic emotional states.',
@@ -561,7 +561,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Gave the rasa-sūtra, the formula relating dramatic situation, emotion and aesthetic experience that later aestheticians endlessly debated.',
       ],
       legacy:
-        'Every classical Indian art — Bharatanāṭyam, Kathak, the rāga system, Sanskrit drama — still traces its first principles to the Nāṭyaśāstra. Bharata’s rasa theory became the central concept of all Indian aesthetics.',
+        'Dance forms such as Bharatanāṭyam and Kathak still trace their principles to the Nāṭyaśāstra, though they took their present shape much later. The idea of rasa spread from drama to the discussion of poetry, music and painting.',
     },
   },
   {
@@ -581,7 +581,7 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Caraka is the redactor whose name attaches to the Caraka-Saṃhitā, the foundational treatise of Āyurvedic internal medicine (kāya-cikitsā). The text presents itself as a recension of an earlier teaching of Ātreya, organised into a systematic science of health and disease.',
       contributions: [
-        'Redacted the Caraka-Saṃhitā, the principal classical text of internal medicine.',
+        'Redacted an older work by Agniveśa, now known as the Caraka-Saṃhitā. Its missing portion was later completed by Dṛḍhabala.',
         'Set out a theory of health as the balance of the three doṣas (vāta, pitta, kapha) and disease as their disturbance.',
         'Developed systematic pathology, diagnosis, dietetics and pharmacology drawn from a vast materia medica of plants and minerals.',
         'Articulated the ethics of the physician — the duties, training and conduct expected of the vaidya.',
@@ -602,20 +602,20 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'classical',
     tradition: 'Āyurveda · śalya-tantra',
     traditionDeva: 'आयुर्वेद · शल्यतंत्र',
-    blurb: 'The Suśruta-Saṃhitā describes 300+ surgical procedures, including rhinoplasty and cataract extraction — the earliest systematic surgical manual in any tradition.',
-    works: ['Suśruta-Saṃhitā', '120 surgical instruments'],
+    blurb: 'The Suśruta-Saṃhitā describes many surgical procedures, including rebuilding the nose and couching cataracts. It is among the oldest detailed works on surgery in the world.',
+    works: ['Suśruta-Saṃhitā', 'About 120 surgical instruments'],
     href: '/upavedas/',
     detail: {
       intro:
-        'Suśruta is the figure behind the Suśruta-Saṃhitā, the great classical treatise of surgery (śalya-tantra). Where Caraka systematised medicine, Suśruta systematised the knife — giving the ancient world its most detailed surgical manual.',
+        'Suśruta is the figure to whom the Suśruta-Saṃhitā, the main classical treatise of surgery (śalya-tantra), is ascribed. The Caraka-Saṃhitā concentrates on medical treatment, while the Suśruta-Saṃhitā gives surgery much fuller attention.',
       contributions: [
-        'Compiled the Suśruta-Saṃhitā, describing more than three hundred surgical procedures and over a hundred surgical instruments.',
+        'The Suśruta-Saṃhitā describes many surgical methods and over a hundred instruments. The often-quoted figure of three hundred procedures depends on how they are counted.',
         'Detailed operations including rhinoplasty (reconstruction of the nose), cataract couching, the removal of stones and the suturing of wounds.',
         'Laid out a programme of surgical training, including practice on models, gourds and animal tissue.',
         'Integrated surgery with anatomy, requiring direct study of the body — unusual in the ancient world.',
       ],
       legacy:
-        'Suśruta is often called the father of surgery, and of plastic surgery in particular; the Suśruta-Saṃhitā describes rebuilding a nose with skin from the cheek. The Indian operation that reached Europe, reported in London in 1794, used skin from the forehead, and its link to the text is unproven. The Suśruta-Saṃhitā stands as the earliest systematic surgical treatise of any tradition.',
+        'Suśruta is often called the father of surgery, and of plastic surgery in particular; the Suśruta-Saṃhitā describes rebuilding a nose with skin from the cheek. The Indian operation that reached Europe, reported in London in 1794, used skin from the forehead, and its link to the text is unproven. The Suśruta-Saṃhitā is counted among the oldest detailed and systematic works on surgery in the world.',
     },
   },
   {
@@ -641,7 +641,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Articulated the two-truths distinction between conventional and ultimate reality.',
       ],
       legacy:
-        'Nāgārjuna’s emptiness became the philosophical core of Mahāyāna across Tibet, China and Japan, and his dialectical method is studied alongside the great logicians of the world. Few Indian thinkers have had so wide and so lasting an influence.',
+        'Nāgārjuna’s idea of emptiness deeply influenced the Buddhist traditions of Tibet, China and Japan, where many commentaries were written on his works. They are still studied in universities and monasteries around the world.',
     },
   },
   {
@@ -660,13 +660,13 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Kālidāsa is, by near-universal consent, the greatest poet and dramatist of classical Sanskrit. Little is known of his life, but his works set the standard of kāvya — the ideal of elegance, suggestion and emotional depth against which all later Sanskrit literature measures itself.',
       contributions: [
-        'Wrote the play Abhijñāna-Śākuntalam, the most celebrated drama in Sanskrit and the first to be widely translated into European languages.',
+        'Wrote the play Abhijñāna-Śākuntalam, the most celebrated drama in Sanskrit. William Jones translated it into English in 1789, and versions in other European languages followed.',
         'Composed the great court epics (mahākāvya) Raghuvaṃśa and Kumārasambhava.',
         'Created the lyric Meghadūta (“The Cloud Messenger”), a perfect miniature of longing and landscape.',
-        'Perfected the poetics of suggestion (dhvani) and the union of natural description with human emotion.',
+        'Joined the description of nature with human emotion. Later critics who developed the theory of suggestion (dhvani) drew examples from his poetry.',
       ],
       legacy:
-        'Kālidāsa became the touchstone of literary taste for the whole tradition — “the kavi” without qualification. The European discovery of Śākuntalā in the eighteenth century, which moved Goethe to praise, helped spark the Western fascination with Indian literature.',
+        'Sanskrit tradition calls Kālidāsa kavikulaguru, the teacher of the family of poets. Śākuntalam reached Europe in translation at the end of the eighteenth century, and Goethe wrote a poem in its praise. European interest in Indian literature grew after that.',
     },
   },
   {
@@ -674,25 +674,25 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Āryabhaṭa',
     deva: 'आर्यभटः',
     seal: 'आ',
-    dates: '476–550 CE',
+    dates: '476 – c. 550 CE',
     datesDeva: 'इ.स. ४७६–५५०',
     era: 'classical',
     tradition: 'Gaṇita · Jyotiṣa',
     traditionDeva: 'गणित · ज्योतिष',
-    blurb: 'The Āryabhaṭīya: place-value notation, the sine table, π to four decimals, the day-length of the sidereal rotation, and the rotation of the Earth on its axis.',
-    works: ['Āryabhaṭīya', 'Sūrya-siddhānta line'],
+    blurb: 'The Āryabhaṭīya, written around 499 CE, contains a sine table, a close value of π and the idea that the Earth rotates on its axis.',
+    works: ['Āryabhaṭīya', 'Ārya-siddhānta (lost)'],
     href: '/vedangas/',
     detail: {
       intro:
-        'Āryabhaṭa, writing at the age of twenty-three in 499 CE, produced in the Āryabhaṭīya a compact masterpiece of mathematics and astronomy that placed Indian science at the frontier of the ancient world.',
+        'Āryabhaṭa was a mathematician and astronomer who says in the Āryabhaṭīya that he was twenty-three in 499 CE. In about 120 verses the work covers mathematics, the reckoning of time and the motion of the planets.',
       contributions: [
-        'Used a place-value system and a unique alphabetic notation for very large numbers.',
-        'Gave an accurate value of π (3.1416) and the first Indian sine table, founding the trigonometry that would pass to the Islamic world and Europe.',
-        'Proposed that the Earth rotates on its axis, explaining the apparent daily motion of the stars — a millennium before Copernicus.',
-        'Computed the length of the sidereal day and year with remarkable accuracy and explained eclipses by the shadows of Earth and Moon.',
+        'Devised his own alphabetic notation for very large numbers. His methods of calculation suggest that he knew the place-value system.',
+        'Gave π as 3.1416, noting that the value is approximate, and one of the earliest surviving sine tables.',
+        'Proposed that the Earth rotates on its axis, explaining the apparent daily motion of the stars. Many later Indian astronomers rejected the idea.',
+        'Gave a nearly exact length for the sidereal day. He explained lunar eclipses by the Earth’s shadow and solar eclipses by the Moon covering the Sun.',
       ],
       legacy:
-        'Āryabhaṭa’s work, translated into Arabic, fed the great flowering of medieval astronomy and reached Europe through that channel. India’s first satellite was named for him — a measure of his standing as the founder of the mathematical tradition.',
+        'Many commentaries were written on Āryabhaṭa’s work in India, and the mathematicians of Kerala built on it. His ideas also reached Arabic scholars. India’s first satellite, launched in 1975, was named after him.',
     },
   },
   {
@@ -700,7 +700,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Varāhamihira',
     deva: 'वराहमिहिरः',
     seal: 'व',
-    dates: '505–587 CE',
+    dates: 'c. 505–587 CE',
     datesDeva: 'इ.स. ५०५–५८७',
     era: 'classical',
     tradition: 'Jyotiṣa · samhitā',
@@ -726,25 +726,25 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Ādi Śaṅkarācārya',
     deva: 'आदि शङ्कराचार्यः',
     seal: 'श',
-    dates: '788–820 CE',
+    dates: 'Traditionally 788–820 CE',
     datesDeva: 'इ.स. ७८८–८२०',
     era: 'classical',
     tradition: 'Advaita Vedānta',
     traditionDeva: 'अद्वैत वेदान्त',
-    blurb: 'Bhāṣyas on the Upaniṣads, Brahma-Sūtra and Gītā (the prasthāna-trayī), and the four maṭhas at the four corners of the subcontinent — Advaita made institutional.',
-    works: ['Brahma-Sūtra Bhāṣya', 'Vivekacūḍāmaṇi', 'Four maṭhas'],
+    blurb: 'In commentaries on the Upaniṣads, the Brahma-Sūtra and the Gītā, Śaṅkara set out the Advaita teaching that the self and Brahman are not different.',
+    works: ['Brahma-Sūtra Bhāṣya', 'Vivekacūḍāmaṇi (attributed)', 'Four maṭhas (by tradition)'],
     href: '/vedanta-schools/',
     detail: {
       intro:
-        'Ādi Śaṅkara, in a life traditionally said to have lasted only thirty-two years, gave Advaita Vedānta its decisive philosophical form and its lasting institutional shape. He is the most influential of all the Vedānta ācāryas.',
+        'Ādi Śaṅkara gave Advaita Vedānta its detailed philosophical form. Tradition says he lived only thirty-two years and dates him to 788–820, but many scholars now place him in the first half of the eighth century.',
       contributions: [
         'Wrote bhāṣyas (commentaries) on the prasthāna-trayī — the principal Upaniṣads, the Brahma-Sūtra and the Bhagavad-Gītā.',
         'Systematised the doctrine of Advaita (non-dualism): Brahman alone is real, the world is appearance (māyā), and the self (ātman) is identical with Brahman.',
-        'Established four maṭhas at the cardinal corners of the subcontinent, founding a monastic order that endures to this day.',
-        'Composed independent works such as the Vivekacūḍāmaṇi and a body of devotional hymns.',
+        'According to tradition, established four maṭhas at Śṛṅgerī, Dvārakā, Purī and Jyotirmaṭh, which still function today.',
+        'The Vivekacūḍāmaṇi and many devotional hymns are attributed to him, though scholars disagree about how many he actually wrote.',
       ],
       legacy:
-        'Śaṅkara’s Advaita became the dominant philosophical strand of Hinduism and the reference point — whether to follow or to refute — for every later Vedāntin. Through the maṭhas and the Daśanāmī order he gave Hindu monasticism its enduring institutional frame.',
+        'Later Vedānta teachers either followed Śaṅkara or answered him. He is also traditionally credited with founding the Daśanāmī order of monks. His commentaries are still studied in maṭhas and universities.',
     },
   },
 
@@ -754,7 +754,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Abhinavagupta',
     deva: 'अभिनवगुप्तः',
     seal: 'अ',
-    dates: '950–1016 CE',
+    dates: 'c. 950–1016 CE',
     datesDeva: 'इ.स. ९५०–१०१६',
     era: 'medieval',
     tradition: 'Kashmir Śaivism · aesthetics',
@@ -766,12 +766,12 @@ export const CONTRIBUTORS: Contributor[] = [
         'Abhinavagupta is the towering genius of Kashmir — a philosopher, mystic, aesthetician and tantric master who synthesised the traditions of his region into a single grand system. He worked with equal mastery in metaphysics and in the theory of art.',
       contributions: [
         'Composed the Tantrāloka, the monumental synthesis of the monistic Trika (Kashmir) Śaivism.',
-        'Developed the philosophy of recognition (pratyabhijñā) — that liberation is the recognition of one’s identity with Śiva, the universal consciousness.',
+        'Explained in his commentaries the philosophy of recognition (pratyabhijñā), first set out by Somānanda and Utpaladeva: liberation is recognising that one is Śiva.',
         'Wrote the Abhinava-Bhāratī, the great commentary on the Nāṭyaśāstra, giving rasa theory its definitive philosophical formulation.',
-        'In the Locana, advanced the theory of dhvani (poetic suggestion) as the soul of poetry.',
+        'Wrote the Locana, a commentary on the Dhvanyāloka of Ānandavardhana, who had declared dhvani (poetic suggestion) to be the soul of poetry.',
       ],
       legacy:
-        'Abhinavagupta unified Indian aesthetics and Śaiva metaphysics as no one before or since. His account of rasa as a form of self-luminous bliss remains the high point of Indian theory of art, and Kashmir Śaivism is undergoing a worldwide revival in his name.',
+        'Abhinavagupta explained that a spectator briefly forgets personal joys and sorrows and tastes a pure delight. Most later thinkers built on this account of rasa. Since the twentieth century the study of Kashmir Śaivism has grown again in India and abroad.',
     },
   },
   {
@@ -779,22 +779,22 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Rāmānujācārya',
     deva: 'रामानुजाचार्यः',
     seal: 'रा',
-    dates: '1017–1137 CE',
+    dates: 'Traditionally 1017–1137 CE',
     datesDeva: 'इ.स. १०१७–११३७',
     era: 'medieval',
     tradition: 'Viśiṣṭādvaita Vedānta',
     traditionDeva: 'विशिष्टाद्वैत वेदान्त',
-    blurb: 'The Śrī-Bhāṣya argues that the soul is real and distinct yet inseparable from God. Reformed Śrīraṅgam temple worship and opened it across caste.',
+    blurb: 'The Śrī-Bhāṣya argues that the soul is real and distinct from God, yet cannot exist apart from God.',
     works: ['Śrī-Bhāṣya', 'Vedārtha-Saṅgraha', 'Gītā-Bhāṣya'],
     href: '/vedanta-schools/',
     detail: {
       intro:
-        'Rāmānuja is the founder of Viśiṣṭādvaita (“qualified non-dualism”) and the greatest philosopher of the theistic Vedānta tradition. Against Śaṅkara’s austere monism he argued for a personal God in whom souls and the world are real, distinct, yet wholly dependent.',
+        'Rāmānuja is the chief teacher of Viśiṣṭādvaita (“qualified non-dualism”), which holds that Brahman is one, while souls and the world are real parts of it. He gave a firm philosophical form to the Śrī Vaiṣṇava tradition he received from Nāthamuni and Yāmunācārya.',
       contributions: [
         'Wrote the Śrī-Bhāṣya, the authoritative Viśiṣṭādvaita commentary on the Brahma-Sūtra.',
         'Argued that the individual self and the world are real attributes (viśeṣaṇa) of Brahman — neither identical with God nor separate from him.',
         'Gave bhakti and prapatti (loving surrender) a rigorous philosophical foundation alongside knowledge.',
-        'Reformed worship at the Śrīraṅgam temple and, by tradition, opened its teaching across barriers of caste.',
+        'According to tradition, reorganised worship at the Śrīraṅgam temple. A well-known story says he shared a secret mantra with everyone regardless of caste.',
       ],
       legacy:
         'Rāmānuja gave devotional Hinduism its intellectual backbone; the great Vaiṣṇava bhakti movements that followed drew on his synthesis of philosophy and devotion. His Śrī Vaiṣṇava tradition remains a living force in south India and beyond.',
@@ -807,7 +807,7 @@ export const CONTRIBUTORS: Contributor[] = [
     seal: 'म',
     epithet: 'Ānandatīrtha',
     epithetDeva: 'आनन्दतीर्थः',
-    dates: '1238–1317 CE',
+    dates: 'c. 1238–1317 CE',
     datesDeva: 'इ.स. १२३८–१३१७',
     era: 'medieval',
     tradition: 'Dvaita Vedānta',
@@ -819,7 +819,7 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Madhva, also called Ānandatīrtha, is the founder of Dvaita (“dualist”) Vedānta — the most uncompromising of the three great Vedānta schools. Against both Śaṅkara and Rāmānuja he held that God, souls and the world are each fully and eternally real and irreducibly distinct.',
       contributions: [
-        'Composed thirty-seven works, including bhāṣyas on every text of the prasthāna-trayī.',
+        'Thirty-seven works are attributed to him, including commentaries on ten principal Upaniṣads, the Bhagavad-Gītā and the Brahma-Sūtra.',
         'Argued for an absolute distinction (bheda) between God (Viṣṇu), the individual souls, and matter — five eternal differences in all.',
         'Defended a robust realism and the dependence of all beings on a wholly independent, supreme God.',
         'Founded the Dvaita tradition centred at Uḍupi, with its enduring system of monastic worship.',
@@ -833,24 +833,24 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Bhāskara II',
     deva: 'भास्कराचार्यः',
     seal: 'भा',
-    dates: '1114–1185 CE',
+    dates: 'c. 1114–1185 CE',
     datesDeva: 'इ.स. १११४–११८५',
     era: 'medieval',
     tradition: 'Gaṇita · Jyotiṣa',
     traditionDeva: 'गणित · ज्योतिष',
-    blurb: 'The Siddhānta-Śiromaṇi treats algebra, calculus precursors and planetary theory; the Līlāvatī teaches arithmetic in verse to a daughter.',
+    blurb: 'The Siddhānta-Śiromaṇi treats arithmetic, algebra and planetary theory; its Līlāvatī teaches arithmetic in verse.',
     works: ['Līlāvatī', 'Bījagaṇita', 'Siddhānta-Śiromaṇi'],
     detail: {
       intro:
-        'Bhāskara II, known as Bhāskarācārya, is the greatest mathematician-astronomer of medieval India, working at the Ujjain observatory in the twelfth century. His Siddhānta-Śiromaṇi crowns the classical Indian tradition of gaṇita and jyotiṣa.',
+        'Bhāskara II, known as Bhāskarācārya, was a twelfth-century mathematician and astronomer. He places his home town near the Sahyādri hills, and says he wrote the Siddhānta-Śiromaṇi at the age of thirty-six, around 1150 CE.',
       contributions: [
         'Composed the four-part Siddhānta-Śiromaṇi, covering arithmetic (Līlāvatī), algebra (Bījagaṇita), the sphere (Golādhyāya) and planetary mathematics (Grahagaṇita).',
-        'Anticipated key ideas of calculus — the instantaneous rate of motion and a form of Rolle’s theorem — five centuries before Newton and Leibniz.',
-        'Advanced the solution of indeterminate (Pell-type) equations through the cakravāla (cyclic) method.',
-        'Wrote the Līlāvatī, a treatise on arithmetic in elegant verse, traditionally addressed to his daughter.',
+        'Gave a method for finding a planet’s speed at a given instant. It resembles some ideas later developed in calculus, though he did not set out a full calculus.',
+        'Explained the cakravāla (cyclic) method for indeterminate (Pell-type) equations, already known to the earlier mathematician Jayadeva, and solved difficult examples with it.',
+        'Wrote the Līlāvatī, a treatise on arithmetic in verse. A story of much later date says it was written for his daughter.',
       ],
       legacy:
-        'Bhāskara’s work was the high-water mark of Indian mathematics before the colonial era, and the Līlāvatī remained a standard textbook for centuries. His intuitions about infinitesimals place him among the forerunners of the calculus.',
+        'The Līlāvatī was used as a textbook in India for centuries, and Faizī of Akbar’s court translated it into Persian in the sixteenth century. An inscription at Pāṭaṇ in Khandesh records that his grandson founded a school there for the study of his works.',
     },
   },
   {
@@ -865,13 +865,13 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'medieval',
     tradition: 'Marathi bhakti · Nāth · Vārkarī',
     traditionDeva: 'मराठी भक्ती · नाथ · वारकरी',
-    blurb: 'At nineteen he wrote the Bhāvārtha-Dīpikā — the Gītā translated and unfolded in Marathi ovis — and gave the Vārkarī tradition its first scripture.',
+    blurb: 'He unfolded the meaning of the Gītā in Marathi ovī verse. Vārkarīs still read his Jñāneśvarī every day.',
     works: ['Jñāneśvarī', 'Amṛtānubhava', 'Haripāṭh'],
     detail: {
       intro:
-        'Jñāneśvar, affectionately called Māuli (“Mother”), is the founding saint of the Marathi Vārkarī tradition. In a life of barely twenty-one years he gave Maharashtra its first great work of philosophy and devotion in the people’s own language.',
+        'Jñāneśvar, affectionately called Māuli (“Mother”), is among the founding saints of the Vārkarī tradition. In a life of barely twenty-one years he gave Marathi the Jñāneśvarī and the Amṛtānubhava.',
       contributions: [
-        'Wrote the Jñāneśvarī (Bhāvārtha-Dīpikā) at nineteen — a commentary on the Bhagavad-Gītā in flowing Marathi ovī verse.',
+        'Composed the Jñāneśvarī (Bhāvārtha-Dīpikā), a commentary on the Bhagavad-Gītā in Marathi ovī verse, around 1290 CE. By the usual dates he was then about fifteen or sixteen.',
         'Composed the Amṛtānubhava, an original work of Advaitic philosophy independent of any Sanskrit base.',
         'Drew together the Nāth yogic lineage and Vārkarī devotion to Viṭṭhal of Pandharpur.',
         'Made the deepest teaching of the Gītā accessible to ordinary Marathi speakers for the first time.',
@@ -885,19 +885,19 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Nāmdev',
     deva: 'नामदेवः',
     seal: 'ना',
-    dates: '1270–1350 CE',
+    dates: 'c. 1270–1350 CE',
     datesDeva: 'इ.स. १२७०–१३५०',
     era: 'medieval',
     tradition: 'Marathi bhakti · Vārkarī',
     traditionDeva: 'मराठी भक्ती · वारकरी',
-    blurb: 'A tailor of Pandharpur whose abhangas became canon in two languages — Marathi and Gurmukhi. Sixty-one of his hymns sit in the Guru Granth Sāhib.',
+    blurb: 'A tailor of Pandharpur who sang abhangas to Viṭṭhal in Marathi. Sixty-one of his Hindi hymns are in the Guru Granth Sāhib.',
     works: ['Marathi abhangas', 'Hindi pads in Granth Sāhib'],
     detail: {
       intro:
         'Nāmdev, a tailor of Pandharpur, is one of the earliest and best-loved of the Vārkarī sant-poets — and the rare saint whose voice became canon in two religious traditions and two languages.',
       contributions: [
-        'Composed thousands of Marathi abhangas in devotion to Viṭṭhal, sung on the Vārkarī pilgrimage to this day.',
-        'Wrote hymns in early Hindi/Gurmukhi, sixty-one of which are included in the Sikh Guru Granth Sāhib.',
+        'A large body of Marathi abhangas to Viṭṭhal bears his name, still sung on the Vārkarī pilgrimage. Scholars think some are by later poets also called Nāmdev.',
+        'Composed hymns in early Hindi as well. Sixty-one under his name are included, in Gurmukhi script, in the Sikh Guru Granth Sāhib.',
         'Carried the message of nirguṇa and saguṇa bhakti across north India during long travels in the Punjab.',
         'Helped shape the communal, egalitarian style of Vārkarī devotion alongside Jñāneśvar.',
       ],
@@ -910,24 +910,24 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Vidyāraṇya',
     deva: 'विद्यारण्यः',
     seal: 'वि',
-    dates: '1268–1386 CE',
+    dates: '14th century (d. 1386 CE, by tradition)',
     datesDeva: 'इ.स. १२६८–१३८६',
     era: 'medieval',
     tradition: 'Advaita · institution-building',
     traditionDeva: 'अद्वैत · संस्था-स्थापना',
-    blurb: 'Pañcadaśī and Jīvanmukti-Viveka systematise Advaita for the householder. The intellectual force behind the founding of the Vijayanagara empire.',
-    works: ['Pañcadaśī', 'Jīvanmukti-Viveka', 'Sarva-darśana-Saṅgraha'],
+    blurb: 'His Pañcadaśī explains Advaita Vedānta in plain steps. Tradition also links him with the founding of Vijayanagara.',
+    works: ['Pañcadaśī', 'Jīvanmukti-Viveka', 'Sarva-darśana-Saṅgraha (attributed)'],
     detail: {
       intro:
-        'Vidyāraṇya was a towering Advaitin scholar and statesman of the fourteenth century, head of the Śṛṅgeri maṭha, who combined the deepest learning with a decisive role in the politics of his age.',
+        'Vidyāraṇya was a fourteenth-century teacher of Advaita Vedānta and head of the Śṛṅgeri maṭha. Tradition says he was called Mādhava before renunciation and was the brother of Sāyaṇa, the commentator on the Vedas.',
       contributions: [
         'Wrote the Pañcadaśī, one of the clearest systematic manuals of Advaita Vedānta for the seeker.',
         'Composed the Jīvanmukti-Viveka on liberation while still living.',
-        'Associated with the Sarva-darśana-Saṅgraha, the great compendium surveying all the philosophical schools of India.',
-        'Served as the intellectual and spiritual force behind the founding of the Vijayanagara empire, a bulwark of Hindu culture in the south.',
+        'The Sarva-darśana-Saṅgraha, a survey of sixteen Indian schools of thought, is attributed to him; some scholars assign it to another Mādhava of the same family.',
+        'Tradition says he guided Harihara and Bukka in founding the Vijayanagara kingdom. The story appears in later records, and historians disagree about it.',
       ],
       legacy:
-        'Vidyāraṇya united contemplative depth with worldly purpose; his Pañcadaśī is still a standard text of Advaita, and the empire he helped found preserved south Indian temple culture, music and literature for two centuries.',
+        'Students of Advaita still begin with the Pañcadaśī, and Vidyāraṇya is held in high honour in the Śṛṅgeri tradition. Inscriptions record land grants to the maṭha by the first Vijayanagara kings.',
     },
   },
   {
@@ -935,24 +935,24 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Mādhava of Saṅgamagrāma',
     deva: 'माधवः',
     seal: 'मा',
-    dates: '1340–1425 CE',
+    dates: 'c. 1340–1425 CE',
     datesDeva: 'इ.स. १३४०–१४२५',
     era: 'medieval',
     tradition: 'Kerala school · gaṇita',
     traditionDeva: 'केरळ गणित संप्रदाय',
-    blurb: 'Founder of the Kerala school. Infinite-series expansions for π, sine and cosine — three centuries before Leibniz, Newton and Gregory.',
+    blurb: 'Founder of the Kerala school. Infinite series for π, sine and cosine, about two and a half centuries before they were found in Europe.',
     works: ['Mādhava–Leibniz series', 'Sine & cosine series'],
     detail: {
       intro:
-        'Mādhava of Saṅgamagrāma is the founder of the Kerala school of mathematics and astronomy — and, on the evidence of his results, one of the most original mathematicians of the pre-modern world. He arrived at the heart of mathematical analysis centuries before Europe.',
+        'Mādhava of Saṅgamagrāma was a mathematician and astronomer of Kerala. His own mathematical writings are lost; his results are known because Nīlakaṇṭha, Jyeṣṭhadeva and Śaṅkara Vāriyar recorded them.',
       contributions: [
-        'Derived infinite-series expansions for π, the sine and the cosine — results known in Europe only with Newton, Leibniz and Gregory, three centuries later.',
+        'Credited by his successors with infinite series for π, the sine and the cosine, found in Europe by Gregory, Newton and Leibniz about two and a half centuries later.',
         'Gave the series now called the Mādhava–Leibniz series for π, with methods to accelerate its convergence.',
         'Founded the Kerala school, whose lineage (Nīlakaṇṭha, Jyeṣṭhadeva) carried his analysis forward for generations.',
-        'Effectively reached the threshold of the calculus through the study of infinite processes.',
+        'His school studied sums of ever smaller parts, an idea also found in calculus, though it did not develop a full calculus.',
       ],
       legacy:
-        'Mādhava’s infinite series are among the most remarkable achievements of Indian mathematics, anticipating central tools of modern analysis. The Kerala school he founded shows the classical tradition still innovating at the highest level on the eve of the modern age.',
+        'Jyeṣṭhadeva’s Yuktibhāṣā, written in Malayalam, explains how these series are proved. Charles Whish described the work in English in the nineteenth century. There is no firm evidence that it had reached Europe earlier.',
     },
   },
   {
@@ -960,7 +960,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Kabīr',
     deva: 'कबीरः',
     seal: 'क',
-    dates: '1440–1518 CE',
+    dates: '15th century (exact years debated)',
     datesDeva: 'इ.स. १४४०–१५१८',
     era: 'medieval',
     tradition: 'Nirguṇa bhakti · sant',
@@ -1010,19 +1010,19 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Sūrdās',
     deva: 'सूरदासः',
     seal: 'सू',
-    dates: '1478–1583 CE',
+    dates: 'c. 16th century (traditionally 1478–1583 CE)',
     datesDeva: 'इ.स. १४७८–१५८३',
     era: 'medieval',
     tradition: 'Braj bhakti · Puṣṭimārga',
     traditionDeva: 'ब्रज भक्ती · पुष्टिमार्ग',
-    blurb: 'The blind poet whose Sūrsāgar fills four thousand pads with the childhood of Kṛṣṇa — the lyric voice of Braj-bhāṣā devotion.',
-    works: ['Sūrsāgar', 'Sāhitya-Laharī'],
+    blurb: 'The poet, blind by tradition, who sang of the childhood of Kṛṣṇa and Yaśodā’s love in Braj-bhāṣā.',
+    works: ['Sūrsāgar', 'Sāhitya-Laharī (attributed)'],
     detail: {
       intro:
         'Sūrdās is the great poet of Braj-bhāṣā Kṛṣṇa devotion — traditionally remembered as blind, and as the most tender singer of the child Kṛṣṇa’s play in all of Hindi literature.',
       contributions: [
-        'Composed the Sūrsāgar, a vast collection of pads on the life and play (līlā) of Kṛṣṇa, especially his childhood in Braj.',
-        'Wrote in the Puṣṭimārga tradition of Vallabha, giving its devotion its most beloved lyric form.',
+        'The Sūrsāgar collects his pads on Kṛṣṇa. The printed edition has about five thousand, but early manuscripts hold far fewer, and later poets added to it.',
+        'The Puṣṭimārga tradition remembers him as a pupil of Vallabha; some scholars doubt the link.',
         'Perfected the vātsalya (parental tenderness) and śṛṅgāra (love) moods of Kṛṣṇa-bhakti.',
         'Shaped the literary register of Braj-bhāṣā as a language of devotional poetry.',
       ],
@@ -1048,7 +1048,7 @@ export const CONTRIBUTORS: Contributor[] = [
       contributions: [
         'Founded the Puṣṭimārga, the path of divine grace centred on loving service (sevā) to Kṛṣṇa as Śrī Nāthajī.',
         'Taught Śuddhādvaita, in which the world is a real, unillusory manifestation of Brahman (Kṛṣṇa).',
-        'Wrote the Aṇu-Bhāṣya on the Brahma-Sūtra and the Subodhinī commentary on the Bhāgavata-Purāṇa.',
+        'Wrote the Aṇu-Bhāṣya on the Brahma-Sūtra, believed to have been completed by his son Viṭṭhalnāth, and the Subodhinī, which survives for only some books of the Bhāgavata-Purāṇa.',
         'Composed the Ṣoḍaśa-Granthāḥ, sixteen short works guiding the devotee’s life.',
       ],
       legacy:
@@ -1085,7 +1085,7 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Mīrā Bāī',
     deva: 'मीराबाई',
     seal: 'मी',
-    dates: '1498–1547 CE',
+    dates: 'c. 1498–1547 CE',
     datesDeva: 'इ.स. १४९८–१५४७',
     era: 'medieval',
     tradition: 'Rajasthani bhakti · Kṛṣṇa',
@@ -1094,9 +1094,9 @@ export const CONTRIBUTORS: Contributor[] = [
     works: ['Padāvalī', 'Bhajans'],
     detail: {
       intro:
-        'Mīrā Bāī, a Rajput princess of Mewar, is the most famous woman saint-poet of the bhakti age — remembered for renouncing royal life and worldly marriage for an all-consuming devotion to Kṛṣṇa as her only Lord.',
+        'Mīrā Bāī is said to have been born in the Rajput house of Merta and married into the royal house of Mewar. She is remembered for a devotion to Kṛṣṇa as her only Lord. Much of her life story comes from legend.',
       contributions: [
-        'Composed hundreds of padas (bhajans) of passionate devotion to Kṛṣṇa, sung in Rajasthani, Braj and Gujarati.',
+        'Hundreds of padas to Kṛṣṇa bear her name, sung in Rajasthani, Braj and Gujarati. They were long passed on by mouth, so it is not certain how many are hers.',
         'Defied the conventions of caste, gender and royal duty in the name of her chosen devotion.',
         'Gave bhakti one of its most personal and emotionally direct voices.',
         'Became, in her own life, a symbol of devotion that overrides every social bond.',
@@ -1121,8 +1121,8 @@ export const CONTRIBUTORS: Contributor[] = [
       intro:
         'Eknāth is the great sixteenth-century saint of the Marathi Vārkarī tradition — a householder-sage who was at once a devotional poet, a social reformer and the careful editor who rescued the tradition’s foundational text.',
       contributions: [
-        'Wrote the Eknāthī Bhāgavata, a Marathi commentary on the eleventh book of the Bhāgavata-Purāṇa, and the Bhāvārtha-Rāmāyaṇa.',
-        'Produced a critical edition of the Jñāneśvarī, restoring Jñāneśvar’s text from corrupted manuscripts.',
+        'Wrote the Eknāthī Bhāgavata, a Marathi commentary on the eleventh book of the Bhāgavata-Purāṇa, and began the Bhāvārtha-Rāmāyaṇa, which a disciple is said to have completed.',
+        'Compared copies of the Jñāneśvarī and prepared a corrected text around 1584 CE.',
         'Composed bhārūds — dramatic, colloquial devotional songs that carried teaching to ordinary people.',
         'Challenged caste prejudice in his own conduct, insisting on the dignity of the marginalised.',
       ],
@@ -1135,19 +1135,19 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Tulsīdās',
     deva: 'तुलसीदासः',
     seal: 'तु',
-    dates: '1532–1623 CE',
+    dates: 'c. 1532–1623 CE',
     datesDeva: 'इ.स. १५३२–१६२३',
     era: 'medieval',
     tradition: 'Awadhi bhakti · Rāma',
     traditionDeva: 'अवधी भक्ती · राम',
-    blurb: 'The Rāmcaritmānas told the Rāma story in Awadhi for everyone north India had ever read off a temple wall. The most recited text in Hindi-belt homes.',
+    blurb: 'Tulsīdās told the story of Rāma in Awadhi, the speech of ordinary people. His Rāmcaritmānas is read in homes across north India.',
     works: ['Rāmcaritmānas', 'Hanumān Cālīsā', 'Vinaya-Patrikā'],
     detail: {
       intro:
         'Tulsīdās is the supreme poet of north Indian Rāma devotion — the author of the Rāmcaritmānas, which placed the story of Rāma in the hearts and homes of the Hindi-speaking world.',
       contributions: [
         'Composed the Rāmcaritmānas, retelling the Rāma story in Awadhi for ordinary people, not only the Sanskrit-learned.',
-        'Wrote the Hanumān Cālīsā, perhaps the most recited devotional hymn in all of north India.',
+        'Traditionally credited with the Hanumān Cālīsā, one of the most widely recited hymns in north India.',
         'Composed the Vinaya-Patrikā and other works of Rāma-bhakti.',
         'Fused the highest devotion with a vision of dharma and the ideal social order (Rāma-rājya).',
       ],
@@ -1160,18 +1160,18 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Tukārām',
     deva: 'तुकारामः',
     seal: 'तु',
-    dates: '1608–1650 CE',
+    dates: 'c. 1608–1650 CE',
     datesDeva: 'इ.स. १६०८–१६५०',
     era: 'medieval',
     tradition: 'Marathi bhakti · Vārkarī',
     traditionDeva: 'मराठी भक्ती · वारकरी',
-    blurb: 'Five thousand abhangas — the unsparing inner voice of Marathi bhakti. Sang of doubt and the absent God as honestly as of presence.',
+    blurb: 'About four and a half thousand abhangas. He sang of doubt and the absent God as honestly as of presence.',
     works: ['Tukārām-gāthā', 'Abhanga corpus'],
     detail: {
       intro:
         'Tukārām is the culminating saint of the Marathi Vārkarī tradition — a grocer of Dehu whose abhangas give Marathi bhakti its most honest and unsparing inner voice.',
       contributions: [
-        'Composed some five thousand abhangas, the Tukārām-gāthā, ranging from ecstatic praise to raw doubt and self-reproach.',
+        'Composed the abhangas of the Tukārām-gāthā, about four and a half thousand depending on the edition, ranging from praise to doubt and self-reproach.',
         'Sang of the absent God and the struggle of faith with the same honesty as of divine presence.',
         'Voiced the devotion of the common householder against priestly privilege and empty ritual.',
         'Brought the Vārkarī tradition begun by Jñāneśvar to its emotional and literary height.',
@@ -1202,7 +1202,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Founded maṭhas and established Hanumān temples as centres of physical and spiritual vigour.',
       ],
       legacy:
-        'Rāmdās gave Maharashtra a spirituality of action — renunciation turned toward the reconstruction of a society. His Dāsbodh and Manāche Ślok remain widely read, and his ideal of strength joined to devotion shaped Maratha self-understanding.',
+        'The Dāsbodh and Manāche Ślok are still widely read, and the āratī “Sukhakartā Duḥkhahartā” is attributed to him. His samādhi is at Sajjangad near Satara. Tradition calls him Śivājī’s guru, but historians disagree about when they met and what their relationship was.',
     },
   },
 
@@ -1225,7 +1225,7 @@ export const CONTRIBUTORS: Contributor[] = [
       contributions: [
         'Founded the Brāhmo Samāj in 1828, a reformist movement teaching the worship of one formless God and rejecting idolatry and ritualism.',
         'Translated several Upaniṣads into Bengali and English, arguing that monotheism was the true core of the Vedānta.',
-        'Campaigned successfully for the abolition of satī (widow-burning), which the colonial state banned in 1829.',
+        'Campaigned against satī (widow-burning), which the colonial government banned in the Bengal Presidency in 1829.',
         'Championed women’s rights, modern education and a free press, and wrote the Tuhfat-ul-Muwahhidin against religious dogmatism.',
       ],
       legacy:
@@ -1250,7 +1250,7 @@ export const CONTRIBUTORS: Contributor[] = [
       contributions: [
         'Founded the Ārya Samāj in 1875, a reform movement based on the sole authority of the Vedas.',
         'Wrote the Satyārtha Prakāś (“Light of Truth”), the manifesto of his reform.',
-        'Attacked idol-worship, caste-by-birth, untouchability and child marriage, and championed women’s education and widow remarriage.',
+        'Attacked idol-worship, caste-by-birth, untouchability and child marriage, and championed women’s education. He accepted widow remarriage only within limits; the Ārya Samāj later promoted it openly.',
         'Began a Vedic commentary (Ṛgveda Bhāṣya) and revived the study of the Saṃhitās.',
       ],
       legacy:
@@ -1278,7 +1278,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Wrote the Gītā-Rahasya in a Mandalay prison, interpreting the Gītā as a manual of karma-yoga — selfless action, not withdrawal.',
         'Declared that “Swaraj is my birthright and I shall have it,” galvanising the demand for self-rule.',
         'Revived public Gaṇeśa and Śivājī festivals as vehicles of national feeling.',
-        'Wrote scholarly works on Vedic antiquity, Orion and The Arctic Home in the Vedas.',
+        'Wrote Orion and The Arctic Home in the Vedas on the age of the Vedas. Scholars today do not accept his theory of an Arctic homeland.',
       ],
       legacy:
         'Tilak transformed the freedom struggle from elite petitioning into a mass movement, and his karma-yoga reading of the Gītā gave Indian nationalism a spiritual charter. His call for Swaraj echoed through the entire independence movement.',
@@ -1328,7 +1328,7 @@ export const CONTRIBUTORS: Contributor[] = [
         'Electrified the 1893 Parliament of Religions in Chicago with his address on tolerance and universal religion.',
         'Founded the Rāmakṛṣṇa Mission, uniting spiritual practice with organised social service (sevā).',
         'Recast Vedānta as a rational, life-affirming, this-worldly creed — “practical Vedānta” — and taught the divinity of every human being.',
-        'Wrote enduring expositions of Rāja-Yoga, Karma-Yoga, Bhakti-Yoga and Jñāna-Yoga.',
+        'Explained Rāja-Yoga, Karma-Yoga, Bhakti-Yoga and Jñāna-Yoga in plain language; most of his books on them were prepared from his lectures.',
       ],
       legacy:
         'Vivekānanda gave modern India its spiritual self-confidence and the West its first compelling presentation of Vedānta and yoga. His vision of service as worship and his summons to national strength inspired generations of reformers and freedom-fighters.',
@@ -1397,13 +1397,13 @@ export const CONTRIBUTORS: Contributor[] = [
     tradition: 'Yoga · Vedānta · seva',
     traditionDeva: 'योग · वेदान्त · सेवा',
     blurb: 'Founded the Divine Life Society at Ṛṣikeśa. Three hundred books that taught yoga, Vedānta and a householder discipline accessible to the modern reader.',
-    works: ['Divine Life Society', '300+ books'],
+    works: ['Divine Life Society', 'About 300 books'],
     detail: {
       intro:
         'Svāmī Śivānanda was a physician who became one of the great teaching saints of modern India — a tireless populariser of yoga and Vedānta who made the tradition accessible to the ordinary householder.',
       contributions: [
         'Founded the Divine Life Society at Ṛṣikeśa in 1936 and the Sivananda Ashram on the Ganges.',
-        'Wrote more than three hundred books on yoga, Vedānta, ethics and daily spiritual practice in plain, practical language.',
+        'Wrote about three hundred books on yoga, Vedānta, ethics and daily spiritual practice in plain, practical language.',
         'Taught an integral “Yoga of Synthesis” combining karma, bhakti, rāja and jñāna yoga.',
         'Trained a worldwide network of disciples (including Vishnudevananda and Chinmayananda) who carried yoga across the globe.',
       ],
@@ -1446,7 +1446,7 @@ export const CONTRIBUTORS: Contributor[] = [
     era: 'modern',
     tradition: 'Satyāgraha · Gītā ethics',
     traditionDeva: 'सत्याग्रह · गीता नैतिकता',
-    blurb: 'Hind Svarāj and the Anāsakti-Yoga commentary on the Gītā. Satyāgraha turned ahiṃsā into a political method that ended an empire.',
+    blurb: 'Hind Svarāj and the Anāsakti-Yoga commentary on the Gītā. Through satyāgraha he made ahiṃsā a method of political struggle.',
     works: ['Hind Svarāj', 'Anāsakti-Yoga', 'My Experiments with Truth'],
     detail: {
       intro:
@@ -1455,10 +1455,10 @@ export const CONTRIBUTORS: Contributor[] = [
         'Developed satyāgraha (“holding firmly to truth”), a method of non-violent resistance tested in South Africa and India.',
         'Read the Bhagavad-Gītā as a guide to selfless, desireless action, expressed in his Anāsakti-Yoga commentary.',
         'Wrote Hind Svarāj, a critique of modern industrial civilisation, and the autobiography My Experiments with Truth.',
-        'Led the Indian independence movement to success through ahiṃsā and constructive social work.',
+        'Led the Non-Cooperation, Salt and Quit India movements in the struggle for independence, alongside constructive social work.',
       ],
       legacy:
-        'Gāndhī demonstrated that ahiṃsā could be a force in history, ending an empire without an army. His method inspired Martin Luther King, Nelson Mandela and movements for justice across the world, and made him the moral conscience of the modern age.',
+        'India became independent in 1947 through many causes and the efforts of many people, and Gāndhī’s non-violent movements played a large part. His method also inspired Martin Luther King and Nelson Mandela.',
     },
   },
   {
@@ -1474,7 +1474,7 @@ export const CONTRIBUTORS: Contributor[] = [
     tradition: 'Jurisprudence · Navayāna Buddhism',
     traditionDeva: 'विधिशास्त्र · नवयान बौद्ध',
     blurb: 'Chief architect of the Indian Constitution. The Buddha and His Dhamma reframes Buddhism as a modern social ethic for the republic.',
-    works: ['Indian Constitution', 'The Buddha and His Dhamma', 'Annihilation of Caste'],
+    works: ['Indian Constitution (as chair of the drafting committee)', 'The Buddha and His Dhamma', 'Annihilation of Caste'],
     detail: {
       intro:
         'Bhimrao Ramji Ambedkar, known as Bābāsāheb, was the jurist, economist and social reformer who became the chief architect of independent India’s Constitution and the foremost champion of the country’s oppressed.',
