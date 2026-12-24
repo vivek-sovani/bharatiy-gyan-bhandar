@@ -5904,30 +5904,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   yantra: {
     hook: 'Draw a centre, a border and four openings. Three centimetres wide, it hangs round your neck. A hundred metres wide, you walk through it. The same drawing works in every size. Choose one.',
+    intro: {
+      title: 'What are yantras and maṇḍalas?',
+      paras: [
+        'A centre, a border around it, and four doors in the four directions. Many of the sacred diagrams of India are made of these simple lines. They are called yantras or maṇḍalas. The same drawing is hidden in the rangoli at the doorstep, in the copper plate at the family shrine and in the plan of a great temple.',
+        'The meanings of the two words overlap in places. Generally speaking, a yantra belongs to one deity, has few lines and is made to last. A maṇḍala is larger and colourful, has many deities in it, and is often wiped away after the worship.',
+        'In this section we shall begin with the point and the triangle and go on to the Śrī Yantra, the maṇḍala, rangoli and the temple. Once we have learnt how to read these diagrams, we begin to see them everywhere.',
+      ],
+    },
     story: [
       {
         figure: 'polygon',
         label: 'The problem',
         title: 'Where is the centre?',
-        body: 'The world has no edges and no middle. Whoever wants to worship, to build or simply to collect their thoughts needs a place to begin. The Vedic priests already solved it with a peg and a cord: here is the centre, and here the boundary.',
+        body: 'The world has no edges, and nobody can say where its centre is. But whether we want to worship, to build a house or to collect our thoughts, we must first decide on a place. The priests of Vedic times did this in a simple way. They drove a peg into the ground, tied a cord to it and marked out a boundary. Once we have decided that the centre is here and the boundary there, a plain piece of ground becomes a sacred place.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Women, masons, priests, monks',
-        body: 'No single profession owns this art. A woman draws at her doorstep, a mason lays out the plan with a cord, a priest engraves copper, a monk trickles sand. They seldom read one another’s books, but their hands know the same shapes.',
+        body: 'This art does not belong to any single group. A woman draws a rangoli at her door, a mason marks out the foundations with a cord, a priest engraves lines in copper, and a Buddhist monk makes a maṇḍala of coloured sand. They have not read one another’s books. But their hands know the same shapes.',
       },
       {
         figure: 'stage',
         label: 'The new idea',
         title: 'Not a picture of something',
-        body: 'A portrait shows a person who is elsewhere. A yantra does not want to show anything. For the worshipper the deity is in it, as sound is in a mantra. That is why the measurements matter so much.',
+        body: 'When we look at a portrait, the person it shows is somewhere else. A yantra is different. It is not a picture of somebody. For the worshipper the deity is present in the lines themselves, just as sound is present in a mantra. This is why the measurements are so important. A syllable in a mantra must not be wrong, and in the same way a line in a yantra must not be wrong either.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'From temple to T-shirt',
-        body: 'The forms travelled with Buddhism to Tibet, China and Japan, and with traders and builders to Southeast Asia. In the twentieth century the psychologist Jung drew maṇḍalas, and painters such as S. H. Raza put the bindu on canvas. Today it is found on yoga mats as well.',
+        body: 'These diagrams travelled with Buddhism to Tibet, China and Japan. With merchants and craftsmen they also reached Southeast Asia. In the twentieth century the psychologist Jung drew maṇḍalas himself, and the painter Raza put the bindu, the point, on canvas. Today we see these designs on yoga mats and on clothes, although many people do not know what they mean.',
       },
     ],
     forces: [
@@ -5935,7 +5943,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'The kingdom as a maṇḍala',
+        headline: 'The kingdom as a maṇḍala', prose: ['The word maṇḍala is also used in politics. Kauṭilya placed his own kingdom in the centre, drew a circle of friends and enemies around it, and called this a maṇḍala.', 'Kings had their cities and temples laid out around a centre, and the palace or the royal temple stood near it. They probably wanted to show in this way that they were in the middle of the world.'],
         points: [
           { text: 'In the Arthaśāstra the circle of kings, friend and foe by turns, is also called a maṇḍala.', evidence: 'documented' },
           { text: 'Kings had temples and towns laid out round a centre, and so placed themselves near it.', evidence: 'inferred' },
@@ -5945,7 +5953,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and craft',
         weight: 2,
-        headline: 'Copper, crystal, rice flour',
+        headline: 'Copper, crystal, rice flour', prose: ['A yantra can be made of materials that suit every purse. A rich person buys one of gold or crystal, an ordinary home has one of copper, and for a rangoli a little flour is enough.', 'The lines, however, remain the same everywhere. The meaning of the diagram does not depend on whether the material is cheap or expensive.'],
         points: [
           { text: 'There is a yantra for every purse, from gold and crystal down to flour and coloured earth.', evidence: 'documented' },
         ],
@@ -5954,7 +5962,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'High art and doorstep art',
+        headline: 'High art and doorstep art', prose: ['For some yantras a person needs initiation from a teacher. For a rangoli nobody needs permission.', 'This art is therefore very secret and very open at the same time. The shapes used by learned priests and those used by women at home have much in common. Even so, one was called a science and the other housework, and this too is worth thinking about.'],
         points: [
           { text: 'Initiation is needed for some diagrams, and nobody’s permission for others. The rangoli is open to all.', evidence: 'documented' },
         ],
@@ -5963,7 +5971,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Geometry',
         weight: 3,
-        headline: 'Cord, peg and patience',
+        headline: 'Cord, peg and patience', prose: ['The Śulba-sūtras taught how to draw exact squares and circles with a cord and a peg many centuries before the Tantras.', 'Did the yantras come directly from the Vedic altars, then? It may seem so, but it cannot be proved. Hundreds of years lie between the two, and we have not found the links that would connect them.'],
         points: [
           { text: 'The Śulba-sūtras taught how to make exact squares and circles with a cord, centuries before the Tantras.', evidence: 'documented' },
           { text: 'Whether the yantras descend directly from the Vedic altars cannot be proved.', evidence: 'debated' },
@@ -5973,7 +5981,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Hindu, Buddhist, Jain',
+        headline: 'Hindu, Buddhist, Jain', prose: ['Hindus, Buddhists and Jains all draw sacred diagrams. The Jains still worship the one that is called the Siddha-cakra.', 'These traditions disagree in philosophy, but all three understand the language of centre and boundary. For this reason they can never have found one another’s diagrams completely strange.'],
         points: [
           { text: 'All three draw sacred diagrams. Among the Jains the Siddha-cakra is worshipped to this day.', evidence: 'documented' },
         ],
@@ -5982,13 +5990,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Four directions',
+        headline: 'Four directions', prose: ['The four doors of a yantra open towards the four directions. People usually begin with the east, because the sun rises there.', 'In this way even a small drawing on paper or on the ground is connected with the whole earth. It also matters where the drawing is placed and which way it faces.'],
         points: [
           { text: 'The openings face the four directions. East, where the sun rises, usually comes first.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'We cannot see the centre of the world, and our mind keeps running away. A rite that has to be repeated in exactly the same way also needs an exact plan. There was one simple answer to all of this. If we draw a centre and a boundary, any place can become the centre of the world. Out of this came diagrams that are worshipped like images, and temples and cities also received a plan. A woman who draws a rangoli at her door in the morning is doing the same thing. She sets down the first dot, and for that day the world begins there.',
       pressures: [
         'A world without a visible centre',
         'A mind that keeps running away',
@@ -6049,30 +6058,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/yantra': {
     hook: '“Bring my yantra!” The surgeon wants his forceps, the astronomer his sundial, and the priest a sheet of copper with lines on it. One word served them all. What did the five things have in common? Choose who is speaking.',
+    intro: {
+      title: 'What does the word yantra mean?',
+      paras: [
+        'In Marathi, as in other modern Indian languages, the word yantra makes people think of a machine. But the square copper plate at the family shrine is also called a yantra. How did one word come to have two such different meanings? This page tells the story.',
+        'The word comes from the Sanskrit root yam, which means to hold or to keep under control. A yantra is a thing with the help of which we can hold something. A surgeon’s forceps hold a splinter, and the gate of a dam holds back water.',
+        'The yantra used in worship holds the mind of the devotee, and it also gives the deity a place to stay. The meaning has therefore not really changed. Only the thing that is held is different.',
+      ],
+    },
     story: [
       {
         figure: 'climb',
         label: 'The problem',
         title: 'What cannot be held',
-        body: 'A splinter can be held with forceps, and water with a dam. But how do you hold the mind? In the Gītā Arjuna complains that it is as hard to catch as the wind. And how could one possibly hold a god?',
+        body: 'A splinter can be held with forceps, and water can be stopped with a dam. But how can we hold the mind? In the Bhagavadgītā Arjuna tells Kṛṣṇa that the mind is as difficult to control as the wind. And how could we ever hold God in one place? A special instrument was needed for this.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Engineers and worshippers',
-        body: 'The word is older with the engineers. Suśruta uses it for the surgeon’s tools, the Arthaśāstra for engines of war. Then Tantric teachers took it over. They too wanted a device which really does something.',
+        body: 'Engineers and physicians were using the word yantra first. The Suśruta-saṃhitā calls the instruments of surgery yantras, and Kauṭilya’s Arthaśāstra uses the word for devices of war. Later the Tantric teachers took the word for their diagrams. To them such a diagram was not a decoration. It was an instrument as well, and it too was expected to work.',
       },
       {
         figure: 'polygon',
         label: 'The new idea',
         title: 'A machine without moving parts',
-        body: 'Lines, triangles, petals, a square. The eye enters by the gate, is led inwards from ring to ring, and arrives at the point. The Kulārṇava Tantra explains the name: it is called yantra because it restrains the suffering that comes from desire and anger.',
+        body: 'This machine does not have a single moving part. It has lines, triangles, petals and an outer square. Our eyes enter through a gate, move on from one ring to the next, and finally come to rest on the point in the middle. Together with the eyes the mind comes to rest as well. The Kulārṇava Tantra explains the word in this way: a yantra is what restrains the suffering that comes from desire and anger.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'The word divided',
-        body: 'In modern Indian languages yantra again means a machine, and a mechanic’s workshop is a yantraśālā. But in the shrine at home a small copper plate still stands beside the images. It bears the same name.',
+        body: 'After that the word went two ways. In the Indian languages of today it once more means a machine. There are yantras in a factory, and the engineer who runs them is called a yantrajña. But at the shrine in the same person’s home there is also a small copper yantra beside the images. We seldom notice that both have the same name.',
       },
     ],
     forces: [
@@ -6080,7 +6097,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Engines of war and protection',
+        headline: 'Engines of war and protection', prose: ['The Arthaśāstra describes both fixed and movable machines for the defence of a fort.', 'When danger came, kings probably used both kinds of yantra. They set up machines that could attack the enemy, and they also had sacred diagrams drawn for protection. In their eyes both made the fort safe.'],
         points: [
           { text: 'The Arthaśāstra knows fixed and mobile yantras for defence.', evidence: 'documented' },
           { text: 'Kings also had protective diagrams made, for a fort needed both.', evidence: 'inferred' },
@@ -6090,7 +6107,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Craft and trade',
         weight: 2,
-        headline: 'A plate that lasts',
+        headline: 'A plate that lasts', prose: ['How long a yantra lasts depends on the material. According to the handbooks one of gold serves for a lifetime, one of silver for many years, one of copper for twelve years, and one on birch bark for a short time. The numbers are not the same in all the books, however.', 'Everyone could therefore choose a yantra according to their means. Copper is cheap and lasts well, and so it is what we find in most homes.'],
         points: [
           { text: 'The handbooks grade by material: gold for a lifetime, silver for many years, copper for twelve, birch bark for a short time. The numbers differ from book to book.', evidence: 'documented' },
         ],
@@ -6099,7 +6116,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'A god for a small room',
+        headline: 'A god for a small room', prose: ['An image needs space and has to be looked after every day. A small copper plate can be kept anywhere, and people can also take it with them on a journey.', 'It was therefore probably convenient for people who lived in small houses or who were always travelling. It was a simple way of taking God along with them.'],
         points: [
           { text: 'A copper plate takes up little space and can be taken along on a journey. So it suited householders and travellers.', evidence: 'inferred' },
         ],
@@ -6108,7 +6125,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Technology',
         weight: 3,
-        headline: 'Pulleys, pumps and automata',
+        headline: 'Pulleys, pumps and automata', prose: ['The Samarāṅgaṇa-sūtradhāra is ascribed to King Bhoja, who lived in the eleventh century. It describes devices that are driven by water, air and weights. It also mentions fountains and dolls that move by themselves.', 'The book does not tell us how many of these were really built. We therefore cannot assume that every description refers to an actual machine. The imagination behind them certainly deserves our admiration.'],
         points: [
           { text: 'A work ascribed to King Bhoja (11th century) describes devices driven by water, air and counterweights.', evidence: 'documented' },
           { text: 'Which of them were really built, the text does not tell us.', evidence: 'debated' },
@@ -6118,7 +6135,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'First the breath',
+        headline: 'First the breath', prose: ['Even when the drawing has been completed, it is still only a drawing. A rite called prāṇa-pratiṣṭhā then brings the breath of life into it, and only after this is it fit for worship.', 'The same is done with an image. However exact the lines may be, a yantra is not complete without faith and ritual, according to the tradition.'],
         points: [
           { text: 'A finished drawing is only a drawing. It becomes fit for worship when breath is installed in it by a rite.', evidence: 'documented' },
         ],
@@ -6127,13 +6144,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'Bark from the mountains',
+        headline: 'Bark from the mountains', prose: ['The texts say that some yantras should be drawn on birch bark. The birch grows in the Himalaya, and its bark can be used like paper.', 'Practitioners in the south needed this bark too. It must therefore have travelled thousands of kilometres with merchants before it reached them.'],
         points: [
           { text: 'Birch bark comes from the Himalaya. Even far to the south it is prescribed for certain yantras.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'The mind cannot be caught by force. An image needs space and money. And there was already a familiar word for an instrument that holds something. Out of this came the idea that a drawing made of lines can also be an instrument, one that holds both the mind and the deity. The tradition regards mantra, yantra and deity as three forms of one truth. One is for the ear, one for the eye and one for the heart. We know a friend in the same way. We recognise the voice, we recognise the face, and sometimes we simply feel that our friend is near.',
       pressures: [
         'A mind that cannot be held by force',
         'Images that needed space and money',
@@ -6194,30 +6212,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/sri-yantra': {
     hook: 'Nine big triangles cut across one another, and out come forty-three small ones. Only one of these lies inside all nine. You can get there in nine steps. Start at the gate.',
+    intro: {
+      title: 'What is the Śrī Yantra?',
+      paras: [
+        'The Śrī Yantra is the best-known yantra of India. It is also called the Śrī-cakra. Nine large triangles cut across one another, and in this way forty-three small triangles are formed. Around them are lotus petals, circles and a square with four doors. In the very middle there is a point.',
+        'It is the yantra of the goddess Lalitā, who is also called Tripurasundarī. The tradition in which she is worshipped is known as Śrī-vidyā. The hymn Saundarya-laharī describes this yantra as well.',
+        'At first sight the drawing looks complicated, but the thought behind it is simple. It shows how the whole world unfolds from one point, and how we can return from the world to that point.',
+      ],
+    },
     story: [
       {
         figure: 'strata',
         label: 'The problem',
         title: 'How does the many come out of the one?',
-        body: 'Every philosophy has to face this question. The followers of Śrī-vidyā answered with a drawing instead of a treatise. If you begin at the point, you see how the world unfolds. If you begin at the edge, you see how to go home.',
+        body: 'How did the many come out of the one? Every philosophy has to face this question, and people have written enormous books to answer it. The worshippers of Śrī-vidyā made a drawing. When we look outwards from the point, we see how the world unfolds. When we go inwards from the outer square, we see the way home.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Worshippers of Lalitā',
-        body: 'The Goddess is called Lalitā, “the playful one”, or Tripura-sundarī. Her tradition had teachers in Kashmir and in the south. Bhāskararāya, who was born in the Deccan in the seventeenth century, explained it so clearly that people still learn from his books.',
+        body: 'There were teachers of this worship both in Kashmir and in the south. One of the greatest was Bhāskararāya, who was born in the Deccan in the seventeenth century. He explained this secret tradition so clearly that people still learn it from his books. The name Lalitā means “the playful one”. This world is her līlā, which means her play.',
       },
       {
         figure: 'polygon',
         label: 'The new idea',
         title: 'Nine triangles that need one another',
-        body: 'Four point one way and stand for Śiva, five point the other way and stand for Śakti. Move a single one, and dozens of crossings no longer meet. That is what makes it so hard to draw, and what makes it such a good image. Nothing in it exists for itself.',
+        body: 'Four of the nine triangles are said to belong to Śiva and five to Śakti, and they point in opposite directions. In many places their lines meet in exactly one point. If a single triangle is moved even a little, many of these crossings go wrong. This is what makes the figure so difficult to draw. But its meaning also lies here. None of the triangles stands alone. Each of them is held by the others.',
       },
       {
         figure: 'climb',
         label: 'What happened next',
         title: 'Mathematicians get curious',
-        body: 'The figure also exists as a mountain, called Meru, with the point on top. In the twentieth century mathematicians asked how to construct it exactly. That turned out to be a real problem, which is solved today by computer. The figure on this page too was calculated.',
+        body: 'The same yantra is sometimes made in the shape of a mountain. It is then called Meru, and the point is at the summit. In the twentieth century mathematicians became interested in the figure. They asked how it could be drawn with complete accuracy, and this turned out to be much harder than they had expected. Today the problem is solved with the help of a computer. The figure on this page was calculated as well.',
       },
     ],
     forces: [
@@ -6225,7 +6251,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'The Goddess as empress',
+        headline: 'The Goddess as empress', prose: ['Lalitā is called Rājarājeśvarī, the queen over the kings of kings. She sits on a throne in a city called Śrīpura, and she has ministers and an army.', 'In a sense the Śrī Yantra is therefore a map of her capital. A devotee who enters through the outer gate passes one wall after another and finally arrives at the court of the queen.'],
         points: [
           { text: 'Lalitā is praised as Rājarājeśvarī, queen over the kings of kings. She sits on a throne in the city of Śrīpura, and has ministers and an army.', evidence: 'documented' },
         ],
@@ -6234,7 +6260,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and craft',
         weight: 2,
-        headline: 'Gold, crystal, copper',
+        headline: 'Gold, crystal, copper', prose: ['A very skilled craftsman is needed to engrave an accurate Śrī Yantra. It is made in gold, in crystal and in copper, and the prices differ greatly.', 'In many temples of the south it lies in front of the image or beneath it. This craft therefore probably survived with the support of the temples.'],
         points: [
           { text: 'Engraving a correct Śrī-cakra calls for a master’s hand. In many temples of the south it lies before the image or beneath it.', evidence: 'documented' },
         ],
@@ -6243,7 +6269,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'In the maṭha and in the kitchen',
+        headline: 'In the maṭha and in the kitchen', prose: ['The Śrī Yantra is worshipped in the monasteries of the Śaṅkara tradition, and married couples worship it at home too. There is room here both for monks and for people with families.', 'In one story the sage Agastya learns this knowledge together with his wife Lopāmudrā. On a path where the Goddess is the highest, husband and wife practise as equals, and this is worth noting.'],
         points: [
           { text: 'It is worshipped in the maṭhas of the Śaṅkara tradition as well as by married couples at home. In stories Agastya learns it together with his wife Lopāmudrā.', evidence: 'documented' },
         ],
@@ -6252,7 +6278,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Geometry',
         weight: 3,
-        headline: 'Rigid like a bridge',
+        headline: 'Rigid like a bridge', prose: ['In the old method the diameter of the circle is divided into forty-eight equal parts, and the place of every line is given. The figure then comes out almost exactly right. The craftsman’s hand makes up for the very small difference that remains.', 'There is another delightful thing to discover. Every small triangle lies inside one, three, five, seven or nine of the large ones. Only one triangle lies inside all nine, and it is the one at the very centre.'],
         points: [
           { text: 'The old construction divides the diameter into 48 parts and gives the place of each line. It comes very close, and the last bit is left to the hand.', evidence: 'documented' },
           { text: 'Each of the 43 triangles lies inside one, three, five, seven or all nine of the big ones. You can count it yourself.', evidence: 'documented' },
@@ -6262,7 +6288,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Nine enclosures',
+        headline: 'Nine enclosures', prose: ['The Śrī Yantra has nine enclosures, or layers. In the great worship the devotee goes from the outside to the inside and honours every petal and every triangle by name. This takes several hours.', 'The worship is a pilgrimage that people make while sitting in one place. At each layer the devotee leaves something behind, and in the end he reaches the point.'],
         points: [
           { text: 'In the great worship every petal and every triangle is honoured by name, from the outside to the centre. It takes hours.', evidence: 'documented' },
         ],
@@ -6271,13 +6297,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Śṛṅgerī, Kāñcī, Kāmākhyā',
+        headline: 'Śṛṅgerī, Kāñcī, Kāmākhyā', prose: ['At Kāñcīpuram in Tamil Nadu a Śrī-cakra is worshipped in front of the goddess Kāmākṣī. Tradition says that Śaṅkarācārya established it there, but historians have not found clear evidence for this.', 'This worship also has an important place in the monastery of Śṛṅgerī in Karnataka. In this way southern India became the greatest home of Śrī-vidyā.'],
         points: [
           { text: 'At Kāñcī a Śrī-cakra is worshipped in front of Kāmākṣī. Tradition says that Śaṅkara placed it there.', evidence: 'debated' },
         ],
       },
     ],
     chain: {
+      text: 'There was the riddle of the one and the many. The Goddess was a queen and a mother at the same time. And there was a delight in exact form. The figure grew out of all these. Every triangle in it holds the others, and only for this reason does the whole drawing stand. Many people buy it today because they hope to become rich. But the idea behind it is much greater than that. Quietly it tells us that nobody stands alone and that all paths lead to one centre in the end.',
       pressures: [
         'The riddle of the one and the many',
         'A Goddess who is both queen and mother',
@@ -6337,30 +6364,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/bindu-trikona': {
     hook: 'One triangle points up, the other down. Bring them closer, step by step. On the way you will meet a drum, a secret room and a star.',
+    intro: {
+      title: 'What do the point and the triangle stand for?',
+      paras: [
+        'If we look carefully at any yantra, we find that a few shapes return again and again. They are the point, the triangle, the circle, the petal and the square. We may call them the alphabet of yantras. The first two letters of this alphabet are the point, or bindu, and the triangle, or trikoṇa.',
+        'The point is the sign of the beginning. It has neither length nor breadth, and yet everything comes out of it. A triangle that points upwards is generally taken to stand for Śiva, and one that points downwards for Śakti.',
+        'When the two triangles come close to each other, we first see a shape like a drum. When they pass into each other, they form a star with six points. This shows us how the world is created when two different things come together.',
+      ],
+    },
     story: [
       {
         figure: 'senses',
         label: 'The problem',
         title: 'Draw something that has no size',
-        body: 'Take the sharpest pencil and make a dot. It has a width, however small. So it is not a real point, for that has neither length nor breadth. Philosophers had the same trouble with the beginning of the world. How do you show what has no parts?',
+        body: 'Take a very sharp pencil and make a dot on a piece of paper. However small the dot may be, it always has some width. It is therefore not a real point, because a real point has neither length nor breadth. We meet the same difficulty when we think about the beginning of the world. How can we show something that has no parts? We make a dot, and we remember that it is only a sign.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Grammarians of form',
-        body: 'As Pāṇini reduced language to a few sounds and rules, so the Tantric teachers reduced the diagram to a few shapes: point, triangle, circle, petal, square. Whoever knows these can read almost any yantra.',
+        body: 'Pāṇini explained the entire Sanskrit language by means of a limited number of sounds and rules. The Tantric teachers did something similar with diagrams. They took a few shapes and gave a meaning to each of them. The point is the beginning, the triangle is creation, the petal is unfolding, and the square is the earth. Once we know these shapes, we can read almost any yantra to some extent.',
       },
       {
         figure: 'balance',
         label: 'The new idea',
         title: 'Three is the smallest house',
-        body: 'With one line you can enclose nothing, and with two straight lines nothing either. Only three make a room with an inside and an outside. So the triangle became the sign of the womb, of the first “inside” in the world.',
+        body: 'We cannot enclose a space with one line. Two straight lines are not enough either. We need at least three. When three lines are joined, there is for the first time a difference between inside and outside. The triangle is therefore the smallest possible house. This is why the triangle that points downwards became the sign of the womb, for it is there that new life takes shape.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'From altar to canvas',
-        body: 'The painter S. H. Raza remembered a point which his schoolteacher had drawn on the wall for a restless boy to look at. Decades later, in Paris, it became the black sun of his pictures. He called it Bindu.',
+        body: 'The painter Sayed Haider Raza was a very restless child. His schoolteacher drew a dot on the wall and told him to look at it, so that his mind would become steady. Many decades later, in Paris, that same dot came back in his paintings as a large black sun. He called it “Bindu”, and it became famous all over the world.',
       },
     ],
     forces: [
@@ -6368,7 +6403,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'Hardly any',
+        headline: 'Hardly any', prose: ['These simple shapes did not need a king’s command. They were probably spread by teachers and craftsmen.', 'We may say that this is why they lasted for so long. A king’s emblem disappears together with the king. But a shape that everybody can draw does not belong to anyone in particular.'],
         points: [
           { text: 'The alphabet of shapes needed no royal order. It was spread by teachers and craftsmen.', evidence: 'inferred' },
         ],
@@ -6377,7 +6412,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Craft',
         weight: 1,
-        headline: 'Almost free of charge',
+        headline: 'Almost free of charge', prose: ['A finger and a little flour are enough to draw a dot and a triangle. There are very few arts that begin with so little.', 'This language therefore probably reached poor homes as well. The first step in making a rangoli is still to set down the dots.'],
         points: [
           { text: 'A finger and some flour will do. Few arts begin with so little.', evidence: 'inferred' },
         ],
@@ -6386,7 +6421,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'Man and woman in one figure',
+        headline: 'Man and woman in one figure', prose: ['The texts openly call the triangle that points downwards yoni, the female organ and the womb. They are not embarrassed about it, and they do not hide it. Woman is not an ornament here but the source of everything.', 'Śiva and Śakti are two halves of a single figure, and each is incomplete without the other. How good it would have been if this equality had been just as visible in society!'],
         points: [
           { text: 'The down-pointing triangle is called yoni in the texts, quite openly. The female is not an ornament here but the source.', evidence: 'documented' },
         ],
@@ -6395,7 +6430,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Geometry and grammar',
         weight: 3,
-        headline: 'A small set, endless figures',
+        headline: 'A small set, endless figures', prose: ['The Śulba-sūtras already explain how to measure out fire altars in the shape of a triangle and of a double triangle. These shapes have thus been studied for a very long time.', 'In Indian scripts the dot that is written above a letter for a nasal sound is also called bindu. It is found above the syllable Oṃ too. The syllable has been spoken, and its humming end remains in that dot. Sound and shape therefore meet in this little sign.'],
         points: [
           { text: 'Fire altars in the shape of triangles and double triangles are already measured out in the Śulba-sūtras.', evidence: 'documented' },
           { text: 'Bindu is also the name of the dot in writing: that of the nasal ṁ, and in oṁ.', evidence: 'documented' },
@@ -6405,7 +6440,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Śiva and Śakti',
+        headline: 'Śiva and Śakti', prose: ['The triangle that points upwards is mostly regarded as the sign of Śiva and of fire, because a flame always rises. The triangle that points downwards is the sign of Śakti and of water, because water flows down.', 'Not all traditions give this explanation, however. In some yantras the directions are reversed. When we read a yantra, we therefore also have to ask to which tradition it belongs.'],
         points: [
           { text: 'Upward is generally read as Śiva and fire, downward as Śakti and water. Some schools read certain figures differently.', evidence: 'documented' },
         ],
@@ -6414,13 +6449,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Where the triangle is a place',
+        headline: 'Where the triangle is a place', prose: ['In the temple of Kāmākhyā in Assam there is no image of the Goddess. A cleft in the rock is worshipped as the Goddess there, and the water of a spring always keeps it moist.', 'Nobody has drawn a triangle on paper here. To the devotees it seems that the earth itself has formed it. The sign in the drawing and the real place become one.'],
         points: [
           { text: 'At Kāmākhyā in Assam the Goddess is worshipped not as an image but as a cleft in the rock, moist from a spring.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'How can we show a beginning that has no parts? How can we show two that are nevertheless one? And the signs had to be such that anybody could draw them. A point, a triangle and its reversed form were enough to tell the whole story of creation. All the yantras were later built from these shapes, and they found their way into modern painting too. Now draw a dot on a piece of paper. As soon as you begin to think about everything that could grow out of it, you begin to understand the bindu.',
       pressures: [
         'How do you show a beginning without parts?',
         'How do you show two that are one?',
