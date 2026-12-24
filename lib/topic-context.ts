@@ -15838,4 +15838,236 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'WHO: Mercury and health', href: 'https://www.who.int/news-room/fact-sheets/detail/mercury-and-health' },
     ],
   },
+  'living-knowledge/vrikshayurveda': {
+    hook: 'A thousand years ago somebody wrote a medical book. The patients could not speak, they never left their bed, and they were green.',
+    intro: {
+      title: 'Can a tree have a fever?',
+      paras: [
+        'A mango tree drops its fruit too early. The leaves turn yellow, and a sticky juice runs down the bark. The owner stands before it and does not know what to do.',
+        'For a sick person he would call a physician. So why not for a tree?',
+        'This is exactly what Vṛkṣāyurveda is, the science of life for trees. It asks the same questions as a doctor: what does the patient eat, what does he drink, and what is out of balance?',
+      ],
+    },
+    story: [
+      { figure: 'limbs', label: 'The problem', title: 'A patient who does not complain', body: 'A person says where it hurts. A tree stays silent until it is almost too late. By then a year’s harvest may have been lost, or a tree that the grandfather planted. How does one recognise what a plant is missing, and how does one give it medicine?' },
+      { figure: 'lineage', label: 'The people', title: 'Gardeners, scholars and Surapāla', body: 'Varāhamihira wrote a short chapter on the treatment of trees in the sixth century. Around the year 1000 Surapāla devoted a whole work to them, with more than three hundred verses. His book had almost been forgotten. A manuscript lay in Oxford until Y. L. Nene obtained a copy in 1994 and Nalini Sadhale translated it into English in 1996.' },
+      { figure: 'seed', label: 'The new idea', title: 'What is good for people is good for trees', body: 'The scholars transferred the medicine of human beings to plants. Trees too, they said, have diseases of vāta, pitta and kapha. One examined the leaf, the bark and the fruit, and then one changed the food. The best-known remedy is kuṇapajala, a liquid manure of fermented animal remains. It stinks terribly and feeds the soil very well.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From the palm leaf to the field', body: 'Since the book appeared again, farmers and researchers have been testing the old recipes. Liquid manures of this kind contain nitrogen and other nutrients, and in some trials they increased the yield. Other pieces of advice belong more to the world of wonders, such as a mango without a stone or flowers that change their colour. One has to test, just as with any medicine.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Gardens as a duty of kings', prose: ['Aśoka had banyan trees planted along the roads so that people and animals could have shade. Kings adorned their capitals with gardens, and somebody had to look after them.', 'Kauṭilya names an officer for agriculture who should know the science of plants. So the care of trees was also a government office.'], points: [{ text: 'Aśoka’s seventh pillar edict names the banyan trees. The Arthaśāstra mentions the knowledge of plants for the superintendent of agriculture.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Fruit trees are capital', prose: ['A coconut palm bears for decades. Whoever plants one is thinking of his grandchildren, and whoever loses one loses an income.', 'For this reason good advice was worth something. Orchards, betel gardens and spices brought in more than plain grain.'], points: [{ text: 'The value of orchards and gardens can be seen in many land grants.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Who really knew the trees?', prose: ['The books were written by scholars in Sanskrit. The knowledge in them came from gardeners, farmers and forest people, whose names nobody noted down.', 'Surapāla himself writes that he has gathered the knowledge of earlier people. It is only fair to think of them.'], points: [{ text: 'Surapāla mentions older sources. The contribution of nameless gardeners is an obvious assumption.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Smoke, water, paste', prose: ['They treated the seeds before sowing, coated wounds in the bark with paste, and smoked out insects. Distances between the trees were also laid down.', 'Much of this is sensible. But the texts do not contain controlled trials. Which recipe helps against what has to be found out today.'], points: [{ text: 'The treatments are described in the Bṛhatsaṁhitā and by Surapāla.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'One tree is like ten sons', prose: ['A verse that is often quoted says that ten wells are like one pond, ten ponds like one lake, ten lakes like one son, and ten sons like one tree.', 'Planting trees brought merit, and cutting them down brought guilt. The verse sounds as if it had been written for our time.'], points: [{ text: 'The verse appears in the literature on trees and in the Purāṇas, in slightly different forms.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Every soil has its tree', prose: ['The texts distinguish between dry, marshy and ordinary land, and they judge the soil by its colour and taste.', 'In a country with deserts, coasts and mountains this is necessary. What grows splendidly in Konkan dries up in Marathwada.'], points: [{ text: 'The division of land into jāṅgala, ānūpa and sādhāraṇa is found in many texts.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'Trees fell ill and could not speak, orchards were a family’s fortune, and medicine already had a language for illness. The thought that came out of this was to treat a tree like a patient. Is it science, then? The careful looking, the seed treatment and the feeding of the soil are a good beginning. The three humours of trees and the wonder recipes are not proved. One may enjoy both and still know the difference. In 1901 Jagadish Chandra Bose showed with fine instruments that plants react to stimuli. He would surely have had a good talk with Surapāla. Go to a tree in your street today and look at it as a doctor would. How are its leaves?',
+      pressures: ['Patients who cannot speak', 'Orchards as a family’s wealth', 'A medicine that already had its words'], idea: 'Treat a tree like a patient', changed: ['Liquid manure from waste', 'Seed treatment and care of the bark', 'A lost book that came back from Oxford'] },
+    timeline: {
+      title: 'From the verse to the field trial', note: 'Early dates are approximate.', range: [-300, 2020],
+      lives: [
+        { name: 'Arthaśāstra', from: -100, to: 200, dates: 'c. 1st c. BCE – 2nd c. CE', note: 'knowledge of plants for the state' },
+        { name: 'Varāhamihira', from: 505, to: 587, dates: 'c. 505–587', note: 'chapter on treating trees' },
+        { name: 'Surapāla', from: 980, to: 1050, dates: 'c. 1000', note: 'the whole book' },
+        { name: 'Jagadish Chandra Bose', from: 1858, to: 1937, dates: '1858–1937', note: 'measures the reactions of plants' },
+      ],
+      meanwhile: [
+        { year: -300, when: 'c. 300 BCE', text: 'Theophrastus writes about plants in Greece' },
+        { year: -250, when: 'c. 250 BCE', text: 'Aśoka has banyan trees planted' },
+        { year: 1577, when: '1577', text: 'Cakrapāṇi Miśra writes the Viśvavallabha in Mewar' },
+        { year: 1996, when: '1996', text: 'Surapāla’s book appears in English' },
+      ],
+    },
+    claims: [
+      { claim: 'Did the old authors know how to graft?', answer: 'Joining a shoot with another plant is described in the Bṛhatsaṁhitā. How widespread it was in practice is hard to say.', evidence: 'documented' },
+      { claim: 'Does kuṇapajala really work?', answer: 'It contains nutrients, and so an effect is to be expected. Some trials are encouraging. It has not been shown that it is better than other good manures.', evidence: 'debated' },
+      { claim: 'Do plants feel pain?', answer: 'They react to injury, light and touch. They have no nerves and no brain, and so we should be careful with the word “pain”.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Vṛkṣāyurveda', by: 'Surapāla', note: 'Translated by Nalini Sadhale, 1996.' },
+      { name: 'Bṛhatsaṁhitā, chapter 55', by: 'Varāhamihira', note: 'A short guide for gardeners.' },
+      { name: 'Our page on sacred groves', by: '', note: 'Trees that nobody was allowed to touch.' },
+    ],
+    sources: [
+      { text: 'Surapala’s Vrikshayurveda: an introduction', href: 'https://www.infinityfoundation.com/mandala/t_es/t_es_agraw_surapala.htm' },
+      { text: 'Y. L. Nene: Kunapajala, a liquid organic manure', href: 'https://www.asianagrihistory.org/pdf/articles/YL-Nene.pdf' },
+      { text: 'Wikipedia: Vrikshayurveda', href: 'https://en.wikipedia.org/wiki/Vrikshayurveda' },
+    ],
+  },
+  'living-knowledge/organic-farming': {
+    hook: 'An Englishman came to India to teach the farmers. A few years later he called them his professors.',
+    intro: {
+      title: 'Who feeds the soil?',
+      paras: [
+        'A field gives rice, wheat and lentils, year after year. Every grain takes something with it from the ground. If one only takes, the soil will one day be empty.',
+        'Farmers have known this for thousands of years. So they gave something back: dung, ashes, leaves and stalks. Nothing on the farm was rubbish.',
+        'Today we call it organic farming. In former times it was simply called farming.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'A field that becomes tired', body: 'Fields near a village are used every year. Without food for the soil the ears become smaller. New land was not always available, and artificial fertiliser did not exist. How can the same field feed people for three thousand years?' },
+      { figure: 'lineage', label: 'The people', title: 'Farmers, a verse and Albert Howard', body: 'The Kṛṣiparāśara, a farming book in verse, describes how the dung heap is turned in Māgha, dried, and dug into pits. In 1905 the botanist Albert Howard came to Pusa in Bihar. He saw healthy plants in the fields of the farmers around, although they sprayed nothing. At Indore he developed a method of composting from their practice, which he published in 1931.' },
+      { figure: 'garland', label: 'The new idea', title: 'What dies feeds what grows', body: 'Leaves fall, animals eat, dung falls to the ground, and small creatures turn it all into dark earth. A farmer does not have to invent this circle but only to keep it going. Lentils help too, because bacteria on their roots draw nitrogen from the air. Sown between or after the grain, they feed people and field together.' },
+      { figure: 'margin', label: 'What happened next', title: 'The Green Revolution and its price', body: 'In the 1960s India was threatened by famine. New varieties, artificial fertiliser and irrigation multiplied the wheat harvest and saved a great many lives. Later the bill came: sinking ground water, tired soils and debts in many places. Since 2016 Sikkim has called itself completely organic. Sri Lanka, on the other hand, banned artificial fertiliser overnight in 2021, and the harvests collapsed.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Grain is power', prose: ['Whoever cannot feed their people depends on others. In the 1960s India needed shiploads of wheat from America, and this hurt the young country.', 'So the decision for high-yielding varieties was also a decision for independence. One should know this before one criticises it.'], points: [{ text: 'The food aid under the American PL-480 law and the Green Revolution are well documented.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Cheap to make, dear to buy', prose: ['A farmer who composts needs labour but hardly any money. One who buys fertiliser, seed and poison needs credit.', 'Organic goods fetch better prices in the city, but in the first years the harvest often falls. Without help many cannot survive this time.'], points: [{ text: 'Studies find on average lower yields under organic farming, varying greatly with the crop and the conditions.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Who carries the dung?', prose: ['Collecting dung, turning compost and weeding are heavy work, and much of it is done by women. They are rarely called “farmers”.', 'When people rave about the good old days, they should ask who had to carry the basket.'], points: [{ text: 'Data on work in Indian agriculture show the large share done by women.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Life in a handful of earth', prose: ['In a spoonful of good soil there live more microbes than there are people on Earth. Compost feeds them, and they make nutrients available.', 'Artificial fertiliser feeds the plant directly and quickly. Many researchers today recommend a sensible mixture of both.'], points: [{ text: 'This is well-established soil science. The best mixture depends on the place.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Mother earth and the cow', prose: ['Before the first ploughing people asked the earth for forgiveness. At Poḷā the oxen are washed, adorned and given sweet food.', 'Because dung and oxen were so important, the cow also received its place in worship. Religion and farming supported each other here.'], points: [{ text: 'The festival of Poḷā is celebrated in Maharashtra to this day. The Kṛṣiparāśara describes similar rites.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Rain that falls all at once', prose: ['Heavy monsoon rain washes thin earth away. Soil with plenty of humus holds the water better and dries out more slowly.', 'In the dry fields of the Deccan mixed sowing is therefore still a kind of insurance. If the millet fails, perhaps the pigeon pea will bear.'], points: [{ text: 'The effect of humus on storing water is well proved.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The field had to last for ever, there was no money for fertiliser, and the forest showed how leaves turn into earth. The thought that came out of this was that nothing is waste if one gives it back. Was everything better in the past, then? No. The yields were low, and famines were terrible. Could the whole country live from organic farming tomorrow? Sri Lanka has shown how badly a sudden change can end. But a soil that is only taken from will not feed our grandchildren. Between “everything as before” and “only chemicals” lies a wide field, and this is where the most interesting farmers are working. Begin with a flowerpot. Peelings, dry leaves and a little patience will turn into earth.',
+      pressures: ['A field that must last for ever', 'Hardly any money for fertiliser', 'A forest that feeds itself'], idea: 'Nothing is waste if one gives it back', changed: ['Compost by the Indore method', 'Mixed sowing with lentils', 'A worldwide movement that also learned from Indian farmers'] },
+    timeline: {
+      title: 'Three thousand years on the same field', note: 'The Kṛṣiparāśara is difficult to date.', range: [-1200, 2025],
+      lives: [
+        { name: 'Ṛgveda', from: -1300, to: -1000, dates: 'c. 1300–1000 BCE', note: 'a hymn to the lord of the field' },
+        { name: 'Kṛṣiparāśara', from: 950, to: 1100, dates: 'c. 10th–11th c., debated', note: 'rules for the dung heap' },
+        { name: 'Albert Howard', from: 1873, to: 1947, dates: '1873–1947', note: 'learns at Pusa and Indore' },
+        { name: 'M. S. Swaminathan', from: 1925, to: 2023, dates: '1925–2023', note: 'Green Revolution, later an “evergreen” one' },
+      ],
+      meanwhile: [
+        { year: 1931, when: '1931', text: 'Howard and Wad publish the Indore method' },
+        { year: 1943, when: '1943', text: 'The famine in Bengal' },
+        { year: 1968, when: '1968', text: 'Record wheat harvest in India' },
+        { year: 2016, when: '2016', text: 'Sikkim is declared an organic state' },
+      ],
+    },
+    claims: [
+      { claim: 'Did organic farming begin in India?', answer: 'Manuring and mixed sowing were practised in many countries. The modern movement in England, however, learned a great deal through Howard from Indian farmers, and also from China.', evidence: 'documented' },
+      { claim: 'Was the Green Revolution a mistake?', answer: 'It prevented hunger and at the same time created new problems. Swaminathan himself warned early about the overuse of fertiliser and water.', evidence: 'documented' },
+      { claim: 'Is organic food healthier?', answer: 'It usually contains fewer residues of pesticides. Whether people live healthier lives because of it has not been clearly shown.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'An Agricultural Testament', by: 'Albert Howard', note: 'The book of 1940 that inspired the organic movement.' },
+      { name: 'Kṛṣiparāśara', by: '', note: 'Clouds, oxen and dung in Sanskrit verses.' },
+      { name: 'Our page on tree medicine', by: '', note: 'What Surapāla cooked for trees.' },
+    ],
+    sources: [
+      { text: 'FAO: The Indore and Bangalore methods', href: 'https://www.fao.org/3/y5104e/y5104e06.htm' },
+      { text: 'Wikipedia: Albert Howard', href: 'https://en.wikipedia.org/wiki/Albert_Howard' },
+      { text: 'Wikipedia: Green Revolution in India', href: 'https://en.wikipedia.org/wiki/Green_Revolution_in_India' },
+    ],
+  },
+  'living-knowledge/vegetarian-living': {
+    hook: 'India is often called the land of the vegetarians. In fact more than half of the people here eat meat, at least now and then.',
+    intro: {
+      title: 'What is on the plate, and what does it say about us?',
+      paras: [
+        'A guest is asked, “Veg or non-veg?” It is a short question. In many countries it is about taste. In India family, faith, caste and conscience sit at the table as well.',
+        'Some people have never eaten an egg. Others do not understand how one can celebrate without mutton. Both may live in the same house.',
+        'How did it come about that so many people stopped eating animals? The story is older and more tangled than most people think.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Hungry, and with a heart', body: 'Whoever eats meat must kill or let others kill. People have always known this and have always felt uneasy about it. The Veda describes animal sacrifices, and already in some of these texts the priests look for words that make the killing milder. Can one live without anybody having to die for it?' },
+      { figure: 'lineage', label: 'The people', title: 'Monks who did not want to harm anybody', body: 'From about the sixth century BCE the Jains took non-violence more seriously than anyone else. The Buddha allowed his monks to accept meat if the animal had not been killed for them. Aśoka had it carved in rock that only two peacocks and one deer were still killed daily for his kitchen, and that these too would be spared. Over the centuries many Brahmins and Vaiṣṇavas gave up meat.' },
+      { figure: 'seed', label: 'The new idea', title: 'Many plants instead of one animal', body: 'A kitchen without meat needs ideas. Grain and lentils complement one another, because each contains protein building blocks that the other lacks. Milk, curds and ghee come in addition. With spices this has become one of the richest vegetable cuisines in the world: puraṇ poḷī, thālīpīṭh, iḍlī, dāl, a thousand sorts of pickle.' },
+      { figure: 'fable', label: 'What happened next', title: 'A plate as a dividing line', body: 'In a survey published in 2021, 39 per cent of adult Indians called themselves vegetarian. Among Jains it is 92 per cent, and among Muslims and Christians about a tenth. Food can connect, but it can also exclude. Flats are refused to people because they cook meat, and people have even been attacked because of what they were said to have eaten.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Food becomes politics', prose: ['In many states there are laws on the slaughter of cattle. For some it is a matter of faith, and for others of livelihood and of freedom.', 'Mobs have killed people on suspicion. No conviction about food can justify this. Non-violence that strikes is none at all.'], points: [{ text: 'Laws on slaughter differ from state to state. Violence linked to them has been documented by the courts and the press.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'What does a meal cost?', prose: ['Lentils are cheaper than mutton, and so many families eat hardly any meat, without a vow. For poor people eggs and fish are often the best source of protein.', 'This is why there is a fight in some states over eggs in school meals. Doctors recommend them, and some communities reject them.'], points: [{ text: 'The debate on eggs in school meals has been going on in several states for years.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Pure and impure', prose: ['Caste ordered not only marriages but also kitchens. A vegetarian table was regarded as higher, and those who ate beef or dead cattle were despised, often after being given no other choice.', 'Dalit writers such as Shahu Patole have described the food of their communities with pride. It belongs to the history of our kitchens just as much as the feast does.'], points: [{ text: 'Shahu Patole’s book on the food of Dalit communities in Marathwada appeared in Marathi in 2015.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Is it healthy?', prose: ['A well-planned vegetarian diet is suitable for people of all ages, say the professional associations. It can lower the risk of heart disease.', 'One has to pay attention to vitamin B12, iron and protein. B12 is hardly found in plants, and many vegetarians in India do not have enough of it.'], points: [{ text: 'The lack of B12 among Indian vegetarians has been shown by several studies.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The one who is eaten', prose: ['Manu contains both: permission for sacrificial meat, and the verse, “The one whose flesh I eat here will eat me in the next world.”', 'The Vaiṣṇava saints asked for compassion for all beings. In Bengal and Mithilā, on the other hand, pious Brahmins eat fish, and offerings with meat are made to the goddess in many places.'], points: [{ text: 'The verse is Manu 5.55. The customs of the regions differ greatly.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'What the land gives', prose: ['In the fertile plains there are plenty of lentils and vegetables. On the coast there is fish, and in the mountains and forests one can hardly live without animals.', 'Producing plant food usually needs less land and water than producing meat. For the climate, fewer animals on the plate would be a gain.'], points: [{ text: 'That plant food needs less land on average is well proved.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'People were hungry and felt sorry for animals, monks set an example, and the land gave plenty of lentils. The thought that came out of this was that one can eat well without killing. Were the people of the Vedic age vegetarian? No, the texts speak clearly of sacrifices and of meat. This hurts some people, but it takes nothing away from the later change. It is a great thing when a society learns to be gentler. Does this make a vegetarian a better person? Not by itself. Whoever spares animals and humiliates people has understood only half of it. Cook something this week for somebody whose food is different from yours, and ask for a recipe in return.',
+      pressures: ['Hunger and compassion', 'Monks who set an example', 'A land rich in lentils and spices'], idea: 'One can eat well without killing', changed: ['One of the richest vegetable cuisines', 'Rules that unite and rules that divide', 'A question that the whole world is asking today'] },
+    timeline: {
+      title: 'How the plate changed', note: 'Early dates are approximate.', range: [-1300, 2025],
+      lives: [
+        { name: 'Vedic sacrifices', from: -1300, to: -600, dates: 'c. 1300–600 BCE', note: 'animals are offered and eaten' },
+        { name: 'Mahāvīra', from: -599, to: -527, dates: 'trad. 599–527 BCE', note: 'harm no living being' },
+        { name: 'Aśoka', from: -304, to: -232, dates: 'c. 304–232 BCE', note: 'limits killing' },
+        { name: 'M. K. Gandhi', from: 1869, to: 1948, dates: '1869–1948', note: 'vegetarian by promise, later by conviction' },
+      ],
+      meanwhile: [
+        { year: -257, when: 'c. 257 BCE', text: 'Aśoka’s first rock edict' },
+        { year: 1847, when: '1847', text: 'The Vegetarian Society is founded in England' },
+        { year: 1949, when: '1949', text: 'The Constitution names the protection of cows as a guiding principle' },
+        { year: 2021, when: '2021', text: 'Pew: 39 per cent call themselves vegetarian' },
+      ],
+    },
+    claims: [
+      { claim: 'Are most Indians vegetarian?', answer: 'No. In the survey 39 per cent called themselves so. But 81 per cent limit meat in some way, for example on certain days.', evidence: 'documented' },
+      { claim: 'Was meat eaten in Vedic times?', answer: 'Yes. The texts mention sacrifices of goats, sheep and cattle. How often ordinary people ate meat is less clear.', evidence: 'documented' },
+      { claim: 'Did the Buddha forbid meat?', answer: 'Not completely. Monks could accept it if the animal had not been killed for them. Later Mahāyāna texts demand more.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'My Experiments with Truth', by: 'M. K. Gandhi', note: 'Including the story of the goat that bleated in his stomach.' },
+      { name: 'Anna He Apoorna Brahma', by: 'Shahu Patole', note: 'The food of Dalit communities in Marathwada, told from within.' },
+      { name: 'Our page on ahiṁsā', by: '', note: 'How not harming became a principle.' },
+    ],
+    sources: [
+      { text: 'Pew Research 2021: Vegetarians in India', href: 'https://www.pewresearch.org/short-reads/2021/07/08/eight-in-ten-indians-limit-meat-in-their-diets-and-four-in-ten-consider-themselves-vegetarian/' },
+      { text: 'Aśoka’s edicts, translated by Ven. S. Dhammika', href: 'https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html' },
+      { text: 'Wikipedia: Vegetarianism and religion', href: 'https://en.wikipedia.org/wiki/Vegetarianism_and_religion' },
+    ],
+  },
+  'living-knowledge/ahimsa-ecology': {
+    hook: '“Do no harm” sounds modest. But the sentence has brought down an empire.',
+    intro: {
+      title: 'Is it possible to live without hurting anyone?',
+      paras: [
+        'You breathe, and tiny creatures die. You walk, and there is an ant under your shoe. You eat, and a plant has given its life.',
+        'So complete harmlessness is impossible. Those who thought about ahiṁsā knew this. They did not ask, “Am I innocent?” They asked, “How can I do less harm?”',
+        'This question once belonged to monks. Today, with warming seas and disappearing forests, it belongs to everybody.',
+      ],
+    },
+    story: [
+      { figure: 'surrounded', label: 'The problem', title: 'Everything lives, and everything wants to live', body: '“All breathing, existing, living beings should not be killed,” says one of the oldest Jain texts. For the Jains there is life in animals and plants, and even in water, earth, fire and wind. If this is true, we are moving all day long through a crowd of neighbours. How can one then take a single step?' },
+      { figure: 'lineage', label: 'The people', title: 'From the Upaniṣads to the salt march', body: 'The Chāndogya Upaniṣad names ahiṁsā among the virtues. Mahāvīra made it the highest law, the Buddha made it the first precept, and Patañjali the first of the yamas. Aśoka had it carved in stone after a terrible war. In the twentieth century Gandhi turned it from a rule for one’s own soul into a method for millions of people.' },
+      { figure: 'margin', label: 'The new idea', title: 'Active, and not only absent', body: 'Ahiṁsā is a negative word: not harming. But Gandhi understood it as a force. Whoever sees injustice and is silent is not non-violent but only comfortable. One resists, but one does not hate the opponent and does not strike him. That needs more courage than a fist does, because one has to bear the blow without giving it back.' },
+      { figure: 'roads', label: 'What happened next', title: 'From human beings to the forest', body: 'In 1973 women and men in the Himalaya put their arms around trees so that these should not be felled. The Bishnois had done something similar long before. The philosopher Arne Næss, who founded “deep ecology”, had studied Gandhi thoroughly. So the old sentence travelled on, from people to animals and from animals to rivers and forests.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A weapon without a blade', prose: ['In 1930 Gandhi walked to the sea and picked up some salt. The empire had soldiers and prisons, but it did not know what to do with people who did not strike back.', 'Martin Luther King later learned from this. Non-violence does not always win, and it needs a public that looks on.'], points: [{ text: 'King wrote himself how strongly Gandhi’s method had influenced him.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Greed needs violence', prose: ['Gandhi’s friend J. C. Kumarappa distinguished between an economy that robs and one that renews itself. He called his book of 1945 “Economy of Permanence”.', 'Whoever buys something cheap often does not see who has paid for it, a worker, a river or an animal. This too is a question of ahiṁsā.'], points: [{ text: 'Kumarappa’s “Economy of Permanence” appeared in 1945.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Compassion with gaps', prose: ['It is easier to feed ants than to share a well. There have been people who spared every insect and yet did not let a fellow human being into the temple.', 'Ambedkar asked these questions sharply. He distinguished between non-violence as an attitude and as a rigid rule, and he regarded justice as indispensable.'], points: [{ text: 'Ambedkar writes about ahiṁsā in “The Buddha and His Dhamma”.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Everything hangs together', prose: ['Ecology describes networks: bees and fruit, fungi and trees. If one part is missing, others begin to totter.', 'The Jains had said something similar as a moral sentence: parasparopagraho jīvānām, living beings are there to support one another. That is not biology, but it fits it astonishingly well.'], points: [{ text: 'The sentence is Tattvārthasūtra 5.21.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'A vow and a broom', prose: ['Jain monks sweep the path before them, strain their water and do not travel in the rainy season, when the ground is full of life.', 'For ordinary people there are smaller vows. One need not become a monk, but one can begin somewhere.'], points: [{ text: 'The rules for monks and for lay people are laid down in the Jain texts.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'A land full of neighbours', prose: ['India has a great many kinds of living beings in a small space, and in the rain everything creeps and sprouts. One can hardly overlook that one is not alone.', 'Even today elephants, leopards and people live close together. This does not always end peacefully, and the poorest usually pay for it.'], points: [{ text: 'That the richness of life influenced the idea is a conjecture. The conflicts of today are documented.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Life was everywhere, every step did some harm, and wars showed where violence leads. The thought that came out of this was that one cannot live without harm, but one can always live with less of it. Has India therefore always been peaceful, and has it protected its nature? No. There were wars, there was caste violence, and the Yamunā in Delhi foams with dirt although it is worshipped. An idea does not work by itself. Is non-violence weak? Those who sat down in front of soldiers without a stick were certainly not weak. Choose one thing today that you will do more gently, towards an animal, a person, or yourself. You do not have to begin with the whole world.',
+      pressures: ['Life in every corner', 'A step that always does some harm', 'Wars that showed where violence leads'], idea: 'One cannot live without harm, but always with less of it', changed: ['Satyāgraha as a method for millions', 'People who hug trees', 'A measure for what we buy and eat'] },
+    timeline: {
+      title: 'A sentence travels on', note: 'Early dates are approximate.', range: [-700, 2020],
+      lives: [
+        { name: 'Chāndogya Upaniṣad', from: -700, to: -500, dates: 'c. 7th–6th c. BCE', note: 'ahiṁsā among the virtues' },
+        { name: 'Mahāvīra', from: -599, to: -527, dates: 'trad. 599–527 BCE', note: 'the highest law' },
+        { name: 'Aśoka', from: -304, to: -232, dates: 'c. 304–232 BCE', note: 'regrets the war in Kaliṅga' },
+        { name: 'M. K. Gandhi', from: 1869, to: 1948, dates: '1869–1948', note: 'a force for millions' },
+      ],
+      meanwhile: [
+        { year: 1730, when: '1730', text: 'The Bishnois of Khejarli protect their trees' },
+        { year: 1930, when: '1930', text: 'The Salt March' },
+        { year: 1963, when: '1963', text: 'Martin Luther King’s speech in Washington' },
+        { year: 1973, when: '1973', text: 'The Chipko movement begins' },
+      ],
+    },
+    claims: [
+      { claim: 'Is “ahiṁsā paramo dharmaḥ” followed by “violence for dharma is right as well”?', answer: 'This second half is often quoted as if it belonged to the verse in the Mahābhārata. It is not found there in the known editions and was probably added in modern times.', evidence: 'documented' },
+      { claim: 'Does the Gītā contradict ahiṁsā?', answer: 'Arjuna is called upon to fight, and yet ahiṁsā is named among the virtues. Gandhi read the battle as an inner one, and others read it literally. People have argued about this for a long time.', evidence: 'debated' },
+      { claim: 'Is ahiṁsā the same as environmental protection?', answer: 'Not originally. It was about one’s own actions and one’s own karma. The link with nature as a whole is modern but obvious.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Ācārāṅga Sūtra', by: '', note: 'One of the oldest Jain texts on not killing.' },
+      { name: 'Hind Swaraj', by: 'M. K. Gandhi', note: 'A small, stubborn book of 1909.' },
+      { name: 'Our page on sacred groves', by: '', note: 'A piece of forest that nobody harms.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Ahimsa', href: 'https://en.wikipedia.org/wiki/Ahimsa' },
+      { text: 'Wikipedia: Chipko movement', href: 'https://en.wikipedia.org/wiki/Chipko_movement' },
+      { text: 'Stanford King Institute: Gandhi', href: 'https://kinginstitute.stanford.edu/gandhi-mohandas-k' },
+    ],
+  },
 };

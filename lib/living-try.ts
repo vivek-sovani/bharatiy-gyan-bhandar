@@ -616,4 +616,92 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  vrikshayurveda: {
+    en: {
+      ask: 'The tree doctor is on his round. What does he prescribe?',
+      caption: 'Advice from the old texts, retold in simple words.',
+      items: [
+        { key: 'The seed', show: 'Milk and dung', title: 'Before sowing', body: 'Seeds were soaked, coated and dried. A layer of this kind can protect and feed a young plant.' },
+        { key: 'Weak growth', show: 'Kuṇapajala', title: 'A strong soup for the soil', body: 'Remains of animals and plants ferment in water. It feeds, but it stinks for days.' },
+        { key: 'Wounded bark', show: 'A paste', title: 'Like a bandage', body: 'The rotten part is cut away and the place is covered. Gardeners still do this in a similar way.' },
+        { key: 'Insects', show: 'Smoke and washing', title: 'A steam bath for the tree', body: 'Smoke of mustard, neem or viḍaṅga was meant to drive them away.' },
+      ],
+    },
+    mr: {
+      ask: 'झाडांचे वैद्य फेरीवर निघाले आहेत. ते काय सुचवतात?',
+      caption: 'जुन्या ग्रंथांतला सल्ला, सोप्या शब्दांत.',
+      items: [
+        { key: 'बी', show: 'दूध आणि शेण', title: 'पेरणीआधी', body: 'बिया भिजवत, त्यांना लेप देत आणि वाळवत. असा थर कोवळ्या रोपाचे रक्षण आणि पोषण करू शकतो.' },
+        { key: 'वाढ खुंटली', show: 'कुणपजल', title: 'मातीसाठी झणझणीत सूप', body: 'प्राण्यांचे आणि वनस्पतींचे अवशेष पाण्यात कुजवतात. पोषण होते, पण कितीतरी दिवस वास येतो!' },
+        { key: 'साल फाटली', show: 'लेप', title: 'जखमेवरची पट्टी', body: 'कुजलेला भाग काढतात, आणि जागा झाकतात. माळी आजही साधारण असेच करतात.' },
+        { key: 'किडी', show: 'धुरी आणि धुणे', title: 'झाडाची वाफाळ आंघोळ', body: 'मोहरी, कडुनिंब किंवा वावडिंग यांच्या धुराने किडी पळतात असे मानत.' },
+      ],
+    },
+  },
+  'organic-farming': {
+    en: {
+      ask: 'What becomes of the waste? Follow four things on the farm.',
+      caption: 'Nothing leaves the circle, or at least very little.',
+      items: [
+        { key: 'Cow dung', show: 'Fuel or manure', title: 'A difficult choice', body: 'Dried it cooks the meal, and in the field it feeds the earth. A biogas plant can do both.' },
+        { key: 'Straw', show: 'Fodder', title: 'And then dung', body: 'The oxen eat it and give it back. If it is burnt, all that remains is smoke.' },
+        { key: 'Lentils', show: 'Nitrogen', title: 'From the air for nothing', body: 'Bacteria live in small nodules on the roots. The next crop profits from this.' },
+        { key: 'Kitchen scraps', show: 'Compost', title: 'In two to three months', body: 'Layered with dry leaves, kept moist and turned now and then.' },
+      ],
+    },
+    mr: {
+      ask: 'टाकाऊचे पुढे काय होते? शेतातल्या चार गोष्टींच्या मागे चला.',
+      caption: 'या चक्रातून बाहेर काहीच जात नाही, निदान फारच थोडे जाते.',
+      items: [
+        { key: 'शेण', show: 'जळण की खत?', title: 'अवघड निवड', body: 'गोवरी झाली तर जेवण शिजते, शेतात गेले तर माती जेवते. गोबरगॅस असेल तर दोन्ही जमते.' },
+        { key: 'कडबा', show: 'चारा', title: 'आणि मग शेण', body: 'बैल तो खातात आणि परत देतात. जाळला, तर उरतो फक्त धूर.' },
+        { key: 'डाळी', show: 'नत्र', title: 'हवेतून, फुकट!', body: 'मुळांवरच्या गाठींत जिवाणू राहतात. पुढच्या पिकाला त्याचा फायदा होतो.' },
+        { key: 'स्वयंपाकघरातला ओला कचरा', show: 'कंपोस्ट', title: 'दोन-तीन महिन्यांत', body: 'वाळक्या पानांसोबत थर द्या, ओलावा ठेवा, आणि अधूनमधून हलवा.' },
+      ],
+    },
+  },
+  'vegetarian-living': {
+    en: {
+      ask: 'Who eats what, and why? Four plates from one country.',
+      caption: 'Every plate has its own history. None stands for everybody.',
+      items: [
+        { key: 'Jain, Gujarat', show: 'No roots', title: 'Not even onions or potatoes', body: 'Whoever pulls up a root kills the whole plant and many tiny creatures with it.' },
+        { key: 'Vārkarī, Maharashtra', show: 'No meat', title: 'With the tulsī necklace', body: 'Whoever puts on the necklace usually promises to give up meat and alcohol.' },
+        { key: 'Brahmin, Bengal', show: 'Fish', title: 'The fruit of the river', body: 'Many priests’ families there eat fish quite naturally and also offer it on feast days.' },
+        { key: 'Fisher family, Konkan', show: 'Bāṅgaḍā', title: 'And none on fast days', body: 'On certain days they too leave it out. 81 per cent of Indians have some such rule.' },
+      ],
+    },
+    mr: {
+      ask: 'कोण काय खाते, आणि का? एकाच देशातली चार ताटे.',
+      caption: 'प्रत्येक ताटाचा आपला इतिहास आहे. कोणतेही एक ताट सगळ्यांचे नाही.',
+      items: [
+        { key: 'जैन, गुजरात', show: 'कंदमुळे नाहीत', title: 'कांदा-बटाटाही नाही', body: 'मूळ उपटले, की सगळे झाड मरते, आणि सोबत असंख्य बारीक जीवही.' },
+        { key: 'वारकरी, महाराष्ट्र', show: 'मांस नाही', title: 'गळ्यात तुळशीची माळ', body: 'माळ घातली, की मांस आणि दारू सोडण्याचे वचन बहुधा देतात.' },
+        { key: 'ब्राह्मण, बंगाल', show: 'मासे', title: 'नदीचे फळ', body: 'तिथली अनेक पुरोहित घराणी सहज मासे खातात, आणि सणाला नैवेद्यही दाखवतात.' },
+        { key: 'कोळी, कोकण', show: 'बांगडा', title: 'उपवासाला मात्र नाही', body: 'काही वारी तेही सोडतात. ८१ टक्के भारतीय असा एखादा नियम पाळतात.' },
+      ],
+    },
+  },
+  'ahimsa-ecology': {
+    en: {
+      ask: 'How far does your circle reach? Everyone draws it differently.',
+      caption: 'The widest circle is the hardest one to live in.',
+      items: [
+        { key: 'I', show: 'Myself', title: 'That counts too', body: 'Whoever constantly torments themselves will hardly be gentle to others for long.' },
+        { key: 'We', show: 'People', title: 'Known and unknown', body: 'Words can hurt just like stones. Ahiṁsā in speech is part of it.' },
+        { key: 'Animals', show: 'All who can suffer', title: 'The question of the plate', body: 'Here the paths separate. Everyone has to find their own answer.' },
+        { key: 'Everything', show: 'Rivers, forests, soil', title: 'And those not yet born', body: 'Our grandchildren cannot protest today. Somebody has to think of them.' },
+      ],
+    },
+    mr: {
+      ask: 'तुमचे वर्तुळ कुठपर्यंत जाते? प्रत्येक जण ते वेगळे काढतो.',
+      caption: 'सर्वांत मोठ्या वर्तुळात राहणे सर्वांत अवघड.',
+      items: [
+        { key: 'मी', show: 'मी स्वतः', title: 'हेही मोजायचे', body: 'जो स्वतःलाच सतत छळतो, तो इतरांशी फार काळ हळुवार राहू शकत नाही.' },
+        { key: 'आपण', show: 'माणसे', title: 'ओळखीची, अनोळखी', body: 'शब्दही दगडासारखे लागतात. बोलण्यातली अहिंसाही यातच येते.' },
+        { key: 'प्राणी', show: 'ज्यांना दुखते ते सगळे', title: 'ताटाचा प्रश्न', body: 'इथे वाटा वेगळ्या होतात. प्रत्येकाला आपले उत्तर शोधावे लागते.' },
+        { key: 'सगळे', show: 'नद्या, राने, माती', title: 'आणि अजून न जन्मलेले', body: 'आपली नातवंडे आज निषेध करू शकत नाहीत. त्यांचा विचार कोणीतरी करायला हवा.' },
+      ],
+    },
+  },
 };
