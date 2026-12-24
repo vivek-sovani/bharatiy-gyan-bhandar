@@ -79,7 +79,7 @@ const themeInit = `(function(){try{
 }catch(e){}})();`;
 
 // Hides the site chrome before first paint when a link opens inside a reading path (no flash of the full site).
-const guidedInit = `(function(){try{if(/\\/(daily|quiz|search)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
+const guidedInit = `(function(){try{if(/\\/(daily|quiz|search|verses(\\/[a-z-]+)?)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
 
 // A visitor who opted into the full library gets it straight away; everyone else starts path-first.
 const homeInit = `(function(){try{var r=document.documentElement;if(localStorage.getItem('bgb-home')==='library')r.setAttribute('data-home','library');if(localStorage.getItem('bgb-preface')==='read')r.setAttribute('data-preface','read');}catch(e){}})();`;

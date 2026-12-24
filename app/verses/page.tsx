@@ -1,0 +1,21 @@
+import type { Metadata } from 'next';
+import Header from '@/components/Header';
+import { Footer } from '@/components/Frames';
+import VerseList from '@/components/VerseList';
+
+export const metadata: Metadata = {
+  title: 'A verse for today',
+  description: 'Pick what is on your mind and read a verse that speaks to it, with its story.',
+  // Three sample pages for review; remove when the collection is complete.
+  robots: { index: false },
+};
+
+export default function VersesPage() {
+  return (
+    <>
+      <Header />
+      <VerseList />
+      <Footer />
+    </>
+  );
+}

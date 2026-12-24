@@ -108,7 +108,7 @@ export function GuidedProvider({ children }: { children: React.ReactNode }) {
   );
   const index = session && journey ? Math.min(session.s, journey.steps.length - 1) : 0;
   const step = journey?.steps[index];
-  const exempt = EXEMPT.some((p) => norm(pathname) === norm(p));
+  const exempt = EXEMPT.some((p) => norm(pathname) === norm(p)) || norm(pathname).startsWith('/verses/');
   const active = !!(session && journey && step) && !exempt;
   const rules = journey ? guidedRules(journey.id) : { strict: false, lock: false };
   const onStep = active && norm(pathname) === norm(step!.path);

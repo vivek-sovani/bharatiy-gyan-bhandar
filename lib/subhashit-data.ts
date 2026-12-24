@@ -798,8 +798,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 72,
     shataka: "Nītiśataka",
-    deva: "पापान्निवारयति योजयते हिताय\nगुह्यं निगूहति गुणान् प्रकटीकरोति ।\nआपद्गतं च न जहाति ददाति काले\nसन्मित्रलक्षणमिदं निगदन्ति सन्तः ॥",
-    translit: "pāpānnivārayati yojayate hitāya\nguhyaṁ nigūhati guṇān prakaṭīkaroti |\nāpadgataṁ ca na jahāti dadāti kāle\nsanmitralakṣaṇamidaṁ nigadanti santaḥ ||",
+    deva: "पापान्निवारयति योजयते हिताय\nगुह्यं निगूहति गुणान् प्रकटीकरोति ।\nआपद्गतं च न जहाति ददाति काले\nसन्मित्रलक्षणमिदं प्रवदन्ति सन्तः ॥",
+    translit: "pāpānnivārayati yojayate hitāya\nguhyaṁ nigūhati guṇān prakaṭīkaroti |\nāpadgataṁ ca na jahāti dadāti kāle\nsanmitralakṣaṇamidaṁ pravadanti santaḥ ||",
     meaningEn: "He restrains from sin, urges to one's good, conceals secrets, reveals virtues, does not forsake one in distress, and gives at the right time: these are the marks of a true friend, say the good.",
     explanationEn: "Six marks define a true friend: counsel, trust, encouragement, loyalty and help. The test of friendship is in adversity, not comfort.",
     meaningMr: "पापापासून रोखतो, हिताकडे वळवतो, गुपित झाकून ठेवतो, गुण प्रकट करतो, संकटात असलेल्याला सोडत नाही आणि योग्य वेळी देतो, ही सन्मित्राची लक्षणे सज्जन सांगतात.",
