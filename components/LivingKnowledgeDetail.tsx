@@ -11,6 +11,31 @@ import FourLegsOfTreatment from './FourLegsOfTreatment';
 import NameForManySounds from './NameForManySounds';
 import ShadowPlay from './ShadowPlay';
 import DotInTheGap from './DotInTheGap';
+import PiDigits from './PiDigits';
+import KnottedRope from './KnottedRope';
+import HowSmall from './HowSmall';
+import SmokeOnTheHill from './SmokeOnTheHill';
+import SixHandsOneElephant from './SixHandsOneElephant';
+import WhoIsMoving from './WhoIsMoving';
+import MonthThatSlips from './MonthThatSlips';
+import SeasonWheel from './SeasonWheel';
+import BodyClock from './BodyClock';
+import SixTastes from './SixTastes';
+import MoonInThePond from './MoonInThePond';
+import BringItBack from './BringItBack';
+import BhriguKeepsAsking from './BhriguKeepsAsking';
+import SameBroom from './SameBroom';
+import ThreeRopes from './ThreeRopes';
+import RopeInTheDark from './RopeInTheDark';
+import WeaveTheWords from './WeaveTheWords';
+import TwentyTwoSteps from './TwentyTwoSteps';
+import CurdAndCrows from './CurdAndCrows';
+import MonkeyAndCrocodile from './MonkeyAndCrocodile';
+import AKingsDay from './AKingsDay';
+import WhoSitsWhere from './WhoSitsWhere';
+import TableAndLamp from './TableAndLamp';
+import WhatYouCarry from './WhatYouCarry';
+import TruthAtTheCrossroads from './TruthAtTheCrossroads';
 import LivingTry from './LivingTry';
 import { LIVING_TRY } from '@/lib/living-try';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
@@ -27,6 +52,35 @@ const GLANCE: Record<string, React.ReactNode> = {
   zero: <DotInTheGap />,
 };
 
+// Topics already told in full elsewhere: show that text and figure, and link to its own page.
+const TWIN: Record<string, { key: string; path: string; glance: React.ReactNode }> = {
+  calculus: { key: 'kerala', path: '/sciences/kerala/', glance: <PiDigits /> },
+  'sulba-sutras': { key: 'sciences/shulba', path: '/sciences/shulba/', glance: <KnottedRope /> },
+  atom: { key: 'darshanas/vaisheshika', path: '/darshanas/vaisheshika/', glance: <HowSmall /> },
+  'nyaya-logic': { key: 'darshanas/nyaya', path: '/darshanas/nyaya/', glance: <SmokeOnTheHill /> },
+  'many-valued-logic': { key: 'nastika-darshanas/jaina', path: '/nastika-darshanas/jaina/', glance: <SixHandsOneElephant /> },
+  'earth-rotation': { key: 'sciences/aryabhata', path: '/sciences/aryabhata/', glance: <WhoIsMoving /> },
+  panchanga: { key: 'vedangas/jyotisha', path: '/vedangas/jyotisha/', glance: <MonthThatSlips /> },
+  'preventive-medicine': { key: 'ayurveda', path: '/upavedas/ayurveda/', glance: <SeasonWheel /> },
+  dinacharya: { key: 'lifestyle/dinacharya', path: '/lifestyle/dinacharya/', glance: <BodyClock /> },
+  'food-as-medicine': { key: 'lifestyle/ayurveda', path: '/lifestyle/ayurveda/', glance: <SixTastes /> },
+  'yoga-eight-limbs': { key: 'darshanas/yoga', path: '/darshanas/yoga/', glance: <MoonInThePond /> },
+  meditation: { key: 'lifestyle/yoga', path: '/lifestyle/yoga/', glance: <BringItBack /> },
+  'layered-psyche': { key: 'upanishads/taittiriya', path: '/upanishads/taittiriya/', glance: <BhriguKeepsAsking /> },
+  'karma-yoga': { key: 'gita/karma', path: '/gita/karma/', glance: <SameBroom /> },
+  gunas: { key: 'darshanas/sankhya', path: '/darshanas/sankhya/', glance: <ThreeRopes /> },
+  'self-inquiry': { key: 'vedanta-schools/advaita', path: '/vedanta-schools/advaita/', glance: <RopeInTheDark /> },
+  phonetics: { key: 'vedangas/shiksha', path: '/vedangas/shiksha/', glance: <WeaveTheWords /> },
+  'raga-natyashastra': { key: 'gandharvaveda', path: '/upavedas/gandharvaveda/', glance: <TwentyTwoSteps /> },
+  'mimamsa-hermeneutics': { key: 'darshanas/mimamsa', path: '/darshanas/mimamsa/', glance: <CurdAndCrows /> },
+  panchatantra: { key: 'subhashita/panchatantra', path: '/subhashita/panchatantra/', glance: <MonkeyAndCrocodile /> },
+  arthashastra: { key: 'arthashastra', path: '/arthashastra/', glance: <AKingsDay /> },
+  vastu: { key: 'yantra/vastu-mandala', path: '/yantra/vastu-mandala/', glance: <WhoSitsWhere /> },
+  purusharthas: { key: 'lifestyle/purushartha', path: '/lifestyle/purushartha/', glance: <TableAndLamp /> },
+  ashrama: { key: 'lifestyle/ashrama', path: '/lifestyle/ashrama/', glance: <WhatYouCarry /> },
+  'dharma-ethics': { key: 'lifestyle/dharma', path: '/lifestyle/dharma/', glance: <TruthAtTheCrossroads /> },
+};
+
 export default function LivingKnowledgeDetail({ id }: { id: string }) {
   const { lang, t } = useLanguage();
 
@@ -40,7 +94,8 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
   const domainHref = `/#lk-domain-${gift.domain}`;
   const isPlaceholder = gift.what.includes('Phase II') || gift.what.includes('लवकरच');
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`living-knowledge/${id}`];
+  const twin = TWIN[id];
+  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[twin?.key ?? `living-knowledge/${id}`];
   const working = (
     <section className="frame" style={{ background: 'var(--paper-deep)' }}>
       <div className="shell">
@@ -58,6 +113,11 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
             </article>
           ))}
         </div>
+        {twin && (
+          <p style={{ marginTop: '1.5rem' }}>
+            <Link href={twin.path}>{lang === 'mr' ? 'ग्रंथालयातले मूळ पान पाहा →' : 'See the main page in the library →'}</Link>
+          </p>
+        )}
       </div>
     </section>
   );
@@ -147,7 +207,7 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
       </section>
 
       {context ? (
-        <TopicWorld ctx={context} glance={GLANCE[id] ?? (LIVING_TRY[id] && <LivingTry id={id} />)} source={sourceVerse} working={working} workingLabel={lang === 'mr' ? 'थोडक्यात' : 'In short'} />
+        <TopicWorld ctx={context} glance={twin?.glance ?? GLANCE[id] ?? (LIVING_TRY[id] && <LivingTry id={id} />)} source={sourceVerse} working={working} workingLabel={lang === 'mr' ? 'थोडक्यात' : 'In short'} />
       ) : (
       <section className="frame">
         <div className="shell">
