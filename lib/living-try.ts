@@ -440,4 +440,92 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  nakshatras: {
+    en: {
+      ask: 'Which star does the full moon visit? It gives the month its name.',
+      caption: 'The full moon is near the star of the same name, not always exactly beside it.',
+      items: [
+        { key: 'Caitra', show: 'Citrā', title: 'Spica, white and bright', body: 'In spring the full moon stands near this star, and the month is called after it.' },
+        { key: 'Vaiśākha', show: 'Viśākhā', title: 'Two stars in the Scales', body: 'The full moon of this month is also Buddha Pūrṇimā.' },
+        { key: 'Kārtika', show: 'Kṛttikā', title: 'The Pleiades', body: 'A small cluster, of which most people can see six stars. The lamps are lit under this moon.' },
+        { key: 'Māgha', show: 'Maghā', title: 'Regulus, the heart of the Lion', body: 'In winter the full moon stands here, high in the clear sky.' },
+      ],
+    },
+    mr: {
+      ask: 'पौर्णिमेचा चंद्र कोणाकडे? महिन्याला त्याचेच नाव मिळते.',
+      caption: 'पौर्णिमेचा चंद्र त्या नक्षत्राजवळ असतो, नेमका शेजारीच असतो असे नाही.',
+      items: [
+        { key: 'चैत्र', show: 'चित्रा', title: 'पांढरा तेजस्वी तारा', body: 'वसंतात पौर्णिमेचा चंद्र या ताऱ्याजवळ असतो, म्हणून महिन्याचे नाव चैत्र.' },
+        { key: 'वैशाख', show: 'विशाखा', title: 'तूळ राशीतले दोन तारे', body: 'या महिन्यातली पौर्णिमा म्हणजे बुद्धपौर्णिमाही.' },
+        { key: 'कार्तिक', show: 'कृत्तिका', title: 'ताऱ्यांचा छोटा पुंजका', body: 'बहुतेकांना त्यातले सहा तारे दिसतात. याच चंद्राखाली दीप लावतात.' },
+        { key: 'माघ', show: 'मघा', title: 'सिंहाच्या काळजातला तारा', body: 'थंडीत पौर्णिमेचा चंद्र इथे असतो, निरभ्र आकाशात अगदी उंच.' },
+      ],
+    },
+  },
+  'cosmic-time': {
+    en: {
+      ask: 'Suppose the day of Brahmā lasted only 24 hours. How long would these take?',
+      caption: 'Calculated with 4.32 billion years as one day.',
+      items: [
+        { key: 'A human life', show: '0.002 seconds', title: 'A hundred years', body: 'Far less than a blink. Brahmā would not notice it.' },
+        { key: 'The Kaliyuga so far', show: '0.1 seconds', title: 'A little over 5,000 years', body: 'All the empires and all the books that we know fit into this blink.' },
+        { key: 'A mahāyuga', show: '86 seconds', title: '4,320,000 years', body: 'All four ages together take about as long as brushing your teeth in a hurry.' },
+        { key: 'Since the dinosaurs', show: '22 minutes', title: '66 million years', body: 'They died out not even half an hour before midnight.' },
+      ],
+    },
+    mr: {
+      ask: 'ब्रह्मदेवाचा दिवस चोवीसच तासांचा धरू. मग या गोष्टींना किती वेळ लागेल?',
+      caption: '४३२ कोटी वर्षे म्हणजे एक दिवस, असे धरून केलेले गणित.',
+      items: [
+        { key: 'माणसाचे आयुष्य', show: '०.००२ सेकंद', title: 'शंभर वर्षे', body: 'पापणी लवायच्या कितीतरी आत संपते. ब्रह्मदेवाला ते कळणारही नाही.' },
+        { key: 'आजपर्यंतचे कलियुग', show: '०.१ सेकंद', title: 'पाच हजारांहून थोडी जास्त वर्षे', body: 'आपल्याला माहीत असलेली सगळी साम्राज्ये आणि सगळी पुस्तके एवढ्यात मावतात.' },
+        { key: 'एक महायुग', show: '८६ सेकंद', title: '४३,२०,००० वर्षे', body: 'चारही युगे मिळून घाईघाईत दात घासण्याएवढा वेळ.' },
+        { key: 'डायनोसॉर गेल्यापासून', show: '२२ मिनिटे', title: '६ कोटी ६० लाख वर्षे', body: 'मध्यरात्रीच्या अर्धा तास आधीसुद्धा ते होते!' },
+      ],
+    },
+  },
+  'solar-year': {
+    en: {
+      ask: 'How far out is each year? A few minutes tell the story.',
+      caption: 'The first two aim at the stars, the last two at the seasons.',
+      items: [
+        { key: 'Vedāṅga Jyotiṣa', show: '+17¾ hours', title: 'A year of 366 days', body: 'Good enough for a five-year cycle, but the error soon had to be corrected.' },
+        { key: 'Āryabhaṭa, 499', show: '+3 min 20 s', title: '365 d 6 h 12 min 30 s', body: 'Against the stars this is off by only one day in more than four hundred years.' },
+        { key: 'Julian, 45 BCE', show: '+11 min', title: '365 d 6 h', body: 'Measured by the seasons it had moved by ten days in the sixteenth century.' },
+        { key: 'Gregorian, 1582', show: '+27 s', title: '365 d 5 h 49 min 12 s', body: 'This is the calendar on your telephone. It is out by one day in about three thousand years.' },
+      ],
+    },
+    mr: {
+      ask: 'कोणाचे वर्ष किती चुकले? थोडी मिनिटे सगळी गोष्ट सांगतात.',
+      caption: 'पहिली दोन वर्षे ताऱ्यांप्रमाणे मोजलेली आहेत, आणि शेवटची दोन ऋतूंप्रमाणे.',
+      items: [
+        { key: 'वेदांग ज्योतिष', show: '+१७¾ तास', title: '३६६ दिवसांचे वर्ष', body: 'पाच वर्षांच्या चक्रापुरते ठीक, पण चूक लवकरच दुरुस्त करावी लागे.' },
+        { key: 'आर्यभट, ४९९', show: '+३ मि. २० से.', title: '३६५ दि. ६ ता. १२ मि. ३० से.', body: 'ताऱ्यांच्या तुलनेत चारशेहून जास्त वर्षांत एका दिवसाची चूक.' },
+        { key: 'ज्युलियन, इ.स.पू. ४५', show: '+११ मि.', title: '३६५ दि. ६ ता.', body: 'ऋतूंच्या तुलनेत सोळाव्या शतकापर्यंत ते दहा दिवस सरकले होते.' },
+        { key: 'ग्रेगरियन, १५८२', show: '+२७ से.', title: '३६५ दि. ५ ता. ४९ मि. १२ से.', body: 'तुमच्या मोबाइलवरचे हेच. साधारण तीन हजार वर्षांत एक दिवस चुकते.' },
+      ],
+    },
+  },
+  'circumference-planets': {
+    en: {
+      ask: 'Travel north. How high does the pole star stand?',
+      caption: 'Its height above the horizon is almost exactly your latitude.',
+      items: [
+        { key: 'Kanyakumari', show: '8°', title: 'Just above the sea', body: 'You need a very clear horizon to see it at all.' },
+        { key: 'Pune', show: '18½°', title: 'About two fists high', body: 'Hold your fist out at arm’s length. One fist is roughly ten degrees.' },
+        { key: 'Ujjain', show: '23°', title: 'The old prime meridian', body: 'Here Indian astronomers began to count east and west.' },
+        { key: 'Srinagar', show: '34°', title: 'High above the mountains', body: 'You have travelled 26 degrees, about 2,900 kilometres. Now you can calculate the whole Earth.' },
+      ],
+    },
+    mr: {
+      ask: 'उत्तरेला प्रवास करा. ध्रुवतारा किती उंच दिसतो?',
+      caption: 'क्षितिजापासून त्याची उंची म्हणजे जवळजवळ तुमचे अक्षांश.',
+      items: [
+        { key: 'कन्याकुमारी', show: '८°', title: 'समुद्राच्या जरासा वर', body: 'तो दिसायलाही क्षितिज अगदी स्वच्छ असावे लागते.' },
+        { key: 'पुणे', show: '१८½°', title: 'साधारण दोन मुठी उंच', body: 'हात लांब करून मूठ धरा. एक मूठ म्हणजे साधारण दहा अंश.' },
+        { key: 'उज्जैन', show: '२३°', title: 'जुनी मध्यरेषा', body: 'भारतीय ज्योतिर्विद पूर्व आणि पश्चिम इथूनच मोजत.' },
+        { key: 'श्रीनगर', show: '३४°', title: 'पर्वतांच्याही वर', body: 'तुम्ही २६ अंश, म्हणजे साधारण २,९०० किलोमीटर आलात. आता सगळ्या पृथ्वीचे गणित करता येईल!' },
+      ],
+    },
+  },
 };

@@ -15374,4 +15374,237 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Poona Pact', href: 'https://en.wikipedia.org/wiki/Poona_Pact' },
     ],
   },
+  'living-knowledge/nakshatras': {
+    hook: 'The Moon sleeps in a different house every night. After twenty-seven nights it is back with the first one, and that is how people learned to count a month.',
+    intro: {
+      title: 'Where will the Moon be tomorrow evening?',
+      paras: [
+        'Remember this evening which star the Moon stands beside. Look again tomorrow at the same time. It has moved on, by about the width of a fist and a half held out at arm’s length.',
+        'After a little more than twenty-seven days it is back beside the same star. So whoever knows twenty-seven stops on its way can read the date from the sky.',
+        'These stops are the nakṣatras. They are older than the twelve signs of the zodiac in India, and Marathi farmers still name the rains after them.',
+      ],
+    },
+    story: [
+      { figure: 'sealed', label: 'The problem', title: 'A night sky without a calendar', body: 'A sacrifice had to take place on the right day, and the seed had to be in the ground before the rain. But there was no printed calendar. The Sun is so bright that one cannot see any stars beside it. How can one find out where in the year one is?' },
+      { figure: 'garland', label: 'The people', title: 'The Moon and his twenty-seven wives', body: 'The Taittirīya texts tell a story. The Moon married twenty-seven sisters but wanted to stay only with Rohiṇī. Their father cursed him, and he began to waste away. Since then he has had to visit all of them in turn, and he wanes and grows again. In the story lies an observation that watchers of the sky had made over many generations.' },
+      { figure: 'balance', label: 'The new idea', title: 'A road with twenty-seven milestones', body: 'The Moon’s path was divided into sections, and each was named after a star or a small group of stars. Later astronomers made all the sections equal, 13 degrees and 20 minutes each. This turned a row of stars into a scale on which one can give the position of the Moon, the Sun and the planets in numbers.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Mṛga has arrived', body: 'The months are named after nakṣatras. In Caitra the full moon stands near Citrā, in Kārtika near Kṛttikā. In Maharashtra farmers wait for the Mṛga nakṣatra around the seventh of June, because it announces the rain. The pañcāṅga gives the nakṣatra for every day, and many children receive the first letter of their name from it.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Whoever sets the date', prose: ['Priests and astronomers who knew the right day were needed at every court. A coronation or a campaign was not begun under just any star.', 'This gave them influence, and it could be misused as well. Some rulers trusted the stars more than their advisers.'], points: [{ text: 'Texts on omens and on the right moment for a journey or a campaign are preserved in large numbers.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Sowing with the stars', prose: ['A farmer does not need a clock, but needs to know when the rain will come. The Sun stays in each nakṣatra for about thirteen to fourteen days, and each of these fortnights has its proverbs.', 'Rohiṇī, Mṛga, Ārdrā, Punarvasu: in a Marathi village this row describes the course of the monsoon. Even the weather report still mentions it.'], points: [{ text: 'Rain nakṣatras are used in the farming calendars and proverbs of Maharashtra to this day.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'A star against a girl?', prose: ['The birth nakṣatra is asked about when a marriage is arranged. For some couples this is a pleasant custom.', 'For others it is a misfortune. A girl born under Mūḷa may be turned down because of a superstition, although she has done nothing at all. The sky really cannot be blamed for this.'], points: [{ text: 'The prejudice against people born under certain nakṣatras is still reported.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'The first coordinates', prose: ['With the nakṣatras one can say where something is in the sky without pointing at it. That is the beginning of every astronomy.', 'They were a tool for calculating, too. In the Vedāṅga Jyotiṣa there are rules for finding the nakṣatra of a given day.'], points: [{ text: 'The Vedāṅga Jyotiṣa contains such rules. Its date is debated.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The fire is lit under Kṛttikā', prose: ['The Vedic texts recommend certain nakṣatras for lighting the sacred fire. In the oldest lists Kṛttikā stands first, and today the row begins with Aśvinī.', 'The point of spring has moved among the stars since then. The change in the list preserves a memory of this.'], points: [{ text: 'The old lists begin with Kṛttikā, the later ones with Aśvinī.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Clear nights before the rain', prose: ['For most of the year the sky over northern India is clear at night. In the monsoon it hides for weeks.', 'Whoever wants to know in July where the Moon is has to calculate. Perhaps this too made people practise calculating.'], points: [{ text: 'The dry season is well suited to observing. The last conclusion is our conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'People needed the right day, the Sun outshone its own stars, and the Moon moved on by one stop each night. The thought that came out of this was to use the Moon as the hand of a clock. Did India invent this on its own? China and Arabia also know twenty-eight lunar stations. Who learned from whom, or whether everybody had the same idea, has been argued about for two hundred years. And do the nakṣatras determine our character? In a test by Jayant Narlikar and his colleagues, astrologers judged birth charts about as well as one would by tossing a coin. As a map of the sky, however, they are wonderful. Look tonight at which star the Moon is visiting.',
+      pressures: ['Rituals and sowing at the right time', 'The Moon, which moves on every night', 'The Sun, which hides its stars'], idea: 'Use the Moon as the hand of a clock', changed: ['The names of our months', 'The rain nakṣatras of the farmers', 'A coordinate system for astronomers'] },
+    timeline: {
+      title: 'Three thousand years with the same stars', note: 'The early dates are approximate and debated.', range: [-1300, 2020],
+      lives: [
+        { name: 'Ṛgveda', from: -1300, to: -1000, dates: 'c. 1300–1000 BCE', note: 'mentions a few nakṣatras' },
+        { name: 'Yajurveda and Atharvaveda', from: -1000, to: -800, dates: 'c. 1000–800 BCE', note: 'complete lists' },
+        { name: 'Sūryasiddhānta', from: 400, to: 1000, dates: 'c. 5th–10th c.', note: 'positions of the junction stars' },
+        { name: 'Lokmanya Tilak', from: 1856, to: 1920, dates: '1856–1920', note: 'uses the lists to date the Vedas' },
+      ],
+      meanwhile: [
+        { year: -430, when: '5th c. BCE', text: 'A lacquered box from China shows 28 lunar stations' },
+        { year: 900, when: 'c. 9th c.', text: 'Arabic scholars describe 28 manāzil' },
+        { year: 1893, when: '1893', text: 'Tilak’s Orion appears' },
+        { year: 2009, when: '2009', text: 'Narlikar’s test of astrology is published' },
+      ],
+    },
+    claims: [
+      { claim: 'Are there 27 or 28?', answer: 'Both are known. The Moon needs about 27.3 days for its circuit. The twenty-eighth, Abhijit, was later mostly left out.', evidence: 'documented' },
+      { claim: 'Can one date the Vedas with them?', answer: 'A passage says that the Kṛttikās rise exactly in the east. Some calculate a date of around 2300 or even 3000 BCE from this. Others doubt that it was meant so precisely.', evidence: 'debated' },
+      { claim: 'Is my nakṣatra the same as my zodiac sign?', answer: 'No. The nakṣatra follows the Moon and there are 27 of them. The zodiac sign in the newspaper follows the Sun and is one of twelve.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Taittirīya Saṃhitā 2.3.5 and 4.4.10', by: '', note: 'The story of the Moon, and an early list.' },
+      { name: 'Orion', by: 'Bal Gangadhar Tilak', note: 'A bold attempt to calculate the age of the Vedas from the stars.' },
+      { name: 'Our page on Jyotiṣa', by: '', note: 'How the calendar grew out of the sacrifice.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Nakshatra', href: 'https://en.wikipedia.org/wiki/Nakshatra' },
+      { text: 'Cambridge: The asterisms', href: 'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/999C82CB30A46B5B7DA52730B7CD04ED/S0252921100105810a.pdf/asterisms.pdf' },
+      { text: 'Śatapatha Brāhmaṇa, book 2 (Eggeling)', href: 'https://sacred-texts.com/hin/sbr/sbe12/sbe1241.htm' },
+    ],
+  },
+  'living-knowledge/cosmic-time': {
+    hook: 'A day of Brahmā lasts 4.32 billion years. The Earth is about 4.54 billion years old. Is that knowledge, or is it a wonderful coincidence?',
+    intro: {
+      title: 'How long is long?',
+      paras: [
+        'A blink, a breath, a day, a life. Beyond that, most of us can hardly imagine anything. A thousand years already seem endless.',
+        'Indian thinkers simply went on counting. Four ages make a mahāyuga of 4,320,000 years. A thousand of these are one day of Brahmā, a kalpa. And then he sleeps for just as long.',
+        'Such numbers make one dizzy. They were probably meant to. But astronomers also needed them, for a very practical reason.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'The planets do not keep in step', body: 'The Moon needs a month for its circuit, the Sun a year, and Saturn nearly thirty. They never seem to begin together. Whoever wants to calculate where they will all be on a certain day needs a common beginning. How far back does one have to go until all of them stood in one line?' },
+      { figure: 'lineage', label: 'The people', title: 'Storytellers and calculators', body: 'The Mahābhārata, Manu and the Purāṇas tell of four ages that become shorter and worse. Āryabhaṭa and the Sūryasiddhānta took the great numbers and filled them with whole rotations of the planets. Āryabhaṭa made all four ages equally long, and Brahmagupta scolded him for it. Even the calculators did not agree with one another.' },
+      { figure: 'climb', label: 'The new idea', title: 'A number that everything goes into', body: 'If one chooses the period large enough, every planet makes a whole number of circuits in it. Then one needs no fractions, only whole numbers. The number 4,320,000 can be divided by a great many numbers. The great age was thus also a common denominator for the sky.' },
+      { figure: 'margin', label: 'What happened next', title: 'What we find in the rocks today', body: 'In 1650 Archbishop Ussher in Ireland calculated that the world had been created in 4004 BCE. Only later did geologists find out how old the rocks really are. In 1956 Clair Patterson measured 4.55 billion years. Carl Sagan was delighted that the Hindu numbers were of a similar size. He added, “no doubt by accident”.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Which age are we living in?', prose: ['Whoever says that we live in the Kaliyuga can explain any injustice with it. Kings liked to announce that with them the golden age was beginning again.', 'This idea can make people lazy, but it can also call them to account. In the Mahābhārata Bhīṣma says that the king makes the age and not the age the king.'], points: [{ text: '“Rājā kālasya kāraṇam” stands in the Śāntiparvan of the Mahābhārata.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Large numbers in practice', prose: ['Those who trade across the sea and count interest get used to large numbers. Indian texts have names for powers of ten that go far beyond any purse.', 'Did trade help people to think in billions? It is possible. The joy of counting was certainly there.'], points: [{ text: 'Long lists of names for large numbers are found in Vedic, Buddhist and Jain texts. The link with trade is a conjecture.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'The bad present', prose: ['Every generation believes that things used to be better. The four ages gave this feeling a form: the bull of dharma stands first on four legs, then on three, on two and on one.', 'In the descriptions of Kaliyuga the authors also complain that women and Śūdras no longer obey. So the lament also tells us who was afraid of losing power.'], points: [{ text: 'Such complaints are found in the descriptions of the Kaliyuga in the Purāṇas.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'A beginning for calculating', prose: ['The astronomers let the Kaliyuga begin in February of the year 3102 BCE, at a moment when the planets stood close together. From this day they counted the days up to today.', 'The day itself was probably calculated backwards and not observed. As a starting point for the arithmetic it is excellent.'], points: [{ text: 'The Kali epoch is used in the Siddhāntas. Most historians regard it as calculated later.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Brahmā is only one of many', prose: ['Even Brahmā dies after a hundred of his years, and then another comes. The Purāṇas tell how Indra learns this from a boy, and he sees a line of ants: every one of them was once an Indra.', 'Whoever hears this becomes modest. Perhaps that is the real purpose of the great numbers.'], points: [{ text: 'The story of Indra and the ants is told in the Brahmavaivarta Purāṇa.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'The seasons return', prose: ['Rain, cold, heat and rain again. Those who live with such a clear rhythm easily think of time as a wheel.', 'In other countries with seasons, however, people also spoke of a beginning and an end. So the climate alone does not explain it.'], points: [{ text: 'That the seasons influenced the idea is an old assumption that cannot be proved.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The planets did not keep in step, storytellers were looking for a measure for the ages, and people liked large numbers. The thought that came out of this was to make time so large that everything fits into it. Did they know the age of the Earth, then? No. Nobody measured rocks. The closeness to our number is an accident, and Sagan said so too. The age of the universe, about 13.8 billion years, is not contained in it either. Still, this way of thinking is something great. When most of the world counted in thousands of years, people here were not afraid of billions. Look at a pebble tonight. It has probably seen more time than all our stories.',
+      pressures: ['Planets that never start together', 'Stories of better and worse ages', 'Joy in very large numbers'], idea: 'Make time so large that everything fits into it', changed: ['Whole numbers for calculating the planets', 'A calendar with a fixed starting point', 'A feeling for how short our own life is'] },
+    timeline: {
+      title: 'Counting the ages', note: 'Dates of the texts are approximate.', range: [-300, 2020],
+      lives: [
+        { name: 'Mahābhārata and Manu', from: -300, to: 300, dates: 'c. 300 BCE – 300 CE', note: 'the four ages' },
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–550', note: 'four ages of equal length' },
+        { name: 'Brahmagupta', from: 598, to: 668, dates: '598–668', note: 'returns to the unequal ages' },
+        { name: 'Carl Sagan', from: 1934, to: 1996, dates: '1934–1996', note: 'makes the numbers known on television' },
+      ],
+      meanwhile: [
+        { year: 1030, when: 'c. 1030', text: 'Al-Bīrūnī explains the kalpa to his readers' },
+        { year: 1650, when: '1650', text: 'Ussher calculates creation at 4004 BCE' },
+        { year: 1956, when: '1956', text: 'Patterson measures the age of the Earth' },
+        { year: 1980, when: '1980', text: 'Sagan’s Cosmos' },
+      ],
+    },
+    claims: [
+      { claim: 'Did the ancient Indians know the age of the Earth?', answer: 'No. The kalpa has a similar size, but it was built up from ages and round numbers and not measured. The likeness is a coincidence.', evidence: 'documented' },
+      { claim: 'Did the Kaliyuga really begin in 3102 BCE?', answer: 'It is the starting point of a calculation. Most historians think that astronomers worked it out much later.', evidence: 'documented' },
+      { claim: 'Was India the only place with such numbers?', answer: 'In Babylonia a period of 432,000 years was named for the kings before the flood, and the Maya also counted in very long cycles. Some researchers see a connection with Babylonia, but it has not been proved.', evidence: 'debated' },
+    ],
+    texts: [
+      { name: 'Sūryasiddhānta, chapter 1', by: '', note: 'From a breath to the life of Brahmā.' },
+      { name: 'Āryabhaṭīya', by: 'Āryabhaṭa', note: 'The ages as a tool for calculating.' },
+      { name: 'Our page on the Purāṇas', by: '', note: 'Stories that need a great deal of time.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Yuga cycle', href: 'https://en.wikipedia.org/wiki/Yuga_cycle' },
+      { text: 'Wikipedia: Kalpa (time)', href: 'https://en.wikipedia.org/wiki/Kalpa_(time)' },
+      { text: 'Wikipedia: Age of Earth', href: 'https://en.wikipedia.org/wiki/Age_of_Earth' },
+    ],
+  },
+  'living-knowledge/solar-year': {
+    hook: 'A year does not have 365 days, nor 365 and a quarter. Āryabhaṭa was wrong by only three minutes and twenty seconds.',
+    intro: {
+      title: 'When exactly is a year over?',
+      paras: [
+        'On your birthday you say, “I am a year older.” But the Sun needs a few hours more than 365 days to be back at the same place.',
+        'Six hours too few do not sound like much. But after a hundred years the calendar is already more than three weeks out, and after some centuries the harvest festival falls in the sowing season.',
+        'So somebody has to measure the year, and very precisely. How does one do that without a clock and without a telescope?',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'The calendar runs away', body: 'A festival is meant to fall in its season. If the calendar is only a little wrong, nobody notices it at first. The error grows quietly from year to year. The Vedāṅga Jyotiṣa still counted with 366 days, which is more than half a day too many. One had to correct again and again. Could it be done better?' },
+      { figure: 'lineage', label: 'The people', title: 'People who watched for a long time', body: 'One needs a stick that throws a shadow, a good horizon and patience. Every year the Sun rises furthest to the south on one day and then turns back. In 499 Āryabhaṭa wrote down his numbers at the age of twenty-three. Behind him stood generations whose observations he could use, from India and perhaps also from Babylonia and Greece.' },
+      { figure: 'climb', label: 'The new idea', title: 'Long periods make small errors', body: 'The trick is simple. If you are wrong by half a day in one year, that is a lot. But if you count over a hundred years and are wrong by half a day in all, the error per year is only seven minutes. The longer the period, the more exact the year. Āryabhaṭa counted 1,577,917,500 days in 4,320,000 years.' },
+      { figure: 'roads', label: 'What happened next', title: 'Two years, twenty minutes apart', body: 'There are in fact two kinds of year. After one the Sun stands beside the same star again, and after the other the same season returns. The second is about twenty minutes shorter. Most Indian calendars follow the stars. This is why Makara Saṅkrānti falls on 14 January today, although the Sun already turns north around 21 December.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Whose calendar counts?', prose: ['A ruler collects taxes after the harvest, and so he needs a reliable year. Many kings also began an era of their own.', 'After independence there were about thirty different calendars in India. In 1957 the government introduced a common one, prepared by a committee under Meghnad Saha. In daily life hardly anybody uses it.'], points: [{ text: 'The Calendar Reform Committee published its report in 1955.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Interest runs by the day', prose: ['Whoever lends money, hires a labourer or charters a ship has to know when a month and a year are over.', 'For trade the exact minute was not important. But a calendar that everyone recognised was worth a great deal.'], points: [{ text: 'Inscriptions and contracts are dated carefully. The influence on astronomy is indirect.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Festivals that wander', prose: ['Dīpāvalī follows the Moon and comes on a different date every year. Every two or three years an extra month brings it back to its season.', 'Makara Saṅkrānti follows the Sun and stays almost in its place. In Vivekananda’s birth year 1863 it was on 12 January, and today it falls on the 14th or 15th.'], points: [{ text: 'Vivekananda was born on Makara Saṅkrānti, 12 January 1863.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Shadow, water and star', prose: ['They used the gnomon, the water clock and the rising of the stars. The most important instrument was the book in which earlier observations were noted.', 'Āryabhaṭa’s year is about three minutes and twenty seconds too long. The Sūryasiddhānta’s value is almost the same.'], points: [{ text: 'Both values can be calculated from the numbers in the texts: 365.25868 and 365.25876 days. The modern value is 365.25636.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'The sacrifice that lasts a year', prose: ['Some Vedic rituals lasted a whole year, and its middle day, Viṣuvat, was marked in a special way. For this one had to know the course of the Sun.', 'Uttarāyaṇa, the northward journey, is regarded as a blessed time. Bhīṣma waited for it on his bed of arrows before he died.'], points: [{ text: 'The year-long rituals are described in the Brāhmaṇas, and Bhīṣma’s waiting in the Mahābhārata.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'The monsoon keeps the date', prose: ['The rain comes back each year at nearly the same time. Whoever sows too early loses the seed, and whoever sows too late loses the harvest.', 'In a land with such a strict rhythm a wrong calendar is more than a mistake in arithmetic.'], points: [{ text: 'The connection between the monsoon and careful calendars is plausible but cannot be measured.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Festivals slipped out of their seasons, the monsoon demanded punctuality, and one could observe the Sun for only one day at a time. The thought that came out of this was to count over a very long time, so that the error becomes tiny. Was the Indian year the most exact in the world? For the year of the stars it was very good. Hipparchus in Greece had also measured precisely six hundred years earlier. And because Indian calendars follow the stars and not the seasons, the festivals of the Sun slip by one day in about seventy-two years. No calendar is perfect. On some evening note the place where the Sun sets, and look again a month later. You will be surprised how far it has travelled.',
+      pressures: ['Festivals that slip out of season', 'A monsoon that demands punctuality', 'Sun and stars that can only be watched slowly'], idea: 'Count for a very long time, and the error becomes tiny', changed: ['A year that is wrong by only three minutes', 'Saṅkrānti on 14 January', 'A committee that wanted one calendar for all'] },
+    timeline: {
+      title: 'The hunt for the missing minutes', note: '', range: [-400, 2020],
+      lives: [
+        { name: 'Lagadha', from: -400, to: -200, dates: 'date debated', note: 'a year of 366 days' },
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–550', note: '365 days, 6 hours, 12 minutes, 30 seconds' },
+        { name: 'Bhāskarācārya', from: 1114, to: 1185, dates: '1114–1185', note: 'continues to refine the calculations' },
+        { name: 'Meghnad Saha', from: 1893, to: 1956, dates: '1893–1956', note: 'calendar reform' },
+      ],
+      meanwhile: [
+        { year: -130, when: 'c. 130 BCE', text: 'Hipparchus distinguishes the two years' },
+        { year: -45, when: '45 BCE', text: 'The Julian calendar with 365.25 days' },
+        { year: 1582, when: '1582', text: 'The Gregorian reform leaves out ten days' },
+        { year: 1957, when: '1957', text: 'India introduces a national calendar' },
+      ],
+    },
+    claims: [
+      { claim: 'Was Āryabhaṭa more exact than the Julian calendar?', answer: 'They measured different things. His year of the stars was about three minutes out. The Julian calendar wanted to meet the year of the seasons and missed it by eleven minutes.', evidence: 'documented' },
+      { claim: 'Did the Gregorian reform use Indian numbers?', answer: 'There is no evidence of this. It relied on European tables.', evidence: 'documented' },
+      { claim: 'Is Makara Saṅkrānti the winter solstice?', answer: 'It was about seventeen hundred years ago. Today it falls more than three weeks after it, because the calendar follows the stars.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Āryabhaṭīya', by: 'Āryabhaṭa', note: 'One hundred and twenty-one verses, among them the numbers for the year.' },
+      { name: 'Report of the Calendar Reform Committee', by: '', note: 'India’s calendars, collected in 1955.' },
+      { name: 'Our page on the pañcāṅga', by: '', note: 'What stands in it for every day.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Aryabhata', href: 'https://en.wikipedia.org/wiki/Aryabhata' },
+      { text: 'Wikipedia: Sidereal year', href: 'https://en.wikipedia.org/wiki/Sidereal_year' },
+      { text: 'Wikipedia: Indian national calendar', href: 'https://en.wikipedia.org/wiki/Indian_national_calendar' },
+    ],
+  },
+  'living-knowledge/circumference-planets': {
+    hook: 'You cannot walk around the Earth with a measuring rope. But you can measure a short stretch of it and look up at a star.',
+    intro: {
+      title: 'How large is a ball that you are standing on?',
+      paras: [
+        'The Earth looks flat. Only at the edges does it give itself away. A ship’s mast appears before the ship, and during an eclipse a round shadow falls on the Moon.',
+        'If the Earth is a ball, then it has a circumference. And if it has one, somebody will want to know how large it is.',
+        'Nobody has to travel around the world for this. Two places, one star and a little arithmetic are enough.',
+      ],
+    },
+    story: [
+      { figure: 'polygon', label: 'The problem', title: 'A ball without edges', body: 'Āryabhaṭa compared the Earth with the flower of a kadamba tree, a ball covered with blossoms on every side. In the same way living beings stand all around it. But why do those below not fall off? And how can one measure something that one never sees as a whole?' },
+      { figure: 'lineage', label: 'The people', title: 'From Āryabhaṭa to Bhāskara', body: 'In 499 Āryabhaṭa named a diameter of 1,050 yojanas. The Sūryasiddhānta says 1,600, and in 1150 Bhāskara worked with a circumference of 4,967. The numbers differ greatly, partly because the yojana was not equally long everywhere. All of them wrote about a round Earth that floats freely in space.' },
+      { figure: 'climb', label: 'The new idea', title: 'One degree is enough', body: 'The pole star stands higher in the sky the further north you go. Walk due north until it stands exactly one degree higher, and measure the way. This is one part in 360 of the whole circle. Multiply it by 360, and you have the Earth. Bhāskara explains the method in just this way, with two towns on one line from north to south.' },
+      { figure: 'eclipse', label: 'What happened next', title: 'Finding the planets as well', body: 'The same patience was used for the planets. How often does Mars go round in a yuga? At which speed, and why does it sometimes run backwards? The texts give numbers and small auxiliary circles for this. With them one could calculate in advance where each planet would stand. The almanacs were made from these calculations.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Kings and their astronomers', prose: ['Good astronomers needed time and bread. Some had patrons, and Ujjain became the place through which the prime meridian of Indian geography ran.', 'Bhāskara’s family served at courts over generations. An inscription at Patan in the Jalgaon district tells of a school that was founded for studying his works.'], points: [{ text: 'The inscription at Patan near Chalisgaon dates from 1207.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'How long is a yojana?', prose: ['For a merchant a yojana was roughly the distance until the oxen had to rest. Depending on the region and the period, it was between about 8 and 15 kilometres.', 'That is enough for a caravan. For the size of the Earth, however, this uncertainty is a real problem, for us at least.'], points: [{ text: 'The length of the yojana varies in the sources, and historians calculate with different values.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'Mountains of gold and round balls', prose: ['The Purāṇas describe a flat disc with Mount Meru in the middle and seas of milk and sugar-cane juice. Many people believed this.', 'The astronomers calculated with a ball and usually avoided quarrels. Some said politely that the texts must mean something else. Both pictures lived side by side for centuries.'], points: [{ text: 'Lalla and Bhāskara argue against the idea of a flat earth in their works.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Why does nobody fall off?', prose: ['Bhāskara writes that the Earth attracts heavy things in space towards itself, and so they seem to fall. But where should the Earth itself fall, when space is the same on all sides?', 'That is a clever answer. It is not yet Newton’s law, because it does not say how strong the pull is or that the Moon obeys it too.'], points: [{ text: 'The verse is in the Golādhyāya of the Siddhāntaśiromaṇi.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'The right time for the ritual', prose: ['In order to know when an eclipse would begin in one’s own town, one had to know how far it lay from the meridian. For this one needed the size of the Earth.', 'So an apparently useless number helped with a very practical question: when shall we go to the river to bathe?'], points: [{ text: 'The correction for longitude, deśāntara, is a fixed part of the astronomical manuals.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'A country that stretches far', prose: ['India extends over almost thirty degrees from south to north. Whoever travels from Kanyakumari to Kashmir sees the pole star climb clearly.', 'In a small country one would hardly notice it. Here pilgrims and merchants could see the curvature of the Earth in the sky.'], points: [{ text: 'The difference in height of the pole star is a fact. That travellers drew this conclusion is our conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The Earth seemed flat, its shadow on the Moon was round, and the pole star climbed on the way north. The thought that came out of this was to measure a small piece and calculate the whole. Was Āryabhaṭa right to within one percent, as one often reads? For this, people quote 4,967 yojanas. But this number is from later authors. His own is 1,050 for the diameter, and the result depends on how long we think his yojana was. Depending on this, his Earth is almost right or clearly too large. Eratosthenes in Egypt had a similar idea seven hundred years earlier. What remains great is that a person can measure the world with a stick, a star and a thought. When you travel north or south the next time, look for the pole star and compare.',
+      pressures: ['A round shadow on the Moon', 'A pole star that climbs towards the north', 'Rituals that needed the exact local time'], idea: 'Measure a small piece and calculate the whole', changed: ['The Earth as a ball floating freely', 'Corrections for east and west', 'Almanacs with the positions of the planets'] },
+    timeline: {
+      title: 'Those who measured the ball', note: '', range: [-300, 2020],
+      lives: [
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–550', note: 'diameter of 1,050 yojanas' },
+        { name: 'Brahmagupta', from: 598, to: 668, dates: '598–668', note: 'calculates with a larger number of yojanas' },
+        { name: 'Bhāskarācārya', from: 1114, to: 1185, dates: '1114–1185', note: 'explains the method and the pull of the Earth' },
+        { name: 'Rādhānāth Sikdār', from: 1813, to: 1870, dates: '1813–1870', note: 'calculates the height of Mount Everest' },
+      ],
+      meanwhile: [
+        { year: -240, when: 'c. 240 BCE', text: 'Eratosthenes measures with a shadow in Egypt' },
+        { year: 830, when: 'c. 830', text: 'Al-Maʾmūn has a degree measured in the desert' },
+        { year: 1020, when: 'c. 1020', text: 'Al-Bīrūnī measures the Earth from a hill at Nandana in Punjab' },
+        { year: 1802, when: '1802', text: 'The Great Trigonometrical Survey begins near Madras' },
+      ],
+    },
+    claims: [
+      { claim: 'Did Āryabhaṭa give the circumference as 4,967 yojanas?', answer: 'It is often said, but in his verse he gives a diameter of 1,050 yojanas, which makes a circumference of about 3,300. The number 4,967 is found in Bhāskara.', evidence: 'documented' },
+      { claim: 'Did Bhāskara discover gravity before Newton?', answer: 'He wrote that the Earth attracts things. The law that can be calculated, and that also explains the Moon, comes from Newton.', evidence: 'documented' },
+      { claim: 'Did they know that the Earth goes round the Sun?', answer: 'Āryabhaṭa let the Earth turn on its own axis. His planets, however, move around the Earth.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Āryabhaṭīya, Gītikāpāda', by: 'Āryabhaṭa', note: 'The numbers of the heavens in very few verses.' },
+      { name: 'Siddhāntaśiromaṇi, Golādhyāya', by: 'Bhāskarācārya', note: 'Questions and answers about the ball that we live on.' },
+      { name: 'Our page on Āryabhaṭa', by: '', note: 'Who the young man of 499 was.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Aryabhatiya', href: 'https://en.wikipedia.org/wiki/Aryabhatiya' },
+      { text: 'Wikipedia: Surya Siddhanta', href: 'https://en.wikipedia.org/wiki/Surya_Siddhanta' },
+      { text: 'Wikipedia: Yojana', href: 'https://en.wikipedia.org/wiki/Yojana' },
+      { text: 'Wikipedia: Earth’s circumference', href: 'https://en.wikipedia.org/wiki/Earth%27s_circumference' },
+    ],
+  },
 };
