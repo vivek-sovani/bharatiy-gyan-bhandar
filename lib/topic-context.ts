@@ -4827,30 +4827,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts': {
     hook: 'A breath, a fright, a question. For the authors of these books each one is a door into the same room. Which of them do you have with you today? Open that one.',
+    intro: {
+      title: 'What do the Tantras contain?',
+      paras: [
+        'A Tantra is a book that explains a method of spiritual practice. Philosophy tells us what freedom is. A Tantra tells us what we can do today, and at this moment, in order to reach it. This section introduces six famous books of this kind.',
+        'Many of the things they speak about belong to our ordinary experience: the breath coming in, a sudden fright, or a question that arises in the mind. The authors tell us that even such simple moments can lead us to our true nature.',
+        'There are many misunderstandings about Tantra today. Some people take it for magic, and others connect it only with sex. When we open the books themselves, we find that most of them deal with meditation, mantra and the nature of awareness.',
+      ],
+    },
     story: [
       {
         figure: 'sealed',
         label: 'The problem',
         title: 'Not for everyone’s ears',
-        body: '“Guard this with care,” the Tantras say again and again. What was powerful was not to fall into careless hands. So the texts hide things. They scramble mantras, use code words, and break off with: “the rest from the teacher’s mouth.”',
+        body: '“Guard this with care,” the Tantras say again and again. Their authors were worried that powerful knowledge might fall into the hands of careless people. They therefore hid some things on purpose. They mixed up the syllables of mantras and used code words. In some places they simply broke off and told the reader to learn the rest from a teacher.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Someone asks, someone answers',
-        body: 'Most Tantras are conversations. Pārvatī asks and Śiva answers, or it is the other way round. She is not shy: “I have heard all that, and I still have my doubts.” Behind them stood real teachers and pupils, in Kashmir, Bengal, Nepal and the south.',
+        body: 'Most Tantras are written as conversations. Pārvatī asks and Śiva answers, or it is the other way round. She is not shy at all. “I have heard all this,” she says openly, “and my doubt has still not gone away.” Behind these conversations there were real teachers and real pupils, who lived in Kashmir, Bengal, Nepal and southern India.',
       },
       {
         figure: 'strata',
         label: 'The new idea',
         title: 'One light, many windows',
-        body: 'These six books say very different things, but they share one conviction. There is a single living consciousness, and it is not far away. The body, the senses and daily life are its house. So the search can start wherever you happen to be.',
+        body: 'These six books differ greatly from one another, but they share one conviction. There is a single living awareness everywhere, and it is not far away from us. Our body, our senses and our daily life are its home. We therefore do not have to go somewhere else to begin the search. We can begin exactly where we are.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From whisper to screen',
-        body: 'For centuries the texts were copied by hand on palm leaf and birch bark. From 1911 the state of Jammu and Kashmir had many of them printed in Srinagar. Today thousands of manuscripts can be read online. The whisper has become public, but the need for a guide has not gone away.',
+        body: 'For many centuries these books were copied by hand on palm leaves and birch bark. From 1911 onwards the state of Jammu and Kashmir had many of them printed in Srinagar, and today thousands of manuscripts can be seen on the internet. Knowledge that was once whispered into the ear is now open to everybody. But people still need someone who can explain it to them.',
       },
     ],
     forces: [
@@ -4858,7 +4866,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Protection wanted',
+        headline: 'Protection wanted', prose: ['Kings lived in fear of disaster. They asked Tantric teachers to perform rites that would protect the kingdom, bring victory in war and make the rain fall. In return they gave these teachers their support.', 'When royal families fell, the large institutions that depended on them closed as well. But teachers probably went on teaching their pupils at home, and this seems to be the reason why the tradition survived.'],
         points: [
           { text: 'Kings asked Tantric teachers for rites of protection, victory and rain, and supported them.', evidence: 'documented' },
           { text: 'When dynasties fell, the big institutions went with them. Teaching at home, from guru to pupil, survived.', evidence: 'inferred' },
@@ -4868,7 +4876,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 2,
-        headline: 'Books on the move',
+        headline: 'Books on the move', prose: ['Trade routes connected Kashmir, Nepal, Bengal and Tibet. Teachers travelled along the same roads, and manuscripts too were carried from one place to another.', 'This is why copies of the same book are found in regions that are far apart. Merchants carried their goods, and ideas travelled along the same route.'],
         points: [
           { text: 'Trade routes linked Kashmir, Nepal, Bengal and Tibet. Teachers and manuscripts used the same roads as the merchants.', evidence: 'documented' },
         ],
@@ -4877,7 +4885,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Householders too',
+        headline: 'Householders too', prose: ['Nobody had to leave home to follow this path. Many of the great authors lived with their families, and there were women as well as men among their pupils.', 'Initiation was often open to all castes. But this equality was mostly limited to the circle of practitioners. Once they stepped outside it, the old rules of society were still in force.'],
         points: [
           { text: 'You did not have to leave home. Many of the great authors lived in families, or among pupils of both sexes.', evidence: 'documented' },
           { text: 'Initiation was often open to all castes, at least within the circle.', evidence: 'documented' },
@@ -4887,7 +4895,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Thought and language',
         weight: 3,
-        headline: 'Sound under the lens',
+        headline: 'Sound under the lens', prose: ['These authors had studied grammar, logic and the theory of poetry in depth, and they used all of these to present their ideas. For this reason their books could hold their own in the debates of scholars.', 'They described very carefully where our attention goes, how it becomes steady, and what remains when thinking stops. They wrote this from their own experience. It is not an experiment in the modern sense, but the observation is extremely precise.'],
         points: [
           { text: 'The authors knew grammar, logic and the theory of poetry very well, and used them all.', evidence: 'documented' },
           { text: 'They described states of attention with great precision, from their own observation.', evidence: 'documented' },
@@ -4897,7 +4905,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Hindu, Buddhist, Jain',
+        headline: 'Hindu, Buddhist, Jain', prose: ['Tantra is not only a Hindu tradition. Buddhists have Tantras of their own, and there is also mantra practice in the Jain tradition. Sometimes whole passages are the same in Hindu and Buddhist books.', 'Who took them from whom? There is no single answer to this question. Scholars look at each text separately, and they still disagree. It is certain, however, that these traditions knew one another well.'],
         points: [
           { text: 'Buddhists had Tantras as well, and whole passages are found on both sides. Who took from whom is argued case by case.', evidence: 'debated' },
         ],
@@ -4906,13 +4914,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 3,
-        headline: 'What the climate keeps',
+        headline: 'What the climate keeps', prose: ['In the cool climate of Nepal a palm leaf can last for a thousand years. Many books that were lost in India have therefore been found there.', 'In the hot and damp air of Bengal and Kerala, insects destroyed the leaves. Every book had to be copied afresh every few generations. If nobody made a new copy of a book, it was lost for ever.'],
         points: [
           { text: 'In the cool of Nepal palm leaves can last a thousand years. In the damp heat of Bengal and Kerala they had to be copied afresh every few generations.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Practitioners had experiences for which the older books had no words. Their pupils wanted a method and not only a doctrine. This is how the Tantras came to be written. Their main idea is that any moment of life can become a door, but we need someone who shows us where the handle is. In this way they offered a path that people could follow without leaving their families. We cannot learn to swim by reading a book, and the same is true of Tantra. But a book can certainly make us long for the water.',
       pressures: [
         'Experiences for which the old texts had no words',
         'A need to protect what was powerful',
@@ -4974,30 +4983,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/shiva-sutra': {
     hook: 'On a mountain near Srinagar lies a great rock. There, people say, a man found a whole philosophy in seventy-seven short sentences. Some have only two words. Read them slowly.',
+    intro: {
+      title: 'What are the Śiva-sūtras?',
+      paras: [
+        'The Śiva-sūtras are a small text from Kashmir, composed in the ninth century. They contain only seventy-seven sentences, and some of these have no more than two words. Even so, the whole Śaiva philosophy of Kashmir is said to have started from this text.',
+        'A sūtra is a thought expressed as briefly as possible. It is easy to learn by heart, but we have to stop and think in order to understand it. It is therefore of little use to read these sūtras quickly. We should read one and stay with it for a while.',
+        'The very first sūtra is caitanyam ātmā, which means “awareness is the self”. We are not our body, our name or our thoughts. We are the awareness to which all of these appear. The sūtras that follow unfold this one idea.',
+      ],
+    },
     story: [
       {
         figure: 'surrounded',
         label: 'The problem',
         title: 'Is the world real, and am I?',
-        body: 'In the Kashmir of the ninth century, Buddhists said that there was no lasting self. The Śaivas of the Siddhānta said that God and the soul were for ever two. Between them stood somebody whose own experience agreed with neither.',
+        body: 'In ninth-century Kashmir there was a great debate about the self. Buddhist thinkers said that there is no lasting self and that everything changes from moment to moment. The Śaivas of the Siddhānta said that there is a self, but that it always remains separate from God. There was one practitioner whose own experience did not agree with either view. His name was Vasugupta.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Vasugupta and his pupils',
-        body: 'We know very little about Vasugupta himself. He lived in the valley of Harvan below Mount Mahādeva. His pupil Kallaṭa became famous, and more than a century later Kṣemarāja wrote the commentary through which most people read the sūtras today.',
+        body: 'We know very little about Vasugupta. He lived near Srinagar, in the valley of Harvan at the foot of Mount Mahādeva. His pupil Kallaṭa later became famous. More than a hundred years after them Kṣemarāja wrote a commentary on the sūtras, and most people today read the text through his eyes.',
       },
       {
         figure: 'seed',
         label: 'The new idea',
         title: 'Awareness is no thing',
-        body: 'Everything you know appears in awareness, but where does awareness itself appear? It cannot be seen as an object, for it is what sees. It is free, it is the same in all, and its other name is Śiva.',
+        body: 'Everything that we know appears in our awareness. We are aware of a mountain, a sound, a memory or a sorrow. But where does awareness itself appear? We cannot place it before us and look at it like an object, because it is the one that is looking. The sūtras say that it is free, that it is the same in everyone, and that its other name is Śiva.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'A line that nearly broke',
-        body: 'The sūtras grew into the schools of Spanda and Pratyabhijñā. Later few people still knew them. In the twentieth century Swami Lakshman Joo taught them in Srinagar to pupils from all over the world, and so the thread was picked up again.',
+        body: 'Two great schools of thought, Spanda and Pratyabhijñā, grew out of these sūtras. In later times, however, very few people still knew the text. In the twentieth century Swami Lakshman Joo taught it in Srinagar to pupils who came from all over the world. The thread had almost broken, and one person took it up again.',
       },
     ],
     forces: [
@@ -5005,7 +5022,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'A good time under Avantivarman',
+        headline: 'A good time under Avantivarman', prose: ['In the time of King Avantivarman, from 855 to 883, Kashmir enjoyed peace and stability. The Rājataraṅgiṇī, the chronicle of Kashmir, contains a beautiful remark about this period. It says that perfected beings such as Kallaṭa came down to earth at that time for the good of the people.', 'The name of a spiritual teacher thus appears in a history of kings. This shows us how much such people were respected in those days.'],
         points: [
           { text: 'The chronicle of Kashmir says that in the reign of Avantivarman (855–883) holy men such as Kallaṭa came down to earth to help the people.', evidence: 'documented' },
         ],
@@ -5014,7 +5031,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Land and livelihood',
         weight: 2,
-        headline: 'A river is tamed',
+        headline: 'A river is tamed', prose: ['Under the same king there was a clever engineer named Suyya. He removed the silt from the bed of the river Jhelum and drained the land that lay under water. As a result rice became cheaper, according to the Rājataraṅgiṇī.', 'When people no longer have to worry about food, they find time to study and to think. This prosperity probably also helped philosophy to flourish in Kashmir.'],
         points: [
           { text: 'The engineer Suyya cleared the bed of the Jhelum and drained the land. Rice became cheaper, says the same chronicle.', evidence: 'documented' },
           { text: 'Good harvests left room for teaching and thinking.', evidence: 'inferred' },
@@ -5024,7 +5041,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'A valley of schools',
+        headline: 'A valley of schools', prose: ['Buddhists, Śaivas, Vaiṣṇavas and grammarians lived close to one another in the small valley of Kashmir. They read one another’s books, and they argued with one another.', 'We cannot answer our opponents unless we have understood them properly. This habit sharpened the thinking of every tradition.'],
         points: [
           { text: 'Buddhists, grammarians, Vaiṣṇavas and Śaivas lived close together, read one another and argued.', evidence: 'documented' },
         ],
@@ -5033,7 +5050,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Thought and language',
         weight: 3,
-        headline: 'The shortest possible form',
+        headline: 'The shortest possible form', prose: ['A sūtra does not contain a single unnecessary word. It can easily be learned by heart, but a teacher is needed to explain it. This method was very useful at a time when books were rare.', 'There is a beautiful comparison in the third section. The self is a dancer, our inner being is the stage, and the senses are the spectators. It shows that the theatre was well known in the Kashmir of Vasugupta’s time.'],
         points: [
           { text: 'A sūtra leaves out every word that can be spared. It is made for memory, and calls for a teacher to explain it.', evidence: 'documented' },
           { text: 'The third section compares the self to a dancer, the mind to a stage and the senses to spectators. The authors knew the theatre well.', evidence: 'documented' },
@@ -5043,7 +5060,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Ritual turned inward',
+        headline: 'Ritual turned inward', prose: ['The sūtras give an inner meaning to every part of worship. They say that the mind is the mantra, that the body is the offering, and that knowledge is the food.', 'We therefore do not need to collect special things for worship. Our mind, our body and our experience are all that we need. The ritual has not been rejected. It has been brought from the outside to the inside.'],
         points: [
           { text: '“The mind is the mantra.” “The body is the offering.” “Knowledge is the food.” Each word of the outer rite gets an inner meaning.', evidence: 'documented' },
         ],
@@ -5052,13 +5069,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 3,
-        headline: 'Śaṅkaropala, Śiva’s rock',
+        headline: 'Śaṅkaropala, Śiva’s rock', prose: ['There is a large rock near Harvan. It is called Śaṅkaropala, which means Śiva’s rock. According to tradition it was here that Vasugupta saw the sūtras engraved, and people still visit the place.', 'Not a single letter can be seen on the rock today. But the valley has high mountains, streams and silence, and it is easy to believe that such a thought could have come to someone there.'],
         points: [
           { text: 'People still visit a large rock near Harvan. No writing can be seen on it.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'People in Kashmir were arguing about whether there is a self. One practitioner had an experience that differed from both answers, and he expressed it in very few words. Awareness is the self, and the self is Śiva. The teachings of Spanda and Pratyabhijñā grew from this small seed. The idea that the joy of poetry is related to spiritual joy took root in the same soil. Who is aware of this sentence as you read it? The Śiva-sūtras begin with exactly this question.',
       pressures: [
         'Debate with Buddhists about the self',
         'A Śaivism in which God stayed far away',
@@ -5120,30 +5138,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'tantra-texts/spanda': {
     hook: 'You are furious. Or overjoyed, or at a complete loss. For an instant every thought stops. The Spanda verses say that this instant is worth more than an hour of meditation, if you notice it. Choose a moment, then open the eye.',
+    intro: {
+      title: 'What are the Spanda-kārikās?',
+      paras: [
+        'The Spanda-kārikās are a text from ninth-century Kashmir with a little more than fifty verses. Spanda means a slight quiver, and a kārikā is a verse that sets out an idea. A thought that is present in the Śiva-sūtras like a seed is explained more fully here.',
+        'What makes this text unusual is that it does not simply ask us to sit down and close our eyes. It asks us to look carefully at the moment when we are very angry or very happy, or when we do not know what to do next.',
+        'At such times all thoughts stop for an instant. There is an awareness that we usually do not notice in the crowd of our thoughts, and at that moment it becomes visible. This is what the text calls spanda.',
+      ],
+    },
     story: [
       {
         figure: 'eclipse',
         label: 'The problem',
         title: 'A silent God, or a restless world?',
-        body: 'If God is pure stillness, the world has nothing to do with him. If he is always changing, then he is like everything else. The thinkers of Kashmir were not content with either.',
+        body: 'If God is complete stillness, what does he have to do with this restless world? And if he is always changing, how is he different from everything else? Neither answer satisfied the thinkers of Kashmir. They were asking whether something could be still and yet alive.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'A teacher, a pupil and a disputed signature',
-        body: 'Some say that Vasugupta wrote these fifty-odd verses, and others that it was his pupil Kallaṭa. The two were close, and perhaps the question would have made them smile.',
+        body: 'There is an old disagreement about who wrote these verses. Some say that it was Vasugupta, and others that it was his pupil Kallaṭa. Perhaps the idea came from the teacher and the words from the pupil. The text teaches us to go beyond “mine” and “yours”, and so it is rather amusing that people argue about its author.',
       },
       {
         figure: 'lute',
         label: 'The new idea',
         title: 'Stillness that throbs',
-        body: 'Spanda means a slight quiver. It is not movement from one place to another, but the liveliness of something that is awake. Think of the sea, which is one, and is never without waves. Consciousness opens its eyes, and there is a world. It closes them, and the world is gone.',
+        body: 'Spanda is not a movement from one place to another. It is the liveliness of something that is awake. Let us take the sea as an example. There is only one sea, but there is never a moment when it has no waves. Waves rise and disappear again, and the sea remains the same. The verses say that awareness is like this. When it opens its eyes, the world appears, and when it closes them, the world dissolves back into it.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'A word that spread',
-        body: 'Kṣemarāja wrote two commentaries on it, and Abhinavagupta used the idea for music, poetry and the taste of rasa. When a listener’s heart quivers at a song, said the Kashmir teachers, that too is spanda.',
+        body: 'Kṣemarāja wrote two commentaries on this text. Abhinavagupta used the same idea when he explained music, poetry and rasa, the taste of art. When we listen to a song, something may tremble inside us, and we may get goose bumps. The teachers of Kashmir held that this too is spanda. In this way a word that was found for meditation reached the arts.',
       },
     ],
     forces: [
@@ -5151,7 +5177,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'Little to do with the court',
+        headline: 'Little to do with the court', prose: ['This teaching needed neither a king nor a temple. It was probably handed on within small circles, from a teacher to a few pupils.', 'It therefore did not receive much support from the court, but this also had an advantage. Kingdoms rose and fell, and the teaching was not greatly affected.'],
         points: [
           { text: 'The verses ask for no king and no temple. They were passed on within small circles of pupils.', evidence: 'inferred' },
         ],
@@ -5160,7 +5186,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Work and livelihood',
         weight: 1,
-        headline: 'Practice while you work',
+        headline: 'Practice while you work', prose: ['The text says that people who are awake to spanda can feel it in every condition, even while they are at work.', 'They do not have to give up their job or their home in order to practise. We may say that this path was well suited to people who had to look after a family.'],
         points: [
           { text: 'The text says that whoever is awake to spanda finds it at all times, even while busy. That suits people with a household to run.', evidence: 'inferred' },
         ],
@@ -5169,7 +5195,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'Strong feelings are allowed',
+        headline: 'Strong feelings are allowed', prose: ['Many paths regard anger and fear as enemies and tell us to get rid of them. Here the first step is a different one. We should look at them carefully.', 'We need not think badly of ourselves because we have become angry. There is great energy in anger. Before we turn it against somebody, we should look at where it came from. This is certainly a more honest approach than hiding our feelings.'],
         points: [
           { text: 'Many paths tell you to get rid of anger and fear. Here the first thing is to look closely at them.', evidence: 'documented' },
         ],
@@ -5178,7 +5204,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Observation of the mind',
         weight: 3,
-        headline: 'Where does a thought come from?',
+        headline: 'Where does a thought come from?', prose: ['What is there before a thought arises? The text names exact moments at which we can observe this. They are extreme anger, great joy, the state of not knowing what to do, running for one’s life, and the gap between the end of one thought and the beginning of the next.', 'Our condition changes when we are awake, when we dream and when we are in deep sleep. The text therefore also asks who it is that remains the same in all three.'],
         points: [
           { text: 'The text names exact moments to watch: extreme anger, joy, “what shall I do?”, running for one’s life, and the gap between two thoughts.', evidence: 'documented' },
           { text: 'It describes waking, dream and deep sleep, and asks who is there in all three.', evidence: 'documented' },
@@ -5188,7 +5214,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Why does a mantra work?',
+        headline: 'Why does a mantra work?', prose: ['People believe that a mantra has power, but where does this power come from? These verses give an unusual answer. A mantra has no power of its own. It draws its strength from the same spanda that gives us ours.', 'It is therefore no use to move our lips like a machine. The mantra comes alive only when the person who speaks it is awake.'],
         points: [
           { text: 'A mantra has no power of its own, say the verses. It draws strength from the same pulse as you do.', evidence: 'documented' },
         ],
@@ -5197,13 +5223,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'Kashmir again',
+        headline: 'Kashmir again', prose: ['All the early commentators on this text whom we know of came from the valley of Kashmir. The people of one small region went on working on the same idea for generations.', 'The idea later reached the whole of India by way of music and the theory of poetry. Many people today have never heard of the Spanda-kārikās. But when they talk about rasa, they use words from the same tradition without knowing it.'],
         points: [
           { text: 'All the early commentators whom we know of lived in the valley.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'There was a gap between a still God and a restless world. The Śiva-sūtras were very brief, and somebody needed to explain them. The Spanda-kārikās filled the gap with a single word. Awareness is still, and yet it pulses, and in moments of strong feeling we too can sense this. Emotion was thus no longer an obstacle but became a path. The next time something startles you, pay attention to the one moment before your thoughts begin again. That is the moment of which these verses speak.',
       pressures: [
         'A gap between the still God and the moving world',
         'Buddhists who saw only passing moments',
