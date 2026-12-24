@@ -15607,4 +15607,235 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Earth’s circumference', href: 'https://en.wikipedia.org/wiki/Earth%27s_circumference' },
     ],
   },
+  'living-knowledge/asanas': {
+    hook: 'Patañjali says exactly three words about posture: “sthira-sukham āsanam”. He does not describe a single headstand.',
+    intro: {
+      title: 'What is a posture for?',
+      paras: [
+        'Sit down on the floor and stay quite still. After two minutes your knee hurts, after five your foot goes to sleep, and after ten you can think of nothing except your back.',
+        'This was the problem of everyone who wanted to meditate. The mind should become quiet, but the body complained without a pause.',
+        'Āsana first meant simply the seat. How this seat grew into hundreds of postures is one of the most astonishing stories of yoga.',
+      ],
+    },
+    story: [
+      { figure: 'limbs', label: 'The problem', title: 'A body that will not sit still', body: 'Whoever sits for hours needs a straight back, supple hips and calm breath. Patañjali asks for a seat that is firm and pleasant at the same time. That sounds easy, but it is the hardest thing of all. For most people a seat is either firm or pleasant. How can the body be prepared for it?' },
+      { figure: 'garland', label: 'The people', title: 'Ascetics, wrestlers and teachers', body: 'In the first centuries of our era the commentators on the Yogasūtras named about a dozen seats. In the Middle Ages the haṭha yogis added others, such as the peacock, which balances on the hands. The Haṭhapradīpikā describes fifteen, the Gheraṇḍasaṁhitā thirty-two. Later books contain more than a hundred, and wrestlers’ exercises are among them.' },
+      { figure: 'seed', label: 'The new idea', title: 'Firm and at ease', body: 'The Yogasūtras give a hint as to how it can succeed: by letting go of effort. One does not force the body into a shape. One finds the place where it is awake but not fighting. Whoever has found it once while sitting can find it in any posture, and perhaps also in a queue at the bank.' },
+      { figure: 'stage', label: 'What happened next', title: 'On stage and on the mat', body: 'In the 1930s Krishnamacharya taught in the palace at Mysore, and his pupils showed the postures on tours. B. K. S. Iyengar photographed about two hundred of them for his book of 1966. In Pune he worked with ropes and blocks, so that stiff and sick people could practise as well. Today āsana is what most people in the world mean by “yoga”.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Yoga as a proof of strength', prose: ['Before independence many people wanted to show that Indian exercise was equal to European gymnastics. Schools, princes and associations supported it.', 'Since 2015 the whole world has celebrated a yoga day on 21 June. Governments like to use it to present themselves, too.'], points: [{ text: 'The United Nations accepted the day in December 2014 on India’s proposal.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'From the hermit to the industry', prose: ['The ascetics possessed next to nothing. Today mats, clothes and training courses are sold for billions.', 'This feeds many teachers. It also creates pictures of slim, very supple people that put others off. The old texts say nothing about figure or fashion.'], points: [{ text: 'The turnover of the yoga industry is counted in billions of dollars. Exact figures vary greatly.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Who was allowed to join in?', prose: ['The medieval texts say that everybody can succeed, whether young, old or weak, if they practise. That was remarkably open.', 'In fact most of the pupils were men. In 1938 Indra Devi became one of the first women to study with Krishnamacharya. Today women are in the majority in many classes.'], points: [{ text: 'Haṭhapradīpikā 1.64 names the young, the old, the sick and the weak.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What one feels and what one can measure', prose: ['For chronic pain in the lower back, yoga helps a little, about as much as other exercise. Balance and mobility also improve.', 'Headstands and deep bends can cause injuries. A good teacher adapts the posture to the person and not the person to the posture.'], points: [{ text: 'Reviews of studies on back pain find small to moderate benefits.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Eighty-four is a holy number', prose: ['Śiva is said to have taught as many postures as there are kinds of living beings, namely 8.4 million. Eighty-four of them are regarded as the most important.', 'Hardly any old text really lists all eighty-four. The number stands for completeness, and the animals in the names remind us that we are related to everything that lives.'], points: [{ text: 'Researchers regard 84 as a symbolic number.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'On the bare floor', prose: ['In a warm country one can sit and exercise on the floor without a chair and without shoes. Whoever squats and sits cross-legged from childhood keeps supple hips.', 'This may be one of the reasons why the floor seat became the basis here. It can hardly be proved.'], points: [{ text: 'The habit of sitting on the floor is widespread. The conclusion is a conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The knee hurt, the back became tired, and the mind would not be quiet as long as the body was grumbling. The thought that came out of this was that a posture should be firm and pleasant at once. Are the āsanas five thousand years old? A seal from Mohenjo-daro shows a seated figure, but nobody knows whether it is doing yoga. The seated postures are ancient, and many of the standing ones are hardly older than our great-grandparents. This is no loss. A tree is allowed to grow new branches. Sit upright for one minute now. Look for the place where you are awake and yet do not have to fight. This is the whole art.',
+      pressures: ['A body that disturbs the mind', 'Ascetics who tried things out', 'Teachers who adapted old exercises'], idea: 'A posture should be firm and pleasant at once', changed: ['A seat for meditation', 'Hundreds of postures for every kind of body', 'A world that practises on mats'] },
+    timeline: {
+      title: 'From the seat to two hundred postures', note: 'The early dates are approximate.', range: [-100, 2020],
+      lives: [
+        { name: 'Patañjali', from: 325, to: 425, dates: 'c. 4th–5th c.', note: 'firm and pleasant' },
+        { name: 'Svātmārāma', from: 1400, to: 1450, dates: 'c. 15th c.', note: 'fifteen postures' },
+        { name: 'T. Krishnamacharya', from: 1888, to: 1989, dates: '1888–1989', note: 'teacher at Mysore' },
+        { name: 'B. K. S. Iyengar', from: 1918, to: 2014, dates: '1918–2014', note: 'postures for every body, Pune' },
+      ],
+      meanwhile: [
+        { year: 1700, when: 'c. 1700', text: 'The Gheraṇḍasaṁhitā names thirty-two' },
+        { year: 1938, when: '1938', text: 'Indra Devi studies at Mysore' },
+        { year: 1966, when: '1966', text: 'Light on Yoga' },
+        { year: 2015, when: '2015', text: 'The first International Day of Yoga' },
+      ],
+    },
+    claims: [
+      { claim: 'Does the seal from Mohenjo-daro show a yogi?', answer: 'A figure with horns sits there with its legs folded. Whether this is yoga, a god or a ruler cannot be said as long as the script has not been read.', evidence: 'debated' },
+      { claim: 'Do the Yogasūtras describe postures?', answer: 'They say only what a posture should be like. A few seats are named by the oldest commentary.', evidence: 'documented' },
+      { claim: 'Is one doing yoga badly if one is stiff?', answer: 'No. The text asks for steadiness and ease and not for touching one’s toes.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Yogasūtras 2.46–48', by: 'Patañjali', note: 'Three short sentences on posture.' },
+      { name: 'Haṭhapradīpikā, chapter 1', by: 'Svātmārāma', note: 'Fifteen postures and what to eat with them.' },
+      { name: 'Roots of Yoga', by: 'James Mallinson and Mark Singleton', note: 'Old texts in translation, many of them for the first time.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Asana', href: 'https://en.wikipedia.org/wiki/Asana' },
+      { text: 'Eighty-four Asanas in Yoga (University of Wisconsin)', href: 'https://alc.wisc.edu/2016/11/30/eighty-four-asanas-in-yoga-a-survey-of-traditions-with-illustrations/' },
+      { text: 'Cochrane: Yoga for chronic low back pain', href: 'https://www.cochrane.org/CD010671' },
+    ],
+  },
+  'living-knowledge/yoga-nidra': {
+    hook: 'You lie on the floor, and a voice says, “Right thumb, second finger, third finger.” Twenty minutes later you do not know whether you have slept.',
+    intro: {
+      title: 'Can one sleep and be awake at the same time?',
+      paras: [
+        'You know the moment just before you fall asleep. The thoughts become soft, pictures come from nowhere, and the noise in the street moves far away.',
+        'Usually it is over at once, because we fall asleep. Yoga nidrā tries to remain in exactly this place, for a quarter of an hour or longer.',
+        'The word is old. The exercise that bears its name today is surprisingly young.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Tired, and yet unable to rest', body: 'A person lies in bed and is exhausted. But the head goes on working: the bill, the quarrel, tomorrow. Whoever tries hard to relax becomes only more tense. Sleep cannot be ordered. Is there a way to rest that one can practise, without having to fight for it?' },
+      { figure: 'lineage', label: 'The people', title: 'Viṣṇu, yogis and a swami', body: 'In the old stories yoganidrā is the sleep of Viṣṇu on the serpent Śeṣa before the world begins again. In the medieval yoga texts it often means the deepest absorption. Only in the twentieth century did teachers make a guided exercise out of it. The best-known form comes from Svāmī Satyānanda Sarasvatī of Munger, who published his book in 1976.' },
+      { figure: 'limbs', label: 'The new idea', title: 'Give the mind something small to do', body: 'The attention travels quickly through the body, from the thumb to the shoulder and from the toes to the hip. It has just enough to do not to brood, and too little to become tense. Satyānanda linked this journey with nyāsa, a Tantric ritual in which parts of the body are touched with mantras. Western methods of relaxation have certainly also contributed.' },
+      { figure: 'routes', label: 'What happened next', title: 'In clinics, barracks and headphones', body: 'Today one finds yoga nidrā in hospitals, in schools and on the telephone. Richard Miller developed a form from it that has been used with American soldiers after war experiences. Small studies speak of better sleep and less anxiety. But many of them are short, and one cannot tell the participants apart from others very well, because everyone knows what they are doing.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'For soldiers and students', prose: ['Institutions like a method that costs little and needs no equipment. This is why the exercise found its way into armies and universities.', 'But rest should not be used to make people endure unreasonable work for even longer.'], points: [{ text: 'iRest has been studied with veterans in the USA. The assessment is our own.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Sleep as a commodity', prose: ['Tired people buy pillows, tablets and apps. The market for sleep is growing in the whole world.', 'Yoga nidrā costs nothing apart from a floor and twenty minutes. There are plenty of free recordings in Marathi as well.'], points: [{ text: 'Recordings are freely available in many languages.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Who is allowed to lie down?', prose: ['In many houses the mother is the first to get up and the last to go to bed. When she lies down in the afternoon, she has a guilty conscience.', 'An exercise with a respectable name can help here. “I am doing yoga nidrā” sounds different from “I am lying down”.'], points: [{ text: 'Surveys on the use of time show that women in India do far more unpaid work than men.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What happens in the brain', prose: ['During the exercise researchers have measured brain waves as they also occur when falling asleep, while people could still hear. That fits the experience of many.', 'It is not a substitute for sleep at night. The sentence “one hour equals four hours of sleep” is often quoted, but it has not been proved.'], points: [{ text: 'Studies on brain waves exist, mostly with few participants. There is no good evidence for the equation with four hours.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Viṣṇu sleeps and the world waits', prose: ['On Āṣāḍhī Ekādaśī Viṣṇu goes to sleep, people say, and he wakes up on Kārtikī. In the Devīmāhātmya sleep itself is a goddess, Yoganidrā, whom Brahmā asks to release Viṣṇu.', 'What a beautiful thought: even God rests, and nobody calls him lazy.'], points: [{ text: 'Yoganidrā as a goddess appears in the first chapter of the Devīmāhātmya.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'The hot hours of the afternoon', prose: ['In the heat of early summer nobody works at noon if they can help it. The body itself asks for a break then.', 'Āyurveda allows a sleep during the day mainly in summer. A short rest in which one does not fall into a deep sleep fits this very well.'], points: [{ text: 'The advice on sleep by day is in the old texts. The link with yoga nidrā is our own.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'The body was tired, the mind went on running, and sleep did not come when it was called. The thought that came out of this was to give the attention a small journey, so that it lets go by itself. Is yoga nidrā an ancient secret? The word is ancient. The exercise with the voice, the thumb and the resolution was put together in the twentieth century from old and new parts. It may still do you good. Those who suffer from severe sleeplessness or from terrible memories should seek help from a doctor or a therapist, and not only listen to a recording. Lie down this evening for ten minutes. Begin with your right thumb.',
+      pressures: ['A tired body with a wakeful mind', 'Old rituals of touching the body', 'New methods of relaxation'], idea: 'Give the attention a small journey, and it lets go by itself', changed: ['Guided rest in twenty minutes', 'A help for many people when falling asleep', 'Research into the border between waking and sleep'] },
+    timeline: {
+      title: 'From Viṣṇu’s sleep to the recording', note: '', range: [300, 2020],
+      lives: [
+        { name: 'Devīmāhātmya', from: 400, to: 600, dates: 'c. 5th–6th c.', note: 'Yoganidrā as a goddess' },
+        { name: 'Texts of haṭha yoga', from: 1100, to: 1500, dates: 'c. 12th–15th c.', note: 'yoganidrā as absorption' },
+        { name: 'Satyānanda Sarasvatī', from: 1923, to: 2009, dates: '1923–2009', note: 'the guided exercise' },
+        { name: 'Richard Miller', from: 1948, to: 2026, dates: 'born 1948', note: 'iRest for clinics' },
+      ],
+      meanwhile: [
+        { year: 1891, when: '1891', text: 'Annie Payson Call: Power through Repose' },
+        { year: 1929, when: '1929', text: 'Edmund Jacobson describes muscle relaxation' },
+        { year: 1953, when: '1953', text: 'Discovery of REM sleep' },
+        { year: 1976, when: '1976', text: 'Satyānanda’s book Yoga Nidra' },
+      ],
+    },
+    claims: [
+      { claim: 'Is this exercise described in the Upaniṣads?', answer: 'The word yoganidrā is found in some later Upaniṣads. The guided exercise with stages is not described there.', evidence: 'documented' },
+      { claim: 'Do twenty minutes replace a night’s sleep?', answer: 'No. They can refresh you, but sleep at night remains necessary.', evidence: 'documented' },
+      { claim: 'Is it bad if I fall asleep?', answer: 'Not at all. You were probably simply tired. Next time you can try it sitting up.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Yoga Nidra', by: 'Satyānanda Sarasvatī', note: 'The book of 1976 that made the exercise known.' },
+      { name: 'Devīmāhātmya, chapter 1', by: '', note: 'Brahmā asks the goddess of sleep for help.' },
+      { name: 'Our page on meditation', by: '', note: 'What wakeful rest is in yoga.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Yoga nidra', href: 'https://en.wikipedia.org/wiki/Yoga_nidra' },
+      { text: 'The Origin and Clinical Relevance of Yoga Nidra (2022)', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9033521/' },
+    ],
+  },
+  'living-knowledge/marma-points': {
+    hook: 'Suśruta counted 107 places on the body where a surgeon’s knife should not slip.',
+    intro: {
+      title: 'Why do some wounds kill and others not?',
+      paras: [
+        'An arrow hits the thigh, and the man limps for some weeks. Another arrow hits only a little higher and further in, and he bleeds to death in minutes.',
+        'Whoever treats the wounded sees this again and again. The size of the wound does not decide, but the place does.',
+        'From such observations a map was drawn. It shows the places where life is, so to speak, close beneath the skin.',
+      ],
+    },
+    story: [
+      { figure: 'strata', label: 'The problem', title: 'Under the skin lies a landscape', body: 'Large blood vessels, nerves, joints and sinews cannot be seen from outside. For a surgeon who has to pull out an arrowhead or open an abscess this is dangerous. He must not cut just anywhere. But how can he know beforehand what lies under his knife?' },
+      { figure: 'lineage', label: 'The people', title: 'Suśruta’s pupils beside the dead', body: 'The Suśrutasaṁhitā devotes a chapter of its own to the marmas. The book also describes how pupils should let a dead body soften in water and then look at it layer by layer. In this way they learned what lay beneath the skin. In Kerala the fighters of the kaḷari collected such knowledge as well, though for them it was about defence too.' },
+      { figure: 'sealed', label: 'The new idea', title: 'Five kinds of danger', body: 'The marmas are ordered by what lies there: muscle, vessel, sinew, bone or joint. They are ordered again by what happens after an injury. Some kill at once, some after a time. Some kill when the arrow is pulled out, others cripple, and others are only very painful. This is a sober table for people who must decide quickly.' },
+      { figure: 'margin', label: 'What happened next', title: 'From the warning to the massage', body: 'Suśruta says, “Keep away from here.” Today many people offer the opposite: a gentle pressure on these very points in order to heal. Such treatments can be pleasant. Whether they do more than another good massage has hardly been studied. And in some places, for example at the side of the neck, strong pressure is really dangerous.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Battlefields as a school', prose: ['Kings took doctors with them into the field. Many wounds came from arrows, swords and clubs, and so there was a great deal to learn.', 'It is a bitter thought that medicine has learned a lot from war. This was so in Rome and also in the hospitals of the First World War.'], points: [{ text: 'The Suśrutasaṁhitā has a chapter on protecting the king’s army and describes the removal of arrows.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Healing hands as a livelihood', prose: ['Bone-setters and masseurs live from this knowledge even today, mostly in villages. Often they are the first and the cheapest help.', 'A new market has grown up around hotels and spas. There a “marma therapy” sometimes costs as much as a family’s food for a month.'], points: [{ text: 'Marma treatments are part of the offer of many wellness resorts. The comparison is a rough one.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Who may touch a dead body?', prose: ['Touching the dead made one impure in the eyes of many. Suśruta nevertheless demanded that his pupils should look for themselves.', 'Later this practice was largely lost. It was not until 1836 that Madhusūdan Gupta in Calcutta became known as the first Indian of modern times to take part in a dissection.'], points: [{ text: 'The procedure is in the Śārīrasthāna of the Suśrutasaṁhitā. The event of 1836 is well documented.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What an anatomist sees there', prose: ['Many marmas really lie above large vessels, nerves or joints: at the temple, at the side of the neck, in the groin and in the palm of the hand.', 'Others cannot be assigned clearly, and the experts argue about their position. The number 107 is an attempt to bring order and not a natural constant.'], points: [{ text: 'Comparisons with modern anatomy show clear agreement for some points and uncertainty for others.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Where life dwells', prose: ['The texts say that prāṇa, the breath of life, is present in the marmas in a special way. The word is related to “dying”.', 'For a healer that is a call for reverence. We touch a place in which more dwells than flesh.'], points: [{ text: 'The explanation of the word with the root “mṛ” is traditional.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Oil and herbs from the forest', prose: ['In the wet Western Ghats medicinal plants grow in abundance. The healers of Kerala cook oils from them for massages and bandages.', 'So the same knowledge about the vital points was given its own form there.'], points: [{ text: 'Medicinal oils are a mark of the tradition in Kerala. The influence of the landscape is a conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Arrows hit people, surgeons had to cut, and a hand’s breadth decided over life and death. The thought that came out of this was to draw a map of the dangerous places. Are the marmas the same as the points of acupuncture? Some of them lie in the same place, but they come from another world of thought. The Chinese points are meant to be needled, and Suśruta’s points are to be spared. Can one heal with them? A gentle massage does many people good, and that is worth something. But a slipped disc or a stroke belongs in hospital. Place two fingers at the side of your neck, very lightly. Do you feel the pulse? This is one of the places that he meant.',
+      pressures: ['Wounds in which the place decides', 'Surgeons who had to cut', 'Pupils who looked beneath the skin'], idea: 'Draw a map of the dangerous places', changed: ['107 points with a name and a position', 'Bone-setters and fighters with the same map', 'A wellness trade that turned it around'] },
+    timeline: {
+      title: 'A map of the body', note: 'Suśruta’s work grew over centuries.', range: [-300, 2020],
+      lives: [
+        { name: 'Suśrutasaṁhitā', from: -200, to: 400, dates: 'c. 200 BCE – 400 CE', note: 'chapter on the 107 marmas' },
+        { name: 'Vāgbhaṭa', from: 600, to: 700, dates: 'c. 7th c.', note: 'a new order' },
+        { name: 'Masters of the kaḷari', from: 1300, to: 1900, dates: 'c. 14th–19th c.', note: 'marma in fighting and healing' },
+        { name: 'Madhusūdan Gupta', from: 1800, to: 1856, dates: '1800–1856', note: 'dissection at Calcutta' },
+      ],
+      meanwhile: [
+        { year: -200, when: 'c. 200 BCE', text: 'Early lists of channels in China' },
+        { year: 170, when: 'c. 170', text: 'Galen learns from the wounds of gladiators' },
+        { year: 1543, when: '1543', text: 'Vesalius: the anatomy of the human body' },
+        { year: 1836, when: '1836', text: 'The dissection at the Calcutta Medical College' },
+      ],
+    },
+    claims: [
+      { claim: 'Can one kill with a touch on a marma?', answer: 'That belongs in films. A strong blow to the temple or the throat, however, is dangerous everywhere in the world.', evidence: 'documented' },
+      { claim: 'Are they the same as acupuncture points?', answer: 'Some places are the same, but the origin and the purpose are different.', evidence: 'documented' },
+      { claim: 'Is marma therapy effective?', answer: 'Massage can relieve pain and tension. There are hardly any good studies on the special effect of marma points.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Suśrutasaṁhitā, Śārīrasthāna 6', by: 'Suśruta', note: 'The chapter on the marmas.' },
+      { name: 'When the Body Becomes All Eyes', by: 'Phillip Zarrilli', note: 'How fighters and healers in Kerala use the points.' },
+      { name: 'Our page on Suśruta’s surgery', by: '', note: 'Which instruments he used.' },
+    ],
+    sources: [
+      { text: 'A comparative study on marma and acupoints', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10382659/' },
+      { text: 'Wikipedia: Sushruta Samhita', href: 'https://en.wikipedia.org/wiki/Sushruta_Samhita' },
+      { text: 'Wikipedia: Marma adi', href: 'https://en.wikipedia.org/wiki/Marma_adi' },
+    ],
+  },
+  'living-knowledge/rasashastra': {
+    hook: 'They wanted to turn mercury into gold and to live forever. They managed neither. But on the way they became chemists.',
+    intro: {
+      title: 'What do you do with a metal that runs away?',
+      paras: [
+        'Pour mercury on a table, and it bursts into a hundred silver beads that chase one another. It is heavy like lead, shines like a mirror and wets nothing.',
+        'No wonder that people saw something divine in it. In India it was called pārada, the one who carries to the other shore, and rasa, the essence.',
+        'Whoever could tame this metal, they thought, could also conquer death.',
+      ],
+    },
+    story: [
+      { figure: 'mirror', label: 'The problem', title: 'A metal that lives and kills', body: 'Mercury flees from the fire as vapour, and this vapour is poisonous. It makes the hands tremble and clouds the mind. The alchemists knew that it was dangerous. They compared it with a wild animal. How can one take away its poison and its restlessness and keep its power?' },
+      { figure: 'lineage', label: 'The people', title: 'Siddhas in smoky rooms', body: 'The masters called themselves siddhas, the accomplished ones. The best-known name is Nāgārjuna, and probably several people stand behind it. Vāgbhaṭa’s Rasaratnasamuccaya, from about the thirteenth century, describes the laboratory: light and clean, with furnaces, crucibles and a Śiva liṅga of mercury and gold. Helpers of different abilities are named as well.' },
+      { figure: 'climb', label: 'The new idea', title: 'Heat, rub, seal, repeat', body: 'A substance changes when one treats it patiently. They ground mercury with sulphur until a black powder appeared. They sealed vessels with clay and let vapour rise and condense. Copper and iron were burned again and again with plant juices until they turned to ash, bhasma. And they tested: does the ash float on water, does it shine no longer?' },
+      { figure: 'margin', label: 'What happened next', title: 'What is left, and what is dangerous', body: 'Furnaces, distillation, zinc from a retort: this knowledge was useful in workshops. But medicines containing mercury, lead and arsenic are still sold. In 2008 a study in the USA found such metals in about one fifth of the Ayurvedic products bought on the internet, and in forty per cent of the rasaśāstra preparations. There have been real cases of poisoning.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Kings who wanted to stay young', prose: ['Rulers liked to pay for medicines that promised strength and long life. In this way the laboratories received expensive substances and protection.', 'Today the state must do something else: test and forbid. Since 2006 India has demanded tests for heavy metals in herbal medicines that are exported.'], points: [{ text: 'Alchemical texts address themselves to kings as well. The rule on exports has applied since 2006.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Substances from far away', prose: ['Mercury is hardly found in India. It came with traders by sea and by land, for example from Central Asia and Europe.', 'So the chemistry of the siddhas was a child of trade. A single bead of the silver metal had already travelled half the world.'], points: [{ text: 'India has no important deposits of its own. The paths of trade can be followed only in part.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Secrets under oath', prose: ['The recipes were to be revealed only to tested pupils. Many texts use code words, and without a teacher one cannot understand them.', 'This protected people from accidents, and it also protected a business. Science today does it the other way round: what is not disclosed cannot be tested.'], points: [{ text: 'The demand for secrecy is found in several rasaśāstra texts.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Chemistry before the word existed', prose: ['They distinguished metals by the colour of their flame. They distilled and sublimated, and they knew how to extract zinc.', 'Prafulla Chandra Ray read these manuscripts, and in 1902 he wrote his History of Hindu Chemistry. The man who founded India’s first pharmaceutical factory was proud of them and remained strict all the same.'], points: [{ text: 'Ray’s work appeared in two volumes in 1902 and 1909.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Śiva’s seed', prose: ['In Tantric texts mercury is the seed of Śiva, and sulphur is the blood of the goddess. When they unite, something new and perfect comes into being.', 'For the siddhas work at the furnace was therefore worship, too. Whoever improved metals wanted to improve himself.'], points: [{ text: 'This symbolism is found in works such as the Rasārṇava.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Ores beneath the hills', prose: ['Rajasthan has zinc, lead and copper, and in other regions there is iron. Forests supplied the charcoal for the furnaces.', 'Near Zawar whole hills of used retorts still lie around. There an experiment of the laboratory had become an industry.'], points: [{ text: 'The remains of zinc smelting at Zawar have been excavated.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'There was a metal that behaved like a living being, there were kings who feared death, and there were masters who had patience. The thought that came out of this was that substances can be changed if one knows their nature. Do bhasmas help? Some people swear by them. For most of them, however, there are no good studies, and the claim that purification makes mercury harmless has not been proved. Therefore never take a preparation with metals without a doctor who knows about it, and never give it to children. Honouring the old masters does not mean swallowing everything they swallowed. They were researchers themselves. They would surely have loved our measuring instruments.',
+      pressures: ['A metal that behaves as if it were alive', 'Kings and the fear of death', 'Masters with patience and furnaces'], idea: 'Substances can be changed if one knows their nature', changed: ['Distillation, retorts and zinc', 'Books with detailed laboratory instructions', 'Preparations that must be tested strictly today'] },
+    timeline: {
+      title: 'From the elixir to chemistry', note: 'Many works can be dated only approximately.', range: [700, 2020],
+      lives: [
+        { name: 'Nāgārjuna (the alchemist)', from: 800, to: 1000, dates: 'c. 9th–10th c.', note: 'connected with several works' },
+        { name: 'Rasārṇava', from: 1100, to: 1200, dates: 'c. 12th c.', note: 'Tantra and the laboratory' },
+        { name: 'Rasaratnasamuccaya', from: 1250, to: 1350, dates: 'c. 13th–14th c.', note: 'the great handbook' },
+        { name: 'Prafulla Chandra Ray', from: 1861, to: 1944, dates: '1861–1944', note: 'writes the history of this chemistry' },
+      ],
+      meanwhile: [
+        { year: 1300, when: 'c. 1300', text: 'Alchemists in Europe work with similar hopes' },
+        { year: 1526, when: 'c. 1530', text: 'Paracelsus uses mercury against syphilis' },
+        { year: 1789, when: '1789', text: 'Lavoisier’s textbook of modern chemistry' },
+        { year: 2013, when: '2013', text: 'The Minamata Convention limits mercury worldwide' },
+      ],
+    },
+    claims: [
+      { claim: 'Does purification make mercury harmless?', answer: 'Some preparations contain mercury sulphide, which dissolves poorly and is less poisonous. But this does not mean safe, and studies have found worrying amounts.', evidence: 'debated' },
+      { claim: 'Did they really make gold?', answer: 'No. An element cannot be changed into another in a furnace. They could, however, colour metals and make alloys.', evidence: 'documented' },
+      { claim: 'Is the alchemist Nāgārjuna the Buddhist philosopher?', answer: 'No, most scholars think that they were different people. Several centuries lie between them. Tradition has often merged them into one.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Rasaratnasamuccaya', by: 'attributed to Vāgbhaṭa', note: 'Furnaces, vessels and recipes.' },
+      { name: 'A History of Hindu Chemistry', by: 'Prafulla Chandra Ray', note: 'A chemist reads the old masters.' },
+      { name: 'Our page on zinc', by: '', note: 'How vapour became metal at Zawar.' },
+    ],
+    sources: [
+      { text: 'Saper et al. 2008, summary (Boston University)', href: 'https://www.bu.edu/articles/2008/ayurvedic-medicines-merit-a-closer-look/' },
+      { text: 'Wikipedia: Rasashastra', href: 'https://en.wikipedia.org/wiki/Rasashastra' },
+      { text: 'WHO: Mercury and health', href: 'https://www.who.int/news-room/fact-sheets/detail/mercury-and-health' },
+    ],
+  },
 };

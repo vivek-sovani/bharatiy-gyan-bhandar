@@ -528,4 +528,92 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  asanas: {
+    en: {
+      ask: 'How many postures does a book on yoga need?',
+      caption: 'The number grew as the centuries passed.',
+      items: [
+        { key: 'Yogasūtras', show: '0', title: 'Only a rule', body: 'Firm and pleasant. The text does not name a single posture.' },
+        { key: 'Haṭhapradīpikā', show: '15', title: 'Most of them seated', body: 'The four seats for meditation are regarded as the most important.' },
+        { key: 'Gheraṇḍasaṁhitā', show: '32', title: 'Locust, camel, cobra', body: 'These thirty-two, it says, are useful for people in this world.' },
+        { key: 'Iyengar, 1966', show: 'c. 200', title: 'Photographs and exact instructions', body: 'Each posture is graded by difficulty, so that beginners know where to start.' },
+      ],
+    },
+    mr: {
+      ask: 'योगावरच्या पुस्तकात किती आसने असावीत?',
+      caption: 'शतके गेली, तसा आकडा वाढत गेला.',
+      items: [
+        { key: 'योगसूत्रे', show: '०', title: 'फक्त एक नियम', body: 'स्थिर आणि सुखाचे. एकाही आसनाचे नाव नाही.' },
+        { key: 'हठप्रदीपिका', show: '१५', title: 'बहुतेक बसून करायची', body: 'ध्यानासाठीच्या चार बैठका सर्वांत महत्त्वाच्या मानल्या आहेत.' },
+        { key: 'घेरंडसंहिता', show: '३२', title: 'शलभ, उष्ट्र, भुजंग', body: 'या जगातल्या माणसांना उपयोगी अशी ही बत्तीस, असे ती म्हणते.' },
+        { key: 'अय्यंगार, १९६६', show: 'सु. २००', title: 'छायाचित्रे आणि नेमक्या सूचना', body: 'प्रत्येक आसन किती अवघड आहे तेही दिले आहे, म्हणजे नवशिक्याला सुरुवात कुठून करायची ते कळते.' },
+      ],
+    },
+  },
+  'yoga-nidra': {
+    en: {
+      ask: 'A short journey while lying down. What comes after what?',
+      caption: 'This is roughly the order in Satyānanda’s form.',
+      items: [
+        { key: '1. Arrive', show: 'Lie still', title: 'On your back, eyes closed', body: 'You hear the sounds outside and gradually let them go.' },
+        { key: '2. Resolve', show: 'One sentence', title: 'Short and positive', body: 'You say it to yourself three times. It is called saṅkalpa.' },
+        { key: '3. Travel', show: 'Thumb, finger, palm', title: 'Through the whole body', body: 'The voice moves on quickly. You only follow and do not move anything.' },
+        { key: '4. Return', show: 'Fingers, toes', title: 'Slowly', body: 'You move a little, turn onto your side and sit up when you are ready.' },
+      ],
+    },
+    mr: {
+      ask: 'पडल्या पडल्या छोटासा प्रवास. कशानंतर काय येते?',
+      caption: 'सत्यानंदांच्या पद्धतीत साधारण असा क्रम असतो.',
+      items: [
+        { key: '१. पोहोचा', show: 'शांत पडा', title: 'पाठीवर, डोळे मिटून', body: 'बाहेरचे आवाज ऐका, आणि हळूहळू त्यांना जाऊ द्या.' },
+        { key: '२. संकल्प', show: 'एक वाक्य', title: 'छोटे आणि चांगले', body: 'ते मनातल्या मनात तीनदा म्हणायचे.' },
+        { key: '३. प्रवास', show: 'अंगठा, बोट, तळवा', title: 'सगळ्या शरीरभर', body: 'आवाज भराभर पुढे जातो. आपण फक्त मागे जायचे, काही हलवायचे नाही.' },
+        { key: '४. परत या', show: 'हाताची, पायाची बोटे', title: 'सावकाश', body: 'थोडी हालचाल करा, कुशीवर वळा, आणि वाटेल तेव्हा उठून बसा.' },
+      ],
+    },
+  },
+  'marma-points': {
+    en: {
+      ask: 'Where does an injury lead? Suśruta’s five groups add up to 107.',
+      caption: 'These were the warnings of a surgeon. Do not press hard on such places.',
+      items: [
+        { key: 'Kills at once', show: '19', title: 'Temple, heart, navel', body: 'He names these first. There is hardly time for help.' },
+        { key: 'Kills later', show: '33', title: 'Within weeks', body: 'The wounded person seems safe but still has to be watched.' },
+        { key: 'Do not pull it out!', show: '3', title: 'Death when the arrow is removed', body: 'A strange and clever rule. Even today a foreign object is left in the wound until the hospital.' },
+        { key: 'Cripples or hurts', show: '44 + 8', title: 'The person survives', body: 'Forty-four can leave a lasting disability, and eight are above all very painful.' },
+      ],
+    },
+    mr: {
+      ask: 'इजा झाली, तर पुढे काय? सुश्रुताचे पाच गट मिळून १०७ होतात.',
+      caption: 'या शल्यवैद्याने दिलेल्या सावधगिरीच्या सूचना आहेत. अशा जागी जोरात दाबू नका.',
+      items: [
+        { key: 'लगेच मृत्यू', show: '१९', title: 'कानशील, हृदय, नाभी', body: 'यांची नावे तो सर्वांत आधी घेतो. मदतीला वेळच उरत नाही.' },
+        { key: 'काही काळाने मृत्यू', show: '३३', title: 'काही आठवड्यांत', body: 'जखमी वाचला असे वाटते, पण त्याच्यावर लक्ष ठेवावे लागते.' },
+        { key: 'काढू नका!', show: '३', title: 'बाण काढताच मृत्यू', body: 'विलक्षण आणि शहाणा नियम. आजही जखमेत घुसलेली वस्तू रुग्णालयात पोहोचेपर्यंत काढत नाहीत.' },
+        { key: 'अपंगत्व किंवा वेदना', show: '४४ + ८', title: 'माणूस वाचतो', body: 'चव्वेचाळीस मर्मांमुळे कायमचे अपंगत्व येऊ शकते, आणि आठ मुख्यतः फार दुखतात.' },
+      ],
+    },
+  },
+  rasashastra: {
+    en: {
+      ask: 'A look into the laboratory. What was each device for?',
+      caption: 'The names come from the handbooks. Please do not copy any of this at home.',
+      items: [
+        { key: 'Mortar', show: 'Khalva', title: 'Grinding for hours', body: 'Mercury and sulphur were rubbed together until no bead shone any longer.' },
+        { key: 'Two pots', show: 'Ḍamaru yantra', title: 'Mouth to mouth, like a drum', body: 'Below it is heated and above it is cooled. The vapour settles in the upper pot.' },
+        { key: 'Crucible', show: 'Mūṣā', title: 'Of clay that withstands fire', body: 'The texts name many kinds, depending on the metal and the heat.' },
+        { key: 'Pit of dung cakes', show: 'Puṭa', title: 'Heat in measured amounts', body: 'The number and size of the dried cakes determined how hot it became and for how long.' },
+      ],
+    },
+    mr: {
+      ask: 'प्रयोगशाळेत डोकावू या. कोणते साधन कशासाठी?',
+      caption: 'नावे ग्रंथांतली आहेत. यांतले काहीही घरी करून पाहू नका.',
+      items: [
+        { key: 'खल', show: 'खल्व', title: 'तासन्‌तास घोटणे', body: 'एकही मणी चमकेनासा होईपर्यंत पारा आणि गंधक घोटत.' },
+        { key: 'दोन मडकी', show: 'डमरू यंत्र', title: 'तोंडाला तोंड लावलेली', body: 'खाली तापवायचे, वर थंड ठेवायचे. वाफ वरच्या मडक्यात जाऊन बसते.' },
+        { key: 'मूस', show: 'मूषा', title: 'आग सोसणाऱ्या मातीची', body: 'धातू आणि उष्णता यांप्रमाणे तिचे अनेक प्रकार सांगितले आहेत.' },
+        { key: 'गोवऱ्यांचा खड्डा', show: 'पुट', title: 'मोजून दिलेली आच', body: 'किती गोवऱ्या आणि केवढा खड्डा, यावर किती आणि किती वेळ तापेल ते ठरे.' },
+      ],
+    },
+  },
 };
