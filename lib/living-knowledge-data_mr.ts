@@ -31,8 +31,8 @@ export const LK_DOMAIN_META: DomainMeta[] = [
   },
   {
     id: 'mind',
-    label: 'मनोविज्ञान',
-    deva: 'मनोविज्ञान',
+    label: 'मन आणि मानसशास्त्र',
+    deva: 'मन आणि मानसशास्त्र',
     seal: 'ध्',
     image: 'lk-mind.png',
     gloss: 'ध्यान, प्राणायाम, मनाचे स्तरीय मॉडेल, समत्व आणि आत्मविचार — सर्व आज वैज्ञानिकदृष्ट्या अभ्यासले जातात.',
@@ -97,7 +97,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'decimal-system',
     n: 2,
-    name: 'दशमान स्थानमान पद्धती',
+    name: 'दशमान पद्धती',
     deva: 'दशमान पद्धती',
     seal: 'द',
     domain: 'math',
@@ -146,7 +146,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'calculus',
     n: 6,
-    name: 'कलनशास्त्राची प्रारंभिक कल्पना',
+    name: 'कलनशास्त्राची सुरुवात',
     deva: 'माधव श्रेणी',
     seal: 'म',
     domain: 'math',
@@ -171,7 +171,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'binary-combinatorics',
     n: 8,
-    name: 'द्विमान संख्या व संयोजनशास्त्र',
+    name: 'पिंगलांचे गणित: दोनच खुणांची जादू',
     deva: 'मेरु प्रस्तार',
     seal: 'पि',
     domain: 'math',
@@ -183,7 +183,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'sulba-sutras',
     n: 9,
-    name: 'शुल्बसूत्रांचे भूमिती',
+    name: 'शुल्बसूत्रांतली भूमिती',
     deva: 'शुल्बसूत्र',
     seal: 'शु',
     domain: 'math',
@@ -195,7 +195,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'infinity',
     n: 10,
-    name: 'अनंत व अतिविशाल संख्यांशी परिचय',
+    name: 'अनंत आणि अतिप्रचंड संख्या',
     deva: 'अनन्त',
     seal: 'अ',
     domain: 'math',
@@ -207,7 +207,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'atom',
     n: 11,
-    name: 'अणू (aṇu / paramāṇu)',
+    name: 'अणू आणि परमाणू',
     deva: 'परमाणु',
     seal: 'अ',
     domain: 'math',
@@ -219,7 +219,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'nyaya-logic',
     n: 12,
-    name: 'औपचारिक तर्कशास्त्र (न्याय)',
+    name: 'न्याय: तर्काचे शास्त्र',
     deva: 'न्याय',
     seal: 'न्',
     domain: 'math',
@@ -231,7 +231,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'many-valued-logic',
     n: 13,
-    name: 'बहुमूल्य तर्कशास्त्र (अनेकान्तवाद / स्याद्वाद)',
+    name: 'अनेकान्तवाद: सत्याच्या अनेक बाजू',
     deva: 'अनेकान्तवाद',
     seal: 'अ',
     domain: 'math',
@@ -245,7 +245,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'earth-rotation',
     n: 14,
-    name: 'पृथ्वीचे दैनिक परिभ्रमण',
+    name: 'पृथ्वी स्वतःभोवती फिरते',
     deva: 'भूभ्रमण',
     seal: 'भ',
     domain: 'astronomy',
@@ -270,7 +270,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'solar-year',
     n: 16,
-    name: 'अत्यंत अचूक सौर/नाक्षत्र वर्ष',
+    name: 'वर्षाची अचूक लांबी',
     deva: 'सौरवर्ष',
     seal: 'स',
     domain: 'astronomy',
@@ -282,7 +282,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'circumference-planets',
     n: 17,
-    name: 'पृथ्वीचा परिघ व ग्रहांची स्थाने',
+    name: 'पृथ्वीचा परिघ आणि ग्रहांची स्थाने',
     deva: 'भूपरिधि',
     seal: 'पृ',
     domain: 'astronomy',
@@ -306,7 +306,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'nakshatras',
     n: 19,
-    name: 'नक्षत्र पद्धती',
+    name: 'सत्तावीस नक्षत्रे',
     deva: 'नक्षत्र',
     seal: 'न',
     domain: 'astronomy',
@@ -318,7 +318,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'cosmic-time',
     n: 20,
-    name: 'ब्रह्मांडीय काळाचे प्रमाण (युग, कल्प)',
+    name: 'युगे आणि कल्प: विश्वाच्या काळाची मोजणी',
     deva: 'युग कल्प',
     seal: 'यु',
     domain: 'astronomy',
@@ -330,7 +330,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'cyclical-time',
     n: 21,
-    name: 'काळाचे चक्रीय मॉडेल',
+    name: 'काळाचे चक्र',
     deva: 'चक्रीय काल',
     seal: 'च',
     domain: 'astronomy',
@@ -342,7 +342,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'jantar-mantar',
     n: 22,
-    name: 'खगोलशास्त्रीय उपकरणे',
+    name: 'आकाश मोजणारी यंत्रे',
     deva: 'यन्त्र',
     seal: 'य',
     domain: 'astronomy',
@@ -356,7 +356,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'preventive-medicine',
     n: 23,
-    name: 'प्रतिबंधात्मक, समग्र वैद्यक',
+    name: 'आजार होण्याआधीच काळजी',
     deva: 'स्वास्थ्यरक्षण',
     seal: 'स्',
     domain: 'medicine',
@@ -393,7 +393,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'herbal-pharmacopoeia',
     n: 26,
-    name: 'विशाल वनौषधी संग्रह',
+    name: 'वनौषधींचा खजिना',
     deva: 'औषधिकोश',
     seal: 'औ',
     domain: 'medicine',
@@ -405,7 +405,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'dinacharya',
     n: 27,
-    name: 'दैनंदिन आणि ऋतुकालीन दिनक्रम (दिनचर्या / ऋतुचर्या)',
+    name: 'दिनचर्या आणि ऋतुचर्या',
     deva: 'दिनचर्या',
     seal: 'दि',
     domain: 'medicine',
@@ -429,7 +429,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'agni-digestion',
     n: 29,
-    name: 'चयापचय आणि पचन (अग्नी)',
+    name: 'अग्नी: पचनाची शक्ती',
     deva: 'अग्नि',
     seal: 'अ',
     domain: 'medicine',
@@ -441,7 +441,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'marma-points',
     n: 30,
-    name: 'मर्म बिंदू',
+    name: 'शरीरातली मर्मस्थाने',
     deva: 'मर्म',
     seal: 'म',
     domain: 'medicine',
@@ -453,7 +453,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'variolation',
     n: 31,
-    name: 'देवीविरुद्ध टीकाकरण',
+    name: 'देवीची लस',
     deva: 'टीकाकरण',
     seal: 'टी',
     domain: 'medicine',
@@ -466,7 +466,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'rasashastra',
     n: 32,
-    name: 'रसशास्त्र (धातुशास्त्रीय रसायन)',
+    name: 'रसशास्त्र: धातूंचे रसायन',
     deva: 'रसशास्त्र',
     seal: 'र',
     domain: 'medicine',
@@ -480,7 +480,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'yoga-eight-limbs',
     n: 33,
-    name: 'योगाची अष्टांगे (पतंजली)',
+    name: 'पतंजलींचा अष्टांगयोग',
     deva: 'अष्टांग योग',
     seal: 'यो',
     domain: 'mind',
@@ -504,7 +504,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'pranayama',
     n: 35,
-    name: 'श्वास नियमन (प्राणायाम)',
+    name: 'प्राणायाम',
     deva: 'प्राणायाम',
     seal: 'प्र',
     domain: 'mind',
@@ -516,7 +516,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'layered-psyche',
     n: 36,
-    name: 'मनाचे स्तरीय मॉडेल',
+    name: 'मनाचे स्तर',
     deva: 'अन्तःकरण',
     seal: 'म',
     domain: 'mind',
@@ -528,7 +528,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'mindfulness',
     n: 37,
-    name: 'सजगता / वर्तमानक्षण जाणिवेची उपस्थिती',
+    name: 'सजगता: या क्षणात राहणे',
     deva: 'वर्तमान',
     seal: 'सा',
     domain: 'mind',
@@ -552,7 +552,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'gunas',
     n: 39,
-    name: 'गुण चौकट (सत्त्व / रजस् / तमस्)',
+    name: 'सत्त्व, रज आणि तम',
     deva: 'गुण',
     seal: 'गु',
     domain: 'mind',
@@ -576,7 +576,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'self-inquiry',
     n: 41,
-    name: 'आत्मविचार आणि वेदान्त',
+    name: 'आत्मविचार: मी कोण?',
     deva: 'आत्मविचार',
     seal: 'आ',
     domain: 'mind',
@@ -626,7 +626,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'kalaripayattu',
     n: 45,
-    name: 'मार्शल परंपरा (कलरिपयट्टु इ.)',
+    name: 'कलरिपयट्टू आणि इतर युद्धकला',
     deva: 'कलरिपयट्टु',
     seal: 'क',
     domain: 'body',
@@ -638,7 +638,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'shatkarma',
     n: 46,
-    name: 'योगिक शुद्धीकर्म (षट्कर्म) आणि स्वच्छतेच्या पद्धती',
+    name: 'षट्कर्मे: शरीरशुद्धीच्या यौगिक क्रिया',
     deva: 'षट्कर्म',
     seal: 'ष',
     domain: 'body',
@@ -676,7 +676,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'organic-farming',
     n: 49,
-    name: 'सेंद्रिय आणि गोआधारित शेती',
+    name: 'सेंद्रिय शेती आणि गोपालन',
     deva: 'गोआधारित कृषी',
     seal: 'गो',
     domain: 'environment',
@@ -688,7 +688,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'ahimsa-ecology',
     n: 50,
-    name: 'पारिस्थितिकीपर्यंत विस्तारलेली अहिंसा',
+    name: 'निसर्गापर्यंत पोहोचलेली अहिंसा',
     deva: 'अहिंसा',
     seal: 'अ',
     domain: 'environment',
@@ -700,7 +700,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'water-harvesting',
     n: 51,
-    name: 'पारंपरिक जलसंचय',
+    name: 'पाणी साठवण्याच्या जुन्या पद्धती',
     deva: 'जलसंचय',
     seal: 'ज',
     domain: 'environment',
@@ -724,7 +724,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'vegetarian-living',
     n: 53,
-    name: 'कमी पर्यावरणीय बोज असलेले शाकाहारी जीवन',
+    name: 'शाकाहार आणि पर्यावरण',
     deva: 'शाकाहार',
     seal: 'शा',
     domain: 'environment',
@@ -751,7 +751,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'phonetics',
     n: 55,
-    name: 'ध्वनिशास्त्र (शिक्षा)',
+    name: 'शिक्षा: उच्चारांचे शास्त्र',
     deva: 'शिक्षा',
     seal: 'शि',
     domain: 'language',
@@ -775,7 +775,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'mimamsa-hermeneutics',
     n: 57,
-    name: 'मीमांसा व्याख्याशास्त्र',
+    name: 'मीमांसा: अर्थ लावण्याचे शास्त्र',
     deva: 'मीमांसा',
     seal: 'मी',
     domain: 'language',
@@ -851,7 +851,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'wootz-steel',
     n: 63,
-    name: 'उक्क / क्रुसिबल स्टील',
+    name: 'उक्कु: भारतीय पोलाद',
     deva: 'उक्क',
     seal: 'इ',
     domain: 'materials',
@@ -863,7 +863,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'zinc-distillation',
     n: 64,
-    name: 'जस्त आसवन',
+    name: 'जस्त कसे मिळवले?',
     deva: 'जस्त',
     seal: 'ज',
     domain: 'materials',
@@ -875,7 +875,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'sugar',
     n: 65,
-    name: 'स्फटिकीय साखर',
+    name: 'साखरेचा शोध',
     deva: 'शर्करा',
     seal: 'श',
     domain: 'materials',
@@ -887,7 +887,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'cotton-indigo',
     n: 66,
-    name: 'कापूस लागवड, कापड आणि रंगाई',
+    name: 'कापूस, कापड आणि रंग',
     deva: 'कापूस',
     seal: 'क',
     domain: 'materials',
@@ -899,7 +899,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'diamonds',
     n: 67,
-    name: 'हिऱ्याचे उत्खनन व कापणी',
+    name: 'हिऱ्यांच्या खाणी आणि पैलू पाडण्याची कला',
     deva: 'हीरा',
     seal: 'ही',
     domain: 'materials',
@@ -937,7 +937,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'dharma-ethics',
     n: 70,
-    name: 'धर्म परिस्थितीनुसार नीती म्हणून',
+    name: 'धर्म: प्रसंगानुसार योग्य वागणे',
     deva: 'धर्म',
     seal: 'ध',
     domain: 'life',
