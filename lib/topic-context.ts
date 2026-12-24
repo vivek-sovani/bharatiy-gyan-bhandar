@@ -14385,4 +14385,181 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Pell’s equation', href: 'https://en.wikipedia.org/wiki/Pell%27s_equation' },
     ],
   },
+  'living-knowledge/trigonometry': {
+    hook: 'The word “sine” on every scientific calculator began as an Indian bowstring. On the way to us it was misread once.',
+    intro: {
+      title: 'What does a bowstring have to do with the sky?',
+      paras: [
+        'Draw a part of a circle and join its two ends with a straight line. You have drawn a bow and its string. This is exactly what the old astronomers called these lines.',
+        'In Sanskrit the bowstring is called jyā. The astronomers cut it in half, and this half string became one of the most useful lines in all of mathematics.',
+        'We call it sine today. It is needed for building bridges, for music on a phone and for finding our way with a satellite.',
+      ],
+    },
+    story: [
+      { figure: 'eclipse', label: 'The problem', title: 'The sky is round, but we measure in straight lines', body: 'The planets seem to move along circles. If we want to say where Mars will stand tonight, we know an angle on the circle, but we need a distance. How long is the straight line that belongs to a certain angle? Without an answer to this question no planet and no eclipse can be calculated.' },
+      { figure: 'lineage', label: 'The people', title: 'From Greek chords to the half string', body: 'Greek astronomers such as Hipparchus and Ptolemy had made tables of whole chords. This knowledge also reached India in some form. The Indian astronomers noticed that in their calculations they always needed half of the chord. They therefore put the half itself into the table, and all the work became easier.' },
+      { figure: 'climb', label: 'The new idea', title: 'Twenty-four steps in one verse', body: 'Around 499 Āryabhaṭa divided a quarter of the circle into twenty-four equal steps. In a single verse he gave the differences from one step to the next. Whoever knew this one verse by heart carried a whole table in the head. The largest value is 3438, because he measured the radius with the same small units as the circle.' },
+      { figure: 'names', label: 'What happened next', title: 'How the bowstring became a bay', body: 'The Arabic scholars took over the word as jība. Arabic is usually written without short vowels, and so it was later read as jayb, which means a fold or a bay. In the twelfth century the translators in Spain wrote the Latin word for this, and that is sinus. From this came “sine”. The bowstring had turned into a bay!' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Kings wanted a reliable calendar', prose: ['A court needed to know when an eclipse or a festival would come. An astronomer whose predictions came true was respected.', 'The help of a court was therefore important. About Āryabhaṭa himself, however, we do not know which king supported him, if any did.'], points: [{ text: 'Courts employed astronomers. The patron of Āryabhaṭa is not known.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'With books in the luggage', prose: ['Astronomical books travelled to Baghdad in the eighth century with scholars from Sindh. Trade had opened the way for them.', 'A table does not weigh much, but it saves months of work. This was a valuable gift.'], points: [{ text: 'Arabic sources tell of an Indian delegation at the court of al-Manṣūr in the 770s.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'A table that lives in the memory', prose: ['Books were expensive and palm leaves decay. What could be sung as a verse was safe.', 'Āryabhaṭa therefore invented his own way of writing numbers with syllables. The verse sounds strange, and it is no wonder that pupils needed a teacher.'], points: [{ text: 'The sine differences are given in a single verse in syllable numerals.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Half a string saves half the work', prose: ['The half string forms a right-angled triangle with the radius, and so the well-known rule about the square of the diagonal can be used at once.', 'The Indian scholars also gave names to the cosine and to the remaining piece, which looks like an arrow on the bow. Later the Kerala school calculated these lines very precisely.'], points: [{ text: 'Indian texts use sine, cosine and versine together.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Festivals need the exact moment', prose: ['Rituals are bound to the lunar day, and an eclipse is a time for bathing and giving. For this one has to know when it begins.', 'The calculation of these moments leads directly to the table of half strings.'], points: [{ text: 'The astronomical handbooks calculate eclipses and lunar days with the help of sine tables.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'The shadow at noon', prose: ['A stick in the ground throws a shadow. Its length changes with the season and with the place where we stand.', 'From the shadow one can find the latitude with the help of the half string. The open sunny ground was therefore the first instrument.'], points: [{ text: 'Shadow problems have a chapter of their own in the astronomical texts.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The sky is round, but we measure in straight lines. The Greek tables gave whole chords, and the calculation always needed half of them. The thought that came out of this was to put the half string itself into the table. Did India invent trigonometry, then? The Greeks had begun earlier with chords. The form with sine and cosine, which every school teaches today, comes from India. The Arabic scholars added the tangent and much more. Take a piece of thread and a bangle today. Lay the thread straight from one point of the bangle to another. You have a bow and its string in your hand.',
+      pressures: ['Planets on round paths', 'Greek tables with whole chords', 'Tables that had to be learned by heart'], idea: 'Work with half the bowstring', changed: ['Sine and cosine in every school', 'Tables for sailors, builders and astronomers', 'Sound and light described as waves'] },
+    timeline: {
+      title: 'The journey of a word', note: 'Dates before 800 are approximate.', range: [100, 1500],
+      lives: [
+        { name: 'Ptolemy', from: 100, to: 170, dates: 'c. 100–170', note: 'a table of whole chords' },
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–c. 550', note: 'the table of half strings in one verse' },
+        { name: 'al-Battānī', from: 858, to: 929, dates: 'c. 858–929', note: 'works with sines in Syria' },
+        { name: 'Gerard of Cremona', from: 1114, to: 1187, dates: 'c. 1114–1187', note: 'translates Arabic works at Toledo' },
+        { name: 'Mādhava', from: 1340, to: 1425, dates: 'c. 1340–1425', note: 'a sine table that is correct to about eight places' },
+      ],
+      meanwhile: [
+        { year: 150, when: 'c. 150', text: 'Ptolemy’s Almagest in Alexandria' },
+        { year: 773, when: 'c. 773', text: 'Indian astronomical works reach Baghdad' },
+        { year: 1145, when: 'c. 1145', text: 'The word sinus appears in Latin translations in Spain' },
+        { year: 1464, when: '1464', text: 'Regiomontanus writes a textbook on triangles' },
+      ],
+    },
+    claims: [
+      { claim: 'Does the word “sine” really come from India?', answer: 'Yes. Jyā became jība in Arabic, was read as jayb, and was translated as sinus. Who was the first to write sinus is not certain.', evidence: 'documented' },
+      { claim: 'Did India take everything from the Greeks?', answer: 'No. Greek astronomy had an influence, and this can be seen in several terms. But the half string and the tables made from it are an Indian step.', evidence: 'documented' },
+      { claim: 'Did Āryabhaṭa know our modern sine?', answer: 'Almost. His sine is a length and not a ratio. If we divide it by the radius, we obtain the number that a calculator shows.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Āryabhaṭīya, Gītikāpāda 12', by: 'Āryabhaṭa', note: 'The twenty-four sine differences in one verse.' },
+      { name: 'Sūryasiddhānta, chapter 2', by: '', note: 'The table and how it is used for the planets.' },
+      { name: 'Our page on early calculus', by: '', note: 'How the Kerala school made the table more exact.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Jyā, koti-jyā and utkrama-jyā', href: 'https://en.wikipedia.org/wiki/Jy%C4%81,_koti-jy%C4%81_and_utkrama-jy%C4%81' },
+      { text: 'MacTutor: The trigonometric functions', href: 'https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/' },
+      { text: 'Wikipedia: Āryabhaṭa’s sine table', href: 'https://en.wikipedia.org/wiki/%C4%80ryabha%E1%B9%ADa%27s_sine_table' },
+    ],
+  },
+  'living-knowledge/pi': {
+    hook: 'Āryabhaṭa gave a value of π that was right to four places. Then he added one small honest word: āsanna, “near”.',
+    intro: {
+      title: 'How many times does a thread go across the bangle?',
+      paras: [
+        'Lay a thread around a bangle, and then lay the same thread straight across it. It goes across three times, and a small piece is left over.',
+        'This happens with every circle, from a ring to the path of a planet. The number is always the same, and we call it π.',
+        'But how large is the small piece that is left over? People in India worked on this question for more than two thousand years, and in the end they learned that it has no last digit.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Three is not enough', body: 'For a cartwheel it is enough to say three. For a fire altar or for the path of a planet it is not. If the circle is large, the small mistake becomes large as well. Every culture that built, measured fields or watched the sky met this problem at some time.' },
+      { figure: 'polygon', label: 'The people', title: 'Many straight lines become a circle', body: 'Archimedes in Greece drew figures with 96 sides inside and outside a circle and caught the number between them. In China Zu Chongzhi went even further in the fifth century. In India Jain scholars and Brahmagupta liked to use the square root of ten, because it is easy to calculate with and nearly right.' },
+      { figure: 'pen', label: 'The new idea', title: 'A very honest word', body: 'Around 499 Āryabhaṭa wrote that a circle with a diameter of 20,000 has a circumference of 62,832. This makes 3.1416. But he did not say that the circumference is this number. He said that it is near to it. He knew that he had come close and had not arrived.' },
+      { figure: 'climb', label: 'What happened next', title: 'A staircase without end', body: 'Around 1400 Mādhava in Kerala found another way. He no longer used figures with many sides but a sum that goes on for ever: four, minus four thirds, plus four fifths, and so on. With each step one comes closer. With small corrections of his school he obtained a value that is right to about ten places after the decimal point.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Calendars for the court', prose: ['Whoever ruled wanted correct dates for festivals and for the collection of taxes. The calendar was based on circles in the sky.', 'A better value of π did not win a war. But it belonged to a science that rulers respected and supported.'], points: [{ text: 'Astronomy was supported at many courts. The direct link to π is an assumption.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Wheels, wells and granaries', prose: ['How much grain is in a round granary? How much earth must be removed for a round well? Such questions occur in the books for calculating.', 'For everyday use a simple value was given, and for exact work a better one. Bhāskara II names both, 22/7 and 3927/1250.'], points: [{ text: 'The Līlāvatī gives a rough and a fine value next to each other.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'Verses that hide digits', prose: ['In Kerala numbers were hidden in words. Each letter stood for a digit, and so a sentence of praise could also contain π.', 'One could sing and calculate at the same time. A long number was thus remembered without effort.'], points: [{ text: 'The kaṭapayādi system for writing numbers in letters is well known from Kerala.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'From drawing to infinity', prose: ['With figures the work becomes harder at every step. With an endless sum one only has to add and subtract.', 'This was a new way of thinking. The question was no longer “How large is it?” but “How can we come as close as we wish?”'], points: [{ text: 'Mādhava’s series and its corrections are explained in Kerala texts of the fifteenth and sixteenth centuries.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A round altar and a square one', prose: ['One household fire was kept in a round place and another in a square one. According to the rules both had to have the same area.', 'The Śulbasūtras give a rule for this with rope and pegs. It is not exact, but it shows how old the question is.'], points: [{ text: 'The Śulbasūtras contain rules for turning a square into a circle and a circle into a square.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Villages on the Nila', prose: ['Mādhava’s followers lived near the river Nila in Kerala. There they taught one another for about two hundred years.', 'A number with ten correct places had no practical use in those days. They wanted to know it because it was beautiful to know.'], points: [{ text: 'The school was located in central Kerala. The motive is an interpretation.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Altars, wells and planets all needed the circle, and three was not enough. The thought that came out of this was that we can come as close as we wish, even if we never arrive. Did Āryabhaṭa know that π can never be written out completely? Some scholars read this in his word “near”. We cannot be sure. It was proved only in the eighteenth century by Lambert. Did Mādhava find the number first? The Chinese and the Greeks had very good values before him. But as far as we know, he was the first to give an endless sum for it. Take a thread and a bangle, and measure. The small piece that is left over has kept people busy for four thousand years.',
+      pressures: ['Altars and round wells', 'The circles of the sky', 'Drawings that were hard to improve'], idea: 'We can come as close as we wish, without ever arriving', changed: ['Endless sums as a tool', 'Measurements as exact as we need', 'Computers that calculate trillions of digits'] },
+    timeline: {
+      title: 'Closer and closer', note: 'Early dates are approximate.', range: [-300, 1800],
+      lives: [
+        { name: 'Archimedes', from: -287, to: -212, dates: 'c. 287–212 BCE', note: 'a figure with 96 sides' },
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–c. 550', note: '3.1416, “near”' },
+        { name: 'Bhāskara II', from: 1114, to: 1185, dates: '1114–1185', note: 'a rough value and a fine one' },
+        { name: 'Mādhava', from: 1340, to: 1425, dates: 'c. 1340–1425', note: 'the endless sum' },
+        { name: 'Johann Lambert', from: 1728, to: 1777, dates: '1728–1777', note: 'proves that π is no fraction' },
+      ],
+      meanwhile: [
+        { year: 480, when: 'c. 480', text: 'Zu Chongzhi in China reaches six correct places' },
+        { year: 1424, when: '1424', text: 'al-Kāshī in Samarkand calculates sixteen places' },
+        { year: 1673, when: 'c. 1673', text: 'Leibniz finds the same series in Europe' },
+        { year: 1706, when: '1706', text: 'William Jones uses the sign π' },
+      ],
+    },
+    claims: [
+      { claim: 'Did India discover π?', answer: 'No single people discovered it. Everyone who measured circles met it. The value of Āryabhaṭa and the endless sum of Mādhava are great Indian contributions.', evidence: 'documented' },
+      { claim: 'Is 22/7 equal to π?', answer: 'No. It is a little too large. The difference is about one thousandth, and for a well this is quite enough.', evidence: 'documented' },
+      { claim: 'Did Āryabhaṭa take his value from the Greeks?', answer: 'This has been suspected, but there is no evidence for it. He does not explain how he found it.', evidence: 'debated' },
+    ],
+    texts: [
+      { name: 'Āryabhaṭīya, Gaṇitapāda 10', by: 'Āryabhaṭa', note: '62,832 for a diameter of 20,000, and the word āsanna.' },
+      { name: 'Yuktibhāṣā', by: 'Jyeṣṭhadeva', note: 'Explains Mādhava’s series step by step in Malayalam.' },
+      { name: 'Our page on the Kerala school', by: '', note: 'The small correction that saves a lot of work.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Approximations of π', href: 'https://en.wikipedia.org/wiki/Approximations_of_%CF%80' },
+      { text: 'MacTutor: Āryabhaṭa the Elder', href: 'https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/' },
+      { text: 'Wikipedia: Mādhava of Saṅgamagrāma', href: 'https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama' },
+    ],
+  },
+  'living-knowledge/binary-combinatorics': {
+    hook: 'A computer knows only two signs, 0 and 1. A teacher of poetry in ancient India also managed with two: short and long.',
+    intro: {
+      title: 'How many rhythms fit into three syllables?',
+      paras: [
+        'Say “ta” and “taa”. One is short, and the other takes twice as long. All Sanskrit poetry is built from these two sounds.',
+        'Now take three syllables. Each of them can be short or long. How many different rhythms are there? If you try it, you will find eight.',
+        'Piṅgala asked this question for every length. He wanted to help poets, and on the way he found ideas that we meet again in computers today.',
+      ],
+    },
+    story: [
+      { figure: 'senses', label: 'The problem', title: 'Too many rhythms to count on the fingers', body: 'Three syllables give eight rhythms, and eight syllables already give 256. With twenty-four there are more than sixteen million! Anyone who teaches the art of verse wants to know how many there are and wants to be sure that none has been forgotten. Counting one after the other is hopeless.' },
+      { figure: 'pen', label: 'The people', title: 'Piṅgala and his short sentences', body: 'We know hardly anything about Piṅgala. He probably lived in the last centuries before our era. His book on metre consists of tiny sentences that nobody understands without help. Only the commentators, above all Halāyudha in the tenth century, explained to us what treasures are hidden in them.' },
+      { figure: 'climb', label: 'The new idea', title: 'The rhythm is a number', body: 'Piṅgala arranged all the rhythms in a fixed order. Then he showed two paths. If we know the rhythm, we can find its number in the list. If we know the number, we can find the rhythm. For this he divides by two again and again, and this is just how a number is changed into binary digits today.' },
+      { figure: 'polygon', label: 'What happened next', title: 'A mountain made of numbers', body: 'How many rhythms of six syllables have exactly two long ones? For this the tradition built a mountain of numbers, Meru. In it each number is the sum of the two that stand above it. In school we call it Pascal’s triangle. The seventh-century scholar Virahāṅka found another famous row in the rhythms: 1, 2, 3, 5, 8, 13.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Poets at court', prose: ['Kings liked poetry, and a poet who mastered many metres could win honour. Knowledge of rhythm was therefore useful.', 'Later authors such as Halāyudha worked at courts. Whether Piṅgala had a patron, nobody knows.'], points: [{ text: 'Halāyudha was connected with a royal court. About Piṅgala we have only legends.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Combining spices and gems', prose: ['The same counting helps in the market. How many mixtures can be made from sixteen perfumes if we take four of them each time?', 'Varāhamihira asked this in the sixth century and gave the correct answer, 1,820. The mathematics of verse had moved into the perfume shop!'], points: [{ text: 'The Bṛhatsaṃhitā gives this number in the chapter on perfumes.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'A culture of the ear', prose: ['Texts were kept by hearing and repeating. If one syllable was missing, the metre revealed it at once.', 'Metre was therefore not only ornament. It protected the text like a seal, and so many people studied it.'], points: [{ text: 'Metre is one of the six sciences that belong to the Veda.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Two paths between rhythm and number', prose: ['To turn a pattern into a number and back again is the heart of every digital device. A picture on your phone is also nothing but a long number.', 'Piṅgala did not have a computer in mind. But the step from the pattern to the number is the same.'], points: [{ text: 'The rules for finding the row number of a rhythm and the rhythm of a row are in the text and its commentaries.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The metres of the Veda', prose: ['The Gāyatrī has three lines of eight syllables. The Triṣṭubh has four lines of eleven. The number of syllables belonged to the power of the verse.', 'Whoever counts syllables with such care will sooner or later begin to calculate with them.'], points: [{ text: 'Vedic texts themselves talk about the number of syllables in the metres.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'We do not know where', prose: ['Neither the place nor the time of Piṅgala is known. According to one tradition he was a younger brother of Pāṇini, but there is no proof of this.', 'His ideas were certainly carried on in very different regions, from Kashmir to the Deccan and Gujarat.'], points: [{ text: 'Commentators from several regions are known. His home is not.', evidence: 'debated' }] },
+    ],
+    chain: {
+      text: 'Verses had to be protected, poets wanted to know every rhythm, and counting on the fingers was not enough. The thought that came out of this was that a rhythm can be a number, and a number a rhythm. Did Piṅgala invent the computer, then? No. He used two signs to put rhythms in order, but he did not calculate with binary numbers as machines do today. Leibniz wrote about binary arithmetic without knowing of him, and the computer came from another road. And yet the idea of using only two signs and an exact procedure is astonishingly close. Clap your name today, short and long. You have made a pattern, and it has its own number on Piṅgala’s list.',
+      pressures: ['Verses that must stay correct', 'Millions of possible rhythms', 'A habit of very short rules'], idea: 'A rhythm is a number, and a number is a rhythm', changed: ['The number mountain, known as Pascal’s triangle', 'The row 1, 2, 3, 5, 8 before Fibonacci', 'A way of thinking that suits computers'] },
+    timeline: {
+      title: 'From the verse to the number', note: 'Piṅgala’s date is very uncertain.', range: [-300, 1750],
+      lives: [
+        { name: 'Piṅgala', from: -250, to: -150, dates: 'c. 3rd–2nd c. BCE', note: 'the rhythms and their numbers' },
+        { name: 'Virahāṅka', from: 600, to: 700, dates: 'c. 7th c.', note: 'the row 1, 2, 3, 5, 8' },
+        { name: 'Halāyudha', from: 940, to: 1000, dates: '10th c.', note: 'explains the number mountain' },
+        { name: 'Hemacandra', from: 1088, to: 1172, dates: 'c. 1088–1172', note: 'gives the row again in Gujarat' },
+        { name: 'Leibniz', from: 1646, to: 1716, dates: '1646–1716', note: 'calculates with 0 and 1' },
+      ],
+      meanwhile: [
+        { year: 550, when: 'c. 550', text: 'Varāhamihira counts mixtures of perfumes' },
+        { year: 1202, when: '1202', text: 'Fibonacci counts rabbits and finds the same row' },
+        { year: 1654, when: '1654', text: 'Pascal writes about his triangle' },
+        { year: 1703, when: '1703', text: 'Leibniz’s essay on binary arithmetic is printed' },
+      ],
+    },
+    claims: [
+      { claim: 'Did Piṅgala know zero and one?', answer: 'He worked with short and long, not with the digits 0 and 1. In one rule he uses the word śūnya, “empty”, as a mark. This is one of the early uses of the word in a calculation.', evidence: 'documented' },
+      { claim: 'Should the Fibonacci numbers have a different name?', answer: 'Many people now also mention Virahāṅka and Hemacandra. Both described the row before Fibonacci. The name itself is only a habit.', evidence: 'documented' },
+      { claim: 'Did computers develop from Piṅgala’s work?', answer: 'No. There is no known connection. It is the same idea, found twice.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Chandaḥśāstra, chapter 8', by: 'Piṅgala', note: 'The rules for listing and counting the rhythms.' },
+      { name: 'Mṛtasañjīvanī', by: 'Halāyudha', note: 'The commentary that explains the number mountain.' },
+      { name: 'Our page on metre', by: '', note: 'What the feet of a verse are.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Piṅgala', href: 'https://en.wikipedia.org/wiki/Pingala' },
+      { text: 'Parmanand Singh: The so-called Fibonacci numbers in ancient and medieval India', href: 'https://www.sciencedirect.com/science/article/pii/0315086085900217' },
+      { text: 'Wikipedia: Pascal’s triangle', href: 'https://en.wikipedia.org/wiki/Pascal%27s_triangle' },
+    ],
+  },
 };

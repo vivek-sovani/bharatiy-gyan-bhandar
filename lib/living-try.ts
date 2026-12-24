@@ -68,4 +68,70 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  trigonometry: {
+    en: {
+      ask: 'One word goes on a journey. Follow it from country to country.',
+      caption: 'The mathematics stayed the same. Only the word changed its meaning.',
+      items: [
+        { key: 'Sanskrit', show: 'jyā', title: 'A bowstring', body: 'The line across a piece of a circle looks like the string of a bow. Jīvā is another word for it.' },
+        { key: 'Arabic', show: 'jība → jayb', title: 'A slip in reading', body: 'Jība had no meaning of its own in Arabic. The same letters can be read as jayb, and this is a real word: fold, bay.' },
+        { key: 'Latin', show: 'sinus', title: 'A bay', body: 'The translators in Spain looked for the Latin word for a bay or a fold and wrote sinus.' },
+        { key: 'Today', show: 'sin', title: 'Three letters on a key', body: 'On a calculator only three letters are left. The bow and its string are still hidden in them.' },
+      ],
+    },
+    mr: {
+      ask: 'एक शब्द प्रवासाला निघाला. देशोदेशी तो कसा बदलला, ते पाहा.',
+      caption: 'गणित तेच राहिले. शब्दाचा अर्थ मात्र बदलत गेला.',
+      items: [
+        { key: 'संस्कृत', show: 'ज्या', title: 'धनुष्याची दोरी', body: 'वर्तुळाच्या तुकड्यावरची आडवी रेषा धनुष्याच्या दोरीसारखी दिसते. तिला जीवा असेही म्हणतात.' },
+        { key: 'अरबी', show: 'जीबा → जैब', title: 'वाचताना झालेली चूक', body: 'अरबीत जीबा या शब्दाला स्वतःचा अर्थ नव्हता. तीच अक्षरे जैब अशी वाचता येतात, आणि तो खरा शब्द आहे: घडी, खाडी.' },
+        { key: 'लॅटिन', show: 'sinus', title: 'खाडी', body: 'स्पेनमधल्या भाषांतरकारांनी खाडीसाठी असलेला लॅटिन शब्द शोधला, आणि लिहिले सायनस.' },
+        { key: 'आज', show: 'sin', title: 'बटणावरची तीन अक्षरे', body: 'कॅल्क्युलेटरवर तीनच अक्षरे उरली. पण त्यांत अजूनही धनुष्याची दोरी लपलेली आहे.' },
+      ],
+    },
+  },
+  pi: {
+    en: {
+      ask: 'How close do we come to the circle? Compare each value with 3.14159265…',
+      caption: 'The true number begins 3.14159265… and never ends.',
+      items: [
+        { key: 'Three times', show: '3', title: 'Good enough for a cartwheel', body: 'A bangle of 7 centimetres would have a circumference of 21. In fact it is almost 22.' },
+        { key: '√10', show: '3.162', title: 'Easy to remember', body: 'Jain scholars and Brahmagupta used the square root of ten. It is a little too large.' },
+        { key: 'Āryabhaṭa', show: '3.1416', title: '“Near”', body: 'For a circle with a diameter of one kilometre the mistake is less than one centimetre.' },
+        { key: 'Mādhava', show: '3.1415926536', title: 'Ten places', body: 'For a circle as large as the earth the mistake would be about a millimetre or less.' },
+      ],
+    },
+    mr: {
+      ask: 'वर्तुळाच्या आपण किती जवळ पोहोचलो? प्रत्येक किंमत ३.१४१५९२६५… शी ताडून पाहा.',
+      caption: 'खरी संख्या ३.१४१५९२६५… अशी सुरू होते, आणि कधीच संपत नाही.',
+      items: [
+        { key: 'तीनपट', show: '३', title: 'बैलगाडीच्या चाकापुरते ठीक', body: '७ सेंटिमीटर व्यासाच्या बांगडीचा परीघ २१ येईल. खरा जवळजवळ २२ असतो.' },
+        { key: '√१०', show: '३.१६२', title: 'लक्षात ठेवायला सोपे', body: 'जैन विद्वान आणि ब्रह्मगुप्त दहाचे वर्गमूळ वापरत. ते थोडे जास्त होते.' },
+        { key: 'आर्यभट', show: '३.१४१६', title: '‘आसन्न’', body: 'एक किलोमीटर व्यासाच्या वर्तुळातही चूक एका सेंटिमीटरहून कमी येते.' },
+        { key: 'माधव', show: '३.१४१५९२६५३६', title: 'दहा स्थळे', body: 'पृथ्वीएवढ्या वर्तुळातही चूक सुमारे मिलिमीटरभर, किंवा त्याहूनही कमी येईल.' },
+      ],
+    },
+  },
+  'binary-combinatorics': {
+    en: {
+      ask: '| is a short syllable and S is a long one. How many rhythms are there?',
+      caption: 'These are the signs of the Indian tradition: | for laghu and S for guru.',
+      items: [
+        { key: '1 syllable', show: 'S\n|', title: 'Two rhythms', body: 'A single syllable is long or short. There is nothing else.' },
+        { key: '2 syllables', show: 'SS  |S\nS|  ||', title: 'Four rhythms', body: 'To each of the two we add once a long and once a short syllable. The number doubles.' },
+        { key: '3 syllables', show: 'SSS |SS\nS|S ||S\nSS| |S|\nS|| |||', title: 'Eight rhythms', body: 'It has doubled again. Each new syllable doubles the number.' },
+        { key: '8 syllables', show: '256', title: 'Too many to draw', body: 'Doubling eight times gives 256. One line of the Gāyatrī has eight syllables.' },
+      ],
+    },
+    mr: {
+      ask: '| म्हणजे लघु, ऽ म्हणजे गुरु. एकूण लयी किती?',
+      caption: 'लघु आणि गुरु यांच्या या पारंपरिक खुणा आहेत.',
+      items: [
+        { key: '१ अक्षर', show: 'ऽ\n|', title: 'दोन लयी', body: 'एकच अक्षर असेल, तर ते गुरु किंवा लघु. तिसरे काही नाही.' },
+        { key: '२ अक्षरे', show: 'ऽऽ  |ऽ\nऽ|  ||', title: 'चार लयी', body: 'आधीच्या दोन्हींना एकदा गुरु जोडला, एकदा लघु. संख्या दुप्पट झाली.' },
+        { key: '३ अक्षरे', show: 'ऽऽऽ |ऽऽ\nऽ|ऽ ||ऽ\nऽऽ| |ऽ|\nऽ|| |||', title: 'आठ लयी', body: 'पुन्हा दुप्पट! प्रत्येक नवे अक्षर संख्या दुप्पट करते.' },
+        { key: '८ अक्षरे', show: '२५६', title: 'काढून संपणार नाहीत', body: 'आठ वेळा दुप्पट केले, की २५६ होतात. गायत्रीच्या एका ओळीत आठ अक्षरे असतात.' },
+      ],
+    },
+  },
 };
