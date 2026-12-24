@@ -64,7 +64,7 @@ export const ITIHASA_DETAILS: Record<string, ItihasaDetails> = {
       deva: 'धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ ।\nयदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित् ॥',
       translit: 'dharme cārthe ca kamे ca mokṣe ca bharatarṣabha |\nyadihāsti tadanyatra yannehāsti na tatkvacit ||',
       trans: 'हे भरतश्रेष्ठा, धर्म, अर्थ, काम आणि मोक्ष यांबद्दल जे इथे आहे ते इतरत्र सापडेल. जे इथे नाही, ते कुठेच नाही.',
-      cite: 'महाभारत · आदि पर्व ६२.५३',
+      cite: 'महाभारत · आदि पर्व ५६.३३ (चिकित्सित आवृत्ती)',
     },
   }
 };

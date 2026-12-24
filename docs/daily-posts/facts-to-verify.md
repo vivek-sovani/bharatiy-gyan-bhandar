@@ -4,6 +4,24 @@ The writers flagged what they were less than fully sure of. Each line names the 
 
 Where a day says "from the source", the claim comes from the site's own page text, so the page itself may need the same correction.
 
+## Checked on 24 December 2026
+
+Corrected on the site:
+
+- "sarvamaṅgalamāṅgalye" is Devī Māhātmya 11.10 (the site said 11.3).
+- "namaḥ śivāya śāntāya kāraṇatrayahetave" was credited to the Śiva Purāṇa without support. It is now called a traditional prayer that is also in the Kālikā Purāṇa.
+- "ahiṃsā paramo dharmaḥ sarvaprāṇabhṛtāṃ…" is Mahābhārata, Ādi Parva 11.12 (the site said Anuśāsana 115.25).
+- "nānābhāvopasampannaṃ…" is Nāṭyaśāstra 1.112 (the site said 1.107).
+- "pratyakṣānumānāgamāḥ" is Yoga Sūtra 1.7 only, not the Nyāya Sūtra.
+- "sarve bhavantu sukhinaḥ" is not in the Bṛhadāraṇyaka Upaniṣad. Its first source is not known.
+- "samadoṣaḥ samāgniś ca" is Suśruta, Sūtrasthāna 15.41, or 15.48 in some editions.
+- "yad ihāsti tad anyatra" now uses the critical edition number, Ādi Parva 56.33.
+- "sanmitralakṣaṇam idaṃ" now ends "pravadanti santaḥ", as printed editions have it.
+
+Confirmed against a source: the Bloomfield phrase (Language, 1933, p. 11); Baudhāyana on turning a circle into a square and π ≈ 3.088; the Salt March dates and numbers; "sulabhāḥ puruṣā rājan" (Udyoga 5.37.14, also Rāmāyaṇa 3.37.2 and 6.16.21); "na sā sabhā" (Udyoga 5.35).
+
+Everything else below has not been checked against a source.
+
 ---
 
 ## A. Check first: quoted Sanskrit, dates, numbers

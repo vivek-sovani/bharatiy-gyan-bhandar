@@ -58,7 +58,7 @@ export const PURANAS_DETAILS: Record<string, PuranaDetails> = {
       deva: 'सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥',
       translit: 'sarvamaṅgalamāṅgalye śive sarvārthasādhike |\nśaraṇye tryambake gauri nārāyaṇi namo\'stu te ||',
       trans: 'सर्व मंगलांतले मांगल्य, सर्व इच्छा पूर्ण करणारी, सर्वांचा आश्रय, त्रिनेत्री गौरी, हे नारायणी, तुला नमस्कार असो.',
-      cite: 'देवी महात्म्य · ११.३ (मार्कंडेय पुराण)',
+      cite: 'देवी माहात्म्य · ११.१० (मार्कंडेय पुराण)',
     },
   },
   shaiva: {
@@ -88,7 +88,7 @@ export const PURANAS_DETAILS: Record<string, PuranaDetails> = {
       deva: 'नमः शिवाय शान्ताय कारणत्रयहेतवे ।\nनिवेदयामि चात्मानं त्वं गतिः परमेश्वर ॥',
       translit: 'namaḥ śivāya śāntāya kāraṇatrayahetave |\nnivedayāmi cātmānaṃ tvaṃ gatiḥ parameśvara ||',
       trans: 'शांत, तिन्ही कारणांचेही कारण असलेल्या शिवाला नमस्कार. मी स्वतःला तुझ्या स्वाधीन करतो. हे परमेश्वरा, तूच माझा आश्रय.',
-      cite: 'शिव पुराण · रुद्रसंहिता २.१',
+      cite: 'पारंपरिक शिवप्रार्थना, कालिकापुराणातही आढळते',
     },
   }
 };

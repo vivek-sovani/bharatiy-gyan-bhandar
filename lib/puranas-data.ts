@@ -87,7 +87,7 @@ export const PURANAS_DETAILS: Record<string, PuranaDetails> = {
       deva: 'सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥',
       translit: 'sarvamaṅgalamāṅgalye śive sarvārthasādhike |\nśaraṇye tryambake gauri nārāyaṇi namo\'stu te ||',
       trans: 'You who are the blessing in every blessing, who grant every wish, our shelter, three-eyed Gaurī: Nārāyaṇī, I bow to you.',
-      cite: 'Devī Māhātmya · 11.3 (Mārkaṇḍeya Purāṇa)',
+      cite: 'Devī Māhātmya · 11.10 (Mārkaṇḍeya Purāṇa)',
     },
   },
   shaiva: {
@@ -117,7 +117,7 @@ export const PURANAS_DETAILS: Record<string, PuranaDetails> = {
       deva: 'नमः शिवाय शान्ताय कारणत्रयहेतवे ।\nनिवेदयामि चात्मानं त्वं गतिः परमेश्वर ॥',
       translit: 'namaḥ śivāya śāntāya kāraṇatrayahetave |\nnivedayāmi cātmānaṃ tvaṃ gatiḥ parameśvara ||',
       trans: 'I bow to Śiva, the peaceful one, the cause of the three causes. I give myself to you. You, highest Lord, are my refuge.',
-      cite: 'Śiva Purāṇa · Rudrasaṃhitā 2.1',
+      cite: 'Traditional prayer to Śiva, also in the Kālikā Purāṇa',
     },
   }
 };

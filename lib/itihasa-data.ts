@@ -94,7 +94,7 @@ export const ITIHASA_DETAILS: Record<string, ItihasaDetails> = {
       deva: 'धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ ।\nयदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित् ॥',
       translit: 'dharme cārthe ca kāme ca mokṣe ca bharatarṣabha |\nyadihāsti tadanyatra yannehāsti na tatkvacit ||',
       trans: 'On dharma, artha, kāma and mokṣa, best of the Bharatas: what is here may be found elsewhere. What isn’t here is nowhere.',
-      cite: 'Mahābhārata · Ādi Parva 62.53',
+      cite: 'Mahābhārata · Ādi Parva 56.33 (critical edition)',
     },
   }
 };
