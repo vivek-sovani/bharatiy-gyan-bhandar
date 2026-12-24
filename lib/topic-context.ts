@@ -11053,21 +11053,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'gita/bhakti': {
     hook: 'No gold, no goat, no priest. A leaf will do.',
+    intro: {
+      title: 'What gift pleases God?',
+      paras: [
+        'When we give somebody a present, we wonder whether it is large enough and whether it is expensive enough. But a small child brings a leaf from the street, and the mother keeps it for years. It is not the leaf that has the value.',
+        'The bhakti-yoga of the Gītā says the same. A leaf, a flower, a fruit or a little water is enough. Kṛṣṇa says that he accepts whatever is given with love.',
+        'This one sentence brought the poor very close to God. It requires no gold, no priest and no great sacrifice.',
+      ],
+    },
     story: [
-      { figure: 'garland', label: 'The problem', title: 'Expensive gods', body: 'Great sacrifices cost a great deal. Who had no cattle and no money stood outside.' },
-      { figure: 'drop', label: 'The people', title: 'Someone listens', body: 'In the Gītā the divine isn’t only a principle. It has a voice, a name, a friend’s face.' },
-      { figure: 'names', label: 'The new idea', title: 'It depends on the heart', body: '“Whoever offers me with devotion a leaf, a flower, a fruit, water, that gift of love I accept” (9.26).' },
-      { figure: 'routes', label: 'What happened next', title: 'The song spreads', body: 'Poets took this thought into Tamil, Marathi, Hindi, Bengali. In kīrtan and vārī it’s alive to this day.' },
+      { figure: 'garland', label: 'The problem', title: 'Expensive gods', body: 'For a great sacrifice people needed cows, ghee, gold and many priests. Those who had none of these stood outside and watched. They must have wondered whether God belongs only to the rich.' },
+      { figure: 'drop', label: 'The people', title: 'Someone listens', body: 'In the Gītā the divine does not remain a distant principle. Kṛṣṇa speaks, explains and stays at Arjuna’s side like a friend. We can therefore do more than understand him. We can love him as well. And when we talk to someone we love, it does not matter if we do not know Sanskrit.' },
+      { figure: 'names', label: 'The new idea', title: 'It depends on the heart', body: 'A leaf, a flower, a fruit and water: Kṛṣṇa chose things that anybody can find, even someone who lives in the forest or on the street. What, then, makes the difference? It is what we feel in our heart when we give.' },
+      { figure: 'routes', label: 'What happened next', title: 'The song spreads', body: 'The thought did not remain in the Gītā. The Āḻvārs sang it in Tamil, the sants in Marathi, and other poets in Hindi and Bengali. When hundreds of thousands of people walk in the vārī to Pandharpur today, the flag on their shoulder and the song on their lips are their gift.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 1, headline: 'Hardly about kings', points: [{ text: 'Here nobody needs an army. In 9.33 royal sages are named only as devotees.', evidence: 'debated' }] },
-      { id: 'economic', label: 'Economy', weight: 1, headline: 'The gift of the poor', points: [{ text: 'A leaf costs nothing. That turns the scale of value around.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 3, headline: 'The door opens', points: [{ text: '“Even if someone very wicked worships me …” (9.30). Those long shut out can come.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Little theory', points: [{ text: 'Knowledge matters, but trust comes first here.', evidence: 'debated' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'From fire to a person', points: [{ text: 'The gift no longer goes into the fire only, but to someone who loves in return.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'Carried by languages', points: [{ text: 'The Gītā is in Sanskrit. It was the songs in the regional languages that brought the idea into every village.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Hardly about kings', prose: ['Kings and armies are not important in this part of the Gītā. Royal sages are mentioned, but only as devotees.', 'It means that there is no separate queue for kings before God. When we see the VIP queues in some temples today, we want to read this sentence again.'], points: [{ text: 'Here nobody needs an army. In 9.33 royal sages are named only as devotees.', evidence: 'debated' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'The gift of the poor', prose: ['A leaf costs nothing. The measure of what is great and what is small is therefore changed.', 'It is easy for those who have much to give a little. If someone who has nothing gives a leaf, it may be everything they have.'], points: [{ text: 'A leaf costs nothing. That turns the scale of value around.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'The door opens', prose: ['Kṛṣṇa says that even a person who has behaved very badly should be regarded as good, if that person begins to worship with a sincere heart.', 'The door is thus closed to nobody for ever. This was a great comfort to people whom society had kept at a distance.'], points: [{ text: '“Even if someone very wicked worships me …” (9.30). Those long shut out can come.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Little theory', prose: ['There is no long philosophical discussion here. Knowledge is important, but the beginning is trust.', 'When we learn to swim, we first have to trust the water. How to move our arms and legs we learn afterwards. It is similar with devotion.'], points: [{ text: 'Knowledge matters, but trust comes first here.', evidence: 'debated' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'From fire to a person', prose: ['Earlier a gift was placed in the fire. Now it is given to someone who loves us in return.', 'We do the same when we place a flower before the gods at home. The rite is small, but the change behind it was very great.'], points: [{ text: 'The gift no longer goes into the fire only, but to someone who loves in return.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Carried by languages', prose: ['The Gītā is in Sanskrit, and not everybody knew this language. It was the songs in the languages of the people that carried its thought from village to village.', 'Jñāneśvar brought it into Marathi. In this way the meaning of the Gītā came to the lips of people who worked in the fields.'], points: [{ text: 'The Gītā is in Sanskrit. It was the songs in the regional languages that brought the idea into every village.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Rituals for the well-to-do', 'A longing for closeness', 'People who weren’t allowed in'], idea: 'It isn’t what you give, but how', changed: ['Devotion as a path of its own', 'Songs in the mother tongue', 'Pilgrimages like the vārī'] },
+    chain: {
+      text: 'Sacrifices were for the rich, people longed to be close to God, and many were kept outside the door. The thought that came out of this was that it does not matter what we give but how we give it. Does devotion consist only in worship? When the Gītā describes a devotee, it says very little about ritual. Do not hate anyone, it says, be friendly to all, and do not cause distress to others. Many people call devotion the easy path. But try to spend a whole day today without hating anybody, and you will find out how difficult it is.', pressures: ['Rituals for the well-to-do', 'A longing for closeness', 'People who weren’t allowed in'], idea: 'It isn’t what you give, but how', changed: ['Devotion as a path of its own', 'Songs in the mother tongue', 'Pilgrimages like the vārī'] },
     timeline: {
       title: 'From one verse to a movement', note: 'The date of the text is an estimate.', range: [-400, 1950],
       lives: [
@@ -11100,21 +11109,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'gita/jnana': {
     hook: 'Today you were lazy, then hectic, then calm. So which one of them is you?',
+    intro: {
+      title: 'Am I the same person in the morning and in the evening?',
+      paras: [
+        'In the morning you did not feel like getting up. In the afternoon you were in a rush and a little irritable. In the evening you were calm. Which of these is really you?',
+        'The path of knowledge in the Gītā gives an unexpected answer. It says that none of them is. All these states were changing, while the one who watched them change remained the same.',
+        'Clouds come and go in the sky, but we do not think that the clouds are the sky. When it comes to our own mind, however, we make this mistake every day.',
+      ],
+    },
     story: [
-      { figure: 'senses', label: 'The problem', title: 'Always someone else', body: 'Moods come and go. In the morning one thing, in the evening another. And every time we say: that’s me.' },
-      { figure: 'strata', label: 'The people', title: 'A field and one who knows it', body: 'The body with its moods is a field, says the Gītā. And someone knows this field (13.1).' },
-      { figure: 'eclipse', label: 'The new idea', title: 'Three ropes', body: 'Everything in nature is twisted from three strands: heaviness, drive, clarity. They tie us, even the third.' },
-      { figure: 'mirror', label: 'What happened next', title: 'See, and don’t run after it', body: 'Whoever sees “these are only the strands at work” isn’t torn along. One still acts, laughs, weeps. But one knows who is watching.' },
+      { figure: 'senses', label: 'The problem', title: 'Always someone else', body: 'When anger comes, we say, “I am angry.” When boredom comes, we say, “I am bored.” Each time we give our own name to the feeling. But when the feeling has gone, we are still there. How, then, can the feeling be me?' },
+      { figure: 'strata', label: 'The people', title: 'A field and one who knows it', body: 'The Gītā gives a simple picture. The body and its feelings are a field, and the one who knows the field is somebody else. The Gītā calls this one the kṣetrajña, the knower of the field. Sometimes there is a good crop, sometimes weeds spread, and sometimes it rains. The farmer sees all this but does not believe that he is the field.' },
+      { figure: 'eclipse', label: 'The new idea', title: 'Three ropes', body: 'The Gītā then speaks of three ropes: sattva, rajas and tamas. Sattva is clarity, rajas is restlessness, and tamas is heaviness. Everything in the world is woven from these three. It is surprising that even sattva binds us. The pride of thinking “How calm I am!” is a rope as well.' },
+      { figure: 'mirror', label: 'What happened next', title: 'See, and don’t run after it', body: 'Does a person who has understood this turn into stone? No. Such a person works, laughs and weeps. But when anger comes, they notice inwardly that rajas is at work. Because of this moment of distance they do not run after the anger. This is where freedom begins.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 1, headline: 'Kings play no part', points: [{ text: 'Nobody can conquer this knowledge.', evidence: 'debated' }] },
-      { id: 'economic', label: 'Economy', weight: 1, headline: 'A treasure of another kind', points: [{ text: '“There is no purifier here like knowledge” (4.38).', evidence: 'debated' }] },
-      { id: 'social', label: 'Society', weight: 2, headline: 'Equal eyes', points: [{ text: 'The wise see the same in a learned brahmin, a cow, an elephant, a dog and an outcaste (5.18). A great sentence that everyday life long ignored.', evidence: 'inferred' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Sāṅkhya as a toolbox', points: [{ text: 'Nature and spirit, the three guṇas: the model comes from there.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Study with a teacher', points: [{ text: '“Learn it by bowing, by asking, by serving” (4.34). Asking is expressly included.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'A picture from farming', points: [{ text: 'Field and knower of the field: everybody who has ploughed understands it.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Kings play no part', prose: ['A king can conquer land, but he cannot conquer this knowledge. It cannot be bought either.', 'This is why our old books so often tell of great kings who went to a sage and sat down on the ground before him.'], points: [{ text: 'Nobody can conquer this knowledge.', evidence: 'debated' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'A treasure of another kind', prose: ['“There is nothing that purifies like knowledge,” says the Gītā.', 'When we share money, it becomes less. When we share knowledge, it grows. Nobody can steal it, and no tax is charged on it.'], points: [{ text: '“There is no purifier here like knowledge” (4.38).', evidence: 'debated' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Equal eyes', prose: ['The fifth chapter says that the wise look with the same eyes at a learned Brahmin, a cow, an elephant, a dog and an outcaste.', 'This is a very great sentence. But in real life society failed to follow it for centuries. It is easy to read a book and hard to live by it.'], points: [{ text: 'The wise see the same in a learned brahmin, a cow, an elephant, a dog and an outcaste (5.18). A great sentence that everyday life long ignored.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Sāṅkhya as a toolbox', prose: ['The ideas of nature, spirit and the three guṇas come from the Sāṅkhya school. The Gītā took them up and showed how they can be used in daily life.', 'We still call a person or a meal “sāttvik”. When we speak in this way, we are using a psychology that is two thousand years old without noticing it.'], points: [{ text: 'Nature and spirit, the three guṇas: the model comes from there.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Study with a teacher', prose: ['How do we gain knowledge? The Gītā says that we gain it by being humble, by asking questions and by serving.', 'Asking is mentioned expressly. To accept something with closed eyes is not the same as learning. Humility and questions can go together.'], points: [{ text: '“Learn it by bowing, by asking, by serving” (4.34). Asking is expressly included.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'A picture from farming', prose: ['The picture of a field and the farmer who knows it is clear at once to anyone from a village.', 'Those who have sown know that the rain is not in their hands. But it is in their hands to look after the field.'], points: [{ text: 'Field and knower of the field: everybody who has ploughed understands it.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['Moods that sweep us along', 'Sāṅkhya’s teaching of nature and spirit', 'The Upaniṣads’ question: who am I?'], idea: 'What you can observe isn’t you', changed: ['The witness as a picture for the self', 'Three guṇas in everyday language: sāttvik, rājasik, tāmasik', 'The base of Śaṅkara’s reading'] },
+    chain: {
+      text: 'Feelings were sweeping people along, Sāṅkhya had described the qualities of nature, and the Upaniṣads had asked “Who am I?” From this came a simple sentence. What I can observe is not me. Is tamas then simply bad? No. Without it we could not fall asleep. All three qualities are needed in nature, but there is trouble when they begin to drive us. The next time you become angry, do not say “I am angry”. Try to say “Anger has come into my mind”. The sentence changes only a little, but there is much more room within.', pressures: ['Moods that sweep us along', 'Sāṅkhya’s teaching of nature and spirit', 'The Upaniṣads’ question: who am I?'], idea: 'What you can observe isn’t you', changed: ['The witness as a picture for the self', 'Three guṇas in everyday language: sāttvik, rājasik, tāmasik', 'The base of Śaṅkara’s reading'] },
     timeline: {
       title: 'Knowing the knower', note: 'The date of the text is an estimate.', range: [-400, 1950],
       lives: [
@@ -11147,21 +11165,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'gita/vishvarupa': {
     hook: 'He only wanted to see who his friend really was. Then the sky was full of faces.',
+    intro: {
+      title: 'What if you could see who your friend really is?',
+      paras: [
+        'We have known a friend for many years. We eat together, we play together, and we joke with each other. Then one day we learn that this friend is far greater than we had believed. How would that feel?',
+        'In the eleventh chapter of the Gītā this happens to Arjuna. Kṛṣṇa, his charioteer and friend, shows him his universal form.',
+        'The scene is beautiful, and it is terrifying as well. The Gītā does not show only the gentle form of God. It shows together the one who creates everything and the one who swallows everything.',
+      ],
+    },
     story: [
-      { figure: 'senses', label: 'The problem', title: 'Hearing isn’t enough', body: 'For ten chapters Arjuna has listened. Now he wants to see.' },
-      { figure: 'eclipse', label: 'The people', title: 'More than eyes can take', body: 'In one body he sees everything that is: worlds, gods, animals, his own family.' },
-      { figure: 'fish', label: 'The new idea', title: 'The other side', body: 'And then the mouths. The warriors he fears for go into them, one after another. “I am Time, grown old to destroy the world” (11.32).' },
-      { figure: 'court', label: 'What happened next', title: 'Back to the friend', body: 'He can’t bear it. Kṛṣṇa takes on his gentle form again, and comforts him. The greatest vision ends with a kindness.' },
+      { figure: 'senses', label: 'The problem', title: 'Hearing isn’t enough', body: 'Arjuna had listened for ten chapters. Kṛṣṇa had told him that everything comes from him. Arjuna was convinced, but hearing is one thing and seeing is another. He said, “If you think that I am able to see it, then show me.” How humbly he asked!' },
+      { figure: 'eclipse', label: 'The people', title: 'More than eyes can take', body: 'Ordinary eyes could not see it, and so Kṛṣṇa gave him divine sight. Arjuna then saw the whole universe in a single body, with countless mouths and countless eyes, gods, animals and all the worlds. If a thousand suns rose in the sky at once, their light might be like this.' },
+      { figure: 'fish', label: 'The new idea', title: 'The other side', body: 'But then he saw the other side. The warriors of both armies were rushing into those terrible mouths, like moths that fly into a flame. Trembling, Arjuna asked, “Who are you?” The answer was, “I am Time, the destroyer of the world.”' },
+      { figure: 'court', label: 'What happened next', title: 'Back to the friend', body: 'Arjuna could not bear it. He remembered that he had been calling him “Hey Kṛṣṇa, hey friend”. He asked forgiveness for the jokes that he had made during meals and games. Then Kṛṣṇa became the friend he knew once more, and he comforted him. The greatest of visions ends with a loving gesture.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 2, headline: 'What’s done is done', points: [{ text: '“Be merely the instrument” (11.33). A sentence that can comfort, and that can be misused.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Economy', weight: 1, headline: 'Nothing to be bought', points: [{ text: 'Neither gifts nor rituals show this form (11.48).', evidence: 'debated' }] },
-      { id: 'social', label: 'Society', weight: 1, headline: 'A friend, not only a lord', points: [{ text: 'Arjuna apologises for jokes at meals and at play.', evidence: 'debated' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Time as a power', points: [{ text: 'Not a god kills here, but Time, in which everything passes.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Roots in the Veda', points: [{ text: 'The Puruṣa of Ṛgveda 10.90 has a thousand heads and eyes as well.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'In stone and paint', points: [{ text: 'Sculptors tried it from Gupta times on. Changu Narayan in Nepal has a famous relief.', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 2, headline: 'What’s done is done', prose: ['Kṛṣṇa tells Arjuna to be merely an instrument. This sentence gives courage to somebody who carries a very heavy burden.', 'But the same sentence is dangerous in the wrong hands. Nobody should escape responsibility by saying “I was only an instrument”.'], points: [{ text: '“Be merely the instrument” (11.33). A sentence that can comfort, and that can be misused.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Nothing to be bought', prose: ['Kṛṣṇa says that this form cannot be seen through gifts, sacrifices or even the study of the Vedas.', 'He then says that it can be seen only through undivided devotion. Its price is therefore not money but love.'], points: [{ text: 'Neither gifts nor rituals show this form (11.48).', evidence: 'debated' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'A friend, not only a lord', prose: ['Arjuna is frightened, but the first thing that he remembers is their friendship. He says that they used to eat and rest together.', 'This shows that God and devotee need not be only master and servant. They can also be friends.'], points: [{ text: 'Arjuna apologises for jokes at meals and at play.', evidence: 'debated' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'Time as a power', prose: ['It is not a demon that destroys here. It is Time. Kings, kingdoms and even mountains cannot withstand it.', 'Science also tells us that even the stars will go out one day. The Gītā placed this thought before our eyes in a terrible picture.'], points: [{ text: 'Not a god kills here, but Time, in which everything passes.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Roots in the Veda', prose: ['The Puruṣa hymn of the Ṛgveda describes a being with a thousand heads and a thousand eyes. The roots of the universal form reach back to it.', 'The Gītā placed this old picture in a story about a friend. In this way the idea of the universe was connected with human feeling.'], points: [{ text: 'The Puruṣa of Ṛgveda 10.90 has a thousand heads and eyes as well.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'In stone and paint', prose: ['How can such an immense form be carved in stone? Sculptors have tried it since the Gupta period. They showed many heads and many arms on one body.', 'There is a famous relief of it in the temple of Changu Narayan in Nepal. It is a bold attempt to fit the universe into a small stone.'], points: [{ text: 'Sculptors tried it from Gupta times on. Changu Narayan in Nepal has a famous relief.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['The Vedic Puruṣa with a thousand heads', 'A pupil who wants to see', 'A war that can no longer be stopped'], idea: 'Show the divine whole: tender and terrible at once', changed: ['A model for art from India to Java', 'Time as a form of God', 'An image that even went into modern physics'] },
+    chain: {
+      text: 'There was the Puruṣa of the Veda with a thousand eyes, there was a pupil who wanted to see, and there was a war that could no longer be stopped. Out of this came a picture of God in which tenderness and terror are both present. The scientist Oppenheimer said later that this verse had come to his mind when the first atomic bomb was tested in 1945. Human beings had gained so much power that he thought of Time in the Gītā. Look at the sky tonight, where stars are born and also die. Then look at the friend who is standing beside you. The Gītā saw both of these in a single form.', pressures: ['The Vedic Puruṣa with a thousand heads', 'A pupil who wants to see', 'A war that can no longer be stopped'], idea: 'Show the divine whole: tender and terrible at once', changed: ['A model for art from India to Java', 'Time as a form of God', 'An image that even went into modern physics'] },
     timeline: {
       title: 'A vision and its echo', note: 'Dates are estimates.', range: [-1500, 1970],
       lives: [
@@ -11194,21 +11221,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'subhashita': {
     hook: 'Four lines that fit into a pocket, and that people still pull out after a thousand years.',
+    intro: {
+      title: 'Can advice from a thousand years ago still help us?',
+      paras: [
+        'A grandmother says a single line in passing, and the whole quarrel comes to an end. Even she does not know who wrote the line. But she remembers it at exactly the right moment.',
+        'Subhāṣita means “well said”. Four lines contain a complete experience. They are easy to learn by heart and hard to forget.',
+        'There are thousands of such verses in Sanskrit. Some make us laugh, some sting, and some stay with us all our lives.',
+      ],
+    },
     story: [
-      { figure: 'pen', label: 'The problem', title: 'Who reads thick books?', body: 'Few people owned manuscripts. What had to be passed on had to fit in the head.' },
-      { figure: 'court', label: 'The people', title: 'The court enjoys a contest', body: 'A good verse at the right moment brought fame, sometimes gold. So poets filed away at every syllable.' },
-      { figure: 'names', label: 'The new idea', title: 'One picture is enough', body: 'A crow and a cuckoo, a tree full of fruit. You laugh or nod, and only then notice that you’ve learnt something.' },
-      { figure: 'garland', label: 'What happened next', title: 'Whose verse is this?', body: 'Often nobody knows. The verses wander from book to book. Collectors gathered thousands of them.' },
+      { figure: 'pen', label: 'The problem', title: 'Who reads thick books?', body: 'In the old days books were written by hand, and very few people owned them. Where, then, could knowledge be kept? It was kept in the head. And if something is to remain in the head, it must be short, pleasant and rhythmical. Experience was therefore put into verse.' },
+      { figure: 'court', label: 'The people', title: 'The court enjoys a contest', body: 'Poets competed at the royal courts. A person who recited the right verse at the right moment became famous and sometimes received gold. The poets therefore worked hard on every syllable. There should not be one word too many or one too few.' },
+      { figure: 'names', label: 'The new idea', title: 'One picture is enough', body: 'Subhāṣitas do not preach. They show a picture. The crow is black, and the cuckoo is black. What is the difference between them? When spring comes, we find out! We laugh, and then we realise that this is about people.' },
+      { figure: 'garland', label: 'What happened next', title: 'Whose verse is this?', body: 'Nobody knows who composed many of these verses. They wandered from book to book and from village to village. Some lovers of poetry collected thousands of them. To leave behind something so beautiful without leaving one’s name is a subhāṣita in itself.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 2, headline: 'Advice for princes', points: [{ text: 'Many verses were meant for those who rule, and they say things one wouldn’t say to a king directly.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 1, headline: 'Money, seen soberly', points: [{ text: 'Poverty and wealth are constant topics: “All virtues cling to gold,” mocks Bhartṛhari.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 3, headline: 'For home and school', points: [{ text: 'Children learnt grammar and manners with the same verse. Some verses on women and caste are hard to read today.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'A trick of memory', points: [{ text: 'Metre and picture hold the thought together. Whoever forgets one word can hear the gap.', evidence: 'inferred' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little ritual', points: [{ text: 'They are about life here: friends, anger, death, a good word.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 1, headline: 'Trees and birds as teachers', points: [{ text: 'The pictures come from the garden, the river, the market.', evidence: 'debated' }] },
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Advice for princes', prose: ['Many of the verses were meant for kings. It was dangerous to tell a king directly that he was wrong.', 'Poets therefore told him about a lion or a tree. The king understood, and the poet remained safe. It was the art of telling the truth with a smile.'], points: [{ text: 'Many verses were meant for those who rule, and they say things one wouldn’t say to a king directly.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Money, seen soberly', prose: ['Poverty and money are favourite subjects of these verses. “All virtues cling to gold,” mocks Bhartṛhari.', 'When people have money, others begin to find them clever, handsome and of good family. Is this not just as true today?'], points: [{ text: 'Poverty and wealth are constant topics: “All virtues cling to gold,” mocks Bhartṛhari.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'For home and school', prose: ['Children learnt grammar and good conduct from the same verse. Subhāṣitas are still learnt by heart in schools.', 'But not all of them are good. Some verses about women and caste are painful to read today. A verse does not become right because it is old.'], points: [{ text: 'Children learnt grammar and manners with the same verse. Some verses on women and caste are hard to read today.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'A trick of memory', prose: ['Rhythm and picture help us to remember a verse. If we forget a word, the rhythm is broken, and we notice the mistake at once.', 'Advertising songs stay in our heads for the same reason. The subhāṣitas used this trick for good things.'], points: [{ text: 'Metre and picture hold the thought together. Whoever forgets one word can hear the gap.', evidence: 'inferred' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little ritual', prose: ['They speak less about gods and sacrifices than about friends, anger, death and kind words.', 'People of any religion can therefore read them. Their subject is the human being in daily life.'], points: [{ text: 'They are about life here: friends, anger, death, a good word.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Trees and birds as teachers', prose: ['Trees bend when they bear fruit. Rivers do not drink their own water. Such pictures come from the garden, the river and the market.', 'We do not have to go far to find a teacher. If we look out of the window, there may be a tree that is ready to teach us.'], points: [{ text: 'The pictures come from the garden, the river, the market.', evidence: 'debated' }] },
     ],
-    chain: { pressures: ['Expensive manuscripts', 'A court that loves wit', 'Everyday questions'], idea: 'Put a whole experience into one verse', changed: ['Large anthologies', 'Verses in the schoolroom to this day', 'Mottos, even in Parliament House'] },
+    chain: {
+      text: 'Books were expensive, the courts loved brilliant words, and people wanted answers to everyday questions. As a result a whole experience came to fit into four lines. Are subhāṣitas always true? No. One of them tells us to trust, and another tells us not to trust too quickly. True wisdom lies in knowing which one to remember at which time. You may be surprised to hear that in the Hitopadeśa the beautiful sentence “The whole earth is one family” is spoken by a cunning jackal. Learn one subhāṣita by heart today. You cannot say now when it will be useful, but one day it will suddenly come to your mind.', pressures: ['Expensive manuscripts', 'A court that loves wit', 'Everyday questions'], idea: 'Put a whole experience into one verse', changed: ['Large anthologies', 'Verses in the schoolroom to this day', 'Mottos, even in Parliament House'] },
     timeline: {
       title: 'Verses that wander', note: 'Dates are rough.', range: [-300, 1970],
       lives: [
@@ -11241,21 +11277,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'subhashita/bhartrihari': {
     hook: 'One man, three times a hundred verses: how to live wisely, how to love, and how to let go of it all.',
+    intro: {
+      title: 'Do we enjoy our pleasures, or do they consume us?',
+      paras: [
+        '“We have not enjoyed pleasures. Pleasures have consumed us. Time has not passed. It is we who have passed.” These are verses to be read on the day after a birthday.',
+        'They were written by the poet Bhartṛhari. He composed three collections of about a hundred verses each: on wise conduct, on love, and on letting go.',
+        'The first is about how to live in the world, the second is about love, and the third is about the longing to leave everything. One person wrote all three with the same sincerity, and this is why we feel close to him.',
+      ],
+    },
     story: [
-      { figure: 'aims', label: 'The problem', title: 'At court', body: 'He knows the powerful: today friendly, tomorrow ice-cold. One verse says it’s easier to pull a jewel from a crocodile’s jaws than to convince a fool.' },
-      { figure: 'court', label: 'The people', title: 'In love', body: 'A hundred verses praise the beauty of women, of spring, of moonlit nights. And in between already the thought: how short it is.' },
-      { figure: 'seed', label: 'The new idea', title: 'And then?', body: '“We have not enjoyed pleasures, pleasures have enjoyed us. Time has not passed, we have passed” (Vairāgya-śataka).' },
-      { figure: 'margin', label: 'What happened next', title: 'Loved and left', body: 'Legend says he went to the monastery seven times and came back seven times. A person you’d like to meet.' },
+      { figure: 'aims', label: 'The problem', title: 'At court', body: 'He had observed the people at court from close by. Those who speak sweetly today do not even greet us tomorrow. He says that we may pull a jewel from the jaws of a crocodile, and we may even press oil out of sand. But we can never change the mind of a stubborn fool! We all think of somebody at once.' },
+      { figure: 'court', label: 'The people', title: 'In love', body: 'In the second collection the same poet appears to be deeply in love. He writes with delight about the breeze of spring, moonlit nights and the laughter of a loved one. But in between there comes a line that reminds us how short all this is.' },
+      { figure: 'seed', label: 'The new idea', title: 'And then?', body: 'Then comes the third collection. “Our craving has not grown old. It is we who have grown old,” he says. These verses are like the words that we say to ourselves in front of the mirror. He does not preach to anybody. He quietly admits something.' },
+      { figure: 'margin', label: 'What happened next', title: 'Loved and left', body: 'There is a legend about him. Seven times he entered a monastery, and seven times he returned to the world. The attraction of the world was real, and so was the longing for peace. Whether this is true or not, we would certainly have liked to meet such a person.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'Proud before kings', points: [{ text: '“You are a king, but we too are high”: again and again the poet refuses to bow.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Economy', weight: 2, headline: 'The rich and their hangers-on', points: [{ text: 'He looks closely at what money does to people.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 2, headline: 'A life in three stages', points: [{ text: 'Worldly wisdom, love, renunciation. People see their own path in it.', evidence: 'debated' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Perhaps also a philosopher', points: [{ text: 'The author of the Vākyapadīya bears the same name. Whether they are one person is open.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A forest and a stone', points: [{ text: 'He longs for a stone by the Gaṅgā, a tree, and quiet.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 1, headline: 'Ujjain in the legends', points: [{ text: 'Tradition makes him king there. Caves near the city bear his name.', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Proud before kings', prose: ['“You may be a king, but we too are great through our knowledge,” he tells a ruler.', 'He had to go to court for his living, but he refused to bow his head. Artists today will recognise this struggle.'], points: [{ text: '“You are a king, but we too are high”: again and again the poet refuses to bow.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'The rich and their hangers-on', prose: ['He observed closely how people gather around a person who has money and how they leave when it has gone.', 'He says that money can go three ways. It can be given away, enjoyed or lost. For those who neither give nor enjoy, only the third way remains.'], points: [{ text: 'He looks closely at what money does to people.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'A life in three stages', prose: ['Worldly wisdom, love and renunciation: many people recognise three stages of their own life in these.', 'But some of the things that he says about women offend us today. When we read them, we should remember that they express the view of a man of his time.'], points: [{ text: 'Worldly wisdom, love, renunciation. People see their own path in it.', evidence: 'debated' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Perhaps also a philosopher', prose: ['The author of the Vākyapadīya, a great work on the philosophy of language, was also called Bhartṛhari.', 'Nobody knows for certain whether the two were the same person. If they were, he was a master both of love poetry and of grammar.'], points: [{ text: 'The author of the Vākyapadīya bears the same name. Whether they are one person is open.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A forest and a stone', prose: ['A stone on the bank of the Gaṅgā, the shade of a tree, and peace of mind were all he wanted.', 'There are no great rituals in his renunciation. It is the simple wish to leave the crowd and breathe.'], points: [{ text: 'He longs for a stone by the Gaṅgā, a tree, and quiet.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Ujjain in the legends', prose: ['Legend says that he was the king of Ujjain. Caves near the city are still called the caves of Bhartṛhari.', 'There is no proof that he really lived there. But in that quiet place near the river Shipra it is pleasant to read his verses.'], points: [{ text: 'Tradition makes him king there. Caves near the city bear his name.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['Life at the whims of the powerful', 'Love that doesn’t last', 'A longing for quiet'], idea: 'Look at life three times, and lie in none of them', changed: ['The model of the “hundred verses”', 'Verses that nearly every Sanskrit pupil knows', 'Among the first Sanskrit poetry printed in Europe'] },
+    chain: {
+      text: 'He lived at the mercy of powerful people, love did not last, and his mind wanted peace. Bhartṛhari did not hide any of this. He looked at life three times, and each time he wrote the truth. His verses reached the Dutch language as early as 1651, long before the Gītā was translated in Europe. Ask yourself today in which of his three collections you are living at the moment. Is it wisdom, love or letting go? Most of us will find that all three come and go within a single day.', pressures: ['Life at the whims of the powerful', 'Love that doesn’t last', 'A longing for quiet'], idea: 'Look at life three times, and lie in none of them', changed: ['The model of the “hundred verses”', 'Verses that nearly every Sanskrit pupil knows', 'Among the first Sanskrit poetry printed in Europe'] },
     timeline: {
       title: 'From Ujjain to Leiden', note: 'Bhartṛhari’s dates are uncertain.', range: [300, 1970],
       lives: [
@@ -11286,21 +11331,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'subhashita/chanakya': {
     hook: 'Everybody quotes Cāṇakya. Much of it he probably never said.',
+    intro: {
+      title: 'Did Cāṇakya really say that?',
+      paras: [
+        'When we open our phone in the morning, somebody has sent us a saying of Cāṇakya, with his picture below it. We send it on, but we do not ask one question. Where did he say this?',
+        'The Cāṇakya-nīti is a small and very popular collection of maxims. It gives precise advice about friends, money, family and enemies.',
+        'But it is unlikely that Candragupta’s minister wrote all of its verses. Why, then, are they told in his name? This is an amusing story in itself.',
+      ],
+    },
     story: [
-      { figure: 'masks', label: 'The problem', title: 'A famous name', body: 'He is said to have toppled the Nandas and made Candragupta king. Who wouldn’t listen to such a man?' },
-      { figure: 'names', label: 'The people', title: 'A collection grows', body: 'Over the centuries short, sharp verses were gathered under his name: about friends, money, marriage, enemies.' },
-      { figure: 'fable', label: 'The new idea', title: 'A teacher for the household', body: 'Not only for ministers. Whoever has children, neighbours and debts finds something here.' },
-      { figure: 'pen', label: 'What happened next', title: 'From palm leaf to phone', body: 'Today “Cāṇakya says …” circulates on every phone. It’s worth asking: does he really?' },
+      { figure: 'masks', label: 'The problem', title: 'A famous name', body: 'Everybody knew the story of Cāṇakya. King Nanda insulted him, and he untied his hair and took a vow. Then he trained a young man and made him emperor. Who would not like to listen to the advice of someone who had overthrown a kingdom?' },
+      { figure: 'names', label: 'The people', title: 'A collection grows', body: 'During the following centuries many short, sharp verses were composed. In some cases nobody knew the author. People then placed them under the name of Cāṇakya. Advice gains weight when a great name is attached to it.' },
+      { figure: 'fable', label: 'The new idea', title: 'A teacher for the household', body: 'The collection is not only for ministers. It tells us how to bring up children, whom to trust, when to save money, and how to keep away from a bad neighbour. Anyone who has to run a home will find something useful in it.' },
+      { figure: 'pen', label: 'What happened next', title: 'From palm leaf to phone', body: 'From palm leaves the verses came into printed books, and from there onto our phones. But on the way new sentences were mixed in. Many sayings that circulate today under his name cannot be found in any edition. We should use the cleverness for which he is famous right here. Check first, and then believe.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'A minister’s halo', points: [{ text: 'The verses live on the fame of the kingmaker.', evidence: 'inferred' }] },
-      { id: 'economic', label: 'Economy', weight: 2, headline: 'Save for bad times', points: [{ text: '“Keep money for an emergency” (1.6) is among the first pieces of advice.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 3, headline: 'A mirror of its time', points: [{ text: 'Some verses about women and lower castes are harsh. They show the views of their time, and we don’t have to share them.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Experience, not proof', points: [{ text: 'Nothing is derived here. It’s watched, compared, and put in a nutshell.', evidence: 'inferred' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little about gods', points: [{ text: 'Charity and truth are praised, but the tone stays practical.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 1, headline: 'Where is a good place to live?', points: [{ text: 'Where there’s respect, work, friends and learning (1.8). Elsewhere, don’t stay a single day!', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A minister’s halo', prose: ['These verses were respected because of the fame of the minister who had made a king.', 'Even today a simple sentence begins to sound serious when a great name is attached to it. Our mind is still deceived in the same way.'], points: [{ text: 'The verses live on the fame of the kingmaker.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Save for bad times', prose: ['One of the very first pieces of advice is to save money for times of trouble.', 'There were no banks for everyone in those days. If famine or illness came, people depended on the grain and coins that they had saved. Grandfathers still say the same.'], points: [{ text: '“Keep money for an emergency” (1.6) is among the first pieces of advice.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'A mirror of its time', prose: ['Some verses about women and about castes that were regarded as low are very harsh.', 'They are a mirror of the ideas of their time. Even if they bear the name of Cāṇakya, nobody can compel us to accept them.'], points: [{ text: 'Some verses about women and lower castes are harsh. They show the views of their time, and we don’t have to share them.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 1, headline: 'Experience, not proof', prose: ['No theory is set out and proved here. People’s behaviour was observed and compared, and the result was expressed briefly.', 'Experience is useful, but it does not apply to everyone. We should therefore listen to advice and then see whether it fits our own situation.'], points: [{ text: 'Nothing is derived here. It’s watched, compared, and put in a nutshell.', evidence: 'inferred' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Little about gods', prose: ['Truth and generosity are praised, but little is said about gods and rituals.', 'The tone is practical. It does not say “Do this and you will reach heaven”. It says “Do this and you will not get into difficulties”.'], points: [{ text: 'Charity and truth are praised, but the tone stays practical.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Where is a good place to live?', prose: ['Which is a good place to live? It is a place where we find respect, work, friends and something to learn.', 'If there is none of this, he says, we should not stay there even for a day. Young people who leave their village for the city will understand this verse at once.'], points: [{ text: 'Where there’s respect, work, friends and learning (1.8). Elsewhere, don’t stay a single day!', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['The legend of Cāṇakya', 'Everyday worries', 'Verses without an owner'], idea: 'Tie good advice to a name that everybody respects', changed: ['One of the most-read little books of India', 'Translations into many languages', 'Countless quotations, genuine or not'] },
+    chain: {
+      text: 'The story of Cāṇakya was famous, people wanted help with their everyday problems, and many verses whose authors had been forgotten were in circulation. A popular collection grew out of this. Does it teach only cunning? No. It also contains a beautiful verse. On a journey our friend is learning, at home our friend is our wife, for the sick the friend is medicine, and after death the friend is dharma. The next time somebody sends you a saying of Cāṇakya, ask for the chapter and the verse. Even if there is no answer, the sentence may still be good. But do not say that it is his.', pressures: ['The legend of Cāṇakya', 'Everyday worries', 'Verses without an owner'], idea: 'Tie good advice to a name that everybody respects', changed: ['One of the most-read little books of India', 'Translations into many languages', 'Countless quotations, genuine or not'] },
     timeline: {
       title: 'A name and its book', note: 'The collection can only be dated roughly.', range: [-400, 1950],
       lives: [
