@@ -11,6 +11,8 @@ import FourLegsOfTreatment from './FourLegsOfTreatment';
 import NameForManySounds from './NameForManySounds';
 import ShadowPlay from './ShadowPlay';
 import DotInTheGap from './DotInTheGap';
+import LivingTry from './LivingTry';
+import { LIVING_TRY } from '@/lib/living-try';
 import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
 import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -145,7 +147,7 @@ export default function LivingKnowledgeDetail({ id }: { id: string }) {
       </section>
 
       {context ? (
-        <TopicWorld ctx={context} glance={GLANCE[id]} source={sourceVerse} working={working} workingLabel={lang === 'mr' ? 'थोडक्यात' : 'In short'} />
+        <TopicWorld ctx={context} glance={GLANCE[id] ?? (LIVING_TRY[id] && <LivingTry id={id} />)} source={sourceVerse} working={working} workingLabel={lang === 'mr' ? 'थोडक्यात' : 'In short'} />
       ) : (
       <section className="frame">
         <div className="shell">

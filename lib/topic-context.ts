@@ -14093,21 +14093,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/iron-pillar': {
     hook: 'Leave a bicycle out in the rain for one monsoon and see what happens. This pillar has been through about sixteen hundred of them.',
+    intro: {
+      title: 'Why has iron not rusted away after sixteen hundred monsoons?',
+      paras: [
+        'Leave a bicycle outside for one monsoon. The chain turns reddish, and by the next year it no longer moves.',
+        'But in Delhi an iron pillar has stood in the open for about sixteen hundred monsoons. It weighs more than six tonnes, and the letters carved on it can still be read.',
+        'Is it a miracle, or a secret metal? It is neither. The real answer is more interesting than that.',
+      ],
+    },
     story: [
-      { figure: 'court', label: 'The problem', title: 'A king wants a standard for Viṣṇu', body: 'It’s to stand on a hill and be visible from afar. Stone pillars there were many. He wants one of iron.' },
-      { figure: 'strata', label: 'The people', title: 'Smiths who don’t know chemistry', body: 'They know the ore, the charcoal, the colour of the glow. They weld lump to lump, with the hammer, and leave the phosphorus in without knowing it.' },
-      { figure: 'routes', label: 'The new idea', title: 'It’s carried off, and stays', body: 'Centuries later it’s brought to Delhi. Mosques, sultans, a cannon shot: the pillar stays put.' },
-      { figure: 'sealed', label: 'What happened next', title: 'The riddle is solved in the laboratory', body: 'In the 19th century Prinsep makes the inscription known. A hundred years ago Hadfield analyses the metal. Around 2000 R. Balasubramaniam of IIT Kanpur describes the protective film.' },
+      { figure: 'court', label: 'The problem', title: 'A king wants a standard for Viṣṇu', body: 'Towards the end of the fourth century a king wanted to set up a standard for Viṣṇu. It was to stand on a hill and to be visible from afar. There were many pillars of stone, but he wanted one of iron. It was not easy in those days to make such a large pillar of iron.' },
+      { figure: 'strata', label: 'The people', title: 'Smiths who don’t know chemistry', body: 'The smiths did not know chemistry. But they knew the ore, the charcoal and the colour of glowing iron. They heated small lumps and joined them to one another with the blows of the hammer. Phosphorus remained in the iron, and they never knew it. But it was this that helped later.' },
+      { figure: 'routes', label: 'The new idea', title: 'It’s carried off, and stays', body: 'Some centuries afterwards the pillar was brought to Delhi. Kingdoms came and went around it. Temples fell, a mosque was built, and it is believed that a cannonball was once fired at the pillar. There is a dent in one place, but the pillar remained standing.' },
+      { figure: 'sealed', label: 'What happened next', title: 'The riddle is solved in the laboratory', body: 'It took until the nineteenth and twentieth centuries to solve the riddle. Prinsep made the inscription known to the world. Hadfield examined the metal. And around 2000 Balasubramaniam of IIT Kanpur explained that a thin layer has formed on the iron, and that it protects the metal beneath.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'A victory in iron', points: [{ text: 'The inscription praises King Candra’s campaigns, from Bengal to beyond the Indus.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 2, headline: 'Many furnaces, much charcoal', points: [{ text: 'Six tonnes from small furnaces needs many workshops and a rich patron.', evidence: 'inferred' }] },
-      { id: 'social', label: 'Society', weight: 1, headline: 'The nameless ones', points: [{ text: 'We know the king’s name. Not one of the smiths’.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Phosphorus helps', points: [{ text: 'Lime wasn’t added, so the phosphorus stayed in the iron. It helps a dense layer to form.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A banner for Viṣṇu', points: [{ text: 'Something probably stood on top, perhaps a wheel or Garuḍa. It’s gone.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 3, headline: 'Dry air helps too', points: [{ text: 'Delhi is dry for most of the year. By the sea it would have fared worse. The part in the ground has rusted more.', evidence: 'documented' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A victory in iron', prose: ['The inscription praises the victories of a king named Candra. It says that he won battles from Bengal to beyond the river Indus.', 'He is probably the Gupta king Candragupta II. He wished his name to last for ever, and in this case the wish has come true so far!'], points: [{ text: 'The inscription praises King Candra’s campaigns, from Bengal to beyond the Indus.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Many furnaces, much charcoal', prose: ['To get six tonnes of iron out of small furnaces, one needs many furnaces, a great deal of charcoal and many people.', 'We can conclude that the patron who ordered the work was rich and that a large organisation stood behind it.'], points: [{ text: 'Six tonnes from small furnaces needs many workshops and a rich patron.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'The nameless ones', prose: ['Everybody knows the name of the king. Not one of the smiths’ names has been written down anywhere.', 'Those whose hands made the pillar last have been forgotten. If you go to Delhi, think of them for a moment as well.'], points: [{ text: 'We know the king’s name. Not one of the smiths’.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Phosphorus helps', prose: ['Lime was not added to the furnace in the method of that time, and so the phosphorus remained in the iron.', 'Rain and sun helped it to form a dense layer. Today phosphorus is usually removed when steel is made. Here the very thing that is regarded as a fault gave protection.'], points: [{ text: 'Lime wasn’t added, so the phosphorus stayed in the iron. It helps a dense layer to form.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'A banner for Viṣṇu', prose: ['The inscription says that this is a standard of Viṣṇu. There was probably a wheel or a Garuḍa on top.', 'Nothing is there today. Only the slot at the top is left, and we have to imagine what once stood in it.'], points: [{ text: 'Something probably stood on top, perhaps a wheel or Garuḍa. It’s gone.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Dry air helps too', prose: ['The air in Delhi is dry for a large part of the year. By the sea the pillar would not have lasted so well.', 'The part that is buried in the ground has rusted more. The success therefore belongs not only to the smiths but also to the air.'], points: [{ text: 'Delhi is dry for most of the year. By the sea it would have fared worse. The part in the ground has rusted more.', evidence: 'documented' }] },
     ],
-    chain: { pressures: ['A king’s wish for fame', 'Skilled smiths', 'Iron rich in phosphorus'], idea: 'Rust doesn’t always eat. Sometimes it protects', changed: ['A symbol of old Indian craft', 'Research into corrosion', 'A question about long-lived materials'] },
+    chain: {
+      text: 'A king wanted fame, the smiths were skilled, and there was phosphorus in the iron. We learned something unexpected from this. Rust does not always eat iron away. Sometimes it also protects it. Does the pillar not rust at all, then? It does, but only very little. Did the smiths know all this? They knew their craft, but they did not know the reason. Some skill and some luck came together. If there is an iron pan or a nutcracker from your grandfather’s time in your home, take it in your hands. Does anybody still remember who made it?', pressures: ['A king’s wish for fame', 'Skilled smiths', 'Iron rich in phosphorus'], idea: 'Rust doesn’t always eat. Sometimes it protects', changed: ['A symbol of old Indian craft', 'Research into corrosion', 'A question about long-lived materials'] },
     timeline: {
       title: 'A pillar and the people around it', note: 'Dates of the kings are approximate.', range: [350, 2020],
       lives: [
@@ -14142,21 +14151,30 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'living-knowledge/chess': {
     hook: '“Checkmate!” you call in English. Without knowing it you’re speaking Persian: shāh māt, the king is helpless. And the Persians had the game from India.',
+    intro: {
+      title: 'Where does the word “checkmate” come from?',
+      paras: [
+        'When we win at chess, we say “Checkmate!” It sounds English, but it comes from Persian. Shāh māt means that the king is helpless.',
+        'And who taught the game to the Persians? Their own old stories say that it came from India.',
+        'The game set out under the name caturaṅga, travelled around the whole world, and came back to Chennai. This is its story.',
+      ],
+    },
     story: [
-      { figure: 'polygon', label: 'The problem', title: 'War without the dead', body: 'Kings want to practise strategy. A war costs people, horses and the treasury. A board costs a piece of wood.' },
-      { figure: 'roads', label: 'The people', title: 'An army on 64 squares', body: 'The board, aṣṭāpada, already existed, for games with dice. Somebody sets an army on it and, sooner or later, leaves out the dice.' },
-      { figure: 'masks', label: 'The new idea', title: 'It learns new languages', body: 'Caturaṅga becomes chatrang in Persia and shaṭranj in Arabic. Elephants turn into bishops, chariots into towers.' },
-      { figure: 'mirror', label: 'What happened next', title: 'And comes home again', body: 'The fast game with the strong queen arises in Spain. In 1886 there’s a world champion. Two of the champions since then come from Chennai.' },
+      { figure: 'polygon', label: 'The problem', title: 'War without the dead', body: 'Princes had to be taught about war. But in a real war people die, horses die, and the treasury is emptied. When an army loses on a wooden board, everybody is at home for dinner. If we make a mistake, we set up the pieces again and start afresh.' },
+      { figure: 'roads', label: 'The people', title: 'An army on 64 squares', body: 'The board with sixty-four squares already existed. It was called aṣṭāpada, and people played dice games on it. Then somebody placed an army on it: foot soldiers, horses, elephants and chariots. This is why it was named caturaṅga, the army with four parts. And at some time the dice disappeared too. Now there was no luck left to blame!' },
+      { figure: 'masks', label: 'The new idea', title: 'It learns new languages', body: 'The game began to travel with merchants and envoys. In Persia it became chatrang, and in Arabic shaṭranj. Every country gave the pieces its own clothes. In Europe our elephant became a bishop, and the chariot became a castle. The minister beside the king even became a queen!' },
+      { figure: 'mirror', label: 'What happened next', title: 'And comes home again', body: 'In the fifteenth century the queen became the strongest piece on the board in Spain, and the game became fast. In 1886 there was the first official world champion. Later Viśvanāthan Ānand of Chennai won the title, and in 2024 it was won by Gukesh, who was eighteen and came from the same city. The child had travelled the world, grown up, and come home.' },
     ],
     forces: [
-      { id: 'political', label: 'Politics', weight: 3, headline: 'Army and court', points: [{ text: 'King, minister, four divisions: it’s the picture of an Indian state.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Economy', weight: 2, headline: 'Along the trade routes', points: [{ text: 'Merchants, envoys and scholars carried the game along.', evidence: 'documented' }] },
-      { id: 'social', label: 'Society', weight: 3, headline: 'From palace to street corner', points: [{ text: 'For a long time a game for courts. Today you see it in parks and on trains.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'A poet and the knight', points: [{ text: 'In the 9th century Rudraṭa of Kashmir wrote a verse that reads the same when you follow the knight’s moves: a knight’s tour.', evidence: 'documented' }] },
-      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Fate or thought?', points: [{ text: 'With dice, luck decides. Without dice you have only yourself to blame.', evidence: 'documented' }] },
-      { id: 'land', label: 'Land', weight: 2, headline: 'North India', points: [{ text: 'The earliest mentions come from the Ganges plain. Other theories point to Persia or China.', evidence: 'inferred' }] },
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Army and court', prose: ['There is a king, a minister and an army of four kinds. The board of caturaṅga is a small picture of a kingdom of that time.', 'The king is the most important, but he moves very little. All the others work hard to save him. This was probably not very different at a real court.'], points: [{ text: 'King, minister, four divisions: it’s the picture of an Indian state.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Along the trade routes', prose: ['Merchants, envoys and scholars took the game with them. A board and a few pieces do not need much room in the luggage.', 'Even if we do not know the language where we stop for the night, we can still play a game with someone. This probably helped it to spread quickly.'], points: [{ text: 'Merchants, envoys and scholars carried the game along.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'From palace to street corner', prose: ['At first it was a game of the courts. Today it is played in parks, on trains and on mobile phones.', 'The pieces do not know whether the person on the other side is rich or poor. Only the move counts.'], points: [{ text: 'For a long time a game for courts. Today you see it in parks and on trains.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'A poet and the knight', prose: ['In the ninth century Rudraṭa, a poet from Kashmir, wrote an astonishing verse. Whether we read it straight or jump through it with the moves of a knight, the same syllables appear!', 'In mathematics this is called a knight’s tour. A poem and a puzzle have rarely come together so beautifully.'], points: [{ text: 'In the 9th century Rudraṭa of Kashmir wrote a verse that reads the same when you follow the knight’s moves: a knight’s tour.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Fate or thought?', prose: ['When there are dice, luck decides. When the dice are taken away, the responsibility is ours.', 'In India people have argued for a very long time about whether fate or effort is greater. Caturaṅga gave its own answer without saying a word.'], points: [{ text: 'With dice, luck decides. Without dice you have only yourself to blame.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'North India', prose: ['The oldest references come from north India. Bāṇa, who wrote in the time of King Harṣa, mentions armies on the board.', 'The elephant is also a witness. It seems likely that the game comes from a country where elephants went to war. But some scholars point to Persia or China.'], points: [{ text: 'The earliest mentions come from the Ganges plain. Other theories point to Persia or China.', evidence: 'inferred' }] },
     ],
-    chain: { pressures: ['Princes learn strategy', 'A board with 64 squares exists', 'Trade with Persia'], idea: 'Take away the dice, and only thinking counts', changed: ['The world’s best-known board game', 'The first test for thinking machines', 'A new generation of Indian champions'] },
+    chain: {
+      text: 'Princes had to learn tactics, a board with sixty-four squares already existed, and there was trade with Persia. A bold thought came out of this. Take away the dice, and only thinking is left. Was caturaṅga first played with dice? There was such a game for four players, and Al-Bīrūnī describes it. But it does not seem to have been the earlier one. The tale that Mandodarī invented the game for Rāvaṇa is charming, but it is much later. Put the youngest and the oldest person in your family at one board today. Then see who says shāh māt to whom.', pressures: ['Princes learn strategy', 'A board with 64 squares exists', 'Trade with Persia'], idea: 'Take away the dice, and only thinking counts', changed: ['The world’s best-known board game', 'The first test for thinking machines', 'A new generation of Indian champions'] },
     timeline: {
       title: 'From Harṣa’s court to Chennai', note: 'Early dates are estimates.', range: [550, 2030],
       lives: [
@@ -14189,6 +14207,182 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: History of chess', href: 'https://en.wikipedia.org/wiki/History_of_chess' },
       { text: 'ChessBase: Scachs d’amor, the first poem of modern chess', href: 'https://en.chessbase.com/newsroom/post/scachs-damor-poem-part-1' },
       { text: 'G. S. S. Murthy: Rudraṭa’s verse and the knight’s tour', href: 'https://vishvasa.github.io/notes/math/history/hindu/articles/rudraTa-knights-tour_gss-murthy' },
+    ],
+  },
+  'living-knowledge/decimal-system': {
+    hook: 'Write 1888 in Roman numerals and you need thirteen letters: MDCCCLXXXVIII. Now try to multiply that by seven.',
+    intro: {
+      title: 'How do ten signs write every number?',
+      paras: [
+        'Our alphabet has many letters, but our numbers need only ten signs. With 0 to 9 we can write the price of a cup of tea and the distance to a star.',
+        'The secret is not in the signs. It is in the place where they stand. The same 5 means five at the end, fifty one place further left, and five hundred after that.',
+        'This idea grew up in India. It travelled with astronomers and merchants, and today almost the whole world counts with it.',
+      ],
+    },
+    story: [
+      { figure: 'strata', label: 'The problem', title: 'A number grew longer and longer', body: 'People who trade have to count, and people who watch the sky have to count even higher. In the older ways of writing, every size needed its own sign. There was one sign for ten, another for a hundred and another for a thousand. The larger the number became, the more signs one had to remember, and it was very hard to calculate with them.' },
+      { figure: 'pen', label: 'The people', title: 'People who loved large numbers', body: 'In India people had names for very large numbers since Vedic times. Astronomers had to put these numbers into verse, and the names of the places helped them. Around 499 Āryabhaṭa listed the places and wrote that each one is ten times the one before it. He did not claim that he had invented this. It was probably already familiar to those who calculated.' },
+      { figure: 'climb', label: 'The new idea', title: 'Let the place speak', body: 'The new thought was very simple. If the place itself tells us whether a digit means tens or hundreds, we do not need a separate sign for each size. Nine signs are enough, together with one more for an empty place. A child who has learned ten signs can now write any number in the world.' },
+      { figure: 'routes', label: 'What happened next', title: 'From Baghdad to your phone', body: 'In 662 Severus Sebokht, a bishop in Syria, praised the Indian way of calculating with nine signs. Around 825 al-Khwārizmī wrote a book about it in Baghdad. In 1202 Leonardo of Pisa, who is known as Fibonacci, explained it to the merchants of Italy. Europe hesitated for a long time, and then it did not want to go back.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Records of land and gifts', prose: ['Kings had gifts of land carved on copper plates, together with the date. Some of our earliest examples of numbers written by place come from such inscriptions.', 'Not every plate is genuine, because some were forged later. Historians therefore examine each of them carefully before they rely on it.'], points: [{ text: 'Inscriptions with dates in place-value notation are known, but some copper plates are later forgeries.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Merchants wanted quick sums', prose: ['A merchant has to add, multiply and divide, and he cannot wait until evening for the answer. A way of writing in which one can also calculate is worth money.', 'This is why the numerals travelled along the trade routes. In Italy they were taught to the sons of merchants in special schools for calculating.'], points: [{ text: 'Fibonacci’s book of 1202 is full of problems about prices, weights and exchange.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'What was once for a few is now for all', prose: ['In the old days calculating was the work of specialists. When it became easy to do on paper, many more people could learn it.', 'Today a child learns in the first years of school what a scholar once needed years for. We forget how great this gift is because we use it every day.'], points: [{ text: 'The easier method widened the circle of people who could calculate.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'The sky needs large numbers', prose: ['Astronomers worked with periods of millions of years. Such numbers cannot be handled with one sign for every size.', 'They also had to put them into verse. For this they used words, such as “moon” for one and “eyes” for two, and arranged them by place.'], points: [{ text: 'Astronomical texts use word-numerals that follow the order of the places.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'Counting for the altar', prose: ['The Vedic texts already name the powers of ten, up to a million million. These lists were recited in the ritual.', 'Names for the places existed long before anybody wrote numbers by place. The ear had learned the steps before the hand did.'], points: [{ text: 'The Yajurveda contains a list of powers of ten.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Between two worlds', prose: ['India traded with the west by sea and by land. Astronomers from India also came to the court of Baghdad in the eighth century.', 'The numerals went with the books and with the goods. Each country changed the shape of the signs a little, and so our 5 and the Marathi ५ are distant cousins.'], points: [{ text: 'Arabic writers themselves called them Indian numerals.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'There were large numbers in the ritual and in the sky, merchants wanted quick answers, and the old signs were clumsy. The thought that came out of this was that the place itself can speak. Who invented it? We do not know the name of any one person. Other peoples had parts of the idea as well. The Babylonians wrote by place on the basis of sixty, and the Chinese laid out counting rods by place. In India the ten signs, the places and the zero came together in the form that we use. Take a receipt out of your pocket today and look at the numbers. A very old idea is printed on it.',
+      pressures: ['Very large numbers in ritual and astronomy', 'Trade that needs quick sums', 'A separate sign for every size'], idea: 'Let the place tell us how much the digit is worth', changed: ['Calculation on paper for everyone', 'Al-Khwārizmī, and the word “algorithm” from his name', 'Computers that also write by place, with two signs'] },
+    timeline: {
+      title: 'The journey of ten signs', note: 'Early dates are approximate.', range: [450, 2000],
+      lives: [
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–c. 550', note: 'names the places, each ten times the last' },
+        { name: 'Brahmagupta', from: 598, to: 668, dates: '598–c. 668', note: 'rules for calculating, zero included' },
+        { name: 'al-Khwārizmī', from: 780, to: 850, dates: 'c. 780–850', note: 'explains the Indian numerals in Baghdad' },
+        { name: 'Fibonacci', from: 1170, to: 1250, dates: 'c. 1170–1250', note: 'brings them to the merchants of Italy' },
+      ],
+      meanwhile: [
+        { year: 662, when: '662', text: 'Severus Sebokht praises the nine signs of the Indians' },
+        { year: 1202, when: '1202', text: 'Fibonacci’s Liber Abaci' },
+        { year: 1299, when: '1299', text: 'The money changers of Florence restrict the new numerals in their account books' },
+        { year: 1585, when: '1585', text: 'Simon Stevin explains decimal fractions to a wide public' },
+      ],
+    },
+    claims: [
+      { claim: 'Why are they called Arabic numerals?', answer: 'Because Europe learned them from Arabic books. The Arabic writers themselves called them Indian. Today they are usually called Hindu-Arabic numerals.', evidence: 'documented' },
+      { claim: 'Did Āryabhaṭa invent the system?', answer: 'He describes the places clearly, but he does not say that they are his own invention. The idea was probably older than he was.', evidence: 'inferred' },
+      { claim: 'Did only India think of writing by place?', answer: 'No. The Babylonians, the Chinese and the Maya each had a system of places. The form with ten signs and zero that the world uses today came from India.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Āryabhaṭīya, Gaṇitapāda 2', by: 'Āryabhaṭa', note: 'The names of the places, each ten times the one before.' },
+      { name: 'Liber Abaci', by: 'Leonardo of Pisa (Fibonacci)', note: 'It begins with the nine figures of the Indians and the sign 0.' },
+      { name: 'Our page on zero', by: '', note: 'How the empty place received a sign of its own.' },
+    ],
+    sources: [
+      { text: 'MacTutor: The Arabic numeral system', href: 'https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_numerals/' },
+      { text: 'Wikipedia: Hindu–Arabic numeral system', href: 'https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system' },
+      { text: 'Wikipedia: Liber Abaci', href: 'https://en.wikipedia.org/wiki/Liber_Abaci' },
+    ],
+  },
+  'living-knowledge/negative-numbers': {
+    hook: 'You have three rupees in your pocket and you owe a friend five. How much do you have? Brahmagupta could write the answer down in 628.',
+    intro: {
+      title: 'How can there be less than nothing?',
+      paras: [
+        'If there are three mangoes in a basket, we can take away three. But how can we take away five? For a very long time many people said that such a question makes no sense.',
+        'But everyone who has ever borrowed money knows the answer. When we have nothing and still owe two rupees, we have less than nothing.',
+        'Indian mathematicians called one kind of number a fortune and the other a debt. With these two everyday words they gave rules that are still taught in every school.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'A sum that would not work out', body: 'When we solve a problem step by step, a smaller number may have to be reduced by a larger one along the way. The final answer may be quite ordinary, but we are stuck in the middle. We can throw the whole problem away, or we can find a number for what is missing.' },
+      { figure: 'pen', label: 'The people', title: 'An astronomer at Bhillamāla', body: 'Brahmagupta lived at Bhillamāla, which is now Bhinmal in Rajasthan. He was thirty years old when he finished his great work in 628. It is mainly about astronomy, and it is in verse. But between the planets there is a chapter on calculating, and in it he explains how fortunes, debts and zero behave.' },
+      { figure: 'mirror', label: 'The new idea', title: 'A debt is also a number', body: 'The bold thought was that a debt is not a failed sum but a proper number with rules of its own. A fortune and a debt of the same size make zero. If a debt is subtracted from zero, it becomes a fortune. And a debt multiplied by a debt is a fortune! Many pupils are still surprised by this last rule today.' },
+      { figure: 'routes', label: 'What happened next', title: 'Long doubt in Europe', body: 'In China negative numbers had already been used in calculations with red and black rods. In Europe, however, scholars distrusted them for centuries. In 1637 Descartes still called negative solutions “false”. Only when they were drawn on a line to the left of zero did most people feel at home with them.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'A scholar and a king', prose: ['Brahmagupta names the king in whose time he wrote. He was Vyāghramukha of the Cāpa dynasty.', 'We do not know exactly how much the king helped him. But scholars usually needed the peace and the support of a court.'], points: [{ text: 'Brahmagupta himself names the reigning king.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'The language of the moneylender', prose: ['The words for the two kinds of number are dhana, which means wealth, and ṛṇa, which means debt. They come from the market and not from the study.', 'A trader writes what he owns on one side and what he owes on the other. Mathematics took over this simple order.'], points: [{ text: 'The Sanskrit terms for positive and negative are the words for wealth and debt.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Everybody knows what debt means', prose: ['A child may not understand what an abstract number is. But it understands at once when we say that it owes its brother two sweets.', 'The comparison made a difficult idea easy to grasp. Good teachers still use it today.'], points: [{ text: 'The everyday comparison probably helped to spread the rules.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Equations needed it', prose: ['Brahmagupta wanted to state one rule that would solve many equations. Without negative numbers he would have had to divide them into many separate cases.', 'With debts and fortunes a single rule was enough. A new kind of number often comes into being because it makes the rules simpler.'], points: [{ text: 'His rules for quadratic equations use positive and negative quantities together.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'The debts we are born with', prose: ['The Vedic texts say that a person is born with debts to the gods, the seers and the ancestors. The word used there is also ṛṇa.', 'The word was therefore familiar far beyond the market. We cannot say whether this influenced mathematics, but it is a beautiful coincidence.'], points: [{ text: 'The three debts are known from Vedic texts. A link with mathematics is only a guess.', evidence: 'debated' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Between the desert and the trade routes', prose: ['Bhillamāla lay in a region that connected the ports of Gujarat with the north. Goods and money passed through it.', 'In such a place people knew both the stars, by which they travelled at night, and the account books.'], points: [{ text: 'The town lay in a region of trade. Its influence on the mathematics is an assumption.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Traders wrote down what they owned and what they owed, equations got stuck in the middle, and an astronomer wanted simple rules. The thought that came out of this was that a debt is a number too. Was Brahmagupta right about everything? No. He said that zero divided by zero is zero, and today we do not accept this. Why does a debt times a debt make a fortune? Think of it like this. If somebody takes away three debts of two rupees each from you, you are six rupees better off. Look at the thermometer, the lift that goes down to the basement or your bank account today. All of them would be helpless without this idea.',
+      pressures: ['Account books with wealth and debt', 'Equations that got stuck', 'A wish for one rule in place of many'], idea: 'A debt is a proper number, with rules of its own', changed: ['The number line to the left of zero', 'Simple rules for equations', 'Temperature, accounts and electric charge'] },
+    timeline: {
+      title: 'How the debt became a number', note: 'Dates of early works are approximate.', range: [500, 1900],
+      lives: [
+        { name: 'Brahmagupta', from: 598, to: 668, dates: '598–c. 668', note: 'the rules for fortunes and debts' },
+        { name: 'Mahāvīra', from: 800, to: 870, dates: '9th c.', note: 'says that a negative number has no square root' },
+        { name: 'Bhāskara II', from: 1114, to: 1185, dates: '1114–1185', note: 'finds two roots and discards those that make no sense' },
+        { name: 'René Descartes', from: 1596, to: 1650, dates: '1596–1650', note: 'calls negative roots “false”' },
+        { name: 'Leonhard Euler', from: 1707, to: 1783, dates: '1707–1783', note: 'explains them again as debts' },
+      ],
+      meanwhile: [
+        { year: 820, when: 'c. 820', text: 'Al-Khwārizmī solves equations without using negative numbers' },
+        { year: 1489, when: '1489', text: 'The signs + and − appear in a printed book in Germany' },
+        { year: 1685, when: '1685', text: 'John Wallis draws negative numbers on a line' },
+        { year: 1742, when: '1742', text: 'Celsius proposes his scale for temperature' },
+      ],
+    },
+    claims: [
+      { claim: 'Was Brahmagupta the first to use negative numbers?', answer: 'He was not the first to use them. Chinese calculators worked with red and black rods earlier. But his is the oldest known text that gives full rules together with zero.', evidence: 'documented' },
+      { claim: 'Why is minus times minus plus?', answer: 'If somebody takes debts away from you, you become richer. The rule also has to be like this if all the other rules of calculation are to remain valid.', evidence: 'documented' },
+      { claim: 'Did everybody in India accept negative answers?', answer: 'Not always. A problem of Bhāskara II about a troop of monkeys has two solutions. One of them leads to a negative number of monkeys on the way, and he rejects it because people do not approve of such a thing.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Brāhmasphuṭasiddhānta, chapter 18', by: 'Brahmagupta', note: 'The rules for fortunes, debts and zero.' },
+      { name: 'Bījagaṇita', by: 'Bhāskara II', note: 'It begins with calculating with positive and negative quantities.' },
+      { name: 'Our page on zero', by: '', note: 'What lies between a fortune and a debt.' },
+    ],
+    sources: [
+      { text: 'MacTutor: Brahmagupta', href: 'https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/' },
+      { text: 'Wikipedia: Negative number', href: 'https://en.wikipedia.org/wiki/Negative_number' },
+      { text: 'Wikipedia: Brahmagupta', href: 'https://en.wikipedia.org/wiki/Brahmagupta' },
+    ],
+  },
+  'living-knowledge/algebra': {
+    hook: 'One man has 300 rupees and six horses. Another has ten horses and a debt of 100. They are equally rich. What does a horse cost? Bhāskara asked this around 1150.',
+    intro: {
+      title: 'What grows from an unknown number?',
+      paras: [
+        'The Sanskrit name for algebra is bījagaṇita, which means calculating with seeds. A seed is small, and we cannot see the tree in it. But everything is already there.',
+        'An unknown number is like this. We do not know it yet. We give it a name, treat it as if we knew it, and in the end it shows itself.',
+        'Today we call it x. The Indian mathematicians gave their unknowns the names of colours: black, blue, yellow and red.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'When guessing is not enough', body: 'A small puzzle can be solved by trying. We take ten, then twelve, and sooner or later we find the answer. But what if the answer is a very large number, or if there are two unknowns at once? Then guessing is of no help, and we need a method that always leads to the goal.' },
+      { figure: 'lineage', label: 'The people', title: 'From Āryabhaṭa to Bhāskara', body: 'Āryabhaṭa showed how to find whole numbers that fit two conditions. Brahmagupta wrote with unknown quantities and gave rules for squares. Then Bhāskara, whom we also call Bhāskarācārya, collected this knowledge in his Bījagaṇita around 1150. He came from the Sahyādri region and he wrote mathematics as if he were telling stories.' },
+      { figure: 'climb', label: 'The new idea', title: 'Name it, and keep both sides equal', body: 'The first step is a bold one. We call the unknown “as much as”, in Sanskrit yāvat-tāvat. The second step is fair. Whatever we do to one side, we also do to the other. In this way the two sides remain equal, and in the end the unknown stands alone and shows its value.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'A riddle that travelled for centuries', body: 'Bhāskara looked for whole numbers in which 61 times one square plus 1 is another square. In the smallest solution the root of the second square has ten digits! He found it with a method called cakravāla, the wheel. In 1657 Fermat set the same number as a challenge to the mathematicians of Europe, who did not know that it had been solved long before.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'A grandson at court', prose: ['Bhāskara’s family had been scholars for generations. An inscription at Pāṭaṇ, near Chalisgaon in Maharashtra, tells of the family and of a school that was founded for his works.', 'A ruler of the region gave land for it. That a school should be founded to teach mathematical books is something to be proud of.'], points: [{ text: 'The Pāṭaṇ inscription of the early thirteenth century names the family and the school.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Interest, horses and pearls', prose: ['The problems are about loans, interest, prices of horses, pearls and mixtures of gold. They come from the life of merchants.', 'A pupil who solved them was prepared for the market. He learned calculating and business at the same time.'], points: [{ text: 'The examples in Bhāskara’s works are often about trade and money.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Mathematics as poetry', prose: ['The rules are in verse so that they could be learned by heart. Peacocks, bees and lotuses appear in the examples.', 'Bhāskara wanted his readers to enjoy themselves. He says that even a dull person can become bright through such exercises.'], points: [{ text: 'The texts are composed in Sanskrit verse and need a teacher or a commentary.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'The sky asked for whole numbers', prose: ['When will two planets stand in the same place again? To answer this, one has to find whole numbers that satisfy several conditions at once.', 'Astronomers therefore needed algebra. The methods for such questions were developed for the calendar and for the sky.'], points: [{ text: 'Methods for indeterminate equations are taught in astronomical works.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'From altar to equation', prose: ['The older Śulbasūtras already asked how to turn one area into another of the same size. Such questions can be written as equations today.', 'But the priests solved them with rope and drawing. It would be an exaggeration to call this algebra already.'], points: [{ text: 'The Śulbasūtras contain geometric problems. Whether we should call this algebra is a matter of interpretation.', evidence: 'debated' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'The Sahyādri and Ujjain', prose: ['Bhāskara says that his home was a town near the Sahyādri. Tradition also connects him with the observatory at Ujjain.', 'Where exactly his town lay is still discussed. Several places in Maharashtra and Karnataka claim him with pride.'], points: [{ text: 'He names his town and the Sahyādri himself. Its exact location is disputed.', evidence: 'debated' }] },
+    ],
+    chain: {
+      text: 'Merchants had questions about prices, astronomers were looking for whole numbers, and guessing took too long. The thought that came out of this was to give the unknown a name and to work with it as if we knew it. Did India invent algebra, then? Not alone. The Babylonians, the Greeks and the Chinese also solved equations, and the word “algebra” comes from the title of a book by al-Khwārizmī. But calculating with several named unknowns and with negative numbers was developed very far here. Now find the price of the horse. Did you get 100 rupees? Then you have just solved an equation that is almost nine hundred years old.',
+      pressures: ['Prices, interest and mixtures', 'Planets that meet again', 'Answers too large to guess'], idea: 'Give the unknown a name, and treat it as if you knew it', changed: ['Equations with several unknowns', 'The wheel method for very hard riddles', 'The x in every schoolbook'] },
+    timeline: {
+      title: 'The seed and its gardeners', note: 'Some dates are approximate.', range: [450, 1850],
+      lives: [
+        { name: 'Āryabhaṭa', from: 476, to: 550, dates: '476–c. 550', note: 'whole-number solutions' },
+        { name: 'Brahmagupta', from: 598, to: 668, dates: '598–c. 668', note: 'rules for squares and unknowns' },
+        { name: 'al-Khwārizmī', from: 780, to: 850, dates: 'c. 780–850', note: 'the book that gave algebra its name' },
+        { name: 'Bhāskara II', from: 1114, to: 1185, dates: '1114–1185', note: 'Bījagaṇita and Līlāvatī' },
+        { name: 'Pierre de Fermat', from: 1607, to: 1665, dates: '1607–1665', note: 'asks about 61 again' },
+      ],
+      meanwhile: [
+        { year: 1070, when: 'c. 1070', text: 'Omar Khayyām studies cubic equations' },
+        { year: 1545, when: '1545', text: 'Cardano prints the solution of the cubic equation' },
+        { year: 1657, when: '1657', text: 'Fermat’s challenge' },
+        { year: 1817, when: '1817', text: 'Colebrooke translates Brahmagupta and Bhāskara into English' },
+      ],
+    },
+    claims: [
+      { claim: 'Did Europe learn algebra from India?', answer: 'Mainly from Arabic books. How much al-Khwārizmī’s algebra itself owes to Indian sources is debated. The Indian numerals in his work are certain.', evidence: 'debated' },
+      { claim: 'Is the Līlāvatī named after Bhāskara’s daughter?', answer: 'A well-known story says so. It tells of a pearl that fell into the water clock on her wedding day. The story is known only from much later.', evidence: 'debated' },
+      { claim: 'Was the cakravāla method really so good?', answer: 'Yes. It finds the smallest solution in few steps. A complete proof that such equations can always be solved was given only by Lagrange in the eighteenth century.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Bījagaṇita', by: 'Bhāskara II', note: 'The horses, the colours and the wheel method.' },
+      { name: 'Līlāvatī', by: 'Bhāskara II', note: 'Arithmetic with bees, peacocks and lotuses.' },
+      { name: 'Algebra, with Arithmetic and Mensuration', by: 'H. T. Colebrooke', note: 'The English translation of 1817.' },
+    ],
+    sources: [
+      { text: 'MacTutor: Bhāskara II', href: 'https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/' },
+      { text: 'Wikipedia: Chakravala method', href: 'https://en.wikipedia.org/wiki/Chakravala_method' },
+      { text: 'Wikipedia: Pell’s equation', href: 'https://en.wikipedia.org/wiki/Pell%27s_equation' },
     ],
   },
 };
