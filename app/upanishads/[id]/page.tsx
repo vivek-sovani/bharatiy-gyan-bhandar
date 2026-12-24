@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import UpanishadDetailView from '@/components/UpanishadDetail';
 import { UPANISHADS_DETAILS } from '@/lib/upanishads-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function UpanishadPage({
   return (
     <>
       <Header />
-      <UpanishadDetailView id={id} />
+      <UpanishadDetailView id={id} contexts={contextsFor(`upanishads/${id}`)} />
       <Footer />
     </>
   );

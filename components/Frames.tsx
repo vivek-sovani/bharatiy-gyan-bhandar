@@ -3,83 +3,12 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { enterLibrary } from '@/lib/home-mode';
-import { Mandala, Glyph } from './Ornaments';
+import { Glyph } from './Ornaments';
 import { ESSAYS as ESSAYS_EN } from '@/lib/data';
 import { ESSAYS as ESSAYS_MR } from '@/lib/data_mr';
-import { SUBHASHITS } from '@/lib/subhashit-data';
 import { useLanguage } from '@/lib/LanguageContext';
-import { useDailyVerse } from '@/lib/useRandomVerse';
 import { getPanchanga, type PanchangaInfo } from '@/lib/panchanga';
-import VerseModal from './VerseModal';
-import ShareButton from './ShareButton';
 import SiteShareButton from './SiteShareButton';
-
-export function DailyStrip() {
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-  const { lang, t } = useLanguage();
-  const [showModal, setShowModal] = useState(false);
-  const { index, next, isToday } = useDailyVerse(SUBHASHITS.length);
-
-  const sub = SUBHASHITS[index];
-  const meaning = lang === 'mr' ? sub.meaningMr : sub.meaningEn;
-  const verseLabel = isToday
-    ? `${t('verse.today_subhashit')} · ${new Date().toLocaleDateString(
-        lang === 'mr' ? 'mr-IN' : 'en-GB',
-        { day: 'numeric', month: 'long' }
-      )}`
-    : t('verse.subhashit_label');
-
-  return (
-    <section
-      id="daily"
-      className="strip"
-      style={{
-        '--strip-bg': `url(${basePath}/wisdom-strip.png)`,
-      } as React.CSSProperties}
-    >
-      <div className="shell strip-inner">
-        <Mandala className="mandala" />
-        <div className="quote">
-          <span className="eyebrow verse-label"><Glyph /> {verseLabel}</span>
-          <span className="deva-block">{sub.deva}</span>
-          {lang === 'en' && sub.translit && (
-            <span className="translit-line">{sub.translit}</span>
-          )}
-          <span>{meaning}</span>
-        </div>
-        <div className="strip-meta">
-          <div className="attrib">{sub.source}</div>
-          <div className="strip-actions">
-            <button className="trans-btn" onClick={() => setShowModal(true)}>
-              {t('verse.show_explanation')} →
-            </button>
-            <button className="verse-next" onClick={next} title={t('verse.next')}>
-              ↻ {t('verse.next')}
-            </button>
-            <ShareButton
-              deva={sub.deva}
-              translit={sub.translit}
-              meaning={meaning}
-              explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
-              source={sub.source}
-              label={t('verse.subhashit_label')}
-            />
-          </div>
-        </div>
-      </div>
-
-      <VerseModal
-        open={showModal}
-        onClose={() => setShowModal(false)}
-        deva={sub.deva}
-        translit={sub.translit}
-        meaning={meaning}
-        explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
-        source={sub.source}
-      />
-    </section>
-  );
-}
 
 export function Essays() {
   const { lang, t } = useLanguage();

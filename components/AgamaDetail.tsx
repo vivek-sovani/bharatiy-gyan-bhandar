@@ -5,8 +5,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { AGAMAS_DETAILS as DETAILS_EN } from '@/lib/agamas-data';
 import { AGAMAS_DETAILS as DETAILS_MR } from '@/lib/agamas-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import CowRopeOwner from './CowRopeOwner';
 import TopicWorld from './TopicWorld';
 import ReadingKali from './ReadingKali';
@@ -19,7 +18,7 @@ const GLANCES: Record<string, ReactNode> = {
   shakta: <ReadingKali />,
 };
 
-export default function AgamaDetail({ id }: { id: string }) {
+export default function AgamaDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -39,7 +38,7 @@ export default function AgamaDetail({ id }: { id: string }) {
   const allAgamas = Object.values(DETAILS);
   const otherAgamas = allAgamas.filter((a) => a.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`agamas/${id}`];
+  const context = contexts[lang];
 
   const openingVerse = (
     <aside className="sec-aside">
@@ -149,7 +148,7 @@ export default function AgamaDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-agamas.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-agamas.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

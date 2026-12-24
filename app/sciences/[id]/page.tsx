@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import SciencesDetail from '@/components/SciencesDetail';
 import { SCIENCES } from '@/lib/sciences-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -37,7 +38,7 @@ export default async function SciencePage({
   return (
     <>
       <Header />
-      <SciencesDetail id={id} />
+      <SciencesDetail id={id} contexts={contextsFor(`sciences/${id}`, id)} />
       <Footer />
     </>
   );

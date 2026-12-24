@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import AgamaDetailView from '@/components/AgamaDetail';
 import { AGAMAS_DETAILS } from '@/lib/agamas-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function AgamaPage({
   return (
     <>
       <Header />
-      <AgamaDetailView id={id} />
+      <AgamaDetailView id={id} contexts={contextsFor(`agamas/${id}`)} />
       <Footer />
     </>
   );

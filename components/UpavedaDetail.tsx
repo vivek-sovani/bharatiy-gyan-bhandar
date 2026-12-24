@@ -4,8 +4,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { UPAVEDAS_DETAILS as DETAILS_EN } from '@/lib/upavedas-data';
 import { UPAVEDAS_DETAILS as DETAILS_MR } from '@/lib/upavedas-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import SeasonWheel from './SeasonWheel';
 import TopicWorld from './TopicWorld';
 import HowManyHeads from './HowManyHeads';
@@ -20,7 +19,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   dhanurveda: <ArmyFromAbove />,
 };
 
-export default function UpavedaDetail({ id }: { id: string }) {
+export default function UpavedaDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -40,7 +39,7 @@ export default function UpavedaDetail({ id }: { id: string }) {
   const allUpavedas = Object.values(DETAILS);
   const otherUpavedas = allUpavedas.filter((u) => u.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[id];
+  const context = contexts[lang];
 
   const openingVerse = (
     <aside className="sec-aside">
@@ -150,7 +149,7 @@ export default function UpavedaDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${id === 'ayurveda' ? 'lk-medicine' : 'corpus-upavedas'}.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${id === 'ayurveda' ? 'lk-medicine' : 'corpus-upavedas'}.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

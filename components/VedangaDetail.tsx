@@ -11,8 +11,7 @@ import WordTree from './WordTree';
 import SevenSteps from './SevenSteps';
 import WeaveTheWords from './WeaveTheWords';
 import MonthThatSlips from './MonthThatSlips';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import { useLanguage } from '@/lib/LanguageContext';
 import { transliterate } from '@/lib/transliterate';
 
@@ -25,7 +24,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   jyotisha: <MonthThatSlips />,
 };
 
-export default function VedangaDetail({ id }: { id: string }) {
+export default function VedangaDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -45,7 +44,7 @@ export default function VedangaDetail({ id }: { id: string }) {
   const allVedangas = Object.values(DETAILS);
   const otherVedangas = allVedangas.filter((v) => v.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`vedangas/${id}`];
+  const context = contexts[lang];
 
   const openingVerse = (
     <aside className="sec-aside">
@@ -154,7 +153,7 @@ export default function VedangaDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-vedangas.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-vedangas.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

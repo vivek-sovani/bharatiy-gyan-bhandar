@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
-import { MAHAVAKYAS } from '@/lib/mahavakya-data';
+import type { Mahavakya } from '@/lib/mahavakya-data';
 import { JOURNEYS as JOURNEYS_EN, COMPLETE_PATH_ID } from '@/lib/journeys-data';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -14,10 +14,12 @@ import Panchanga from './Panchanga';
 import VerseModal from './VerseModal';
 import ShareButton from './ShareButton';
 
-export default function Hero() {
+const loadAll = () => import('@/lib/mahavakya-data').then((m) => m.MAHAVAKYAS);
+
+export default function Hero({ first }: { first: Mahavakya }) {
   const [showModal, setShowModal] = useState(false);
   const { lang, t } = useLanguage();
-  const { index, next, isToday } = useDailyVerse(MAHAVAKYAS.length);
+  const { verse: vakya, next, isToday } = useDailyVerse(first, loadAll);
 
   // Progress reads localStorage — deferred to a post-mount effect so the
   // server-rendered and first client render agree (no hydration mismatch).
@@ -46,7 +48,6 @@ export default function Hero() {
     startHref = '#journeys';
   }
 
-  const vakya = MAHAVAKYAS[index];
   const verseLabel = isToday
     ? `${t('verse.today_mahavakya')} · ${new Date().toLocaleDateString(
         lang === 'mr' ? 'mr-IN' : 'en-GB',
@@ -110,7 +111,7 @@ export default function Hero() {
         <div className="hero-image">
           <div className="feature-img">
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/hero-manuscript.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/hero-manuscript.webp`}
               alt="Krishna playing the flute under a kadamba tree, 18th-century North Indian Pahari miniature painting folio"
               fetchPriority="high"
               style={{

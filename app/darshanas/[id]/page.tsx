@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import DarshanaDetailView from '@/components/DarshanaDetail';
 import { DARSHANAS_DETAILS } from '@/lib/darshanas-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function DarshanaPage({
   return (
     <>
       <Header />
-      <DarshanaDetailView id={id} />
+      <DarshanaDetailView id={id} contexts={contextsFor(`darshanas/${id}`)} />
       <Footer />
     </>
   );

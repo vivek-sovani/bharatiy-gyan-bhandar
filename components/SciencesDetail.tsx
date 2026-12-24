@@ -15,8 +15,7 @@ import FortuneAndDebt from './FortuneAndDebt';
 import WhoIsMoving from './WhoIsMoving';
 import CircleFromSquare from './CircleFromSquare';
 import KnottedRope from './KnottedRope';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const GLANCE: Record<string, React.ReactNode> = {
@@ -29,7 +28,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   shulba: <KnottedRope />,
 };
 
-export default function SciencesDetail({ id }: { id: string }) {
+export default function SciencesDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
   const SCIENCES = lang === 'mr' ? SCIENCES_MR : SCIENCES_EN;
   const item = SCIENCES.find((s) => s.id === id) || SCIENCES_EN.find((s) => s.id === id);
@@ -45,8 +44,7 @@ export default function SciencesDetail({ id }: { id: string }) {
   const otherItems = SCIENCES.filter((s) => s.id !== item.id);
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
-  const contexts = lang === 'mr' ? CONTEXT_MR : CONTEXT_EN;
-  const context = contexts[`sciences/${item.id}`] || contexts[item.id];
+  const context = contexts[lang];
 
   const sourceVerse = (
     <aside className="sec-aside">
@@ -129,7 +127,7 @@ export default function SciencesDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${basePath}/corpus-sciences.png`}
+              src={`${basePath}/corpus-sciences.webp`}
               alt={item.title}
               fetchPriority="high"
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}

@@ -2,11 +2,8 @@
 
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import type { SectionDetail, SectionItem } from '@/lib/section-data';
-import { SECTION_DETAILS as DETAILS_EN } from '@/lib/section-data';
-import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { SectionItem } from '@/lib/section-data';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
 import { CornerOrn, Glyph } from './Ornaments';
@@ -181,37 +178,31 @@ const GLANCES: Record<string, ReactNode> = {
   'bhakti/gaudiya': <WalkTheVari />,
 };
 
+export type ItemPageData = {
+  sectionTitle: string;
+  item: SectionItem;
+  others: Pick<SectionItem, 'id' | 'title' | 'deva'>[];
+};
+
 export default function ItemDetailView({
   slug,
   id,
-  fallbackData,
-  fallbackItem,
+  data,
+  contexts,
 }: {
   slug: string;
   id: string;
-  fallbackData: SectionDetail;
-  fallbackItem: SectionItem;
+  data: Record<'en' | 'mr', ItemPageData>;
+  contexts: TopicContexts;
 }) {
   const { lang, t } = useLanguage();
 
-  const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
-  const sectionData = DETAILS[slug] || fallbackData;
-
-  // Item may not be translated — fall back to English
-  const item =
-    sectionData.items?.find((i) => i.id === id) ||
-    fallbackData.items?.find((i) => i.id === id) ||
-    fallbackItem;
-
-  const otherItems =
-    (sectionData.items || fallbackData.items || []).filter(
-      (i) => i.id !== id
-    );
+  const { sectionTitle, item, others: otherItems } = data[lang];
 
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
   const topic = `${slug}/${id}`;
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[topic];
+  const context = contexts[lang];
 
   const openingVerse = (
     <aside className="sec-aside">
@@ -359,7 +350,7 @@ export default function ItemDetailView({
             <div className="sec-crumb">
               <Link href="/">{t('detail.library')}</Link>
               <span className="sep">→</span>
-              <Link href={`/${slug}/`}>{sectionData.title}</Link>
+              <Link href={`/${slug}/`}>{sectionTitle}</Link>
               <span className="sep">→</span>
               <span className="cur">{item.title}</span>
             </div>
@@ -412,7 +403,7 @@ export default function ItemDetailView({
             }}
           >
             <img
-              src={`${basePath}/corpus-${slug}.png`}
+              src={`${basePath}/corpus-${slug}.webp`}
               alt={item.title}
               fetchPriority="high"
               style={{
@@ -522,8 +513,8 @@ export default function ItemDetailView({
           <div className="shell">
             <h4>
               {lang === 'mr'
-                ? `${sectionData.title} मधील इतर विषय`
-                : `More in ${sectionData.title}`}
+                ? `${sectionTitle} मधील इतर विषय`
+                : `More in ${sectionTitle}`}
             </h4>
             <div className="see-grid">
               {otherItems.slice(0, 6).map((other) => (

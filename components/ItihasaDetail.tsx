@@ -4,8 +4,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { ITIHASA_DETAILS as DETAILS_EN } from '@/lib/itihasa-data';
 import { ITIHASA_DETAILS as DETAILS_MR } from '@/lib/itihasa-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import TopicWorld from './TopicWorld';
 import RoadToLanka from './RoadToLanka';
 import DraupadisQuestion from './DraupadisQuestion';
@@ -16,7 +15,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   ramayana: <RoadToLanka />,
 };
 
-export default function ItihasaDetail({ id }: { id: string }) {
+export default function ItihasaDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -36,7 +35,7 @@ export default function ItihasaDetail({ id }: { id: string }) {
   const allEpics = Object.values(DETAILS);
   const otherEpics = allEpics.filter((e) => e.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`itihasa/${id}`];
+  const context = contexts[lang];
 
   const openingVerse = (
             <aside className="sec-aside">
@@ -173,7 +172,7 @@ export default function ItihasaDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-itihasa.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-itihasa.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

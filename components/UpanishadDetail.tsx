@@ -4,8 +4,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { UPANISHADS_DETAILS as DETAILS_EN } from '@/lib/upanishads-data';
 import { UPANISHADS_DETAILS as DETAILS_MR } from '@/lib/upanishads-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import TopicWorld from './TopicWorld';
 import OpenHand from './OpenHand';
 import BladeOfGrass from './BladeOfGrass';
@@ -32,7 +31,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   brihad: <LightsGoOut />,
 };
 
-export default function UpanishadDetail({ id }: { id: string }) {
+export default function UpanishadDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -52,7 +51,7 @@ export default function UpanishadDetail({ id }: { id: string }) {
   const allUpanishads = Object.values(DETAILS);
   const otherUpanishads = allUpanishads.filter((u) => u.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`upanishads/${id}`];
+  const context = contexts[lang];
 
   const openingVerse = (
             <aside className="sec-aside">
@@ -162,7 +161,7 @@ export default function UpanishadDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-upanishads.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-upanishads.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

@@ -72,7 +72,7 @@ cd android && ./gradlew bundleRelease
 - `lib/routes.ts` → `sectionPath()` builds clean URLs from section objects
 
 ### Images
-- Corpus card thumbnails: `/corpus-{section-id}.png` (in `public/`)
+- Corpus card thumbnails: `/corpus-{section-id}.webp` (in `public/`)
 - Always prefix with `process.env.NEXT_PUBLIC_BASE_PATH || ''` for GitHub Pages compatibility
 
 ### CSS

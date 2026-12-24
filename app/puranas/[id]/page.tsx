@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import PuranaDetailView from '@/components/PuranaDetail';
 import { PURANAS_DETAILS } from '@/lib/puranas-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function PuranaPage({
   return (
     <>
       <Header />
-      <PuranaDetailView id={id} />
+      <PuranaDetailView id={id} contexts={contextsFor(`puranas/${id}`)} />
       <Footer />
     </>
   );

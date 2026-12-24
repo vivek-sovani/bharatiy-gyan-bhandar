@@ -1,13 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import { useLanguage } from '@/lib/LanguageContext';
-import { LIVING_TRY } from '@/lib/living-try';
+import type { TryWords } from '@/lib/living-try';
 
-export default function LivingTry({ id }: { id: string }) {
-  const { lang } = useLanguage();
+export default function LivingTry({ words }: { words: TryWords }) {
   const [selected, setSelected] = useState(0);
-  const words = LIVING_TRY[id][lang === 'mr' ? 'mr' : 'en'];
   const item = words.items[selected];
 
   return (

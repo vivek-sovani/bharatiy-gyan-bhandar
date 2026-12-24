@@ -1,7 +1,7 @@
 // Small "try it" figures for Living Knowledge pages. `show` is drawn large; long strings get a smaller size.
-type Words = { ask: string; caption: string; items: { key: string; show: string; title: string; body: string }[] };
+export type TryWords = { ask: string; caption: string; items: { key: string; show: string; title: string; body: string }[] };
 
-export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
+export const LIVING_TRY: Record<string, { en: TryWords; mr: TryWords }> = {
   'decimal-system': {
     en: {
       ask: 'The same 5 stands in a different place each time. What is it worth?',

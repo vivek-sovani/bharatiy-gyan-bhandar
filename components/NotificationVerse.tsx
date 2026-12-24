@@ -1,11 +1,9 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { MAHAVAKYAS } from '@/lib/mahavakya-data';
-import { SUBHASHITS } from '@/lib/subhashit-data';
 import { useLanguage } from '@/lib/LanguageContext';
 import { dailyIndex } from '@/lib/useRandomVerse';
-import { OPEN_VERSE_EVENT, consumePendingOpen, initNotifications, isNativeApp } from '@/lib/notifications';
+import { OPEN_VERSE_EVENT, consumePendingOpen, initNotifications, isNativeApp, loadVerses } from '@/lib/notifications';
 import VerseModal from './VerseModal';
 
 type Target = 'daily-mahavakya' | 'daily-subhashita';
@@ -17,6 +15,7 @@ type Target = 'daily-mahavakya' | 'daily-subhashita';
 export default function NotificationVerse() {
   const { lang } = useLanguage();
   const [target, setTarget] = useState<Target | null>(null);
+  const [verses, setVerses] = useState<Awaited<ReturnType<typeof loadVerses>> | null>(null);
 
   useEffect(() => {
     if (!isNativeApp()) return;
@@ -31,18 +30,22 @@ export default function NotificationVerse() {
     return () => window.removeEventListener(OPEN_VERSE_EVENT, onOpen);
   }, []);
 
-  if (!target) return null;
+  useEffect(() => {
+    if (target && !verses) loadVerses().then(setVerses, () => setTarget(null));
+  }, [target, verses]);
+
+  if (!target || !verses) return null;
   const mr = lang === 'mr';
   const close = () => setTarget(null);
 
   if (target === 'daily-mahavakya') {
-    const v = MAHAVAKYAS[dailyIndex(MAHAVAKYAS.length)];
+    const v = verses.mahavakyas[dailyIndex(verses.mahavakyas.length)];
     return (
       <VerseModal open onClose={close} title={v.title} deva={v.deva} translit={v.translit}
         meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} />
     );
   }
-  const v = SUBHASHITS[dailyIndex(SUBHASHITS.length)];
+  const v = verses.subhashits[dailyIndex(verses.subhashits.length)];
   return (
     <VerseModal open onClose={close} deva={v.deva} translit={v.translit}
       meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} />

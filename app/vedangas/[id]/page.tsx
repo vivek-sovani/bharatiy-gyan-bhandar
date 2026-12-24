@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import VedangaDetailView from '@/components/VedangaDetail';
 import { VEDANGAS_DETAILS } from '@/lib/vedangas-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function VedangaPage({
   return (
     <>
       <Header />
-      <VedangaDetailView id={id} />
+      <VedangaDetailView id={id} contexts={contextsFor(`vedangas/${id}`)} />
       <Footer />
     </>
   );

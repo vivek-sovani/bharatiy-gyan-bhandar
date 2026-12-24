@@ -3,6 +3,7 @@ import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
 import VedasView from '@/components/VedasPage';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const metadata: Metadata = withOg('vedas', {
   title: 'The Four Vedas · चत्वारि वेदाः',
@@ -14,7 +15,7 @@ export default function VedasPage() {
   return (
     <>
       <Header />
-      <VedasView />
+      <VedasView contexts={contextsFor('vedas')} />
       <Footer />
     </>
   );

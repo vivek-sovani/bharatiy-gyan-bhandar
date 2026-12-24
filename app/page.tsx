@@ -1,5 +1,3 @@
-'use client';
-
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
@@ -11,7 +9,10 @@ import Contributors from '@/components/Contributors';
 import Concepts from '@/components/Concepts';
 import LivingKnowledge from '@/components/LivingKnowledge';
 import Dinacharya from '@/components/Dinacharya';
-import { DailyStrip, Footer } from '@/components/Frames';
+import DailyStrip from '@/components/DailyStrip';
+import { Footer } from '@/components/Frames';
+import { MAHAVAKYAS } from '@/lib/mahavakya-data';
+import { SUBHASHITS } from '@/lib/subhashit-data';
 import { HomeGate, LibraryBar, PrefaceBar, PrefaceDone } from '@/components/HomeGate';
 
 // Order is a guided-first funnel: orient (Living Tree) → one unified reading
@@ -21,7 +22,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <Hero />
+      <Hero first={MAHAVAKYAS[0]} />
       <div className="home-preface">
         <About />
         <Introduction />
@@ -34,7 +35,7 @@ export default function Home() {
         <LibraryBar />
         <MapTeaser />
         <SectionsGrid />
-        <DailyStrip />
+        <DailyStrip first={SUBHASHITS[0]} />
         <Contributors />
         <Concepts />
         <LivingKnowledge />

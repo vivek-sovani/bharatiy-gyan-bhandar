@@ -197,7 +197,7 @@ export default function SectionsGrid() {
 
               <div className="cards">
                 {eraSections.map((s) => {
-                  const imgPath = `/corpus-${s.id}.png`;
+                  const imgPath = `/corpus-${s.id}.webp`;
                   return (
                     <Link
                       key={s.id}

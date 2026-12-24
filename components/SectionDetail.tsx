@@ -1,15 +1,13 @@
 'use client';
 
 import type { ReactNode } from 'react';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { SECTIONS as SECTIONS_EN } from '@/lib/data';
 import { SECTIONS as SECTIONS_MR } from '@/lib/data_mr';
 import { sectionPath } from '@/lib/routes';
 import type { SectionDetail, SectionItem } from '@/lib/section-data';
-import { SECTION_DETAILS as DETAILS_EN } from '@/lib/section-data';
-import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
@@ -39,13 +37,15 @@ import WhichDoor from './WhichDoor';
 import PlainToPoem from './PlainToPoem';
 import ShrinkingBook from './ShrinkingBook';
 import TopicWorld from './TopicWorld';
-import UpanishadExplorer from './UpanishadExplorer';
-import GenericExplorer from './GenericExplorer';
-import SchoolsSection from './SchoolsSection';
 import { GuidedDeeper } from './Guided';
 import { GENERIC_EXPLORERS } from '@/lib/generic-explorer-data';
 import { useLanguage } from '@/lib/LanguageContext';
 import { saveScroll, useScrollRestoration } from '@/lib/scroll';
+
+// Loaded only by the sections that show them.
+const UpanishadExplorer = dynamic(() => import('./UpanishadExplorer'));
+const GenericExplorer = dynamic(() => import('./GenericExplorer'));
+const SchoolsSection = dynamic(() => import('./SchoolsSection'));
 
 function Crumb({ items }: { items: string[] }) {
   const { t } = useLanguage();
@@ -68,7 +68,7 @@ function Crumb({ items }: { items: string[] }) {
 }
 
 function SecHero({ data, id }: { data: SectionDetail; id: string }) {
-  const imgPath = `/corpus-${id}.png`;
+  const imgPath = `/corpus-${id}.webp`;
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
   return (
@@ -332,12 +332,10 @@ const SECTION_LABELS: Record<string, { en: string; mr: string }> = {
   'tantra-texts': { en: 'Six books', mr: 'सहा ग्रंथ' },
 };
 
-export default function SectionDetailView({ id, data: fallbackData }: { id: string; data: SectionDetail }) {
+export default function SectionDetailView({ id, data, contexts }: { id: string; data: Record<'en' | 'mr', SectionDetail>; contexts: TopicContexts }) {
   const { lang } = useLanguage();
-  const data = lang === 'mr' ? DETAILS_MR[id] : DETAILS_EN[id];
-  const finalData = data || fallbackData;
-
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[id];
+  const finalData = data[lang];
+  const context = contexts[lang];
 
   // Restore scroll position if the user is returning from a detail page
   useScrollRestoration(`section:${id}`);
@@ -369,7 +367,7 @@ export default function SectionDetailView({ id, data: fallbackData }: { id: stri
       ) : (
         <>
           {id === 'upanishads' && <UpanishadExplorer />}
-          {GENERIC_EXPLORERS[id] && <GenericExplorer sectionId={id} />}
+          {GENERIC_EXPLORERS[id] && <GenericExplorer sectionId={id} detail={finalData} />}
           {id === 'darshanas' && <SchoolsSection />}
 
           {finalData.layout === 'primer' ? (

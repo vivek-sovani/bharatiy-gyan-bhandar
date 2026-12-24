@@ -38,7 +38,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Cosmic & metaphysical order ──────────────────────
   {
     id: 'rta',
-    image: 'concept-rta.png',
+    image: 'concept-rta.webp',
     name: 'Ṛta',
     deva: 'ऋत',
     seal: 'ऋ',
@@ -84,7 +84,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'satya',
-    image: 'concept-satya.png',
+    image: 'concept-satya.webp',
     name: 'Satya',
     deva: 'सत्य',
     seal: 'स',
@@ -130,7 +130,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'brahman',
-    image: 'concept-brahman.png',
+    image: 'concept-brahman.webp',
     name: 'Brahman',
     deva: 'ब्रह्मन्',
     seal: 'ब्र',
@@ -176,7 +176,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'atman',
-    image: 'concept-atman.png',
+    image: 'concept-atman.webp',
     name: 'Ātman',
     deva: 'आत्मन्',
     seal: 'आ',
@@ -222,7 +222,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'maya',
-    image: 'concept-maya.png',
+    image: 'concept-maya.webp',
     name: 'Māyā',
     deva: 'माया',
     seal: 'मा',
@@ -264,7 +264,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Action, ethics & society ─────────────────────────
   {
     id: 'dharma',
-    image: 'concept-dharma.png',
+    image: 'concept-dharma.webp',
     name: 'Dharma',
     deva: 'धर्म',
     seal: 'ध',
@@ -310,7 +310,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'karma',
-    image: 'concept-karma.png',
+    image: 'concept-karma.webp',
     name: 'Karma',
     deva: 'कर्म',
     seal: 'क',
@@ -362,7 +362,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'purusharthas',
-    image: 'concept-purusharthas.png',
+    image: 'concept-purusharthas.webp',
     name: 'Puruṣārtha',
     deva: 'पुरुषार्थ',
     seal: 'पु',
@@ -404,7 +404,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Bondage & liberation ─────────────────────────────
   {
     id: 'samsara',
-    image: 'concept-samsara.png',
+    image: 'concept-samsara.webp',
     name: 'Saṃsāra',
     deva: 'संसार',
     seal: 'सं',
@@ -450,7 +450,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'moksha',
-    image: 'concept-moksha.png',
+    image: 'concept-moksha.webp',
     name: 'Mokṣa',
     deva: 'मोक्ष',
     seal: 'मो',
@@ -496,7 +496,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'yoga',
-    image: 'concept-yoga.png',
+    image: 'concept-yoga.webp',
     name: 'Yoga',
     deva: 'योग',
     seal: 'यो',
@@ -622,7 +622,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Mind, matter & cosmos ────────────────────────────
   {
     id: 'purusha-prakriti',
-    image: 'concept-purusha-prakriti.png',
+    image: 'concept-purusha-prakriti.webp',
     name: 'Puruṣa & Prakṛti',
     deva: 'पुरुष · प्रकृति',
     seal: 'पुप्र',
@@ -662,7 +662,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'triguna',
-    image: 'concept-triguna.png',
+    image: 'concept-triguna.webp',
     name: 'Triguṇa',
     deva: 'त्रिगुण',
     seal: 'त्रि',
@@ -708,7 +708,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'panchamahabhuta',
-    image: 'concept-panchamahabhuta.png',
+    image: 'concept-panchamahabhuta.webp',
     name: 'Pañca-mahābhūta',
     deva: 'पञ्चमहाभूत',
     seal: 'पं',
@@ -754,7 +754,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'kala-yuga',
-    image: 'concept-kala-yuga.png',
+    image: 'concept-kala-yuga.webp',
     name: 'Kāla & Yuga',
     deva: 'काल · युग',
     seal: 'का',
@@ -802,7 +802,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Knowledge & epistemology ─────────────────────────
   {
     id: 'pramana',
-    image: 'concept-pramana.png',
+    image: 'concept-pramana.webp',
     name: 'Pramāṇa',
     deva: 'प्रमाण',
     seal: 'प्र',
@@ -850,7 +850,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Heterodox concepts (Bauddha & Jaina) ─────────────
   {
     id: 'duhkha',
-    image: 'concept-duhkha.png',
+    image: 'concept-duhkha.webp',
     name: 'Duḥkha',
     deva: 'दुःख',
     seal: 'दुः',
@@ -896,7 +896,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'anatman',
-    image: 'concept-anatman.png',
+    image: 'concept-anatman.webp',
     name: 'Anātman',
     deva: 'अनात्मन्',
     seal: 'अन्',
@@ -942,7 +942,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'pratityasamutpada',
-    image: 'concept-pratityasamutpada.png',
+    image: 'concept-pratityasamutpada.webp',
     name: 'Pratītya-samutpāda',
     deva: 'प्रतीत्यसमुत्पाद',
     seal: 'प्र',
@@ -988,7 +988,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'shunyata',
-    image: 'concept-shunyata.png',
+    image: 'concept-shunyata.webp',
     name: 'Śūnyatā',
     deva: 'शून्यता',
     seal: 'शू',
@@ -1034,7 +1034,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'ahimsa',
-    image: 'concept-ahimsa.png',
+    image: 'concept-ahimsa.webp',
     name: 'Ahiṃsā',
     deva: 'अहिंसा',
     seal: 'अ',
@@ -1080,7 +1080,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'anekantavada',
-    image: 'concept-anekantavada.png',
+    image: 'concept-anekantavada.webp',
     name: 'Anekāntavāda',
     deva: 'अनेकान्तवाद',
     seal: 'अने',
@@ -1128,7 +1128,7 @@ export const CONCEPTS: Concept[] = [
   // ───────────────────────── Aesthetics & language ────────────────────────────
   {
     id: 'rasa',
-    image: 'concept-rasa.png',
+    image: 'concept-rasa.webp',
     name: 'Rasa',
     deva: 'रस',
     seal: 'र',
@@ -1174,7 +1174,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'dhvani',
-    image: 'concept-dhvani.png',
+    image: 'concept-dhvani.webp',
     name: 'Dhvani',
     deva: 'ध्वनि',
     seal: 'ध्व',
@@ -1222,7 +1222,7 @@ export const CONCEPTS: Concept[] = [
   // ─────────────────── Mind, consciousness & the subtle body (added) ──────────────────
   {
     id: 'avastha-turiya',
-    image: 'concept-avastha-turiya.png',
+    image: 'concept-avastha-turiya.webp',
     name: 'Avasthā & Turīya',
     deva: 'अवस्थात्रय व तुरीय',
     seal: 'तु',
@@ -1268,7 +1268,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'antahkarana',
-    image: 'concept-antahkarana.png',
+    image: 'concept-antahkarana.webp',
     name: 'Antaḥkaraṇa',
     deva: 'अंतःकरण',
     seal: 'अं',
@@ -1348,7 +1348,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'panchakosha',
-    image: 'concept-panchakosha.png',
+    image: 'concept-panchakosha.webp',
     name: 'Pañca-kośa',
     deva: 'पंचकोश',
     seal: 'को',
@@ -1388,7 +1388,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'indriya',
-    image: 'concept-indriya.png',
+    image: 'concept-indriya.webp',
     name: 'Indriya',
     deva: 'इंद्रिय',
     seal: 'इं',
@@ -1434,7 +1434,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'samskara-vasana',
-    image: 'concept-samskara-vasana.png',
+    image: 'concept-samskara-vasana.webp',
     name: 'Saṃskāra & Vāsanā',
     deva: 'संस्कार व वासना',
     seal: 'सं',
@@ -1474,7 +1474,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'prana',
-    image: 'concept-prana.png',
+    image: 'concept-prana.webp',
     name: 'Prāṇa',
     deva: 'प्राण',
     seal: 'प्र',
@@ -1516,7 +1516,7 @@ export const CONCEPTS: Concept[] = [
   // ─────────────────── Order, self & the categories of the real (added) ──────────────────
   {
     id: 'atma-guna',
-    image: 'concept-atma-guna.png',
+    image: 'concept-atma-guna.webp',
     name: 'Ātma-guṇa',
     deva: 'आत्मगुण',
     seal: 'आ',
@@ -1556,7 +1556,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'saccidananda',
-    image: 'concept-saccidananda.png',
+    image: 'concept-saccidananda.webp',
     name: 'Saccidānanda',
     deva: 'सच्चिदानंद',
     seal: 'स',
@@ -1596,7 +1596,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'ishvara',
-    image: 'concept-ishvara.png',
+    image: 'concept-ishvara.webp',
     name: 'Īśvara',
     deva: 'ईश्वर',
     seal: 'ई',
@@ -1636,7 +1636,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'nama-rupa',
-    image: 'concept-nama-rupa.png',
+    image: 'concept-nama-rupa.webp',
     name: 'Nāma-rūpa',
     deva: 'नामरूप',
     seal: 'ना',
@@ -1676,7 +1676,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'padartha',
-    image: 'concept-padartha.png',
+    image: 'concept-padartha.webp',
     name: 'Padārtha',
     deva: 'पदार्थ',
     seal: 'प',
@@ -1716,7 +1716,7 @@ export const CONCEPTS: Concept[] = [
   },
   {
     id: 'anu-paramanu',
-    image: 'concept-anu-paramanu.png',
+    image: 'concept-anu-paramanu.webp',
     name: 'Aṇu & Paramāṇu',
     deva: 'अणु व परमाणु',
     seal: 'अ',

@@ -2,8 +2,8 @@
 
 import { Capacitor } from '@capacitor/core';
 import { LocalNotifications } from '@capacitor/local-notifications';
-import { MAHAVAKYAS } from './mahavakya-data';
-import { SUBHASHITS } from './subhashit-data';
+import type { Mahavakya } from './mahavakya-data';
+import type { Subhashit } from './subhashit-data';
 import { dailyIndex } from './useRandomVerse';
 
 // Daily-verse local notifications (Android app only). Notifications are
@@ -60,13 +60,21 @@ function collectionFor(s: NotifySettings, date: Date): 'subhashita' | 'mahavakya
   return Math.floor(date.getTime() / 86400000) % 2 === 0 ? 'subhashita' : 'mahavakya';
 }
 
-function notificationFor(s: NotifySettings, date: Date, lang: 'en' | 'mr') {
+type Verses = { mahavakyas: Mahavakya[]; subhashits: Subhashit[] };
+
+// Loaded on demand, so that readers on the web never download the collections for this.
+export async function loadVerses(): Promise<Verses> {
+  const [m, s] = await Promise.all([import('./mahavakya-data'), import('./subhashit-data')]);
+  return { mahavakyas: m.MAHAVAKYAS, subhashits: s.SUBHASHITS };
+}
+
+function notificationFor(s: NotifySettings, date: Date, lang: 'en' | 'mr', verses: Verses) {
   const coll = collectionFor(s, date);
   const id = date.getFullYear() * 10000 + (date.getMonth() + 1) * 100 + date.getDate();
   const at = new Date(date.getFullYear(), date.getMonth(), date.getDate(), s.hour, s.minute, 0, 0);
 
   if (coll === 'mahavakya') {
-    const v = MAHAVAKYAS[dailyIndex(MAHAVAKYAS.length, date)];
+    const v = verses.mahavakyas[dailyIndex(verses.mahavakyas.length, date)];
     return {
       id,
       title: "Today's Mahāvākya · आजचे महावाक्य",
@@ -75,7 +83,7 @@ function notificationFor(s: NotifySettings, date: Date, lang: 'en' | 'mr') {
       extra: { open: 'daily-mahavakya' },
     };
   }
-  const v = SUBHASHITS[dailyIndex(SUBHASHITS.length, date)];
+  const v = verses.subhashits[dailyIndex(verses.subhashits.length, date)];
   return {
     id,
     title: "Today's Subhāṣita · आजचे सुभाषित",
@@ -98,15 +106,16 @@ async function cancelAll() {
 // with each date's actual verse text.
 export async function rescheduleDailyVerses(s: NotifySettings = getNotifySettings()) {
   if (!isNativeApp()) return;
+  const verses = s.enabled ? await loadVerses() : null;
   await cancelAll();
-  if (!s.enabled) return;
+  if (!verses) return;
 
   const lang = (localStorage.getItem('bgb-lang') === 'mr' ? 'mr' : 'en') as 'en' | 'mr';
   const now = new Date();
   const notifications = [];
   for (let i = 0; i < DAYS_AHEAD; i++) {
     const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
-    const n = notificationFor(s, d, lang);
+    const n = notificationFor(s, d, lang, verses);
     if (n.schedule.at.getTime() > Date.now()) notifications.push(n);
   }
   await LocalNotifications.schedule({ notifications });

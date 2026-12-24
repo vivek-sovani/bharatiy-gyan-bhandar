@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import UpavedaDetailView from '@/components/UpavedaDetail';
 import { UPAVEDAS_DETAILS } from '@/lib/upavedas-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function UpavedaPage({
   return (
     <>
       <Header />
-      <UpavedaDetailView id={id} />
+      <UpavedaDetailView id={id} contexts={contextsFor(id)} />
       <Footer />
     </>
   );

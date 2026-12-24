@@ -6,8 +6,7 @@
 import type { JourneyStep } from './journeys-data';
 import { SECTIONS as SECTIONS_EN } from './data';
 import { SECTIONS as SECTIONS_MR } from './data_mr';
-import { SECTION_DETAILS as DETAILS_EN } from './section-data';
-import { SECTION_DETAILS as DETAILS_MR } from './section-data_mr';
+import { SECTION_OUTLINE } from './section-outline';
 
 type Lang = 'en' | 'mr';
 
@@ -165,7 +164,7 @@ const NO_ITEM_PAGES = new Set(['vedas', 'shruti-smriti']);
 export function completePathSteps(chained: JourneyStep[], lang: Lang): JourneyStep[] {
   const base = new Map(chained.map((s) => [s.path, s]));
   const sections = lang === 'mr' ? SECTIONS_MR : SECTIONS_EN;
-  const details = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
+  const outline = SECTION_OUTLINE[lang];
 
   const curated = ORDER.map((path): JourneyStep => {
     const existing = base.get(path);
@@ -187,7 +186,7 @@ export function completePathSteps(chained: JourneyStep[], lang: Lang): JourneySt
     steps.push(step);
     const sid = sectionOf(step);
     if (lastIndex.get(sid) !== i || NO_ITEM_PAGES.has(sid)) return;
-    for (const item of details[sid]?.items ?? []) {
+    for (const item of outline[sid] ?? []) {
       const path = `/${sid}/${item.id}/`;
       if (have.has(path)) continue;
       const sectionTitle = sections.find((x) => x.id === sid)?.title ?? sid;

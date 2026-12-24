@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import NastikaDetailView from '@/components/NastikaDetail';
 import { NASTIKA_DETAILS } from '@/lib/nastika-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function NastikaPage({
   return (
     <>
       <Header />
-      <NastikaDetailView id={id} />
+      <NastikaDetailView id={id} contexts={contextsFor(`nastika-darshanas/${id}`)} />
       <Footer />
     </>
   );

@@ -222,7 +222,7 @@ Both have a `VerseModal` that opens on "Show explanation →" with full meaning 
 - Filter chips: **Canon type** (Śruti, Smṛti, Āgama/Tantra, Nāstika, Parallel, Auxiliary) and **Topic** (Foundational, Philosophy, Applied, Language, Literature, Practice)
 - Sections are grouped by **era** with full-width era banners (`EraHeader`)
 - Era banners have emblems (SVG line-art) from `Ornaments`
-- Each card shows: thumbnail image (`/corpus-{id}.png`), number, tag, title, Devanāgarī name, blurb, 3 facet chips
+- Each card shows: thumbnail image (`/corpus-{id}.webp`), number, tag, title, Devanāgarī name, blurb, 3 facet chips
 - Uses `saveScroll` / `useScrollRestoration` so back-navigation returns to the same position
 
 ### `components/LivingKnowledge.tsx`
@@ -436,7 +436,7 @@ Each contribution can be flagged `debated: true`, shown with a "Debated claim" l
 
 - **`'use client'`** — most components are client components (no RSC-specific patterns)
 - **Bilingual data pattern:** `const DATA = lang === 'mr' ? DATA_MR : DATA_EN`
-- **Image paths:** corpus thumbnail images follow `/corpus-{section-id}.png` naming; accessed via `NEXT_PUBLIC_BASE_PATH` prefix
+- **Image paths:** corpus thumbnail images follow `/corpus-{section-id}.webp` naming; accessed via `NEXT_PUBLIC_BASE_PATH` prefix
 - **CSS class naming:** BEM-adjacent but not strict — `.hdr`, `.hdr-inner`, `.hdr-nav`, `.card`, `.card-thumb`, `.frame`, `.frame-hd`, `.shell`, etc.
 - **No test suite** exists in the project
 - **`data-deva` attribute** on `<html>` (default `"on"`) gates `.deva-only` elements — designed to allow a future "hide Devanāgarī" toggle

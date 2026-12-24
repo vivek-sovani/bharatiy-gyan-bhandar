@@ -5,6 +5,7 @@ import { Footer } from '@/components/Frames';
 import ItihasaDetailView from '@/components/ItihasaDetail';
 import { ITIHASA_DETAILS } from '@/lib/itihasa-data';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 export const dynamicParams = false;
 
@@ -38,7 +39,7 @@ export default async function ItihasaPage({
   return (
     <>
       <Header />
-      <ItihasaDetailView id={id} />
+      <ItihasaDetailView id={id} contexts={contextsFor(`itihasa/${id}`)} />
       <Footer />
     </>
   );

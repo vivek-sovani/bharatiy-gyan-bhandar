@@ -4,8 +4,7 @@ import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { PURANAS_DETAILS as DETAILS_EN } from '@/lib/puranas-data';
 import { PURANAS_DETAILS as DETAILS_MR } from '@/lib/puranas-data_mr';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import TopicWorld from './TopicWorld';
 import ThreeStepsOfVamana from './ThreeStepsOfVamana';
 import EveryGodGaveSomething from './EveryGodGaveSomething';
@@ -18,7 +17,7 @@ const GLANCE: Record<string, React.ReactNode> = {
   vaishnava: <ThreeStepsOfVamana />,
 };
 
-export default function PuranaDetail({ id }: { id: string }) {
+export default function PuranaDetail({ id, contexts }: { id: string; contexts: TopicContexts }) {
   const { lang, t } = useLanguage();
 
   const DETAILS = lang === 'mr' ? DETAILS_MR : DETAILS_EN;
@@ -38,7 +37,7 @@ export default function PuranaDetail({ id }: { id: string }) {
   const allPuranaGroups = Object.values(DETAILS);
   const otherPuranaGroups = allPuranaGroups.filter((p) => p.id !== id);
 
-  const context = (lang === 'mr' ? CONTEXT_MR : CONTEXT_EN)[`puranas/${id}`];
+  const context = contexts[lang];
 
   const openingVerse = (
             <aside className="sec-aside">
@@ -176,7 +175,7 @@ export default function PuranaDetail({ id }: { id: string }) {
           </div>
           <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
             <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-puranas.png`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-puranas.webp`}
               alt={data.title}
               fetchPriority="high"
               style={{

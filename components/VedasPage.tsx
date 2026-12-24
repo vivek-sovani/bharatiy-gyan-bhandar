@@ -6,8 +6,7 @@ import SectionExplorer from './SectionExplorer';
 import { GuidedDeeper } from './Guided';
 import OneFireFourPriests from './OneFireFourPriests';
 import TopicWorld from './TopicWorld';
-import { TOPIC_CONTEXT as CONTEXT_EN } from '@/lib/topic-context';
-import { TOPIC_CONTEXT as CONTEXT_MR } from '@/lib/topic-context_mr';
+import type { TopicContexts } from '@/lib/topic-contexts';
 import { CornerOrn, Glyph } from './Ornaments';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -2798,7 +2797,7 @@ function VedaTabs() {
   );
 }
 
-export default function VedasView() {
+export default function VedasView({ contexts }: { contexts: TopicContexts }) {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
   const { lang, t } = useLanguage();
 
@@ -2835,7 +2834,7 @@ export default function VedasView() {
           </div>
           <div className="sec-hero-img-wrap">
             <img
-              src={`${basePath}/corpus-vedas.png`}
+              src={`${basePath}/corpus-vedas.webp`}
               alt="The Four Vedas"
               fetchPriority="high"
               style={{
@@ -2850,7 +2849,7 @@ export default function VedasView() {
       </section>
 
       <TopicWorld
-        ctx={(lang === 'mr' ? CONTEXT_MR : CONTEXT_EN).vedas}
+        ctx={contexts[lang]!}
         glance={<OneFireFourPriests />}
         source={null}
         workingLabel={lang === 'mr' ? 'चार वेद' : 'The four Vedas'}

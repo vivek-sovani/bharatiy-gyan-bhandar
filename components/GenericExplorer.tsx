@@ -14,8 +14,7 @@ import {
   type TLLane,
   type TLPick,
 } from './explorer-shared';
-import { SECTION_DETAILS as DETAILS_EN, type SectionItem } from '@/lib/section-data';
-import { SECTION_DETAILS as DETAILS_MR } from '@/lib/section-data_mr';
+import type { SectionDetail, SectionItem } from '@/lib/section-data';
 import { GENERIC_EXPLORERS, type GenericGroup } from '@/lib/generic-explorer-data';
 import { sectionPath } from '@/lib/routes';
 import { SECTIONS as SECTIONS_EN } from '@/lib/data';
@@ -29,11 +28,10 @@ function shadeFor(a: number, lo: number, hi: number): number {
   return Math.round(64 - k * 34);
 }
 
-export default function GenericExplorer({ sectionId }: { sectionId: string }) {
+export default function GenericExplorer({ sectionId, detail }: { sectionId: string; detail: SectionDetail }) {
   const { lang, t } = useLanguage();
   const mr = lang === 'mr';
   const cfg = GENERIC_EXPLORERS[sectionId];
-  const detail = (mr ? DETAILS_MR : DETAILS_EN)[sectionId];
   const section = SECTIONS_EN.find((s) => s.id === sectionId);
   const groups = cfg.groups;
   const multi = groups.length > 1;

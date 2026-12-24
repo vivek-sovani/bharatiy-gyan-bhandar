@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
-import ItemDetailView from '@/components/ItemDetailView';
+import ItemDetailView, { type ItemPageData } from '@/components/ItemDetailView';
 import { SECTION_DETAILS } from '@/lib/section-data';
+import { SECTION_DETAILS as SECTION_DETAILS_MR } from '@/lib/section-data_mr';
 import { withOg } from '@/lib/og';
+import { contextsFor } from '@/lib/topic-contexts';
 
 // These sections have their own dedicated /app/[section]/[id]/ routes.
 // The generic handler below should NOT generate params for them.
@@ -55,6 +57,20 @@ export async function generateMetadata({
   });
 }
 
+// Only this item in full, plus the handful of neighbours the page links to. A section or item
+// without a Marathi version falls back to English.
+function itemPageData(slug: string, id: string, lang: 'en' | 'mr'): ItemPageData {
+  const en = SECTION_DETAILS[slug];
+  const section = (lang === 'mr' && SECTION_DETAILS_MR[slug]) || en;
+  const items = section.items || en.items || [];
+  return {
+    sectionTitle: section.title,
+    item: (items.find((i) => i.id === id) || en.items?.find((i) => i.id === id))!,
+    others: items.filter((i) => i.id !== id).slice(0, 6)
+      .map(({ id, title, deva }) => ({ id, title, deva })),
+  };
+}
+
 export default async function ItemPage({
   params,
 }: {
@@ -76,8 +92,8 @@ export default async function ItemPage({
       <ItemDetailView
         slug={slug}
         id={id}
-        fallbackData={section}
-        fallbackItem={item}
+        data={{ en: itemPageData(slug, id, 'en'), mr: itemPageData(slug, id, 'mr') }}
+        contexts={contextsFor(`${slug}/${id}`)}
       />
       <Footer />
     </>
