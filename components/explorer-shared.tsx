@@ -112,9 +112,20 @@ export function Timeline({
   const x = (y: number) => gutter + ((y - range[0]) / (range[1] - range[0])) * (W - gutter - 14);
 
   // On a narrow lane the fixed rows give way to automatic packing so every layer can carry its label
-  // beside its bar, and tick labels thin out so they do not overprint.
+  // beside its bar. Tick labels that would overprint the previous one or leave the drawing are dropped or turned inward.
   const narrow = W < 460;
-  const tickStep = ticks.length > 1 ? Math.max(1, Math.ceil(64 / Math.abs(x(ticks[1]) - x(ticks[0])))) : 1;
+  const tickText = (y: number) =>
+    y === 0 ? (mr ? 'इ.स. १' : '1 CE') : y > 0 ? (mr ? `${num(y, true)} इ.स.` : `${y} CE`) : mr ? `${num(-y, true)} इ.स.पू.` : `${-y} BCE`;
+  const tickLabels = new Map<number, 'start' | 'middle' | 'end'>();
+  let labelEnd = -Infinity;
+  for (const y of ticks) {
+    const w = tickText(y).length * 7;
+    const anchor = x(y) < w / 2 ? 'start' : x(y) > W - w / 2 ? 'end' : 'middle';
+    const from = x(y) - (anchor === 'start' ? 0 : anchor === 'end' ? w : w / 2);
+    if (from < labelEnd + 8) continue;
+    tickLabels.set(y, anchor);
+    labelEnd = from + w;
+  }
 
   // Bars are packed in pixel space so a label that has to sit beside a short bar
   // still reserves its width. Bars with a fixed row (the Vedas) keep that row and
@@ -148,12 +159,10 @@ export function Timeline({
 
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="vx-svg" role="group" aria-label={label}>
-      {ticks.map((y, ti) => (
+      {ticks.map((y) => (
         <g key={y}>
           <line className="vx-tick" x1={x(y)} x2={x(y)} y1={AXIS_H - 4} y2={H} />
-          {ti % tickStep === 0 && <text className="vx-tick-label" x={x(y)} y={AXIS_H - 10} textAnchor={x(y) > W - 36 ? 'end' : 'middle'}>
-            {y === 0 ? (mr ? 'इ.स. १' : '1 CE') : y > 0 ? (mr ? `${num(y, true)} इ.स.` : `${y} CE`) : mr ? `${num(-y, true)} इ.स.पू.` : `${-y} BCE`}
-          </text>}
+          {tickLabels.has(y) && <text className="vx-tick-label" x={x(y)} y={AXIS_H - 10} textAnchor={tickLabels.get(y)}>{tickText(y)}</text>}
         </g>
       ))}
       {laid.map(({ l, placed, h }) => {
