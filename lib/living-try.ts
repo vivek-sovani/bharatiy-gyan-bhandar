@@ -792,4 +792,116 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  'herbal-pharmacopoeia': {
+    en: {
+      ask: 'Open the spice box. What is known about each of them today?',
+      caption: 'Kitchen amounts are harmless for most people. Extracts and tablets are something else.',
+      items: [
+        { key: 'Ginger', show: 'Helps', title: 'Against nausea', body: 'This has been well studied, for example in pregnancy. Ask your doctor about the amount.' },
+        { key: 'Clove', show: 'Numbs', title: 'The aching tooth', body: 'Eugenol dulls the pain for a while. The dentist is still needed.' },
+        { key: 'Turmeric', show: 'Open', title: 'Much hope, little proof', body: 'A splendid spice. The great promises about cancer and memory have not been confirmed.' },
+        { key: 'Ashwagandha', show: 'Be careful', title: 'A little for stress and sleep', body: 'Small studies are encouraging. But rare cases of liver damage are known.' },
+      ],
+    },
+    mr: {
+      ask: 'मसाल्याचा डबा उघडा. कशाबद्दल आज काय माहीत आहे?',
+      caption: 'स्वयंपाकातले प्रमाण बहुतेकांना निर्धोक असते. अर्क आणि गोळ्या ही वेगळी गोष्ट.',
+      items: [
+        { key: 'आले', show: 'मदत करते', title: 'मळमळीवर', body: 'यावर चांगले अभ्यास आहेत, गरोदरपणातल्या मळमळीवरही. किती घ्यावे, ते डॉक्टरांना विचारा.' },
+        { key: 'लवंग', show: 'बधिर करते', title: 'दुखरा दात', body: 'युजेनॉलमुळे थोडा वेळ दुखणे कमी होते. दंतवैद्याकडे मात्र जावेच लागते.' },
+        { key: 'हळद', show: 'प्रश्न खुला', title: 'आशा मोठी, पुरावा थोडा', body: 'मसाला म्हणून झकास! कर्करोग आणि स्मरणशक्ती यांबद्दलचे मोठे दावे सिद्ध झालेले नाहीत.' },
+        { key: 'अश्वगंधा', show: 'जपून', title: 'ताण आणि झोप यांवर थोडी', body: 'लहान अभ्यास आशादायक आहेत. पण यकृताला इजा झाल्याची क्वचित उदाहरणे आहेत.' },
+      ],
+    },
+  },
+  'agni-digestion': {
+    en: {
+      ask: 'How is your fire burning today? Caraka names four states.',
+      caption: 'This is a picture for watching yourself and not a diagnosis.',
+      items: [
+        { key: 'Even', show: 'Sama', title: 'Hungry at the right time', body: 'You eat, become satisfied and forget your belly. This is how it should be.' },
+        { key: 'Irregular', show: 'Viṣama', title: 'Now like this, now like that', body: 'Sometimes ravenous, sometimes no appetite. Regular mealtimes are said to help.' },
+        { key: 'Fierce', show: 'Tīkṣṇa', title: 'Hungry again at once', body: 'The food is gone quickly, and often it burns. Frequent heartburn belongs before a doctor.' },
+        { key: 'Weak', show: 'Manda', title: 'Even a little is too much', body: 'The belly is heavy, and one is tired. The old advice is to eat less, warm and light.' },
+      ],
+    },
+    mr: {
+      ask: 'आज तुमचा अग्नी कसा आहे? चरक चार अवस्था सांगतो.',
+      caption: 'स्वतःकडे पाहण्यासाठी हे एक चित्र आहे, रोगनिदान नव्हे.',
+      items: [
+        { key: 'सम', show: 'नेमका', title: 'वेळेवर भूक', body: 'खाता, समाधान होते, आणि पोटाची आठवणही राहत नाही. असेच असावे.' },
+        { key: 'विषम', show: 'लहरी', title: 'कधी असा, कधी तसा', body: 'कधी कडकडून भूक, कधी इच्छाच नाही. वेळेवर जेवल्याने बरे वाटते असे म्हणतात.' },
+        { key: 'तीक्ष्ण', show: 'प्रखर', title: 'लगेच पुन्हा भूक', body: 'अन्न पटकन पचते, आणि अनेकदा जळजळते. वारंवार जळजळ होत असेल, तर डॉक्टरांना दाखवा.' },
+        { key: 'मंद', show: 'मंदावलेला', title: 'थोडेही जास्त होते', body: 'पोट जड आणि अंगात सुस्ती. कमी, गरम आणि हलके खा, असा जुना सल्ला.' },
+      ],
+    },
+  },
+  equanimity: {
+    en: {
+      ask: 'Which part lies in your hands?',
+      caption: 'A small sorting exercise that Kṛṣṇa and Epictetus might both have liked.',
+      items: [
+        { key: 'An exam', show: 'Learning, sleep', title: 'Not: the questions', body: 'You can prepare and arrive on time. Which question comes is not yours to decide.' },
+        { key: 'An interview', show: 'Being honest', title: 'Not: the decision', body: 'Perhaps somebody else fits better. That is not a verdict on your life.' },
+        { key: 'A quarrel', show: 'Your next sentence', title: 'Not: the other person’s mood', body: 'One sentence less is sometimes the best contribution.' },
+        { key: 'The harvest', show: 'Seed, care, insurance', title: 'Not: the rain', body: 'And demanding fair prices together with others also lies in human hands.' },
+      ],
+    },
+    mr: {
+      ask: 'यांतले तुमच्या हातात काय आहे?',
+      caption: 'कृष्णालाही आणि एपिक्टेटसलाही आवडला असता असा छोटा अभ्यास.',
+      items: [
+        { key: 'परीक्षा', show: 'अभ्यास, झोप', title: 'प्रश्नपत्रिका मात्र नाही', body: 'तयारी करता येते, आणि वेळेवर पोहोचता येते. कोणता प्रश्न येईल, हे तुम्ही ठरवत नाही.' },
+        { key: 'मुलाखत', show: 'प्रामाणिक असणे', title: 'निर्णय मात्र नाही', body: 'कदाचित दुसरे कोणी जास्त योग्य असेल. तो तुमच्या आयुष्याचा निकाल नव्हे.' },
+        { key: 'भांडण', show: 'तुमचे पुढचे वाक्य', title: 'समोरच्याचा राग मात्र नाही', body: 'कधीकधी एक वाक्य कमी बोलणे, हीच सर्वांत मोठी मदत असते.' },
+        { key: 'पीक', show: 'बी, निगा, विमा', title: 'पाऊस मात्र नाही', body: 'आणि योग्य भावासाठी एकत्र येणे, हेही माणसांच्याच हातात असते.' },
+      ],
+    },
+  },
+  'five-elements': {
+    en: {
+      ask: 'Which senses can reach which element?',
+      caption: 'The coarser the element, the more ways there are to notice it.',
+      items: [
+        { key: 'Space', show: 'Hear', title: 'Only sound', body: 'It gives everything room. One cannot grasp it, but one can call out in it.' },
+        { key: 'Wind', show: '+ feel', title: 'You cannot see it', body: 'But the leaves give it away, and the skin notices it at once.' },
+        { key: 'Fire', show: '+ see', title: 'It gives form its light', body: 'You see it, feel it and hear it crackle.' },
+        { key: 'Water', show: '+ taste', title: 'It takes every shape', body: 'The old texts say that pure water has a sweet taste.' },
+        { key: 'Earth', show: '+ smell', title: 'All five senses', body: 'You know this smell from the first rain on dry ground.' },
+      ],
+    },
+    mr: {
+      ask: 'कोणते भूत कोणत्या इंद्रियांना कळते?',
+      caption: 'भूत जितके स्थूल, तितक्या जास्त वाटांनी ते जाणवते.',
+      items: [
+        { key: 'आकाश', show: 'ऐकू येते', title: 'फक्त शब्द', body: 'ते सगळ्यांना जागा देते. धरता येत नाही, पण त्यात हाक मारता येते.' },
+        { key: 'वायू', show: '+ स्पर्श', title: 'दिसत मात्र नाही', body: 'पण पाने त्याचे गुपित सांगतात, आणि कातडीला तो लगेच कळतो.' },
+        { key: 'तेज', show: '+ रूप', title: 'रूपाला उजेड देते', body: 'ते दिसते, त्याची ऊब लागते, आणि तडतड ऐकूही येते.' },
+        { key: 'आप', show: '+ रस', title: 'प्रत्येक आकार घेते', body: 'शुद्ध पाण्याची चव गोड असते, असे जुने ग्रंथ सांगतात.' },
+        { key: 'पृथ्वी', show: '+ गंध', title: 'पाचही इंद्रिये', body: 'हा वास तुम्हाला माहीत आहे. कोरड्या जमिनीवर पहिला पाऊस पडतो, तेव्हाचा!' },
+      ],
+    },
+  },
+  'cyclical-time': {
+    en: {
+      ask: 'Wheel or line? Look at four things from your own life.',
+      caption: 'Most things are both at once, like a wheel that rolls along a road.',
+      items: [
+        { key: 'The monsoon', show: 'Wheel', title: 'It comes back every year', body: 'But no two are alike, and the climate is changing the rhythm.' },
+        { key: 'Your birthday', show: 'Both', title: 'The date returns', body: 'And the number of candles grows. Here one can see the rolling wheel best.' },
+        { key: 'Compound interest', show: 'Line', title: 'It only goes up', body: 'The moneylender does not know any winter.' },
+        { key: 'A broken cup', show: 'Line', title: 'It does not mend itself', body: 'Physicists call this the arrow of time. Glue helps a little.' },
+      ],
+    },
+    mr: {
+      ask: 'चाक की रेघ? आपल्याच आयुष्यातल्या चार गोष्टी पाहा.',
+      caption: 'बहुतेक गोष्टी दोन्ही असतात, रस्त्यावरून जाणाऱ्या चाकासारख्या.',
+      items: [
+        { key: 'पावसाळा', show: 'चाक', title: 'दरवर्षी परत येतो', body: 'पण कोणतेच दोन सारखे नसतात, आणि हवामानबदलाने त्याची लयही बदलते आहे.' },
+        { key: 'वाढदिवस', show: 'दोन्ही', title: 'तारीख परत येते', body: 'आणि मेणबत्त्या मात्र वाढत जातात. पुढे जाणारे चाक इथे सर्वांत छान दिसते.' },
+        { key: 'चक्रवाढ व्याज', show: 'रेघ', title: 'नावात चक्र, पण वरच जाते', body: 'सावकाराला हिवाळा माहीतच नसतो!' },
+        { key: 'फुटलेला कप', show: 'रेघ', title: 'स्वतःहून जुळत नाही', body: 'भौतिकशास्त्रज्ञ याला काळाचा बाण म्हणतात. डिंकाने थोडी मदत होते.' },
+      ],
+    },
+  },
 };

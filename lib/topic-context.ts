@@ -16302,4 +16302,294 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Mindfulness', href: 'https://en.wikipedia.org/wiki/Mindfulness' },
     ],
   },
+  'living-knowledge/herbal-pharmacopoeia': {
+    hook: 'In 1995 two researchers in America received a patent on healing wounds with turmeric. Every grandmother in India could have told them about it.',
+    intro: {
+      title: 'Who knows what a root is good for?',
+      paras: [
+        'Turmeric on a cut, ginger tea for a cold, a clove on an aching tooth. In many houses the first pharmacy is the spice box.',
+        'But a forest contains thousands of plants. One heals, one feeds, and a third one kills. They often look alike.',
+        'So somebody had to try, notice, name and pass on. This went on for centuries, and in the end it filled libraries.',
+      ],
+    },
+    story: [
+      { figure: 'seed', label: 'The problem', title: 'Which leaf is the right one?', body: 'A person lies in fever, and outside a hundred herbs are growing. Whoever picks the wrong one does harm. The same plant also works differently in the root and in the leaf, fresh and dried, in a small amount and in a large one. How does one keep track of all this without books or a laboratory?' },
+      { figure: 'garland', label: 'The people', title: 'Shepherds, physicians and dictionaries', body: 'Caraka gives advice that is worth remembering. One should learn the plants from goatherds, shepherds and people who live in the forest. The physician then has to know how and when they are used. Caraka arranges five hundred remedies in fifty groups. Later came the nighaṇṭus, dictionaries of plants, and Bhāvamiśra even included new arrivals from abroad in the sixteenth century.' },
+      { figure: 'scales', label: 'The new idea', title: 'An order by taste and effect', body: 'The remedies were sorted by taste, by warming or cooling, and by what happens to them after digestion. So a new plant could be placed in the system. A second rule is even more important: there is nothing in the world that could not be a medicine, if it is used sensibly and for a purpose. The amount decides.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From snakeroot to the tablet', body: 'In 1949 the Bombay doctor Rustom Jal Vakil published a study of sarpagandhā with fifty patients who had high blood pressure. Three years later chemists isolated reserpine from it, one of the first effective drugs against the illness. The turmeric patent was withdrawn in 1997 after an Indian objection. Today India keeps a digital library of old recipes so that this does not happen again.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Who owns a plant?', prose: ['The patent on turmeric fell because Indian scientists could show old texts. Knowledge that was written down could be defended.', 'But much knowledge belongs to Adivasi communities and was never written down. If a company earns money with it, they should have a share. For the plant ārogyapaccha of the Kāṇi people in Kerala this was tried for the first time.'], points: [{ text: 'The patent was revoked in 1997. The agreement with the Kāṇi became known around the world.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Pepper ruled the seas', prose: ['Long pepper, ginger and cardamom were remedies and goods in one. For them ships sailed to Rome and later around Africa.', 'The forest pays for this as well. Some medicinal plants have become rare because too much was dug up. It would be better to grow them.'], points: [{ text: 'The spice trade with Rome is well documented. Several medicinal plants of India are on the lists of threatened species.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Grandmother’s knowledge', prose: ['Women usually treated children, women in childbed and colds at home. They stand in no book by name.', 'What they knew was often good, but not always. High fever, breathlessness and snakebite belong in a hospital, and as quickly as possible.'], points: [{ text: 'The role of household medicine is described in many studies. The advice is generally accepted.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What the trial shows', prose: ['Artemisinin from a Chinese herb, for which Tu Youyou received the Nobel Prize, saves lives today. So plants can contain treasures.', 'For turmeric thousands of studies have been written, but convincing proof in patients is still lacking. The body hardly absorbs curcumin. Natural also does not mean harmless. Ashwagandha has been linked with liver damage in rare cases.'], points: [{ text: 'A much-noted review of 2017 found no convincing clinical trial of curcumin. Cases of liver injury with ashwagandha have been published.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Plants that are worshipped', prose: ['Tulsī stands in front of the house, bel belongs to Śiva and dūrvā to Gaṇapati. Whoever worships a plant knows it and does not uproot it.', 'The Atharvaveda speaks to the herbs as to goddesses: “You were born by day and by night.”'], points: [{ text: 'Hymns to healing plants are found in the Ṛgveda 10.97 and in the Atharvaveda.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'From the Himalaya to the coast', prose: ['Few countries have so many climates in one. In the snow grows something different from what grows in the rainforest or in the desert.', 'For this reason the pharmacy was richly stocked. And for the same reason the names are confusing, because one word can mean different plants in different regions.'], points: [{ text: 'Several thousand plants are used medicinally in India. The question of which plant an old name means is a subject of research.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'People were ill, the forest was full of plants, and shepherds knew what the goats avoided. The thought that came out of this was that every plant can be a remedy, if one knows what for and how much. Should one therefore trust old remedies? They are an excellent place to begin searching, but age is not a proof. What helps will show it in a trial, and what does not help may retire with honour. Always tell your doctor which herbs you take, because they can disturb other medicines. Open the spice box today and ask the oldest person in the house what each thing is good for. Write it down. Many a library began in this way.',
+      pressures: ['Fever and wounds without a pharmacy', 'A forest with thousands of plants', 'Shepherds who watched closely'], idea: 'Every plant can be a remedy, if one knows what for and how much', changed: ['Five hundred remedies in fifty groups', 'Dictionaries of plants', 'New drugs from old hints'] },
+    timeline: {
+      title: 'From the forest to the digital library', note: 'Early dates are approximate.', range: [-1000, 2020],
+      lives: [
+        { name: 'Atharvaveda', from: -1000, to: -800, dates: 'c. 1000–800 BCE', note: 'hymns to the herbs' },
+        { name: 'Caraka', from: 100, to: 200, dates: 'c. 1st–2nd c.', note: 'fifty groups of remedies' },
+        { name: 'Bhāvamiśra', from: 1500, to: 1600, dates: '16th c.', note: 'includes new plants' },
+        { name: 'Rustom Jal Vakil', from: 1911, to: 1974, dates: '1911–1974', note: 'tests sarpagandhā' },
+      ],
+      meanwhile: [
+        { year: 77, when: 'c. 77', text: 'Dioscorides describes several hundred plants' },
+        { year: 1563, when: '1563', text: 'Garcia da Orta’s book on Indian remedies is printed in Goa' },
+        { year: 1897, when: '1897', text: 'Aspirin is made at Bayer' },
+        { year: 2015, when: '2015', text: 'The Nobel Prize for Tu Youyou' },
+      ],
+    },
+    claims: [
+      { claim: 'Does turmeric cure cancer or diabetes?', answer: 'There is no proof of this. As a spice it is a good thing. High doses of extracts can do harm.', evidence: 'documented' },
+      { claim: 'Are plant medicines free of side effects?', answer: 'No. What has an effect can also have a side effect. Some interfere with other medicines.', evidence: 'documented' },
+      { claim: 'Was the turmeric patent really revoked?', answer: 'Yes, in 1997, after India’s Council of Scientific and Industrial Research had presented old sources.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Carakasaṁhitā, Sūtrasthāna 1 and 4', by: 'Caraka', note: 'From the shepherds to the fifty groups.' },
+      { name: 'Bhāvaprakāśa', by: 'Bhāvamiśra', note: 'A dictionary of plants that is still used.' },
+      { name: 'Our page on Āyurveda', by: '', note: 'How illness and health were understood.' },
+    ],
+    sources: [
+      { text: 'Vakil 1949: a clinical trial of Rauwolfia', href: 'https://pubmed.ncbi.nlm.nih.gov/18140347/' },
+      { text: 'Wikipedia: Traditional Knowledge Digital Library', href: 'https://en.wikipedia.org/wiki/Traditional_Knowledge_Digital_Library' },
+      { text: 'NCCIH: Turmeric', href: 'https://www.nccih.nih.gov/health/turmeric' },
+    ],
+  },
+  'living-knowledge/agni-digestion': {
+    hook: 'For Āyurveda there is a fire burning in your belly. It wants neither too much wood nor too little.',
+    intro: {
+      title: 'Why does the same meal make one person strong and another person ill?',
+      paras: [
+        'Two brothers eat the same thing. One jumps up and goes to play. The other holds his belly and lies down.',
+        'The food was the same, and so the difference must lie in the people. The old physicians said that it depends on the fire that receives the food.',
+        'They called it agni. Whoever has cooked on a hearth understands at once what they meant.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Too much wood smothers the flame', body: 'A small fire goes out if one throws a thick log on it. A large one burns everything to ashes if it gets nothing. Whoever overeats becomes heavy and tired, and whoever starves becomes weak and irritable. How does one find the right amount, when it is different for everybody and different every day?' },
+      { figure: 'lineage', label: 'The people', title: 'Physicians beside the hearth', body: 'Caraka writes that life, strength, health and joy depend on agni, and that a person dies when it goes out. He distinguishes four states: the fire can burn evenly, irregularly, too fiercely or too weakly. Vāgbhaṭa went further and declared that all illnesses begin with a weak fire. Undigested food, āma, was regarded as the root of many complaints.' },
+      { figure: 'climb', label: 'The new idea', title: 'Cook a second time in the belly', body: 'The idea is as simple as a kitchen. Food is cooked twice, first in the pot and then in the body. What has been well cooked, warm and lightly spiced makes less work for the second fire. One fills two parts of the stomach with food and drink, and one part stays empty, so that the flame has air.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From fire to bacteria', body: 'Today we know that no fire is burning there. Acid and enzymes break down the food, and in the gut there live as many microbes as our body has cells. They too want to be fed, best of all with fibre from lentils, vegetables and whole grain. The picture is wrong as chemistry, but as advice it is often surprisingly useful.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'A full belly and a quiet land', prose: ['Kings knew that hunger leads to unrest. Granaries were part of good government.', 'To talk about a “weak agni” presupposes that there is enough to eat. For the hungry the fire was not the problem but the empty pot.'], points: [{ text: 'Granaries for times of need are recommended in the Arthaśāstra.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Spices as helpers', prose: ['Ginger, cumin, ajwain, asafoetida and pepper were regarded as kindling for the fire. They also happened to be goods for which the world paid a lot.', 'Asafoetida came from Afghanistan and still does today. A pinch of long-distance trade is in every dāl.'], points: [{ text: 'India still imports most of its asafoetida. The trade in pepper is ancient.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Eating together, eating separately', prose: ['At a feast the leaf is served in a fixed order, and the guest is urged to take more: “Just one puraṇ poḷī!” The physician sighs quietly.', 'In many houses the women eat last and take what is left. No spice helps with that, only a place at the table at the same time.'], points: [{ text: 'That women in many households eat last has been shown by surveys.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What we know about digestion', prose: ['Eating regularly, slowly and with plenty of fibre does the gut good. Ginger helps with nausea. This fits the old advice.', 'Other parts do not fit. That cold water puts out the digestion has not been proved, and blood, weight loss or pain that does not go away must be examined by a doctor.'], points: [{ text: 'The influence of fibre on the bacteria of the gut is well proved. There is no evidence for the danger of cold water in healthy people.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The fire receives the offering', prose: ['What the sacrificial fire is outside, agni is within. In the Gītā Kṛṣṇa says, “As Vaiśvānara I live in the bodies of beings and digest the fourfold food.”', 'This is why many people pause before eating. A meal was an offering and not merely filling up.'], points: [{ text: 'The verse is Bhagavadgītā 15.14.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'The seasons cook as well', prose: ['In winter the fire is regarded as strong, and one may eat rich things. In the rainy season it is weak, and the kitchen becomes lighter.', 'It is true that food spoils faster in the damp heat and stomach infections increase. The advice had its good reasons, even if they were explained differently.'], points: [{ text: 'Seasonal advice is given in the Ṛtucaryā chapters. Infections of the gut increase in the monsoon.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The same meal made one person strong and another ill, people had a hearth before their eyes, and the rain spoiled the food. The thought that came out of this was that what counts is not only what you eat but also what your fire can manage. Is agni the same as metabolism? Not exactly. It is a picture that joins stomach, strength and mood, and not a measurable quantity. Pictures can guide us well as long as we do not confuse them with a laboratory report. At your next meal, stop when you could still eat a little. Wait ten minutes. Notice whether you still want the second helping.',
+      pressures: ['The same meal with different effects', 'The hearth as a picture', 'Food that spoils in the rain'], idea: 'What counts is not only what you eat but also what your fire can manage', changed: ['Light, warm food for the sick', 'A place for spices beside the medicine', 'The rule of leaving a part of the stomach empty'] },
+    timeline: {
+      title: 'Fire in the belly', note: 'Early dates are approximate.', range: [-800, 2020],
+      lives: [
+        { name: 'Bṛhadāraṇyaka Upaniṣad', from: -700, to: -500, dates: 'c. 7th–6th c. BCE', note: 'the fire within a person that digests' },
+        { name: 'Caraka', from: 100, to: 200, dates: 'c. 1st–2nd c.', note: 'four states of agni' },
+        { name: 'Vāgbhaṭa', from: 600, to: 700, dates: 'c. 7th c.', note: 'weak fire as the root of illness' },
+        { name: 'Bhāvamiśra', from: 1500, to: 1600, dates: '16th c.', note: 'kitchen and medicine' },
+      ],
+      meanwhile: [
+        { year: -400, when: 'c. 400 BCE', text: 'In Greece physicians also speak of “cooking” in the body' },
+        { year: 1833, when: '1833', text: 'William Beaumont watches digestion through a wound in the stomach' },
+        { year: 1908, when: '1908', text: 'Elie Metchnikoff receives the Nobel Prize and praises curds' },
+        { year: 2005, when: '2005', text: 'The Nobel Prize for the discovery of the stomach germ' },
+      ],
+    },
+    claims: [
+      { claim: 'Is agni simply stomach acid?', answer: 'No. The word covers more, namely everything that turns food into strength. It cannot be measured with one single value.', evidence: 'documented' },
+      { claim: 'Must one drink warm water?', answer: 'You may if you like it. In healthy people cold water does no harm to digestion. What matters is that the water is clean.', evidence: 'documented' },
+      { claim: 'Is āma the same as “toxins”?', answer: 'Āma means food that has not been properly digested. The modern word “toxins” promises something that nobody has shown in the laboratory.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Carakasaṁhitā, Cikitsāsthāna 15', by: 'Caraka', note: 'The great chapter on agni.' },
+      { name: 'Aṣṭāṅgahṛdaya, Sūtrasthāna 8', by: 'Vāgbhaṭa', note: 'How much should one eat?' },
+      { name: 'Our page on fasting', by: '', note: 'What happens when the fire has a day off.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Agni in Ayurveda', href: 'https://en.wikipedia.org/wiki/Ayurveda' },
+      { text: 'NIDDK: Your digestive system and how it works', href: 'https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works' },
+      { text: 'NCCIH: Ginger', href: 'https://www.nccih.nih.gov/health/ginger' },
+    ],
+  },
+  'living-knowledge/equanimity': {
+    hook: '“You have a right to the action, but never to its fruits.” Many people know this sentence by heart. Hardly anyone finds it easy on the day of the exam results.',
+    intro: {
+      title: 'How do you stay standing when the ground sways?',
+      paras: [
+        'Praise makes us grow, and blame makes us shrink. One message on the telephone, and the whole day has another colour.',
+        'If this is so, then our happiness lies in the hands of others. They pull a string, and we dance.',
+        'Samatva means evenness. It is not the art of feeling nothing but the art of not being knocked down by what one feels.',
+      ],
+    },
+    story: [
+      { figure: 'balance', label: 'The problem', title: 'A scale that never rests', body: 'On a battlefield Arjuna sits down in his chariot. In front of him stand his relatives and teachers. His hands tremble, and the bow slips from him. He knows what is going to follow, and he knows as well what will follow if he goes away. How can anyone act at all in such a storm?' },
+      { figure: 'garland', label: 'The people', title: 'Kṛṣṇa, the Buddha and the Stoics', body: '“Samatvaṁ yoga ucyate,” says Kṛṣṇa, evenness is called yoga. The Buddha teaches upekkhā, the fourth of the heavenly abodes after kindness, compassion and shared joy. At about the same time a freed slave called Epictetus was teaching in the Roman Empire that we should distinguish between what lies in our power and what does not. Many people seem to have needed the same medicine.' },
+      { figure: 'scales', label: 'The new idea', title: 'Do your work and let go of the result', body: 'The advice is practical. You can learn, but you cannot dictate the marks. You can sow, but you cannot make it rain. Whoever is constantly looking sideways at the result does the work badly. So give your whole strength to what is in your hands, and open the hands when it is done.' },
+      { figure: 'lute', label: 'What happened next', title: 'Neither too tight nor too loose', body: 'Evenness is easily confused with indifference. But the one who does not care about anything is only asleep. A string that sounds is taut, and yet it does not snap. In therapy today people learn something similar: to feel an emotion fully and yet not to do the first thing it orders. One can practise this, as one practises an instrument.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A calm that can be misused', prose: ['“Do your duty and do not ask about the reward.” This sentence sounds different when an employer says it to his unpaid workers.', 'Ambedkar and others criticised the Gītā sharply, because it could also be read as a defence of the social order. Tilak, on the other hand, drew from it the strength to fight against foreign rule. The same verse, two directions.'], points: [{ text: 'Tilak’s Gītārahasya appeared in 1915. Ambedkar’s criticism of the Gītā is in his writings.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Profit, loss and a good night’s sleep', prose: ['Merchants live with uncertainty. A ship comes back or it does not. Whoever loses his head at every loss will not stay in business for long.', 'Good investors still say so today: decide according to a plan and not according to the mood of the morning.'], points: [{ text: 'The connection with trade is our own thought.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Who is allowed to be angry?', prose: ['Calm is expected of women and of those with little power, even when they are treated unjustly. That has little to do with samatva.', 'Evenness does not mean swallowing everything. It means being able to say no without trembling, or while trembling.'], points: [{ text: 'This is our own assessment. In the Gītā the evenness leads to action and not to silence.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 2, headline: 'What helps against the storm', prose: ['Those who can look at a situation in another way and name their feelings recover faster from stress. This can be trained.', 'Severe depression or a trauma is not a lack of evenness. It is an illness, and it deserves treatment and not good advice.'], points: [{ text: 'The regulation of emotions is a well-researched field of psychology.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Like a lamp where no wind blows', prose: ['The Gītā describes the person of steady wisdom, sthitaprajña. The wishes flow into this person as rivers flow into the sea, and it does not overflow.', 'For the bhaktas the calm comes from trust. Tukārām says, “Keep me as God wills it,” and lets the mind rest content.'], points: [{ text: 'Gītā 2.54–72 describes the sthitaprajña, and verse 6.19 has the lamp. “Ṭhevile anante taiseci rāhāve” is a well-known abhaṅga of Tukārām.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Rain that nobody can command', prose: ['A farmer in the Deccan knows better than any philosopher what it means to work without being certain of the fruit.', 'He ploughs all the same. Perhaps the teaching was understood so quickly in this country because people already lived by it.'], points: [{ text: 'This is a thought and not a proven connection.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Praise and blame were pulling at people, on the battlefield even the best man lost his courage, and nobody could command the rain. The thought that came out of this was to give everything to the action and to let go of the result. Does this mean that I should want nothing? No. Whoever wants nothing does not even get up. It means that my worth does not hang on the result. Does one ever master it? Hardly ever completely. Gandhi read the verses on the sthitaprajña every evening, probably because he still needed them. The next time a message takes your breath away, wait for three breaths before you answer. This is already the whole exercise in small.',
+      pressures: ['Praise and blame that pull at us', 'A battlefield on which courage failed', 'Rain that nobody can command'], idea: 'Give everything to the action and let go of the result', changed: ['The picture of the person of steady wisdom', 'A help before exams and after defeats', 'An exercise that therapy uses today'] },
+    timeline: {
+      title: 'Those who kept their balance', note: 'Early dates are approximate.', range: [-500, 2020],
+      lives: [
+        { name: 'The Buddha', from: -480, to: -400, dates: 'c. 5th c. BCE', note: 'upekkhā' },
+        { name: 'Bhagavadgītā', from: -200, to: 200, dates: 'c. 2nd c. BCE – 2nd c. CE', note: 'evenness is yoga' },
+        { name: 'Jñāneśvar', from: 1275, to: 1296, dates: '1275–1296', note: 'the steady wisdom in Marathi' },
+        { name: 'B. G. Tilak', from: 1856, to: 1920, dates: '1856–1920', note: 'Gītārahasya, the yoga of action' },
+      ],
+      meanwhile: [
+        { year: 100, when: 'c. 100', text: 'Epictetus teaches in Greece' },
+        { year: 170, when: 'c. 170', text: 'Emperor Marcus Aurelius writes his Meditations in a camp' },
+        { year: 1915, when: '1915', text: 'Tilak’s Gītārahasya appears' },
+        { year: 1993, when: '1993', text: 'Marsha Linehan publishes her book on dialectical behaviour therapy' },
+      ],
+    },
+    claims: [
+      { claim: 'Is evenness the same as indifference?', answer: 'No. The indifferent person does not care. The even-minded person cares and still does not fall over.', evidence: 'documented' },
+      { claim: 'Does the Gītā say that one may not enjoy success?', answer: 'It warns against clinging to it. There is nothing to be said against rejoicing with laḍḍūs.', evidence: 'inferred' },
+      { claim: 'Is there really no right to the fruit?', answer: 'The verse gives advice to the person acting. It is no excuse for withholding wages from anyone.', evidence: 'inferred' },
+    ],
+    texts: [
+      { name: 'Bhagavadgītā 2.47–72', by: '', note: 'From the right to action to the steady mind.' },
+      { name: 'Jñāneśvarī, chapter 2', by: 'Jñāneśvar', note: 'The same in Marathi and full of pictures.' },
+      { name: 'Our page on the Bhagavadgītā', by: '', note: 'What came before and what followed.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Sthitaprajna', href: 'https://en.wikipedia.org/wiki/Sthitaprajna' },
+      { text: 'Wikipedia: Upekkha', href: 'https://en.wikipedia.org/wiki/Upekkha' },
+      { text: 'Wikipedia: Nishkama Karma', href: 'https://en.wikipedia.org/wiki/Nishkama_Karma' },
+    ],
+  },
+  'living-knowledge/five-elements': {
+    hook: 'Earth, water, fire, wind and space. As chemistry the list is long out of date. As a way of looking at the world it is still very much alive.',
+    intro: {
+      title: 'What is the world made of?',
+      paras: [
+        'Take a clay pot. There is earth in it. Water made it soft, fire made it hard, and wind dried it. And the most useful thing about it is the empty space inside.',
+        'A potter thus had all five in his hands every day. Somebody watched him and thought, “Perhaps everything is made like this.”',
+        'The question of what everything consists of is one of the greatest there are. The five elements were an answer that people could touch.',
+      ],
+    },
+    story: [
+      { figure: 'eclipse', label: 'The problem', title: 'A thousand things and one question', body: 'Stone, milk, lightning, breath, mango. The world is confusingly colourful. If everything were completely different from everything else, nobody could understand it. Behind the many there must be a few. But how few, and which ones? And why can I see, hear and smell them at all?' },
+      { figure: 'lineage', label: 'The people', title: 'From the Upaniṣads to the Vaiśeṣikas', body: 'The Taittirīya Upaniṣad lets one come from the other: from the self space, from space wind, from wind fire, from fire water, from water earth. Sāṁkhya lets them arise from finer matter. The Vaiśeṣikas said that the first four consist of indivisible atoms. The Cārvākas crossed out space, because nobody can see it. So here too there was an argument.' },
+      { figure: 'senses', label: 'The new idea', title: 'One element for each sense', body: 'The arrangement is ingenious. Space carries sound. In wind there is touch as well, in fire form too, in water also taste, and in earth smell comes in addition. The coarser the element, the more senses it speaks to. The list of the world is at the same time a list of the ways in which we can know it.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'From five to one hundred and eighteen', body: 'Today the periodic table has 118 elements, and water is not among them, because it consists of hydrogen and oxygen. Fire is not a substance but a process. The old list therefore does not count in chemistry any more. It remains in Āyurveda, in temples, in dance and in everyday speech, wherever people want to express what they themselves are made of.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 1, headline: 'Five for order', prose: ['Rulers and priests liked such lists, because they bring order: five elements, five senses, five fingers. Whoever has the list seems to hold the world in his hand.', 'A good list helps thinking. A list that nobody may question any longer hinders it.'], points: [{ text: 'The love of numbered lists is evident in the texts. The assessment is our own.', evidence: 'inferred' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Potters, smiths and dyers', prose: ['Those who worked with clay, ore and dye knew best how substances change. Their experience was behind the thoughts of the scholars.', 'They rarely get a mention. But without the potter there would not even have been the example of the pot.'], points: [{ text: 'The pot is one of the favourite examples in Indian philosophy. The contribution of craftspeople is a conjecture.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 1, headline: 'We are all of the same earth', prose: ['If the king and the beggar consist of the same five things, then the difference between them is small. Saints said this again and again.', 'Kabīr asks how one can speak of high and low when the same potter has shaped all the pots.'], points: [{ text: 'The picture of the one potter and the many pots is common in the poetry of the saints.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What was right and what was not', prose: ['The idea that a few building blocks are behind everything was great. The search for them led to chemistry all over the world.', 'But the building blocks were others. With the old five one cannot predict why iron rusts. This is why modern chemistry began with weighing and measuring.'], points: [{ text: 'Since Lavoisier elements have been determined by experiment. Today 118 are known.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Five temples and one farewell', prose: ['In the south there is a Śiva temple for each element: earth at Kāñcī, water at Tiruvānaikkāval, fire at Tiruvaṇṇāmalai, wind at Śrīkāḷahasti and space at Cidambaram.', 'We say of someone who has died that they were “merged into the five”. So the elements accompany us to the very end.'], points: [{ text: 'The five Pañcabhūta temples are well-known places of pilgrimage.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Five that are ill today', prose: ['Earth with too much poison, water full of sewage, air that takes our breath away, forests on fire, and a night sky without stars.', 'As a list for environmental protection the old five are astonishingly up to date. Maharashtra has named its campaign “Mājhī Vasundharā” and arranged it by exactly these elements.'], points: [{ text: 'The campaign Mājhī Vasundharā has been running since 2020 and refers to the five elements.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The world was colourful and confusing, the potter showed how one thing becomes another, and we have five senses. The thought that came out of this was that behind the many there are a few. Did the ancient thinkers know modern physics, then? No, and it does not help anyone to claim so. Earth is not “solid matter” in a secret code. They looked closely, arranged things sensibly and asked the right question. The answer changed later, and this is what good questions are for. Go out this evening. Touch the ground, drink a sip of water, feel the sun or a flame, feel the wind, and look up. You have just greeted all five.',
+      pressures: ['A world full of different things', 'Craftspeople who change substances', 'Five senses that perceive'], idea: 'Behind the many there are a few', changed: ['An order for medicine and philosophy', 'Temples for earth, water, fire, wind and space', 'A list that also suits environmental protection'] },
+    timeline: {
+      title: 'Searching for the building blocks', note: 'Early dates are approximate.', range: [-700, 2020],
+      lives: [
+        { name: 'Taittirīya Upaniṣad', from: -600, to: -400, dates: 'c. 6th–5th c. BCE', note: 'one comes from the other' },
+        { name: 'Kaṇāda', from: -200, to: 100, dates: 'c. 2nd c. BCE – 1st c. CE', note: 'atoms of four elements' },
+        { name: 'Īśvarakṛṣṇa', from: 350, to: 450, dates: 'c. 4th–5th c.', note: 'elements from fine matter' },
+        { name: 'Caraka', from: 100, to: 200, dates: 'c. 1st–2nd c.', note: 'the body made of five' },
+      ],
+      meanwhile: [
+        { year: -450, when: '5th c. BCE', text: 'Empedocles in Sicily names four roots' },
+        { year: -300, when: 'c. 300 BCE', text: 'China thinks of five phases, wood and metal among them' },
+        { year: 1789, when: '1789', text: 'Lavoisier’s list of elements' },
+        { year: 1869, when: '1869', text: 'Mendeleev’s periodic table' },
+      ],
+    },
+    claims: [
+      { claim: 'Did Greece take over the elements from India, or the other way round?', answer: 'Greece had four, to which Aristotle added a fifth. Mutual influence is conceivable but has not been proved.', evidence: 'debated' },
+      { claim: 'Is ākāśa the same as outer space?', answer: 'No. It means the space in which things have room, and also the carrier of sound. We know today that sound does not travel in empty space.', evidence: 'documented' },
+      { claim: 'Do gemstones and rings balance the elements in the body?', answer: 'There is no evidence for this.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Taittirīya Upaniṣad 2.1', by: '', note: 'How the elements come from the self.' },
+      { name: 'Vaiśeṣikasūtra', by: 'Kaṇāda', note: 'Which quality belongs to which element.' },
+      { name: 'Our page on Vaiśeṣika', by: '', note: 'How somebody thought of atoms while eating rice.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Pancha Bhuta', href: 'https://en.wikipedia.org/wiki/Pancha_Bhuta' },
+      { text: 'Wikipedia: Classical element', href: 'https://en.wikipedia.org/wiki/Classical_element' },
+      { text: 'Majhi Vasundhara', href: 'https://majhivasundhara.in/' },
+    ],
+  },
+  'living-knowledge/cyclical-time': {
+    hook: '“Tomorrow” and “yesterday” are the same word in Hindi: kal. One has to look at the verb to know which way the wheel is turning.',
+    intro: {
+      title: 'Is time a road or a wheel?',
+      paras: [
+        'A road leads from somewhere to somewhere. What is behind you is gone. This is how we count our years, one after another, from the first to the last.',
+        'But the day comes back every morning, and the monsoon every year. The moon disappears and is there again. Viewed in this way, time looks like a wheel.',
+        'Both pictures are true in a way. In India people thought the wheel through to the end, further than almost anywhere else.',
+      ],
+    },
+    story: [
+      { figure: 'drop', label: 'The problem', title: 'Everything passes away', body: 'Friends die, houses collapse, kingdoms vanish. Whoever loves something would like time to stand still. But it does not. If the road only leads forwards, everything that is lost is lost for ever. Is this really the whole truth, or does something return when we only look for long enough?' },
+      { figure: 'lineage', label: 'The people', title: 'A wheel with twelve spokes', body: '“The wheel of ṛta with twelve spokes turns around the sky and never grows old,” says a hymn of the Ṛgveda about the year. Later the wheel became larger: ages of the world, days of Brahmā, and also the wheel of rebirth. The Jains divided it into a rising and a falling half with six spokes each. The Buddha taught how one can get off the wheel.' },
+      { figure: 'garland', label: 'The new idea', title: 'A return, but not a repetition', body: 'The wheel rolls along. The new spring is not the old one, and the tree has gained a ring. Many Indian texts therefore combine both. The ages come back, but what you do has consequences for you. Your karma makes a road out of the wheel. Whoever forgets this sees only the turning and not the distance covered.' },
+      { figure: 'city', label: 'What happened next', title: 'Clocks, trains and the straight line', body: 'With railways, factories and school timetables the straight line won. Time became something that one can save, waste and sell. Yet the festivals still come round each year, and on New Year’s Day, Guḍhī Pāḍvā, we put up the guḍhī again. Most of us live in both times at once, with the clock on the wrist and the almanac on the wall.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'The good old age of kings', prose: ['Whoever wants to rule likes to say, “With me the golden age is returning.” The wheel makes a fine promise out of this.', 'It can also become an excuse: “This is how it is in the Kaliyuga.” The wheel does not free anyone from the duty to repair a broken road.'], points: [{ text: 'Kings had themselves praised in inscriptions as those who bring back the Kṛtayuga.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'The cycle of harvest and debt', prose: ['For the farmer the year is a circle of ploughing, sowing, harvesting and paying. For the moneylender it is a line, because the interest only grows.', 'Many a tragedy in the villages arises where these two kinds of time meet.'], points: [{ text: 'The debt of farmers is a much-studied problem. The picture of the two times is our own.', evidence: 'inferred' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Festivals that gather everyone', prose: ['Because the festivals return, families return as well. Whoever lives far away takes the train at Gaṇeśotsav or at Dīpāvalī.', 'For the dead, too, there is a fixed time every year, pitṛpakṣa. In this way the grandparents keep their place in the calendar.'], points: [{ text: 'The festivals and pitṛpakṣa follow the lunar calendar every year.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'What physics says about it', prose: ['Many processes are cycles: water, carbon, the seasons, the orbits of the planets. But an egg that has been broken does not put itself together again.', 'Physics speaks of an arrow of time. Whether the universe itself pulsates is an open question. Most observations at present suggest that it will go on expanding.'], points: [{ text: 'The second law of thermodynamics gives time a direction. Cyclic models of the universe are discussed but not proved.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Getting off the wheel', prose: ['For many Indian teachings the wheel is not beautiful but tiring. To be born, to grow old and to die again and again: who would want that for ever?', 'Mokṣa and nirvāṇa mean liberation from it. Śiva dances in a ring of flames, and in the middle his face is quite calm.'], points: [{ text: 'Liberation from saṁsāra is a goal of Hindu, Buddhist and Jain teachings.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'The rain comes back', prose: ['In a land with a monsoon one lives in circles. In May the earth looks dead, and three weeks after the first rain everything is green.', 'Whoever sees this every year does not easily believe in a final end. But other countries have seasons too, and people there thought of time differently.'], points: [{ text: 'The influence of the monsoon on this way of thinking is plausible and cannot be proved.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Everything passed away, but the rain and the moon came back, and people wanted to know which of the two is stronger. The thought that came out of this was that nothing is lost for ever, and nothing stays for ever. Is it true that the West knows only the line and India only the wheel? No, this is too simple. The Greeks also spoke of returning ages, and Indian chronicles, inscriptions and lives of saints count one year after another. Everybody needs both. The wheel consoles, and the line reminds us that this day will not come again. What did you do on this day a year ago? Think about it. You will find something that has returned and something that is new.',
+      pressures: ['The pain that everything passes', 'The moon and the rain, which return', 'The wish to know the end'], idea: 'Nothing is lost for ever, and nothing stays for ever', changed: ['Festivals that come round each year', 'Patience in bad times', 'Teachings about getting off the wheel'] },
+    timeline: {
+      title: 'The wheel keeps turning', note: 'Early dates are approximate.', range: [-1300, 2020],
+      lives: [
+        { name: 'Ṛgveda', from: -1300, to: -1000, dates: 'c. 1300–1000 BCE', note: 'the wheel with twelve spokes' },
+        { name: 'The Buddha', from: -480, to: -400, dates: 'c. 5th c. BCE', note: 'a way off the wheel' },
+        { name: 'Bhartṛhari', from: 450, to: 510, dates: 'c. 5th c.', note: 'time as a power of the one' },
+        { name: 'Romila Thapar', from: 1931, to: 2026, dates: 'born 1931', note: 'shows both kinds of time in India' },
+      ],
+      meanwhile: [
+        { year: -300, when: 'c. 300 BCE', text: 'The Stoics teach the eternal return of the world' },
+        { year: 413, when: 'from 413', text: 'Augustine writes against the idea of the circle' },
+        { year: 1687, when: '1687', text: 'Newton’s even, absolute time' },
+        { year: 1998, when: '1998', text: 'The universe is found to be expanding faster and faster' },
+      ],
+    },
+    claims: [
+      { claim: 'Did ancient India have no sense of history?', answer: 'That was often claimed. Inscriptions with dates, lists of kings and chronicles such as the Rājataraṅgiṇī show the opposite.', evidence: 'documented' },
+      { claim: 'Does cyclical time mean that everything repeats itself exactly?', answer: 'In most Indian texts it does not. The pattern returns, but the persons and the deeds are different.', evidence: 'documented' },
+      { claim: 'Does modern physics confirm the cycles of the universe?', answer: 'No. There are such models, but no observation has confirmed them so far.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Ṛgveda 1.164', by: 'Dīrghatamas', note: 'The riddle hymn with the wheel of the year.' },
+      { name: 'Time as a Metaphor of History', by: 'Romila Thapar', note: 'A short book against a long prejudice.' },
+      { name: 'Our page on cosmic time', by: '', note: 'How long a day of Brahmā lasts.' },
+    ],
+    sources: [
+      { text: 'Ṛgveda 1.164 (Griffith)', href: 'https://www.sacred-texts.com/hin/rigveda/rv01164.htm' },
+      { text: 'Wikipedia: Wheel of time', href: 'https://en.wikipedia.org/wiki/Wheel_of_time' },
+      { text: 'Wikipedia: Cyclic model', href: 'https://en.wikipedia.org/wiki/Cyclic_model' },
+    ],
+  },
 };
