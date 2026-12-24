@@ -8624,7 +8624,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
     claims: [
       { claim: 'Does every Sanskrit word come from a root?', answer: 'Śākaṭāyana said yes, Gārgya said no. Pāṇini chose a middle way: he derives very many words, but accepts some as they are.', evidence: 'documented' },
       { claim: 'Did grammar freeze the language?', answer: 'For Sanskrit, yes, more or less. But people went on speaking, and Prakrit, Marathi and Hindi grew. Grammarians never stopped anyone from talking!', evidence: 'documented' },
-      { claim: 'Is the grammarian Patañjali the same as the one of the Yoga-sūtras?', answer: 'Later tradition says so. Most scholars think of two people, because language and thought are different and centuries probably lie between them.', evidence: 'debated' },
+      { claim: 'Is the grammarian Patañjali the same as the one of the Yoga-sūtras?', answer: 'No, most scholars think that they were two people. The language and the thought of the two works are different, and centuries probably lie between them. Later tradition, however, regards them as one.', evidence: 'debated' },
     ],
     texts: [
       { name: 'Aṣṭādhyāyī', by: 'Pāṇini', note: 'About four thousand rules in eight chapters.' },
@@ -12176,7 +12176,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       ],
     },
     claims: [
-      { claim: 'Is it the same Patañjali as the grammarian?', answer: 'Tradition says so. The two works are probably several centuries apart, and most researchers think of two people.', evidence: 'debated' },
+      { claim: 'Is it the same Patañjali as the grammarian?', answer: 'No, most researchers think that they were two people, because the two works are probably several centuries apart. Tradition, however, regards them as one.', evidence: 'debated' },
       { claim: 'Does nirodha mean “suppressing thoughts”?', answer: '“Coming to rest” fits better. Pressing down creates new waves. The text recommends friendliness, breath and practice.', evidence: 'documented' },
       { claim: 'Is it about supernatural powers?', answer: 'The third chapter lists many. Patañjali himself warns in 3.37: for samādhi they are obstacles.', evidence: 'debated' },
     ],
@@ -13215,7 +13215,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       ],
     },
     claims: [
-      { claim: 'Is he the Patañjali of the Yoga-sūtras?', answer: 'Tradition says so. Most researchers think of two people, some centuries apart.', evidence: 'debated' },
+      { claim: 'Is he the Patañjali of the Yoga-sūtras?', answer: 'No, most researchers think that they were two people who lived some centuries apart. Tradition, however, regards them as one.', evidence: 'debated' },
       { claim: 'Is the date certain?', answer: 'For ancient India unusually so, about 150 BCE, thanks to his examples. A few scholars still have doubts.', evidence: 'documented' },
       { claim: 'Did the carter really exist?', answer: 'It’s told as a little scene. But that a scholar lets himself be corrected by a carter says a lot about him.', evidence: 'documented' },
     ],
@@ -14907,6 +14907,239 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Chemistry World: The origins of chemical industry', href: 'https://chemistryworld.com/opinion/the-origins-of-chemical-industry/3008292.article' },
       { text: 'Wikipedia: William Champion', href: 'https://en.wikipedia.org/wiki/William_Champion_(metallurgist)' },
       { text: 'Wikipedia: Zinc, history', href: 'https://en.wikipedia.org/wiki/Zinc' },
+    ],
+  },
+  'living-knowledge/variolation': {
+    hook: 'Before there was any vaccine, people in Bengal scratched a little smallpox into their children’s skin. It sounds like madness. For many children it was the best protection there was.',
+    intro: {
+      title: 'Why would anybody give a child smallpox on purpose?',
+      paras: [
+        'Smallpox killed about three in every ten people who caught it. Many of those who survived were marked by scars for life, and some became blind.',
+        'But people had noticed something. Whoever had survived the disease never caught it a second time. The body seemed to remember.',
+        'From this came a daring question. If everyone has to go through it once, can we choose a mild form, a good season and a healthy child?',
+      ],
+    },
+    story: [
+      { figure: 'surrounded', label: 'The problem', title: 'A disease that nobody could heal', body: 'There was no remedy for smallpox. It returned again and again, often in spring, and passed from house to house. Parents counted their children only when they had survived it, people said. In north India the goddess Śītalā, “the cool one”, was asked for mercy, for the fever burned like fire.' },
+      { figure: 'lineage', label: 'The people', title: 'The ṭīkādārs on their round', body: 'In Bengal there were people who were called ṭīkādār, those who make the mark. They went from village to village in early spring, before the heat came. In 1767 John Holwell, a surgeon who had lived in Calcutta, described them to the doctors of London. He was impressed by how carefully they worked.' },
+      { figure: 'climb', label: 'The new idea', title: 'A small fire against the great one', body: 'The ṭīkādār scratched the skin of the arm lightly and laid on a bit of cotton with matter from the previous year’s pustules. Fever and a few spots followed, and after that the child was usually protected. Everything depended on a small amount, on old material and on the skin. The illness was then mostly much milder.' },
+      { figure: 'routes', label: 'What happened next', title: 'From the scratch to the vaccine', body: 'A similar method was known in China, in Africa and in the Ottoman Empire. From Constantinople Lady Mary Wortley Montagu brought it to England in 1721. In 1796 Edward Jenner used harmless cowpox instead. This was much safer, because nobody could infect others with smallpox any more. In 1980 the world was declared free of the disease.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'When the state wanted only the new method', prose: ['The British government spread Jenner’s vaccine and later forbade the old scratching, because it could start new outbreaks. In Bengal a law of 1865 did this for Calcutta and its surroundings.', 'The reason was good. But many people distrusted a foreign government that suddenly wanted to touch their arms, and the ṭīkādārs lost their living.'], points: [{ text: 'Variolation was restricted by law in parts of Bengal from 1865.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'A small fee for a great service', prose: ['The ṭīkādārs were paid by the families, more by the rich and less by the poor. It was a seasonal trade that was handed on in the family.', 'Some of them later became vaccinators in the government’s service. Their knowledge of the villages was useful.'], points: [{ text: 'Reports of the nineteenth century describe fees and the change to vaccination.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'A village has to take part together', prose: ['Whoever had been scratched could infect others. So a whole village had to agree on the time, and strangers had to stay away.', 'It was an early lesson that health is not a private matter. My protection depends on you, and yours depends on me.'], points: [{ text: 'Protection worked best when the whole village took part. Outbreaks caused by it are known as well.', evidence: 'inferred' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Watching, without knowing the cause', prose: ['Nobody knew about viruses. People had only watched closely: who falls ill, who does not, and what happens to those who have had it once.', 'That was enough to work out a method that saved lives. The explanation came only a hundred years later.'], points: [{ text: 'Holwell reports the method and the ideas of the people who carried it out.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'Śītalā, the cool goddess', prose: ['The treatment was accompanied by prayers to Śītalā. The child was given cooling food and was bathed with cold water.', 'For the families the goddess was not a rival of the ṭīkādār. She was with him in the room. Her temples are still visited today.'], points: [{ text: 'Holwell describes the worship that went with the treatment.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Before the heat', prose: ['The round took place in the cool months. In great heat fever is dangerous, and wounds become inflamed more easily.', 'Bengal, with its rivers and crowded markets, was also a place where the disease could spread quickly. The need was great there.'], points: [{ text: 'Holwell names the season in which the work was done, from about February.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'Smallpox returned every spring, nobody could heal it, and people saw that it never struck the same person twice. The thought that came out of this was to give the body a small fire, so that it learns to withstand the great one. Was this a vaccine? Not yet. The real disease was given, and a few people out of a hundred died of it. That was far fewer than in an epidemic, but it was not harmless. Is it Indian and thousands of years old? The practice is well attested in Bengal in the eighteenth century. How much older it is, we do not know. No old Sanskrit medical text that describes it has been found. Ask your grandparents whether they have a round scar on their upper arm. It is the mark of a battle that all of humanity won together.',
+      pressures: ['A deadly disease in every generation', 'Survivors who never fell ill again', 'People whose trade was the scratch'], idea: 'A small, chosen illness protects against the great one', changed: ['Jenner’s vaccine from cowpox', 'Vaccines against many diseases', 'A world without smallpox since 1980'] },
+    timeline: {
+      title: 'From the scratch to a world without smallpox', note: 'How old the practice in India is remains unknown.', range: [1500, 2000],
+      lives: [
+        { name: 'J. Z. Holwell', from: 1711, to: 1798, dates: '1711–1798', note: 'describes the ṭīkādārs in 1767' },
+        { name: 'Lady Mary Montagu', from: 1689, to: 1762, dates: '1689–1762', note: 'brings the method to England' },
+        { name: 'Edward Jenner', from: 1749, to: 1823, dates: '1749–1823', note: 'the vaccine from cowpox' },
+      ],
+      meanwhile: [
+        { year: 1549, when: '1549', text: 'A Chinese book mentions inoculation' },
+        { year: 1721, when: '1721', text: 'The first inoculations in London and Boston' },
+        { year: 1802, when: '1802', text: 'Anna Dusthall, a child in Bombay, is the first in India to be vaccinated successfully' },
+        { year: 1980, when: '1980', text: 'The World Health Organization declares smallpox eradicated' },
+      ],
+    },
+    claims: [
+      { claim: 'Is the method described in ancient Sanskrit texts?', answer: 'A passage is sometimes quoted, but it has not been found in any old manuscript. Reliable reports begin in the eighteenth century.', evidence: 'documented' },
+      { claim: 'Did England learn it from India?', answer: 'The decisive impulse came from the Ottoman Empire. Holwell’s report from Bengal appeared later and strengthened the case for the method.', evidence: 'documented' },
+      { claim: 'Was it dangerous?', answer: 'Yes. A small number died of it, and those who had been treated could infect others. That is why it was given up as soon as the safer vaccine existed.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'An Account of the Manner of Inoculating for the Small Pox in the East Indies', by: 'J. Z. Holwell', note: 'The report of 1767, which can be read free of charge.' },
+      { name: 'An Inquiry into the Causes and Effects of the Variolae Vaccinae', by: 'Edward Jenner', note: 'The book of 1798 about cowpox.' },
+      { name: 'Our page on Āyurveda', by: '', note: 'How health was understood in the old texts.' },
+    ],
+    sources: [
+      { text: 'Project Gutenberg: Holwell’s account of 1767', href: 'https://gutenberg.org/ebooks/52722' },
+      { text: 'Boylston: The origins of inoculation, and variolation in India', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC546339' },
+      { text: 'Wikipedia: Variolation', href: 'https://en.wikipedia.org/wiki/Variolation' },
+    ],
+  },
+  'living-knowledge/sacred-groves': {
+    hook: 'No fence, no guard, no sign. And yet nobody breaks a twig in this wood, because it belongs to a god.',
+    intro: {
+      title: 'What does a forest look like that nobody has touched for centuries?',
+      paras: [
+        'Drive through the hills of the Konkan, and you will see bare slopes with a dark green island here and there. Giant trees stand in it, and creepers as thick as an arm hang down.',
+        'This is a devrāī, a grove of the gods. Nobody may cut wood here, and in many places not even a fallen branch may be carried home.',
+        'Scientists come here today to look for plants that have disappeared everywhere else. The villagers have a simpler explanation. The god lives here.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Everyone needs wood', body: 'A house needs beams, a hearth needs firewood, and the cattle need leaves. If everybody takes what they need, the hill will be bare one day. Then the spring dries up, and the soil slides into the valley. How do you persuade a whole village to leave the most beautiful trees standing?' },
+      { figure: 'roads', label: 'The people', title: 'Villages and their gods', body: 'Every village found an answer of its own. In Maharashtra the grove is called devrāī, in Kerala kāvu, in Jharkhand sarnā, in Karnataka devarakāḍu. It belongs to a goddess, to an ancestor, to a snake or to a tiger god. Adivasi communities have kept up this custom with particular care, and in many places it is probably older than the temples.' },
+      { figure: 'seed', label: 'The new idea', title: 'The forest is not ours', body: 'The idea is as simple as it is strong. Part of the forest does not belong to us. We are guests here. Whoever takes something does not steal from the village but from the deity. No guard could be as watchful as this thought, because it goes along with everyone who walks through the wood.' },
+      { figure: 'margin', label: 'What happened next', title: 'Islands in a sea of fields', body: 'Estimates of the number of groves differ widely, from about fourteen thousand that have been recorded to more than a hundred thousand. Many have shrunk. Roads, plantations and new large temples take their place. In the 1970s Madhav Gadgil and V. D. Vartak showed how valuable these groves are, and since then more and more people have been working for them.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Who may decide about the forest?', prose: ['Under British rule large forests became the property of the state. The villages lost many of their old rights, and some groves were counted simply as timber.', 'Since 2006 a law has again recognised the rights of forest communities. The groves can be protected by it as well.'], points: [{ text: 'The Forest Rights Act dates from 2006.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'The value of what one does not sell', prose: ['The large trees would bring in a lot of money. That the village does without it for centuries is really astonishing.', 'But it does receive something in return: a spring that flows all year, medicinal plants, and bees for the fields. It is an account that is not written down anywhere.'], points: [{ text: 'Springs and streams are often found in or beside the groves.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Rules that everybody knows', prose: ['What is allowed differs from place to place. Here one may gather fallen fruit, there not even a leaf. Some groves may not be entered with shoes.', 'There are also rules that hurt. In some groves women or people of certain castes are not allowed in. This also has to be said, and people are arguing about it today.'], points: [{ text: 'Access rules that exclude women or certain groups are reported from several regions.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'A library of plants', prose: ['In a small grove there can be more kinds of trees than in the large forest around it. Rare plants have survived only here.', 'Botanists collect seeds in the groves in order to plant forests again. The past helps the future here.'], points: [{ text: 'Studies from the Western Ghats and Meghalaya describe rare and threatened species in groves.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 3, headline: 'The deity as the owner', prose: ['The deity is often only a stone with red lead on it, without a roof. The forest itself is the temple.', 'When a large temple of concrete is built today, trees often have to give way to it. The god receives a house and loses his home.'], points: [{ text: 'Researchers report that temple building is one of the reasons why groves shrink.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'At the spring and on the slope', prose: ['Many groves lie where a stream begins or where a slope is steep. These are exactly the places where the forest is needed most.', 'Whether the ancestors knew this or whether only these groves survived, we cannot say. The effect is the same.'], points: [{ text: 'The position near springs is documented. The intention behind it is a conjecture.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Everybody needed wood, the springs depended on the trees, and no guard can stand in the forest day and night. The thought that came out of this was to give the forest to somebody from whom nobody dares to steal. Did the ancestors already know ecology? Not under this name. Fear, respect and experience came together. And is faith alone enough today? In many places it is not. Where the young people have moved to the city and land has become expensive, a grove needs laws and friends too. Look around in your area and ask the old people where the devrāī is. Then go there quietly and listen.',
+      pressures: ['Everybody’s need for wood', 'Springs that depend on trees', 'Gods that live in the open'], idea: 'This forest does not belong to us', changed: ['Islands of old forest with rare plants', 'Springs that do not dry up', 'A model for protection by the community'] },
+    timeline: {
+      title: 'Those who stood by the trees', note: 'Many groves are older than any record of them.', range: [1700, 2020],
+      lives: [
+        { name: 'Amṛtā Devī', from: 1690, to: 1730, dates: 'died 1730', note: 'dies for the trees at Khejarli' },
+        { name: 'Dietrich Brandis', from: 1824, to: 1907, dates: '1824–1907', note: 'first head of the Indian forest service, reports on groves' },
+        { name: 'V. D. Vartak', from: 1925, to: 2001, dates: '20th c.', note: 'studies the devrāīs of Maharashtra' },
+        { name: 'Madhav Gadgil', from: 1942, to: 2026, dates: '1942–2026', note: 'makes the groves known to science' },
+      ],
+      meanwhile: [
+        { year: 1730, when: '1730', text: 'At Khejarli 363 Bishnois are said to have died protecting their trees' },
+        { year: 1878, when: '1878', text: 'The Forest Act extends state control over forests' },
+        { year: 1973, when: '1973', text: 'The Chipko movement begins in the Himalaya' },
+        { year: 2006, when: '2006', text: 'The Forest Rights Act' },
+      ],
+    },
+    claims: [
+      { claim: 'Is every sacred grove untouched primeval forest?', answer: 'No. Some are very old, others have been used a little or were planted. What they have in common is the rule and not the age.', evidence: 'documented' },
+      { claim: 'Is this found only in India?', answer: 'No. Sacred groves are known from Ghana, Nigeria, Japan, Estonia and ancient Greece as well. In India, however, a great many have survived.', evidence: 'documented' },
+      { claim: 'Did 363 people really die at Khejarli?', answer: 'The Bishnois have handed down the names of the 363, and a memorial stands there. The number comes from this tradition.', evidence: 'inferred' },
+    ],
+    texts: [
+      { name: 'Sacred Groves of the Western Ghats of India', by: 'Madhav Gadgil and V. D. Vartak', note: 'The essay of 1976 that aroused the interest of science.' },
+      { name: 'This Fissured Land', by: 'Madhav Gadgil and Ramachandra Guha', note: 'A history of the Indian forest and the people in it.' },
+      { name: 'The devrāī in your area', by: '', note: 'The best source is an evening with the old people of the village.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Sacred groves of India', href: 'https://en.wikipedia.org/wiki/Sacred_groves_of_India' },
+      { text: 'Scientific American: Sacred Groves', href: 'https://www.scientificamerican.com/article/sacred-groves-an-ancient-tradition-of-nature-conservation/' },
+      { text: 'Down To Earth: Vanishing oases', href: 'https://www.downtoearth.org.in/environment/vanishing-oases-59407' },
+      { text: 'Wikipedia: Khejarli', href: 'https://en.wikipedia.org/wiki/Khejarli' },
+    ],
+  },
+  'living-knowledge/water-harvesting': {
+    hook: 'In India a whole year’s rain often falls in about a hundred hours. The question is where it goes afterwards.',
+    intro: {
+      title: 'What do you do with a year’s rain that falls in a few days?',
+      paras: [
+        'In the monsoon the streets are under water. In May women walk for miles with a pot on their heads. Both happen in the same place.',
+        'There is not too little rain in many of these places. It only comes all at once, and then it runs off. Whoever can hold it back has enough for the whole year.',
+        'Our ancestors found a hundred ways of doing this, from the small earth dam in a field to a palace that leads down to the water.',
+      ],
+    },
+    story: [
+      { figure: 'drop', label: 'The problem', title: 'Flood in July, thirst in May', body: 'Most of the rain falls within three or four months. In the desert of Rajasthan it is often only a few showers. The rivers there are dry for most of the year, and the water in the ground lies deep. A settlement could survive only if it caught the rain of a few days and kept it safely.' },
+      { figure: 'garland', label: 'The people', title: 'Everyone who dug', body: 'More than four thousand years ago the people of Dholavira in Kachchh cut huge reservoirs into the rock around their city. Later kings, merchants and queens had wells built. But most of the works were dug by villagers who are not mentioned in any inscription: families who had been well diggers for generations, and women who carried the earth away in baskets.' },
+      { figure: 'climb', label: 'The new idea', title: 'Do not chase the water, let it sink in', body: 'The most beautiful idea is a quiet one. Water does not have to be stored in a tank. If we hold it up with a low wall of earth, it sinks slowly into the ground. There it does not evaporate, and it fills the wells in the whole surroundings. The best reservoir lies beneath our feet.' },
+      { figure: 'rediscovery', label: 'What happened next', title: 'Forgotten and dug again', body: 'When pipes and pumps came, many ponds were filled with rubbish or built over. In the 1980s people in the Alwar district of Rajasthan began to repair their old johads, together with Rajendra Singh and the group Tarun Bharat Sangh. After some years there was water in the wells again, and small rivers such as the Arvari flowed for a longer time.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'A ruler is measured by his lakes', prose: ['Rudradāman had it carved into the rock at Girnar that he had repaired the broken dam of Lake Sudarśana without burdening the people with new taxes. This was around 150.', 'Whoever gave water was remembered. Later the state took over the water works, and many villages stopped feeling responsible for their pond.'], points: [{ text: 'The Girnar inscription tells the history of the dam from the Mauryas to Rudradāman.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 2, headline: 'Water is the first capital', prose: ['With one more harvest a year, a family does not have to move away for work. A well raises the value of the land, and trade needs watering places too.', 'For this reason merchants on the caravan routes had stepwells built. Travellers, camels and business all profited from them.'], points: [{ text: 'Many stepwells of Gujarat and Rajasthan lie on old trade routes and were donated by merchants.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Women, caste and the well', prose: ['Fetching water was women’s work almost everywhere. At the stepwell they could rest, talk and sing, and there were not many places like that.', 'But not everybody was allowed to use every well. Dalits had to wait until somebody poured water for them. In 1927 Babasaheb Ambedkar drank from the Chavdar tank at Mahad to put an end to this.'], points: [{ text: 'The Mahad satyagraha took place in 1927 and concerned access to a public tank.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Reading the slope', prose: ['To build a johad one has to know where the water comes from, how fast it flows and where the soil lets it through. Old people read this from the grass and from the colour of the earth.', 'In Tamil Nadu tanks are linked in long chains. When one is full, its overflow fills the next one lower down.'], points: [{ text: 'The cascades of tanks in the south have been mapped and studied.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Water is a deity', prose: ['Rivers are mothers, and beside almost every pond there is a small shrine. Many stepwells look like temples that have been turned upside down.', 'In Raṇī kī Vāv at Patan the walls are covered with figures of Viṣṇu. One goes down to the water as if one were entering a holy place.'], points: [{ text: 'Raṇī kī Vāv dates from the eleventh century and has been a world heritage site since 2014.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'Every landscape has its own answer', prose: ['In the desert there are covered cisterns, in the hills bamboo pipes, in the south chains of tanks, in Bihar the āhar with its channels. No solution can simply be copied.', 'This is perhaps the greatest lesson. First look at the land, and then dig.'], points: [{ text: 'The variety of regional systems has been described in detail, for example by Anupam Mishra.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'The rain came all at once, the rivers dried up, and everybody needed a drink in May too. The thought that came out of this was to stop the water where it falls and to let it sink into the ground. Is the old way always the better one? No. A large city cannot live on ponds alone, and some old tanks bred mosquitoes. But a pipe helps only as long as there is water somewhere at its other end. Did these works belong to everybody? They should have, but caste closed many wells. Go up on your roof in the next rain and see where the water goes. It could perhaps fill your well instead of the street.',
+      pressures: ['The rain of a year in a few weeks', 'Rivers that dry up', 'Villages that work together'], idea: 'Stop the water where it falls, and let it sink in', changed: ['Stepwells that are works of art', 'Wells that fill up again', 'Rain harvesting on roofs in the city today'] },
+    timeline: {
+      title: 'Four thousand years of catching rain', note: 'Early dates come from excavations.', range: [-2700, 2020],
+      lives: [
+        { name: 'Builders of Dholavira', from: -2600, to: -1900, dates: 'c. 2600–1900 BCE', note: 'reservoirs around the city' },
+        { name: 'Rudradāman', from: 130, to: 150, dates: 'c. 130–150', note: 'repairs Lake Sudarśana' },
+        { name: 'Queen Udayamatī', from: 1040, to: 1090, dates: '11th c.', note: 'Raṇī kī Vāv at Patan' },
+        { name: 'Anupam Mishra', from: 1948, to: 2016, dates: '1948–2016', note: 'writes about the ponds of India' },
+      ],
+      meanwhile: [
+        { year: 850, when: 'c. 9th c.', text: 'Chand Baori in Rajasthan, with about 3,500 steps' },
+        { year: 1927, when: '1927', text: 'The Mahad satyagraha' },
+        { year: 1985, when: 'from 1985', text: 'Johads are repaired in Alwar' },
+        { year: 2014, when: '2014', text: 'Raṇī kī Vāv becomes a world heritage site' },
+      ],
+    },
+    claims: [
+      { claim: 'Did the johads alone bring the rivers of Alwar back?', answer: 'They had a great share in it, as the villages report. Some years of good rain and a new growth of trees also helped. How large each share is remains a subject of research.', evidence: 'debated' },
+      { claim: 'Are stepwells only decoration?', answer: 'No. Their steps lead to the water at every level, however deep it sinks. It is also several degrees cooler down there.', evidence: 'documented' },
+      { claim: 'Can I do something like this at home?', answer: 'Yes. Roof water can be led through a filter into a pit or a well. In several cities this is even compulsory for new houses.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Āj bhī khare haiṁ tālāb', by: 'Anupam Mishra', note: '“The ponds are still useful”: a much-loved book in Hindi.' },
+      { name: 'Dying Wisdom', by: 'Anil Agarwal and Sunita Narain', note: 'A survey of India’s traditional water systems.' },
+      { name: 'The rock inscription of Rudradāman at Girnar', by: '', note: 'The story of a dam in polished Sanskrit.' },
+    ],
+    sources: [
+      { text: 'Sahapedia: Traditional water systems of India', href: 'https://www.sahapedia.org/traditional-water-systems-of-india-0' },
+      { text: 'UNESCO: Rani-ki-Vav', href: 'https://whc.unesco.org/en/list/922' },
+      { text: 'ThePrint: Dholavira and India’s water crisis', href: 'https://theprint.in/opinion/this-harappan-city-holds-the-solution-to-indias-water-crisis/2940957/' },
+      { text: 'Wikipedia: Johad', href: 'https://en.wikipedia.org/wiki/Johad' },
+    ],
+  },
+  'living-knowledge/diamonds': {
+    hook: 'For about two thousand years almost every diamond in the world came from India. And the poor man who found it in the mud could never have paid for it.',
+    intro: {
+      title: 'How do you cut the hardest thing in the world?',
+      paras: [
+        'A diamond scratches everything, and nothing scratches a diamond. Not iron, not glass, not ruby.',
+        'How, then, can one give it a shape? The answer was found by craftsmen long ago. Only a diamond can grind a diamond. One needs its own dust for it.',
+        'The stones came from the rivers and fields of the Deccan. Today they lie in crowns and museums far away, and some of them have a very sad story to tell.',
+      ],
+    },
+    story: [
+      { figure: 'seed', label: 'The problem', title: 'Pebbles that did not look like much', body: 'A raw diamond does not glitter very much. It looks like a piece of frosted glass and lies hidden among gravel and clay. In the Deccan, along the Krishna and at Panna, rivers had washed the stones out of old rocks. But how does one find a grain among tons of earth? And how does one know what it is worth?' },
+      { figure: 'roads', label: 'The people', title: 'Diggers, examiners and merchants', body: 'At the Kollur mine, the French merchant Tavernier reported in the seventeenth century, sixty thousand people were working, men, women and children. They dug, carried and washed, and they were paid miserably. Beside them sat the examiners. Special books, the ratnaśāstras, taught them how to judge a stone by its form, colour, light and flaws.' },
+      { figure: 'mirror', label: 'The new idea', title: 'A diamond needs a diamond', body: 'Indian masters ground the stones with diamond dust on a turning disc. They wanted above all to keep as much of the stone as possible, because its weight was worth more to them than its sparkle. Later, cutters in Europe calculated the angles so that light is thrown back from within. Only then did the stone begin to blaze as we know it today.' },
+      { figure: 'margin', label: 'What happened next', title: 'Empty mines and full museums', body: 'Around 1725 diamonds were found in Brazil, and after 1867 in South Africa. India’s mines were largely exhausted. The great stones went to conquerors. The Koh-i-Noor passed from the Mughals to Persia, Afghanistan and the Sikhs, and in 1849 to the British crown. Today Surat is the capital of cutting, and most of the world’s diamonds pass through hands there.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 3, headline: 'Whoever wears it rules', prose: ['Large stones had to be handed over to the ruler. In the Arthaśāstra the state already controls the trade and fixes standards for examining the stones.', 'The Koh-i-Noor was taken from Duleep Singh, a boy of ten or eleven years, as a condition of the treaty after the Sikhs had been defeated. India and other countries have asked for it back.'], points: [{ text: 'The Treaty of Lahore of 1849 names the stone expressly.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'A small thing with a great price', prose: ['No other goods combine so much value with so little weight. A merchant could carry a fortune in a small bag under his shirt.', 'Golconda was not itself the mine. It was the fortress and the market, and its name became a word for riches all over the world.'], points: [{ text: 'The stones were traded in and around Golconda. The mines lay further away.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Those who dig own nothing', prose: ['Tavernier describes how workers were almost naked so that they could not hide anything. Some swallowed a stone or pushed it into the corner of the eye.', 'In Panna people still dig today with a small licence, always hoping for the great find. And in Surat a cutter’s eyes and lungs often pay for the glitter.'], points: [{ text: 'Tavernier’s travel account describes work and pay in the mines.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Eight faces and a drop of light', prose: ['The books praise a stone with eight equal faces, which breaks the light into the colours of the rainbow. This is a very exact description of a natural diamond crystal.', 'To find out whether a stone is real, they tested whether it scratched others and whether anything could scratch it.'], points: [{ text: 'The Ratnaparīkṣā of Buddhabhaṭṭa and the Bṛhatsaṁhitā deal with the qualities of diamonds.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'The thunderbolt', prose: ['The diamond is called vajra, just like Indra’s weapon. In Buddhism vajra stands for what cannot be destroyed, and the Diamond Sūtra bears its name.', 'People ascribed power to the stone. A pure one was said to bring luck, a flawed one misfortune. This is also why it was examined so carefully.'], points: [{ text: 'The name vajra and the beliefs about lucky and unlucky stones are found in the old texts.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'What the rivers carried down', prose: ['Diamonds arise deep in the earth, more than a hundred kilometres down, and volcanoes bring them up. In the Deccan wind and water then wore the rock away.', 'What was left lay in the gravel of the rivers. India’s stones are therefore older than its mountains and older than all life on land.'], points: [{ text: 'Most of the historical finds were made in river gravels and old deposits of pebbles.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'There were hard pebbles in the gravel, rulers who wanted to shine, and merchants who liked to carry a small thing of great value. The thought that came out of this was that only a diamond can shape a diamond. Did people in India invent the sparkling cut, then? The grinding with dust was known here early. The brilliant cut that we admire in shop windows today was developed in Europe. Is the Koh-i-Noor cursed, or bad for men? That is only a legend, but nobody can deny that much blood was shed for it. When you next see a diamond, look for a moment past the sparkle. Ask who picked it out of the mud.',
+      pressures: ['Stones washed out by rivers', 'Rulers and temples with treasures', 'Merchants who carry a little that is worth a lot'], idea: 'Only a diamond can shape a diamond', changed: ['Rules for judging form, colour and purity', 'Golconda as a word for riches', 'Surat, where most diamonds are cut today'] },
+    timeline: {
+      title: 'The road of the stones', note: 'Early dates are approximate.', range: [-350, 2020],
+      lives: [
+        { name: 'Writers of the ratnaśāstras', from: 400, to: 700, dates: 'c. 5th–7th c.', note: 'rules for judging stones' },
+        { name: 'Tavernier', from: 1605, to: 1689, dates: '1605–1689', note: 'describes mines and markets' },
+        { name: 'Duleep Singh', from: 1838, to: 1893, dates: '1838–1893', note: 'loses kingdom and Koh-i-Noor as a child' },
+      ],
+      meanwhile: [
+        { year: 1656, when: 'c. 1656', text: 'The Kollur mine is at its height' },
+        { year: 1725, when: 'c. 1725', text: 'Diamonds found in Brazil' },
+        { year: 1849, when: '1849', text: 'The Koh-i-Noor goes to the British crown' },
+        { year: 1867, when: '1867', text: 'The first find in South Africa' },
+      ],
+    },
+    claims: [
+      { claim: 'Were all old diamonds really from India?', answer: 'Almost all. Borneo also had a few. Until the finds in Brazil, India was the only important source.', evidence: 'documented' },
+      { claim: 'Were the diamonds mined in Golconda?', answer: 'No. Golconda was the fortress and the trading centre. Kollur and other mines lay by the river Krishna, some days’ journey away.', evidence: 'documented' },
+      { claim: 'Is it true that a diamond is poisonous?', answer: 'Old stories tell of powder that kills. A diamond is not a poison. Swallowing sharp splinters is dangerous all the same.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Ratnaparīkṣā', by: 'Buddhabhaṭṭa', note: 'How to examine a precious stone.' },
+      { name: 'Travels in India', by: 'Jean-Baptiste Tavernier', note: 'Eyewitness report from the mines.' },
+      { name: 'Koh-i-Noor', by: 'William Dalrymple and Anita Anand', note: 'The history of the most famous stone.' },
+    ],
+    sources: [
+      { text: 'GIA: Diamonds in ancient India, a reading list', href: 'https://www.gia.edu/diamonds-ancient-india-reading-list' },
+      { text: 'Wikipedia: Golconda diamonds', href: 'https://en.wikipedia.org/wiki/Golconda_diamonds' },
+      { text: 'Sotheby’s: The Golconda treasure', href: 'https://www.sothebys.com/en/articles/the-golconda-treasure-that-enchanted-a-queen' },
+      { text: 'Wikipedia: Koh-i-Noor', href: 'https://en.wikipedia.org/wiki/Koh-i-Noor' },
     ],
   },
 };

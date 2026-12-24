@@ -266,4 +266,90 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  variolation: {
+    en: {
+      ask: 'Three ways through smallpox. How risky was each?',
+      caption: 'The figures are rough averages from several reports.',
+      items: [
+        { key: 'To catch it', show: '30 of 100', title: 'The disease itself', body: 'About thirty of every hundred people who caught severe smallpox died of it.' },
+        { key: 'To be scratched', show: '1–2 of 100', title: 'The ṭīkādār’s method', body: 'Far fewer died. But the person could infect others during those days.' },
+        { key: 'To be vaccinated', show: 'about 1 in a million', title: 'Jenner’s way', body: 'Serious cases were extremely rare, and nobody could catch smallpox from it.' },
+      ],
+    },
+    mr: {
+      ask: 'देवीतून जाण्याच्या तीन वाटा. कोणती किती धोक्याची?',
+      caption: 'आकडे अनेक अहवालांवरून काढलेले ढोबळ अंदाज आहेत.',
+      items: [
+        { key: 'देवी झाली', show: '१०० पैकी ३०', title: 'रोगच', body: 'तीव्र देवी झालेल्या शंभरांपैकी साधारण तीस जण दगावत.' },
+        { key: 'टीका घेतली', show: '१०० पैकी १–२', title: 'टीकादारांची रीत', body: 'मृत्यू खूपच कमी. पण त्या दिवसांत त्या माणसाकडून इतरांना देवी होऊ शकत असे.' },
+        { key: 'लस घेतली', show: 'दहा लाखांत सुमारे १', title: 'जेन्नर यांची वाट', body: 'गंभीर त्रास फारच क्वचित, आणि लशीमुळे कोणाला देवी होण्याचा प्रश्नच नव्हता.' },
+      ],
+    },
+  },
+  'sacred-groves': {
+    en: {
+      ask: 'You are walking through the grove. What may you take home?',
+      caption: 'The rules differ from village to village. This is how they often are.',
+      items: [
+        { key: 'Living wood', show: 'No', title: 'Not a single twig', body: 'Whoever cuts something takes it from the deity. In many villages a fine or an offering is due.' },
+        { key: 'A dead branch', show: 'Rarely', title: 'It stays where it is', body: 'It rots, feeds beetles and mushrooms, and becomes soil. In some places it may be used for a temple festival.' },
+        { key: 'Medicine', show: 'A little', title: 'With permission', body: 'For a sick person one may often pluck a few leaves, after a word to the deity or to the village.' },
+        { key: 'Water', show: 'Yes', title: 'The gift of the grove', body: 'The spring belongs to everyone. This is perhaps the greatest thing that the forest gives back.' },
+      ],
+    },
+    mr: {
+      ask: 'तुम्ही देवराईतून चालला आहात. घरी काय नेता येईल?',
+      caption: 'नियम गावागणिक वेगळे असतात. अनेक ठिकाणी ते असे आहेत.',
+      items: [
+        { key: 'ओले लाकूड', show: 'नाही', title: 'एक काडीही नाही', body: 'तोडले, तर ते देवाचे घेतले असे होते. अनेक गावांत दंड किंवा नैवेद्य द्यावा लागतो.' },
+        { key: 'वाळकी फांदी', show: 'क्वचित', title: 'जिथे आहे तिथेच', body: 'ती कुजते, किडे आणि अळंब्या तिच्यावर जगतात, आणि शेवटी तिची माती होते. काही गावांत ती देवाच्या उत्सवाला वापरतात.' },
+        { key: 'औषध', show: 'थोडेसे', title: 'परवानगी घेऊन', body: 'आजाऱ्यासाठी चार पाने बहुधा घेता येतात, पण आधी देवाला किंवा गावाला विचारून.' },
+        { key: 'पाणी', show: 'हो', title: 'देवराईची देणगी', body: 'झरा सगळ्यांचाच. रान आपल्याला जे परत देते, त्यात कदाचित हेच सर्वांत मोठे.' },
+      ],
+    },
+  },
+  'water-harvesting': {
+    en: {
+      ask: 'Which landscape needs which answer?',
+      caption: 'Each of these was worked out by the people who lived there.',
+      items: [
+        { key: 'Dry hills', show: 'Johad', title: 'A low wall of earth', body: 'It holds up the water on the slope for a few weeks. The water sinks in, and the wells below fill up.' },
+        { key: 'Flat dry land', show: 'Vāv, baoli', title: 'Steps down to the water', body: 'The ground water lies deep, and its level changes. On the steps one can always reach it.' },
+        { key: 'The desert', show: 'Kuṇḍ', title: 'A covered cistern', body: 'A round area slopes towards the middle. Every drop of the few showers runs into the closed tank.' },
+        { key: 'The southern plain', show: 'Eri', title: 'A chain of tanks', body: 'When the upper tank is full, the water flows into the next. Fields lie in between.' },
+      ],
+    },
+    mr: {
+      ask: 'कोणत्या भूमीला कोणते उत्तर?',
+      caption: 'प्रत्येक उत्तर तिथेच राहणाऱ्या लोकांनी शोधलेले आहे.',
+      items: [
+        { key: 'कोरड्या टेकड्या', show: 'जोहड', title: 'मातीचा बुटका बांध', body: 'उतारावरचे पाणी काही आठवडे अडते. ते जमिनीत मुरते, आणि खालच्या विहिरी भरतात.' },
+        { key: 'कोरडे सपाट प्रदेश', show: 'वाव, बावडी', title: 'पाण्यापर्यंतच्या पायऱ्या', body: 'जमिनीतले पाणी खोल असते, आणि त्याची पातळी बदलते. पायऱ्या असल्या, की तिथे केव्हाही पोहोचता येते.' },
+        { key: 'वाळवंट', show: 'कुंड', title: 'झाकलेली टाकी', body: 'गोल अंगणाचा उतार मध्याकडे असतो. मोजक्या सरींचा प्रत्येक थेंब बंद टाकीत जातो.' },
+        { key: 'दक्षिणेतली मैदाने', show: 'एरी', title: 'तळ्यांची साखळी', body: 'वरचे तळे भरले, की पाणी खालच्या तळ्यात जाते. मधल्या जागेत शेते असतात.' },
+      ],
+    },
+  },
+  diamonds: {
+    en: {
+      ask: 'The Koh-i-Noor changes hands. Who had it, and how did they get it?',
+      caption: 'The history before 1739 is uncertain. The later stages are well documented.',
+      items: [
+        { key: 'Until 1739', show: 'Delhi', title: 'With the Mughals', body: 'It was probably one of the stones in Shah Jahan’s Peacock Throne.' },
+        { key: '1739', show: 'Persia', title: 'Loot of Nādir Shah', body: 'He plundered Delhi and took the throne with him. The name Koh-i-Noor, mountain of light, dates from this time.' },
+        { key: '1813', show: 'Lahore', title: 'To Ranjit Singh', body: 'The Afghan ruler Shah Shujā had fled, and he had to hand it over in return for help.' },
+        { key: '1849', show: 'London', title: 'From a child', body: 'After the defeat of the Sikhs the young Duleep Singh had to give it up. It was later recut and became much smaller.' },
+      ],
+    },
+    mr: {
+      ask: 'कोहिनूर हातोहाती फिरला. तो कोणाकडे होता, आणि कसा गेला?',
+      caption: '१७३९ च्या आधीचा इतिहास अनिश्चित आहे. नंतरच्या घटनांच्या चांगल्या नोंदी आहेत.',
+      items: [
+        { key: '१७३९ पर्यंत', show: 'दिल्ली', title: 'मुघलांकडे', body: 'शाहजहानच्या मयूरासनातल्या रत्नांपैकी तो एक असावा.' },
+        { key: '१७३९', show: 'इराण', title: 'नादिरशहाची लूट', body: 'त्याने दिल्ली लुटली आणि मयूरासनही नेले. कोहिनूर, म्हणजे प्रकाशाचा पर्वत, हे नाव तेव्हापासूनचे.' },
+        { key: '१८१३', show: 'लाहोर', title: 'रणजितसिंहांकडे', body: 'अफगाण राजा शाह शुजा पळून आला होता. मदतीच्या बदल्यात त्याला हिरा द्यावा लागला.' },
+        { key: '१८४९', show: 'लंडन', title: 'एका मुलाकडून', body: 'शिखांच्या पराभवानंतर लहानग्या दलीप सिंहाला तो सोडावा लागला. पुढे त्याला नवे पैलू पाडले, आणि तो बराच लहान झाला.' },
+      ],
+    },
+  },
 };
