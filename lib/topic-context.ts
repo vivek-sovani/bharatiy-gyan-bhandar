@@ -14562,4 +14562,178 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
       { text: 'Wikipedia: Pascal’s triangle', href: 'https://en.wikipedia.org/wiki/Pascal%27s_triangle' },
     ],
   },
+  'living-knowledge/sushruta-surgery': {
+    hook: 'In 1794 the readers of a London magazine learned something hard to believe: in India a potter could make a new nose.',
+    intro: {
+      title: 'How does one learn to cut before one has a patient?',
+      paras: [
+        'Imagine that you are going to become a surgeon. There are no anaesthetics as we know them and no X-rays. How would you practise?',
+        'Suśruta’s answer is very practical. Take a gourd or a cucumber and cut it. Take a leather bag filled with water and open it. Take a piece of hide with hair on it and scrape it. Only when the hand is steady may it go near a human being.',
+        'A whole book on surgery came out of this attitude, and one operation in it travelled around the world.',
+      ],
+    },
+    story: [
+      { figure: 'surrounded', label: 'The problem', title: 'Wounds that would not wait', body: 'An arrow sits deep in the shoulder. A stone in the bladder causes unbearable pain. A nose has been cut off, because this was a cruel punishment of those times. Herbs alone are of no help here. Somebody has to pick up a knife, and that person must know very exactly what he is doing.' },
+      { figure: 'limbs', label: 'The people', title: 'Suśruta and those who carried on his work', body: 'The book says that Suśruta learned from Divodāsa, the king of Kāśī. We do not know when he lived. The text in its present form grew over several centuries, and many hands worked on it. What it describes, however, was seen by people who had really treated wounds.' },
+      { figure: 'climb', label: 'The new idea', title: 'Skin that lives on', body: 'A nose is missing, and there is nothing with which to replace it. The text says that one should measure the place with a leaf, cut a piece of skin of the same size from the cheek and turn it over, but leave it attached on one side. In this way blood continues to flow into it, and it grows on. This is the idea at the heart of plastic surgery to this day.' },
+      { figure: 'routes', label: 'What happened next', title: 'From a potter to London', body: 'In 1794 a report appeared about Cowasjee, who had served the British army and whose nose had been cut off in the war. A man of the potter or brickmaker caste gave him a new one with skin from the forehead. The surgeon Joseph Carpue read about it, practised for years, and operated in London in 1814. The potter’s name was not written down.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'War, punishment and the king’s physician', prose: ['Soldiers needed surgeons. The text also says that a physician should accompany the king into the field and guard his food against poison.', 'It is bitter that a cruel punishment advanced an art of healing. Those who were mutilated needed the surgeon most.'], points: [{ text: 'The Suśrutasaṃhitā has a chapter on the physician who goes with the army.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 1, headline: 'Smiths made the instruments', prose: ['The text describes more than a hundred blunt instruments and twenty sharp ones. Many are named after animals, such as the lion’s mouth or the heron’s beak.', 'They required good iron and a smith who understood what the surgeon needed. A sharp blade should be able to split a hair, it says.'], points: [{ text: 'The text counts 101 blunt and 20 sharp instruments.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'The knife moved to other castes', prose: ['Later, learned physicians touched wounds and corpses less and less, because these were regarded as impure. Surgery passed to barbers, potters and other craftsmen.', 'They were looked down upon, and yet it was they who kept the art alive. We owe the new nose to people whose names nobody wrote down.'], points: [{ text: 'The reports of the eighteenth and nineteenth centuries name people of craft castes as the operators.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'Look for yourself', prose: ['Suśruta demands that a student should examine a dead body. It is laid in flowing water in a cage, and after seven days the layers of the skin are carefully brushed away.', 'He says that one should know both the book and what one has seen with one’s own eyes. One alone is like a bird with one wing.'], points: [{ text: 'The method for examining a body is described in the part on the body.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'Prayer before the cut', prose: ['Before an operation a favourable day was chosen and prayers were said. After it the wound was bandaged and protective words were spoken.', 'Smoke of mustard, neem and other substances was also used in the room. For the people of that time prayer and care were not two different things.'], points: [{ text: 'The text prescribes smoke, prayers and protective rites for the wounded.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 1, headline: 'Kāśī and the river', prose: ['The tradition connects the teaching with Kāśī, a city to which people came from everywhere, among them many who were sick.', 'The river was even needed for studying the body. The water softened it layer by layer.'], points: [{ text: 'The text itself names Divodāsa of Kāśī as the teacher.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'There were wounds that did not heal with herbs, people who had been mutilated, and teachers who insisted on seeing for themselves. The thought that came out of this was that skin lives on as long as it remains attached. Was Suśruta the first surgeon in the world? We cannot say that. In Egypt wounds were sewn and bones were set even earlier. But no older description of a new nose from living skin is known. Did patients feel no pain? They did. They were given wine or other substances to dull it, and the surgeon had to be quick. A page of history is no guide to treatment, and today every wound belongs in the hands of a doctor. When you next cut a cucumber, though, think of the students for whom it was the first lesson.',
+      pressures: ['Wounds of war and cruel punishments', 'Good smiths and fine blades', 'Teachers who demanded practice'], idea: 'Skin lives on as long as it stays attached', changed: ['Plastic surgery in Europe after 1814', 'Practising on models before the patient', 'Instruments made for one single task'] },
+    timeline: {
+      title: 'From Kāśī to London', note: 'Suśruta’s date is very uncertain.', range: [-600, 1900],
+      lives: [
+        { name: 'Suśruta', from: -600, to: -200, dates: 'before our era, uncertain', note: 'the teacher named in the book' },
+        { name: 'Vāgbhaṭa', from: 600, to: 700, dates: 'c. 7th c.', note: 'sums up medicine and surgery' },
+        { name: 'Ḍalhaṇa', from: 1100, to: 1200, dates: 'c. 12th c.', note: 'the great commentator' },
+        { name: 'Joseph Carpue', from: 1764, to: 1846, dates: '1764–1846', note: 'brings the operation to London' },
+      ],
+      meanwhile: [
+        { year: 800, when: 'c. 800', text: 'The text is translated into Arabic at Baghdad' },
+        { year: 1597, when: '1597', text: 'Tagliacozzi in Italy makes noses with skin from the arm' },
+        { year: 1794, when: '1794', text: 'The report about Cowasjee' },
+        { year: 1814, when: '1814', text: 'Carpue’s first operation' },
+      ],
+    },
+    claims: [
+      { claim: 'Is the forehead operation found in Suśruta’s text?', answer: 'The text speaks of the cheek. The operation with skin from the forehead is known from later practice. When the change took place, we do not know.', evidence: 'documented' },
+      { claim: 'Did Suśruta live in 600 BCE?', answer: 'This date is often given, but it is not certain. Scholars suggest dates that lie centuries apart, and the text was revised later.', evidence: 'debated' },
+      { claim: 'Did he operate on cataracts?', answer: 'Yes, the text describes it. The clouded lens was pushed aside with a needle. This was risky, and today much safer methods are used.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Suśrutasaṃhitā, Sūtrasthāna 9 and 16', by: 'Suśruta', note: 'Practising on fruit, and repairing the ear and the nose.' },
+      { name: 'Gentleman’s Magazine, October 1794', by: 'B. L.', note: 'The letter that made the Indian method known in England.' },
+      { name: 'Our page on Āyurveda', by: '', note: 'How the body and the seasons belong together.' },
+    ],
+    sources: [
+      { text: 'British Library: Britain’s first nose job', href: 'https://www.bl.uk/stories/blogs/posts/britains-first-nose-job' },
+      { text: 'Royal College of Physicians: A “Singular Operation”', href: 'https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique' },
+      { text: 'Wikipedia: Sushruta Samhita', href: 'https://en.wikipedia.org/wiki/Sushruta_Samhita' },
+    ],
+  },
+  'living-knowledge/wootz-steel': {
+    hook: 'The most famous swords of the Middle Ages are named after Damascus. The steel inside many of them came from villages in south India.',
+    intro: {
+      title: 'What was in the small clay pot?',
+      paras: [
+        'A smith in south India takes a small pot of clay. He puts in pieces of iron, some wood and a few leaves, and closes it with clay. Then he places it in the fire for hours and hours.',
+        'When he breaks the pot open, a lump the size of a fist lies in it. This is no ordinary iron. It is steel, hard and pure, and it can be sharpened very finely.',
+        'Merchants carried these lumps across the sea. Later the best scientists of Europe would puzzle over them, among them the young Michael Faraday.',
+      ],
+    },
+    story: [
+      { figure: 'scales', label: 'The problem', title: 'Iron is either soft or brittle', body: 'Ordinary wrought iron bends, and its edge soon becomes blunt. Iron with too much carbon is hard, but it breaks like glass. A good blade needs just the right amount between the two, and it needs it everywhere, without dirt and without weak places. In an open fire this is very hard to achieve.' },
+      { figure: 'seed', label: 'The people', title: 'Smiths with a sealed secret', body: 'In Tamil Nadu, at Kodumanal and Mel-siruvalur, archaeologists have found remains of furnaces and pots that could be more than two thousand years old. In Telangana and Karnataka people worked in this way as well. Whole villages lived from it. They passed the knowledge on from father to son, and they hardly wrote anything down.' },
+      { figure: 'climb', label: 'The new idea', title: 'Melt it in a closed pot', body: 'The great idea is the closed pot. The iron takes up carbon from the wood and the leaves, and so it melts more easily. The dirt floats to the top as slag, and the metal below becomes the same everywhere. If it is allowed to cool very slowly, fine bands form in it. These become the watery pattern on the blade.' },
+      { figure: 'routes', label: 'What happened next', title: 'From Golconda to Damascus and to Faraday', body: 'Ships took the lumps to Persia and Arabia, where masters forged swords from them. In the seventeenth century tens of thousands of lumps were ordered at one time. Around 1820 Faraday studied the steel in London and tried to copy it. In that very century the furnaces in India went out one after another.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Swords win battles', prose: ['Every ruler wanted the best blades for his soldiers. Whoever held the regions with ore and furnaces had an advantage.', 'After 1857 the British took away weapons on a large scale in India. The smiths thus lost many of their customers.'], points: [{ text: 'The Arms Act of 1878 restricted the possession of weapons.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'A trade from village to village and across the sea', prose: ['The lumps were easy to carry and fetched a high price. Dutch documents of the seventeenth century speak of large orders from the coast near Golconda.', 'Later cheap factory steel came from England. The village furnaces could not compete with it, and charcoal became scarce as well.'], points: [{ text: 'Dutch trade records mention shipments of wootz from the Coromandel Coast.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 2, headline: 'Knowledge in the hands', prose: ['The smiths did not write books, and so we know little about them. What travellers saw and wrote down in the nineteenth century is often all that is left.', 'When the last furnace went out, the knowledge in the hands disappeared as well. Today researchers have to try hard to work it out again.'], points: [{ text: 'The process is known mainly from travellers’ reports and from excavations.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'A riddle for science', prose: ['Faraday looked for a secret ingredient in the steel. It took scientists a long time to understand that carbon and slow cooling are the main thing.', 'In 2006 researchers in Dresden reported tiny tubes of carbon in an old blade. The smiths could not have known this. But their hands had found the right way.'], points: [{ text: 'The report on nanotubes concerns one Persian sabre of the seventeenth century. How they affect the blade is still being discussed.', evidence: 'debated' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 1, headline: 'The furnace is a living being', prose: ['Among many smiths in India the furnace is worshipped before the work begins. A lamp is lit, and people ask for success.', 'If the result depends on fire, clay and luck, a prayer is understandable. And it also teaches people to work with care.'], points: [{ text: 'Such customs are described among iron-working communities. For wootz itself we have only few reports.', evidence: 'inferred' }] },
+      { id: 'land', label: 'Land', weight: 2, headline: 'Ore, forest and clay', prose: ['The south has good iron ore, and in places the black sand can simply be collected from streams. The forests gave charcoal, and the right clay was there too.', 'The steel was therefore a gift of the landscape as well. But so much charcoal also cost many trees.'], points: [{ text: 'Ore, clay and forests lie close together in the old areas of production.', evidence: 'documented' }] },
+    ],
+    chain: {
+      text: 'Soft iron bent, hard iron broke, and rulers and merchants paid well for good blades. The thought that came out of this was to melt the iron in a closed pot together with carbon. Were all Damascus swords made of Indian steel? No. Crucible steel was also made in Persia, Central Asia and Sri Lanka, and there were blades made by folding too. But Indian steel had an excellent name, and Arabic poets praised the Indian sword. And has the secret been lost for ever? Not quite. Today some smiths produce steel with very similar patterns. The next time you hold a kitchen knife, look closely at its edge. It has a very long history behind it.',
+      pressures: ['Blades that bent or broke', 'Good prices on distant markets', 'Ore, clay and forest close together'], idea: 'Melt the iron in a closed pot together with carbon', changed: ['Blades with a pattern like water', 'Questions that led to modern research on steel', 'A lesson in how quickly knowledge can be lost'] },
+    timeline: {
+      title: 'A lump of steel travels', note: 'The early dates come from excavations and are uncertain.', range: [-400, 2010],
+      lives: [
+        { name: 'Smiths of Kodumanal', from: -300, to: 100, dates: 'c. 3rd c. BCE onwards', note: 'pots and furnaces in Tamil Nadu' },
+        { name: 'al-Kindī', from: 801, to: 873, dates: 'c. 801–873', note: 'writes in Baghdad on kinds of swords' },
+        { name: 'al-Bīrūnī', from: 973, to: 1050, dates: '973–c. 1050', note: 'describes steel and crucibles' },
+        { name: 'Michael Faraday', from: 1791, to: 1867, dates: '1791–1867', note: 'tries to copy the steel' },
+      ],
+      meanwhile: [
+        { year: 1679, when: 'c. 1679', text: 'Tavernier’s travels mention steel from Golconda' },
+        { year: 1795, when: '1795', text: 'Pearson reports on “wootz” to the Royal Society' },
+        { year: 1856, when: '1856', text: 'Bessemer’s process makes steel cheap' },
+        { year: 2006, when: '2006', text: 'Researchers in Dresden examine an old blade' },
+      ],
+    },
+    claims: [
+      { claim: 'What does “wootz” mean?', answer: 'It is probably an English spelling of the Kannada word ukku, which means steel. How exactly it came about is not certain.', evidence: 'inferred' },
+      { claim: 'Did the smiths know nanotechnology?', answer: 'No. They knew ore, fire, clay and time. That tiny structures arise in the process was discovered only with modern microscopes.', evidence: 'documented' },
+      { claim: 'Did the British forbid the production?', answer: 'There is no single ban that explains everything. Cheap factory steel, scarce charcoal, forest rules and fewer customers for weapons all came together.', evidence: 'debated' },
+    ],
+    texts: [
+      { name: 'India’s Legendary Wootz Steel', by: 'Sharada Srinivasan and S. Ranganathan', note: 'A clear book about the steel and its history.' },
+      { name: 'On swords and their kinds', by: 'al-Kindī', note: 'Names the Indian steel among others.' },
+      { name: 'Our page on the iron pillar', by: '', note: 'Why one old piece of iron hardly rusts.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: Wootz steel', href: 'https://en.wikipedia.org/wiki/Wootz_steel' },
+      { text: 'Srinivasan and Ranganathan: Wootz steel, an advanced material of the ancient world', href: 'https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/wootz_advanced_material/wootz_steel.html' },
+      { text: 'Wikipedia: Crucible steel', href: 'https://en.wikipedia.org/wiki/Crucible_steel' },
+    ],
+  },
+  'living-knowledge/sugar': {
+    hook: '“Sugar” and “candy” are two very English words. But both of them come from Sanskrit, from śarkarā and khaṇḍa.',
+    intro: {
+      title: 'How does sweet juice become a crystal?',
+      paras: [
+        'Chew a piece of sugar cane. The juice is delicious, but by evening it has begun to ferment. It cannot be stored, and it certainly cannot be sent across the sea.',
+        'If the juice is boiled for a long time, it becomes jaggery. And if one does the right thing at the right moment, small sparkling grains appear in it.',
+        'People in India learned this art very early. From there the grain of sugar began a journey that made the world sweeter, and for many people also much more bitter.',
+      ],
+    },
+    story: [
+      { figure: 'drop', label: 'The problem', title: 'A sweetness that spoils quickly', body: 'For most people in the ancient world honey was the only strong sweetness, and it was rare and expensive. Sugar cane gave plenty of juice, but the juice did not keep. In a hot country a full pot can be sour within a single day. Whoever could preserve the sweetness would have a treasure.' },
+      { figure: 'seed', label: 'The people', title: 'Farmers, boilers and monks', body: 'The people who crushed the cane and stood for hours at the hot pans have left us no names. But the texts know many stages of their work: the thickened juice, the soft lump, the coarse piece, and the clear grain. Buddhist monks were allowed to keep sugar as a medicine. They carried the knowledge along on their journeys.' },
+      { figure: 'climb', label: 'The new idea', title: 'Let the grain grow by itself', body: 'The juice is cleaned and thickened by boiling. Then one has to stop at the right moment and let it stand. Crystals grow in it by themselves, while the dark syrup drains away. What is left is dry and light. It keeps for years, and a merchant can carry it wherever he likes.' },
+      { figure: 'routes', label: 'What happened next', title: 'Along the roads of the world', body: 'In 647 the Chinese emperor Taizong had the method brought from India. Through Persia and Arabia sugar reached the Mediterranean. Later Europeans planted cane in the Caribbean and in Brazil, and forced millions of enslaved Africans to work there. The history of sugar would not be honest if we left this out.' },
+    ],
+    forces: [
+      { id: 'political', label: 'Politics', weight: 2, headline: 'Emperors and governments wanted sugar', prose: ['An emperor of China sent people to India to learn how it was made. Later, governments in Europe earned a great deal from taxes on sugar.', 'Whoever had sugar had money and influence. Wars were even fought over tiny islands because cane grew on them.'], points: [{ text: 'Chinese histories report Taizong’s mission of 647.', evidence: 'documented' }] },
+      { id: 'economic', label: 'Economy', weight: 3, headline: 'Dry goods travel far', prose: ['Juice cannot be traded over a long distance, but grains can. By becoming dry, sweetness became a commodity.', 'Sugar was so expensive at first that it was sold like a medicine or a spice. It took more than a thousand years before it stood on every table.'], points: [{ text: 'In medieval Europe sugar was sold by apothecaries.', evidence: 'documented' }] },
+      { id: 'social', label: 'Society', weight: 3, headline: 'Sweet for some and bitter for others', prose: ['Millions of people were carried off from Africa and enslaved on the sugar plantations. After slavery had ended, many workers were brought from India under hard contracts.', 'Their descendants live today in Mauritius, Fiji, Trinidad and Suriname. Their songs still tell of the cane fields.'], points: [{ text: 'Slavery and indentured labour on sugar plantations are extensively documented.', evidence: 'documented' }] },
+      { id: 'scientific', label: 'Knowledge', weight: 3, headline: 'An early kind of chemistry', prose: ['The boilers had to judge heat, thickness and time without a thermometer. They tested a drop between their fingers, as some makers of sweets still do today.', 'They cleaned the juice with plants or with lime. It was exact knowledge, even though it was not written in formulas.'], points: [{ text: 'Old texts name several stages, from thickened juice to clear crystals.', evidence: 'documented' }] },
+      { id: 'ritual', label: 'Faith and ritual', weight: 2, headline: 'No festival without something sweet', prose: ['Sugar and jaggery belong to offerings and festivals. At Makar Saṅkrānt people in Maharashtra give one another sesame and jaggery and ask for sweet words.', 'The Buddha is said to have allowed sick monks to take sugar. Something sweet was thus also something that healed.'], points: [{ text: 'The rules of Buddhist monks name sugar among the permitted medicines.', evidence: 'documented' }] },
+      { id: 'land', label: 'Land', weight: 3, headline: 'The land of the cane', prose: ['Sugar cane probably came from New Guinea long ago and was then crossed further in Asia. In the plains of India it found sun, water and good soil.', 'The capital of ancient Bengal was called Gauḍa, and guḍa means jaggery. Some scholars connect the two names.'], points: [{ text: 'The origin in New Guinea is widely accepted. The link between Gauḍa and guḍa is only a suggestion.', evidence: 'inferred' }] },
+    ],
+    chain: {
+      text: 'Honey was scarce, cane juice spoiled quickly, and merchants wanted goods that would keep. The thought that came out of this was to boil the juice, stop at the right moment, and let the grain grow by itself. Did India invent sugar, then? The cane itself probably comes from New Guinea, and other peoples also boiled its juice. But the art of making dry crystals appears first in India, as far as we know today. Nearchus, who came with Alexander, was amazed at reeds that give honey without bees. Today we have the opposite problem, for we eat far too much of it. Take a piece of khaḍīsākhar, rock sugar, in your hand and hold it up to the light. The word “candy” sparkles in it.',
+      pressures: ['Juice that spoiled in a day', 'Honey, which was rare and expensive', 'Merchants who needed goods that keep'], idea: 'Stop at the right moment, and the crystal grows by itself', changed: ['Sugar as a trade across the whole world', 'The words sugar and candy', 'Plantations, slavery and forced migration'] },
+    timeline: {
+      title: 'The long road of the sugar grain', note: 'Early dates are approximate.', range: [-400, 1950],
+      lives: [
+        { name: 'Nearchus', from: -360, to: -300, dates: 'c. 360–300 BCE', note: 'tells of the “honey reed”' },
+        { name: 'Boilers of the Gupta age', from: 320, to: 550, dates: 'c. 320–550', note: 'dry crystals become known' },
+        { name: 'Emperor Taizong', from: 598, to: 649, dates: '598–649', note: 'has the method brought to China' },
+        { name: 'Andreas Marggraf', from: 1709, to: 1782, dates: '1709–1782', note: 'finds sugar in the beet' },
+      ],
+      meanwhile: [
+        { year: 647, when: '647', text: 'A Chinese mission learns the method in India' },
+        { year: 1493, when: '1493', text: 'Columbus takes sugar cane to the Caribbean' },
+        { year: 1747, when: '1747', text: 'Marggraf reports on sugar from beet' },
+        { year: 1833, when: '1833', text: 'Britain passes the law that ends slavery in most of its colonies' },
+      ],
+    },
+    claims: [
+      { claim: 'Does “candy” really come from khaṇḍa?', answer: 'Yes. Khaṇḍa means a piece. Through Persian and Arabic qand and through French it became “candy”.', evidence: 'documented' },
+      { claim: 'Was sugar first made in the Gupta period?', answer: 'Clear evidence comes from about that time. Older texts also mention forms of sugar, but it is disputed whether they mean real crystals.', evidence: 'debated' },
+      { claim: 'Is jaggery healthier than sugar?', answer: 'Jaggery contains small amounts of minerals. For the body, however, it is still mainly sugar. If you have diabetes, please ask your doctor.', evidence: 'documented' },
+    ],
+    texts: [
+      { name: 'Suśrutasaṃhitā, Sūtrasthāna 45', by: 'Suśruta', note: 'Names juice, jaggery and sugar with their qualities.' },
+      { name: 'Harṣacarita', by: 'Bāṇa', note: 'Cane fields and the smell of boiling juice in the villages.' },
+      { name: 'Sweetness and Power', by: 'Sidney Mintz', note: 'How sugar changed the world.' },
+    ],
+    sources: [
+      { text: 'Wikipedia: History of sugar', href: 'https://en.wikipedia.org/wiki/History_of_sugar' },
+      { text: 'Tricycle: History of sugar', href: 'https://tricycle.org/article/history-of-sugar/' },
+      { text: 'Wikipedia: Sugar', href: 'https://en.wikipedia.org/wiki/Sugar' },
+    ],
+  },
 };

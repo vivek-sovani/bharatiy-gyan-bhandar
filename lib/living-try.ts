@@ -134,4 +134,70 @@ export const LIVING_TRY: Record<string, { en: Words; mr: Words }> = {
       ],
     },
   },
+  'sushruta-surgery': {
+    en: {
+      ask: 'Which object trains which skill of the hand?',
+      caption: 'The list of practice objects is in the ninth chapter of the Sūtrasthāna.',
+      items: [
+        { key: 'Cutting', show: 'gourd, cucumber', title: 'First of all, fruit', body: 'A gourd or a cucumber shows whether a cut is straight and equally deep everywhere.' },
+        { key: 'Opening', show: 'leather bag', title: 'A bag full of water', body: 'If one cuts too deep, the water runs out at once. One learns to stop in time.' },
+        { key: 'Scraping', show: 'hide with hair', title: 'A piece of skin', body: 'The hair has to come off while the skin remains whole. This needs a light hand.' },
+        { key: 'Sewing', show: 'cloth, soft skin', title: 'Two edges meet', body: 'The stitches should be neither too close nor too far apart, nor too near the edge.' },
+      ],
+    },
+    mr: {
+      ask: 'हाताचे कोणते कौशल्य कशावर शिकायचे?',
+      caption: 'सरावाच्या वस्तूंची यादी सूत्रस्थानाच्या नवव्या अध्यायात आहे.',
+      items: [
+        { key: 'कापणे', show: 'भोपळा, काकडी', title: 'सुरुवात फळांपासून', body: 'काप सरळ आहे का, आणि सगळीकडे सारखाच खोल आहे का, हे भोपळा किंवा काकडी लगेच दाखवते.' },
+        { key: 'उघडणे', show: 'पाण्याची पिशवी', title: 'पाण्याने भरलेली कातडी पिशवी', body: 'जास्त खोल कापले, की पाणी लगेच वाहू लागते. वेळेवर थांबायला शिकता येते.' },
+        { key: 'खरवडणे', show: 'केसाळ चामडे', title: 'चामड्याचा तुकडा', body: 'केस निघायला हवेत, आणि कातडे मात्र फाटायला नको. त्यासाठी हलका हात लागतो.' },
+        { key: 'शिवणे', show: 'कापड, मऊ कातडे', title: 'दोन कडा जोडणे', body: 'टाके फार जवळ नकोत, फार लांबही नकोत, आणि अगदी कडेलाही नकोत.' },
+      ],
+    },
+  },
+  'wootz-steel': {
+    en: {
+      ask: 'How much carbon is in the iron? A tiny difference changes everything.',
+      caption: 'The figures are approximate.',
+      items: [
+        { key: 'Almost none', show: '0.1 %', title: 'Soft wrought iron', body: 'It can be bent and forged easily. But a blade made of it soon becomes blunt.' },
+        { key: 'A little', show: '0.5 %', title: 'Tool steel', body: 'It is tough and fairly hard. Hammers and rails are made of steel like this.' },
+        { key: 'Wootz', show: '1.5 %', title: 'Hard, sharp and patterned', body: 'A great deal of carbon for steel. The smith may heat it only gently, otherwise it breaks under the hammer.' },
+        { key: 'Too much', show: '4 %', title: 'Cast iron', body: 'It melts easily and can be poured into moulds. But a blow makes it crack.' },
+      ],
+    },
+    mr: {
+      ask: 'लोखंडात कार्बन किती? थोडासा फरक सगळेच बदलतो.',
+      caption: 'आकडे अंदाजे आहेत.',
+      items: [
+        { key: 'जवळजवळ नाहीच', show: '०.१ %', title: 'मऊ लोखंड', body: 'ते सहज वाकते आणि घडवता येते. पण त्याच्या पात्याची धार लवकर जाते.' },
+        { key: 'थोडा', show: '०.५ %', title: 'हत्यारांचे पोलाद', body: 'ते चिवट आणि बऱ्यापैकी कठीण असते. हातोडे आणि रेल्वेचे रूळ अशा पोलादाचे असतात.' },
+        { key: 'वूट्झ', show: '१.५ %', title: 'कठीण, धारदार आणि नक्षीदार', body: 'पोलादासाठी हा कार्बन बराच जास्त आहे. लोहाराने ते बेतानेच तापवायचे, नाही तर घणाखाली तुटते.' },
+        { key: 'फार जास्त', show: '४ %', title: 'ओतीव लोखंड', body: 'ते लवकर वितळते, आणि साच्यात ओतता येते. पण जोरात घाव बसला की तडकते.' },
+      ],
+    },
+  },
+  sugar: {
+    en: {
+      ask: 'One Sanskrit word travels west. What do people call it on the way?',
+      caption: 'The first word is śarkarā, which also means gravel.',
+      items: [
+        { key: 'India', show: 'śarkarā', title: 'Like small stones', body: 'The grains looked like gravel, and so they received the same name. In Marathi it became sākhar.' },
+        { key: 'Persia', show: 'shakar', title: 'Shorter on the road', body: 'The word lost a syllable on its way. In Hindi and Urdu, too, people say shakkar.' },
+        { key: 'Arabia', show: 'sukkar', title: 'Across the Mediterranean', body: 'With Arabic-speaking merchants and farmers sugar cane came to Sicily and Spain.' },
+        { key: 'Europe', show: 'sugar', title: 'On every table', body: 'Italian zucchero, French sucre, German Zucker and English sugar are all children of the same word.' },
+      ],
+    },
+    mr: {
+      ask: 'एक संस्कृत शब्द पश्चिमेला निघाला. वाटेत त्याला काय काय नावे मिळाली?',
+      caption: 'मूळ शब्द शर्करा. त्याचा अर्थ बारीक खडे असाही होतो.',
+      items: [
+        { key: 'भारत', show: 'शर्करा', title: 'बारीक खड्यांसारखी', body: 'कण खड्यांसारखे दिसले, म्हणून तेच नाव मिळाले. मराठीत त्याची झाली साखर.' },
+        { key: 'इराण', show: 'शकर', title: 'वाटेत आखूड झाला', body: 'प्रवासात एक अक्षर गळाले. हिंदी आणि उर्दूतही शक्कर म्हणतात.' },
+        { key: 'अरबस्तान', show: 'सुक्कर', title: 'भूमध्य समुद्रापार', body: 'अरबी बोलणाऱ्या व्यापाऱ्यांसोबत आणि शेतकऱ्यांसोबत ऊस सिसिली आणि स्पेनला पोहोचला.' },
+        { key: 'युरोप', show: 'sugar', title: 'प्रत्येक घरात', body: 'इटालियन त्सुकेरो, फ्रेंच स्युक्र, जर्मन त्सुकर आणि इंग्रजी शुगर, ही सगळी एकाच शब्दाची लेकरे.' },
+      ],
+    },
+  },
 };
