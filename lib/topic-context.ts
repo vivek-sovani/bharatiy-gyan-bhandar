@@ -6516,30 +6516,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/mandala': {
     hook: 'Days of work, grain by grain. And at the end comes the broom. Build a maṇḍala in six stages, and do not skip the last one.',
+    intro: {
+      title: 'What is a maṇḍala?',
+      paras: [
+        'The word maṇḍala means a circle. In worship a maṇḍala is a picture of the palace of a deity. The main deity is in the centre, her companions are around her, and there are doors on all four sides. It looks like the plan of a building seen from above.',
+        'Maṇḍalas may be painted, drawn with flour or made of coloured sand. The sand maṇḍalas of Tibetan monks are famous all over the world. For many days the monks sit and place one grain of sand beside another. When the work is finished, they themselves wipe the beautiful picture away.',
+        'Why should anyone destroy such a beautiful picture? The whole meaning of the maṇḍala is hidden in the answer to this question.',
+      ],
+    },
     story: [
       {
         figure: 'climb',
         label: 'The problem',
         title: 'How do you visit a god?',
-        body: 'Kings lived in palaces with walls, gates and guards, and a visitor had to pass through all of them. Surely a deity did not live more humbly. But where was this palace, and how could a pupil be led into it?',
+        body: 'Anybody who wanted to visit a king had to pass through walls, gates and guards. Could a deity be living in a simpler place than that? Practitioners felt that a deity too must have a magnificent palace. But where was it? And how could a new pupil be taken inside?',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'Teachers, pupils, painters',
-        body: 'From about the sixth century on, Śaiva, Vaiṣṇava and Buddhist teachers drew such palaces on the ground for initiations. They borrowed freely from one another. The Buddhist form went over the mountains to Tibet, and to China and Japan.',
+        body: 'From about the sixth century on, Śaiva, Vaiṣṇava and Buddhist teachers began to draw such palaces on the ground for initiations. They learnt freely from one another. Buddhist maṇḍalas later crossed the Himalaya to Tibet, and the art also took root in distant China and Japan. Each country gave it its own colours, but the centre and the four doors always remained.',
       },
       {
         figure: 'strata',
         label: 'The new idea',
         title: 'A house that you build in your mind',
-        body: 'The drawing is a ground plan. The practitioner raises it inwardly into a palace with storeys, jewels and inhabitants, till they can walk about in it with closed eyes. And then lets it dissolve again. The outer sand is only the first lesson.',
+        body: 'The drawing on the ground is only a plan. The practitioner closes his eyes and builds an entire palace on it in his mind. It has storeys, walls of jewels, and deities who live there. With practice he can walk about in it, as it were. After that he allows the whole palace to dissolve again. We should also be able to let go of what our mind has built, and this is the real lesson.',
       },
       {
         figure: 'drop',
         label: 'What happened next',
         title: 'Sand for the river',
-        body: 'Tibetan monks still make maṇḍalas out of coloured sand, and since the 1980s in museums and universities all over the world. After days of work they sweep them up. The sand is given to flowing water, so that the blessing travels on.',
+        body: 'Tibetan monks still make maṇḍalas of sand. Since the 1980s they have also made them in museums and universities all over the world, and people come for days to watch them at work. In the end the monks take a brush, sweep all the sand together and pour it into a river. They wish the blessing to travel everywhere with the water.',
       },
     ],
     forces: [
@@ -6547,7 +6555,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 3,
-        headline: 'Heaven has a royal court',
+        headline: 'Heaven has a royal court', prose: ['The main deity of a maṇḍala sits in the centre like an emperor. The ministers and the guardians of the gates all have their own places. This arrangement was probably suggested by the royal courts of the time.', 'Kings themselves received initiation in a maṇḍala. A king who had been admitted to the court of a deity became even greater in the eyes of the people. The maṇḍala was therefore useful both to religion and to power.'],
         points: [
           { text: 'The central deity rules like an emperor, with ministers and guardians at the gates. The model was the royal court of the time.', evidence: 'inferred' },
           { text: 'Kings themselves received initiation in a maṇḍala, and it raised their standing.', evidence: 'documented' },
@@ -6557,7 +6565,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and craft',
         weight: 2,
-        headline: 'Powdered jewels, or rice',
+        headline: 'Powdered jewels, or rice', prose: ['The texts say that rich people should use powdered jewels for a maṇḍala. This does not mean that it cannot be done without them. Colours can also be made from rice flour, turmeric, brick dust and charcoal.', 'It matters less what the colour is made of than whether it is in the right place. For this reason a complete maṇḍala could be drawn even in a simple village.'],
         points: [
           { text: 'For the rich the texts permit powdered gems. Others use rice flour, turmeric, brick dust and charcoal.', evidence: 'documented' },
         ],
@@ -6566,7 +6574,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 2,
-        headline: 'Blindfold and flower',
+        headline: 'Blindfold and flower', prose: ['During the initiation the pupil is led to the maṇḍala with his eyes covered, and he throws a flower. The place where it falls decides which deity will be his or what his new name will be.', 'At that moment at least, nobody looked at his family or his wealth. No one can control where a flower will fall. There is a beautiful thought of equality in this small act.'],
         points: [
           { text: 'The pupil enters blindfolded and throws a flower. It decides the new name or the deity, not birth or purse.', evidence: 'documented' },
         ],
@@ -6575,7 +6583,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Geometry and memory',
         weight: 2,
-        headline: 'A palace as a memory aid',
+        headline: 'A palace as a memory aid', prose: ['There are many deities in a maṇḍala, and sometimes there are hundreds. How can anyone remember all their names, forms and colours? It becomes easy when each of them has been given a fixed place, a direction and a colour.', 'We remember things in a familiar house in the same way. When we recall where the kitchen is and where the cupboard stands, we also recall what is in it. We may therefore say that a maṇḍala was an excellent aid to memory as well.'],
         points: [
           { text: 'Dozens or even hundreds of figures can be remembered, if each has a fixed place, a colour and a direction.', evidence: 'inferred' },
         ],
@@ -6584,7 +6592,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'Hindu and Buddhist side by side',
+        headline: 'Hindu and Buddhist side by side', prose: ['Hindu and Buddhist maṇḍalas both have a centre, doors and circles of companions. What differs is the names of the deities and the teaching behind them.', 'The two traditions had great debates about philosophy, but they also observed each other’s worship closely. We can see here that people who think differently may still draw in the same language.'],
         points: [
           { text: 'Centre, gates and circles of companions are found in both. Only the names and the teaching differ.', evidence: 'documented' },
         ],
@@ -6593,13 +6601,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'Monasteries as maṇḍalas',
+        headline: 'Monasteries as maṇḍalas', prose: ['Some monasteries and stūpas are regarded as maṇḍalas in which people can walk. Examples are the monastery of Tabo in Spiti in Himachal Pradesh, Borobudur in Java, and the monastery of Samye in Tibet.', 'Scholars do not agree on whether the builders really had a maṇḍala in mind. Even so, a person who climbs from terrace to terrace at Borobudur certainly has the experience of going from the outside to the centre.'],
         points: [
           { text: 'Tabo in Spiti, Borobudur in Java and Samye in Tibet are often understood as maṇḍalas one can walk in.', evidence: 'debated' },
         ],
       },
     ],
     chain: {
+      text: 'A separate, sacred space was needed for initiations. The royal court offered a picture of order, and many deities had to be brought together in one design. In this way the palace of the deity came down to the ground. People were to enter it and then to let it go. A maṇḍala is a seat for the deity, and only for a time. Why should we keep the seat when the guest has left? The Buddhist tradition adds something more. Whatever has come together will one day come apart. The monks do not merely say this. They take a brush in their hands and live it.',
       pressures: [
         'Initiations needed a space of their own',
         'Royal courts gave a picture of order',
@@ -6658,30 +6667,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/vastu-mandala': {
     hook: 'A giant lies face down under your house, with a god sitting on every limb. So the tradition tells it. Go from square to square and ask: who lives here, and what belongs in this place?',
+    intro: {
+      title: 'What is the vāstu-maṇḍala?',
+      paras: [
+        'In India many people perform a worship before they build a house, and another one, called vāstu-śānti, when they move in. Who is the Vāstu that they worship? According to tradition a giant is lying face down under every plot of land. He is called the Vāstu-puruṣa, and forty-five deities are sitting on his body.',
+        'The builders of old divided the land into sixty-four or eighty-one squares. They gave each square to a deity, and in this way they decided what should be in which place. This plan made of squares is called the vāstu-maṇḍala.',
+        'When people hear of vāstu today, many of them worry that their kitchen is on the wrong side of the house. But fear was not the original idea. The plan was also an answer to a practical question: how can we remember the design of a house if we have no paper?',
+      ],
+    },
     story: [
       {
         figure: 'polygon',
         label: 'The problem',
         title: 'An empty plot',
-        body: 'Before the first brick is laid, a hundred questions wait. Where does the door go, where the fire, where the water? Every family would quarrel over it and every mason begin afresh. A rule was needed that could be carried in the head.',
+        body: 'A hundred questions arise on an empty plot even before the first brick has been laid. Where should the door be? Where should the hearth go, and where should water be stored? If everything had to be decided afresh each time, the family would quarrel and the mason would be confused. Rules were needed that people could remember without paper.',
       },
       {
         figure: 'lineage',
         label: 'The people',
         title: 'The astronomer and the masons',
-        body: 'In the sixth century Varāhamihira of Ujjain, an astronomer, also wrote about houses, wells and temples. The master-builders, the sthapatis, had their own manuals, such as the Mayamata in the south. Much of it passed only from father to son.',
+        body: 'In the sixth century a great astrologer and astronomer named Varāhamihira lived in Ujjain. In his work, the Bṛhat-saṃhitā, he also wrote about houses, wells and temples. The master-builders were called sthapatis, and they had books of their own. One famous example is the Mayamata from the south. But much of the knowledge was never written down. Fathers taught it to their sons at work.',
       },
       {
         figure: 'surrounded',
         label: 'The new idea',
         title: 'The giant and the forty-five gods',
-        body: 'Once a being blocked earth and sky, the story goes. The gods threw it down and sat on it, each on the limb they had seized. There they are sitting still. So everyone remembers who is where: a plan which one tells instead of drawing it.',
+        body: 'There is a story behind these rules. Once a gigantic being blocked the sky and the earth. All the gods joined together and threw it to the ground. Each of them sat down on the limb that he had seized, and they are still sitting there. Once we have heard the story, we do not forget which deity sits where. In this way a difficult plan was hidden in a simple tale.',
       },
       {
         figure: 'garland',
         label: 'What happened next',
         title: 'From sixty-four squares to an industry',
-        body: 'Temples were laid out on such grids, and many an old house with its courtyard follows the same idea. In the 1990s vāstu became big business in the cities. Not everything sold there under this name can be found in the old books.',
+        body: 'The plans of many temples are based on such squares. The old mansions with an open courtyard in the middle belong to the same way of thinking. After 1990 vāstu became a big business in the cities. There were books and consultants, and now there are apps as well. But not everything that people say today in the name of vāstu can be found in the old texts.',
       },
     ],
     forces: [
@@ -6689,7 +6706,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 2,
-        headline: 'Cities on a grid',
+        headline: 'Cities on a grid', prose: ['The books on vāstu do not speak only of houses. They also explain how to plan forts and capital cities. They have rules about where the palace should stand and in which quarter the people of each trade should live.', 'It was therefore a plan of society as well as of a house. When we see who was given a place in the centre and who was placed at the edge, we understand where the power lay.'],
         points: [
           { text: 'The books also plan forts and capitals, with the palace and each trade in its own quarter.', evidence: 'documented' },
         ],
@@ -6698,7 +6715,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 2,
-        headline: 'A guild’s knowledge',
+        headline: 'A guild’s knowledge', prose: ['It took many years to build a large temple. Priests, masons, carpenters and sculptors worked together there. Since all of them knew the same plan, their work fitted together.', 'We may say that this knowledge was the property of families of craftsmen. It was the reason why they were given work, and so they probably did not share it readily with outsiders.'],
         points: [
           { text: 'A shared plan let priest, mason and carpenter work together on a site for years.', evidence: 'inferred' },
         ],
@@ -6707,7 +6724,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Different houses for different castes',
+        headline: 'Different houses for different castes', prose: ['The old texts prescribe a different size of house, a different soil and a different direction for each varṇa. Birth decided even how large a house a person should build.', 'When people praise vāstu today, they often leave this out. But it belongs to the same tradition, and it is not right to hide it. We can take what is good, and we should also say clearly what was wrong.'],
         points: [
           { text: 'The old texts prescribe size, soil and direction separately for each varṇa. That is part of the tradition too, and it should not be hushed up.', evidence: 'documented' },
         ],
@@ -6716,7 +6733,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Sun, wind and measure',
         weight: 3,
-        headline: 'Experience in the form of a myth',
+        headline: 'Experience in the form of a myth', prose: ['The builders set a peg upright in the ground, observed its shadow and used it to find the exact direction of east. The texts explain this method well, and we can still try it out.', 'Some of the rules seem to suit the climate of northern and western India, because they let the morning sun into the house and reduce the heat of the afternoon. The texts, however, do not mention the climate as a reason. They speak of deities. We therefore cannot say with certainty that our ancestors wrote all this as science.'],
         points: [
           { text: 'True east was found with a peg and its shadow. The texts explain how.', evidence: 'documented' },
           { text: 'Some rules fit the climate of north and west India well. The books themselves give gods as the reason, not the weather.', evidence: 'debated' },
@@ -6726,7 +6743,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'An offering for each',
+        headline: 'An offering for each', prose: ['Before the building work starts, an offering is made to every deity on the plan. People feel that digging hurts the earth, and so they first ask for her forgiveness.', 'The vāstu-śānti of today comes from this tradition. Relatives and neighbours come together on that day. In this way a building made of brick and cement truly becomes a home.'],
         points: [
           { text: 'Before building, all the deities of the grid receive their share. The vāstu-śānti at a housewarming has its roots here.', evidence: 'documented' },
         ],
@@ -6735,13 +6752,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 2,
-        headline: 'First ask the soil',
+        headline: 'First ask the soil', prose: ['The texts describe a simple way of finding out whether the ground is good. We dig a pit and fill it again with the same earth. If some of the earth is left over, the ground is good. If there is not enough, we should look for another place.', 'This gives an idea of how firm the soil is. Engineers today carry out more accurate tests, but the thought is the same: before we build a house, we should ask the ground.'],
         points: [
           { text: 'Dig a pit and fill it up again with the same earth. If some is left over, the ground is good. If there is too little, look for another place.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'Masons had no plans on paper. Fire, water and grain had to be kept under one roof, and people were afraid when they dug into the earth. Out of this came the story of a giant with a deity on each of his limbs. What can we take from it for our homes today? We can take plenty of light, fresh air, dry walls, and gratitude towards the land on which we live. But there is no evidence at all that a kitchen in the “wrong” corner brings misfortune. Nobody needs to tear down a wall for that.',
       pressures: [
         'Masons who could not carry plans on paper',
         'Fire, water and grain under one roof',
@@ -6800,30 +6818,38 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   'yantra/ritual-yantras': {
     hook: 'Nine numbers in a square. Add them across, down or slantwise, and the sum is always the same. Such a square hangs in many homes as the yantra of a planet. Choose one and do the sums.',
+    intro: {
+      title: 'What are amulets and planetary yantras?',
+      paras: [
+        'In many Indian homes a small yantra hangs over the door. Others are found near the till of a shop or in a car. Little children wear an amulet around their neck. Some yantras have numbers written in a square, and whichever way we add them up, the sum is always the same.',
+        'These yantras do not speak about great philosophy. People turn to them when a child is ill, when business is bad, or when they have to set out on a long journey.',
+        'On this page we shall look at them from two sides. On one side there are human fear and hope. On the other side there is the beautiful mathematics of the number square.',
+      ],
+    },
     story: [
       {
         figure: 'cloud',
         label: 'The problem',
         title: 'The fear of what is coming',
-        body: 'A child is ill, the shop is running badly, a journey lies ahead. The great philosophies have little to say about that. But people wanted something they could hold in their hands, today.',
+        body: 'A child has a fever, and the doctor is far away. No customers are coming to the shop. Somebody is leaving on a long journey. At such a time it does not comfort a mother to hear that the world is an illusion. She wants to do something today, at this moment. She wants something for her child that she can hold in her hands.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'The village priest, the grandmother, the goldsmith',
-        body: 'The priest draws the figure, the goldsmith makes the little case, and grandmother ties it round the child’s neck. All faiths took part. Muslim amulets with number squares and Hindu yantras lay side by side in the same bazaar.',
+        body: 'Many people had a part in this tradition. The village priest drew the yantra, the goldsmith made a small case for it, and the grandmother tied it around her grandchild’s neck. Religion was hardly a barrier here. Muslim amulets with number squares and Hindu yantras were sold side by side in the same market. Everyone feels fear in the same way, and everyone worries about their children in the same way.',
       },
       {
         figure: 'scales',
         label: 'The new idea',
         title: 'Order as protection',
-        body: 'What frightens us is disorder. In the number square everything balances, whichever way you add. Perhaps that is the reason why such figures seemed powerful in China, in Arab lands and here: chaos has no foothold in them.',
+        body: 'What frightens us most is disorder. When we do not know what will happen next, our mind becomes restless. In the number square, however, everything agrees. We may add across, down or slantwise, and the answer is the same. People in China, in the Arab countries and in India all believed that such squares had power, and perhaps this was the reason.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From amulet to algebra',
-        body: 'Mathematicians liked the squares too. In 1356 Nārāyaṇa Paṇḍita devoted a whole chapter to them and gave rules by which one can construct as many as one wishes. What began as a charm became a branch of mathematics.',
+        body: 'Mathematicians too were fascinated by these squares. In 1356 Nārāyaṇa Paṇḍita wrote a work called Gaṇita-kaumudī and devoted an entire chapter to them. He gave rules by which we can construct as many squares as we like. What had begun with an amulet later became a branch of mathematics.',
       },
     ],
     forces: [
@@ -6831,7 +6857,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'political',
         label: 'Kings and power',
         weight: 1,
-        headline: 'Amulets for the battlefield',
+        headline: 'Amulets for the battlefield', prose: ['Some shirts and suits of armour from the time of the sultans and the Mughals can still be seen in museums. Prayers and number squares are written on them, and warriors wore them in battle.', 'The iron of the armour protected the body, and the letters on it gave courage to the mind. They remind us that even great generals were human beings after all.'],
         points: [
           { text: 'Shirts and armour with prayers and number squares have survived from the time of the sultans and the Mughals.', evidence: 'documented' },
         ],
@@ -6840,7 +6866,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'economic',
         label: 'Wealth and trade',
         weight: 3,
-        headline: 'A market of hope',
+        headline: 'A market of hope', prose: ['Yantras are sold near temples, in the market and now also on the internet. Behind this there is human hope, and the market for hope is always large.', 'But we have to be careful here. Some people first create fear and then sell the remedy themselves. If anybody tells us that something bad will happen unless we buy this yantra, they are not helping us. They are earning money from our fear.'],
         points: [
           { text: 'Yantras are sold at temples, in the bazaar and now on the internet. Whoever sells fear and the remedy together earns well.', evidence: 'documented' },
         ],
@@ -6849,7 +6875,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'social',
         label: 'Society',
         weight: 3,
-        headline: 'Mothers and children',
+        headline: 'Mothers and children', prose: ['The custom of tying an amulet around a child’s neck is found among Hindus, Muslims, Jains and Christians in India.', 'Above all it contains the love of a mother or a grandmother. “I cannot always be with you,” says the little thread, “but my care goes with you.” The religions are different, but this feeling is the same everywhere.'],
         points: [
           { text: 'The amulet round a child’s neck is found among Hindus, Muslims, Jains and Christians in India.', evidence: 'documented' },
         ],
@@ -6858,7 +6884,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'scientific',
         label: 'Numbers',
         weight: 3,
-        headline: 'Bhadra-gaṇita',
+        headline: 'Bhadra-gaṇita', prose: ['In the sixth century Varāhamihira used a number square to mix perfumes. If we take any four parts of the square that add up to a certain total, the result will be a good scent. This was his method.', 'In a Jain temple at Khajuraho there is a carved square with four rows and four columns. The numbers in every row add up to thirty-four. People loved mathematics so much that they carved it into the stone of a temple.'],
         points: [
           { text: 'Varāhamihira used a square of numbers in the sixth century for mixing perfumes. Any four that add up right give a good scent.', evidence: 'documented' },
           { text: 'A four-by-four square is carved in a Jain temple at Khajuraho. Each line there gives 34.', evidence: 'documented' },
@@ -6868,7 +6894,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'ritual',
         label: 'Belief and tradition',
         weight: 3,
-        headline: 'A syllable in the middle',
+        headline: 'A syllable in the middle', prose: ['In the middle of a deity’s yantra a syllable is written, which is called the seed-syllable. In the yantra of Gaṇeśa it is gaṃ.', 'A whole tree is hidden in a seed, and devotees believe that in the same way the whole deity is present in this one syllable. There is therefore room for a deity even on a very small plate.'],
         points: [
           { text: 'In the middle of a deity’s yantra stands the seed-syllable, such as gaṁ for Gaṇeśa. It is the deity in one sound.', evidence: 'documented' },
         ],
@@ -6877,13 +6903,14 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
         id: 'land',
         label: 'Place',
         weight: 1,
-        headline: 'At the threshold',
+        headline: 'At the threshold', prose: ['These yantras are usually placed at the threshold, at the till of a shop or in a vehicle. All these places have one thing in common. Something comes in there, or something goes out.', 'People always feel a little afraid at a border. We do not know what will come in, and we do not know whether the person who goes out will return safely. This is why the sign of protection is placed exactly there.'],
         points: [
           { text: 'Yantras are put up at doors, over shop counters and in vehicles, wherever something comes in or goes out.', evidence: 'documented' },
         ],
       },
     ],
     chain: {
+      text: 'There were illnesses and worries, but there were no remedies. People believed that the planets influence our lives, and they also delighted in numbers that agree. Out of this came a small and orderly figure to set against the great disorder outside. It has never been proved that the planets decide our fate, or that a copper plate can change their influence. But an amulet can give us courage, and it can remind us that somebody cares for us. If a child is ill, let the grandmother’s amulet stay around its neck, but do take the child to a doctor.',
       pressures: [
         'Illness and worry without remedy',
         'Belief in the influence of planets',
@@ -6942,47 +6969,56 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
   },
   rangoli: {
     hook: 'The same door, five times over. Go from Maharashtra to Kerala, and see what lies before it in the morning.',
+    intro: {
+      title: 'Is rangoli merely decoration?',
+      paras: [
+        'In millions of Indian homes somebody sweeps the doorstep in the morning and makes a drawing in front of it. In Maharashtra it is called rangoli, in Tamil Nadu kolam, in Bengal alpana and in Rajasthan māṇḍanā. In Kerala people make a pūkkaḷam, a carpet of flowers, for the festival of Onam.',
+        'The names are different and so are the materials, but the feeling is the same. The lines tell us that this is a home, that somebody lives here, and that visitors are welcome.',
+        'This is perhaps one of the largest traditions of art in the world. Even so, we do not know the names of the artists, and by evening their pictures have disappeared.',
+      ],
+    },
     story: [
       {
         figure: 'climb',
         label: 'The problem',
         title: 'The house ends at the door. What then?',
-        body: 'Inside, everything is swept and familiar. Outside is the street with its dust and its strangers. Somebody has to say every morning: here begins a home.',
+        body: 'Inside the house everything has been swept and put in order, and everything is familiar. Outside there are the street, the dust and strangers. The threshold is the line between these two worlds. Somebody has to say afresh every morning that the home begins here. This is exactly what the rangoli does.',
       },
       {
         figure: 'limbs',
         label: 'The people',
         title: 'Artists who sign nothing',
-        body: 'They are up before the others. There are millions of them, almost all women, and hardly one name is known. They learnt from a grandmother, and she from hers.',
+        body: 'These artists get up before everyone else in the house. There are millions of them, and almost all of them are women. They do not sign their pictures, and so nobody knows their names. They learnt by watching their grandmother draw, and she had learnt from her own grandmother. No school taught this art, and yet it has been passed on from generation to generation.',
       },
       {
         figure: 'garland',
         label: 'The new idea',
         title: 'An art that wants to be stepped on',
-        body: 'Other artists want to be remembered. This drawing will be gone by evening, under feet, wheels and wind. That is no accident. Tomorrow needs a clean floor again.',
+        body: 'Most artists would like their pictures to last. The rangoli is different. By evening feet and bicycles have passed over it, and the wind has carried it away. There is no reason to be sad about this. Tomorrow morning the ground has to be empty again for a new drawing. What matters is not to preserve it, but to make it afresh every day.',
       },
       {
         figure: 'rediscovery',
         label: 'What happened next',
         title: 'From the yard to the world',
-        body: 'Mathematicians study the kolam, painters learnt from the alpana, and at weddings one sees all five side by side. At the same time flats have no yards, and many stick a plastic rangoli by the door.',
+        body: 'Today the world has become interested in this art. Mathematicians study the lines of the kolam, and painters in Bengal were inspired by the alpana. At the same time flats in the city have no courtyard, and many people stick a plastic rangoli by the door. It does not get wiped away. But the quiet time spent sitting close to the ground every morning disappears along with it.',
       },
     ],
     forces: [
-      { id: 'political', label: 'Public life', weight: 1, headline: 'Pride on the street',
+      { id: 'political', label: 'Public life', weight: 1, headline: 'Pride on the street', prose: ['Rangoli also speaks outside the home. In Bangladesh huge alpanas are painted on the streets of Dhaka on Language Day. They keep alive the memory of those who gave their lives for their language.', 'In India there are rangolis that call on people to vote or that carry a social message. Everyone can see a picture on the ground, and people do not even need to be able to read in order to understand it.'],
         points: [{ text: 'Regions and movements also speak through floor drawings, from language day in Dhaka to election drives.', evidence: 'documented' }] },
-      { id: 'economic', label: 'Material and money', weight: 2, headline: 'What the soil gives',
+      { id: 'economic', label: 'Material and money', weight: 2, headline: 'What the soil gives', prose: ['Every region took what its own soil had to give. Where rice is grown, people use rice flour. On the Deccan plateau white stone powder is available. In Rajasthan they use chalk and red ochre, and in Kerala flowers.', 'This art therefore costs almost nothing. If something that has to be done every day were expensive, it would not survive in every home.'],
         points: [{ text: 'Rice flour in rice country, stone powder on the Deccan, chalk and ochre in Rajasthan, flowers in Kerala.', evidence: 'documented' }] },
-      { id: 'social', label: 'Women’s world', weight: 3, headline: 'Mother to daughter',
+      { id: 'social', label: 'Women’s world', weight: 3, headline: 'Mother to daughter', prose: ['Mothers teach rangoli to their daughters. It is not learnt from a book but by sitting beside someone and watching. Many women carefully kept notebooks full of their favourite patterns.', 'But we should also ask a question. Why was the work of getting up at dawn, sweeping the yard and drawing the rangoli given only to women? For some it is a time of joy, and for others it is one more task. If men learnt this art too, both could enjoy it.'],
         points: [{ text: 'It is taught by looking and copying. Many women kept notebooks full of patterns.', evidence: 'documented' }] },
-      { id: 'scientific', label: 'Geometry', weight: 2, headline: 'Exact without a ruler',
+      { id: 'scientific', label: 'Geometry', weight: 2, headline: 'Exact without a ruler', prose: ['These women draw exact figures without a ruler or a compass. The dots give them the measure, and when both sides are kept the same, the pattern fits together.', 'Children understand symmetry from rangoli before they learn the word at school. A child who sits beside its mother and counts the dots is learning mathematics and simply does not know it.'],
         points: [{ text: 'Dots give the measure and symmetry does the rest. Children learn both long before school teaches them.', evidence: 'inferred' }] },
-      { id: 'ritual', label: 'Belief and tradition', weight: 3, headline: 'A sign of good fortune',
+      { id: 'ritual', label: 'Belief and tradition', weight: 3, headline: 'A sign of good fortune', prose: ['Rangoli is regarded as a sign of good fortune. People draw it at the door so that the goddess Lakṣmī may enter, and at Divālī they also draw her little footprints. On festival days the place of worship is prepared with a rangoli first.', 'When there has been a death in the family, no rangoli is drawn for some days. The neighbours can therefore tell just by looking at the door whether there is joy or sorrow in the house.'],
         points: [{ text: 'The drawing invites Lakṣmī, and at a feast the place of worship begins with it.', evidence: 'documented' }] },
-      { id: 'land', label: 'Climate', weight: 2, headline: 'Dry, wet, flowering',
+      { id: 'land', label: 'Climate', weight: 2, headline: 'Dry, wet, flowering', prose: ['The climate probably influenced this art as well. Coloured powder lies well on dry ground. In the damp air of Bengal it is easier to paint with a wet paste of rice flour. In the green land of Kerala there is no shortage of flowers.', 'Nature thus provided the materials, and human beings made a language out of them. By looking at the drawing in front of a door, we can even guess which region we are in.'],
         points: [{ text: 'On dry ground powder will lie. In damp Bengal people paint with paste, and in green Kerala with petals.', evidence: 'inferred' }] },
     ],
     chain: {
+      text: 'A border was needed between the home and the street. One morning looked very much like another. There was little money, but there was skill in people’s hands. Out of this grew a beautiful habit. They greeted the day with a picture that costs almost nothing and is gone by night. We cannot say for certain how old this tradition is, because a rangoli that has been wiped away leaves no evidence. But we can say for certain that it will appear again in front of millions of doors tomorrow morning.',
       pressures: ['A border between home and street', 'Mornings that all look alike', 'Little money, but clever hands'],
       idea: 'Greet each day with a drawing that costs next to nothing and is gone by night',
       changed: ['A living art in millions of homes', 'Regional styles with their own rules', 'Material for mathematicians and modern artists'],
