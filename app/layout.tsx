@@ -12,6 +12,8 @@ const siteUrl = `https://vivek-sovani.github.io${basePath}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  // Links into a reading path carry ?j=…&s=…; search engines should treat them all as one page.
+  alternates: { canonical: './' },
   title: {
     default: 'Indian Knowledge Bank · भारतीय ज्ञान भंडार',
     template: '%s · Indian Knowledge Bank',
@@ -77,7 +79,7 @@ const themeInit = `(function(){try{
 }catch(e){}})();`;
 
 // Hides the site chrome before first paint when a link opens inside a reading path (no flash of the full site).
-const guidedInit = `(function(){try{if(/\\/(daily|quiz)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
+const guidedInit = `(function(){try{if(/\\/(daily|quiz|search)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
 
 // A visitor who opted into the full library gets it straight away; everyone else starts path-first.
 const homeInit = `(function(){try{var r=document.documentElement;if(localStorage.getItem('bgb-home')==='library')r.setAttribute('data-home','library');if(localStorage.getItem('bgb-preface')==='read')r.setAttribute('data-preface','read');}catch(e){}})();`;

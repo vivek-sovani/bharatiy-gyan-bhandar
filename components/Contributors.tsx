@@ -5,6 +5,7 @@ import { CornerOrn, Glyph, Emblem } from './Ornaments';
 import { CONTRIBUTORS as CONTRIB_EN, CONTRIB_ERAS, type Contributor } from '@/lib/contributors-data';
 import { CONTRIBUTORS as CONTRIB_MR } from '@/lib/contributors-data_mr';
 import { useLanguage } from '@/lib/LanguageContext';
+import { useOpenFromLink } from '@/lib/useOpenFromLink';
 import ContributorModal from './ContributorModal';
 
 interface EraMeta {
@@ -138,6 +139,9 @@ export default function Contributors() {
   const CONTRIBUTORS = lang === 'mr' ? CONTRIB_MR : CONTRIB_EN;
   const total = CONTRIBUTORS.length;
   const [selected, setSelected] = useState<Contributor | null>(null);
+  useOpenFromLink('contributors', CONTRIBUTORS, setSelected);
+  // Looked up again so that an open card follows a change of language.
+  const shown = selected && (CONTRIBUTORS.find((c) => c.id === selected.id) ?? selected);
 
   return (
     <section id="contributors" className="frame">
@@ -176,7 +180,7 @@ export default function Contributors() {
         })}
       </div>
 
-      <ContributorModal contributor={selected} onClose={() => setSelected(null)} />
+      <ContributorModal contributor={shown} onClose={() => setSelected(null)} />
     </section>
   );
 }

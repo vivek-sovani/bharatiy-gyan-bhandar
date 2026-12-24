@@ -54,6 +54,7 @@ export default function Header() {
             <Link href="/#sections" onClick={() => { enterLibrary(); close(); }}>{t('nav.library')}</Link>
             <Link href="/journeys/" onClick={close}>{t('nav.journeys')}</Link>
             <Link href="/map/" onClick={close}>{t('nav.map')}</Link>
+            <Link href="/quiz/" onClick={close}>{t('nav.quiz')}</Link>
             <Link href="/#concepts" onClick={() => { enterLibrary(); close(); }}>{t('nav.concepts')}</Link>
             <Link href="/#contributors" onClick={() => { enterLibrary(); close(); }}>{t('nav.contrib')}</Link>
             <Link href="/#living-knowledge" onClick={() => { enterLibrary(); close(); }}>{t('nav.lk')}</Link>
@@ -68,6 +69,11 @@ export default function Header() {
           </nav>
 
           <div className="hdr-tools">
+            <Link href="/search/" className="hdr-share-btn" aria-label={t('search.title')} title={t('search.title')} onClick={close}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+                <circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" />
+              </svg>
+            </Link>
             <SiteShareButton variant="icon" />
             <LangControl />
             <ThemeControl />

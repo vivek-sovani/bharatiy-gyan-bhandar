@@ -6220,3 +6220,19 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .quiz-list { list-style: none; margin: 1.4rem 0; padding: 0; }
 .quiz-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.8rem 0; border-top: 1px solid var(--rule); }
 .quiz-list a { color: var(--maroon); flex: none; }
+
+/* Search */
+.search { max-width: 48rem; padding-top: 2.5rem; padding-bottom: 4rem; min-height: 70vh; }
+.search h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 1rem; }
+.search input { width: 100%; min-height: 52px; padding: 0.7rem 1rem; font: inherit; font-size: 1.1rem; color: var(--ink); background: var(--paper-elev); border: 1px solid var(--rule-strong); }
+.search input:focus-visible { outline: 2px solid var(--maroon); outline-offset: 1px; }
+.search-list { list-style: none; margin: 1rem 0 0; padding: 0; }
+.search-list li { border-top: 1px solid var(--rule); }
+.search-list a { display: block; padding: 1rem 0; border: 0; color: var(--ink); }
+.search-list a > span { display: block; }
+.search-kind { color: var(--gold-deep); font-size: 0.85rem; }
+.search-title { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; }
+.search-list a:hover .search-title { color: var(--maroon); }
+.search-about { color: var(--ink-soft); font-size: 0.95rem; }
+.search-list .search-about { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.search-why { margin-top: 0.3rem; font-size: 0.92rem; }

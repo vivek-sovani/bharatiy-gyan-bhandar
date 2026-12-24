@@ -56,7 +56,7 @@ const GuidedContext = createContext<Guided>(IDLE);
 export const useGuided = () => useContext(GuidedContext);
 
 // Working pages that sit outside the reading experience.
-const EXEMPT = ['/daily', '/quiz'];
+const EXEMPT = ['/daily', '/quiz', '/search'];
 
 const norm = (p: string) => (p.endsWith('/') ? p : p + '/');
 const stripBase = (p: string) => (BASE && p.startsWith(BASE) ? p.slice(BASE.length) || '/' : p);

@@ -5,6 +5,7 @@ import { CornerOrn, Glyph, Emblem } from './Ornaments';
 import { CONCEPTS as CONCEPTS_EN, CONCEPT_DOMAINS, type Concept } from '@/lib/concepts-data';
 import { CONCEPTS as CONCEPTS_MR } from '@/lib/concepts-data_mr';
 import { useLanguage } from '@/lib/LanguageContext';
+import { useOpenFromLink } from '@/lib/useOpenFromLink';
 import ConceptModal from './ConceptModal';
 
 interface DomainMeta {
@@ -148,6 +149,9 @@ export default function Concepts() {
   const CONCEPTS = lang === 'mr' ? CONCEPTS_MR : CONCEPTS_EN;
   const total = CONCEPTS.length;
   const [selected, setSelected] = useState<Concept | null>(null);
+  useOpenFromLink('concepts', CONCEPTS, setSelected);
+  // Looked up again so that an open card follows a change of language.
+  const shown = selected && (CONCEPTS.find((c) => c.id === selected.id) ?? selected);
 
   return (
     <section id="concepts" className="frame">
@@ -186,7 +190,7 @@ export default function Concepts() {
         })}
       </div>
 
-      <ConceptModal concept={selected} onClose={() => setSelected(null)} />
+      <ConceptModal concept={shown} onClose={() => setSelected(null)} />
     </section>
   );
 }
