@@ -3,36 +3,54 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
-import { VERSES } from '@/lib/verses';
+import { MOODS, type Mood, type Verse } from '@/lib/verses/types';
 
-export default function VerseList() {
+type Line = { title: string; meaning: string };
+export type ListedVerse = Pick<Verse, 'id' | 'kind' | 'moods'> & { deva: string; mr: Line; en: Line };
+
+const KINDS = [
+  { kind: 'subhashita', mr: 'सुभाषिते', en: 'Verses of good counsel' },
+  { kind: 'mahavakya', mr: 'महावाक्ये', en: 'Great sayings' },
+] as const;
+
+export default function VerseList({ verses }: { verses: ListedVerse[] }) {
   const { lang } = useLanguage();
   const mr = lang === 'mr';
-  const [mood, setMood] = useState<string | null>(null);
-  const all = VERSES.flatMap((v) => v[lang].moods.map((_, i) => ({ key: `${v.id}-${i}`, id: v.id, label: v[lang].moods[i] })));
-  const chosen = all.find((m) => m.key === mood);
-  const shown = chosen ? VERSES.filter((v) => v.id === chosen.id) : VERSES;
+  const [mood, setMood] = useState<Mood | null>(null);
+  const moods = (Object.keys(MOODS) as Mood[]).filter((m) => verses.some((v) => v.moods.includes(m)));
+  const shown = mood ? verses.filter((v) => v.moods.includes(mood)) : verses;
 
   return (
     <main className="verse shell">
       <h1>{mr ? 'आज कोणता श्लोक वाचू?' : 'Which verse do I need today?'}</h1>
       <p className="verse-lede">{mr ? 'मनात काय आहे ते निवडा.' : 'Choose what is on your mind.'}</p>
       <div className="verse-moods" role="group" aria-label={mr ? 'मनात काय आहे' : 'What is on your mind'}>
-        {all.map((m) => (
-          <button key={m.key} type="button" className="verse-mood" aria-pressed={m.key === mood} onClick={() => setMood(m.key === mood ? null : m.key)}>{m.label}</button>
+        {moods.map((m) => (
+          <button key={m} type="button" className="verse-mood" aria-pressed={m === mood} onClick={() => setMood(m === mood ? null : m)}>{MOODS[m][lang]}</button>
         ))}
       </div>
-      <ul className="verse-list" aria-live="polite">
-        {shown.map((v) => (
-          <li key={v.id}>
-            <Link href={`/verses/${v.id}/`}>
-              <span className="verse-list-deva deva-only" lang="sa">{v.deva[0]}</span>
-              <span className="verse-list-title">{v[lang].title}</span>
-              <span className="verse-list-about">{v[lang].meaning}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <p className="verse-to-cards"><Link href="/verses/cards/">{mr ? 'WhatsApp वर पाठवण्यासाठी चित्रे' : 'Pictures to send on WhatsApp'}</Link></p>
+      <div aria-live="polite">
+        {KINDS.map((k) => {
+          const group = shown.filter((v) => v.kind === k.kind);
+          return group.length > 0 && (
+            <section key={k.kind}>
+              <h2>{k[lang]}</h2>
+              <ul className="verse-list">
+                {group.map((v) => (
+                  <li key={v.id}>
+                    <Link href={`/verses/${v.id}/`}>
+                      <span className="verse-list-deva deva-only" lang="sa">{v.deva}</span>
+                      <span className="verse-list-title">{v[lang].title}</span>
+                      <span className="verse-list-about">{v[lang].meaning}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
     </main>
   );
 }

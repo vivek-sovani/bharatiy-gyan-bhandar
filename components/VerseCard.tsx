@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '@/lib/LanguageContext';
-import type { Verse } from '@/lib/verses';
+import type { Card } from '@/lib/verse-cards';
+
+type CardVerse = Omit<Card, 'subhashit'>;
 
 const W = 1080;
 const H = 1350;
@@ -36,7 +38,7 @@ function drawLotus(ctx: CanvasRenderingContext2D, x: number, y: number, r: numbe
   }
 }
 
-function draw(canvas: HTMLCanvasElement, verse: Verse, lang: 'mr' | 'en', brand: string) {
+function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', brand: string) {
   const ctx = canvas.getContext('2d')!;
   const css = getComputedStyle(document.documentElement);
   const color = (name: string) => css.getPropertyValue(name).trim();
@@ -99,7 +101,7 @@ function draw(canvas: HTMLCanvasElement, verse: Verse, lang: 'mr' | 'en', brand:
   ctx.fillText(SITE, W / 2, H - 82);
 }
 
-export default function VerseCard({ verse }: { verse: Verse }) {
+export default function VerseCard({ verse }: { verse: CardVerse }) {
   const { lang } = useLanguage();
   const mr = lang === 'mr';
   const x = verse[lang];
@@ -132,7 +134,12 @@ export default function VerseCard({ verse }: { verse: Verse }) {
     return () => { live = false; watch.disconnect(); };
   }, [verse, x, lang, brand]);
 
-  const pageUrl = () => window.location.origin + window.location.pathname;
+  // Inside the Android app the address is localhost, so the link is always built on the public site.
+  const pageUrl = () => {
+    const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
+    const { pathname, hash } = window.location;
+    return `https://${SITE}${pathname.slice(pathname.startsWith(base) ? base.length : 0)}${hash}`;
+  };
   const caption = () => `*${x.title}*\n${verse.deva.join('\n')}\n\n${x.meaning}\n\n${pageUrl()}`;
 
   const share = async () => {

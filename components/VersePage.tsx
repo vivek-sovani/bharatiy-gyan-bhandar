@@ -7,6 +7,7 @@ import SaltInWater from './SaltInWater';
 import VerseCard from './VerseCard';
 import WhichOfThree from './WhichOfThree';
 import SixMarks from './SixMarks';
+import VerseWheel from './VerseWheel';
 
 const PICTURES: Record<string, React.ReactNode> = {
   'tat-tvam-asi': <SaltInWater />,
@@ -51,7 +52,9 @@ export default function VersePage({ verse, next }: { verse: Verse; next: { id: s
           : <p key={i} className="verse-said"><strong>{s[0]}</strong><span>{s[1]}</span></p>)}
       </section>
 
-      <section className="verse-picture">{PICTURES[verse.id]}</section>
+      {(PICTURES[verse.id] || x.wheel) && (
+        <section className="verse-picture">{PICTURES[verse.id] ?? <VerseWheel key={lang} wheel={x.wheel!} name={x.title} />}</section>
+      )}
 
       <section>
         <h2>{mr ? 'यातून काय कळते?' : 'What it tells us'}</h2>

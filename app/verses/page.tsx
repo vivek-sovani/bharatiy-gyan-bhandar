@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
 import VerseList from '@/components/VerseList';
+import { VERSES } from '@/lib/verses';
 
 export const metadata: Metadata = {
   title: 'A verse for today',
@@ -10,11 +11,14 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
+const line = ({ title, meaning }: { title: string; meaning: string }) => ({ title, meaning });
+const LISTED = VERSES.map((v) => ({ id: v.id, kind: v.kind, moods: v.moods, deva: v.deva[0], mr: line(v.mr), en: line(v.en) }));
+
 export default function VersesPage() {
   return (
     <>
       <Header />
-      <VerseList />
+      <VerseList verses={LISTED} />
       <Footer />
     </>
   );

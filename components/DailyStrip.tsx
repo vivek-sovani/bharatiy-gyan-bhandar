@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { Mandala, Glyph } from './Ornaments';
 import type { Subhashit } from '@/lib/subhashit-data';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -8,13 +9,19 @@ import { useDailyVerse } from '@/lib/useRandomVerse';
 import VerseModal from './VerseModal';
 import ShareButton from './ShareButton';
 
-const loadAll = () => import('@/lib/subhashit-data').then((m) => m.SUBHASHITS);
+type Shown = Subhashit & { cardId?: string };
+
+const loadAll = async (): Promise<Shown[]> => {
+  const [m, c] = await Promise.all([import('@/lib/subhashit-data'), import('@/lib/verse-cards')]);
+  const ids = new Map(c.CARDS.map((x) => [x.subhashit, x.id]));
+  return m.SUBHASHITS.map((s) => ({ ...s, cardId: ids.get(s.id) }));
+};
 
 export default function DailyStrip({ first }: { first: Subhashit }) {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
   const { lang, t } = useLanguage();
   const [showModal, setShowModal] = useState(false);
-  const { verse: sub, next, isToday } = useDailyVerse(first, loadAll);
+  const { verse: sub, next, isToday } = useDailyVerse<Shown>(first, loadAll);
   const meaning = lang === 'mr' ? sub.meaningMr : sub.meaningEn;
   const verseLabel = isToday
     ? `${t('verse.today_subhashit')} · ${new Date().toLocaleDateString(
@@ -50,6 +57,11 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
             <button className="verse-next" onClick={next} title={t('verse.next')}>
               ↻ {t('verse.next')}
             </button>
+            {sub.cardId && (
+              <Link className="verse-next" href={`/verses/cards/#${sub.cardId}`}>
+                {lang === 'mr' ? 'चित्र पाठवा' : 'Send as a picture'}
+              </Link>
+            )}
             <ShareButton
               deva={sub.deva}
               translit={sub.translit}

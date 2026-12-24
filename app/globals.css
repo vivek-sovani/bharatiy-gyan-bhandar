@@ -6272,6 +6272,12 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .verse-moods { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .verse-mood { min-height: 44px; padding: 0.5rem 1rem; font: inherit; color: var(--ink); background: var(--paper-elev); border: 1px solid var(--rule-strong); cursor: pointer; }
 .verse-mood:hover, .verse-mood[aria-pressed="true"] { border-color: var(--maroon); color: var(--maroon); }
+/* Room for the fixed header when a new card is chosen from the list below. */
+.verse-card-top { scroll-margin-top: 6rem; }
+.verse-card-top .verse-share { margin-top: 1rem; }
+.verse-cards { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.verse-to-cards { margin: 1.4rem 0 0; }
+.verse-to-cards a { color: var(--maroon); }
 .verse-list { list-style: none; margin: 1.8rem 0 0; padding: 0; }
 .verse-list li { border-top: 1px solid var(--rule); }
 .verse-list a { display: block; padding: 1.2rem 0; border: 0; color: var(--ink); }

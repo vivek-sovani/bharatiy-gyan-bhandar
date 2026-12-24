@@ -39,8 +39,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 3,
     shataka: "Nītiśataka",
-    deva: "अज्ञः सुखमाराध्यः सुखतरमाराध्यते विशेषज्ञः ।\nज्ञानलवदुर्विग्धं ब्रह्मापि नरं न रञ्जयति ॥",
-    translit: "ajñaḥ sukhamārādhyaḥ sukhataramārādhyate viśeṣajñaḥ |\njñānalavadurvigdhaṁ brahmāpi naraṁ na rañjayati ||",
+    deva: "अज्ञः सुखमाराध्यः सुखतरमाराध्यते विशेषज्ञः ।\nज्ञानलवदुर्विदग्धं ब्रह्मापि नरं न रञ्जयति ॥",
+    translit: "ajñaḥ sukhamārādhyaḥ sukhataramārādhyate viśeṣajñaḥ |\njñānalavadurvidagdhaṁ brahmāpi naraṁ na rañjayati ||",
     meaningEn: "An ignorant man is easily pleased, a man of special knowledge more easily still; but even Brahmā cannot please a man puffed up with a smattering of knowledge.",
     explanationEn: "The ignorant listen, the learned understand, but the half-informed think themselves omniscient and listen to no one. The verse points out the danger of half-knowledge between ignorance and complete knowledge. \"Jñānalavadurvidagdha\" precisely draws the arrogant half-learned man. In verse 8 the poet tells the same experience of himself.",
     meaningMr: "अज्ञ माणसाला सहज प्रसन्न करता येते, विशेष जाणकाराला त्याहूनही सहज; पण अल्पशा ज्ञानाने बिघडलेल्या (गर्विष्ठ) माणसाला ब्रह्मदेवही रिझवू शकत नाही.",
@@ -50,8 +50,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 4,
     shataka: "Nītiśataka",
-    deva: "प्रायः कन्दुकपातेनोत्पतत्यार्यः पतन्नपि ।\nतथा पतत्यनार्यस्तु मृत्पिण्डपतनं तथा ॥",
-    translit: "prāyaḥ kandukapātenotpatatyāryaḥ patannapi |\ntathā patatyanāryastu mṛtpiṇḍapatanaṁ tathā ||",
+    deva: "प्रायः कन्दुकपातेनोत्पतत्यार्यः पतन्नपि ।\nतथा त्वनार्यः पतति मृत्पिण्डपतनं यथा ॥",
+    translit: "prāyaḥ kandukapātenotpatatyāryaḥ patannapi |\ntathā tvanāryaḥ patati mṛtpiṇḍapatanaṁ yathā ||",
     meaningEn: "A noble man, even when he falls, bounces up like a ball dropped; but an ignoble man falls like a lump of clay.",
     explanationEn: "Two images, ball and clay, show two attitudes after a fall. The man of worth has inner resilience and rises again; the worthless one sticks where he falls. The same thought returns in verse 85.",
     meaningMr: "सज्जन पडला तरी चेंडूच्या पडण्यासारखा उसळी घेतो; दुर्जन मात्र मातीच्या गोळ्याच्या पडण्यासारखा पडूनच राहतो.",
@@ -303,8 +303,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 27,
     shataka: "Nītiśataka",
-    deva: "प्रारभ्यते न खलु विघ्नभयेन नीचैः\nप्रारभ्य विघ्नविहता विरमन्ति मध्याः ।\nविघ्नैः पुनः पुनरपि प्रतिहन्यमानाः\nप्रारब्धमुत्तमगुणा न परित्यजन्ति ॥",
-    translit: "prārabhyate na khalu vighnabhayena nīcaiḥ\nprārabhya vighnavihatā viramanti madhyāḥ |\nvighnaiḥ punaḥ punarapi pratihanyamānāḥ\nprārabdhamuttamaguṇā na parityajanti ||",
+    deva: "प्रारभ्यते न खलु विघ्नभयेन नीचैः\nप्रारभ्य विघ्नविहता विरमन्ति मध्याः ।\nविघ्नैः पुनः पुनरपि प्रतिहन्यमानाः\nप्रारब्धमुत्तमजना न परित्यजन्ति ॥",
+    translit: "prārabhyate na khalu vighnabhayena nīcaiḥ\nprārabhya vighnavihatā viramanti madhyāḥ |\nvighnaiḥ punaḥ punarapi pratihanyamānāḥ\nprārabdhamuttamajanā na parityajanti ||",
     meaningEn: "The lowly do not begin any work for fear of obstacles. The middling begin but stop when struck by obstacles. The best, struck again and again by obstacles, do not abandon what they have begun.",
     explanationEn: "People are divided into three classes by their response to obstacles: low, middling and best. The verse is a fine example of perseverance. The stages of not starting, stopping midway and persisting to the end are clear.",
     meaningMr: "नीच लोक विघ्नाच्या भीतीने कामाला सुरुवातच करत नाहीत. मध्यम लोक सुरुवात करून विघ्नांनी अडल्यावर थांबतात. उत्तम गुणी लोक मात्र वारंवार विघ्नांनी आहत होऊनही आरंभलेले कार्य सोडत नाहीत.",
@@ -941,8 +941,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 85,
     shataka: "Nītiśataka",
-    deva: "आलस्यं हि मनुष्याणां शरीरस्थो महारिपुः ।\nनास्त्युद्यमसमो बन्धुः कुर्वाणो नावसीदति ॥",
-    translit: "ālasyaṁ hi manuṣyāṇāṁ śarīrastho mahāripuḥ |\nnāstyudyamasamo bandhuḥ kurvāṇo nāvasīdati ||",
+    deva: "आलस्यं हि मनुष्याणां शरीरस्थो महान् रिपुः ।\nनास्त्युद्यमसमो बन्धुः कुर्वाणो नावसीदति ॥",
+    translit: "ālasyaṁ hi manuṣyāṇāṁ śarīrastho mahān ripuḥ |\nnāstyudyamasamo bandhuḥ kurvāṇo nāvasīdati ||",
     meaningEn: "Laziness is the great enemy lodged in men's bodies. There is no kinsman like effort; one who works does not sink.",
     explanationEn: "The enemy is not outside but in the body. Since laziness has no outside cause, avoiding it is in our own hands. Effort is the true companion, and the one who exerts himself does not despair.",
     meaningMr: "आळस हा माणसांच्या शरीरातच राहणारा महाशत्रू आहे. उद्योगासारखा बंधू नाही; उद्योग करणारा खचत नाही.",
