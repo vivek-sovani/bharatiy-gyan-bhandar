@@ -4,11 +4,17 @@ import { M2 } from './verses/m2';
 import { M3 } from './verses/m3';
 import { M4 } from './verses/m4';
 import { M5 } from './verses/m5';
+import { M6 } from './verses/m6';
+import { M7 } from './verses/m7';
 import { N1 } from './verses/n1';
+import { N2 } from './verses/n2';
+import { N3 } from './verses/n3';
 import { S1 } from './verses/s1';
 import { S2 } from './verses/s2';
+import { S3 } from './verses/s3';
+import { S4 } from './verses/s4';
 import { SAMPLES } from './verses/samples';
 
 export type { Verse, VerseText } from './verses/types';
 
-export const VERSES: Verse[] = [...SAMPLES, ...M1, ...M2, ...M3, ...M4, ...M5, ...S1, ...S2, ...N1];
+export const VERSES: Verse[] = [...SAMPLES, ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7, ...N1, ...N2, ...N3, ...S1, ...S2, ...S3, ...S4];

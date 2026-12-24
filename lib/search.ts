@@ -1,7 +1,7 @@
 // Shared by the generated index and the search page.
 
 export type SearchText = { title: string; about: string; more: string };
-export type SearchKind = 'section' | 'topic' | 'living' | 'journey' | 'concept' | 'person';
+export type SearchKind = 'section' | 'topic' | 'living' | 'journey' | 'verse' | 'concept' | 'person';
 export type SearchEntry = { kind: SearchKind; path: string; en: SearchText; mr: SearchText };
 
 // People type "krishna", "geeta", "charaka" or "gyaneshwar" where the pages have Kṛṣṇa, Gītā, Caraka

@@ -7,8 +7,6 @@ import { VERSES } from '@/lib/verses';
 
 export const metadata: Metadata = {
   ...withOg('subhashita', { title: 'A verse for today', description: 'Pick what is on your mind and read a verse that speaks to it, with its story.' }),
-  // Three sample pages for review; remove when the collection is complete.
-  robots: { index: false },
 };
 
 const line = ({ title, meaning }: { title: string; meaning: string }) => ({ title, meaning });

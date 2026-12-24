@@ -55,6 +55,7 @@ export default function Header() {
             <Link href="/journeys/" onClick={close}>{t('nav.journeys')}</Link>
             <Link href="/map/" onClick={close}>{t('nav.map')}</Link>
             <Link href="/quiz/" onClick={close}>{t('nav.quiz')}</Link>
+            <Link href="/verses/" onClick={close}>{t('nav.verses')}</Link>
             <Link href="/#concepts" onClick={() => { enterLibrary(); close(); }}>{t('nav.concepts')}</Link>
             <Link href="/#contributors" onClick={() => { enterLibrary(); close(); }}>{t('nav.contrib')}</Link>
             <Link href="/#living-knowledge" onClick={() => { enterLibrary(); close(); }}>{t('nav.lk')}</Link>

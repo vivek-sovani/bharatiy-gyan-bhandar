@@ -52,9 +52,9 @@ export default function ConceptModal({
   if (!concept) return null;
   const c = concept;
 
-  const name = lang === 'mr' ? c.deva : c.name;
-  const gloss = lang === 'mr' ? c.glossDeva : c.gloss;
-  const source = lang === 'mr' ? c.sourceDeva : c.source;
+  const name = c.name;
+  const gloss = c.gloss;
+  const source = c.source;
   const showDeva = lang !== 'mr' && c.name !== c.deva;
 
   return (

@@ -1685,7 +1685,7 @@ export const CONCEPTS: Concept[] = [
     domain: 'mind',
     source: 'Vaiśeṣika',
     sourceDeva: 'वैशेषिक',
-    blurb: 'Vaiśeṣika\'s inventory of everything that exists, sorted into ultimate categories — substance, quality, action, universal, particular, inherence. An early periodic table of being.',
+    blurb: 'Vaiśeṣika\'s inventory of everything that exists, sorted into ultimate categories: substance, quality, action, universal, particular and inherence.',
     tags: ['Categories', 'Dravya', 'Vaiśeṣika'],
     href: '/darshanas/',
     detail: {
@@ -1725,12 +1725,12 @@ export const CONCEPTS: Concept[] = [
     domain: 'mind',
     source: 'Vaiśeṣika',
     sourceDeva: 'वैशेषिक',
-    blurb: 'Matter cut down to its limit: the paramāṇu, an eternal, partless, indivisible point of substance. India\'s atomism, argued out a millennium before Dalton.',
+    blurb: 'Matter cut down to its limit: the paramāṇu, an eternal, partless, indivisible particle of substance. It is an atomism reached by reasoning, quite different from the experimental atomic theory of modern science.',
     tags: ['Atom', 'Matter', 'Vaiśeṣika'],
     href: '/darshanas/',
     detail: {
       intro:
-        'Vaiśeṣika argues that divisibility must stop somewhere: keep halving a thing and you reach the paramāṇu, an eternal, indivisible, dimensionless ultimate unit of matter. From these atoms the whole physical world is built up. It is one of the most rigorous atomisms of the ancient world.',
+        'Vaiśeṣika argues that divisibility must stop somewhere: keep halving a thing and you reach the paramāṇu, an eternal, indivisible ultimate unit of matter, of the smallest possible size. From these atoms the whole physical world is built up.',
       aspects: [
         'The argument from division: if matter were infinitely divisible, a mountain and a mustard seed would contain equally infinite parts — absurd; so there must be a smallest, partless unit.',
         'Paramāṇus are eternal and uncaused; what is created and destroyed are their combinations, beginning with the dyad (dvyaṇuka) and triad (tryaṇuka).',
@@ -1742,7 +1742,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas (Vaiśeṣika)',
         href: '/darshanas/',
         explainer:
-          'Kaṇāda — whose very name puns on "atom-eater" — sets out the atomic theory in the Vaiśeṣika-sūtra and its commentaries. Because partless atoms have no magnitude, two alone cannot produce a perceptible body; the system therefore posits that atoms first form imperceptible dyads, and that three dyads form the triad, the smallest visible mote (seen in a sunbeam). Combination is set in motion not by chance but by adṛṣṭa, the unseen force of accumulated karma, tying the physics of creation to the moral order of the cosmos.',
+          'The atomic theory has its roots in Kaṇāda\'s Vaiśeṣika-sūtra and was worked out in detail by Praśastapāda and later commentators. The name Kaṇāda means "eater of particles"; legend says he lived on gleaned grains. Atoms and the dyads formed from two of them are too minute to be seen. Three dyads form a triad, the smallest visible mote, like those seen in a sunbeam. Combination is set in motion by adṛṣṭa, the unseen effect of accumulated karma, which ties the physics of creation to the moral order.',
       },
       references: [
         {
@@ -1778,7 +1778,7 @@ export const CONCEPTS: Concept[] = [
         'A valid reason must meet strict conditions; the theory of fallacies (hetvābhāsa) catalogues exactly how an inference goes wrong.',
       ],
       significance:
-        'Anumāna is the second of the means of knowledge (pramāṇa) and the engine of Indian logic. Its demand for a stated reason, a securing example and rules against fallacy made disciplined argument — not mere assertion — the currency of philosophical debate across every school.',
+        'Anumāna is the second of the means of knowledge (pramāṇa) in Nyāya and the engine of Indian logic. Its demand for a stated reason, a supporting example and rules against fallacy brought discipline to debate in most schools. The Cārvākas, however, questioned whether inference can be trusted at all.',
       origin: {
         label: 'Darśanas (Nyāya)',
         href: '/darshanas/',
@@ -1790,7 +1790,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Bauddha logic (Dignāga · Dharmakīrti)',
           href: '/nastika-darshanas/',
           explainer:
-            'The Buddhist logicians transformed inference theory. Dignāga reduced the five members to a tighter core and formulated the "three marks of a valid reason" (trairūpya): the reason must be present in the case, present in all similar cases, and absent in all dissimilar ones. Dharmakīrti then grounded vyāpti not in mere observation but in real relations — causation and identity — so that a reliable inference reflects how things actually are. This Buddhist–Nyāya exchange produced some of the most sophisticated logic of the pre-modern world, and the "new logic" (Navya-Nyāya) that grew from it supplied a technical vocabulary used across Indian learning.',
+            'The Buddhist logicians transformed inference theory. Dignāga reduced the five members to a tighter core and gave a systematic account of the "three marks of a valid reason" (trairūpya): the reason must be present in the case, present in at least some similar cases, and absent in all dissimilar ones. Dharmakīrti then grounded vyāpti not in mere observation but in real relations, causation and identity, so that a reliable inference reflects how things actually are. The long exchange between Buddhist and Nyāya thinkers made the logic of both sides more exact.',
         },
       ],
     },
@@ -1812,7 +1812,7 @@ export const CONCEPTS: Concept[] = [
       intro:
         'Indian thought took language as seriously as logic. Śabda names two linked concerns: word as a valid means of knowledge — reliable testimony — and the deeper puzzle of how meaning arises at all, answered by the grammarians\' theory of sphoṭa, the meaning-bearing whole that "bursts forth" in understanding.',
       aspects: [
-        'Śabda as pramāṇa: the trustworthy word of a reliable source (āpta) is an independent route to knowledge, irreducible to inference.',
+        'Śabda as pramāṇa: Nyāya and Mīmāṃsā hold that the word of a reliable source (āpta) or text is an independent route to knowledge. Buddhist and Vaiśeṣika thinkers treat it as a form of inference.',
         'The puzzle of meaning: sounds are heard one after another and vanish, so what carries the unified sense of a word or sentence?',
         'Sphoṭa is the grammarians\' answer — an indivisible linguistic unit, grasped whole, that the passing sounds only manifest.',
       ],
@@ -1909,7 +1909,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Karma-yoga & the three paths',
           href: '/itihasa/',
           explainer:
-            'Niṣkāma-karma is the seed of karma-yoga, which the Gītā weaves together with jñāna (knowledge) and bhakti (devotion) into a single integrated path: action offered without attachment, illumined by knowledge of the self, and dedicated to the divine. The teaching let later thinkers — most powerfully Gandhi, who called the Gītā his "spiritual dictionary" — read it as a charter for selfless work in the world (niṣkāma sevā), turning a meditation on inner freedom into an ethic of engaged, disinterested service.',
+            'Niṣkāma-karma is the seed of karma-yoga, which the Gītā weaves together with jñāna (knowledge) and bhakti (devotion): action offered without attachment, illumined by knowledge of the self, and dedicated to the divine. The teaching deeply influenced Gandhi, who wrote in his autobiography that the Gītā became his "dictionary of daily reference". He read it as a call to selfless service in the world.',
         },
       ],
     },
@@ -1931,8 +1931,8 @@ export const CONCEPTS: Concept[] = [
       intro:
         'When Arjuna asks how a person of settled wisdom speaks, sits and walks, Kṛṣṇa answers with the portrait of the sthitaprajña — one whose insight (prajñā) is steady (sthita). It is the Gītā\'s vivid image of what liberation looks like in an ordinary living human being.',
       aspects: [
-        'Content in the self by the self, "abandoning all desires that enter the mind, as rivers enter the sea that stays unmoved though ever filled."',
-        'Even-minded in pleasure and pain, gain and loss, praise and blame — equanimity (samatva) as the mark of wisdom.',
+        'Abandoning all desires of the mind, content in the self by the self (2.55). As rivers enter a sea that stays unmoved though ever filled, so desires enter such a person without disturbing their peace (2.70).',
+        'Not shaken by sorrow nor craving pleasure, neither elated by good fortune nor resentful of bad: equanimity as the mark of wisdom.',
         'Senses withdrawn from their objects at will, "as a tortoise draws in its limbs" — master of the indriyas rather than their servant.',
       ],
       significance:
@@ -1941,7 +1941,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Bhagavad Gītā',
         href: '/itihasa/',
         explainer:
-          'The portrait closes the Gītā\'s second chapter, its philosophical overture. Arjuna\'s four questions — how does the steady-minded one speak, sit, move, and rest? — draw from Kṛṣṇa a sustained description that became one of the most memorised passages in the tradition. It traces a psychology of freedom: desire breeds attachment, attachment breeds anger, anger breeds confusion and the ruin of judgement; the sthitaprajña breaks the chain at its root by mastering desire, and so keeps a clear, unshaken mind. The image answers a practical question — what does the liberated person actually look like? — in terms anyone can recognise.',
+          'The portrait closes the Gītā\'s second chapter (verses 54 to 72). Arjuna asks what the person of steady wisdom is like, and how such a person speaks, sits and walks. Kṛṣṇa\'s reply became one of the most memorised passages in the tradition. It also traces how the mind falls: dwelling on objects breeds attachment, attachment breeds desire, desire breeds anger, and anger leads to confusion, loss of memory and the ruin of judgement. The sthitaprajña, by mastering the senses, does not enter this chain and keeps a clear, unshaken mind.',
       },
       references: [
         {
@@ -2065,7 +2065,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Dharmaśāstra & modern re-readings',
           href: '/itihasa/',
           explainer:
-            'In the dharma literature svadharma is tied to varṇa and āśrama — the specific duties of one\'s social order and life-stage — and this became one of the most contested inheritances of the tradition. Modern thinkers re-read it sharply: Gandhi interpreted svadharma as faithfulness to one\'s own conscience and calling rather than birth-station, while Ambedkar attacked its caste-bound form directly. The concept thus sits at the centre of the modern argument over how much of the tradition gives life and how much must be questioned — a duty to one\'s nature, or a cage of inherited role.',
+            'In the dharma literature svadharma is tied to varṇa and āśrama, the specific duties of one\'s social order and life-stage, and the Gītā\'s eighteenth chapter also lists duties for the four varṇas according to their nature. This became one of the most contested inheritances of the tradition. Gandhi opposed untouchability and any ranking of the varṇas, but for much of his life defended varṇa in the sense of following one\'s hereditary calling. B. R. Ambedkar attacked the idea directly in Annihilation of Caste (1936), arguing that fixing a person\'s work by birth is unjust and takes away their freedom.',
         },
       ],
     },
@@ -2160,20 +2160,20 @@ export const CONCEPTS: Concept[] = [
       intro: 'Prāyaścitta — expiation or atonement — is the body of practices prescribed to neutralise pāpa (moral demerit) and restore a person to ritual purity and dharmic standing. Where pāpa is the wound, prāyaścitta is the medicine: a calibrated response matched to the gravity of the transgression.',
       aspects: [
         'Prescriptions range in severity with the offence: minor transgressions call for fasting, bathing and mantra recitation; grave ones (killing a brahmin, breaking a vow of celibacy) require elaborate multi-year penances or pilgrimages to tīrthas.',
-        'The mechanism is not merely symbolic — Mīmāṃsā treats prāyaścitta as generating actual puṇya that offsets accumulated pāpa, restoring the karmic balance of the doer.',
+        'Early authorities disagreed about how it works: some held that prāyaścitta actually destroys the pāpa, others that for certain grave offences it only makes the person fit to be received back into society.',
         'Inner contrition (śocana, remorse) is recognised as a precondition: the rites work on the assumption of sincere acknowledgement of wrong. A prāyaścitta performed cynically, intending to sin again, is declared ineffective.',
       ],
-      significance: 'Prāyaścitta gives the dharmic order a theory of repair: no transgression places one permanently beyond recovery, and the community\'s moral fabric can be rewoven. It also creates a diagnostic literature — the Dharmaśāstras classify offences, grade their pāpa and prescribe remedies with a detail that amounts to a moral casuistry. The institution acknowledges human fallibility while insisting that moral consequences are real and must be actively discharged.',
+      significance: 'Prāyaścitta rests on the idea that someone who has done wrong should have a way back. Not every text holds that every offence can be expiated, however: some say that certain grave sins committed deliberately are beyond its reach. The institution acknowledges human fallibility while insisting that wrongdoing has real consequences.',
       origin: {
         label: 'Dharmaśāstra',
         href: '/darshanas/',
-        explainer: 'The Āpastamba and Gautama Dharmasūtras are among the earliest texts to systematise prāyaścitta, listing penances for ritual impurity, dietary transgressions and caste violations. Manu\'s Smṛti devotes two chapters to the topic, organising offences into mahāpātakas (deadly sins: brahmin-murder, drinking sura, theft of gold, violating the guru\'s bed) and lesser transgressions (upapātakas), and prescribing graduated remedies. The detailed grid of offence-and-remedy became a benchmark for later texts and was practically administered by dharma-paṇḍitas who adjudicated cases and prescribed penances.',
+        explainer: 'The Āpastamba and Gautama Dharmasūtras are among the earliest texts to set out prāyaścitta. The eleventh chapter of the Manusmṛti is largely devoted to it. It names five mahāpātakas (great sins): killing a brahmin, drinking surā, stealing gold, violating the guru\'s bed, and associating with those who do these things. Lesser offences are called upapātakas. Penances varied with varṇa, and an assembly of learned men decided which one applied.',
       },
       references: [
         {
           label: 'Bhakti & inner atonement',
           href: '/itihasa/',
-          explainer: 'The bhakti tradition reoriented prāyaścitta from external rite to inner transformation. The Bhāgavata Purāṇa famously argues that mere prāyaścitta without genuine turning of the heart is like a bath that leaves the mind dirty: "The elephant cleanses itself in water, then rolls in the dust again." True expiation is a change of orientation — devotion, surrender, and the name of the Lord burn pāpa at its root. This interiorisation did not eliminate ritual prāyaścitta but placed it within a larger vision in which inner conversion, not correct performance, is the real work.',
+          explainer: 'The bhakti tradition shifted the weight of prāyaścitta from outward rite to inner change. In the Bhāgavata Purāṇa King Parīkṣit asks what use expiation is if a person then repeats the same sin: it is like an elephant that bathes and at once throws dust over itself. Śukadeva answers that the root of sin is ignorance, and that devotion to the Lord removes it at the root. The story of Ajāmila, on the power of the divine name, follows here.',
         },
       ],
     },
@@ -2198,11 +2198,11 @@ export const CONCEPTS: Concept[] = [
         'Daṇḍa must be wielded with discrimination (viveka): Kauṭilya insists the king who punishes the innocent or inflicts disproportionate penalties destroys popular trust; the king who fails to punish the guilty invites disorder.',
         'The Dharmaśāstras treat daṇḍa as itself dharmic: punishing a wrongdoer purges the offender\'s pāpa and upholds the moral order — so the king who enforces dharma through punishment is performing a cosmic function.',
       ],
-      significance: 'Daṇḍa is Indian political thought\'s honest acknowledgement that social order requires force as well as consent. Kauṭilya\'s Arthaśāstra turns this into a rigorous science of statecraft; the Dharmaśāstras root it in cosmic necessity. The concept also bridges politics and ethics: right punishment is itself a form of dharma, not merely a suspension of it. It anticipates modern debates about legitimacy of coercion and the state\'s monopoly on violence.',
+      significance: 'Daṇḍa is Indian political thought\'s acknowledgement that social order requires force as well as consent. When that force should be used, and how much, matters just as much to the texts. The concept therefore belongs to ethics as well as politics: right punishment is treated as a form of dharma, not a suspension of it.',
       origin: {
         label: 'Arthaśāstra (Kauṭilya)',
         href: '/darshanas/',
-        explainer: 'Kauṭilya\'s Arthaśāstra (c. 3rd century BCE – 3rd century CE) gives the most systematic analysis of daṇḍa in the tradition. It opens with the claim that artha (material well-being of the state) is the foundation of all the other aims of life — and daṇḍa is its instrument of protection. Kauṭilya classifies punishments in fine detail: capital punishment, mutilation, fines, and public humiliation, calibrated by the gravity of the offence and the status of offender and victim. The treatise is also keenly aware of the dangers of misapplied daṇḍa and devotes considerable space to how a king can maintain just, moderate, and consistent enforcement.',
+        explainer: 'The Arthaśāstra, a treatise on running a state, is attributed to Kauṭilya. Its date is uncertain; scholars place it between the 3rd century BCE and the 3rd century CE. In its first book Kauṭilya says that artha is primary, because dharma and kāma depend on it. The text lists punishments ranging from fines to mutilation and death. They varied with the gravity of the offence and also with the varṇa of offender and victim. It also warns at length against excessive or misapplied punishment.',
       },
       references: [
         {
@@ -2230,14 +2230,14 @@ export const CONCEPTS: Concept[] = [
       intro: 'Śraddhā is the Sanskrit term for faith, but it denotes something richer than belief in propositions: it is the orientation of the whole person — intellectual, emotional, and volitional — toward what is true, toward the teacher who can transmit it, and toward the self that is capable of realising it. It is the necessary soil in which teaching takes root.',
       aspects: [
         'Distinguished from mere credulity (viśvāsa based on rumour) and from logical proof: śraddhā is the earned trust that opens the pupil to receive what cannot yet be demonstrated from within their current understanding.',
-        'The Bhagavad Gītā classifies śraddhā by the three guṇas: sāttvika śraddhā is directed toward wisdom and liberation; rājasa śraddhā toward power and pleasure; tāmasa śraddhā toward dark rites and delusion.',
-        'The Taittirīya Upaniṣad names it as one of the indispensable virtues to be lived: "śraddhayā deyam" — give with faith, give with sensitivity, give with humility.',
+        'The Bhagavad Gītā classifies śraddhā by the three guṇas: sāttvika people worship the gods, rājasa people worship yakṣas and rākṣasas, and tāmasa people worship ghosts and spirits.',
+        'The Taittirīya Upaniṣad says how a gift should be made: "śraddhayā deyam", give with faith, and also with modesty.',
       ],
       significance: 'Śraddhā bridges the epistemological gap between where the student stands and where the teaching points. In the guru–śiṣya relationship, without śraddhā the teaching cannot be transmitted: the pupil\'s mind stays closed. In the wider tradition, śraddhā is what sustains practice before results are felt, and what prevents the seeker from abandoning the path at its hardest point. It is neither passive acceptance nor intellectual surrender but an active, discerning trust.',
       origin: {
         label: 'Upaniṣads',
         href: '/upanishads/',
-        explainer: 'Śraddhā appears early and centrally in the Upaniṣadic setting of teaching. The Chāndogya and Taittirīya present it as a prerequisite the student brings to the teacher: without it, the teaching cannot cross. The Kaṭha Upaniṣad dramatises this — the young Naciketas approaches Yama with śraddhā, steadiness and restraint, and it is precisely this combination that makes him worthy of the teaching on death and the self. The Taittirīya includes śraddhā in its list of qualities to be cultivated: "speak the truth, follow dharma, devote yourself to study, do not neglect śraddhā" — placing it alongside the other foundational virtues.',
+        explainer: 'In the Upaniṣads śraddhā is the first thing a student brings to a teacher. In the Kaṭha Upaniṣad the boy Naciketas sees his father giving away worn-out cows, and śraddhā awakens in him. He goes to Yama and asks about death, and holds to his question though Yama offers him great temptations. In the Chāndogya Upaniṣad, too, Uddālaka tells his son Śvetaketu to have śraddhā.',
       },
       references: [
         {
@@ -2258,7 +2258,7 @@ export const CONCEPTS: Concept[] = [
     domain: 'ethics',
     source: 'Dharmaśāstra · Bhagavad Gītā',
     sourceDeva: 'धर्मशास्त्र · भगवद्गीता',
-    blurb: 'Giving as a fundamental act of dharmic life — not charity as optional generosity but as the basic counter-movement to the ego\'s natural hoarding. One of the three pillars of ethical life across every Indian school.',
+    blurb: 'Giving as a fundamental act of dharmic life: not an occasional extra but a counter-movement to the ego\'s natural hoarding. Hindu, Buddhist and Jaina traditions all make it part of everyday ethics.',
     tags: ['Generosity', 'Virtue', 'Non-attachment'],
     detail: {
       intro: 'Dāna — giving, gift, generosity — is treated across the entire Indian tradition as one of the foundational acts of a good life. It is not an occasional extra but a basic discipline: the structured release of attachment to one\'s own resources in favour of another\'s need or a higher purpose. The tradition analyses its conditions, motives, recipients and fruits with the same precision it brings to ritual.',
@@ -2267,7 +2267,7 @@ export const CONCEPTS: Concept[] = [
         'Recipients are graded in the tradition: dāna to a learned brahmin who will use the gift for study and teaching generates the highest puṇya; but across the schools, dāna to the poor, the sick and wandering ascetics is also highly valued.',
         'The Gītā\'s typology applies: sāttvika dāna is given to the right person, at the right time and place, without expectation of return; rājasa dāna is given for prestige or hoping for reciprocal gifts; tāmasa dāna is given contemptuously or in the wrong time and place.',
       ],
-      significance: 'Dāna is the tradition\'s practical counter to the grasping tendency (lobha) that generates karma. By deliberately giving away, one loosens the ego\'s identification with "mine" — the same movement that makes niṣkāma-karma possible. Across Hindu, Buddhist and Jaina traditions, dāna is the first and most accessible of the virtues: even a householder with no access to advanced practice can begin the inner work of non-attachment through daily giving.',
+      significance: 'Dāna is the tradition\'s practical counter to the grasping tendency (lobha). By deliberately giving away, one loosens the ego\'s identification with "mine", the same movement that makes niṣkāma-karma possible. Across Hindu, Buddhist and Jaina traditions it is among the most accessible of the virtues: even a householder with no access to advanced practice can begin with daily giving.',
       origin: {
         label: 'Dharmaśāstra',
         href: '/darshanas/',
@@ -2277,7 +2277,7 @@ export const CONCEPTS: Concept[] = [
         {
           label: 'Buddhist dāna & the pāramitās',
           href: '/darshanas/',
-          explainer: 'In the Buddhist tradition, dāna is the first of the ten pāramitās (perfections) cultivated on the bodhisattva path, and the first of the three pillars of lay practice alongside śīla (virtue) and bhāvanā (meditation). The giving is extended progressively — from material goods, to protection from fear, to the ultimate gift of Dhamma. The Jātaka tales dramatise dāna brought to its extreme: the bodhisattva in past lives gives away not just wealth but eyes, limbs and life itself. This intensification makes dāna the seed of the bodhisattva ideal: the radical generosity that dissolves the boundary between self and other.',
+          explainer: 'In the Buddhist tradition, dāna comes first among the pāramitās (perfections), which are counted as six in some lists and ten in others. It is also the first of the three bases of merit in lay practice, alongside śīla (virtue) and bhāvanā (meditation). Gifts are described as material goods, freedom from fear, and the teaching of Dhamma. In the Jātaka tales the bodhisattva in past lives gives away not just wealth but eyes and life itself.',
         },
       ],
     },
@@ -2292,26 +2292,26 @@ export const CONCEPTS: Concept[] = [
     domain: 'ethics',
     source: 'Ṛgveda · Dharmaśāstra',
     sourceDeva: 'ऋग्वेद · धर्मशास्त्र',
-    blurb: 'The four-fold ordering of society into brahmin, kṣatriya, vaiśya and śūdra — originally a functional taxonomy, later a hereditary structure, and perennially a source of both social cohesion and injustice.',
+    blurb: 'The four-fold ordering of society into brahmin, kṣatriya, vaiśya and śūdra. In time it came to be fixed by birth, and it became a source of deep injustice.',
     tags: ['Society', 'Duty', 'Order'],
     detail: {
       intro: 'Varṇa — literally "colour" or "category" — names the four-fold division of society into brāhmaṇas (scholars and priests), kṣatriyas (warriors and rulers), vaiśyas (traders and farmers) and śūdras (those who serve). It is the oldest framework through which the tradition thought about social order, specialisation of function, and the duties appropriate to one\'s station. Its origins are cosmological; its historical reality was deeply complex, contested, and — in the form of hereditary caste — the ground of much human suffering.',
       aspects: [
-        'The Puruṣasūkta (Ṛgveda X.90) derives the four varṇas from the cosmic sacrifice of the primeval Person: brāhmaṇas from the mouth, kṣatriyas from the arms, vaiśyas from the thighs, śūdras from the feet — a cosmological grounding that ties the social order to the structure of the universe itself.',
-        'The Bhagavad Gītā reinterprets varṇa functionally: "The four-fold varṇa was created by me according to the divisions of guṇa and karma" — making it a classification by natural quality and activity, not birth. This opened a critical tradition that separated the ideal (guṇa-karma-based) from the actual (birth-based jāti).',
-        'The tradition always recognised the gap between varṇa (the ideal four-fold scheme) and jāti (the thousands of endogamous birth-communities that were the lived social reality). Critics — from the Buddha to the bhakti saints to Ambedkar — argued the system was not merely imperfectly implemented but structurally unjust.',
+        'The Puruṣasūkta (Ṛgveda X.90) describes a cosmic Person: the brāhmaṇa was his mouth, the rājanya (kṣatriya) his arms, the vaiśya his thighs, and the śūdra was born from his feet.',
+        'In the Bhagavad Gītā Kṛṣṇa says: "The four-fold varṇa was created by me according to the divisions of guṇa and karma." Some modern readers take this to mean that varṇa does not depend on birth, but the older commentators did not read it that way.',
+        'Varṇa is a scheme of four, while the lived social reality was thousands of jātis, communities fixed by birth. The Buddha rejected superiority by birth, many bhakti saints criticised caste distinctions, and Ambedkar argued that the whole structure was unjust.',
       ],
       significance: 'Varṇa is perhaps the most contested concept in the entire tradition. It encodes a vision of functional specialisation and social interdependence that its defenders treat as a form of cosmic order; its critics — across two and a half millennia — see in it the ideological armature of hereditary privilege and systematic exclusion. Understanding it is essential for any serious engagement with Indian ethical, social and political thought — and the tradition\'s own internal debate about it is among the richest it produced.',
       origin: {
         label: 'Ṛgveda (Puruṣasūkta)',
         href: '/vedas/',
-        explainer: 'The Puruṣasūkta (Ṛgveda X.90) is the locus classicus of varṇa: the hymn of the cosmic Person whose sacrifice generates the universe. The four varṇas emerge from different parts of the body — an image that makes them both distinct and parts of one whole. The hymn does not specify hereditary transmission; it presents the fourfold as the structure through which cosmic and social order is maintained. This cosmological grounding gave the scheme enormous authority — and made its later hereditary form very difficult to challenge from within the tradition, since to question birth-based varṇa seemed to question the order of the cosmos itself.',
+        explainer: 'The four varṇas are first named together in the Puruṣasūkta (Ṛgveda X.90), in which the sacrifice of the cosmic Person generates the universe. Most scholars regard it as one of the later hymns of the Ṛgveda. It does not say that varṇa passes from parent to child. Later, however, it was used to present the varṇa order as part of the structure of the cosmos, which made the hereditary system hard to challenge.',
       },
       references: [
         {
           label: 'Bhagavad Gītā & Ambedkar\'s critique',
           href: '/itihasa/',
-          explainer: 'The Gītā\'s verse (IV.13) — "cāturvarṇyam mayā sṛṣṭaṃ guṇa-karma-vibhāgaśaḥ" — became the central text in the debate between defenders of the system and reformers. Tilak read it as grounding varṇa in birth; Gandhi read it as making a guṇa-and-karma-based varṇa both valid and compatible with social reform; Ambedkar rejected the entire framework as irredeemably hierarchical, arguing in "Annihilation of Caste" that the Gītā could not be rescued from its complicity with the caste order. The debate is unresolved and live: it dramatises the tension between the tradition\'s idealist self-understanding and the material reality of exclusion the system enforced.',
+          explainer: 'The Gītā\'s verse IV.13, "cāturvarṇyaṃ mayā sṛṣṭam", became a point of debate in modern times. Gandhi opposed untouchability and any ranking of the varṇas, but for many years defended varṇa as based on hereditary occupation. Ambedkar rejected the idea of the four varṇas altogether. In "Annihilation of Caste" (1936) he also criticised the idea of varṇa based on personal qualities, and in later writing he argued that the Gītā gives the four-varṇa system a philosophical defence.',
         },
       ],
     },
@@ -2423,14 +2423,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas (Yoga-sūtra)',
         href: '/darshanas/',
         explainer:
-          'Patañjali\'s Yoga-sūtra (c. 2nd century BCE–2nd century CE) compresses the whole path into terse aphorisms, opening with its definition — yoga is the stilling of the modifications of the mind (citta-vṛtti-nirodha) — and then laying out the eight limbs as the means. Built on a Sāṃkhya metaphysics of puruṣa (consciousness) and prakṛti (nature), the aim is kaivalya: the seer abiding in its own nature, no longer confused with the fluctuations of the mind. The genius of the text is its practicality — it treats the mind as something that can be trained by method, in a definite order.',
+          'Patañjali\'s Yoga-sūtra is a book of terse aphorisms. Its date is uncertain, with proposals ranging from the 2nd century BCE to the 5th century CE. It opens with its definition, that yoga is the stilling of the movements of the mind (citta-vṛtti-nirodha), and begins its account of the eight limbs in the second chapter. It holds that puruṣa (consciousness) and prakṛti (nature, including the mind) are distinct. The aim is kaivalya: the seer abiding in its own nature, no longer confused with the movements of the mind.',
       },
       references: [
         {
           label: 'Later yoga (Haṭha & the global path)',
           href: '/darshanas/',
           explainer:
-            'Later haṭha-yoga traditions, codified in texts like the Haṭha-pradīpikā, elaborated the bodily limbs — posture, breath and subtle-energy practices — as preparation for the meditative ascent Patañjali describes. It is this lineage, filtered through modern teachers, that carried āsana and prāṇāyāma to the world. The eight-limbed framework remains the backbone of yoga as a discipline of liberation: a reminder that the postures now practised globally were originally the early rungs of a ladder whose top is samādhi.',
+            'Patañjali says very little about posture, only that it should be steady and comfortable. Later haṭha-yoga traditions, codified in texts like the Haṭha-pradīpikā (about the 15th century), elaborated posture, breath and subtle-energy practices. Twentieth-century teachers carried āsana and prāṇāyāma to the world. Many of the postures practised today are later developments and are not found in the Yoga-sūtra.',
         },
       ],
     },
@@ -2453,7 +2453,7 @@ export const CONCEPTS: Concept[] = [
         'Samādhi is the culmination of meditation: a state of complete absorption in which the usual gap between the meditator and the object of meditation collapses, and the restless mind comes to rest. It is the eighth and final limb of yoga and the threshold of liberation.',
       aspects: [
         'In deep absorption the triad of knower, knowing and known fuses, and the mind "shines with the object alone, as if empty of itself."',
-        'Yoga distinguishes stages — samādhi "with seed" (savikalpa/sabīja), still resting on an object, and "without seed" (nirbīja), beyond all support.',
+        'The Yoga-sūtra distinguishes samādhi "with seed" (sabīja), still resting on an object, and "without seed" (nirbīja), beyond all support.',
         'It is not unconsciousness but its opposite: heightened, luminous clarity in which the seer abides in its own nature.',
       ],
       significance:
@@ -2462,14 +2462,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Darśanas (Yoga-sūtra)',
         href: '/darshanas/',
         explainer:
-          'Patañjali devotes the first chapter of the Yoga-sūtra to samādhi, charting its degrees with great precision: from absorptions still accompanied by reasoning and reflection, through subtler and subtler states, to asamprajñāta samādhi where even the seed of objective awareness is dissolved. The progression maps an inward ascent in which the mind is gradually emptied of its contents until only pure witnessing remains — kaivalya, the seer\'s aloneness in its own light, free of identification with the changing mind.',
+          'The first chapter of the Yoga-sūtra is itself called the Samādhi-pāda. It sets out the degrees of samādhi in order: from absorptions still accompanied by reasoning and reflection, through subtler states, to asamprajñāta samādhi, where no object remains before the mind and only latent impressions are left. When these too are stilled, the seer abides in its own nature, which is called kaivalya.',
       },
       references: [
         {
           label: 'Vedānta & the Bauddha jhānas',
           href: '/nastika-darshanas/',
           explainer:
-            'The vocabulary of absorption is shared across the meditative traditions. Buddhism maps a closely parallel series of meditative depths (the jhānas/dhyānas) on the way to liberating insight, and the very word dhyāna travelled with Buddhism across Asia to become Chan and Zen. Vedānta speaks of samādhi as the state in which the non-dual self is directly realised, distinguishing absorption that still preserves a subtle duality from the final, seedless realisation. Across the schools, samādhi marks the common summit where the contemplative disciplines converge.',
+            'Buddhism also describes a series of meditative depths, called jhāna in Pali, and the word dhyāna became Chan in China and Zen in Japan. Vedānta speaks of savikalpa samādhi, in which a subtle duality remains, and nirvikalpa samādhi, in which it does not. The schools interpret these experiences differently. In Buddhism absorption alone is not enough: liberation also requires insight into things as they are.',
         },
       ],
     },
@@ -2501,7 +2501,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Yoga & Vedānta',
         href: '/darshanas/',
         explainer:
-          'Patañjali names abhyāsa (steady practice) and vairāgya (dispassion) as the two means by which the movements of the mind are stilled, making dispassion a pillar of the yogic path. Advaita Vedānta makes the pair even more central: viveka heads the "fourfold qualification" (sādhana-catuṣṭaya) required of a student, followed by vairāgya, the six virtues, and the longing for liberation. Śaṅkara\'s Vivekacūḍāmaṇi — "the crest-jewel of discrimination" — is named for the first of them, treating the cultivation of discernment and dispassion as the indispensable groundwork without which the highest teaching cannot land.',
+          'Patañjali names abhyāsa (steady practice) and vairāgya (dispassion) as the two means by which the movements of the mind are stilled. Advaita Vedānta asks a student for a "fourfold qualification" (sādhana-catuṣṭaya): viveka, vairāgya, the six virtues such as control of mind and senses, and the longing for liberation. The Vivekacūḍāmaṇi, "the crest-jewel of discrimination", is named for the first of them. Tradition ascribes it to Śaṅkara, though scholars disagree about whether he wrote it.',
       },
       references: [
         {
@@ -2523,7 +2523,7 @@ export const CONCEPTS: Concept[] = [
     domain: 'liberation',
     source: 'Upaniṣads',
     sourceDeva: 'उपनिषदे',
-    blurb: 'Knowledge passed not from book to reader but from person to person, in trust and over time. The living relationship that carried the tradition unbroken for millennia.',
+    blurb: 'Knowledge passed not only from book to reader but from person to person, in trust and over time. Many Indian disciplines came down the generations in this way.',
     tags: ['Transmission', 'Paramparā', 'Initiation'],
     href: '/upanishads/',
     detail: {
@@ -2535,12 +2535,12 @@ export const CONCEPTS: Concept[] = [
         'The teacher tailors the teaching to the student — the same truth spoken differently to different readiness — so the relationship is personal, not mechanical.',
       ],
       significance:
-        'The guru–śiṣya bond is how a vast oral tradition survived three thousand years without a single break, and why Indian knowledge stayed personal and lived rather than merely archived. Liberating knowledge, in this view, is not information to be looked up but a flame lit from another flame.',
+        'The guru–śiṣya bond is how a vast oral literature such as the Vedas survived for many generations without being written down. Not everything survived: many Vedic branches (śākhās) have been lost. Nor was access equal, since women and śūdras were mostly kept from Vedic study.',
       origin: {
         label: 'Upaniṣads',
         href: '/upanishads/',
         explainer:
-          'The Upaniṣads stage knowledge as something earned within relationship: a student approaches a teacher "fuel in hand," signalling willingness to serve, and the deepest teachings are given only when the seeker is ready and tested — Naciketas must persist through Yama\'s evasions, Śvetaketu is sent back by his father to learn humility. The setting is always the living encounter — question and answer, trial and gift — never a doctrine simply handed over. Knowledge "received" without this readiness is held to be barren.',
+          'In the Upaniṣads a student approaches a teacher "fuel in hand", signalling willingness to serve, and the teacher first tests whether the student is ready. Yama offers Naciketas wealth and long life, but he does not give up his question about death. Śvetaketu comes home proud after twelve years of study, and his father Uddālaka questions him and then teaches him himself.',
       },
       references: [
         {
@@ -2581,7 +2581,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Nāstika darśanas (Bauddha)',
         href: '/nastika-darshanas/',
         explainer:
-          'According to tradition, the Buddha set out the Four Noble Truths in his very first discourse at Sārnāth, the "turning of the wheel of dharma." He framed them as a middle way between indulgence and harsh asceticism, and presented each truth as a task: suffering is to be understood, its cause to be abandoned, its cessation to be realised, the path to be cultivated. The diagnostic form is deliberate — the early texts repeatedly compare the Buddha to a physician who is concerned not with metaphysical speculation but with curing a concrete affliction.',
+          'According to tradition, the Buddha set out the Four Noble Truths in his very first discourse at Sārnāth, the "turning of the wheel of dharma." He framed them as a middle way between indulgence and harsh asceticism, and presented each truth as a task: suffering is to be understood, its cause to be abandoned, its cessation to be realised, the path to be cultivated. The early texts often compare the Buddha to a physician; the explicit matching of the four truths to disease, cause, cure and medicine was spelled out by later commentators.',
       },
       references: [
         {
@@ -2604,7 +2604,7 @@ export const CONCEPTS: Concept[] = [
     source: 'Bauddha',
     sourceDeva: 'बौद्ध',
     blurb: 'The Buddha\'s prescription for the end of suffering — eight interwoven practices of wisdom, ethical conduct and mental discipline, walked as a "middle way."',
-    tags: ['Middle Way', 'Sīla', 'Samādhi'],
+    tags: ['Middle Way', 'Śīla', 'Samādhi'],
     href: '/nastika-darshanas/',
     detail: {
       intro:
@@ -2651,7 +2651,7 @@ export const CONCEPTS: Concept[] = [
       aspects: [
         'Not annihilation and not a heaven, but the cessation of the craving that fuels suffering — described as the highest peace and freedom.',
         'The tradition distinguishes nirvāṇa "with remainder" (attained in life, the fires out but the body continuing) from "without remainder" (at the death of the liberated one).',
-        'The Buddha consistently refused to define its positive nature, treating speculation about it as a distraction from the work of attaining it.',
+        'The Buddha generally avoided defining what it is like, though the texts do call it peace and the highest happiness; he treated speculation about it as a distraction from the work of attaining it.',
       ],
       significance:
         'Nirvāṇa reframes the goal of the spiritual life in a strikingly negative-yet-liberating key: not union with an absolute or arrival in a realm, but the simple, complete ending of the conditions that produce suffering. It is the Buddhist counterpart to mokṣa, reached by a very different analysis of the self.',
@@ -2666,7 +2666,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Mahāyāna developments',
           href: '/nastika-darshanas/',
           explainer:
-            'Later Mahāyāna thought reread nirvāṇa profoundly. Nāgārjuna\'s Madhyamaka declared that nirvāṇa and saṃsāra are not two separate realms — "there is not the slightest difference between them" — since both are empty of inherent existence; liberation is a transformed way of seeing this very world, not an escape to another. The bodhisattva ideal then reframed the goal ethically: out of compassion the bodhisattva declines final nirvāṇa to remain and help all beings. These moves turned an originally austere notion of extinction into the basis for an expansive philosophy of emptiness and compassion.',
+            'Later Mahāyāna thought reread nirvāṇa profoundly. Nāgārjuna\'s Madhyamaka declared that nirvāṇa and saṃsāra are not two separate realms — "there is not the slightest difference between them" — since both are empty of inherent existence; liberation is a transformed way of seeing this very world, not an escape to another. The bodhisattva ideal then reframed the goal ethically: out of compassion the bodhisattva is not content with personal release but resolves to become a Buddha in order to free all beings. These moves turned an originally austere notion of extinction into the basis for an expansive philosophy of emptiness and compassion.',
         },
       ],
     },
@@ -2737,7 +2737,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Nāstika darśanas (Abhidharma & logicians)',
         href: '/nastika-darshanas/',
         explainer:
-          'The doctrine grew from the Abhidharma analysis of experience into momentary factors (dharmas) and was sharpened by the great logicians Dignāga and Dharmakīrti into a formal argument: to be real is to be causally effective, and causal efficacy, they argued, requires that a thing produce its effect and immediately give way — so "whatever exists is momentary" (yat sat tat kṣaṇikam). On this view the smooth, continuous world of common sense is a construction laid by the mind over an underlying flicker of instantaneous events, much as a whirling firebrand appears as a solid circle of light.',
+          'The doctrine grew from the Abhidharma analysis of experience into momentary factors (dharmas) and was defended by Vasubandhu and then sharpened by the logician Dharmakīrti (c. 7th century) into a formal argument: to be real is to be causally effective, and causal efficacy, he argued, requires that a thing produce its effect and immediately give way — so "whatever exists is momentary" (yat sat tat kṣaṇikam). On this view the smooth, continuous world of common sense is a construction laid by the mind over an underlying flicker of instantaneous events, much as a whirling firebrand appears as a solid circle of light.',
       },
       references: [
         {
@@ -2754,7 +2754,7 @@ export const CONCEPTS: Concept[] = [
     name: 'Syādvāda',
     deva: 'स्याद्वाद',
     seal: 'स्या',
-    gloss: 'The logic of "perhaps"',
+    gloss: 'The logic of "in some respect"',
     glossDeva: 'स्यात्‌वादाचे सप्तभंगी तर्क',
     domain: 'heterodox',
     source: 'Jaina',
@@ -2764,11 +2764,11 @@ export const CONCEPTS: Concept[] = [
     href: '/nastika-darshanas/',
     detail: {
       intro:
-        'Syādvāda is the Jaina theory of qualified assertion — the logical expression of anekāntavāda, the many-sidedness of reality. Every statement is prefixed by syāt, "in some respect" or "perhaps," acknowledging that it is true only from a particular standpoint and that other standpoints yield other truths.',
+        'Syādvāda is the Jaina theory of qualified assertion — the logical expression of anekāntavāda, the many-sidedness of reality. Every statement is prefixed by syāt, "in some respect," acknowledging that it is true only from a particular standpoint and that other standpoints yield other truths.',
       aspects: [
         'Reality is many-sided, so any single claim captures only one aspect; syāt marks the perspective from which it holds.',
         'The famous sevenfold scheme (saptabhaṅgī): a thing, in some respect, is; is not; both is and is not; is inexpressible; and the combinations thereof.',
-        'It is not vagueness or relativism but precision about perspective — each "perhaps" is a definite claim about a definite standpoint.',
+        'It is not vagueness or relativism but precision about perspective — syāt does not mean "perhaps" here; each use of it marks a definite claim about a definite standpoint.',
       ],
       significance:
         'Syādvāda builds intellectual humility into the form of logic itself. By insisting that every assertion is partial and standpoint-bound, it offered the tradition a principled basis for tolerance and synthesis — a way to honour rival views as partial truths rather than simply refute them.',
@@ -2776,14 +2776,14 @@ export const CONCEPTS: Concept[] = [
         label: 'Nāstika darśanas (Jaina)',
         href: '/nastika-darshanas/',
         explainer:
-          'Jaina philosophers grounded syādvāda in their metaphysics: because every real thing has infinite aspects and undergoes origination, persistence and decay all at once, no simple unconditional assertion can be wholly true. The doctrine of standpoints (nayavāda) and the sevenfold predication formalise how partial truths combine. The famous parable of the blind men and the elephant — each grasping one part and mistaking it for the whole — is the tradition\'s own illustration: each description is true of what it touches and false only when absolutised. Syāt is the word that keeps the claim honest about its scope.',
+          'Jaina philosophers grounded syādvāda in their metaphysics: because every real thing has infinite aspects and undergoes origination, persistence and decay all at once, no simple unconditional assertion can be wholly true. The doctrine of standpoints (nayavāda) and the sevenfold predication formalise how partial truths combine. The famous parable of the blind men and the elephant — each grasping one part and mistaking it for the whole — is often used to illustrate this, though it is not only Jaina and an early version is found in the Buddhist Udāna: each description is true of what it touches and false only when absolutised. Syāt is the word that keeps the claim honest about its scope.',
       },
       references: [
         {
           label: 'Anekāntavāda & the ethics of non-absolutism',
           href: '/nastika-darshanas/',
           explainer:
-            'Syādvāda is the logical limb of anekāntavāda, and together they extend the Jaina commitment to non-violence (ahiṃsā) into the realm of thought: to absolutise one\'s own partial view and dismiss another\'s is a kind of intellectual harm. By treating opposing positions as standpoints that each capture something real, Jaina thought modelled a distinctive philosophical pluralism — sharply argued yet constitutively humble — and made a lasting contribution to Indian debate culture, where it served as a tool for harmonising rival schools rather than merely defeating them.',
+            'Syādvāda is the logical limb of anekāntavāda, and modern interpreters, chiefly since the 20th century, have read the two as extending the Jaina commitment to non-violence (ahiṃsā) into the realm of thought: to absolutise one\'s own partial view and dismiss another\'s is a kind of intellectual harm. By treating opposing positions as standpoints that each capture something real, Jaina thought modelled a distinctive philosophical pluralism — sharply argued yet constitutively humble — and made a lasting contribution to Indian debate culture, where it was used both to accommodate rival schools as partial truths and to argue against them.',
         },
       ],
     },
@@ -2798,7 +2798,7 @@ export const CONCEPTS: Concept[] = [
     domain: 'heterodox',
     source: 'Jaina',
     sourceDeva: 'जैन',
-    blurb: 'The Jaina summit of knowing — the infinite, unobstructed omniscience of a liberated soul, shining forth once the karmic matter veiling it is wholly removed.',
+    blurb: 'The Jaina summit of knowing — the infinite, unobstructed omniscience of the soul, shining forth once the karmic matter veiling it is wholly removed.',
     tags: ['Omniscience', 'Kevalin', 'Mokṣa'],
     href: '/nastika-darshanas/',
     detail: {
@@ -2815,7 +2815,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Nāstika darśanas (Jaina)',
         href: '/nastika-darshanas/',
         explainer:
-          'Jaina epistemology ranks five kinds of knowledge, rising from ordinary sense-and-mind cognition through clairvoyance and mind-reading to kevalajñāna at the summit. Underlying this is a strikingly material theory of karma: karma is fine particulate matter that flows into and binds the soul through passion and action, weighing it down and dimming its innate luminosity. The whole Jaina path — non-violence, austerity, vows — is aimed at stopping this inflow and burning off the accumulated matter, so that the soul, fully purified, recovers its original infinite knowledge and rises, liberated, to the summit of the universe.',
+          'Jaina epistemology ranks five kinds of knowledge, rising from ordinary sense-and-mind cognition and scriptural knowledge through clairvoyance and mind-reading to kevalajñāna at the summit. Underlying this is a strikingly material theory of karma: karma is fine particulate matter that flows into and binds the soul through passion and action, weighing it down and dimming its innate luminosity. The whole Jaina path — non-violence, austerity, vows — is aimed at stopping this inflow and burning off the accumulated matter, so that the soul, fully purified, recovers its original infinite knowledge and, once the remaining karma is also spent, rises, liberated, to the summit of the universe.',
       },
       references: [
         {
@@ -2886,7 +2886,7 @@ export const CONCEPTS: Concept[] = [
         'Alaṅkāra — literally "ornament" — is the Sanskrit term for the figures of speech that adorn poetry. The poeticians built an extraordinarily detailed science of them, classifying the devices of sound and sense by which ordinary language is heightened into the literary.',
       aspects: [
         'Divided into figures of sound (śabdālaṅkāra), like alliteration and pun, and figures of sense (arthālaṅkāra), like simile, metaphor and poetic fancy.',
-        'Analysed with great precision: upamā (simile) alone is subdivided into many varieties, and hundreds of figures are named and defined.',
+        'Analysed with great precision: upamā (simile) alone is subdivided into many varieties, and later works name and define more than a hundred figures.',
         'For the early "ornamentalists," alaṅkāra was close to the essence of poetry; for later critics it was a means subordinate to rasa and dhvani.',
       ],
       significance:
@@ -2895,7 +2895,7 @@ export const CONCEPTS: Concept[] = [
         label: 'Kāvyaśāstra (the ālaṅkārikas)',
         href: '/upavedas/',
         explainer:
-          'The earliest surviving poeticians — Bhāmaha and Daṇḍin (c. 7th century) — built the study of literature around alaṅkāra, treating the figures as the defining feature that separates poetry from plain statement; Daṇḍin\'s Kāvyādarśa catalogues them with loving precision. This "ornamentalist" school held that beauty (and the qualities, guṇas, of good style) is carried chiefly by the figures. The tradition\'s analytic temper is fully on display here: even the play of imagination is sorted into named types, each with its definition and examples.',
+          'The authors of the earliest surviving independent works on poetics — Bhāmaha and Daṇḍin (c. 7th–8th century) — built the study of literature around alaṅkāra, treating the figures as the defining feature that separates poetry from plain statement; Daṇḍin\'s Kāvyādarśa catalogues them with loving precision. This "ornamentalist" school held that beauty (and the qualities, guṇas, of good style) is carried chiefly by the figures. The tradition\'s analytic temper is fully on display here: even the play of imagination is sorted into named types, each with its definition and examples.',
       },
       references: [
         {
@@ -2980,7 +2980,7 @@ export const CONCEPTS: Concept[] = [
           label: 'Abhinavagupta\'s synthesis',
           href: '/upavedas/',
           explainer:
-            'Abhinavagupta absorbed Bhaṭṭa Nāyaka\'s insight into his definitive theory of rasa, grounded in his Trika philosophy of consciousness. For him, universalisation removes the obstacles — the spectator\'s own preoccupations and the sense of "mine" and "his" — that would block aesthetic experience, so that the emotion is contemplated in a generalised mode close to the bliss of pure consciousness itself. The savouring of rasa thus becomes faintly akin to a spiritual experience: a tasting of emotion freed from ego, which is why he could call aesthetic delight a "twin" of the bliss of realising brahman.',
+            'Abhinavagupta absorbed Bhaṭṭa Nāyaka\'s insight into his definitive theory of rasa, grounded in his Trika philosophy of consciousness. For him, universalisation removes the obstacles — the spectator\'s own preoccupations and the sense of "mine" and "his" — that would block aesthetic experience, so that the emotion is contemplated in a generalised mode close to the bliss of pure consciousness itself. The savouring of rasa thus becomes faintly akin to a spiritual experience: a tasting of emotion freed from ego, which is why he placed aesthetic delight close to the savouring of brahman. The famous phrase "sibling of the taste of brahman" (brahmāsvāda-sahodara) is from Viśvanātha\'s Sāhityadarpaṇa (14th century).',
         },
       ],
     },

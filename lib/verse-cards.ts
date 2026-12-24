@@ -1,5 +1,5 @@
 type CardText = { title: string; meaning: string; source: string };
-export type Card = { id: string; subhashit: number; deva: string[]; mr: CardText; en: CardText };
+export type Card = { id: string; subhashit?: number; deva: string[]; mr: CardText; en: CardText };
 
 const NITI = { mr: 'भर्तृहरी, नीतिशतक', en: 'Bhartṛhari, Nītiśataka' };
 const VAIRAGYA = { mr: 'भर्तृहरी, वैराग्यशतक', en: 'Bhartṛhari, Vairāgyaśataka' };
@@ -215,5 +215,149 @@ export const CARDS: Card[] = [
     deva: ['ब्रह्माण्डं मण्डलीमात्रं किं लोभाय मनस्विनः ।', 'शफरीस्फुरितेनाब्धिः क्षुब्धो न खलु जायते ॥'],
     mr: { title: 'समुद्र आणि मासा', source: VAIRAGYA.mr, meaning: 'मोठ्या मनाच्या माणसाला सगळे जगही लहानशा वर्तुळासारखे वाटते, मग त्याला मोह कसला पडणार? लहानशा माशाने उडी मारली म्हणून समुद्र खवळत नाही.' },
     en: { title: 'The sea and the small fish', source: VAIRAGYA.en, meaning: 'To a great mind the whole universe is only a small circle, so what is there to be greedy for? The sea does not become rough because a small fish jumps.' },
+  },
+  {
+    id: 'wishing-is-not-enough',
+    deva: ["उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः ।","न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः ॥"],
+    mr: { title: 'नुसत्या इच्छेने काम होत नाही', source: "हितोपदेश, प्रस्तावना; पंचतंत्रातही आहे", meaning: "कामे कष्टाने होतात, नुसती स्वप्ने पाहून होत नाहीत. सिंह झोपून राहिला, तर हरणे आपणहून त्याच्या तोंडात येत नाहीत." },
+    en: { title: 'Wishing is not enough', source: "Hitopadeśa, prologue; also in the Pañcatantra", meaning: "Work gets done through effort and not through wishes. Deer do not walk into the mouth of a sleeping lion." },
+  },
+  {
+    id: 'speak-truth-speak-kindly',
+    deva: ["सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम् ।","प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः ॥"],
+    mr: { title: 'खरे बोलावे, पण गोड बोलावे', source: "मनुस्मृती ४.१३८", meaning: "खरे बोलावे आणि ऐकणाऱ्याला बरे वाटेल असे बोलावे. खरे असले तरी मन दुखावेल असे बोलू नये. पण बरे वाटावे म्हणून खोटेही बोलू नये. हाच पूर्वीपासून चालत आलेला धर्म आहे." },
+    en: { title: 'Speak the truth, and speak it kindly', source: "Manusmṛti 4.138", meaning: "Say what is true, and say what is pleasant. Do not say a truth that only hurts, and do not say something pleasant that is false. This is the lasting rule of right conduct." },
+  },
+  {
+    id: 'rivers-do-not-drink-their-water',
+    deva: ["पिबन्ति नद्यः स्वयमेव नाम्भः","स्वयं न खादन्ति फलानि वृक्षाः ।","नादन्ति सस्यं खलु वारिवाहाः","परोपकाराय सतां विभूतयः ॥"],
+    mr: { title: 'नदी स्वतःचे पाणी पीत नाही', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "नद्या स्वतःचे पाणी पीत नाहीत, झाडे स्वतःची फळे खात नाहीत आणि ढग आपण पिकवलेले धान्य खात नाहीत. सज्जनांकडे जे असते, ते दुसऱ्यांच्या उपयोगासाठी असते." },
+    en: { title: 'Rivers do not drink their own water', source: "Well-known subhāṣita, author unknown", meaning: "Rivers do not drink their own water, trees do not eat their own fruit, and clouds do not eat the grain they help to grow. What good people have is there to help others." },
+  },
+  {
+    id: 'six-habits-to-drop',
+    deva: ["षड्दोषाः पुरुषेणेह हातव्या भूतिमिच्छता ।","निद्रा तन्द्री भयं क्रोध आलस्यं दीर्घसूत्रता ॥"],
+    mr: { title: 'सहा सवयी सोडाव्यात', source: "महाभारत, उद्योगपर्व ३३ (विदुरनीती)", meaning: "ज्याला आपले भले व्हावे असे वाटते, त्याने सहा दोष सोडावेत: फार झोप, सुस्ती, भीती, राग, आळस आणि काम लांबवत राहण्याची सवय." },
+    en: { title: 'Six habits to drop', source: "Mahābhārata, Udyogaparva 33 (Viduranīti)", meaning: "Anyone who wants to do well should give up six faults: too much sleep, drowsiness, fear, anger, laziness, and dragging work out." },
+  },
+  {
+    id: 'a-cart-needs-two-wheels',
+    deva: ["यथा ह्येकेन चक्रेण न रथस्य गतिर्भवेत् ।","एवं पुरुषकारेण विना दैवं न सिध्यति ॥"],
+    mr: { title: 'एका चाकावर रथ चालत नाही', source: "याज्ञवल्क्यस्मृती १.३५१; हितोपदेशातही आहे", meaning: "एका चाकावर रथ चालत नाही. तसेच माणसाने प्रयत्न केले नाहीत, तर नुसत्या नशिबाने काही होत नाही." },
+    en: { title: 'A chariot needs both wheels', source: "Yājñavalkya Smṛti 1.351; also in the Hitopadeśa", meaning: "A chariot cannot move on one wheel. In the same way, fate alone brings nothing about without human effort." },
+  },
+  {
+    id: 'kind-words-cost-nothing',
+    deva: ["प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः ।","तस्मात्तदेव वक्तव्यं वचने का दरिद्रता ॥"],
+    mr: { title: 'गोड बोलायला पैसे पडत नाहीत', source: "चाणक्यनीती, अध्याय १६", meaning: "गोड बोलण्याने सगळ्याच जिवांना आनंद होतो. म्हणून तसेच बोलावे. शब्दांची का कुठे टंचाई आहे?" },
+    en: { title: 'Kind words cost nothing', source: "Cāṇakya-nīti, chapter 16", meaning: "Kind words make every living being happy, so those are the words to use. Is there any shortage of words?" },
+  },
+  {
+    id: 'who-will-tell-you-the-truth',
+    deva: ["सुलभाः पुरुषा राजन् सततं प्रियवादिनः ।","अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः ॥"],
+    mr: { title: 'कडू पण हिताचे कोण सांगणार?', source: "रामायण, अरण्यकांड ३७.२", meaning: "राजा, नेहमी गोड बोलणारी माणसे सहज मिळतात. पण कडू असले तरी हिताचे सांगणारा दुर्मीळ असतो, आणि ते ऐकून घेणाराही." },
+    en: { title: 'Who will tell you the hard truth?', source: "Rāmāyaṇa, Araṇyakāṇḍa 37.2", meaning: "O king, people who always say pleasant things are easy to find. Someone who will say what is unpleasant but good for you is rare, and so is someone who will listen to it." },
+  },
+  {
+    id: 'advice-is-easy-to-give',
+    deva: ["परोपदेशे पाण्डित्यं सर्वेषां सुकरं नृणाम् ।","धर्मे स्वीयमनुष्ठानं कस्यचित्सुमहात्मनः ॥"],
+    mr: { title: 'सांगणे सोपे, वागणे अवघड', source: "हितोपदेश १, मित्रलाभ", meaning: "दुसऱ्याला उपदेश करताना शहाणपण दाखवणे सगळ्यांनाच सोपे जाते. स्वतः तसे वागणे मात्र एखाद्याच थोर माणसाला जमते." },
+    en: { title: 'Advice is easy to give', source: "Hitopadeśa 1, Mitralābha", meaning: "Everyone finds it easy to be wise when advising others. To live by that advice oneself is the work of a rare and great person." },
+  },
+  {
+    id: 'honoured-everywhere',
+    deva: ["विद्वत्त्वं च नृपत्वं च नैव तुल्यं कदाचन ।","स्वदेशे पूज्यते राजा विद्वान्सर्वत्र पूज्यते ॥"],
+    mr: { title: 'विद्येला सगळीकडे मान', source: "चाणक्यनीती; पंचतंत्रातही आहे", meaning: "विद्वत्ता आणि राजेपण यांची बरोबरी कधीच होत नाही. राजाला त्याच्या देशात मान मिळतो, विद्वानाला मात्र सगळीकडे मान मिळतो." },
+    en: { title: 'Learning is welcome everywhere', source: "Cāṇakya-nīti; also in the Pañcatantra", meaning: "Being learned and being a king are never equal. A king is honoured in his own country, but a learned person is honoured everywhere." },
+  },
+  {
+    id: 'a-treasure-that-grows',
+    deva: ["अपूर्वः कोऽपि कोशोऽयं विद्यते तव भारति ।","व्ययतो वृद्धिमायाति क्षयमायाति सञ्चयात् ॥"],
+    mr: { title: 'दिल्याने वाढणारा खजिना', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "हे सरस्वती, तुझा हा खजिना काही वेगळाच आहे. तो खर्च केला की वाढतो आणि साठवून ठेवला की कमी होतो." },
+    en: { title: 'A treasure that grows when you spend it', source: "A well-known subhāṣita, author unknown", meaning: "O Sarasvatī, this treasure of yours is like no other. It grows when it is spent and shrinks when it is stored away." },
+  },
+  {
+    id: 'what-no-thief-can-take',
+    deva: ["न चोरहार्यं न च राजहार्यं","न भ्रातृभाज्यं न च भारकारि ।","व्यये कृते वर्धत एव नित्यं","विद्याधनं सर्वधनप्रधानम् ॥"],
+    mr: { title: 'कोणीही चोरू शकत नाही असे धन', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "विद्या चोर नेत नाही, राजा घेत नाही, भावांत तिची वाटणी होत नाही आणि तिचे ओझेही होत नाही. खर्च केली की ती वाढतच जाते. म्हणून विद्या हे सर्वांत मोठे धन आहे." },
+    en: { title: 'What no thief can take', source: "A well-known subhāṣita, author unknown", meaning: "A thief cannot steal it, a king cannot seize it, brothers cannot divide it, and it is no weight to carry. It always grows when it is spent. Learning is the greatest wealth of all." },
+  },
+  {
+    id: 'moment-by-moment-grain-by-grain',
+    deva: ["क्षणशः कणशश्चैव विद्यामर्थं च साधयेत् ।","क्षणत्यागे कुतो विद्या कणत्यागे कुतो धनम् ॥"],
+    mr: { title: 'थोडे थोडे करूनच खूप होते', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "क्षणाक्षणाने विद्या मिळवावी आणि कणाकणाने धन जोडावे. क्षण वाया घालवले तर विद्या कुठून येणार? आणि कण टाकून दिले तर धन कुठून येणार?" },
+    en: { title: 'Little by little is how it adds up', source: "A well-known subhāṣita, author unknown", meaning: "Gain learning moment by moment, and wealth grain by grain. If you throw away the moments, where will learning come from? If you throw away the grains, where will wealth come from?" },
+  },
+  {
+    id: 'four-quarters-of-learning',
+    deva: ["आचार्यात्पादमादत्ते पादं शिष्यः स्वमेधया ।","पादं सब्रह्मचारिभ्यः पादं कालक्रमेण च ॥"],
+    mr: { title: 'सगळेच गुरू शिकवत नाहीत', source: "प्रसिद्ध सुभाषित; असाच विचार महाभारतात, उद्योगपर्वात आहे", meaning: "शिष्य पाव भाग गुरूंकडून शिकतो, पाव भाग स्वतःच्या बुद्धीने शिकतो, पाव भाग सोबत्यांकडून शिकतो आणि उरलेला पाव भाग काळाबरोबर शिकतो." },
+    en: { title: 'A teacher gives you only a quarter', source: "A well-known subhāṣita; a similar thought is in the Mahābhārata, Udyogaparva", meaning: "A student takes one quarter from the teacher, one quarter from his or her own intelligence, one quarter from fellow students, and the last quarter as time goes by." },
+  },
+  {
+    id: 'how-we-spend-our-time',
+    deva: ["काव्यशास्त्रविनोदेन कालो गच्छति धीमताम् ।","व्यसनेन च मूर्खाणां निद्रया कलहेन वा ॥"],
+    mr: { title: 'मोकळा वेळ कसा जातो?', source: "हितोपदेश, मित्रलाभ", meaning: "शहाण्या माणसांचा वेळ काव्य आणि शास्त्र यांच्या आनंदात जातो. मूर्खांचा वेळ व्यसनात, झोपेत किंवा भांडणात जातो." },
+    en: { title: 'Where does our free time go?', source: "Hitopadeśa, Mitralābha (Winning of Friends)", meaning: "Wise people pass their time enjoying poetry and learning. Foolish people pass it in bad habits, sleep, or quarrels." },
+  },
+  {
+    id: 'three-real-jewels',
+    deva: ["पृथिव्यां त्रीणि रत्नानि जलमन्नं सुभाषितम् ।","मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते ॥"],
+    mr: { title: 'खरी रत्ने तीनच', source: "चाणक्यनीती", meaning: "पृथ्वीवर तीनच रत्ने आहेत: पाणी, अन्न आणि चांगले बोल. मूर्ख लोक मात्र दगडाच्या तुकड्यांना रत्न म्हणतात." },
+    en: { title: 'The three real jewels', source: "Cāṇakya-nīti", meaning: "There are three jewels on earth: water, food, and words well spoken. It is fools who give the name of jewel to pieces of stone." },
+  },
+  {
+    id: 'the-ant-that-keeps-walking',
+    deva: ["गच्छन् पिपीलको याति योजनानां शतान्यपि ।","अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति ॥"],
+    mr: { title: 'चालत राहिलेली मुंगी', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "चालत राहिली तर मुंगीही शेकडो योजने जाते. पण जागचा हललाच नाही, तर गरुडही एक पाऊल पुढे जात नाही." },
+    en: { title: 'The ant that keeps walking', source: "A well-known subhāṣita, author unknown", meaning: "An ant that keeps walking can cover even hundreds of yojanas. If he does not move, even Garuḍa does not get one step ahead." },
+  },
+  {
+    id: 'bow-to-your-elders',
+    deva: ["अभिवादनशीलस्य नित्यं वृद्धोपसेविनः ।","चत्वारि तस्य वर्धन्ते आयुर्धर्मो यशो बलम् ॥"],
+    mr: { title: 'वाकून नमस्कार केला की काय मिळते?', source: "मनुस्मृती २.१२१", meaning: "मोठ्यांना आदराने नमस्कार करण्याची आणि नेहमी त्यांची सेवा करण्याची ज्याला सवय असते, त्याचे आयुष्य, धर्म, यश आणि बळ या चार गोष्टी वाढतात." },
+    en: { title: 'What do we gain by bowing to our elders?', source: "Manusmṛti 2.121", meaning: "When a person makes a habit of greeting elders with respect and looking after them, four things grow: long life, right conduct, good name, and strength." },
+  },
+  {
+    id: 'help-and-do-not-hurt',
+    deva: ["अष्टादशपुराणेषु व्यासस्य वचनद्वयम् ।","परोपकारः पुण्याय पापाय परपीडनम् ॥"],
+    mr: { title: 'अठरा पुराणांचे सार दोन वाक्यांत', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "अठरा पुराणांमध्ये व्यासांनी दोनच गोष्टी सांगितल्या आहेत. दुसऱ्याला मदत केली की पुण्य मिळते, आणि दुसऱ्याला त्रास दिला की पाप लागते." },
+    en: { title: 'Eighteen Purāṇas in two lines', source: "Well-known subhāṣita, author unknown", meaning: "In all the eighteen Purāṇas Vyāsa has said two things. Helping others brings merit, and hurting others is wrong." },
+  },
+  {
+    id: 'this-body-can-help',
+    deva: ["परोपकाराय फलन्ति वृक्षाः","परोपकाराय वहन्ति नद्यः ।","परोपकाराय दुहन्ति गावः","परोपकारार्थमिदं शरीरम् ॥"],
+    mr: { title: 'झाडे फळे कोणासाठी देतात?', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "झाडे दुसऱ्यांसाठी फळे देतात, नद्या दुसऱ्यांसाठी वाहतात आणि गाई दुसऱ्यांसाठी दूध देतात. आपले हे शरीरही दुसऱ्यांच्या उपयोगी पडावे यासाठीच आहे." },
+    en: { title: 'Who does a tree bear fruit for?', source: "Well-known subhāṣita, author unknown", meaning: "Trees bear fruit for others, rivers flow for others, and cows give milk for others. This body of ours is also meant to be of use to others." },
+  },
+  {
+    id: 'do-nothing-in-haste',
+    deva: ["सहसा विदधीत न क्रियामविवेकः परमापदां पदम् ।","वृणते हि विमृश्यकारिणं गुणलुब्धाः स्वयमेव सम्पदः ॥"],
+    mr: { title: 'घाईने काही करू नये', source: "भारवी, किरातार्जुनीय २.३०", meaning: "कोणतेही काम विचार न करता घाईने करू नये. अविचार हे मोठ्या संकटांचे मूळ आहे. जो नीट विचार करून वागतो, त्याच्या गुणांवर भाळून यश आणि संपत्ती स्वतःहून त्याच्याकडे येतात." },
+    en: { title: 'Do nothing in haste', source: "Bhāravi, Kirātārjunīya 2.30", meaning: "Do not act in a rush, for want of thought is where the worst troubles begin. Good fortune is drawn to good qualities, and it comes of its own accord to a person who thinks before acting." },
+  },
+  {
+    id: 'what-you-would-not-want',
+    deva: ["श्रूयतां धर्मसर्वस्वं श्रुत्वा चैवावधार्यताम् ।","आत्मनः प्रतिकूलानि परेषां न समाचरेत् ॥"],
+    mr: { title: 'आपल्याला नको ते दुसऱ्यालाही नको', source: "पंचतंत्र, तिसरे तंत्र", meaning: "धर्माचे सगळे सार ऐका, आणि ऐकून मनात पक्के ठेवा. जे आपल्याशी कोणी केलेले आपल्याला आवडणार नाही, ते आपणही दुसऱ्याशी करू नये." },
+    en: { title: 'What you would not want for yourself', source: "Pañcatantra, Book 3", meaning: "Hear the whole of dharma, and once you have heard it, keep it in mind. Do not do to others what you would not like done to you." },
+  },
+  {
+    id: 'happiness-in-your-own-hands',
+    deva: ["सर्वं परवशं दुःखं सर्वमात्मवशं सुखम् ।","एतद्विद्यात्समासेन लक्षणं सुखदुःखयोः ॥"],
+    mr: { title: 'आपल्या हातातले सुख', source: "मनुस्मृती ४.१६०", meaning: "जे दुसऱ्याच्या हातात असते ते सगळे दुःख, आणि जे आपल्या हातात असते ते सगळे सुख. सुख आणि दुःख ओळखण्याची थोडक्यात हीच खूण आहे." },
+    en: { title: 'Happiness in your own hands', source: "Manusmṛti 4.160", meaning: "Whatever is in someone else’s hands brings sorrow, and whatever is in our own hands brings happiness. In short, that is how to tell the two apart." },
+  },
+  {
+    id: 'old-is-not-always-gold',
+    deva: ["पुराणमित्येव न साधु सर्वं","न चापि काव्यं नवमित्यवद्यम् ।","सन्तः परीक्ष्यान्यतरद्भजन्ते","मूढः परप्रत्ययनेयबुद्धिः ॥"],
+    mr: { title: 'जुने ते सोने, असे नेहमीच नसते', source: "कालिदास, मालविकाग्निमित्र १.२", meaning: "जुने आहे म्हणून सगळे चांगले नसते, आणि नवे आहे म्हणून काव्य वाईट नसते. जाणकार पारखून त्यातले चांगले घेतात. मूढ माणूस मात्र दुसरे सांगतील त्यावर चालतो." },
+    en: { title: 'Old is not always gold', source: "Kālidāsa, Mālavikāgnimitra 1.2", meaning: "Not everything is good just because it is old, and a poem is not bad just because it is new. The wise test both and choose the better. A fool lets other people’s opinions lead the way." },
+  },
+  {
+    id: 'these-days-will-pass',
+    deva: ["कस्यात्यन्तं सुखमुपनतं दुःखमेकान्ततो वा ।","नीचैर्गच्छत्युपरि च दशा चक्रनेमिक्रमेण ॥"],
+    mr: { title: 'हेही दिवस जातील', source: "कालिदास, मेघदूत, उत्तरमेघ", meaning: "कायमचे सुख कोणाला मिळाले आहे, आणि कायमचे दुःख तरी कोणाला? माणसाची परिस्थिती चाकाच्या धावेसारखी कधी खाली जाते, तर कधी वर येते." },
+    en: { title: 'These days will pass too', source: "Kālidāsa, Meghadūta, second part", meaning: "Who has ever had happiness without end, or nothing but sorrow? Our condition goes down and comes up again like the rim of a wheel." },
   },
 ];

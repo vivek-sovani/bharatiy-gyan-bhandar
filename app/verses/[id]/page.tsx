@@ -17,7 +17,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!v) return {};
   return {
     ...withOg(v.kind === 'mahavakya' ? 'upanishads' : 'subhashita', { title: `${v.mr.title} · ${v.en.title}`, description: v.mr.meaning }),
-    robots: { index: false },
   };
 }
 

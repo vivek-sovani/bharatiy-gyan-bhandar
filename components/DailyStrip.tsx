@@ -82,6 +82,7 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
         meaning={meaning}
         explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
         source={sub.source}
+        page={sub.cardId}
       />
     </section>
   );

@@ -52,10 +52,10 @@ export default function ContributorModal({
   if (!contributor) return null;
   const c = contributor;
 
-  const name = lang === 'mr' ? c.deva : c.name;
-  const dates = lang === 'mr' ? c.datesDeva : c.dates;
-  const tradition = lang === 'mr' ? c.traditionDeva : c.tradition;
-  const epithet = c.epithet ? (lang === 'mr' ? c.epithetDeva || c.epithet : c.epithet) : '';
+  const name = c.name;
+  const dates = c.dates;
+  const tradition = c.tradition;
+  const epithet = c.epithet ?? '';
   const showDeva = lang !== 'mr' && c.name !== c.deva;
 
   return (

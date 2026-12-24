@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import ShareButton from './ShareButton';
 
@@ -13,6 +14,7 @@ type VerseModalProps = {
   meaning: string;
   explanation: string;
   source?: string;
+  page?: string;
 };
 
 export default function VerseModal({
@@ -24,6 +26,7 @@ export default function VerseModal({
   meaning,
   explanation,
   source,
+  page,
 }: VerseModalProps) {
   const { lang, t } = useLanguage();
 
@@ -76,18 +79,21 @@ export default function VerseModal({
         </div>
 
         <div className="verse-modal-body">
-          <h4>{t('verse.meaning')}</h4>
+          <h4 aria-level={2}>{t('verse.meaning')}</h4>
           {meaning.split('\n\n').map((p, i) => (
             <p key={i}>{p}</p>
           ))}
 
           {explanation && (
             <>
-              <h4>{t('verse.explanation')}</h4>
+              <h4 aria-level={2}>{t('verse.explanation')}</h4>
               {explanation.split('\n\n').map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
             </>
+          )}
+          {page && (
+            <p><Link className="verse-modal-page" href={`/verses/${page}/`}>{t('verse.full_page')} →</Link></p>
           )}
         </div>
 

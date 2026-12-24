@@ -14,6 +14,7 @@ import { SCIENCES as SCIENCES_EN } from './sciences-data';
 import { SCIENCES as SCIENCES_MR } from './sciences-data_mr';
 import { SECTION_DETAILS as DETAILS_EN } from './section-data';
 import { SECTION_DETAILS as DETAILS_MR } from './section-data_mr';
+import { VERSES } from './verses';
 import { contextsFor } from './topic-contexts';
 import type { TopicContext } from './topic-context';
 import type { SearchEntry, SearchText } from './search';
@@ -90,6 +91,12 @@ export function pageEntries(): SearchEntry[] {
       { title: j.title, about: j.tagline, more: j.deva },
       { title: m.title, about: m.tagline, more: m.deva }, []);
   }
+  const plainLines = (deva: string[]) => deva.join(' ').replace(/[।॥]/g, '');
+  for (const v of VERSES) {
+    add('verse', `/verses/${v.id}/`,
+      { title: v.en.title, about: v.en.meaning, more: words(plainLines(v.deva), v.translit.join(' '), v.en.source, v.en.storyTitle) },
+      { title: v.mr.title, about: v.mr.meaning, more: words(plainLines(v.deva), v.mr.source, v.mr.storyTitle) }, []);
+  }
   return out;
 }
 
@@ -103,7 +110,7 @@ export function cardEntries(): SearchEntry[] {
       return {
         kind: 'concept', path: `/?open=${c.id}#concepts`,
         en: { title: c.name, about: c.gloss, more: words(c.deva, ...(c.tags ?? [])) },
-        mr: { title: m.deva, about: m.blurb, more: words(m.glossDeva, ...(m.tags ?? [])) },
+        mr: { title: m.name, about: m.blurb, more: words(m.deva, m.gloss, ...(m.tags ?? [])) },
       };
     }),
     ...CONTRIB_EN.map((c): SearchEntry => {
@@ -111,7 +118,7 @@ export function cardEntries(): SearchEntry[] {
       return {
         kind: 'person', path: `/?open=${c.id}#contributors`,
         en: { title: c.name, about: c.blurb, more: words(c.deva, c.epithet, c.tradition, ...c.works) },
-        mr: { title: m.deva, about: m.blurb, more: words(m.epithetDeva, m.traditionDeva, ...m.works) },
+        mr: { title: m.name, about: m.blurb, more: words(m.deva, m.epithet, m.tradition, ...m.works) },
       };
     }),
   ];

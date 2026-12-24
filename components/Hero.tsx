@@ -141,6 +141,7 @@ export default function Hero({ first }: { first: Mahavakya }) {
         meaning={lang === 'mr' ? vakya.meaningMr : vakya.meaningEn}
         explanation={lang === 'mr' ? vakya.explanationMr : vakya.explanationEn}
         source={vakya.source}
+        page={vakya.page}
       />
     </section>
   );

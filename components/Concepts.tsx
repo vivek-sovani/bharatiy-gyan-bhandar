@@ -22,49 +22,49 @@ const DOMAINS_META: DomainMeta[] = [
     label: 'Cosmic & metaphysical order',
     deva: 'वैश्विक व तात्त्विक व्यवस्था',
     gloss: 'The structure of reality — from the cosmic order of ṛta to the ultimate ground of Brahman and the self.',
-    glossDeva: 'वास्तवाची रचना — ऋताच्या विश्वनियमापासून ब्रह्म व आत्म्याच्या परम आधारापर्यंत.',
+    glossDeva: 'जग कोणत्या नियमाने चालते आणि त्याच्या मुळाशी काय आहे, याचा विचार. त्यात ऋत, सत्य, ब्रह्म आणि आत्मा येतात.',
   },
   {
     id: 'ethics',
     label: 'Action, ethics & society',
     deva: 'कर्म, नीती व समाज',
     gloss: 'How one ought to live — duty, the law of action, and the balanced aims of a human life.',
-    glossDeva: 'कसे जगावे — कर्तव्य, कर्माचा नियम आणि मानवी जीवनाची संतुलित उद्दिष्टे.',
+    glossDeva: 'माणसाने कसे जगावे याचा विचार. त्यात कर्तव्य, कर्माचा नियम आणि आयुष्याची चार उद्दिष्टे येतात.',
   },
   {
     id: 'liberation',
     label: 'Bondage & liberation',
     deva: 'बंधन व मुक्ती',
     gloss: 'The cycle of rebirth and the disciplines by which it is brought to an end.',
-    glossDeva: 'पुनर्जन्माचे चक्र आणि ज्या साधनांनी त्याचा अंत होतो त्या.',
+    glossDeva: 'जन्म आणि मृत्यूचे चक्र कसे चालते, आणि त्यातून सुटण्याचे कोणते मार्ग सांगितले आहेत.',
   },
   {
     id: 'mind',
     label: 'Mind, matter & cosmos',
     deva: 'मन, द्रव्य व विश्व',
     gloss: 'The analysis of nature — consciousness and matter, the three strands, the elements, and cyclic time.',
-    glossDeva: 'निसर्गाचे विश्लेषण — चैतन्य व द्रव्य, तीन गुण, पंचभूते आणि चक्रीय काल.',
+    glossDeva: 'निसर्ग कशाचा बनला आहे याचा विचार. त्यात जाणीव आणि जड वस्तू, तीन गुण, पाच भूते आणि फिरत राहणारा काळ येतात.',
   },
   {
     id: 'knowledge',
     label: 'Knowledge & epistemology',
     deva: 'ज्ञान व ज्ञानमीमांसा',
     gloss: 'How we know what we know — the valid means of knowledge shared across the schools.',
-    glossDeva: 'आपण कसे जाणतो — सर्व शाखांत समाईक असलेली ज्ञानाची वैध साधने.',
+    glossDeva: 'एखादी गोष्ट खरी आहे हे आपल्याला कसे कळते, आणि कोणत्या साधनांवर विश्वास ठेवावा, याचा विचार.',
   },
   {
     id: 'heterodox',
     label: 'Heterodox concepts — Bauddha & Jaina',
     deva: 'नास्तिक संकल्पना — बौद्ध व जैन',
     gloss: 'Ideas from the schools that stand outside Vedic authority — suffering, no-self, emptiness, non-harm.',
-    glossDeva: 'वैदिक प्रामाण्याबाहेरील शाखांतील कल्पना — दुःख, अनात्म, शून्यता, अहिंसा.',
+    glossDeva: 'वेदांना अंतिम पुरावा न मानणाऱ्या बौद्ध आणि जैन परंपरांच्या कल्पना. त्यात दुःख, अनात्म, शून्यता आणि अहिंसा येतात.',
   },
   {
     id: 'aesthetics',
     label: 'Aesthetics & language',
     deva: 'सौंदर्यशास्त्र व भाषा',
     gloss: 'The theory of art and meaning — aesthetic flavour and the power of poetic suggestion.',
-    glossDeva: 'कला व अर्थाचा सिद्धान्त — रससिद्धान्त आणि काव्यात्मक सूचनेची शक्ती.',
+    glossDeva: 'कलेतून आनंद कसा मिळतो, आणि कविता न सांगता बरेच काही कसे सुचवते, याचा विचार.',
   },
 ];
 
@@ -118,9 +118,9 @@ function ConceptCard({
           <Emblem name={c.domain} size={26} />
         </span>
         <div className="person-id">
-          <span className="person-dates">{lang === 'mr' ? c.glossDeva : c.gloss}</span>
+          <span className="person-dates">{c.gloss}</span>
           {lang === 'mr' ? (
-            <h4 className="person-name deva-only">{c.deva}</h4>
+            <h4 className="person-name deva-only">{c.name}</h4>
           ) : (
             <>
               <h4 className="person-name">{c.name}</h4>
@@ -132,7 +132,7 @@ function ConceptCard({
         </div>
       </div>
 
-      <div className="person-tradition">{lang === 'mr' ? c.sourceDeva : c.source}</div>
+      <div className="person-tradition">{c.source}</div>
       <p className="person-blurb">{c.blurb}</p>
 
       <div className="person-works">

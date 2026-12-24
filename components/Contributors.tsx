@@ -26,7 +26,7 @@ const ERAS_META: EraMeta[] = [
     period: 'c. 1500 – 500 BCE',
     periodDeva: 'इ.स.पूर्व १५०० – ५००',
     gloss: 'The ṛṣis who heard the hymns and the brahmavādinīs who pressed them into dialogue — the seer-poets at the source of the canon.',
-    glossDeva: 'ज्यांनी मंत्र ऐकले ते ऋषी आणि ज्यांनी संवादातून ते उलगडले त्या ब्रह्मवादिनी — ग्रंथसंपदेच्या उगमस्थानी असलेले द्रष्टे.',
+    glossDeva: 'वेदांतली सूक्ते ज्यांच्या नावावर आहेत ते ऋषी, आणि उपनिषदांतल्या चर्चांत भाग घेणाऱ्या गार्गी, मैत्रेयी यांसारख्या स्त्रिया.',
   },
   {
     id: 'classical',
@@ -35,7 +35,7 @@ const ERAS_META: EraMeta[] = [
     period: 'c. 500 BCE – 800 CE',
     periodDeva: 'इ.स.पूर्व ५०० – इ.स. ८००',
     gloss: 'The sūtra-kāras of the six darśanas, the founders of the heterodox schools, the grammarians, mathematicians, vaidyas, dramatists and the first Vedānta ācārya.',
-    glossDeva: 'षड्दर्शनांचे सूत्रकार, नास्तिक संप्रदायांचे संस्थापक, व्याकरणी, गणितज्ञ, वैद्य, नाट्यकार आणि वेदान्ताचे आदि-आचार्य.',
+    glossDeva: 'सहा दर्शनांची सूत्रे लिहिणारे विचारवंत, बुद्ध आणि महावीर, तसेच व्याकरण, गणित, वैद्यक आणि नाट्य यांचे मोठे अभ्यासक या काळात होऊन गेले.',
   },
   {
     id: 'medieval',
@@ -44,7 +44,7 @@ const ERAS_META: EraMeta[] = [
     period: 'c. 800 – 1800 CE',
     periodDeva: 'इ.स. ८०० – १८००',
     gloss: 'The Vedānta ācāryas after Śaṅkara, the bhakti poet-saints in every regional language, the Kerala mathematicians and the first Sikh gurus.',
-    glossDeva: 'शङ्करोत्तर वेदान्ताचार्य, प्रत्येक लोकभाषेतले संतकवी, केरळचे गणितज्ञ आणि सिख गुरूंची प्रारंभिक परंपरा.',
+    glossDeva: 'शंकराचार्यांनंतरचे वेदान्ताचे आचार्य, लोकांच्या भाषेत गाणारे संतकवी, केरळचे गणिती आणि शीख धर्माचे पहिले गुरू या काळातले आहेत.',
   },
   {
     id: 'modern',
@@ -53,7 +53,7 @@ const ERAS_META: EraMeta[] = [
     period: 'c. 1800 CE – Present',
     periodDeva: 'इ.स. १८०० – वर्तमान',
     gloss: 'The reformers, mystics, jurists and freedom-fighters who re-read the tradition in the languages of the colonial encounter and the republic.',
-    glossDeva: 'वसाहतकाल आणि प्रजासत्ताकाच्या संदर्भात परंपरेचे पुनर्वाचन करणारे सुधारक, संत, विधिज्ञ आणि स्वातंत्र्यसैनिक.',
+    glossDeva: 'इंग्रजी राजवटीत आणि स्वातंत्र्यानंतर परंपरेकडे नव्या नजरेने पाहणारे सुधारक, संत, कायदेतज्ज्ञ आणि स्वातंत्र्यसैनिक.',
   },
 ];
 
@@ -103,9 +103,9 @@ function PersonCard({
       <div className="person-row">
         <span className="person-seal" aria-hidden>{c.seal}</span>
         <div className="person-id">
-          <span className="person-dates">{lang === 'mr' ? c.datesDeva : c.dates}</span>
+          <span className="person-dates">{c.dates}</span>
           {lang === 'mr' ? (
-            <h4 className="person-name deva-only">{c.deva}</h4>
+            <h4 className="person-name deva-only">{c.name}</h4>
           ) : (
             <>
               <h4 className="person-name">{c.name}</h4>
@@ -116,13 +116,13 @@ function PersonCard({
           )}
           {c.epithet && (
             <div className="person-epithet">
-              {lang === 'mr' ? (c.epithetDeva || c.epithet) : c.epithet}
+              {c.epithet}
             </div>
           )}
         </div>
       </div>
 
-      <div className="person-tradition">{lang === 'mr' ? c.traditionDeva : c.tradition}</div>
+      <div className="person-tradition">{c.tradition}</div>
       <p className="person-blurb">{c.blurb}</p>
 
       <div className="person-works">

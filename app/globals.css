@@ -1096,6 +1096,7 @@ a:hover { color: var(--gold-deep); }
   margin: 1.4rem 0 0.5rem;
 }
 .verse-modal-body h4:first-child { margin-top: 0; }
+.verse-modal-page { font-weight: 600; }
 .verse-modal-body p {
   color: var(--ink-soft);
   line-height: 1.7;
