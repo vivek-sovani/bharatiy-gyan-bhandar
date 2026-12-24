@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
+import TodayCards from '@/components/TodayCards';
 import About from '@/components/About';
 import Introduction from '@/components/Introduction';
 import JourneysRail from '@/components/JourneysRail';
@@ -23,6 +24,7 @@ export default function Home() {
     <>
       <Header />
       <Hero first={MAHAVAKYAS[0]} />
+      <TodayCards />
       <div className="home-preface">
         <About />
         <Introduction />

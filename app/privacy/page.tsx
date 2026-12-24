@@ -6,7 +6,7 @@ import { Footer } from '@/components/Frames';
 import { useLanguage } from '@/lib/LanguageContext';
 
 const CONTACT_EMAIL = 'vivek.sovani@gmail.com';
-const EFFECTIVE_DATE = { en: '21 June 2026', mr: '२१ जून २०२६' };
+const EFFECTIVE_DATE = { en: '24 December 2026', mr: '२४ डिसेंबर २०२६' };
 
 export default function Privacy() {
   const { lang, t } = useLanguage();
@@ -24,7 +24,7 @@ export default function Privacy() {
         },
         {
           h: 'स्थानिक संचयन (Local storage)',
-          p: 'फक्त तुमची थीम व भाषेची निवड तुमच्या उपकरणावर ब्राउझरच्या localStorage मध्ये साठवली जाते. ही माहिती कधीही उपकरणाबाहेर पाठवली जात नाही आणि तुम्ही ब्राउझर डेटा साफ केल्यास ती काढून टाकली जाते.',
+          p: 'तुमच्या निवडी (जसे थीम आणि भाषा), तुम्ही वाचलेली पाने आणि प्रश्नांची उत्तरे फक्त तुमच्या उपकरणावर, ब्राउझरच्या localStorage मध्ये साठवली जातात. ही माहिती कधीही उपकरणाबाहेर पाठवली जात नाही आणि तुम्ही ब्राउझर डेटा साफ केल्यास ती काढून टाकली जाते.',
         },
         {
           h: 'परवानग्या',
@@ -54,7 +54,7 @@ export default function Privacy() {
         },
         {
           h: 'Local storage',
-          p: 'The only data stored is your theme and language preference, saved locally on your device via the browser’s localStorage. It is never sent anywhere and is removed if you clear your browser data.',
+          p: 'Your settings (such as theme and language), the pages you have read and your quiz answers are saved only on your device, in the browser’s localStorage. This is never sent anywhere and is removed if you clear your browser data.',
         },
         {
           h: 'Permissions',
