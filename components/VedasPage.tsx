@@ -30,7 +30,7 @@ const VEDAS_EN: Veda[] = [
     deva: 'ऋग्वेद',
     epithet: 'The veda of praise',
     meta: ['1,028 sūktas', '10 maṇḍalas', '10,552 ṛcas'],
-    summary: 'The oldest surviving stratum of Indic thought — a collection of metrical hymns to the devas, preserved orally with a precision that astonished every philologist who later met it. Its language is older than Pāṇinian Sanskrit; its world is one of fire, dawn, water and the chariot.',
+    summary: 'The oldest surviving Indic text: a collection of metrical hymns to the devas, passed on by memory with remarkable precision. Its language is older than Pāṇinian Sanskrit; its world is one of fire, dawn, water and the chariot.',
     opening: { deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥', trans: 'I praise Agni, household priest of the rite, the divine officiant — the invoker, dispenser of treasures.', cite: 'Ṛgveda · 1.1.1' },
     priests: 'Hotṛ (the recitant)',
     strataDetails: {
@@ -38,9 +38,9 @@ const VEDAS_EN: Veda[] = [
         title: 'Ṛgveda Saṃhitā Recensions (Shakhas)',
         deva: 'ऋग्वेद संहिता - शाखाः',
         details: [
-          'Śākala Saṃhitā — The only fully surviving recension of the Ṛgveda, containing 1,028 hymns organized into 10 Maṇḍalas. It is the global standard for Vedic study.',
+          'Śākala Saṃhitā — The recension of the Ṛgveda taught and recited almost everywhere today, containing 1,028 hymns organized into 10 Maṇḍalas.',
           'Bāṣkala Saṃhitā — A partially surviving recension. It includes additional hymns known as the Valakhilya and Khilani (supplementary scriptures).',
-          'Other Historical Shakhas — Historically, branches like Āśvalāyana, Śāṅkhāyana, and Māṇḍukāyana existed. Their independent Saṃhitās are lost, but their auxiliary ritual texts survive.'
+          'Other Historical Shakhas — Āśvalāyana, Śāṅkhāyana and Māṇḍukāyana are also named. Saṃhitā texts of the first two have been published from manuscripts, and their ritual texts survive.'
         ]
       },
       brahmana: {
@@ -76,7 +76,7 @@ const VEDAS_EN: Veda[] = [
     epithet: 'The veda of liturgy',
     meta: ['Two recensions', 'Śukla & Kṛṣṇa', 'Prose · verse'],
     summary: 'The handbook of the priest who handles the rite — the mantras arranged in the order of their use, with the prose passages (yajus) that direct the offering. It survives in two principal lines: the white (śukla), where mantra and commentary are kept apart, and the black (kṛṣṇa), where they are interleaved.',
-    opening: { deva: 'इषे त्वोर्जे त्वा वायवस्थोपायवस्थ ।', trans: 'For sustenance I take you; for vigour I take you. You are of the winds; you are the goal of the winds.', cite: 'Vājasaneyi Saṃhitā · 1.1' },
+    opening: { deva: 'इषे त्वोर्जे त्वा वायवस्थोपायवस्थ ।', trans: 'For sustenance I take you; for vigour I take you. You are winds; you are those who come near.', cite: 'Vājasaneyi Saṃhitā · 1.1' },
     priests: 'Adhvaryu (the officiant)',
     strataDetails: {
       samhita: {
@@ -87,7 +87,7 @@ const VEDAS_EN: Veda[] = [
           'Vājasaneyi Kāṇva Saṃhitā (Śukla) — Widely practiced in Southern India, featuring minor textual variations and order changes compared to the Madhyandina recension.',
           'Taittirīya Saṃhitā (Kṛṣṇa) — The most prominent recension of Black Yajurveda, widely chanted in South India. It contains both the sacrificial mantras and the prose ritual instructions interleaved together.',
           'Maitrāyaṇī Saṃhitā (Kṛṣṇa) — Consists of 4 books, preserved primarily in parts of Gujarat and Maharashtra.',
-          'Kāṭhaka / Kaṭha Saṃhitā (Kṛṣṇa) — Originally from Kashmir, containing detailed sacrificial prose and verse.',
+          'Kāṭhaka / Kaṭha Saṃhitā (Kṛṣṇa) — Known from Kashmir, containing detailed sacrificial prose and verse.',
           'Kapiṣṭhala-Kaṭha Saṃhitā (Kṛṣṇa) — A rare and fragmented recension closely related to the Katha branch.'
         ]
       },
@@ -95,7 +95,7 @@ const VEDAS_EN: Veda[] = [
         title: 'Yajurvedic Brāhmaṇas',
         deva: 'यजुर्वेद ब्राह्मणाणि',
         details: [
-          'Śatapatha Brāhmaṇa (Śukla) — The Brāhmaṇa of a Hundred Paths. The longest prose work of the Vedic canon, covering rituals, myths, and early science.',
+          'Śatapatha Brāhmaṇa (Śukla) — The Brāhmaṇa of a Hundred Paths. The longest prose work of the Vedic canon, covering rituals and myths.',
           'Taittirīya Brāhmaṇa (Kṛṣṇa) — Explains domestic rituals and the cosmic significance of sacrificial timings.'
         ]
       },
@@ -111,7 +111,7 @@ const VEDAS_EN: Veda[] = [
         title: 'Yajurvedic Upaniṣads',
         deva: 'यजुर्वेद उपनिषदः',
         details: [
-          'Bṛhadāraṇyaka Upaniṣad — The largest and oldest Upanishad, depicting dialogues of sage Yājñavalkya on the unity of Ātman.',
+          'Bṛhadāraṇyaka Upaniṣad — One of the largest and oldest Upanishads, with dialogues of sage Yājñavalkya on the self.',
           'Īśa Upaniṣad — The final chapter of the Śukla Yajurveda Saṃhitā itself; teaches action without attachment.',
           'Taittirīya Upaniṣad — Outlines the five layers (sheaths) of human personality (Koshas).',
           'Kaṭha Upaniṣad — Depicts the dialogue between Naciketas and Death (Yama) about immortality.'
@@ -124,8 +124,8 @@ const VEDAS_EN: Veda[] = [
     title: 'Sāmaveda',
     deva: 'सामवेद',
     epithet: 'The veda of melody',
-    meta: ['1,875 verses', '~95% from Ṛgveda', 'Earliest notation'],
-    summary: 'A collection of Ṛgvedic verses set to chant — the earliest surviving system of musical notation in the world, and the ancestor of every later Indian classical scale. Its notation marks seven svaras, of which our sā re ga ma pa dha ni are the descendants.',
+    meta: ['1,875 verses', '~95% from Ṛgveda', 'Set to melody'],
+    summary: 'Mostly Ṛgvedic verses, set to chant. The songbooks (gāna) mark how each verse is sung, and later writers on music traced the notes of Indian song back to it. Manuals of Vedic recitation name seven notes in its chant.',
     opening: { deva: 'अग्न आ याहि वीतये ।', trans: 'Agni, come for the offering.', cite: 'Sāmaveda · 1.1.1' },
     priests: 'Udgātṛ (the chanter)',
     strataDetails: {
@@ -135,7 +135,7 @@ const VEDAS_EN: Veda[] = [
         details: [
           'Kauthuma Saṃhitā — The most popular and widely studied recension of the Sāmaveda, prevalent in Gujarat, Maharashtra, and parts of Southern India. It divides chants into Purvarcika and Uttararcika.',
           'Rāṇāyanīya Saṃhitā — Prevalent in Karnataka, Maharashtra, and Odisha. It is textually very close to the Kauthuma branch but differs slightly in chanting style and pronunciation.',
-          'Jaiminīya / Talavakāra Saṃhitā — An ancient and highly distinct recension, preserved primarily in Kerala and Tamil Nadu. Its musical notation and chanting system are older and differ significantly from the Kauthuma branch.'
+          'Jaiminīya / Talavakāra Saṃhitā — A distinct recension, preserved primarily in Kerala and Tamil Nadu. Its notation and chanting differ significantly from the Kauthuma branch, and many scholars consider them older.'
         ]
       },
       brahmana: {
@@ -143,7 +143,7 @@ const VEDAS_EN: Veda[] = [
         deva: 'सामवेद ब्राह्मणाणि',
         details: [
           'Pañcaviṃśa Brāhmaṇa — Also called Tāṇḍya, containing 25 books focusing on choral rites and purification ceremonies.',
-          'Ṣaḍviṃśa Brāhmaṇa — Details extra rituals and astrological remedies for unfavorable omens.',
+          'Ṣaḍviṃśa Brāhmaṇa — Details extra rituals and rites of appeasement for unfavorable omens.',
           'Jaiminīya Brāhmaṇa — A vast collection of legends and instructions on chants.'
         ]
       },
@@ -171,7 +171,7 @@ const VEDAS_EN: Veda[] = [
     deva: 'अथर्ववेद',
     epithet: 'The veda of the householder',
     meta: ['730 hymns', '20 kāṇḍas', 'Domestic · medical'],
-    summary: 'Long the most contested of the four — the “fourth Veda” admitted late into the canon, but in fact the oldest record we have of Indic medical, botanical and apotropaic knowledge. Every later āyurvedic tradition descends from it.',
+    summary: 'Long the most contested of the four, the “fourth Veda” was accepted later than the others. It holds some of the earliest Indic charms for healing, protection and home life, along with hymns on the earth, time and breath. Later āyurvedic authors claimed a special link with it.',
     opening: { deva: 'ये त्रिषप्ताः परियन्ति विश्वा रूपाणि बिभ्रतः ।', trans: 'They who, three-times-seven, encompass all forms — may the lord of speech place their powers in me today.', cite: 'Atharvaveda · 1.1.1' },
     priests: 'Brahman (the overseer)',
     strataDetails: {
@@ -202,7 +202,7 @@ const VEDAS_EN: Veda[] = [
         deva: 'अथर्ववेद उपनिषदः',
         details: [
           'Muṇḍaka Upaniṣad — Distinguishes higher from lower knowledge and contains the motto "Satyameva Jayate" (Truth alone triumphs).',
-          'Māṇḍūkya Upaniṣad — Shortest major Upanishad (12 verses); maps out the four states of consciousness (waking, dreaming, sleeping, Turīya).',
+          'Māṇḍūkya Upaniṣad — Shortest major Upanishad (12 passages); maps out the four states of consciousness (waking, dreaming, sleeping, Turīya).',
           'Praśna Upaniṣad — Six questions asked by seekers about creation, breath, and the cosmic self.'
         ]
       }
@@ -217,41 +217,41 @@ const VEDAS_MR: Veda[] = [
     deva: 'ऋग्वेद',
     epithet: 'स्तुतीचा वेद',
     meta: ['१,०२८ सूक्ते', '१० मंडळे', '१०,५५२ ऋचा'],
-    summary: 'भारतीय विचारसरणीचा सर्वात जुना थर — देवदेवतांच्या स्तुतीपर मंत्रांचे संकलन, जे तोंडपाठ करून हजारो वर्षे अचूकपणे टिकवून ठेवले गेले. याची भाषा पाणिनीय संस्कृतापेक्षा जुनी आहे; त्याचे जग यज्ञ, उषा, जल आणि रथाचे आहे.',
-    opening: { deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥', trans: 'मी अग्नीची स्तुती करतो, जो यज्ञाचा मुख्य पुरोहित, देव आणि ऋत्विज आहे — जो मंत्रांचे पठण करणारा आणि रत्नांना धारण करणारा आहे.', cite: 'ऋग्वेद · १.१.१' },
+    summary: 'हा भारतातील सर्वांत जुना उपलब्ध ग्रंथ आहे. देवतांची स्तुती करणारी ही सूक्ते पिढ्यान्‌पिढ्या तोंडपाठ करून अचूक जपली गेली. याची भाषा पाणिनीच्या संस्कृतपेक्षा जुनी आहे. अग्नी, उषा, पाणी आणि रथ यांचे जग त्यात दिसते.',
+    opening: { deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥', trans: 'मी अग्नीची स्तुती करतो. तो यज्ञाचा पुरोहित आहे, देव आहे आणि ऋत्विज आहे. तोच देवांना बोलावतो आणि उत्तम धन देतो.', cite: 'ऋग्वेद · १.१.१' },
     priests: 'होता (मंत्र पठण करणारा)',
     strataDetails: {
       samhita: {
-        title: 'ऋग्वेद संहिता - शाखा (recensions)',
+        title: 'ऋग्वेद संहितेच्या शाखा',
         deva: 'ऋग्वेद संहिता - शाखाः',
         details: [
-          'शाकल संहिता — ऋग्वेदाची एकमेव पूर्णपणे उपलब्ध असलेली शाखा. यात १० मंडळांमध्ये १,०२८ सूक्ते आहेत. हा वेदांच्या अभ्यासाचा मुख्य वैश्विक स्रोत आहे.',
-          'बाष्कल संहिता — अंशतः उपलब्ध असलेली शाखा. यात मुख्य संहितेव्यतिरिक्त \'खिलानि\' (पूरक सूक्ते) नावाचे अतिरिक्त मंत्र समाविष्ट आहेत.',
-          'इतर ऐतिहासिक शाखा — पूर्वी आश्वलायन, शाङ्खायन, आणि माण्डूकायन या शाखा अस्तित्वात होत्या. सध्या त्यांच्या संहितेचे मूळ स्वरूप उपलब्ध नाही, परंतु पूरक विधी ग्रंथ शिल्लक आहेत.'
+          'शाकल संहिता: आज जवळजवळ सर्वत्र ऋग्वेदाची हीच शाखा शिकवतात. तिच्या १० मंडळांत १,०२८ सूक्ते आहेत.',
+          'बाष्कल संहिता: ही शाखा अंशतः उपलब्ध आहे. तिच्यात खिलसूक्ते, म्हणजे पुरवणीची सूक्तेही होती.',
+          'इतर शाखा: आश्वलायन, शांखायन आणि मांडूकायन या शाखांचीही नावे मिळतात. पहिल्या दोन शाखांच्या संहिता हस्तलिखितांवरून छापल्या आहेत, आणि त्यांचे विधिग्रंथही उपलब्ध आहेत.'
         ]
       },
       brahmana: {
         title: 'ऋग्वेदातील ब्राह्मण ग्रंथ',
         deva: 'ऋग्वेद ब्राह्मणाणि',
         details: [
-          'ऐतरेय ब्राह्मण — ४० अध्यायांचे संकलन. यात सोमयज्ञ आणि राजांच्या राज्याभिषेक विधींचे (राजसूय) सविस्तर वर्णन आहे.',
-          'कौषीतकी ब्राह्मण — ३० अध्यायांचे संकलन. यात दैनिक अग्नीहोत्र आणि हंगामी यज्ञांच्या विधींची माहिती दिली आहे.'
+          'ऐतरेय ब्राह्मण: याचे ४० अध्याय आहेत. सोमयज्ञ आणि राजाचा राजसूय अभिषेक यांचे त्यात सविस्तर वर्णन आहे.',
+          'कौषीतकी ब्राह्मण: याचे ३० अध्याय आहेत. रोजचे अग्निहोत्र आणि ऋतूंप्रमाणे होणारे यज्ञ यांची माहिती त्यात मिळते.'
         ]
       },
       aranyaka: {
         title: 'ऋग्वेदातील आरण्यक ग्रंथ',
         deva: 'ऋग्वेद आरण्यकानि',
         details: [
-          'ऐतरेय आरण्यक — ५ भाग. यात विधींचे प्रतीकात्मक स्पष्टीकरण आणि प्राणवायूच्या महत्त्वाबद्दलचे चिंतन समाविष्ट आहे.',
-          'कौषीतकी आरण्यक — १५ अध्याय. यात अंतर्गत यज्ञ आणि साधनेचे रहस्य सांगितले आहे.'
+          'ऐतरेय आरण्यक: याचे ५ भाग आहेत. विधींमागचा अर्थ आणि प्राणाचे महत्त्व त्यात सांगितले आहे.',
+          'कौषीतकी आरण्यक: याचे १५ अध्याय आहेत. मनातल्या मनात करायच्या यज्ञाविषयी ते सांगते.'
         ]
       },
       upanishad: {
         title: 'ऋग्वेदातील उपनिषदे',
         deva: 'ऋग्वेद उपनिषदः',
         details: [
-          'ऐतरेय उपनिषद् — विश्वाच्या निर्मितीचा अभ्यास आणि प्रसिद्ध महावाक्य "प्रज्ञानं ब्रह्म" (ज्ञान हेच परब्रह्म) यातच आहे.',
-          'कौषीतकी उपनिषद् — मृत्यूत्तर आत्म्याचा प्रवास आणि प्राण व चेतना यांच्यातील एकतेचे विवेचन.'
+          'ऐतरेय उपनिषद: विश्व कसे निर्माण झाले, हे यात सांगितले आहे. ‘प्रज्ञानं ब्रह्म’ (जाणीव हेच ब्रह्म) हे महावाक्य यातच आहे.',
+          'कौषीतकी उपनिषद: मृत्यूनंतर आत्मा कुठे जातो आणि प्राणाचा जाणिवेशी काय संबंध आहे, याची चर्चा यात आहे.'
         ]
       }
     }
@@ -260,48 +260,48 @@ const VEDAS_MR: Veda[] = [
     id: 'yajur',
     title: 'यजुर्वेद',
     deva: 'यजुर्वेद',
-    epithet: 'विधी आणि यज्ञाचा वेद',
-    meta: ['दोन शाखा', 'शुक्ल आणि कृष्ण', 'गद्य आणि पद्य'],
-    summary: 'यज्ञ करणाऱ्या पुरोहितांची नियमावली — मंत्रांची मांडणी विधींच्या क्रमानुसार केली आहे. याचे दोन मुख्य भाग आहेत: शुक्ल यजुर्वेद (जिथे मंत्र आणि भाष्य वेगळे आहेत) आणि कृष्ण यजुर्वेद (जिथे ते एकत्र आहेत).',
-    opening: { deva: 'इषे त्वोर्जे त्वा वायवस्थोपायवस्थ ।', trans: 'अन्नासाठी मी तुला स्वीकारतो; उर्जेसाठी मी तुला स्वीकारतो. तुम्ही वायू आहात; तुम्ही वायूचे ध्येय आहात.', cite: 'वाजसनेयी संहिता · १.१' },
+    epithet: 'यज्ञविधींचा वेद',
+    meta: ['दोन परंपरा', 'शुक्ल आणि कृष्ण', 'गद्य आणि पद्य'],
+    summary: 'यज्ञात प्रत्यक्ष काम करणाऱ्या पुरोहितासाठी हा वेद आहे. विधी ज्या क्रमाने होतात, त्याच क्रमाने मंत्र दिले आहेत. शुक्ल यजुर्वेदात मंत्र आणि त्यांचे स्पष्टीकरण वेगळे ठेवले आहे. कृष्ण यजुर्वेदात ते एकमेकांत मिसळलेले आहे.',
+    opening: { deva: 'इषे त्वोर्जे त्वा वायवस्थोपायवस्थ ।', trans: 'मी तुला अन्नासाठी घेतो, मी तुला बळासाठी घेतो. तुम्ही वारे आहात, तुम्ही जवळ येणारे आहात.', cite: 'वाजसनेयी संहिता · १.१' },
     priests: 'अध्वर्यू (विधी करणारा पुरोहित)',
     strataDetails: {
       samhita: {
-        title: 'यजुर्वेद संहिता - शाखा (recensions)',
+        title: 'यजुर्वेद संहितेच्या शाखा',
         deva: 'यजुर्वेद संहिता - शाखाः',
         details: [
-          'वाजसनेयी माध्यन्दिन संहिता (शुक्ल) — उत्तर आणि मध्य भारतात सर्वाधिक प्रचलित असलेली शुक्ल यजुर्वेदाची शाखा, ज्यामध्ये ४० अध्याय आहेत.',
-          'वाजसनेयी काण्व संहिता (शुक्ल) — प्रामुख्याने दक्षिण भारतात (कर्नाटक, तमिळनाडू, आंध्र) गायली जाणारी शाखा.',
-          'तैत्तिरीय संहिता (कृष्ण) — कृष्ण यजुर्वेदाची सर्वात मोठी आणि लोकप्रिय शाखा, जी दक्षिण भारतात मोठ्या प्रमाणावर अभ्यासली जाते. यात मंत्र आणि गद्य विधी एकत्र आहेत.',
-          'मैत्रायणी संहिता (कृष्ण) — ४ प्रमुख भागांमध्ये विभागलेली, प्रामुख्याने गुजरात आणि महाराष्ट्रातील काही भागात जतन केलेली शाखा.',
-          'काठक / कठ संहिता (कृष्ण) — काश्मीरमध्ये उगम पावलेली, यज्ञ विधी आणि मंत्रांची वैशिष्ट्यपूर्ण मांडणी असणारी शाखा.',
-          'कपिष्ठल-कठ संहिता (कृष्ण) — अत्यंत दुर्मिळ आणि केवळ काही खंडांमध्ये उपलब्ध असलेली कृष्ण यजुर्वेदाची शाखा.'
+          'वाजसनेयी माध्यंदिन संहिता (शुक्ल): उत्तर आणि मध्य भारतात ही शाखा सर्वाधिक प्रचलित आहे. तिचे ४० अध्याय आहेत.',
+          'वाजसनेयी काण्व संहिता (शुक्ल): ही शाखा मुख्यतः दक्षिण भारतात म्हटली जाते.',
+          'तैत्तिरीय संहिता (कृष्ण): दक्षिण भारतात ही शाखा मोठ्या प्रमाणावर शिकतात. तिच्यात मंत्र आणि गद्य स्पष्टीकरण एकत्र आहे.',
+          'मैत्रायणी संहिता (कृष्ण): या संहितेचे ४ भाग आहेत. गुजरात आणि महाराष्ट्राच्या काही भागांत ती जपली गेली आहे.',
+          'काठक / कठ संहिता (कृष्ण): ही शाखा काश्मीरमध्ये प्रचलित होती. यज्ञाविषयीचे गद्य आणि मंत्र तिच्यात सविस्तर आहेत.',
+          'कपिष्ठल-कठ संहिता (कृष्ण): ही शाखा दुर्मिळ आहे. तिचे काही भागच उपलब्ध आहेत.'
         ]
       },
       brahmana: {
         title: 'यजुर्वेदातील ब्राह्मण ग्रंथ',
         deva: 'यजुर्वेद ब्राह्मणाणि',
         details: [
-          'शतपथ ब्राह्मण (शुक्ल) — १०० अध्यायांचा सर्वात मोठा ब्राह्मण ग्रंथ. यात यज्ञशास्त्र, खगोलशास्त्र आणि अनेक पौराणिक कथा आहेत.',
-          'तैत्तिरीय ब्राह्मण (कृष्ण) — घरगुती यज्ञ विधी आणि यज्ञाच्या वेळेचे खगोलशास्त्रीय महत्त्व यावर मार्गदर्शन.'
+          'शतपथ ब्राह्मण (शुक्ल): हा १०० अध्यायांचा सर्वांत मोठा ब्राह्मण ग्रंथ आहे. यज्ञविधी आणि अनेक जुन्या कथा त्यात आहेत.',
+          'तैत्तिरीय ब्राह्मण (कृष्ण): यज्ञविधी आणि त्यांसाठी योग्य वेळ कशी ठरवावी, हे यात सांगितले आहे.'
         ]
       },
       aranyaka: {
         title: 'यजुर्वेदातील आरण्यक ग्रंथ',
         deva: 'यजुर्वेद आरण्यकानि',
         details: [
-          'बृहदारण्यक (शुक्ल) — शतपथ ब्राह्मणाच्या शेवटचा भाग जो कर्माकडून ज्ञानाकडे नेतो.',
-          'तैत्तिरीय आरण्यक (कृष्ण) — १० अध्यायांचे चिंतन, ज्यामध्ये महानारायण सूक्ताचा समावेश आहे.'
+          'बृहदारण्यक (शुक्ल): हा शतपथ ब्राह्मणाचा शेवटचा भाग आहे. तो विधीकडून ज्ञानाकडे वळतो.',
+          'तैत्तिरीय आरण्यक (कृष्ण): याचे १० भाग आहेत. त्यातला शेवटचा भाग म्हणजे महानारायण उपनिषद.'
         ]
       },
       upanishad: {
         title: 'यजुर्वेदातील उपनिषदे',
         deva: 'यजुर्वेद उपनिषदः',
         details: [
-          'बृहदारण्यक उपनिषद् — उपनिषदांमधील सर्वात मोठे उपनिषद, यात याज्ञवल्क्य ऋषींचे महान तत्त्वज्ञान संवाद आहेत.',
-          'ईश उपनिषद् — थेट यजुर्वेद संहितेचा शेवटचा (४० वा) अध्याय; निष्काम कर्म आणि आत्मज्ञानाचा मेळ.',
-          'तैत्तिरीय उपनिषद् — मानवी शरीराचे ५ स्तर (पंचकोष सिद्धांत) आणि दीक्षान्त उपदेश.',
-          'कठ उपनिषद् — नचिकेत आणि यमराज यांच्यातील प्रसिद्ध संवाद, ज्यामध्ये मृत्यूचे रहस्य उलगडले आहे.'
+          'बृहदारण्यक उपनिषद: हे सर्वांत मोठ्या आणि जुन्या उपनिषदांपैकी एक आहे. याज्ञवल्क्यांचे आत्म्याविषयीचे संवाद यात आहेत.',
+          'ईश उपनिषद: हा यजुर्वेद संहितेचाच चाळिसावा, म्हणजे शेवटचा अध्याय आहे. फळाची आसक्ती न ठेवता कर्म करावे, असे तो सांगतो.',
+          'तैत्तिरीय उपनिषद: माणसाच्या अस्तित्वाचे पाच थर, म्हणजे पंचकोश, यात सांगितले आहेत. शिक्षण संपवणाऱ्या शिष्याला गुरूंनी केलेला उपदेशही यात आहे.',
+          'कठ उपनिषद: नचिकेत आणि यम यांचा मृत्यूविषयीचा प्रसिद्ध संवाद यात आहे.'
         ]
       }
     }
@@ -311,43 +311,43 @@ const VEDAS_MR: Veda[] = [
     title: 'सामवेद',
     deva: 'सामवेद',
     epithet: 'संगीताचा वेद',
-    meta: ['१,८७५ श्लोक', '९५% ऋग्वेदातून', 'जगातील पहिली स्वर पद्धत'],
-    summary: 'ऋग्वेदातील मंत्रांना स्वरबद्ध करून गाण्याची कला — जगातील सर्वात जुनी संगीत स्वर पद्धती. भारतीय शास्त्रीय संगीताचे सा, रे, ग, म हे स्वर याच वेदातून आले आहेत.',
-    opening: { deva: 'अग्न आ याहि वीतये ।', trans: 'हे अग्नी, यज्ञातील भाग स्वीकारण्यासाठी या.', cite: 'सामवेद · १.१.१' },
+    meta: ['१,८७५ मंत्र', 'सुमारे ९५% ऋग्वेदातून', 'गाण्यासाठी बांधलेले'],
+    summary: 'या वेदातील बहुतेक ऋचा ऋग्वेदातल्या आहेत, पण इथे त्या गाण्यासाठी बांधल्या आहेत. कोणती ऋचा कशी गायची, हे गानग्रंथांत दिले आहे. भारतीय संगीताचे स्वर सामगानातून आले, असे परंपरा मानते.',
+    opening: { deva: 'अग्न आ याहि वीतये ।', trans: 'हे अग्नी, हवी स्वीकारण्यासाठी ये.', cite: 'सामवेद · १.१.१' },
     priests: 'उद्गाता (गायन करणारा पुरोहित)',
     strataDetails: {
       samhita: {
-        title: 'सामवेद संहिता - शाखा (recensions)',
+        title: 'सामवेद संहितेच्या शाखा',
         deva: 'सामवेद संहिता - शाखाः',
         details: [
-          'कौथुम संहिता — सामवेदाची सर्वाधिक प्रचलित शाखा, जी गुजरात, महाराष्ट्र आणि दक्षिण भारतात गायली जाते. यात पूर्वार्चिक आणि उत्तरार्चिक अशी दोन मुख्य विभाजने आहेत.',
-          'राणायनीय संहिता — कर्नाटक, महाराष्ट्र आणि ओडिशामध्ये आढळणारी शाखा. ही कौथुम शाखेशी मिळतीजुळती आहे, परंतु गायन पद्धतीत आणि स्वरांच्या उच्चारात किंचित फरक आहे.',
-          'जैमिनीय / तलवकार संहिता — सामवेदाची अत्यंत प्राचीन आणि वैशिष्ट्यपूर्ण शाखा, जी प्रामुख्याने वनांमध्ये आणि ऋषींच्या पारंपरिक आश्रमांमध्ये संगीत स्वरांच्या आधारे केरळ व तमिळनाडूत जतन केली गेली आहे.'
+          'कौथुम संहिता: ही सामवेदाची सर्वाधिक प्रचलित शाखा आहे. गुजरात, महाराष्ट्र आणि दक्षिण भारतात ती गातात. तिचे पूर्वार्चिक आणि उत्तरार्चिक असे दोन भाग आहेत.',
+          'राणायनीय संहिता: ही शाखा कर्नाटक, महाराष्ट्र आणि ओडिशात आढळते. ती कौथुम शाखेसारखीच आहे, पण गाण्याच्या पद्धतीत आणि उच्चारात थोडा फरक आहे.',
+          'जैमिनीय / तलवकार संहिता: ही शाखा केरळ आणि तमिळनाडूत जपली गेली आहे. तिची गाण्याची पद्धत वेगळी आहे, आणि अनेक अभ्यासक ती अधिक जुनी मानतात.'
         ]
       },
       brahmana: {
         title: 'सामवेदातील ब्राह्मण ग्रंथ',
         deva: 'सामवेद ब्राह्मणाणि',
         details: [
-          'पञ्चविंश ब्राह्मण (ताण्ड्य) — २५ भाग. यात यज्ञविधींचे प्रायश्चित्त आणि शुध्दीकरण विधी दिले आहेत.',
-          'षड्विंश ब्राह्मण — अतिरिक्त यज्ञ आणि वाईट ग्रहांच्या शांतीचे विधी.',
-          'जैमिनीय ब्राह्मण — ऋषींच्या कथा आणि साम गायनाच्या विविध पद्धतींचे संकलन.'
+          'पंचविंश ब्राह्मण (तांड्य): याचे २५ अध्याय आहेत. सामगानाचे विधी आणि शुद्धीचे विधी त्यात दिले आहेत.',
+          'षड्विंश ब्राह्मण: काही जादा यज्ञ आणि अपशकुनांसाठी करायचे शांतिविधी यात आहेत.',
+          'जैमिनीय ब्राह्मण: ऋषींच्या अनेक कथा आणि सामगानाविषयीची माहिती यात एकत्र मिळते.'
         ]
       },
       aranyaka: {
         title: 'सामवेदातील आरण्यक ग्रंथ',
         deva: 'सामवेद आरण्यकानि',
         details: [
-          'छान्दोग्य आरण्यक — ॐ (प्रणव) अक्षराच्या गूढ चिंतनाचा समावेश.',
-          'तलवकार आरण्यक — संगीत आणि निसर्गाचे आध्यात्मिक ऐक्य स्पष्ट करणारा अभ्यास.'
+          'छान्दोग्य आरण्यक: ॐ या अक्षराचे ध्यान कसे करावे, हे यात सांगितले आहे.',
+          'तलवकार आरण्यक: नाद, श्वास आणि विश्व यांचा एकमेकांशी असलेला संबंध यात सांगितला आहे.'
         ]
       },
       upanishad: {
         title: 'सामवेदातील उपनिषदे',
         deva: 'सामवेद उपनिषदः',
         details: [
-          'छान्दोग्य उपनिषद् — सर्वात प्राचीन उपनिषदांपैकी एक, यात "तत्त्वमसि" (ते तूच आहेस) या महावाक्याचा उगम आहे.',
-          'केनोपनिषद् — बुद्धी आणि इंद्रियांच्या मागे असणाऱ्या सुप्त दिव्य शक्तीचा शोध.'
+          'छान्दोग्य उपनिषद: हे सर्वांत जुन्या उपनिषदांपैकी एक आहे. ‘तत्त्वमसि’ (ते तूच आहेस) हे महावाक्य यातच येते.',
+          'केनोपनिषद: मन आणि इंद्रिये कोणाच्या शक्तीने चालतात, हा प्रश्न यात विचारला आहे.'
         ]
       }
     }
@@ -357,40 +357,40 @@ const VEDAS_MR: Veda[] = [
     title: 'अथर्ववेद',
     deva: 'अथर्ववेद',
     epithet: 'गृहस्थाचा वेद',
-    meta: ['७३० सूक्ते', '२० कांडे', 'गृहस्थ व औषधी नियम'],
-    summary: 'कौटुंबिक आयुष्य, औषधे आणि उपचारांचा वेद. वेदांमध्ये याचा उशिरा समावेश झाला असला तरी, प्राचीन वैद्यकीय विज्ञानाचा (आयुर्वेद) हाच मुख्य पाया आहे.',
-    opening: { deva: 'ये त्रिषप्ताः परियन्ति विश्वा रूपाणि बिभ्रतः ।', trans: 'जे तीन-गुणिले-सात, सर्व रूपांमध्ये पसरलेले आहेत — त्या वाक्पतीने (वाणीच्या देवाने) आज त्यांची शक्ती माझ्या मनात स्थापित करावी.', cite: 'अथर्ववेद · १.१.१' },
-    priests: 'ब्रह्मा (यज्ञाचा मुख्य रक्षक)',
+    meta: ['७३० सूक्ते', '२० कांडे', 'घर आणि आरोग्य'],
+    summary: 'घर, आरोग्य आणि संरक्षण यांसाठीचे अनेक मंत्र या वेदात आहेत. पृथ्वी, काळ आणि प्राण यांच्यावरची सूक्तेही आहेत. वेदांमध्ये त्याला इतर तिघांनंतर स्थान मिळाले. पुढे आयुर्वेदाच्या ग्रंथकारांनी आपले नाते याच वेदाशी जोडले.',
+    opening: { deva: 'ये त्रिषप्ताः परियन्ति विश्वा रूपाणि बिभ्रतः ।', trans: 'एकवीस शक्ती सगळी रूपे धारण करून सर्वत्र फिरतात. वाणीच्या देवाने त्यांचे बळ आज माझ्यात ठेवावे.', cite: 'अथर्ववेद · १.१.१' },
+    priests: 'ब्रह्मा (यज्ञावर देखरेख करणारा)',
     strataDetails: {
       samhita: {
-        title: 'अथर्ववेद संहिता - शाखा (recensions)',
+        title: 'अथर्ववेद संहितेच्या शाखा',
         deva: 'अथर्ववेद संहिता - शाखाः',
         details: [
-          'शौनकीय संहिता — अथर्ववेदाची मानक आणि सर्वाधिक लोकप्रिय शाखा. यामध्ये २० कांडे आणि ७३० सूक्ते असून ती संपूर्ण भारतात अभ्यासली जाते.',
-          'पैप्पलाद संहिता — शौनकीय शाखेपेक्षा अधिक प्राचीन मानली जाणारी शाखा. हिचा शोध काश्मीरमध्ये लागला आणि सध्या ओडिशामधील काही वेदपाठशाळांमध्ये ती जतन केली गेली आहे.'
+          'शौनकीय संहिता: ही अथर्ववेदाची सर्वाधिक प्रचलित शाखा आहे. तिच्या २० कांडांत ७३० सूक्ते आहेत.',
+          'पैप्पलाद संहिता: अनेक अभ्यासक ही शाखा अधिक जुनी मानतात. तिचे एक हस्तलिखित काश्मीरमध्ये सापडले. ओडिशात ही परंपरा आजही जपली जाते.'
         ]
       },
       brahmana: {
         title: 'अथर्ववेदातील ब्राह्मण ग्रंथ',
         deva: 'अथर्ववेद ब्राह्मणम्',
         details: [
-          'गोपथ ब्राह्मण — अथर्ववेदाचा एकमेव उपलब्ध ब्राह्मण ग्रंथ. यात यज्ञाच्या संरक्षणाची जबाबदारी असणाऱ्या "ब्रह्मा" पुरोहिताचे कार्य स्पष्ट केले आहे.'
+          'गोपथ ब्राह्मण: अथर्ववेदाचा हा एकच ब्राह्मण ग्रंथ उपलब्ध आहे. यज्ञावर देखरेख करणाऱ्या ब्रह्मा या पुरोहिताचे काम त्यात सांगितले आहे.'
         ]
       },
       aranyaka: {
         title: 'अथर्ववेदातील आरण्यक ग्रंथ',
         deva: 'अथर्ववेद आरण्यकम्',
         details: [
-          'काहीही नाही — अथर्ववेदाचा कोणताही आरण्यक ग्रंथ उपलब्ध नाही. गोपथ ब्राह्मणातून थेट उपनिषदात तत्त्वज्ञान संक्रमित होते.'
+          'अथर्ववेदाचा स्वतंत्र आरण्यक ग्रंथ उपलब्ध नाही. गोपथ ब्राह्मणानंतर थेट उपनिषदे येतात.'
         ]
       },
       upanishad: {
         title: 'अथर्ववेदातील उपनिषदे',
         deva: 'अथर्ववेद उपनिषदः',
         details: [
-          'मुण्डक उपनिषद् — विद्या आणि अविद्या यातील फरक आणि देशाचे बोधवाक्य "सत्यमेव जयते" (सत्याचाच विजय होतो) चा उगम.',
-          'माण्डूक्य उपनिषद् — अवघ्या १२ श्लोकांचे उपनिषद्, यात मानवी चेतनेच्या ४ अवस्था (जागृती, स्वप्न, सुषुप्ती, तुरीय) स्पष्ट केल्या आहेत.',
-          'प्रश्न उपनिषद् — सृष्टी, प्राण आणि आत्म्याबद्दल सहा जिज्ञासूंनी पिप्पलाद ऋषींना विचारलेले सहा प्रश्न.'
+          'मुंडक उपनिषद: परा आणि अपरा, म्हणजे श्रेष्ठ आणि सामान्य विद्येतला फरक यात सांगितला आहे. ‘सत्यमेव जयते’ हे भारताचे बोधवाक्य यातूनच घेतले आहे.',
+          'मांडूक्य उपनिषद: यात फक्त १२ मंत्र आहेत. जागेपण, स्वप्न, गाढ झोप आणि तुरीय या चार अवस्था ते समजावते.',
+          'प्रश्न उपनिषद: सहा जिज्ञासूंनी पिप्पलाद ऋषींना सृष्टी, प्राण आणि आत्मा यांविषयी विचारलेले सहा प्रश्न यात आहेत.'
         ]
       }
     }
@@ -440,7 +440,7 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       region: 'Prevalent throughout India',
       regionDeva: 'संपूर्ण भारतात',
       desc: 'The standard, widely chanted recension of the Rigveda. Features the unique oral preservation with exact pitch accents (Udātta, Anudātta, Svarita).',
-      descDeva: 'ऋग्वेदाची सर्वात लोकप्रिय व सध्या उपलब्ध असणारी एकमेव संपूर्ण शाखा. स्वरचिन्हांसह (उदात्त, अनुदात्त, स्वरित) पठणाची अचूक मौखिक परंपरा यात जतन केली आहे.'
+      descDeva: 'आज ऋग्वेदाची हीच शाखा जवळजवळ सर्वत्र शिकतात आणि म्हणतात. उदात्त, अनुदात्त आणि स्वरित हे स्वर सांभाळून ती तोंडपाठ जपली गेली आहे.'
     },
     {
       name: 'Bāṣkala Saṃhitā',
@@ -448,35 +448,35 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
       structure: '10 Maṇḍalas, 1,025 Sūktas, includes Khilani/Valakhilya',
-      structureDeva: '१० मंडळे, १,०२५ सूक्ते, खिलसूक्ते समाविष्ट',
+      structureDeva: '१० मंडळे, १,०२५ सूक्ते, शिवाय खिलसूक्ते',
       region: 'Historically North & West India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या उत्तर व पश्चिम भारत',
+      regionDeva: 'पूर्वी उत्तर व पश्चिम भारतात',
       desc: 'Preserves 8 additional hymns (Vālakhilya) and other supplementary texts. Closely related to the Shakala tradition but with small textual differences.',
-      descDeva: 'शाकल शाखेसारखीच पण यात अतिरिक्त \'खिलानि\' (पूरक सूक्ते) व ८ अतिरिक्त वालखिल्य सूक्ते आढळतात. काही हस्तलिखितांमध्ये ही शाखा अंशतः टिकून राहिली आहे.'
+      descDeva: 'ही शाखा शाकल शाखेसारखीच आहे, पण शब्दांत थोडा फरक आहे. तिच्यात ८ वालखिल्य सूक्ते आणि खिले, म्हणजे पुरवणीची सूक्ते जास्त आहेत. तिचा काही भागच आज टिकून आहे.'
     },
     {
       name: 'Āśvalāyana Saṃhitā',
       deva: 'आश्वलायन संहिता',
-      status: 'Lost Saṃhitā (Ritual texts extant)',
-      statusDeva: 'संहिता लुप्त (विधी ग्रंथ उपलब्ध)',
-      structure: 'Auxiliary ritual works (Shrauta & Grihya Sutras) survive',
-      structureDeva: 'विधी सूत्रे आणि श्रौत सूत्रे उपलब्ध',
+      status: 'Rare Saṃhitā (Ritual texts extant)',
+      statusDeva: 'दुर्मिळ संहिता (विधिग्रंथ उपलब्ध)',
+      structure: 'Shrauta & Grihya Sutras survive; Saṃhitā published from manuscripts',
+      structureDeva: 'श्रौतसूत्र आणि गृह्यसूत्र उपलब्ध, संहिता हस्तलिखितांवरून प्रकाशित',
       region: 'Historically popular in Maharashtra & South India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या महाराष्ट्र व दक्षिण भारत',
-      desc: 'The independent Samhita is lost, but the ritual manuals (Sutras) written by sage Ashvalayana (disciple of Shaunaka) are the primary authority for Rigvedic rites in many parts of India.',
-      descDeva: 'मूळ संहिता लुप्त झाली आहे, परंतु शौनकांचे शिष्य आश्वलायन ऋषींनी लिहिलेले आश्वलायन श्रौत व गृह्य सूत्र ग्रंथ उपलब्ध आहेत. महाराष्ट्रात ऋग्वेदी ब्राह्मणांचे बहुतांश विधी याच शाखेनुसार होतात.'
+      regionDeva: 'पूर्वी महाराष्ट्र व दक्षिण भारतात',
+      desc: 'The Samhita is no longer recited as a separate branch, though an edition from manuscripts appeared in 2009. The Shrauta and Grihya Sutras of Ashvalayana, traditionally a disciple of Shaunaka, remain a main authority for Rigvedic rites in many parts of India.',
+      descDeva: 'या शाखेची संहिता आता वेगळी म्हटली जात नाही, पण २००९ मध्ये ती हस्तलिखितांवरून प्रकाशित झाली. आश्वलायन हे शौनकांचे शिष्य होते, असे परंपरा सांगते. महाराष्ट्रातले अनेक ऋग्वेदी विधी त्यांच्या सूत्रांप्रमाणे होतात.'
     },
     {
       name: 'Śāṅkhāyana / Kauṣītaki',
       deva: 'शाङ्खायन / कौषीतकी',
-      status: 'Lost Saṃhitā (Brahmana & Upanishad extant)',
-      statusDeva: 'संहिता लुप्त (ब्राह्मण व उपनिषद उपलब्ध)',
+      status: 'Rare Saṃhitā (Brahmana & Upanishad extant)',
+      statusDeva: 'दुर्मिळ संहिता (ब्राह्मण व उपनिषद उपलब्ध)',
       structure: 'Shrauta/Grihya Sutras, Brahmana, Aranyaka, and Upanishad survive',
       structureDeva: 'ब्राह्मण, आरण्यक, उपनिषद आणि सूत्रे उपलब्ध',
       region: 'Historically Gujarat & Rajasthan',
-      regionDeva: 'ऐतिहासिकदृष्ट्या गुजरात व राजस्थान',
-      desc: 'While the main mantra collection is lost, its Brahmana, Aranyaka, and Upanishad are fully preserved and form an important intellectual lineage of Rigvedic ritualism.',
-      descDeva: 'मूळ मंत्रसंग्रह अनुपलब्ध असला तरी या शाखेचे कौषीतकी ब्राह्मण, आरण्यक, उपनिषद आणि शाङ्खायन विधीसूत्रे पूर्णपणे सुरक्षित आहेत. ही शाखा आंतरिक साधनेवर भर देते.'
+      regionDeva: 'पूर्वी गुजरात व राजस्थानात',
+      desc: 'Its Saṃhitā is rare and has been published from manuscripts. Its Brahmana, Aranyaka, and Upanishad are fully preserved and form an important lineage of Rigvedic ritual and thought.',
+      descDeva: 'या शाखेची संहिता दुर्मिळ आहे, आणि ती हस्तलिखितांवरून प्रकाशित झाली आहे. कौषीतकी ब्राह्मण, आरण्यक, उपनिषद आणि शांखायन सूत्रे मात्र पूर्ण उपलब्ध आहेत.'
     },
     {
       name: 'Māṇḍukāyana',
@@ -484,11 +484,11 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       status: 'Lost',
       statusDeva: 'पूर्णपणे लुप्त',
       structure: 'None surviving',
-      structureDeva: 'सध्या कोणताही ग्रंथ उपलब्ध नाही',
-      region: 'Historically Northern India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या उत्तर भारत',
-      desc: 'Mentioned by ancient grammarians and lexicographers like Shaunaka in the Rigveda Pratisakhya, but no text or oral tradition survives today.',
-      descDeva: 'शौनकांच्या ऋग्वेद प्रातिशाख्यात आणि इतर प्राचीन ग्रंथांमध्ये या शाखेचा उल्लेख आढळतो, परंतु आज याचा कोणताही ग्रंथ किंवा मौखिक परंपरा शिल्लक नाही.'
+      structureDeva: 'एकही ग्रंथ उपलब्ध नाही',
+      region: 'Region uncertain',
+      regionDeva: 'प्रदेश निश्चित माहीत नाही',
+      desc: 'Named in the Caraṇavyūha as one of the five branches of the Rigveda, but no text or oral tradition survives today.',
+      descDeva: 'चरणव्यूह या जुन्या ग्रंथात ऋग्वेदाच्या पाच शाखांमध्ये हिचे नाव येते. आज मात्र तिचा ग्रंथही उपलब्ध नाही आणि पठणाची परंपराही उरलेली नाही.'
     }
   ],
   yajur: [
@@ -500,11 +500,11 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '40 Adhyāyas (chapters), 1,975 Kandikās (verses)',
-      structureDeva: '४० अध्याय, १,९७५ कण्डिका/मंत्र',
+      structureDeva: '४० अध्याय, १,९७५ कंडिका (मंत्रगट)',
       region: 'Dominant in North and Central India',
       regionDeva: 'उत्तर व मध्य भारत',
-      desc: 'Named after sage Yajnavalkya (Vajasaneya) and the midday sun. It is the most popular Shukla Yajurveda recension, recited with a distinctive pronunciation where \'ya\' becomes \'ja\' and \'va\' becomes \'ba\' in specific contexts.',
-      descDeva: 'याज्ञवल्क्य ऋषींनी आदित्य भगवंताकडून प्राप्त केलेली मुख्य शाखा. उत्तर व मध्य भारतात अत्यंत लोकप्रिय आहे. यात \'य\' चा उच्चार \'ज\' आणि \'ष\' चा उच्चार \'ख\' करण्याची विशिष्ट स्वर पद्धती आहे.'
+      desc: 'Traditionally traced to Yajnavalkya (Vajasaneya) and his pupil Madhyandina. It is the most popular Shukla Yajurveda recension, recited with a distinctive pronunciation where ‘ya’ becomes ‘ja’ and ‘ṣa’ becomes ‘kha’ in specific contexts.',
+      descDeva: 'याज्ञवल्क्यांना हे मंत्र सूर्याकडून मिळाले, असे परंपरा सांगते. उत्तर आणि मध्य भारतात ही शाखा सर्वाधिक प्रचलित आहे. काही ठिकाणी ‘य’चा उच्चार ‘ज’ आणि ‘ष’चा उच्चार ‘ख’ करतात, ही तिची खूण आहे.'
     },
     {
       name: 'Vājasaneyi Kāṇva',
@@ -518,7 +518,7 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       region: 'Popular in South India, Maharashtra, and Odisha',
       regionDeva: 'दक्षिण भारत, महाराष्ट्र व ओडिशा',
       desc: 'Prevalent in South India. It is textually very close to Madhyandina but features minor word order variations and contains 111 additional verses. It serves as the basis for the Kanva Shatapatha Brahmana.',
-      descDeva: 'कण्व ऋषींच्या परंपरेतील ही शाखा दक्षिण भारतात (विशेषतः तमिळनाडू, कर्नाटक, आंध्र व महाराष्ट्र) जास्त प्रचलित आहे. यात माध्यन्दिन शाखेपेक्षा १११ मंत्र जास्त आहेत.'
+      descDeva: 'ही शाखा कण्व ऋषींच्या परंपरेतली मानतात. ती दक्षिण भारत, महाराष्ट्र आणि ओडिशात प्रचलित आहे. तिचा पाठ माध्यंदिन शाखेच्या अगदी जवळचा आहे, पण तिच्यात १११ मंत्र जास्त आहेत.'
     },
     {
       name: 'Taittirīya Saṃhitā',
@@ -532,7 +532,7 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       region: 'Dominant across South India',
       regionDeva: 'संपूर्ण दक्षिण भारत',
       desc: 'Named after sage Tittiri. The most widely chanted and preserved Black Yajurveda school, containing both mantras and prose commentary integrated together. Famous for its beautiful, resonant chanting flow.',
-      descDeva: 'तित्तिरी ऋषींच्या परंपरेतील कृष्ण यजुर्वेदाची ही सर्वात महत्त्वाची व लोकप्रिय शाखा आहे. दक्षिण भारतात (तमिळनाडू, कर्नाटक, केरळ) या शाखेची मौखिक परंपरा अतिशय जिवंत आहे. यात मंत्र आणि गद्य विधी एकत्र गुंफलेले आहेत.'
+      descDeva: 'ही शाखा तित्तिरी ऋषींच्या परंपरेतली मानतात. कृष्ण यजुर्वेदाची हीच शाखा सर्वाधिक म्हटली जाते, विशेषतः दक्षिण भारतात. तिच्यात मंत्र आणि गद्य स्पष्टीकरण एकमेकांत गुंफलेले आहे.'
     },
     {
       name: 'Maitrāyaṇī Saṃhitā',
@@ -545,22 +545,22 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '४ कांडे, ५४ प्रपाठक, ३,१४४ मंत्र',
       region: 'Preserved in Western Maharashtra and Gujarat',
       regionDeva: 'पश्चिम महाराष्ट्र व गुजरात',
-      desc: 'Named after sage Maitri. It preserves archaic linguistic features and unique ritual details. Today, a small community of priests in Nashik and Nandurbar (Maharashtra) maintains its oral chanting.',
-      descDeva: 'मैत्रि ऋषींनी प्रवचन केलेली कृष्ण यजुर्वेदाची ही प्राचीन शाखा आहे. गुजरात आणि महाराष्ट्रातील (विशेषतः नाशिक व नंदुरबार परिसर) काही मोजक्या घराण्यांनी ही मौखिक परंपरा अजूनही टिकवून ठेवली आहे.'
+      desc: 'Traditionally linked with sage Maitri. It preserves archaic linguistic features and unique ritual details. A small number of families in Maharashtra and Gujarat, including around Nashik and Nandurbar, have kept up its oral chanting.',
+      descDeva: 'ही कृष्ण यजुर्वेदाची जुनी शाखा आहे. तिच्यात भाषेची जुनी रूपे आणि काही वेगळे विधी टिकून आहेत. नाशिक, नंदुरबार आणि गुजरातमधल्या मोजक्या घराण्यांनी तिचे पठण जपले आहे.'
     },
     {
       name: 'Kāṭhaka / Kaṭha Saṃhitā',
       deva: 'काठक / कठ संहिता',
       category: 'Kṛṣṇa Yajurveda',
       categoryDeva: 'कृष्ण यजुर्वेद',
-      status: 'Fully Extant / Reconstructed',
-      statusDeva: 'पूर्णपणे उपलब्ध / पुनर्रचित',
+      status: 'Fully Extant (from manuscripts)',
+      statusDeva: 'पूर्णपणे उपलब्ध (हस्तलिखितांवरून)',
       structure: '5 Granthas (divisions), detailed sacrificial rules',
-      structureDeva: '५ मुख्य विभाग/ग्रंथ',
+      structureDeva: '५ मुख्य भाग',
       region: 'Historically Kashmir and Himachal Pradesh',
-      regionDeva: 'ऐतिहासिकदृष्ट्या काश्मीर व हिमाचल प्रदेश',
-      desc: 'Attributed to sage Kaṭha (disciple of Vaisampayana). Contains rich prose and poetry on sacrificial architecture. Mostly reconstructed from Kashmiri birch-bark manuscripts.',
-      descDeva: 'वैशंपायनांचे शिष्य कठ ऋषींनी स्थापन केलेली शाखा. पूर्वी काश्मीरमध्ये याचे मोठ्या प्रमाणावर पठण होत असे. यज्ञ विधींच्या आणि रचनेच्या बाबतीत यात अत्यंत सविस्तर गद्य आणि पद्य माहिती आहे.'
+      regionDeva: 'पूर्वी काश्मीर व हिमाचल प्रदेशात',
+      desc: 'Attributed to sage Kaṭha, traditionally a disciple of Vaisampayana. Contains rich prose and verse on the sacrifice. The printed text rests on a small number of manuscripts, chiefly from Kashmir.',
+      descDeva: 'वैशंपायनांचे शिष्य कठ यांनी ही शाखा सुरू केली, असे परंपरा सांगते. पूर्वी ती काश्मीरमध्ये प्रचलित होती. यज्ञविधींची गद्य आणि पद्य माहिती तिच्यात सविस्तर आहे. आजचा छापील पाठ मोजक्या हस्तलिखितांवरून तयार झाला आहे.'
     },
     {
       name: 'Kapiṣṭhala-Kaṭha Saṃhitā',
@@ -569,12 +569,12 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       categoryDeva: 'कृष्ण यजुर्वेद',
       status: 'Fragmentary / Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
-      structure: '8 fragments of chapters',
-      structureDeva: 'कपिष्ठल-कठ संहिता',
+      structure: 'Originally 48 chapters in 8 parts; only some survive',
+      structureDeva: 'मुळात ४८ अध्याय, त्यांतले काहीच उपलब्ध',
       region: 'Historically Punjab and Northwest India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या पंजाब व वायव्य भारत',
+      regionDeva: 'पूर्वी पंजाब व वायव्य भारतात',
       desc: 'Named after sage Kapisthala. Closely related to the Katha recension, it survives only in fragmented manuscripts containing partial chapters of the Samhita.',
-      descDeva: 'कपिष्ठल ऋषींनी जतन केलेली ही शाखा कठ शाखेशी अत्यंत साम्य राखणारी आहे. सध्या ही संहिता केवळ काही हस्तलिखितांमध्ये व तुकड्यांमध्येच उपलब्ध असून तिचे मौखिक पठण लुप्त झाले आहे.'
+      descDeva: 'ही शाखा कपिष्ठल ऋषींच्या परंपरेतली मानतात. ती कठ शाखेच्या अगदी जवळची आहे. तिचे काही अध्याय हस्तलिखितांमुळे टिकले, पण पठणाची परंपरा आता उरलेली नाही.'
     }
   ],
   sama: [
@@ -588,7 +588,7 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       region: 'Prevalent in Gujarat, Maharashtra, and Tamil Nadu',
       regionDeva: 'गुजरात, महाराष्ट्र व तमिळनाडू',
       desc: 'The standard and most popular recension of Samaveda. It divides the chants into two parts (preliminary and main sections) and forms the basis of most modern Samavedic studies and performances.',
-      descDeva: 'सामवेदाची सर्वात प्रसिद्ध आणि मोठ्या प्रमाणावर गायली जाणारी शाखा. यात गीतांच्या चाली स्पष्ट करण्यासाठी विशिष्ट अंक आणि स्वरांचे खुणेचे नियम आहेत.'
+      descDeva: 'सामवेदाची हीच शाखा सर्वाधिक शिकली आणि गायली जाते. ऋचा कोणत्या स्वरात म्हणायची, हे दाखवण्यासाठी अक्षरांवर अंक लिहिलेले असतात.'
     },
     {
       name: 'Rāṇāyanīya Saṃhitā',
@@ -596,11 +596,11 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '1,875 verses, textually identical to Kauthuma',
-      structureDeva: '१,८७५ मंत्र, कौथुम शाखेशी समान मजकूर',
+      structureDeva: '१,८७५ मंत्र, पाठ कौथुम शाखेसारखाच',
       region: 'Karnataka, Gokarna, and Odisha',
       regionDeva: 'कर्नाटक, गोकर्ण व ओडिशा',
-      desc: 'Prevalent in Karnataka and Odisha. Though it shares the exact text with the Kauthuma branch, it is distinguished by a slower chanting tempo, different musical notations, and phonetic adjustments (e.g. less nasalization).',
-      descDeva: 'कर्नाटक, आंध्र आणि महाराष्ट्राच्या काही भागात (उदा. गोकर्ण) ही परंपरा आहे. लिखित मजकूर कौथुम शाखेसारखाच असला, तरी गायनाचा वेग मंद असतो आणि स्वरांच्या आंदोलनात किंचित फरक असतो.'
+      desc: 'Prevalent in Karnataka and Odisha. Its text is practically the same as that of the Kauthuma branch, but the style of chanting and some points of pronunciation differ.',
+      descDeva: 'ही परंपरा कर्नाटकात गोकर्णच्या परिसरात आणि ओडिशात आढळते. तिचा पाठ कौथुम शाखेसारखाच आहे, पण गाण्याची पद्धत आणि काही उच्चार वेगळे आहेत.'
     },
     {
       name: 'Jaiminīya / Talavakāra',
@@ -608,11 +608,11 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant (Rare)',
       statusDeva: 'दुर्मिळ पण उपलब्ध',
       structure: 'Textually distinct, features Jaiminiya Brahmana & Upanishad',
-      structureDeva: 'वेगळा संगीत स्वर संग्रह',
+      structureDeva: 'वेगळा पाठ, स्वतःचे ब्राह्मण आणि उपनिषद',
       region: 'Preserved in Kerala and Tamil Nadu',
       regionDeva: 'केरळ व तमिळनाडू',
-      desc: 'An ancient and highly distinct lineage. It features an older, less ornamented musical notation and a different set of chants compared to Kauthuma. Kept alive by a handful of families in Kerala and Tamil Nadu.',
-      descDeva: 'सामवेदाची ही सर्वात जुनी आणि अत्यंत कठीण गायन पद्धती आहे. केरळ आणि तमिळनाडूतील मोजक्या नंबुदिरी व इतर ब्राह्मणांनी ही अत्यंत गूढ मौखिक पद्धती जतन केली आहे. यात कौथुमपेक्षा वेगळे राग व स्वर आहेत.'
+      desc: 'A distinct lineage with its own notation and a different set of chants from the Kauthuma. Many scholars consider its style older. Kept alive by a handful of families in Kerala and Tamil Nadu.',
+      descDeva: 'या शाखेची गाण्याची पद्धत आणि स्वरलेखन कौथुम शाखेपेक्षा वेगळे आहे. अनेक अभ्यासक ही पद्धत अधिक जुनी मानतात. केरळ आणि तमिळनाडूतल्या मोजक्या घराण्यांनी ती जपली आहे.'
     }
   ],
   atharva: [
@@ -626,31 +626,31 @@ const SHAKHAS_DATA: Record<string, Shakha[]> = {
       region: 'Prevalent throughout India',
       regionDeva: 'संपूर्ण भारतात',
       desc: 'The standard, widely studied recension of the Atharvaveda. It contains domestic rites, healing formulas, hymns to the earth (Bhumi Sukta), and political-social prayers.',
-      descDeva: 'अथर्ववेदाची ही सर्वात व्यापक आणि प्रमाण मानली जाणारी शाखा आहे. यात गृह्यकर्म, आरोग्य, वनस्पती, औषधोपचार आणि प्रसिद्ध \'भूमी सूक्त\' समाविष्ट आहे. संपूर्ण भारतात याच शाखेचा अभ्यास होतो.'
+      descDeva: 'अथर्ववेदाचा अभ्यास मुख्यतः याच शाखेवरून होतो. घरगुती विधी, आजारांवरचे मंत्र, राजा आणि समाजासाठी प्रार्थना, आणि प्रसिद्ध भूमिसूक्त तिच्यात आहे.'
     },
     {
       name: 'Paippalāda Saṃhitā',
       deva: 'पैप्पलाद संहिता',
       status: 'Fully Extant / Revived',
-      statusDeva: 'पूर्णपणे उपलब्ध / पुनरुज्जीवित',
+      statusDeva: 'पूर्णपणे उपलब्ध, परंपरा जिवंत',
       structure: '20 Kāṇḍas, distinct hymn arrangement',
-      structureDeva: '२० कांडे, स्वतंत्र मंत्र रचना',
+      structureDeva: '२० कांडे, सूक्तांचा वेगळा क्रम',
       region: 'Preserved in Odisha and Jharkhand',
       regionDeva: 'ओडिशा व झारखंड',
-      desc: 'A highly ancient recension, historically popular in Kashmir. A unique manuscript was found in Kashmir in the 19th century. The living oral tradition is preserved in Odisha. It contains additional hymns and alternate readings.',
-      descDeva: 'शौनकीय शाखेपेक्षा अधिक प्राचीन मानली जाणारी शाखा. १९ व्या शतकात काश्मीरमध्ये याच्या शारदा लिपीतील हस्तलिखिताचा शोध लागला. सध्या ओडिशामधील काही वेदपाठशाळांमध्ये याचे सस्वर मौखिक पठण केले जाते.'
+      desc: 'A recension many scholars consider older, historically known in Kashmir, where a manuscript was found in the 19th century. In the 20th century more manuscripts, and a living community, became known in Odisha. It contains additional hymns and alternate readings.',
+      descDeva: 'अनेक अभ्यासक ही शाखा शौनकीय शाखेपेक्षा जुनी मानतात. १९ व्या शतकात काश्मीरमध्ये शारदा लिपीतले तिचे एक हस्तलिखित सापडले. ओडिशात तिची आणखी हस्तलिखिते मिळाली, आणि तिथे ही परंपरा आजही जपली जाते.'
     },
     {
       name: 'Other Historical / Lost Shakhas',
-      deva: 'इतर ऐतिहासिक / लुप्त शाखा',
+      deva: 'इतर लुप्त शाखा',
       status: 'Lost',
       statusDeva: 'लुप्त',
       structure: 'Pippalāda and Śaunakīya are the only survivors of the traditional 9',
-      structureDeva: '९ पैकी केवळ २ शाखा शिल्लक',
-      region: 'Historically Northern & Eastern India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या उत्तर व पूर्व भारत',
+      structureDeva: 'परंपरेतल्या ९ शाखांपैकी २ शिल्लक',
+      region: 'Region uncertain',
+      regionDeva: 'प्रदेश निश्चित माहीत नाही',
       desc: 'The Caraṇavyūha mentions seven other branches: Tauda, Mauda, Jājala, Jalada, Brahmavada, Devadarśa, and Cāraṇavaidyā. They are lost, with only references surviving in ancient commentaries.',
-      descDeva: 'चरणव्यूह ग्रंथानुसार अथर्ववेदाच्या एकूण ९ शाखा होत्या, जसे की तौद, मौद, जाजल, जलद, ब्रह्मवद, देवदर्श आणि चारणवैद्या. सध्या या शाखांचे मूळ मंत्रसंग्रह पूर्णपणे काळाच्या पडद्याआड गेले आहेत.'
+      descDeva: 'चरणव्यूह या ग्रंथात अथर्ववेदाच्या ९ शाखा सांगितल्या आहेत. त्यांपैकी तौद, मौद, जाजल, जलद, ब्रह्मवद, देवदर्श आणि चारणवैद्य या सात शाखा आता लुप्त झाल्या आहेत. जुन्या भाष्यांत त्यांचे फक्त उल्लेख मिळतात.'
     }
   ]
 };
@@ -662,10 +662,10 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'पुरुषसूक्त',
       citation: 'RV 10.90',
       citationDeva: 'ऋग्वेद १०.९०',
-      summary: 'The foundational hymn on the cosmic being (Purusha), detailing the unity of creation and the spiritual origin of the universe and society.',
-      summaryDeva: 'विश्वाच्या निर्मितीचा आणि विराट पुरुषाचा (वैश्विक चेतनेचा) पायाभूत ग्रंथ, जो सृष्टीचे ऐक्य आणि उत्पत्ती स्पष्ट करतो.',
-      detail: 'Found near the close of the tenth Maṇḍala, it portrays the Puruṣa as a thousand-headed cosmic being whom the gods offer in a primordial sacrifice. From his body arise the sun and moon, the sky and earth, the four varṇas, and the Vedas themselves — the earliest articulation of the idea that all creation is a single conscious organism.',
-      detailDeva: 'दहाव्या मंडळाच्या अखेरीस येणारे हे सूक्त विराट पुरुषाला सहस्रशीर्ष वैश्विक तत्त्व मानते, ज्याची देव आदिम यज्ञात आहुती देतात. त्याच्या देहापासून सूर्य-चंद्र, द्यावा-पृथ्वी, चार वर्ण आणि वेद यांची उत्पत्ती होते — संपूर्ण सृष्टी हा एकच चैतन्यमय जीव आहे ही कल्पना प्रथम येथे मांडली गेली.',
+      summary: 'A famous hymn on the cosmic being (Purusha), picturing the world and human society as coming from his body.',
+      summaryDeva: 'हजार डोकी आणि हजार डोळे असलेल्या विराट पुरुषाचे हे वर्णन आहे. त्याच्या यज्ञातून सगळी सृष्टी निर्माण झाली, असे हे सूक्त सांगते.',
+      detail: 'Found near the close of the tenth Maṇḍala, it portrays the Puruṣa as a thousand-headed cosmic being whom the gods offer in a primordial sacrifice. From his body arise the sun and moon, the sky and earth, and the four varṇas; from the same sacrifice come the Vedas. It is the only Ṛgvedic hymn that names all four varṇas together.',
+      detailDeva: 'हे सूक्त दहाव्या मंडळाच्या अखेरीजवळ येते. देव या पुरुषालाच यज्ञात अर्पण करतात. त्याच्या शरीरातून सूर्य, चंद्र, आकाश, पृथ्वी आणि चार वर्ण निर्माण होतात, आणि त्याच यज्ञातून वेद येतात. चारही वर्णांची नावे एकत्र सांगणारे ऋग्वेदातले हे एकच सूक्त आहे.',
       verse: {
         deva: 'सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।\nस भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम् ॥',
         trans: 'sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt |\nsa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam ||',
@@ -678,9 +678,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 10.129',
       citationDeva: 'ऋग्वेद १०.१२९',
       summary: 'The famous Hymn of Creation exploring the origin of the cosmos with deep philosophical inquiry, famously questioning: "Who knows whence it first came into being?"',
-      summaryDeva: 'विश्वाच्या उत्पत्तीचा सखोल शोध घेणारे प्रसिद्ध सूक्त, ज्यामध्ये अतिशय गंभीर आणि तात्त्विक प्रश्न विचारले गेले आहेत: "सृष्टी नक्की कुठून आली हे कोणाला ठाऊक आहे?"',
+      summaryDeva: 'सृष्टी कुठून आली, हा प्रश्न विचारणारे हे प्रसिद्ध सूक्त आहे. ‘ही सृष्टी कुठून झाली, हे खरोखर कोणाला ठाऊक आहे?’ असे ते विचारते.',
       detail: 'In seven brief verses the seer contemplates the state before creation — when there was neither existence nor non-existence, neither death nor immortality, only "the One" breathing without breath. It ends not in dogma but in radical humility: perhaps even the overseer in the highest heaven does not know whence it all arose.',
-      detailDeva: 'केवळ सात ऋचांमध्ये ऋषी सृष्टीपूर्वीच्या अवस्थेचे चिंतन करतात — जेव्हा सत् नव्हते, असत् नव्हते, मृत्यू नव्हता, अमरत्वही नव्हते, केवळ "ते एक" श्वासाविना श्वसत होते. सूक्ताचा शेवट कोणत्याही ठाम सिद्धांताने न होता अपूर्व नम्रतेने होतो: कदाचित परमव्योमातील अध्यक्षालाही हे सर्व कोठून आले हे ठाऊक नसेल.',
+      detailDeva: 'या सूक्तात फक्त सात ऋचा आहेत. सृष्टीच्या आधी काय होते, याचा ऋषी विचार करतात. तेव्हा असणे नव्हते आणि नसणेही नव्हते. मृत्यू नव्हता आणि अमरत्वही नव्हते. फक्त ‘ते एक’ वाऱ्याशिवाय श्वास घेत होते. शेवटी ऋषी म्हणतात, हे सगळे कुठून आले ते सर्वांत उंच आकाशातल्या अध्यक्षालाही कदाचित ठाऊक नसेल.',
       verse: {
         deva: 'नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् ।\nकिमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम् ॥',
         trans: 'nāsadāsīnno sadāsīttadānīm nāsīdrajo no vyomā paro yat |\nkimāvarīvaḥ kuha kasya śarmannambhaḥ kimāsīdgahanaṃ gabhīram ||',
@@ -693,9 +693,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 10.191',
       citationDeva: 'ऋग्वेद १०.१९१',
       summary: 'The final hymn of the Rigveda, offering a powerful prayer for unity, harmony in speech, collective assembly, and common minds.',
-      summaryDeva: 'ऋग्वेदाचा शेवटचा भाग, जो मानवी समाज एकत्र राहण्यासाठी आणि विचारांमध्ये ऐक्य साधण्यासाठी सामूहिक प्रार्थनेचा संदेश देतो.',
+      summaryDeva: 'हे ऋग्वेदाचे शेवटचे सूक्त आहे. माणसांनी एकत्र यावे, एकमेकांशी बोलावे आणि मने जुळावीत, अशी प्रार्थना त्यात आहे.',
       detail: 'The closing hymn of the entire Rigveda, attributed to the sage Saṃvanana. Its final verses pray that people walk together, speak together, and know their minds as one — that their assembly (samiti), their purposes, and their hearts be united. It is invoked to this day as a benediction for collective harmony.',
-      detailDeva: 'संपूर्ण ऋग्वेदाचे समारोप सूक्त, जे संवनन ऋषींना प्रदान केले जाते. याच्या अंतिम ऋचा प्रार्थना करतात की लोकांनी एकत्र चालावे, एकत्र बोलावे आणि आपली मने एकरूप जाणावीत — त्यांची सभा (समिती), ध्येये व हृदये एक व्हावीत. सामूहिक ऐक्याचा आशीर्वाद म्हणून आजही याचे पठण केले जाते.',
+      detailDeva: 'हे सूक्त संवनन ऋषींचे मानतात. लोकांनी एकत्र चालावे, एकत्र बोलावे आणि एकमेकांची मने जाणावीत, असे ते सांगते. त्यांची सभा, हेतू आणि हृदये एक व्हावीत, अशी शेवटी प्रार्थना आहे. एकत्र कामाची सुरुवात करताना आजही हे सूक्त म्हणतात.',
       verse: {
         deva: 'सङ्गच्छध्वं संवदध्वं सं वो मनांसि जानताम् ।\nदेवा भागं यथा पूर्वे सञ्जानाना उपासते ॥',
         trans: 'saṅgacchadhvaṃ saṃvadadhvaṃ saṃ vo manāṃsi jānatām |\ndevā bhāgaṃ yathā pūrve sañjānānā upāsate ||',
@@ -704,13 +704,13 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Gāyatrī Mantra (from Savitṛ Sūkta)',
-      nameDeva: 'गायत्री मन्त्र (सवीतृ सूक्त)',
+      nameDeva: 'गायत्री मंत्र (सवितृ सूक्त)',
       citation: 'RV 3.62.10',
       citationDeva: 'ऋग्वेद ३.६२.१०',
-      summary: 'The most sacred and universally chanted Rigvedic verse, addressed to the solar deity Savitṛ, praying for intellectual illumination.',
-      summaryDeva: 'सवीतृ (सूर्य) देवतेला उद्देशून रचलेला अतिशय पवित्र आणि लोकप्रिय मंत्र, ज्यामध्ये बुद्धीच्या प्रकाशासाठी प्रार्थना केली आहे.',
-      detail: 'A single ṛc from a hymn of Viśvāmitra to Savitṛ, the impeller-sun. Chanted daily in the Sandhyā worship for millennia, it asks not for wealth or victory but only that the divine light awaken and guide the intellect (dhī). Its 24-syllable Gāyatrī metre gives the verse its name.',
-      detailDeva: 'विश्वामित्र ऋषींनी सवितृ (प्रेरक सूर्य) देवतेला उद्देशून रचलेल्या सूक्तातील एकच ऋचा. सहस्रावधी वर्षांपासून संध्योपासनेत नित्य पठण केली जाणारी ही ऋचा धन वा विजय न मागता केवळ दिव्य प्रकाशाने बुद्धी (धी) जागृत व्हावी अशी प्रार्थना करते. २४ अक्षरांच्या गायत्री छंदामुळे या ऋचेला हे नाव मिळाले.',
+      summary: 'The most widely recited Rigvedic verse, addressed to the solar deity Savitṛ, praying that he inspire our understanding.',
+      summaryDeva: 'सविता, म्हणजे सर्वांना प्रेरणा देणारा सूर्यदेव, याला उद्देशून हा मंत्र आहे. त्याने आमच्या बुद्धीला चांगली प्रेरणा द्यावी, अशी प्रार्थना त्यात आहे.',
+      detail: 'A single ṛc from a hymn of Viśvāmitra. Long recited daily in the Sandhyā worship, it asks not for wealth or victory but only that the divine light awaken and guide the intellect (dhī). Its 24-syllable Gāyatrī metre gives the verse its name.',
+      detailDeva: 'ही विश्वामित्र ऋषींच्या सूक्तातली एक ऋचा आहे. रोजच्या संध्येत ती फार पूर्वीपासून म्हटली जाते. तिच्यात धन किंवा विजय मागितलेला नाही, फक्त बुद्धीला योग्य दिशा मागितली आहे. २४ अक्षरांच्या गायत्री छंदावरून तिला हे नाव मिळाले.',
       verse: {
         deva: 'तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\nधियो यो नः प्रचोदयात् ॥',
         trans: 'tat savitur vareṇyaṃ bhargo devasya dhīmahi |\ndhiyo yo naḥ pracodayāt ||',
@@ -723,9 +723,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 10.125',
       citationDeva: 'ऋग्वेद १०.१२५',
       summary: 'A profound hymn where the goddess Vāk (Speech/Cosmic Power) speaks in the first person, declaring herself as the sustaining energy of the entire universe.',
-      summaryDeva: 'वाग्देवतेने स्वतःच्या मुखातून वदलेले सूक्त, ज्यामध्ये ती स्वतःला विश्वाची चेतना व शक्ती म्हणून घोषित करते. शाक्त तत्त्वज्ञानाचा हा मुख्य आधार आहे.',
-      detail: 'Spoken in the first person by the goddess Vāk (Speech), daughter of the seer Ambhṛṇa. She declares that she moves with the Rudras, Vasus and Ādityas, bends the bow for Rudra, and makes mighty whomever she loves. It is the foundational scripture of the Śākta tradition and a seed of the later Devī Māhātmya.',
-      detailDeva: 'अंभृण ऋषींची कन्या वाग्देवता प्रथमपुरुषात हे सूक्त उच्चारते. ती सांगते की मी रुद्र, वसु व आदित्यांसह संचार करते, रुद्रासाठी धनुष्य ताणते आणि ज्याच्यावर प्रेम करते त्याला सामर्थ्यवान बनवते. हे शाक्त परंपरेचे मूलाधार सूक्त असून पुढील देवीमाहात्म्याचे बीज मानले जाते.',
+      summaryDeva: 'या सूक्तात वाणीची देवी स्वतः बोलते. ‘मीच सगळे विश्व धारण करते,’ असे ती सांगते.',
+      detail: 'Spoken in the first person by the goddess Vāk (Speech), whom tradition calls the daughter of the seer Ambhṛṇa. She declares that she moves with the Rudras, Vasus and Ādityas, bends the bow for Rudra, and makes mighty whomever she loves. The Śākta tradition holds the hymn in special honour and recites it with the Devī Māhātmya.',
+      detailDeva: 'वाक् ही अंभृण ऋषींची कन्या होती, असे परंपरा सांगते. ती म्हणते, मी रुद्र, वसू आणि आदित्यांबरोबर फिरते, रुद्रासाठी धनुष्य ताणते, आणि ज्याच्यावर माझे प्रेम असते त्याला मी बळ देते. देवीच्या उपासनेत या सूक्ताला मोठा मान आहे. देवीमाहात्म्याबरोबर ते म्हटले जाते.',
       verse: {
         deva: 'अहमेव वात इव प्रवाम्य आरभमाणा भुवनानि विश्वा ।\nपरो दिवा पर एना पृथिव्यैतावती महिना संबभूव ॥',
         trans: 'ahameva vāta iva pravāmyārabhamāṇā bhuvanāni viśvā |\nparo divā para enā pṛthivyaitāvatī mahinā saṃbabhūva ||',
@@ -738,9 +738,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 10.121',
       citationDeva: 'ऋग्वेद १०.१२१',
       summary: 'Hymn to the "Golden Womb/Child", celebrating the source of all light, life, and creation, asking rhetorically: "To which deity should we offer our worship?"',
-      summaryDeva: '\'हिरण्यगर्भ\' म्हणजेच सुवर्ण गर्भाचे (विश्वाच्या उगमस्थानी असणाऱ्या प्रकाशाचे) सूक्त, जे संपूर्ण सृष्टीच्या उत्पत्तीचा ध्यास घेते.',
-      detail: 'Ten verses trace creation back to the "golden womb" that arose first and became the one lord of all that exists. Every verse but the last closes with the haunting refrain "kasmai devāya haviṣā vidhema" — "to which god shall we offer our worship?" — making the unknowable creator itself the subject of inquiry.',
-      detailDeva: 'दहा ऋचा सृष्टीचा शोध \'हिरण्यगर्भा\'पर्यंत — सर्वप्रथम प्रकटलेल्या व अस्तित्वाचा एकमेव अधिपती बनलेल्या सुवर्ण गर्भापर्यंत — घेऊन जातात. शेवटची ऋचा वगळता प्रत्येक ऋचा \'कस्मै देवाय हविषा विधेम\' — \'कोणत्या देवाला आम्ही हवि अर्पण करावे?\' — या भारदस्त ध्रुवपदाने संपते, ज्यामुळे अज्ञेय निर्माताच चिंतनाचा विषय बनतो.',
+      summaryDeva: 'हिरण्यगर्भ म्हणजे सोन्याचा गर्भ. सगळे काही त्याच्यापासून सुरू झाले, असे हे सूक्त सांगते. ‘कोणत्या देवाला आम्ही हवी अर्पण करावी?’ असा प्रश्न ते पुन्हा पुन्हा विचारते.',
+      detail: 'Ten verses trace creation back to the “golden womb” that arose first and became the one lord of all that exists. Every verse but the last closes with the refrain “kasmai devāya haviṣā vidhema”, “to which god shall we offer our worship?” The last verse names Prajāpati.',
+      detailDeva: 'या सूक्तात दहा ऋचा आहेत. सर्वांत आधी हिरण्यगर्भ प्रकटला आणि तोच सगळ्याचा एकमेव स्वामी झाला, असे ते सांगते. शेवटची ऋचा सोडली, तर प्रत्येक ऋचा ‘कस्मै देवाय हविषा विधेम’ या प्रश्नाने संपते. शेवटच्या ऋचेत प्रजापतीचे नाव येते.',
       verse: {
         deva: 'हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेक आसीत् ।\nस दाधार पृथिवीं द्यामुतेमां कस्मै देवाय हविषा विधेम ॥',
         trans: 'hiraṇyagarbhaḥ samavartatāgre bhūtasya jātaḥ patireka āsīt |\nsa dādhāra pṛthivīṃ dyāmutemāṃ kasmai devāya haviṣā vidhema ||',
@@ -753,9 +753,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 1.1',
       citationDeva: 'ऋग्वेद १.१',
       summary: 'The very first hymn of the Rigveda, by the seer Madhucchandas, invoking Agni as the priest of the sacrifice and the messenger who carries offerings between humans and the gods.',
-      summaryDeva: 'ऋग्वेदाचे सर्वात पहिले सूक्त, मधुच्छंदस ऋषींनी रचलेले, ज्यात अग्नीला यज्ञाचा पुरोहित व मानव आणि देव यांच्यातील आहुती वाहून नेणारा दूत म्हणून आवाहन केले आहे.',
+      summaryDeva: 'हे ऋग्वेदाचे पहिले सूक्त आहे. ते मधुच्छंदस् ऋषींचे मानतात. अग्नी हा यज्ञाचा पुरोहित आणि माणसांची आहुती देवांपर्यंत नेणारा दूत आहे, असे त्यात म्हटले आहे.',
       detail: 'Standing at the very threshold of the Veda, its nine verses praise Agni as purohita — the god-priest who carries every offering to the devas and brings their blessings back. Agni is hailed as the most ancient yet ever-new, the guardian of ṛta (cosmic order), and as approachable as a father to his son.',
-      detailDeva: 'संपूर्ण वेदाच्या उंबरठ्यावर उभे असलेले हे सूक्त, आपल्या नऊ ऋचांत अग्नीला पुरोहित — प्रत्येक आहुती देवांपर्यंत पोहोचवणारा व त्यांचे आशीर्वाद परत आणणारा देव-पुरोहित — म्हणून स्तवते. अग्नी सर्वात प्राचीन तरीही नित्यनूतन, ऋताचा रक्षक आणि पुत्राला पित्याप्रमाणे सुलभ असा संबोधला आहे.',
+      detailDeva: 'या सूक्तात नऊ ऋचा आहेत. अग्नी प्रत्येक आहुती देवांकडे नेतो आणि देवांना यज्ञात घेऊन येतो. जुन्या ऋषींनी त्याची स्तुती केली आणि नवे ऋषीही करतात. मुलाला वडिलांकडे सहज जाता येते, तसेच आम्हालाही तुझ्याकडे येता यावे, अशी शेवटी प्रार्थना आहे.',
       verse: {
         deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥',
         trans: 'agnimīḷe purohitaṃ yajñasya devamṛtvijam |\nhotāraṃ ratnadhātamam ||',
@@ -768,9 +768,9 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'RV 10.75',
       citationDeva: 'ऋग्वेद १०.७५',
       summary: 'A hymn to the rivers, naming and praising the great waters of the Sapta-Sindhu from the Gaṅgā in the east to the Sindhu and beyond — a vital source for the geography of Vedic India.',
-      summaryDeva: 'नद्यांची स्तुती करणारे सूक्त, ज्यात पूर्वेकडील गंगेपासून सिंधू व त्यापलीकडील सप्तसिंधूच्या महान जलप्रवाहांची नावे घेऊन स्तुती केली आहे. वैदिक भारताच्या भूगोलाचा हा एक अमूल्य स्रोत आहे.',
-      detail: 'Attributed to the seer Sindhukṣit, it calls the rivers by name in geographic order — Gaṅgā, Yamunā, Sarasvatī, Śutudrī (Sutlej), Paruṣṇī (Ravi), Asiknī (Chenab), Vitastā (Jhelum) and the Sindhu — likening them to lowing mother-cows hastening to their calves. It is the single most important textual witness to the river-system of the Ṛgvedic homeland.',
-      detailDeva: 'सिंधुक्षित ऋषींना प्रदान केलेले हे सूक्त नद्यांना भौगोलिक क्रमाने नावाने हाक मारते — गंगा, यमुना, सरस्वती, शुतुद्री (सतलज), परुष्णी (रावी), असिक्नी (चिनाब), वितस्ता (झेलम) व सिंधू — आणि त्यांना वासरांकडे धावणाऱ्या हंबरणाऱ्या मातृधेनूंची उपमा देते. ऋग्वेदकालीन भूमीच्या नदीप्रणालीचा हा सर्वात महत्त्वाचा ग्रंथसाक्षी आहे.',
+      summaryDeva: 'या सूक्तात नद्यांची स्तुती आहे. पूर्वेच्या गंगेपासून पश्चिमेच्या सिंधूपर्यंत अनेक नद्यांची नावे त्यात येतात. वेदकाळातला भूगोल समजण्यासाठी ते फार उपयोगी आहे.',
+      detail: 'Attributed to the seer Sindhukṣit, it calls the rivers by name from east to west: Gaṅgā, Yamunā, Sarasvatī, Śutudrī (Sutlej), Paruṣṇī (Ravi), Asiknī (Chenab), Vitastā (Jhelum). It likens the streams running to the Sindhu to lowing mother-cows hastening to their calves. It is one of the main textual sources for the rivers known to the Ṛgvedic poets.',
+      detailDeva: 'हे सूक्त सिंधुक्षित ऋषींचे मानतात. गंगा, यमुना, सरस्वती, शुतुद्री (सतलज), परुष्णी (रावी), असिक्नी (चिनाब) आणि वितस्ता (झेलम) या नद्यांना ते पूर्वेकडून पश्चिमेकडे क्रमाने हाक मारते. वासरांकडे हंबरत धावणाऱ्या गाईंसारख्या या नद्या सिंधूकडे धावतात, असे त्यात म्हटले आहे.',
       verse: {
         deva: 'इमं मे गङ्गे यमुने सरस्वति शुतुद्रि स्तोमं सचता परुष्ण्या ।\nअसिक्न्या मरुद्वृधे वितस्तयार्जीकीये शृणुह्या सुषोमया ॥',
         trans: 'imaṃ me gaṅge yamune sarasvati śutudri stomaṃ sacatā paruṣṇyā |\nasiknyā marudvṛdhe vitastayārjīkīye śṛṇuhyā suṣomayā ||',
@@ -782,10 +782,10 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'अघमर्षण सूक्त',
       citation: 'RV 10.190',
       citationDeva: 'ऋग्वेद १०.१९०',
-      summary: 'A short, potent cosmogonic hymn declaring that ṛta (truth-order) and satya (truth) were born first from tapas (cosmic heat); recited in the rite of washing away sins.',
-      summaryDeva: 'ऋत आणि सत्य हे तपातून (वैश्विक उष्णतेतून) प्रथम जन्मले असे घोषित करणारे छोटे पण प्रभावी सृष्टी-सूक्त, जे पापक्षालनाच्या (अघमर्षण) विधीत पठण केले जाते.',
+      summary: 'A short creation hymn declaring that ṛta (order) and satya (truth) were born first from tapas (heat); recited in the rite of washing away sins.',
+      summaryDeva: 'या छोट्या सूक्तात सृष्टी कशी झाली ते सांगितले आहे. तपातून आधी ऋत, म्हणजे जगाचा नियम, आणि सत्य जन्मले. पाप धुऊन जावे म्हणून ते म्हटले जाते.',
       detail: 'Just three verses, attributed to the seer Aghamarṣaṇa, sketch a sequence of creation: from tapas arose ṛta and satya, then night, then the surging ocean, then the year that orders day and night — and the Ordainer (Dhātṛ) fashioned sun and moon, sky and earth, just as before. Its recitation during ritual bathing is held to dissolve sin, giving the hymn its name.',
-      detailDeva: 'अघमर्षण ऋषींना प्रदान केलेल्या केवळ तीन ऋचा सृष्टीचा क्रम रेखाटतात: तपातून ऋत व सत्य, मग रात्र, मग उसळणारा समुद्र, मग दिवस-रात्रीचे नियमन करणारे संवत्सर निर्माण झाले — आणि धात्याने पूर्वीप्रमाणेच सूर्य-चंद्र, द्यावा-पृथ्वी घडवले. स्नानाच्या वेळी याचे पठण पाप विरघळवते अशी श्रद्धा असल्याने सूक्ताला हे नाव मिळाले.',
+      detailDeva: 'या सूक्तात फक्त तीन ऋचा आहेत आणि ते अघमर्षण ऋषींचे मानतात. तपातून ऋत आणि सत्य झाले, मग रात्र, मग समुद्र आणि मग वर्ष झाले. त्यानंतर विधात्याने पूर्वीसारखेच सूर्य, चंद्र, आकाश आणि पृथ्वी घडवली. स्नानाच्या वेळी ते म्हटले की पाप धुतले जाते, अशी श्रद्धा आहे. ‘अघमर्षण’ या शब्दाचा अर्थही पाप पुसणारे असाच आहे.',
       verse: {
         deva: 'ऋतं च सत्यं चाभीद्धात्तपसोऽध्यजायत ।\nततो रात्र्यजायत ततः समुद्रो अर्णवः ॥',
         trans: 'ṛtaṃ ca satyaṃ cābhīddhāttapaso\'dhyajāyata |\ntato rātryajāyata tataḥ samudro arṇavaḥ ||',
@@ -797,10 +797,10 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'अक्ष सूक्त (द्यूत सूक्त)',
       citation: 'RV 10.34',
       citationDeva: 'ऋग्वेद १०.३४',
-      summary: 'A remarkably human hymn in which a gambler laments his ruin by the dice, mourning his lost wife and home, and finally resolves to abandon gambling for honest farming.',
-      summaryDeva: 'द्यूताने झालेल्या आपल्या नाशाचा शोक करणारे एक अत्यंत मानवी सूक्त, ज्यात जुगारी आपली गमावलेली पत्नी व घर यांचा विलाप करतो आणि अखेरीस जुगार सोडून प्रामाणिक शेती करण्याचा निश्चय करतो.',
-      detail: 'Unique in the Veda for its secular, almost confessional tone, it gives voice to a man enslaved by the rattling brown dice of the vibhīdaka nut — they bring him no joy yet he cannot resist them; his wife pushes him away and his mother grieves. The hymn closes with the counsel of Savitṛ: do not gamble, plough your field, prize what you have — there lie your cattle and your wife.',
-      detailDeva: 'आपल्या ऐहिक, जवळजवळ कबुलीजबाबासारख्या स्वरामुळे वेदात अद्वितीय असलेले हे सूक्त, विभीदक फळाच्या खुळखुळणाऱ्या तपकिरी फाशांनी गुलाम झालेल्या माणसाला वाचा देते — त्या आनंद देत नाहीत तरी त्यांचा मोह सुटत नाही; पत्नी दूर लोटते व माता शोक करते. सूक्ताचा शेवट सवितृच्या उपदेशाने होतो: जुगार खेळू नकोस, शेत नांग, जे आहे त्यात समाधान मान — तिथेच तुझे गोधन व पत्नी आहे.',
+      summary: 'A very human hymn in which a gambler laments his ruin by the dice and the loss of his wife and home. It ends with the advice to leave the dice and work the field.',
+      summaryDeva: 'जुगारामुळे सर्वस्व गमावलेला माणूस या सूक्तात बोलतो. पत्नी आणि घर दुरावल्याचे दुःख तो सांगतो. ‘फासे सोड, शेती कर,’ असा सल्ला शेवटी येतो.',
+      detail: 'Unusual in the Ṛgveda for its worldly, confessional tone, it gives voice to a man enslaved by the rattling brown dice of the vibhīdaka nut. They bring him no lasting joy, yet he cannot resist them; his wife pushes him away and his mother grieves. Near the close comes the counsel of Savitṛ: do not gamble, plough your field, prize what you have; there are your cattle and your wife.',
+      detailDeva: 'बेहड्याच्या फळांचे फासे खुळखुळले की या माणसाचा निर्धार मोडतो. पत्नी त्याला दूर लोटते आणि आई दुःखात असते, हे त्याला दिसत असते. शेवटी सविता देव त्याला सांगतो, ‘जुगार खेळू नकोस, शेती कर. जे आहे त्यात आनंद मान. तिथेच तुझ्या गाई आहेत आणि तिथेच तुझी पत्नी आहे.’ ऋग्वेदात इतके घरगुती बोलणे क्वचितच आढळते.',
       verse: {
         deva: 'अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः ।\nतत्र गावः कितव तत्र जाया तन्मे वि चष्टे सवितायमर्यः ॥',
         trans: 'akṣairmā dīvyaḥ kṛṣimit kṛṣasva vitte ramasva bahu manyamānaḥ |\ntatra gāvaḥ kitava tatra jāyā tanme vi caṣṭe savitāyamaryaḥ ||',
@@ -809,13 +809,13 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Maṇḍūka Sūkta (Hymn of the Frogs)',
-      nameDeva: 'मण्डूक सूक्त (बेडूक सूक्त)',
+      nameDeva: 'मण्डूक सूक्त (बेडकांचे सूक्त)',
       citation: 'RV 7.103',
       citationDeva: 'ऋग्वेद ७.१०३',
       summary: 'A vivid hymn comparing the frogs that croak in chorus at the first monsoon rains to Vedic priests chanting in unison around the sacrificial fire.',
-      summaryDeva: 'पहिल्या पावसात एकसुरात ओरडणाऱ्या बेडकांची तुलना यज्ञवेदीभोवती एकत्र मंत्रपठण करणाऱ्या वैदिक पुरोहितांशी करणारे एक जिवंत सूक्त.',
-      detail: 'Attributed to Vasiṣṭha, it watches the frogs lie silent and dry through the year, then burst into voice when the rains arrive — one taking up the call of another like pupils repeating a teacher\'s recitation. Read variously as gentle humour or as praise of the rains, it is a striking early example of close nature-observation woven into ritual poetry.',
-      detailDeva: 'वसिष्ठ ऋषींना प्रदान केलेले हे सूक्त वर्षभर मूक व कोरडे पडून राहिलेले बेडूक पाऊस येताच वाचा फुटल्यासारखे ओरडू लागतात असे पाहते — एक दुसऱ्याची हाक उचलतो, जणू शिष्य गुरूचे पठण पुन्हा म्हणतात. सौम्य विनोद किंवा पर्जन्यस्तुती म्हणून वाचले जाणारे हे सूक्त, विधीकाव्यात गुंफलेल्या सूक्ष्म निसर्गनिरीक्षणाचे एक लक्षणीय आरंभीचे उदाहरण आहे.',
+      summaryDeva: 'पहिला पाऊस पडला की बेडूक एका सुरात ओरडू लागतात. यज्ञात एकत्र मंत्र म्हणणाऱ्या पुरोहितांशी त्यांची तुलना या सूक्तात केली आहे.',
+      detail: 'Attributed to Vasiṣṭha, it watches the frogs lie silent and dry through the year, then burst into voice when the rains arrive, one taking up the call of another like pupils repeating a teacher’s recitation. Some read it as gentle humour, others as a prayer for rain. Either way it shows a poet who watched nature closely.',
+      detailDeva: 'हे सूक्त वसिष्ठ ऋषींचे मानतात. वर्षभर बेडूक कोरडे आणि गप्प पडून असतात. पाऊस येताच ते ओरडू लागतात. शिष्य गुरूंच्या मागून पाठ म्हणतात, तसा एक बेडूक दुसऱ्याची हाक उचलतो. काही जण यात विनोद पाहतात, तर काही जण पावसाची प्रार्थना. कवीने निसर्ग बारकाईने पाहिला आहे, हे मात्र नक्की.',
       verse: {
         deva: 'संवत्सरं शशयाना ब्राह्मणा व्रतचारिणः ।\nवाचं पर्जन्यजिन्वितां प्र मण्डूका अवादिषुः ॥',
         trans: 'saṃvatsaraṃ śaśayānā brāhmaṇā vratacāriṇaḥ |\nvācaṃ parjanyajinvitāṃ pra maṇḍūkā avādiṣuḥ ||',
@@ -830,7 +830,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'TS 4.5 / VS 16',
       citationDeva: 'तैत्तिरीय ४.५ / वाजसनेयी १६',
       summary: 'A magnificent hymn addressed to Rudra (Shiva) in both his fierce and benevolent aspects, invoking peace, protection, and universal well-being.',
-      summaryDeva: 'रुद्र (शिव) यांच्या उग्र आणि शांत दोन्ही रूपांची स्तुती करणारे महान सूक्त, जे शांती, संरक्षण आणि विश्वाच्या कल्याणासाठी गायले जाते.',
+      summaryDeva: 'रुद्राच्या उग्र आणि शांत अशा दोन्ही रूपांना या मंत्रांत नमस्कार केला आहे. त्याने राग आवरावा आणि सर्वांचे रक्षण करावे, अशी प्रार्थना त्यात आहे.',
       verse: {
         deva: 'नमस्ते रुद्र मन्यव उतोत इषवे नमः ।\nनमस्ते अस्तु धन्वने बाहुभ्यामुत ते नमः ॥',
         trans: 'namaste rudra manyava utota iṣave namaḥ |\nnamaste astu dhanvane bāhubhyāmuta te namaḥ ||',
@@ -843,11 +843,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'TS 4.7',
       citationDeva: 'तैत्तिरीय ४.७',
       summary: 'A companion hymn to Sri Rudram, praying for daily physical, mental, agricultural, and spiritual blessings using the repeating refrain "ca me" (and to me).',
-      summaryDeva: 'श्रीरुद्र सूक्ताचा जोडभाग, ज्यामध्ये \'च मे\' (आणि मला लाभो) या शब्दांच्या पुनरावृत्तीने अन्न, आरोग्य, बुद्धी व आध्यात्मिक प्रगतीची याचना केली आहे.',
+      summaryDeva: 'श्रीरुद्राच्या पाठानंतर हे मंत्र म्हणतात. ‘च मे’, म्हणजे ‘आणि मला मिळो’, हे शब्द त्यात पुन्हा पुन्हा येतात. अन्न, आरोग्य, सुख आणि बुद्धी असे सगळे त्यात मागितले आहे.',
       verse: {
         deva: 'शं च मे मयश्च मे प्रियं च मेऽनुकामश्च मे ।\nकामश्च मे सौमनसश्च मे भद्रं च मे श्रेयश्च मे ॥',
         trans: 'śaṃ ca me mayaśca me priyaṃ ca me\'nukāmaśca me |\nkāmaśca me saumanasaśca me bhadraṃ ca me śreyaśca me ||',
-        cite: 'TS 4.7.1'
+        cite: 'TS 4.7.3'
       }
     },
     {
@@ -856,7 +856,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'VS 34.1-6',
       citationDeva: 'वाजसनेयी ३४.१-६',
       summary: 'A beautiful prayer of six verses from the Shukla Yajurveda, focusing on the mind and requesting that it always resolve upon noble and auspicious thoughts.',
-      summaryDeva: 'शुक्ल यजुर्वेदातील ६ श्लोकांचे प्रसिद्ध सूक्त, ज्यामध्ये आपले मन नेहमी चांगल्या आणि कल्याणकारी विचारांकडेच वळावे अशी प्रार्थना केली आहे.',
+      summaryDeva: 'शुक्ल यजुर्वेदातल्या सहा मंत्रांचे हे प्रसिद्ध सूक्त आहे. ‘माझ्या मनात नेहमी चांगले संकल्प असोत,’ अशी प्रार्थना प्रत्येक मंत्राच्या शेवटी येते.',
       verse: {
         deva: 'यज्जाग्रतो दूरमुदैति दैवं तदु सुप्तस्य तथैवेति ।\nदूरङ्गमं ज्योतिषां ज्योतिरेकं तन्मे मनः शिवसङ्कल्पमस्तु ॥',
         trans: 'yajjāgrato dūramudaiti daivaṃ tadu suptasya tathaiveti |\ndūraṅgamaṃ jyotiṣāṃ jyotirekaṃ tanme manaḥ śivasaṅkalpamastu ||',
@@ -865,11 +865,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Īśāvāsya Mantras (Īśa Upaniṣad)',
-      nameDeva: 'ईशावास्य मन्त्र (ईशोपनिषद्)',
+      nameDeva: 'ईशावास्य मंत्र (ईशोपनिषद)',
       citation: 'VS 40',
       citationDeva: 'वाजसनेयी ४०',
       summary: 'The entire 40th and final chapter of the Shukla Yajurveda Samhita, which forms the famous Ishavasya Upanishad, exploring self-realization and action without attachment.',
-      summaryDeva: 'शुक्ल यजुर्वेद संहितेचा शेवटचा (४० वा) अध्याय, जो प्रसिद्ध \'ईशोपनिषद\' आहे. यात निष्काम कर्म आणि आत्मज्ञानाचा सुंदर समन्वय सांगितला आहे.',
+      summaryDeva: 'शुक्ल यजुर्वेद संहितेचा चाळिसावा, म्हणजे शेवटचा अध्याय हेच ईशोपनिषद आहे. आसक्ती न ठेवता कर्म कसे करावे आणि स्वतःला कसे ओळखावे, हे त्यात सांगितले आहे.',
       verse: {
         deva: 'ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥',
         trans: 'iśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam ||',
@@ -878,11 +878,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Mahāmṛtyuñjaya Mantra',
-      nameDeva: 'महामृत्युञ्जय मन्त्र',
+      nameDeva: 'महामृत्युंजय मंत्र',
       citation: 'VS 3.60 / TS 1.8.6',
       citationDeva: 'वाजसनेयी ३.६० / तैत्तिरीय १.८.६',
-      summary: 'The great mantra of liberation from death, wishing for spiritual immortality and physical well-being, addressed to Tryambaka (Shiva).',
-      summaryDeva: 'मृत्यूच्या भयापासून मुक्त करणारे आणि अमृतत्वाची प्राप्ती करून देणारे महान सूक्त, ज्यामध्ये शंकराची त्रिनेत्र रूपी आराधना केली आहे.',
+      summary: 'A verse to Tryambaka (Rudra, later Shiva), asking to be freed from death as a ripe cucumber comes away from its stalk.',
+      summaryDeva: 'त्र्यंबक, म्हणजे तीन डोळ्यांचा शिव, याची ही प्रार्थना आहे. पिकलेली काकडी देठापासून सहज सुटते, तसे मला मृत्यूपासून सोडव, असे त्यात मागितले आहे.',
       verse: {
         deva: 'त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥',
         trans: 'tryambakaṃ yajāmahe sugandhiṃ puṣṭi-vardhanam |\nurvārukam iva bandhanān mṛtyor mukṣīya mā\'mṛtāt ||',
@@ -891,11 +891,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Śānti Mantra',
-      nameDeva: 'शान्ति मन्त्र',
+      nameDeva: 'शांतिमंत्र',
       citation: 'VS 36.17',
       citationDeva: 'वाजसनेयी ३६.१७',
-      summary: 'A grand invocation of peace for the entire cosmos, praying for tranquility in the sky, earth, waters, plants, trees, and the ultimate Brahman.',
-      summaryDeva: 'वैश्विक शांततेची प्रार्थना, ज्यामध्ये अंतरिक्ष, पृथ्वी, जल, वनस्पती आणि परमेश्वरासह संपूर्ण ब्रह्मांडासाठी शांतीची याचना केली आहे.',
+      summary: 'A prayer for peace in the sky, the air, the earth, waters, plants and trees, in the gods and in Brahman, and finally in oneself.',
+      summaryDeva: 'आकाश, पृथ्वी, पाणी, वनस्पती, देव आणि ब्रह्म या सगळ्यांत शांती असो, अशी ही प्रार्थना आहे. ‘ती शांती मलाही मिळो,’ असे शेवटी म्हटले आहे.',
       verse: {
         deva: 'द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।\nवनस्पतयः शान्तिर्विश्वेदेवाः शान्तिर्ब्रह्म शान्तिः सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥',
         trans: 'dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntih |\nvanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntih śāntireva śāntih sā mā śāntiredhi ||',
@@ -909,8 +909,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'बृहत् साम',
       citation: 'SV Gāna Tradition',
       citationDeva: 'सामवेद गान परंपरा',
-      summary: 'A magnificent melody sung to express cosmic grandeur and strength. In the Bhagavad Gita (10.35), Lord Krishna declares: "Of hymns, I am the Bṛhat-sāma."',
-      summaryDeva: 'वैश्विक भव्यता आणि शक्तीचे प्रदर्शन करणारे सामवेदाचे संगीत. भगवद्गीतेमध्ये (१०.३५) श्रीकृष्ण म्हणतात: "गायनात मी बृहत्-साम आहे."',
+      summary: 'A grand melody sung in the great Soma rites and linked in the Brāhmaṇas with the sky. In the Bhagavad Gita (10.35) Krishna says: “Of sāmans I am the Bṛhat-sāman.” The verse below is Gita 10.22, where he calls himself the Sāmaveda among the Vedas.',
+      summaryDeva: 'मोठ्या सोमयज्ञात हे साम गातात. ब्राह्मण ग्रंथ त्याचे नाते आकाशाशी जोडतात. ‘सामांमध्ये मी बृहत्साम आहे,’ असे श्रीकृष्ण गीतेत (१०.३५) म्हणतात. खालचा श्लोक मात्र गीता १०.२२ आहे.',
       verse: {
         deva: 'वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।\nइन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥',
         trans: 'vedānāṃ sāmavedo\'smi devānāmasmi vāsavaḥ |\nindriyāṇāṃ manaścāsmi bhūtānāmasmi cetanā ||',
@@ -920,10 +920,10 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Rathantara Sāma',
       nameDeva: 'रथन्तर साम',
-      citation: 'SV 1.1.1',
-      citationDeva: 'सामवेद १.१.१',
-      summary: 'One of the oldest and most sacred melodies of the Sāmaveda, traditionally associated with the cosmic order (Ṛta) and the movement of the sun.',
-      summaryDeva: 'सामवेदातील सर्वात जुन्या आणि पवित्र स्वरांपैकी एक, जे वैश्विक नियम (ऋत) आणि सूर्याच्या प्रवासाशी संबंधित मानले जाते.',
+      citation: 'SV 1.233',
+      citationDeva: 'सामवेद १.२३३',
+      summary: 'One of the most honoured melodies of the Sāmaveda, linked in the Brāhmaṇas with the earth, as the Bṛhat is with the sky. It is sung on the verse “abhi tvā śūra nonumaḥ”. The verse shown below is the opening of the Sāmaveda.',
+      summaryDeva: 'सामवेदातल्या सर्वांत मानाच्या सामांपैकी हे एक आहे. बृहत् सामाचे नाते आकाशाशी, तर याचे पृथ्वीशी मानतात. ते ‘अभि त्वा शूर नोनुमः’ या ऋचेवर गातात. खाली सामवेदाची पहिली ऋचा दिली आहे.',
       verse: {
         deva: 'अग्न आ याहि वीतये गृणानो हव्यदातये ।\nनि होता सत्सि बर्हिषि ॥',
         trans: 'agna ā yāhi vītaye gṛṇāno havyadātaye |\nni hotā satsi barhiṣi ||',
@@ -935,8 +935,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'वामदेव्य साम',
       citation: 'SV 1.169',
       citationDeva: 'सामवेद १.१६९',
-      summary: 'A beautiful melody chanted to invoke absolute harmony, natural growth, and peace, symbolizing the vital breath (Prana) and cosmic integration.',
-      summaryDeva: 'कौठुंबिक आणि सामाजिक ऐक्य व शांती प्रस्थापित करण्यासाठी गायले जाणारे सामवेदाचे अत्यंत लोकप्रिय संगीत, जे प्राण आणि विश्वाचे नाते स्पष्ट करते.',
+      summary: 'A gentle melody sung on the verse “kayā naś citra” to bring peace and to set right what may have gone wrong in a rite.',
+      summaryDeva: 'हे साम ‘कया नश्चित्र’ या ऋचेवर गातात. शांती लाभावी आणि विधीत काही चुकले असल्यास ते सुधारावे, म्हणून ते म्हटले जाते.',
       verse: {
         deva: 'कया नश्चित्र आ भुवदूती सदावृधः सखा ।\nकया शचिष्ठया वृता ॥',
         trans: 'kayā naścitra ā bhuvadūtī sadāvṛdhaḥ sakhā |\nkayā śaciṣṭhayā vṛtā ||',
@@ -946,27 +946,27 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Pavamāna Soma Chants',
       nameDeva: 'पवमान सोम गान',
-      citation: 'SV 2.1.1.1',
-      citationDeva: 'सामवेद २.१.१.१',
-      summary: 'Hymns sung during the pressing and purification of the Soma juice, invoking spiritual ecstasy, inner purification, and light.',
-      summaryDeva: 'सोमररस शुद्ध करताना गायले जाणारे मंत्र, जे मनाची शुद्धी, आध्यात्मिक आनंद आणि अंतःकरणातील प्रकाशाचे आवाहन करतात.',
+      citation: 'SV 1.467',
+      citationDeva: 'सामवेद १.४६७',
+      summary: 'Chants sung while the Soma juice is pressed and strained, praising the drink as it flows clear.',
+      summaryDeva: 'सोमरस गाळून शुद्ध करताना ही सामे गातात. पवमान म्हणजे गाळला जाणारा, शुद्ध होणारा सोम. त्याचीच स्तुती यात आहे.',
       verse: {
-        deva: 'उच्चा ते जातम् अंधसो दिवि सद्भूम्य आ ददे ।\nउग्रं शर्म mahi श्रवः ॥',
+        deva: 'उच्चा ते जातम् अंधसो दिवि सद्भूम्य आ ददे ।\nउग्रं शर्म महि श्रवः ॥',
         trans: 'uccā te jātam andhaso divi sadbhūmya ā dade |\nugraṃ śarma mahi śravaḥ ||',
-        cite: 'SV 2.1.1.1'
+        cite: 'SV 1.467'
       }
     },
     {
       name: 'Jyeṣṭha Sāma',
       nameDeva: 'ज्येष्ठ साम',
-      citation: 'SV 1.467',
-      citationDeva: 'सामवेद १.४६७',
-      summary: 'The "Elder Chants", highly sacred melodies used during major sacrifices to cleanse sins and align the consciousness with the cosmic head.',
-      summaryDeva: 'ज्येष्ठ साम म्हणजे पापांचे क्षालन करणारे आणि मानवी चेतनेला वैश्विक विराट स्वरूपाशी जोडणारे सामवेदाचे प्रमुख आणि पवित्र मंत्र.',
+      citation: 'SV 1.67',
+      citationDeva: 'सामवेद १.६७',
+      summary: 'The “Elder Chants”, a small group of melodies held especially sacred. Tradition credits their recitation with removing sins.',
+      summaryDeva: 'ज्येष्ठ साम म्हणजे मोठ्या मानाची काही निवडक सामे. त्यांच्या पठणाने पाप दूर होते, असे परंपरा मानते. खालच्या ऋचेत अग्नीची स्तुती आहे.',
       verse: {
         deva: 'मूर्धानं दिवो अरतिं पृथिव्या वैश्वानरमृत आ जातमग्निम् ।\nकविं सम्राजमतिथिं जनानामासन्ना पात्रं जनयन्त देवाः ॥',
         trans: 'mūrdhānaṃ divo aratiṃ pṛthivyā vaiśvānarāmṛta ā jātamagnim |\nkaviṃ samrājamatitiṃ janānāmāsannā pātraṃ janayenta devāḥ ||',
-        cite: 'SV 1.467'
+        cite: 'SV 1.67'
       }
     }
   ],
@@ -976,8 +976,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'भूमि सूक्त (पृथ्वी सूक्त)',
       citation: 'AV 12.1',
       citationDeva: 'अथर्ववेद १२.१',
-      summary: 'A magnificent 63-verse hymn to Mother Earth, celebrated as the world\'s earliest anthem of ecological consciousness and harmony between humans and nature.',
-      summaryDeva: 'पृथ्वीमातेची स्तुती करणारे ६३ श्लोकांचे भव्य सूक्त. पर्यावरण चेतना आणि मनुष्य व निसर्ग यांच्यातील संबंध स्पष्ट करणारे जगातील पहिले निसर्गगीत मानले जाते.',
+      summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
+      summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो, अशी प्रार्थनाही आहे.',
       verse: {
         deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता मयू ।\nतस्यै  हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
         trans: 'śilā bhūmi raśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā mayū |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
@@ -990,7 +990,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'AV 11.4',
       citationDeva: 'अथर्ववेद ११.४',
       summary: 'A profound hymn glorifying Prāṇa (the vital breath/life-force) as the supreme ruler of all beings, which animates the universe.',
-      summaryDeva: 'प्राणाला (प्राणवायू/जीवनशक्ती) विश्वाचा अधिपती मानून त्याची स्तुती करणारे सूक्त, जे सजीव सृष्टीला चैतन्य प्रदान करते.',
+      summaryDeva: 'हे सूक्त प्राणाला, म्हणजे आपल्या श्वासातल्या जीवनशक्तीला नमस्कार करते. सगळे जग त्याच्याच ताब्यात आहे, असे ते सांगते.',
       verse: {
         deva: 'प्राणाय नमो यस्य सर्वमिदं वशे ।\nयो भूतः सर्वस्येश्वरो यस्मिन् सर्वं प्रतिष्ठितम् ॥',
         trans: 'prāṇāya namo yasya sarvamidaṃ vaśe |\nyo bhūtaḥ sarvasyeśvaro yasmin sarvaṃ pratiṣṭhitam ||',
@@ -1002,8 +1002,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'काल सूक्त',
       citation: 'AV 19.53-54',
       citationDeva: 'अथर्ववेद १९.५३-५४',
-      summary: 'A profound philosophical hymn that personifies Time (Kāla) as the primordial horse, the generator of heaven and earth, and the supreme ruler of all.',
-      summaryDeva: 'काळ (वेळ) या वैश्विक तत्त्वाची स्तुती करणारे सूक्त, ज्यामध्ये काळाला सर्व सृष्टीचा निर्माता, नियंत्रक आणि सर्वोच्च सत्ता मानले गेले आहे.',
+      summary: 'A philosophical hymn that pictures Time (Kāla) as a horse with seven reins, the maker of heaven and earth and the ruler of all.',
+      summaryDeva: 'या सूक्तात काळाला सात लगामांच्या घोड्याची उपमा दिली आहे. आकाश, पृथ्वी आणि सगळे प्राणी काळातूनच निर्माण झाले, असे ते सांगते.',
       verse: {
         deva: 'कालो अश्वो वहति सप्तरश्मिः सहस्राक्षो अजरो भूरिरेताः ।\nतमारोहन्ति कवयो विपश्चितस्तस्य चक्रा भुवनानि विश्वा ॥',
         trans: 'kālo aśvo vahati saptaraśmiḥ sahasrākṣo ajaro bhūriretāḥ |\ntamārohanti kavayo vipaścitastasya cakrā bhuvanāni viśvā ||',
@@ -1012,11 +1012,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Brahma-Cārī Sūkta',
-      nameDeva: 'ब्रह्मचारिसूक्त',
+      nameDeva: 'ब्रह्मचारी सूक्त',
       citation: 'AV 11.5',
       citationDeva: 'अथर्ववेद ११.५',
-      summary: 'Glorifies the spiritual student (Brahmachari) who, through self-discipline and austerity (Tapas), becomes a cosmic force that sustains the gods and the universe.',
-      summaryDeva: 'ब्रह्मचाऱ्याचे (विद्यार्थी/साधक) महात्म्य सांगणारे सूक्त. तपश्चर्या आणि संयमाद्वारे साधक स्वतः कसा वैश्विक शक्तीचा भाग बनतो याचे यात सुंदर वर्णन आहे.',
+      summary: 'Praises the Vedic student (Brahmachari), whose discipline and austerity (Tapas) are said to hold up earth and heaven.',
+      summaryDeva: 'गुरूंकडे राहून शिकणाऱ्या ब्रह्मचाऱ्याची या सूक्तात स्तुती आहे. त्याच्या तपामुळे पृथ्वी आणि आकाश टिकून आहेत, असे ते सांगते.',
       verse: {
         deva: 'ब्रह्मचारीष्णंश्चरति रोदसी उभे तस्मिन्देवाः संमनसो भवन्ति ।\nस दाधार पृथिवीं दिवं च स आचार्यं तपसा पिपर्ति ॥',
         trans: 'brahmacārīṣṇaṃścarati rodasī ubhe tasmindevāḥ saṃmanaso bhavanti |\nsa dādhāra pṛthivīṃ divaṃ ca sa ācāryaṃ tapasā piparti ||',
@@ -1025,11 +1025,11 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Bhaiṣajya Sūkta',
-      nameDeva: 'भेषज्य सूक्त',
+      nameDeva: 'भैषज्य सूक्त',
       citation: 'AV 1.2',
       citationDeva: 'अथर्ववेद १.२',
-      summary: 'Healing hymns dedicated to curing physical diseases, utilizing natural elements like water, wind, and herbs, forming the basis of Ayurveda.',
-      summaryDeva: 'शारीरिक व्याधींचे निवारण करण्यासाठी रचलेले रोगनिवारक सूक्त, ज्यामध्ये जल, वायू व औषधी वनस्पतींच्या साह्याने आरोग्य प्राप्तीची प्रार्थना केली आहे.',
+      summary: 'One of the many healing hymns of the Atharvaveda. This one uses the reed, called the son of the Rain and the Earth, as a remedy. Later āyurvedic authors linked their own tradition with this Veda.',
+      summaryDeva: 'अथर्ववेदात आजार बरे करण्यासाठी अनेक सूक्ते आहेत, त्यांतले हे एक आहे. पाऊस आणि पृथ्वी यांचे मूल मानलेल्या बोरूचा उपाय म्हणून त्यात उपयोग केला आहे.',
       verse: {
         deva: 'विद्मा शरस्य पितरं पर्जन्यं भूरिधायसम् ।\nविद्मो ष्वस्य मातरं पृथिवीं भूरिवर्पसम् ॥',
         trans: 'vidmā śarasya pitaraṃ parjanyaṃ bhūridhāyasam |\nvidmo ṣvasya mātaraṃ pṛthivīṃ bhūrivarpasam ||',
@@ -1037,12 +1037,12 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       }
     },
     {
-      name: 'Kāmada Sūkta',
-      nameDeva: 'कामद सूक्त',
+      name: 'Kāma Sūkta',
+      nameDeva: 'काम सूक्त',
       citation: 'AV 19.52',
       citationDeva: 'अथर्ववेद १९.५२',
-      summary: 'Hymn to Kama (desire), celebrated as the primordial seed of mind and the creative impulse of the cosmos, which precedes all creation.',
-      summaryDeva: 'काम (इच्छा किंवा सृजनशीलता) या शक्तीची स्तुती, जे सृष्टीच्या आरंभी मनाचे पहिले बीज व उत्पत्तीची पहिली प्रेरणा म्हणून अस्तित्वात होते.',
+      summary: 'Hymn to Kāma (desire), called the first seed of mind, which was there before the rest of creation.',
+      summaryDeva: 'काम म्हणजे इच्छा. सृष्टीच्या आरंभी मनाचे पहिले बीज म्हणून इच्छाच होती, असे हे सूक्त सांगते, आणि तिच्याकडे समृद्धी मागते.',
       verse: {
         deva: 'कामस्तदग्रे समवर्तत मनसो रेतः प्रथमं यदासीत् ।\nस काम कामेन बृहता सयोनी रायस्पोषं यजमानाय धेहि ॥',
         trans: 'kāmastadgre samavartata manaso retaḥ prathamaṃ yadāsīt |\nsa kāma kāmena bṛhatā sayonī rāyaspoṣaṃ yajamānāya dhēhi ||',
@@ -1062,25 +1062,25 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '40 adhyāyas in 8 pañcikās',
-      structureDeva: '८ पञ्चिका, ४० अध्याय',
+      structureDeva: '४० अध्याय, ८ पंचिका',
       region: 'Pan-Indian; principal Rigvedic Brāhmaṇa',
-      regionDeva: 'संपूर्ण भारतात; ऋग्वेदाचा मुख्य ब्राह्मण ग्रंथ',
-      desc: 'Attributed to sage Mahidāsa Aitareya. The principal Brāhmaṇa of the Rigveda. Treats the Soma sacrifice in detail, the royal consecration (Rājasūya), the Mahāvrata winter rite, and contains the famous Śunaḥśepa narrative — one of the earliest extended stories in Indic literature.',
-      descDeva: 'महिदास ऐतरेय ऋषींची रचना. ऋग्वेदाचा मुख्य ब्राह्मण ग्रंथ. सोमयाग, राजसूय अभिषेक, महाव्रत हिवाळी विधी आणि भारतीय साहित्यातील सर्वात प्राचीन विस्तृत कथांपैकी एक मानली जाणारी शुनःशेप कथा यात आहे.'
+      regionDeva: 'संपूर्ण भारतात',
+      desc: 'Traditionally attributed to sage Mahidāsa Aitareya. The principal Brāhmaṇa of the Rigveda. Treats the Soma sacrifice in detail, along with the Agnihotra and the royal consecration (Rājasūya), and contains the famous Śunaḥśepa narrative, one of the early extended stories in Indic literature.',
+      descDeva: 'हा ऋग्वेदाचा मुख्य ब्राह्मण ग्रंथ आहे. तो महिदास ऐतरेय यांचा मानतात. सोमयज्ञ, अग्निहोत्र आणि राजाचा राजसूय अभिषेक यांचे वर्णन त्यात आहे. शुनःशेपाची प्रसिद्ध कथाही त्यातच आहे.'
     },
     {
       name: 'Kauṣītaki / Śāṅkhāyana Brāhmaṇa',
-      deva: 'कौषीतकि / शाङ्खायन ब्राह्मण',
+      deva: 'कौषीतकी / शांखायन ब्राह्मण',
       category: 'Bāṣkala / Śāṅkhāyana recension',
-      categoryDeva: 'बाष्कल / शाङ्खायन शाखा',
+      categoryDeva: 'बाष्कल / शांखायन शाखा',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '30 adhyāyas',
       structureDeva: '३० अध्याय',
       region: 'Historically Gujarat & Rajasthan; surviving in manuscripts',
-      regionDeva: 'ऐतिहासिकदृष्ट्या गुजरात व राजस्थान',
-      desc: 'The second surviving Rigvedic Brāhmaṇa. More systematic than the Aitareya — opens with the consecration of the priest and proceeds through the Agnihotra, the new- and full-moon rites, the four-monthly rites, and the soma sacrifices. The accompanying Kauṣītaki Āraṇyaka and Upaniṣad form one of the most important Rigvedic intellectual lineages.',
-      descDeva: 'दुसरा उपलब्ध ऋग्वेदीय ब्राह्मण. ऐतरेयापेक्षा अधिक सुव्यवस्थित — पुरोहित दीक्षा, अग्निहोत्र, दर्श-पूर्णमास, चातुर्मास्य व सोमयाग या क्रमाने. यासोबत येणारे कौषीतकि आरण्यक व उपनिषद ऋग्वेदीय बौद्धिक परंपरेचे महत्त्वाचे अंग आहेत.'
+      regionDeva: 'पूर्वी गुजरात व राजस्थानात',
+      desc: 'The second surviving Rigvedic Brāhmaṇa, and more systematic than the Aitareya. It proceeds from the setting up of the fires through the Agnihotra, the new- and full-moon rites and the four-monthly rites to the soma sacrifices. The accompanying Kauṣītaki Āraṇyaka and Upaniṣad continue the same line.',
+      descDeva: 'ऋग्वेदाचा हा दुसरा उपलब्ध ब्राह्मण आहे. त्याची मांडणी ऐतरेयापेक्षा अधिक नीट आहे. अग्नीची स्थापना, अग्निहोत्र, अमावस्या-पौर्णिमेचे विधी, चार महिन्यांनी येणारे विधी आणि सोमयज्ञ असा त्याचा क्रम आहे.'
     },
     {
       name: 'Paiṅgi Brāhmaṇa',
@@ -1090,31 +1090,31 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Lost',
       statusDeva: 'लुप्त',
       structure: 'No surviving text; cited by later commentators',
-      structureDeva: 'मूळ ग्रंथ अनुपलब्ध; भाष्यांत संदर्भ',
+      structureDeva: 'मूळ ग्रंथ उपलब्ध नाही, फक्त उल्लेख मिळतात',
       region: 'Historically Northern India',
-      regionDeva: 'ऐतिहासिकदृष्ट्या उत्तर भारत',
+      regionDeva: 'पूर्वी उत्तर भारतात',
       desc: 'A Brāhmaṇa belonging to a now-lost Rigvedic shakha (probably Paiṅgi). Quoted by Sāyaṇa and other mediaeval commentators on the Veda, but the independent text has not survived.',
-      descDeva: 'पैङ्गि नावाच्या आता लुप्त झालेल्या ऋग्वेद शाखेचा ब्राह्मण. सायणाचार्य व इतर मध्ययुगीन भाष्यकारांनी याचे अवतरण दिले आहे, परंतु स्वतंत्र ग्रंथ शिल्लक नाही.'
+      descDeva: 'हा ऋग्वेदाच्या लुप्त झालेल्या पैंगी शाखेचा ब्राह्मण आहे. सायणाचार्य आणि इतर भाष्यकारांनी त्यातली वाक्ये उद्धृत केली आहेत, पण मूळ ग्रंथ आज उपलब्ध नाही.'
     }
   ],
   yajur: [
     {
       name: 'Śatapatha Brāhmaṇa — Mādhyandina',
-      deva: 'शतपथ ब्राह्मण — माध्यन्दिन',
+      deva: 'शतपथ ब्राह्मण (माध्यंदिन)',
       category: 'Śukla Yajurveda',
       categoryDeva: 'शुक्ल यजुर्वेद',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '14 kāṇḍas, 100 adhyāyas, 7,624 brāhmaṇas',
-      structureDeva: '१४ कांडे, १०० अध्याय, ७,६२४ ब्राह्मण',
+      structure: '14 kāṇḍas, 100 adhyāyas, 7,624 kaṇḍikās',
+      structureDeva: '१४ कांडे, १०० अध्याय, ७,६२४ कंडिका',
       region: 'North & Central India',
       regionDeva: 'उत्तर व मध्य भारत',
-      desc: 'The "Brāhmaṇa of a Hundred Paths" — the longest single text of the Vedic prose canon. Attributed in part to Yājñavalkya. Treats every major Vedic rite, contains the earliest Indic flood narrative (Manu and the fish), the Pravargya, the Aśvamedha, the Agnicayana fire-altar construction, and embeds the Bṛhadāraṇyaka Upaniṣad as its final book.',
-      descDeva: '"शंभर मार्गांचा ब्राह्मण" — वैदिक गद्य परंपरेचा सर्वात मोठा ग्रंथ. याज्ञवल्क्य ऋषींना श्रेय. सर्व प्रमुख वैदिक विधी, मनू व मत्स्याचा प्राचीनतम जलप्रलय वृत्तांत, प्रवर्ग्य, अश्वमेध, अग्निचयन आणि शेवटी बृहदारण्यक उपनिषद यांचा समावेश.'
+      desc: 'The “Brāhmaṇa of a Hundred Paths”, the longest single text of Vedic prose. Attributed in part to Yājñavalkya. Treats the major Vedic rites, including the Pravargya, the Aśvamedha and the Agnicayana fire-altar, contains the earliest surviving Indic flood narrative (Manu and the fish), and ends with the Bṛhadāraṇyaka Upaniṣad.',
+      descDeva: 'शतपथ म्हणजे शंभर मार्गांचा. वेदातल्या गद्याचा हा सर्वांत मोठा ग्रंथ आहे. त्यातला बराच भाग याज्ञवल्क्यांच्या नावावर आहे. मोठे यज्ञ, अग्निवेदीची रचना आणि मनू व माशाची कथा त्यात आहे. त्याचा शेवट बृहदारण्यक उपनिषदाने होतो.'
     },
     {
       name: 'Śatapatha Brāhmaṇa — Kāṇva',
-      deva: 'शतपथ ब्राह्मण — काण्व',
+      deva: 'शतपथ ब्राह्मण (काण्व)',
       category: 'Śukla Yajurveda',
       categoryDeva: 'शुक्ल यजुर्वेद',
       status: 'Fully Extant',
@@ -1124,7 +1124,7 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       region: 'South India, Maharashtra, Odisha',
       regionDeva: 'दक्षिण भारत, महाराष्ट्र, ओडिशा',
       desc: 'The Kāṇva recension of the Śatapatha — textually close to the Mādhyandina but differently divided, shorter in some passages and longer in others. Both recensions are accepted and chanted.',
-      descDeva: 'शतपथ ब्राह्मणाची काण्व शाखा — माध्यन्दिनासारखीच पण विभागणी वेगळी; काही ठिकाणी लहान, इतर ठिकाणी मोठी. दोन्ही शाखा मान्य आहेत व पठण केल्या जातात.'
+      descDeva: 'ही शतपथ ब्राह्मणाची काण्व शाखेतली आवृत्ती आहे. ती माध्यंदिन आवृत्तीसारखीच आहे, पण भागांची विभागणी वेगळी आहे. काही ठिकाणी ती छोटी आहे, तर काही ठिकाणी मोठी. दोन्ही आवृत्त्या प्रमाण मानतात.'
     },
     {
       name: 'Taittirīya Brāhmaṇa',
@@ -1137,8 +1137,8 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '३ कांडे, २८ प्रपाठक',
       region: 'South India',
       regionDeva: 'दक्षिण भारत',
-      desc: 'A continuation of the Taittirīya Saṃhitā in the same Black-Yajurveda manner — interleaving mantra and prose explanation. Treats the Nakṣatra-iṣṭi, the Aśvamedha, the Puruṣamedha, and contains the seed of the Pañcāgni-vidyā that the Upaniṣads later expand.',
-      descDeva: 'तैत्तिरीय संहितेचाच विस्तार — कृष्ण यजुर्वेदी पद्धतीने मंत्र व गद्य विधी एकत्र. नक्षत्रेष्टि, अश्वमेध, पुरुषमेध, आणि उपनिषदांमध्ये पुढे विस्तारित होणाऱ्या पञ्चाग्निविद्येचे बीज यात आहे.'
+      desc: 'A continuation of the Taittirīya Saṃhitā in the same Black-Yajurveda manner, interleaving mantra and prose explanation. Treats the offerings to the Nakṣatras, the Aśvamedha and the Puruṣamedha, and tells an early version of the Naciketas story.',
+      descDeva: 'हा तैत्तिरीय संहितेचाच पुढचा भाग म्हणता येईल. त्यातही मंत्र आणि गद्य स्पष्टीकरण एकत्र आहे. नक्षत्रांसाठी करायचे यज्ञ, अश्वमेध आणि पुरुषमेध यांचे वर्णन त्यात आहे. नचिकेताची जुनी कथाही त्यात मिळते.'
     },
     {
       name: 'Maitrāyaṇī Brāhmaṇa',
@@ -1148,11 +1148,11 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
       structure: 'No separate Brāhmaṇa text; exposition embedded in the Saṃhitā',
-      structureDeva: 'स्वतंत्र ब्राह्मण ग्रंथ नाही; विवेचन संहितेतच गुंफलेले',
+      structureDeva: 'स्वतंत्र ग्रंथ नाही, स्पष्टीकरण संहितेतच',
       region: 'Western Maharashtra, Gujarat',
       regionDeva: 'पश्चिम महाराष्ट्र, गुजरात',
-      desc: 'In the Maitrāyaṇī school the Brāhmaṇa-style material is not a separate book — it is woven into the prose passages of the Maitrāyaṇī Saṃhitā itself. This is the defining feature of all Kṛṣṇa-Yajurveda schools, but most pronounced here. The Maitrāyaṇī Upaniṣad continues this line.',
-      descDeva: 'मैत्रायणी शाखेत ब्राह्मण-स्वरूपाचे विवेचन स्वतंत्र ग्रंथ म्हणून नाही — ते मैत्रायणी संहितेच्याच गद्य भागांत गुंफलेले आहे. कृष्ण यजुर्वेदाच्या सर्व शाखांचे हे वैशिष्ट्य, पण येथे सर्वाधिक स्पष्ट. मैत्रायणी उपनिषद् हीच परंपरा पुढे नेते.'
+      desc: 'In the Maitrāyaṇī school the Brāhmaṇa-style material is not a separate book. It is woven into the prose passages of the Maitrāyaṇī Saṃhitā itself. The mixing of mantra and explanation is typical of the Kṛṣṇa Yajurveda. The Maitrāyaṇī Upaniṣad continues this line.',
+      descDeva: 'मैत्रायणी शाखेचा वेगळा ब्राह्मण ग्रंथ नाही. विधींचे स्पष्टीकरण मैत्रायणी संहितेच्या गद्य भागातच आहे. मंत्र आणि स्पष्टीकरण एकत्र असणे, हे कृष्ण यजुर्वेदाचे वैशिष्ट्यच आहे.'
     },
     {
       name: 'Kāṭhaka Brāhmaṇa',
@@ -1162,27 +1162,27 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
       structure: 'Fragments only; main Brāhmaṇa lost',
-      structureDeva: 'केवळ खंडित भाग उपलब्ध',
+      structureDeva: 'फक्त काही तुकडे उपलब्ध',
       region: 'Historically Kashmir',
-      regionDeva: 'ऐतिहासिकदृष्ट्या काश्मीर',
-      desc: 'The Brāhmaṇa of the Kaṭha school. The main text is lost; what survives is the Kāṭhaka-saṅkalana (a compilation of citations) and small fragments preserved in Kashmiri birch-bark manuscripts. The famous Kaṭha Upaniṣad descends from this lineage.',
-      descDeva: 'कठ शाखेचा ब्राह्मण. मुख्य ग्रंथ लुप्त; काठक-संकलन (अवतरण-संग्रह) व काश्मिरी भूर्जपत्र हस्तलिखितांतील छोटे तुकडे शिल्लक. प्रसिद्ध कठ उपनिषद् याच परंपरेतून आले आहे.'
+      regionDeva: 'पूर्वी काश्मीरमध्ये',
+      desc: 'The Brāhmaṇa of the Kaṭha school. The main text is lost. What survives is small fragments, chiefly in Kashmiri manuscripts, which modern scholars have collected (Kāṭhaka-saṅkalana). The famous Kaṭha Upaniṣad belongs to this lineage.',
+      descDeva: 'हा कठ शाखेचा ब्राह्मण आहे. मूळ ग्रंथ लुप्त झाला आहे. काश्मीरमधल्या हस्तलिखितांत त्याचे काही तुकडे मिळाले, आणि अभ्यासकांनी ते एकत्र केले. प्रसिद्ध कठ उपनिषद याच परंपरेतले आहे.'
     }
   ],
   sama: [
     {
       name: 'Pañcaviṃśa (Tāṇḍya-mahā) Brāhmaṇa',
-      deva: 'पञ्चविंश (ताण्ड्यमहा) ब्राह्मण',
+      deva: 'पंचविंश (तांड्य महा) ब्राह्मण',
       category: 'Kauthuma / Rāṇāyanīya',
       categoryDeva: 'कौथुम / राणायनीय',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '25 adhyāyas (hence "Pañcaviṃśa" — twenty-five)',
-      structureDeva: '२५ अध्याय (म्हणून "पञ्चविंश")',
+      structureDeva: '२५ अध्याय, म्हणून नाव पंचविंश',
       region: 'Gujarat, Maharashtra, Tamil Nadu',
       regionDeva: 'गुजरात, महाराष्ट्र, तमिळनाडू',
-      desc: 'Also known as the Tāṇḍya-mahā-brāhmaṇa. The principal Sāmavedic Brāhmaṇa — gives the choral-rite procedure, the Stomas, the Vrātyastoma (re-admission of outsiders), and the long sacrificial sessions (sattras). The widest catalogue of Sāmavedic chants in any single text.',
-      descDeva: 'ताण्ड्य-महा-ब्राह्मण म्हणूनही ओळखला जातो. सामवेदाचा मुख्य ब्राह्मण ग्रंथ — गायन विधी, स्तोम, व्रात्यस्तोम (बाहेरील लोकांना पुन्हा परंपरेत आणणारा विधी) आणि दीर्घ सत्र विधी. एका ग्रंथात सामगानाचा सर्वात विस्तृत संग्रह.'
+      desc: 'Also known as the Tāṇḍya-mahā-brāhmaṇa. The principal Sāmavedic Brāhmaṇa. It gives the procedure of the sung rites, the Stomas, the Vrātyastoma (admission of outsiders), and the long sacrificial sessions (sattras).',
+      descDeva: 'याला तांड्य महाब्राह्मण असेही म्हणतात. हा सामवेदाचा मुख्य ब्राह्मण आहे. यज्ञात सामे कशी गायची, हे तो सांगतो. परंपरेबाहेरच्या लोकांना सामावून घेणारा व्रात्यस्तोम विधी आणि दीर्घकाळ चालणारी सत्रे यांचे वर्णनही त्यात आहे.'
     },
     {
       name: 'Ṣaḍviṃśa Brāhmaṇa',
@@ -1192,11 +1192,11 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '6 adhyāyas — the "twenty-sixth" appendix to the Pañcaviṃśa',
-      structureDeva: '६ अध्याय — पञ्चविंशास "सव्विसावे" परिशिष्ट',
+      structureDeva: '६ अध्याय, पंचविंशाची पुरवणी',
       region: 'Gujarat, Maharashtra, Karnataka',
       regionDeva: 'गुजरात, महाराष्ट्र, कर्नाटक',
-      desc: 'Literally "the twenty-sixth" — a six-chapter appendix to the Pañcaviṃśa. Treats expiation rites for unfavourable omens and atharvanic remedies; its final chapter is the Adbhuta-brāhmaṇa on prodigies and portents.',
-      descDeva: 'शब्दशः "सव्विसावा" — पञ्चविंशास जोडलेला सहा अध्यायांचा परिशिष्ट. अशुभ शकुनांच्या प्रायश्चित्तविधी व अथर्ववेदीय शान्ती; शेवटचा अध्याय अद्भुत-ब्राह्मण असून तो उल्कापात व विलक्षण घटनांचा.'
+      desc: 'Literally “the twenty-sixth”, an appendix to the Pañcaviṃśa. Treats additional rites and expiations; its final chapter is the Adbhuta-brāhmaṇa on prodigies and portents.',
+      descDeva: 'षड्विंश म्हणजे सव्विसावा. पंचविंश ब्राह्मणाला जोडलेली ही पुरवणी आहे. काही जादा विधी आणि प्रायश्चित्ते त्यात आहेत. भूकंप, उल्का अशा विलक्षण घटनांसाठीचे शांतिविधी शेवटच्या अध्यायात दिले आहेत.'
     },
     {
       name: 'Sāmavidhāna Brāhmaṇa',
@@ -1209,8 +1209,8 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '३ प्रपाठक',
       region: 'Pan-Sāmavedic',
       regionDeva: 'सर्व सामवेदी परंपरांत',
-      desc: 'On the ritual application (vidhāna) of sāman chants — which chant cures which ailment, which secures rain, which secures progeny. The closest the Sāmavedic Brāhmaṇa literature comes to the medical-apotropaic register of the Atharvaveda.',
-      descDeva: 'सामगायनांच्या विधानाविषयी (कोणते साम कोणत्या रोगाचे, पावसाचे, प्रजेचे) — सामवेदी ब्राह्मण साहित्यातील अथर्ववेदीय वैद्यक-शांती शैलीच्या जवळ जाणारा ग्रंथ.'
+      desc: 'On the use (vidhāna) of sāman chants for particular ends: which chant is said to help in illness, which to bring rain, which to bring children. In this it stands close to the healing and protective charms of the Atharvaveda.',
+      descDeva: 'कोणत्या हेतूसाठी कोणते साम गायचे, हे हा ग्रंथ सांगतो. आजार बरा व्हावा, पाऊस पडावा, मुले व्हावीत, अशा इच्छांसाठी वेगवेगळी सामे दिली आहेत. अथर्ववेदातल्या मंत्रांशी त्याचे बरेच साम्य आहे.'
     },
     {
       name: 'Ārṣeya Brāhmaṇa',
@@ -1220,11 +1220,11 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '3 prapāṭhakas — an index of ṛṣis',
-      structureDeva: '३ प्रपाठक — ऋषींची सूची',
+      structureDeva: '३ प्रपाठक, ऋषींची सूची',
       region: 'Pan-Sāmavedic',
       regionDeva: 'सर्व सामवेदी परंपरांत',
-      desc: 'A short technical work giving the ṛṣi (sage) traditionally associated with each chant — Sāmaveda’s answer to a "table of authors". The Jaiminīya school has its own parallel Ārṣeya.',
-      descDeva: 'प्रत्येक सामगानाशी निगडित ऋषीचा निर्देश करणारा छोटा ग्रंथ — सामवेदाची "रचयिता-सूची". जैमिनीय शाखेचा स्वतंत्र समांतर आर्षेय ग्रंथ आहे.'
+      desc: 'A short technical work listing the names of the chants, many of them taken from the ṛṣi (sage) linked with each. The Jaiminīya school has its own parallel Ārṣeya.',
+      descDeva: 'सामांची नावे सांगणारा हा छोटा सूचीग्रंथ आहे. अनेक सामांना त्यांच्याशी जोडलेल्या ऋषींचीच नावे आहेत. जैमिनीय शाखेचा असाच एक स्वतंत्र आर्षेय ग्रंथ आहे.'
     },
     {
       name: 'Devatādhyāya Brāhmaṇa',
@@ -1237,8 +1237,8 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '१ अध्याय',
       region: 'Pan-Sāmavedic',
       regionDeva: 'सर्व सामवेदी परंपरांत',
-      desc: 'A single short chapter on the deities to whom the various chants are addressed — and on the symbolism of the seven svaras as gods, sages and metres.',
-      descDeva: 'सामगानांच्या देवतांविषयीचा एक छोटा अध्याय — सात स्वरांचे देव, ऋषि व छंद यांच्याशी असलेल्या प्रतीकात्मक संबंधाचे विवेचन.'
+      desc: 'A single short chapter on the deities to whom the chants belong, on the deities and colours of the metres, and on how the names of the metres are explained.',
+      descDeva: 'कोणत्या सामाची देवता कोणती, हे हा छोटा ग्रंथ सांगतो. छंदांच्या देवता, त्यांचे रंग आणि त्यांच्या नावांचे अर्थही त्यात दिले आहेत.'
     },
     {
       name: 'Saṃhitopaniṣad Brāhmaṇa',
@@ -1251,8 +1251,8 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '५ खंड',
       region: 'Pan-Sāmavedic',
       regionDeva: 'सर्व सामवेदी परंपरांत',
-      desc: 'A brief, esoteric work on the mystical correspondences between sāman chants and inner physiology — bridge between Brāhmaṇa and Upaniṣad in the Sāmavedic line.',
-      descDeva: 'सामगान व अंतःस्थ शरीर यांच्या गूढ अनुरूपतांविषयीचा एक छोटा, गुह्य ग्रंथ — सामवेदी परंपरेत ब्राह्मण व उपनिषद यांच्यातील पूल.'
+      desc: 'A brief work on the ways of reciting the Sāmaveda text and what each is said to bring, and on the duties of teacher and pupil.',
+      descDeva: 'सामवेदाचा पाठ कोणकोणत्या पद्धतींनी म्हणायचा आणि त्याचे फळ काय, हे हा छोटा ग्रंथ सांगतो. गुरू आणि शिष्य यांनी कसे वागावे, हेही त्यात आहे.'
     },
     {
       name: 'Vaṃśa Brāhmaṇa',
@@ -1262,11 +1262,11 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '1 short chapter — a teacher-lineage',
-      structureDeva: '१ छोटा अध्याय — गुरुपरंपरा',
+      structureDeva: '१ छोटा अध्याय, गुरूंची परंपरा',
       region: 'Pan-Sāmavedic',
       regionDeva: 'सर्व सामवेदी परंपरांत',
-      desc: 'The "lineage" Brāhmaṇa — a single chapter listing the unbroken chain of teachers through whom the Sāmavedic chants were transmitted. The closest the Vedic corpus comes to a list of its own pre-classical scholars.',
-      descDeva: '"वंश" — सामवेदी गायन संक्रमित करणाऱ्या अखंड गुरुपरंपरेची सूची असलेला एकच अध्याय. वैदिक साहित्यात आपल्याच पूर्वशास्त्रीय आचार्यांची सूची देणारा सर्वात जवळचा ग्रंथ.'
+      desc: 'The “lineage” Brāhmaṇa: a short text listing the chain of teachers through whom the Sāmavedic chants were handed down. The Bṛhadāraṇyaka Upaniṣad has similar lists for its own school.',
+      descDeva: 'सामगान कोणत्या गुरूंकडून कोणत्या शिष्यांकडे आले, याची यादी या छोट्या ग्रंथात आहे. बृहदारण्यक उपनिषदातही अशाच याद्या आहेत.'
     },
     {
       name: 'Jaiminīya Brāhmaṇa',
@@ -1275,12 +1275,12 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       categoryDeva: 'जैमिनीय / तलवकार',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '3 kāṇḍas, ~1,348 khaṇḍas',
-      structureDeva: '३ कांडे, सुमारे १,३४८ खंड',
+      structure: '3 kāṇḍas',
+      structureDeva: '३ कांडे',
       region: 'Preserved in Kerala and Tamil Nadu',
       regionDeva: 'केरळ व तमिळनाडूत जतन',
-      desc: 'The Brāhmaṇa of the Jaiminīya school — the longest and most narrative of all Sāmavedic Brāhmaṇas, with the largest single collection of Vedic legends (the tales of Cyavana and Sukanyā, Bhṛgu’s vision of the world to come, the dialogue of Yama and the dog Sārameya).',
-      descDeva: 'जैमिनीय शाखेचा ब्राह्मण — सर्व सामवेदी ब्राह्मणांत सर्वात मोठा व कथात्मक. च्यवन-सुकन्या, भृगूचा परलोक-दर्शन, यम व सारमेय कुत्र्याचा संवाद यांसारख्या वैदिक कथांचा सर्वात मोठा एकल संग्रह.'
+      desc: 'The Brāhmaṇa of the Jaiminīya school, very rich in stories. It holds one of the largest collections of Vedic legends, among them the tales of Cyavana and Sukanyā, Bhṛgu’s vision of the other world, and the dog Saramā and the Paṇis.',
+      descDeva: 'हा जैमिनीय शाखेचा ब्राह्मण आहे आणि तो कथांनी भरलेला आहे. च्यवन आणि सुकन्या, भृगूने पाहिलेला परलोक, सरमा कुत्री आणि पणी अशा अनेक जुन्या कथा त्यात मिळतात.'
     }
   ],
   atharva: [
@@ -1292,11 +1292,11 @@ const BRAHMANAS_DATA: Record<string, Shakha[]> = {
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: 'Two parts — Pūrva (5 prapāṭhakas) and Uttara (6 prapāṭhakas)',
-      structureDeva: 'दोन भाग — पूर्व (५ प्रपाठक), उत्तर (६ प्रपाठक)',
+      structureDeva: '२ भाग, पूर्व (५ प्रपाठक) आणि उत्तर (६ प्रपाठक)',
       region: 'Atharvavedic communities across India',
-      regionDeva: 'भारतातील अथर्ववेदी परंपरांत',
+      regionDeva: 'भारतातल्या अथर्ववेदी परंपरांत',
       desc: 'The only surviving Brāhmaṇa of the Atharvaveda. The Pūrva-bhāga lays out the supremacy of the Atharvan and the Brahman priest (who oversees the whole sacrifice); the Uttara-bhāga gives the technical procedure of the Soma rite from the Atharvan standpoint. Quotes the other three Vedas extensively and is one of the latest of the Brāhmaṇas.',
-      descDeva: 'अथर्ववेदाचा एकमेव उपलब्ध ब्राह्मण. पूर्व-भाग अथर्वन व ब्रह्मा पुरोहित (संपूर्ण यज्ञाचा निरीक्षक) यांचे श्रेष्ठत्व प्रतिपादन करतो; उत्तर-भाग अथर्वनी दृष्टीने सोमयागाची तांत्रिक प्रक्रिया देतो. इतर तीन वेदांतून विपुल अवतरण; सर्वात उत्तरकालीन ब्राह्मणांपैकी एक.'
+      descDeva: 'अथर्ववेदाचा हा एकच ब्राह्मण उपलब्ध आहे. पूर्वभागात अथर्ववेदाचे आणि ब्रह्मा या पुरोहिताचे महत्त्व सांगितले आहे. उत्तरभागात सोमयज्ञाचे विधी आहेत. इतर वेदांतली बरीच वाक्ये तो उद्धृत करतो. तो उशिराच्या ब्राह्मणांपैकी एक मानला जातो.'
     }
   ]
 };
@@ -1305,11 +1305,11 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
   rig: [
     {
       name: 'Opening — Agni the lowest, Viṣṇu the highest',
-      nameDeva: 'मंगलाचरण — अग्नि व विष्णु',
+      nameDeva: 'आरंभ: अग्नी आणि विष्णू',
       citation: 'AB 1.1.1',
       citationDeva: 'ऐतरेय ब्राह्मण १.१.१',
-      summary: 'The first sentence of the Aitareya Brāhmaṇa. Places Agni at the threshold (the fire on the household altar) and Viṣṇu at the limit (the sun, the wide-stepper) — and locates every other deity between them. The Brāhmaṇa’s entire cosmology in one line.',
-      summaryDeva: 'ऐतरेय ब्राह्मणाचे पहिले वाक्य. अग्नीला उंबरठ्यावर (कुटुंबाच्या वेदीवरील अग्नि) आणि विष्णूला सीमेवर (सूर्य, उरुक्रम) ठेवते — आणि बाकीच्या सर्व देवता या दोघांमध्ये स्थापन करते. एका ओळीत ब्राह्मणाची संपूर्ण विश्वरचना.',
+      summary: 'The first sentence of the Aitareya Brāhmaṇa. Agni, the fire close at hand, is the nearest of the gods, and Viṣṇu the furthest; all the other deities stand between them.',
+      summaryDeva: 'हे ऐतरेय ब्राह्मणाचे पहिले वाक्य आहे. देवांमध्ये अग्नी सर्वांत जवळचा आणि विष्णू सर्वांत दूरचा आहे. बाकीचे सगळे देव या दोघांच्या मध्ये येतात, असे ते सांगते.',
       verse: {
         deva: 'अग्निर्वै देवानामवमो विष्णुः परमस्तदन्तरेण सर्वा अन्या देवताः ॥',
         trans: 'agnir vai devānām avamo viṣṇuḥ paramas tad antareṇa sarvā anyā devatāḥ ||',
@@ -1318,45 +1318,45 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The Śunaḥśepa narrative',
-      nameDeva: 'शुनःशेपाख्यान',
+      nameDeva: 'शुनःशेपाची कथा',
       citation: 'AB 7.13–18',
       citationDeva: 'ऐतरेय ब्राह्मण ७.१३–१८',
-      summary: 'King Hariścandra promises Varuṇa his son in sacrifice in exchange for a son of his own. When the moment comes, the boy is replaced by Śunaḥśepa — a brahmin’s son sold by his father for a hundred cows. Bound to the stake, Śunaḥśepa prays his way through verses of the Ṛgveda; each verse loosens a binding. Recited at every Rājasūya consecration, and one of the earliest extended narratives in any Indic source.',
-      summaryDeva: 'राजा हरिश्चंद्र पुत्र मिळवण्याच्या बदल्यात वरुणाला आपला पुत्र अर्पण करण्याचे वचन देतो. प्रत्यक्ष यज्ञ-वेळी, मुलाच्या ऐवजी शुनःशेप — ज्याला त्याच्या वडिलांनी शंभर गायींच्या बदल्यात विकले होते — स्तंभाला बांधले जाते. शुनःशेप ऋग्वेदातील ऋचांच्या आधारे प्रार्थना करतो आणि प्रत्येक ऋचेसरशी एक बंधन सुटते. राजसूय अभिषेकात प्रत्येक वेळी पठण होणारी ही कथा भारतीय परंपरेतील सर्वात प्राचीन विस्तृत कथांपैकी एक.'
+      summary: 'The childless king Hariścandra asks Varuṇa for a son and promises to offer him in sacrifice. When the time comes, the prince buys a substitute: Śunaḥśepa, a brahmin’s son sold by his father for a hundred cows. Bound to the stake, Śunaḥśepa prays with verses of the Ṛgveda, and his bonds fall away. The story is prescribed for recitation at the Rājasūya, and is one of the early extended narratives in Indic literature.',
+      summaryDeva: 'राजा हरिश्चंद्राला मूल नव्हते. ‘मुलगा झाला तर तो तुलाच अर्पण करीन,’ असे वचन त्याने वरुणाला दिले. पुढे त्या राजपुत्राने स्वतःऐवजी शुनःशेपाला विकत घेतले. त्याच्या वडिलांनीच त्याला शंभर गाईंसाठी विकले होते. खांबाला बांधलेल्या शुनःशेपाने ऋचा म्हणत देवांची प्रार्थना केली आणि त्याची बंधने गळून पडली. राजसूय यज्ञात ही कथा सांगितली जाते.'
     },
     {
       name: 'The Mahāvrata winter rite',
-      nameDeva: 'महाव्रत — हिवाळी विधी',
-      citation: 'AB 5.13–34',
-      citationDeva: 'ऐतरेय ब्राह्मण ५.१३–३४',
-      summary: 'The "Great Vow" — a year-long sattra closing at the winter solstice. The Aitareya gives the most detailed surviving account: the chariot race, the riddle-contest between hotṛ and udgātṛ, the symbolic intercourse on the seat. The pre-classical ancestor of every later Indian solstice festival.',
-      summaryDeva: '"महाव्रत" — हिवाळ्याच्या संक्रांतीला संपणारा वर्षभर चालणारा सत्र. ऐतरेय यात सर्वात विस्तृत वर्णन देते: रथशर्यत, होता व उद्गाता यांच्यातील पहेली-स्पर्धा, आसनावरचा प्रतीकात्मक संग. नंतरच्या प्रत्येक भारतीय संक्रांती उत्सवाचा पूर्व-शास्त्रीय पूर्वज.'
+      nameDeva: 'महाव्रत: वर्षाअखेरचा विधी',
+      citation: 'AĀ 1, 5 · PB 5',
+      citationDeva: 'ऐतरेय आरण्यक १, ५ · पंचविंश ब्राह्मण ५',
+      summary: 'The “Great Vow”, held on the last day but one of a year-long sattra and usually linked with the winter solstice. In the Aitareya school it is explained in the Āraṇyaka rather than the Brāhmaṇa. The Sāmavedic Pañcaviṃśa describes its music, the hotṛ seated on a swing, and a mock contest between an ārya and a śūdra over a hide. Some accounts also include ritual abuse and sexual acts.',
+      summaryDeva: 'वर्षभर चालणाऱ्या सत्राच्या अखेरीस महाव्रत हा विधी होई. त्याचा संबंध बहुधा हिवाळ्यातल्या संक्रमणाशी जोडतात. ऐतरेय परंपरेत त्याचे वर्णन आरण्यकात आहे. पंचविंश ब्राह्मणात त्यातले संगीत, झोपाळ्यावर बसलेला होता पुरोहित आणि कातड्यासाठी आर्य व शूद्र यांची लुटुपुटीची झटापट यांचे वर्णन आहे.'
     },
     {
       name: 'The Rājasūya consecration',
       nameDeva: 'राजसूय अभिषेक',
-      citation: 'AB 7.13 ff · 8.5–28',
-      citationDeva: 'ऐतरेय ब्राह्मण ७.१३ ff · ८.५–२८',
-      summary: 'The longest single treatment of royal consecration in the Vedic prose corpus. The eighth book gives the formula spoken over the king as he is sprinkled with the consecrating waters from the rivers of his realm — a passage that re-appears, almost word for word, in mediaeval coronations a thousand years later.',
-      summaryDeva: 'वैदिक गद्यात राजाभिषेकाचे सर्वात विस्तृत वर्णन. आठव्या कांडात राज्याच्या नद्यांच्या जलाने राजाला अभिषेक करताना उच्चारली जाणारी सूत्ररचना — हजार वर्षांनंतरच्या मध्ययुगीन राज्याभिषेकांत जवळजवळ शब्दशः याच ओळी पुन्हा येतात.'
+      citation: 'AB 7.13–8.28',
+      citationDeva: 'ऐतरेय ब्राह्मण ७.१३–८.२८',
+      summary: 'One of the fullest accounts of royal consecration in Vedic prose. The eighth book describes the king being sprinkled with a mixture of curds, honey, ghee and rain-water, the words spoken over him, and the oath he takes.',
+      summaryDeva: 'राजाच्या अभिषेकाचे हे वेदांतल्या सर्वांत सविस्तर वर्णनांपैकी एक आहे. आठव्या पंचिकेत दही, मध, तूप आणि पावसाचे पाणी एकत्र करून राजाला अभिषेक करतात. त्या वेळी म्हणायचे मंत्र आणि राजाने घ्यायची शपथही तिथे दिली आहे.'
     },
     {
       name: 'The Agnihotra exposition',
-      nameDeva: 'अग्निहोत्र विवेचन',
+      nameDeva: 'अग्निहोत्राचे वर्णन',
       citation: 'KB 2',
-      citationDeva: 'कौषीतकि ब्राह्मण २',
-      summary: 'The Kauṣītaki’s second chapter is the locus classicus on the daily fire-offering. Treats the rite from waking to first light: the kindling, the libation, the placement of fuel-sticks, and the meditation on the sun rising as Agni reborn each morning.',
-      summaryDeva: 'कौषीतकि ब्राह्मणाचा दुसरा अध्याय दैनिक अग्निहोत्राचा मूळ संदर्भ. जागृतीपासून पहाटेपर्यंतचा विधी — समिधाधान, आहुति, इंधनाची मांडणी, आणि उदयोन्मुख सूर्य म्हणजे रोज पुनर्जन्म घेणारा अग्नि — हे चिंतन.'
+      citationDeva: 'कौषीतकी ब्राह्मण २',
+      summary: 'The Kauṣītaki’s second chapter treats the daily fire-offering, made at evening and morning: tending the fire, heating the milk, pouring the libation, and the thought that the sun and the fire are offered into each other.',
+      summaryDeva: 'रोज संध्याकाळी आणि सकाळी करायच्या अग्निहोत्राचे वर्णन या अध्यायात आहे. अग्नी पेटवणे, दूध तापवणे आणि आहुती देणे, असे त्याचे टप्पे आहेत. सूर्य आणि अग्नी एकमेकांत सामावतात, असा विचारही त्यात मांडला आहे.'
     }
   ],
   yajur: [
     {
       name: 'Manu and the fish — the Indic flood',
-      nameDeva: 'मनू व मत्स्य — जलप्रलय',
+      nameDeva: 'मनू आणि मासा: महापूर',
       citation: 'ŚB 1.8.1.1–10',
       citationDeva: 'शतपथ ब्राह्मण १.८.१.१–१०',
-      summary: 'The earliest surviving Indic flood narrative. A small fish in Manu’s washing-water asks for protection, grows enormous, warns him of the coming deluge, and tows his boat to a northern mountain through the rising waters. Centuries earlier than the Mahābhārata and Purāṇic versions, and the source they all rework.',
-      summaryDeva: 'भारतातील सर्वात प्राचीन उपलब्ध जलप्रलय कथा. मनूच्या प्रक्षालन-जलात एक छोटा मासा रक्षणाची याचना करतो, अति विशाल होतो, येणाऱ्या प्रलयाचा इशारा देतो आणि वाढत्या जलाशयातून मनूची नौका उत्तरेच्या पर्वतापर्यंत ओढून नेतो. महाभारत व पुराणांच्या आवृत्त्यांपेक्षा शतकानुशतके प्राचीन — त्या सर्वांचा मूळ स्रोत.',
+      summary: 'The earliest surviving Indic flood narrative. A small fish in Manu’s washing-water asks for protection, grows enormous, warns him of the coming deluge, and tows his boat to a northern mountain through the rising waters. It is older than the Mahābhārata and Purāṇic versions, which tell the story in their own ways.',
+      summaryDeva: 'ही भारतातली महापुराची सर्वांत जुनी उपलब्ध कथा आहे. मनूच्या हात धुण्याच्या पाण्यात एक छोटा मासा येतो आणि ‘मला वाचव’ म्हणतो. पुढे तो प्रचंड मोठा होतो आणि येणाऱ्या पुराची सूचना देतो. पूर आल्यावर तो मनूची नाव उत्तरेच्या पर्वताकडे ओढून नेतो. महाभारत आणि पुराणांतल्या कथा यानंतरच्या आहेत.',
       verse: {
         deva: 'मनवे ह वै प्रातरवनेग्यमुदकमाजहुर्यथेदं पाणिभ्यामवनेजनायाहरन्त्येवम् ।\nतस्यावनेनिजानस्य मत्स्यः पाणी आपेदे ॥',
         trans: 'manave ha vai prātar avanegyam udakam ājahur yathedaṃ pāṇibhyām avanejanāyāharanty evam |\ntasyāvanenijānasya matsyaḥ pāṇī āpede ||',
@@ -1368,124 +1368,124 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       nameDeva: 'अश्वमेध',
       citation: 'ŚB 13.1–5',
       citationDeva: 'शतपथ ब्राह्मण १३.१–५',
-      summary: 'The Śatapatha’s thirteenth kāṇḍa is the most complete account of the year-long royal horse sacrifice. A consecrated stallion is set loose to roam; wherever it goes, the land becomes the king’s. The Brāhmaṇa specifies the daily rites kept up around it, the closing ceremony, and the queen’s symbolic union with the slain horse — a passage debated by every later commentator.',
-      summaryDeva: 'शतपथाचा तेरावा कांड वर्षभर चालणाऱ्या राजेशाही अश्वमेधाचे सर्वात संपूर्ण वर्णन देतो. अभिषिक्त अश्व मुक्त सोडला जातो; तो जिथे जातो ती भूमी राजाची होते. ब्राह्मणात त्याभोवती चाललेले दैनंदिन विधी, समापन आणि राणीचा हतमेधाशी प्रतीकात्मक संगम — हे विवरण नंतरच्या प्रत्येक भाष्यकाराने वादप्रसंगी विचारले आहे.'
+      summary: 'The Śatapatha’s thirteenth kāṇḍa gives one of the fullest accounts of the royal horse sacrifice. A consecrated stallion roams for a year under guard, and the king’s claim follows it. The Brāhmaṇa describes the daily rites kept up meanwhile, the killing of the horse, and the rite in which the chief queen lies beside it, a passage long discussed by commentators and scholars.',
+      summaryDeva: 'राजाने करायच्या अश्वमेध यज्ञाचे सविस्तर वर्णन तेराव्या कांडात आहे. एक घोडा वर्षभर पहाऱ्यात मोकळा सोडत. तो जिथे जाई, तिथे राजा आपली सत्ता सांगत असे. शेवटी घोड्याचा बळी दिला जाई आणि पट्टराणी त्याच्याजवळ निजण्याचा विधी करी. या भागावर भाष्यकारांनी आणि अभ्यासकांनी बरीच चर्चा केली आहे.'
     },
     {
       name: 'The Pravargya rite — the gharma pot',
-      nameDeva: 'प्रवर्ग्य — घर्मपात्र',
+      nameDeva: 'प्रवर्ग्य: तापलेल्या भांड्याचा विधी',
       citation: 'ŚB 14.1–3',
       citationDeva: 'शतपथ ब्राह्मण १४.१–३',
-      summary: 'The fire-offering of hot milk in a red-hot clay pot. The Śatapatha treats the rite at length and reads it cosmologically — the pot is the sun, the milk is light, the priest who looks into the pot looks into the eye of the year. Still performed in some Nampūtiri lineages of Kerala.',
-      summaryDeva: 'तापलेल्या लाल मातीच्या पात्रात गरम दुधाचा अग्निहोम. शतपथ हा विधी विस्ताराने मांडतो आणि वैश्विकदृष्ट्या वाचतो — पात्र म्हणजे सूर्य, दूध म्हणजे प्रकाश, पात्रात पाहणारा पुरोहित म्हणजे वर्षाच्या डोळ्यात पाहणारा. केरळातील काही नंबुदिरी परंपरांत आजही केला जातो.'
+      summary: 'An offering of hot milk in a clay pot heated until it glows. The Śatapatha treats the rite at length and compares the glowing pot with the sun. Still performed in some Nampūtiri lineages of Kerala.',
+      summaryDeva: 'मातीचे भांडे लाल होईपर्यंत तापवून त्यात दूध ओततात आणि त्याची आहुती देतात. हे तापलेले भांडे म्हणजे सूर्यच आहे, असे शतपथ सांगते. केरळमधल्या काही नंबुदिरी घराण्यांत हा विधी आजही होतो.'
     },
     {
       name: 'Prajāpati creates the worlds',
-      nameDeva: 'प्रजापति व विश्वसृष्टि',
+      nameDeva: 'प्रजापती आणि सृष्टी',
       citation: 'ŚB 11.1.6',
       citationDeva: 'शतपथ ब्राह्मण ११.१.६',
-      summary: 'In the beginning there was only Prajāpati; he desired to be many. He performed tapas, and from the heat came the three worlds — earth, mid-air, sky. The Brāhmaṇa’s most-cited cosmogony, and the proximate source of the creation narratives in the Bṛhadāraṇyaka and the Manusmṛti.',
-      summaryDeva: 'प्रारंभी केवळ प्रजापति होता; त्याला अनेक होण्याची इच्छा झाली. त्याने तप केले, आणि त्या तपातून तीन लोक उत्पन्न झाले — पृथ्वी, अंतरिक्ष, द्यौ. ब्राह्मणातील सर्वाधिक उद्धृत सृष्टिकथा आणि बृहदारण्यक व मनुस्मृतीतील सृष्टिकथांचा निकटतम स्रोत.'
+      summary: 'In the beginning there was only water. From its heat came a golden egg, and from the egg, after a year, came Prajāpati. He spoke three words, bhūḥ, bhuvaḥ, svaḥ, and they became the earth, the mid-air and the sky. The first chapter of the Manusmṛti also tells of water and a golden egg.',
+      summaryDeva: 'सुरुवातीला फक्त पाणी होते. त्याच्या तपातून एक सोन्याचे अंडे झाले, आणि वर्षानंतर त्यातून प्रजापती बाहेर आला. त्याने भूः, भुवः आणि स्वः असे तीन शब्द उच्चारले, आणि त्यांतून पृथ्वी, अंतरिक्ष आणि आकाश झाले. मनुस्मृतीच्या पहिल्या अध्यायातही पाणी आणि सोन्याचे अंडे येते.'
     },
     {
       name: 'The Agnicayana fire-altar',
-      nameDeva: 'अग्निचयन — वेदी-रचना',
+      nameDeva: 'अग्निचयन: वेदीची रचना',
       citation: 'ŚB 6–10',
       citationDeva: 'शतपथ ब्राह्मण ६–१०',
-      summary: 'Five entire books on the construction of the great bird-shaped fire-altar from 10,800 baked bricks. Every brick is consecrated with a mantra and a numerical correspondence — to a day of the year, to a part of the body, to a metre. The most elaborate single procedure in the Brāhmaṇa corpus.',
-      summaryDeva: '१०,८०० भाजलेल्या विटांपासून पक्ष्याच्या आकाराची महान अग्निवेदी रचण्यावरचे संपूर्ण पाच कांडे. प्रत्येक विटेला मंत्र व अंक-अनुरूपता — वर्षाच्या एका दिवसाशी, शरीराच्या एका अवयवाशी, एका छंदाशी. ब्राह्मण साहित्यातील सर्वात विस्तृत एकल प्रक्रिया.'
+      summary: 'Five books on the building of the great fire-altar, often shaped like a bird. Its bricks are laid in five layers with mantras, and the text matches them with days, metres and parts of the body. The 10,800 “space-filling” bricks stand for the 10,800 muhūrtas of the year. One of the most elaborate procedures in the Brāhmaṇas.',
+      summaryDeva: 'मोठी अग्निवेदी कशी रचायची, हे पाच कांडांत सांगितले आहे. ती बहुधा पक्ष्याच्या आकाराची असते आणि विटांचे पाच थर मंत्र म्हणत रचतात. त्यातल्या १०,८०० विटा वर्षातल्या १०,८०० मुहूर्तांसाठी आहेत, असे ग्रंथ सांगतो.'
     },
     {
       name: 'Yājñavalkya on the self',
-      nameDeva: 'याज्ञवल्क्य व आत्मन्',
+      nameDeva: 'याज्ञवल्क्य आणि आत्मा',
       citation: 'ŚB 14.7 (= BĀU 4)',
       citationDeva: 'शतपथ ब्राह्मण १४.७ (= बृहदारण्यक ४)',
-      summary: 'The closing book of the Śatapatha is the Bṛhadāraṇyaka Upaniṣad — the moment the Brāhmaṇa literature turns into Vedānta. Yājñavalkya in the court of Janaka, the dialogue with Maitreyī, the "neti, neti" — Brāhmaṇa prose at the edge of its own dissolution into Upaniṣadic philosophy.',
-      summaryDeva: 'शतपथाचा शेवटचा कांड म्हणजे बृहदारण्यक उपनिषद् — ब्राह्मण साहित्य वेदान्तात रूपांतरित होण्याचा क्षण. जनकाच्या राजसभेत याज्ञवल्क्य, मैत्रेयीशी संवाद, "नेति, नेति" — स्वतःच्या उपनिषदीय तत्त्वज्ञानात विलीन होणारे ब्राह्मण गद्य.'
+      summary: 'The last chapters of the Śatapatha are the Bṛhadāraṇyaka Upaniṣad, where the talk of ritual turns to the self. Here are Yājñavalkya in the court of Janaka, the dialogue with Maitreyī, and the words “neti, neti”.',
+      summaryDeva: 'शतपथाचे शेवटचे अध्याय म्हणजेच बृहदारण्यक उपनिषद. इथे यज्ञाची चर्चा मागे पडते आणि आत्म्याची चर्चा सुरू होते. जनकाच्या सभेतले याज्ञवल्क्य, मैत्रेयीशी त्यांचा संवाद आणि ‘नेति, नेति’ हे शब्द इथेच येतात.'
     }
   ],
   sama: [
     {
       name: 'The Vrātyastoma — readmission of outsiders',
-      nameDeva: 'व्रात्यस्तोम — पुन्हा-समावेश',
+      nameDeva: 'व्रात्यस्तोम: बाहेरच्यांना सामावणे',
       citation: 'PB 17.1–4',
       citationDeva: 'पञ्चविंश ब्राह्मण १७.१–४',
-      summary: 'The Pañcaviṃśa’s seventeenth book gives the rite by which a Vrātya — an outsider, an "uninitiated" wanderer outside the brahmanical fold — is reincorporated into orthodox society. A reminder that the boundary of "inside" the tradition was always more porous than later orthodoxy admits.',
-      summaryDeva: 'पञ्चविंशाच्या सतराव्या कांडात व्रात्य — ब्राह्मणी परिघाबाहेरचा "अदीक्षित" भटका — पुन्हा शास्त्रसंमत समाजात समाविष्ट करण्याचा विधी. परंपरेच्या "आत"ची सीमा नंतरच्या शास्त्रचुस्तपणापेक्षा नेहमीच अधिक भेद्य होती, याची आठवण.'
+      summary: 'The Pañcaviṃśa’s seventeenth book gives the rite by which Vrātyas, people living outside the Vedic ritual order, are admitted or taken back into it. It shows that the boundary could be crossed.',
+      summaryDeva: 'व्रात्य म्हणजे वैदिक विधींच्या चौकटीबाहेर राहणारे लोक. त्यांना त्या परंपरेत घेण्याचा विधी सतराव्या अध्यायात दिला आहे. आतले आणि बाहेरचे यांतली सीमा ओलांडता येत होती, हे यावरून दिसते.'
     },
     {
       name: 'Cyavana and Sukanyā',
-      nameDeva: 'च्यवन व सुकन्या',
+      nameDeva: 'च्यवन आणि सुकन्या',
       citation: 'JB 3.120–129',
       citationDeva: 'जैमिनीय ब्राह्मण ३.१२०–१२९',
-      summary: 'The Jaiminīya’s most famous story. The sage Cyavana, grown old and motionless in his āśrama, is mistaken for an ant-hill by the young princess Sukanyā, who pierces his eyes with a thorn. To right the wrong she is given to him in marriage; the Aśvins later restore his youth. The narrative reappears in the Mahābhārata and dozens of Purāṇas.',
-      summaryDeva: 'जैमिनीय ब्राह्मणातील सर्वाधिक प्रसिद्ध कथा. आश्रमात वृद्ध व निश्चल होऊन बसलेल्या च्यवन ऋषीला वारुळ समजून तरुण राजकन्या सुकन्या काट्याने त्यांचे डोळे फोडते. प्रायश्चित्त म्हणून तिचे त्यांच्याशी लग्न लावले जाते; नंतर अश्विनीकुमार त्यांना तारुण्य देतात. महाभारत व डझनभर पुराणांत याच कथेचा पुनरुच्चार.'
+      summary: 'One of the Jaiminīya’s best-known stories. The aged sage Cyavana is pelted with dung and clods by the young men of Śaryāta’s people. To make amends, Śaryāta gives him his daughter Sukanyā in marriage; she stays loyal, and the Aśvins restore his youth. In the Mahābhārata’s version it is Sukanyā herself who pierces his eyes, taking him for an ant-hill.',
+      summaryDeva: 'म्हाताऱ्या च्यवन ऋषींना शर्यात राजाच्या लोकांपैकी काही तरुणांनी शेण आणि ढेकळे मारली. भरपाई म्हणून राजाने आपली मुलगी सुकन्या त्यांना दिली. ती त्यांच्याशी एकनिष्ठ राहिली, आणि अश्विनीकुमारांनी त्यांना पुन्हा तरुण केले. महाभारतात मात्र सुकन्याच वारूळ समजून काट्याने त्यांचे डोळे टोचते.'
     },
     {
       name: 'Bhṛgu’s vision of the world to come',
-      nameDeva: 'भृगूचा परलोक-दर्शन',
+      nameDeva: 'भृगूने पाहिलेला परलोक',
       citation: 'JB 1.42–44',
       citationDeva: 'जैमिनीय ब्राह्मण १.४२–४४',
-      summary: 'The young Bhṛgu, sent by his father Varuṇa, walks through the worlds and sees men eating men, men eating animals, women being eaten by their hair — and in each case is told this is the next-world consequence of an act done in this one. The earliest karma narrative in the Indic record, centuries before the Upaniṣads systematise it.',
-      summaryDeva: 'पित्या वरुणाने पाठवलेला तरुण भृगू लोकांतून फिरतो आणि माणसे माणसे खाताना, माणसे प्राणी खाताना, स्त्रिया त्यांच्याच केसांनी खाल्ल्या जाताना पाहतो — आणि प्रत्येक प्रसंगात त्याला सांगितले जाते की ही या जगातील एका कृत्याची पुढच्या जगातील फलश्रुती आहे. उपनिषदांनी कर्मसिद्धांत व्यवस्थित मांडण्याच्या शतकानुशतके आधीची भारतीय परंपरेतील पहिली कर्म-कथा.'
+      summary: 'Bhṛgu, proud of his learning, is sent by his father Varuṇa to see the other world. He sees people cutting up and eating other people, some of whom scream while others are silent. Varuṇa explains that these are the trees, animals and grains that people consumed here without the proper offering. It is one of the early Indic stories in which a deed returns to the doer.',
+      summaryDeva: 'भृगूला आपल्या ज्ञानाचा गर्व झाला होता. वडील वरुण यांनी त्याला परलोक पाहायला पाठवले. तिथे माणसे माणसांना कापून खाताना त्याने पाहिली. वरुण म्हणाले, ‘इथे ज्यांनी योग्य आहुती न देता झाडे तोडली, प्राणी आणि धान्य खाल्ले, त्यांना तिथे तेच परत मिळते.’ कर्माचे फळ सांगणाऱ्या जुन्या कथांपैकी ही एक आहे.'
     },
     {
       name: 'The long sacrificial sessions (sattras)',
-      nameDeva: 'सत्र — दीर्घ यज्ञ',
-      citation: 'PB 4–5',
-      citationDeva: 'पञ्चविंश ब्राह्मण ४–५',
-      summary: 'Twelve-day, year-long, and thousand-year sattras — multi-priest, multi-family long sessions in which the patron is the rite itself rather than any single person. The Pañcaviṃśa gives the day-by-day schedule. The institutional ancestor of every long Indic vrata.',
-      summaryDeva: 'बारा दिवस, वर्षभर व हजार-वर्षांचे सत्र — एकाहून अधिक पुरोहित व एकाहून अधिक कुटुंबे; ज्यात यजमान कोणी विशिष्ट व्यक्ती नसून यज्ञ स्वतःच असतो. पञ्चविंशात त्याचे दिवसा-दिवशीचे कार्यक्रम. प्रत्येक दीर्घ भारतीय व्रताचा संस्थागत पूर्वज.'
+      nameDeva: 'सत्र: दीर्घकाळ चालणारे यज्ञ',
+      citation: 'PB 4–5, 23–25',
+      citationDeva: 'पंचविंश ब्राह्मण ४–५, २३–२५',
+      summary: 'Long sessions lasting from twelve days to a year, and in the text even a thousand years. There is no separate patron: the priests themselves are the sacrificers and share the fruit. The Pañcaviṃśa gives the plan day by day.',
+      summaryDeva: 'सत्र म्हणजे बारा दिवसांपासून वर्षभरापर्यंत चालणारा यज्ञ. ग्रंथात तर हजार वर्षांच्या सत्राचाही उल्लेख आहे. त्यात वेगळा यजमान नसतो. सगळे पुरोहितच यजमान असतात आणि फळ वाटून घेतात. कोणत्या दिवशी काय करायचे, हे पंचविंश ब्राह्मण सांगतो.'
     },
     {
       name: 'The Stomas and their architecture',
-      nameDeva: 'स्तोम व त्यांची रचना',
-      citation: 'PB 2',
-      citationDeva: 'पञ्चविंश ब्राह्मण २',
-      summary: 'A technical treatise on the Stoma — the numbered patterns (15, 17, 21, 24…) in which choral verses are arranged and repeated. The Brāhmaṇa’s contribution to what is, in effect, mathematical music theory: the first known systematic study of cyclic patterns in chant.',
-      summaryDeva: 'स्तोम — समूहगायनाच्या ऋचा ज्या निर्धारित अंक-नमुन्यांत (१५, १७, २१, २४…) मांडल्या व पुनरावृत्त केल्या जातात — त्यांचे तांत्रिक विवरण. प्रत्यक्षात गणितीय संगीतशास्त्राला ब्राह्मणाचे योगदान: गायनातील चक्रीय नमुन्यांचा पहिला ज्ञात व्यवस्थित अभ्यास.'
+      nameDeva: 'स्तोम आणि त्यांची रचना',
+      citation: 'PB 2–3',
+      citationDeva: 'पंचविंश ब्राह्मण २–३',
+      summary: 'On the Stomas, the numbered patterns (9, 15, 17, 21, 27, 33 and more) in which a few verses are repeated to make up a chant of fixed length. The text sets out the order of the repetitions for each.',
+      summaryDeva: 'स्तोम म्हणजे ठरलेल्या संख्येत ऋचा पुन्हा पुन्हा गाण्याची रचना. मोजक्या ऋचा ९, १५, १७, २१, २७ किंवा ३३ वेळा होतील अशा बसवतात. कोणती ऋचा कधी आणि किती वेळा म्हणायची, हे इथे दिले आहे.'
     }
   ],
   atharva: [
     {
       name: 'Supremacy of the Brahman priest',
-      nameDeva: 'ब्रह्मा पुरोहिताचे श्रेष्ठत्व',
+      nameDeva: 'ब्रह्मा पुरोहिताचे महत्त्व',
       citation: 'GB Pūrva 3',
       citationDeva: 'गोपथ ब्राह्मण पूर्व ३',
-      summary: 'The Gopatha’s argument for why the Atharvaveda matters. Among the four priestly officiants, the Brahman — the silent overseer who corrects mistakes in any of the other three’s recitations — must know all four Vedas, not three. Therefore the Atharvaveda is not the "fourth" Veda but the principal one. A scholarly argument disguised as a ritual exposition.',
-      summaryDeva: 'अथर्ववेद का महत्त्वाचा हे गोपथाचे प्रमेय. चार ऋत्विजांपैकी ब्रह्मा — मौनी निरीक्षक जो इतर तिघांच्या पठणातील चुका सुधारतो — त्याला तीन नव्हे तर चारही वेद ज्ञात असावे लागतात. म्हणून अथर्ववेद हा "चौथा" वेद नसून मुख्य वेद आहे. विधी-निरूपणाच्या वेषात मांडलेला अभ्यासकीय युक्तिवाद.'
+      summary: 'The Gopatha’s argument for the Atharvaveda. The Brahman priest watches the whole sacrifice in silence and corrects the mistakes of the other three. The Gopatha says that he should therefore know the Atharvaveda, and it ranks that Veda and its priest above the rest.',
+      summaryDeva: 'चार पुरोहितांपैकी ब्रह्मा गप्प बसून सगळ्या यज्ञावर लक्ष ठेवतो आणि इतर तिघांच्या चुका सुधारतो. म्हणून त्याला अथर्ववेद यायलाच हवा, असे गोपथ सांगतो. यावरून तो अथर्ववेद सर्वांत श्रेष्ठ ठरवतो. ही त्या शाखेची स्वतःची बाजू आहे.'
     },
     {
       name: 'On the syllable Aum',
-      nameDeva: 'ओम्-कारावरील विवेचन',
+      nameDeva: 'ॐ या अक्षराविषयी',
       citation: 'GB Pūrva 1.16–24',
       citationDeva: 'गोपथ ब्राह्मण पूर्व १.१६–२४',
-      summary: 'A long exposition on the syllable Aum — broken into its three sounds (a, u, m), identified with the three Vedas, the three worlds, the three guṇas, and the three breaths. The most elaborate Brāhmaṇa-level treatment of Aum we have; the Māṇḍūkya Upaniṣad later compresses this into twelve verses.',
-      summaryDeva: 'ओम्-कारावरील दीर्घ विवेचन — त्याच्या तीन ध्वनींत (अ, उ, म) विभागून ते तीन वेद, तीन लोक, तीन गुण आणि तीन प्राणांशी समीकृत. ब्राह्मण पातळीवरचे ओम्-कारावरील सर्वात विस्तृत विवेचन; नंतर माण्डूक्य उपनिषद याला बारा श्लोकांत संकोचवते.'
+      summary: 'A long passage on the syllable Aum, its sounds and their links with the Vedas and the worlds, set out as a series of questions and answers. One of the more detailed treatments of Aum in the Brāhmaṇas; the Māṇḍūkya Upaniṣad takes up the same syllable in twelve short passages.',
+      summaryDeva: 'ॐ या अक्षरातले ध्वनी कोणते, आणि त्यांचा वेदांशी व लोकांशी काय संबंध आहे, हे इथे प्रश्नोत्तरांतून सांगितले आहे. मांडूक्य उपनिषदही याच अक्षराविषयी आहे, पण ते फक्त बारा मंत्रांचे आहे.'
     },
     {
-      name: 'The Gāyatrī as cosmic frame',
-      nameDeva: 'गायत्री — वैश्विक छंद',
+      name: 'Pairs of Savitṛ and Sāvitrī',
+      nameDeva: 'सविता आणि सावित्री यांच्या जोड्या',
       citation: 'GB Pūrva 1.32–37',
       citationDeva: 'गोपथ ब्राह्मण पूर्व १.३२–३७',
-      summary: 'A meditation on the Gāyatrī mantra — not as a hymn to Savitṛ but as a cosmic frame. Twenty-four syllables, twenty-four half-months in the year, twenty-four ṛṣis, twenty-four metres. The kind of numerical correspondence that organises the entire Brāhmaṇa imagination.',
-      summaryDeva: 'गायत्री मंत्रावर ध्यान — सवित्राला उद्देशून केलेले स्तोत्र म्हणून नव्हे तर वैश्विक छंद म्हणून. चोवीस अक्षरे, वर्षातील चोवीस अर्धमास, चोवीस ऋषि, चोवीस छंद. संपूर्ण ब्राह्मण कल्पनेला आकार देणारी अंक-अनुरूपता.'
+      summary: 'Maitreya learns from Maudgalya what the Gāyatrī (Sāvitrī) verse means. Savitṛ and Sāvitrī are explained as pairs that belong together: mind and speech, fire and earth, wind and mid-air, sun and sky, and so on through twelve pairs.',
+      summaryDeva: 'गायत्री मंत्राचा अर्थ मैत्रेय हा मौद्गल्याकडून शिकतो. सविता आणि सावित्री म्हणजे एकमेकांशिवाय नसणाऱ्या जोड्या आहेत, असे मौद्गल्य सांगतो. मन आणि वाणी, अग्नी आणि पृथ्वी, वारा आणि अंतरिक्ष, अशा बारा जोड्या तो सांगतो.'
     },
     {
       name: 'The Soma rite from the Atharvan angle',
-      nameDeva: 'अथर्वनी दृष्टीने सोमयाग',
+      nameDeva: 'अथर्ववेदाच्या दृष्टीने सोमयज्ञ',
       citation: 'GB Uttara 1–6',
       citationDeva: 'गोपथ ब्राह्मण उत्तर १–६',
-      summary: 'The Uttara-bhāga takes the standard Vedic Soma sacrifice and re-reads every step from the Atharvan standpoint. The Brahman priest’s duties are foregrounded; the apotropaic and protective dimension of every offering is brought out; the role of Atharva-mantras in correcting ritual mistakes is laid out in detail.',
-      summaryDeva: 'उत्तर-भाग प्रचलित वैदिक सोमयागाचे प्रत्येक पाऊल अथर्वनी दृष्टीने पुन्हा वाचतो. ब्रह्मा पुरोहिताची कर्तव्ये अग्रभागी आणली जातात; प्रत्येक आहुतीचे रक्षणात्मक व अरिष्टनिवारक स्वरूप स्पष्ट केले जाते; विधीतील चुका सुधारण्यात अथर्व-मंत्रांची भूमिका विस्ताराने मांडली जाते.'
+      summary: 'The Uttara-bhāga goes through the Vedic Soma sacrifice from the Atharvan point of view. It pays special attention to the duties of the Brahman priest and to the mending of ritual mistakes.',
+      summaryDeva: 'उत्तरभागात सोमयज्ञाचे विधी अथर्ववेदाच्या दृष्टीने समजावले आहेत. ब्रह्मा पुरोहिताची कामे आणि विधीत चूक झाल्यास करायचे उपाय, यांकडे त्यात विशेष लक्ष दिले आहे.'
     },
     {
       name: 'Quotations from the other three Vedas',
-      nameDeva: 'इतर वेदांतील अवतरणे',
+      nameDeva: 'इतर वेदांतली वाक्ये',
       citation: 'GB Pūrva 2 · Uttara 5',
       citationDeva: 'गोपथ ब्राह्मण पूर्व २ · उत्तर ५',
-      summary: 'Among Brāhmaṇas, the Gopatha is the most citation-heavy — quoting and commenting on verses from the Ṛg, Yajur and Sāma in long stretches. A late text that already treats the other three Vedas as a closed canon and positions the Atharvaveda as their unifier. Its date is the latest of any major Brāhmaṇa.',
-      summaryDeva: 'सर्व ब्राह्मणांत गोपथ सर्वाधिक अवतरण-समृद्ध — ऋग्, यजुर्, साम वेदांतील ऋचा दीर्घ खंडांत उद्धृत व व्याख्यायित करणारा. इतर तीन वेद आधीच बंद-कोश म्हणून घेणारा आणि अथर्ववेदाला त्यांचा एकीकरणकर्ता म्हणून मांडणारा उत्तरकालीन ग्रंथ. कोणत्याही मुख्य ब्राह्मणापेक्षा याची रचना उशिराची.'
+      summary: 'The Gopatha borrows heavily, quoting verses and explanations from the other Vedas and their Brāhmaṇas. It knows those Vedas as settled collections and places the Atharvaveda beside and above them. Most scholars therefore count it among the latest of the Brāhmaṇas.',
+      summaryDeva: 'गोपथ ब्राह्मणात इतर वेदांतली आणि त्यांच्या ब्राह्मणांतली बरीच वाक्ये घेतली आहेत. ते वेद त्या वेळी पूर्ण झालेले होते, असे त्यातून दिसते. म्हणून बहुतेक अभ्यासक गोपथाला उशिराच्या ब्राह्मणांत धरतात.'
     }
   ]
 };
@@ -1503,22 +1503,22 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '५ आरण्यके, एकूण १८ अध्याय',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The principal Rigvedic Āraṇyaka. Opens with the inner meaning of the Mahāvrata rite — the great vow that closes the year — and moves through meditations on speech (vāc) and breath (prāṇa). Contains the Aitareya Upaniṣad in its middle books, embedded inside the Āraṇyaka rather than at its end.',
-      descDeva: 'ऋग्वेदाचा मुख्य आरण्यक. महाव्रत विधीच्या अंतःस्थ अर्थाने सुरुवात — वर्षाची सांगता करणारे महान व्रत — आणि वाक् व प्राण यांच्यावरील ध्यानाकडे जातो. ऐतरेय उपनिषद याच्या मधल्या आरण्यकांत आहे; उपनिषद् येथे आरण्यकाच्या मध्यभागी आहे, शेवटी नाही.'
+      desc: 'The principal Rigvedic Āraṇyaka. Opens with the Mahāvrata rite, held near the close of the year-long sacrifice, and moves through meditations on speech (vāc) and breath (prāṇa). The Aitareya Upaniṣad stands in its second book, not at its end.',
+      descDeva: 'हे ऋग्वेदाचे मुख्य आरण्यक आहे. वर्षभराच्या सत्राच्या अखेरीस होणाऱ्या महाव्रत विधीपासून ते सुरू होते. पुढे वाणी आणि प्राण यांच्यावरचे चिंतन येते. ऐतरेय उपनिषद याच्या दुसऱ्या भागातच आहे.'
     },
     {
       name: 'Kauṣītaki / Śāṅkhāyana Āraṇyaka',
-      deva: 'कौषीतकि / शाङ्खायन आरण्यक',
+      deva: 'कौषीतकी / शांखायन आरण्यक',
       category: 'Bāṣkala / Śāṅkhāyana recension',
-      categoryDeva: 'बाष्कल / शाङ्खायन शाखा',
+      categoryDeva: 'बाष्कल / शांखायन शाखा',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '15 adhyāyas (chapters 3–6 form the Kauṣītaki Upaniṣad)',
-      structureDeva: '१५ अध्याय (अध्याय ३–६ मिळून कौषीतकि उपनिषद)',
+      structureDeva: '१५ अध्याय (३ ते ६ म्हणजे कौषीतकी उपनिषद)',
       region: 'Surviving in manuscripts and limited recitation',
-      regionDeva: 'हस्तलिखित व मर्यादित पठण परंपरेत',
-      desc: 'Fifteen chapters, of which the third through sixth form the Kauṣītaki Upaniṣad. An early form of the Saṃvarga-vidyā — the doctrine of "the swallower" (vāyu in the cosmos, breath in the body) — appears in its second chapter. One of the densest pieces of pre-Upaniṣadic philosophy in the Veda.',
-      descDeva: 'पंधरा अध्याय, ज्यांपैकी तिसरा ते सहावा अध्याय मिळून प्रसिद्ध कौषीतकि उपनिषद बनतात. दुसऱ्या अध्यायात संवर्ग-विद्येचे आरंभीचे रूप — "गिळणारा" तत्त्व (विश्वात वायु, शरीरात प्राण) — आढळते. वेदातील पूर्व-उपनिषदीय तत्त्वज्ञानाचा अत्यंत घन भाग.'
+      regionDeva: 'हस्तलिखिते आणि मर्यादित पठण',
+      desc: 'Fifteen chapters, of which the third through sixth form the Kauṣītaki Upaniṣad. The first two deal with the Mahāvrata. In the Upaniṣad part comes the teaching that all the gods return into the wind, and all the senses into the breath.',
+      descDeva: 'याचे पंधरा अध्याय आहेत. पहिले दोन महाव्रत विधीविषयी आहेत, आणि तिसरा ते सहावा मिळून कौषीतकी उपनिषद होते. सगळे देव शेवटी वाऱ्यात आणि सगळी इंद्रिये प्राणात विलीन होतात, हा विचार त्यात येतो.'
     }
   ],
   yajur: [
@@ -1529,12 +1529,12 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       categoryDeva: 'शुक्ल यजुर्वेद',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '6 chapters — the final kāṇḍa of the Śatapatha (= Bṛhad-āraṇyaka Upaniṣad)',
-      structureDeva: '६ अध्याय — शतपथाचा शेवटचा कांड (= बृहदारण्यक उपनिषद)',
+      structure: '6 chapters, part of the final kāṇḍa of the Śatapatha (= Bṛhad-āraṇyaka Upaniṣad)',
+      structureDeva: '६ अध्याय, शतपथाच्या शेवटच्या कांडाचा भाग',
       region: 'North & Central India (Mādhyandina), South & East (Kāṇva)',
-      regionDeva: 'उत्तर व मध्य भारत (माध्यन्दिन), दक्षिण व पूर्व (काण्व)',
-      desc: 'In the Śukla Yajurveda the Āraṇyaka and the Upaniṣad are the same text — the last six chapters of the Śatapatha Brāhmaṇa form the Bṛhad-āraṇyaka, which in turn is the Bṛhad-āraṇyaka Upaniṣad. Yājñavalkya in the court of Janaka, the dialogue with Maitreyī, the formula "neti, neti".',
-      descDeva: 'शुक्ल यजुर्वेदात आरण्यक व उपनिषद हे एकच ग्रंथ — शतपथ ब्राह्मणाचे शेवटचे सहा अध्याय मिळून बृहदारण्यक बनतात, जे स्वतःच बृहदारण्यक उपनिषद आहे. जनकाच्या राजसभेत याज्ञवल्क्य, मैत्रेयीशी संवाद, "नेति, नेति" हे सूत्र.'
+      regionDeva: 'उत्तर व मध्य भारत (माध्यंदिन), दक्षिण व पूर्व (काण्व)',
+      desc: 'In the Śukla Yajurveda the Āraṇyaka and the Upaniṣad are the same text. The last six chapters of the Śatapatha Brāhmaṇa form the Bṛhad-āraṇyaka Upaniṣad. Here are Yājñavalkya in the court of Janaka, the dialogue with Maitreyī, and the words “neti, neti”.',
+      descDeva: 'शुक्ल यजुर्वेदात आरण्यक आणि उपनिषद हा एकच ग्रंथ आहे. शतपथ ब्राह्मणाचे शेवटचे सहा अध्याय म्हणजेच बृहदारण्यक उपनिषद. जनकाच्या सभेतले याज्ञवल्क्य, मैत्रेयीशी त्यांचा संवाद आणि ‘नेति, नेति’ हे शब्द यातच आहेत.'
     },
     {
       name: 'Taittirīya Āraṇyaka',
@@ -1547,8 +1547,8 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       structureDeva: '१० प्रपाठक',
       region: 'South India',
       regionDeva: 'दक्षिण भारत',
-      desc: 'The largest Āraṇyaka of the Kṛṣṇa Yajurveda. Its seventh, eighth and ninth prapāṭhakas are the Taittirīya Upaniṣad; its tenth, the Mahānārāyaṇa Upaniṣad — the source of many of the most-recited Vedic invocations (Tryambaka, Medhā-sūkta, Nārāyaṇa-anuvāka). The first six are still classed Āraṇyaka proper.',
-      descDeva: 'कृष्ण यजुर्वेदाचा सर्वात मोठा आरण्यक. सातवा, आठवा व नववा प्रपाठक मिळून तैत्तिरीय उपनिषद; दहावा म्हणजे महानारायण उपनिषद — त्र्यंबक, मेधासूक्त, नारायण-अनुवाक यांसारख्या प्रसिद्ध वैदिक आवाहनांचा स्रोत. पहिले सहा प्रपाठक आरण्यक स्वरूपातच गणले जातात.'
+      desc: 'The Āraṇyaka of the Taittirīya school, in ten prapāṭhakas. Its seventh, eighth and ninth are the Taittirīya Upaniṣad; its tenth is the Mahānārāyaṇa Upaniṣad, the source of many often-recited Vedic prayers (Medhā-sūkta, Nārāyaṇa-anuvāka). The first six are the Āraṇyaka proper.',
+      descDeva: 'हे तैत्तिरीय शाखेचे आरण्यक आहे. त्याचे सातवा, आठवा आणि नववा प्रपाठक म्हणजे तैत्तिरीय उपनिषद, आणि दहावा म्हणजे महानारायण उपनिषद. मेधासूक्तासारख्या नेहमी म्हटल्या जाणाऱ्या अनेक प्रार्थना त्यातूनच आल्या आहेत.'
     },
     {
       name: 'Maitrāyaṇī Āraṇyaka',
@@ -1558,11 +1558,11 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
       structure: 'No separate Āraṇyaka text; Maitrāyaṇī Upaniṣad descends from this lineage',
-      structureDeva: 'स्वतंत्र आरण्यक ग्रंथ नाही; मैत्रायणी उपनिषद याच परंपरेतून',
+      structureDeva: 'स्वतंत्र ग्रंथ नाही, मैत्रायणी उपनिषद याच परंपरेतले',
       region: 'Western Maharashtra, Gujarat',
       regionDeva: 'पश्चिम महाराष्ट्र, गुजरात',
-      desc: 'As with its Brāhmaṇa, the Maitrāyaṇī school does not preserve a separate Āraṇyaka text. The Maitrāyaṇī (Maitrī) Upaniṣad — a late Upaniṣad in seven prapāṭhakas, mixing Vedic and proto-classical idioms — descends from this lineage.',
-      descDeva: 'त्याच्या ब्राह्मणाप्रमाणेच मैत्रायणी शाखेत स्वतंत्र आरण्यक ग्रंथ जतन नाही. मैत्रायणी (मैत्री) उपनिषद — सात प्रपाठकांचे एक उत्तरकालीन उपनिषद, ज्यात वैदिक व पूर्व-शास्त्रीय भाषा मिसळलेली आहे — याच परंपरेतून आले आहे.'
+      desc: 'As with its Brāhmaṇa, the Maitrāyaṇī school does not preserve a separate Āraṇyaka text. The Maitrāyaṇī (Maitrī) Upaniṣad, a late Upaniṣad in seven prapāṭhakas, belongs to this lineage.',
+      descDeva: 'मैत्रायणी शाखेचा वेगळा ब्राह्मण ग्रंथ नाही, तसेच वेगळे आरण्यकही नाही. सात प्रपाठकांचे मैत्रायणी (मैत्री) उपनिषद मात्र याच परंपरेतले आहे. ते बरेच उशिराचे मानले जाते.'
     },
     {
       name: 'Kāṭhaka Āraṇyaka',
@@ -1572,27 +1572,27 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
       structure: 'Fragments only',
-      structureDeva: 'केवळ खंडित भाग',
+      structureDeva: 'फक्त काही भाग उपलब्ध',
       region: 'Historically Kashmir',
-      regionDeva: 'ऐतिहासिकदृष्ट्या काश्मीर',
-      desc: 'A small set of birch-bark fragments from Kashmir, plus citations in mediaeval commentaries, are all that survives. The Kaṭha Upaniṣad — Naciketas and Yama — is the great Upaniṣadic monument of this otherwise depleted Āraṇyaka tradition.',
-      descDeva: 'काश्मीरमधील भूर्जपत्र हस्तलिखितांचे थोडे तुकडे आणि मध्ययुगीन भाष्यांतील अवतरणे — एवढेच शिल्लक. नचिकेत व यम यांचा संवाद असलेले कठ उपनिषद् हाच या अन्यथा क्षीण झालेल्या आरण्यक परंपरेचा महान उपनिषदीय स्तंभ.'
+      regionDeva: 'पूर्वी काश्मीरमध्ये',
+      desc: 'Survives only in part, through manuscripts from Kashmir that deal chiefly with the Pravargya rite. The Kaṭha Upaniṣad, with its dialogue of Naciketas and Yama, belongs to the same school.',
+      descDeva: 'या आरण्यकाचा काही भागच टिकला आहे. तो काश्मीरमधल्या हस्तलिखितांत मिळाला आणि मुख्यतः प्रवर्ग्य विधीविषयी आहे. नचिकेत आणि यम यांचा संवाद असलेले कठ उपनिषद याच शाखेचे आहे.'
     }
   ],
   sama: [
     {
       name: 'Talavakāra Āraṇyaka (Jaiminīya Upaniṣad Brāhmaṇa)',
-      deva: 'तलवकार आरण्यक (जैमिनीय उपनिषद् ब्राह्मण)',
+      deva: 'तलवकार आरण्यक (जैमिनीय उपनिषद ब्राह्मण)',
       category: 'Jaiminīya / Talavakāra',
       categoryDeva: 'जैमिनीय / तलवकार',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '4 adhyāyas (the fourth is the Kena Upaniṣad)',
-      structureDeva: '४ अध्याय (चौथा अध्याय म्हणजे केन उपनिषद)',
+      structure: '4 adhyāyas (the Kena Upaniṣad is part of the fourth)',
+      structureDeva: '४ अध्याय (केन उपनिषद चौथ्यात आहे)',
       region: 'Preserved in Kerala and Tamil Nadu',
       regionDeva: 'केरळ व तमिळनाडूत जतन',
-      desc: 'The Sāmaveda’s only clearly preserved Āraṇyaka. Its fourth chapter is the Kena Upaniṣad — the short, sharp dialogue on the ground behind the senses. The earlier chapters give Sāmavedic vidyās: the meditation on Aum as Udgītha, the cosmic correspondences of breath and chant, the doctrine of the inner self as the singer.',
-      descDeva: 'सामवेदाचा एकमेव स्पष्टपणे जतन झालेला आरण्यक. त्याचा चौथा अध्याय म्हणजे केन उपनिषद — इंद्रियांच्या मागे असणाऱ्या आधाराविषयीचा लहान पण तीक्ष्ण संवाद. पूर्वीचे अध्याय सामवेदीय विद्या देतात: ओम् व उद्गीथ यांवरील ध्यान, प्राण व साम यांच्या वैश्विक अनुरूपता, अंतःकरणातील आत्मा हाच गायक — हा सिद्धांत.'
+      desc: 'The Sāmaveda’s only clearly preserved Āraṇyaka. The Kena Upaniṣad, a short dialogue on what lies behind the senses, is part of its fourth chapter. The other chapters give Sāmavedic meditations: on Aum as Udgītha, and on the links between breath, chant and the world.',
+      descDeva: 'सामवेदाचे स्पष्टपणे टिकलेले हे एकच आरण्यक आहे. इंद्रियांमागे कोणती शक्ती आहे, हे विचारणारे केन उपनिषद याच्या चौथ्या अध्यायात आहे. इतर अध्यायांत ॐ, प्राण आणि सामगान यांच्यावरचे चिंतन आहे.'
     },
     {
       name: 'Chāndogya Āraṇyaka',
@@ -1601,12 +1601,12 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       categoryDeva: 'कौथुम / राणायनीय',
       status: 'Partially Extant',
       statusDeva: 'अंशतः उपलब्ध',
-      structure: 'Not preserved as a separate text; first chapters of the Chāndogya Brāhmaṇa serve the function',
-      structureDeva: 'स्वतंत्र ग्रंथ म्हणून जतन नाही; छान्दोग्य ब्राह्मणाचे पहिले अध्याय हीच भूमिका निभावतात',
+      structure: 'Not a separate text, part of the Chāndogya Brāhmaṇa',
+      structureDeva: 'वेगळा ग्रंथ नाही, छान्दोग्य ब्राह्मणाचाच भाग',
       region: 'Pan-Sāmavedic (Kauthuma line)',
-      regionDeva: 'सर्व कौथुम सामवेदी परंपरांत',
-      desc: 'In the Kauthuma–Rāṇāyanīya line the Āraṇyaka layer is not preserved as an independent book. Its function is performed partly by the first two prapāṭhakas of the Chāndogya Brāhmaṇa (the Mantra-brāhmaṇa, mainly for domestic rites) and partly by the opening of the Chāndogya Upaniṣad itself — which treats the inner significance of Aum and the udgītha at the very threshold between Āraṇyaka and Upaniṣad.',
-      descDeva: 'कौथुम–राणायनीय परंपरेत आरण्यक स्तर स्वतंत्र ग्रंथ म्हणून जतन झालेला नाही. त्याचे कार्य अंशतः छान्दोग्य ब्राह्मणाचे पहिले दोन प्रपाठक (मंत्र-ब्राह्मण, मुख्यतः गृह्य विधींसाठी) करतात, आणि अंशतः स्वतः छान्दोग्य उपनिषदाची सुरुवात — जी आरण्यक व उपनिषद यांच्या अगदी सीमेवर ओम् व उद्गीथ यांच्या अंतःस्थ अर्थाचे विवेचन करते.'
+      regionDeva: 'सर्व कौथुम परंपरांत',
+      desc: 'The Kauthuma and Rāṇāyanīya line has no independent Āraṇyaka book. The opening of the Chāndogya Upaniṣad, which reflects on the inner meaning of Aum and the udgītha, does the work of one. The first two prapāṭhakas of the Chāndogya Brāhmaṇa (the Mantra-brāhmaṇa) are mainly for domestic rites.',
+      descDeva: 'कौथुम आणि राणायनीय परंपरेत वेगळे आरण्यक नाही. छान्दोग्य उपनिषदाच्या सुरुवातीला ॐ आणि उद्गीथ यांच्या अर्थाचे चिंतन येते, तेच आरण्यकाची जागा घेते. छान्दोग्य ब्राह्मणाचे पहिले दोन प्रपाठक मात्र घरगुती विधींसाठी आहेत.'
     }
   ],
   atharva: [
@@ -1615,14 +1615,14 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       deva: 'आरण्यक उपलब्ध नाही',
       category: 'All Atharvavedic recensions',
       categoryDeva: 'सर्व अथर्ववेदी शाखा',
-      status: 'Lost',
-      statusDeva: 'लुप्त / अनुपलब्ध',
+      status: 'None known',
+      statusDeva: 'उपलब्ध नाही',
       structure: 'No independent Āraṇyaka in any surviving Atharvavedic line',
-      structureDeva: 'कोणत्याही उपलब्ध अथर्ववेदी शाखेत स्वतंत्र आरण्यक नाही',
+      structureDeva: 'कोणत्याही शाखेत स्वतंत्र आरण्यक नाही',
       region: '—',
       regionDeva: '—',
-      desc: 'Uniquely among the four, the Atharvaveda has no surviving independent Āraṇyaka. Its forest-contemplative material is folded back into the Gopatha Brāhmaṇa and forward into the three classical Atharvan Upaniṣads (Muṇḍaka, Māṇḍūkya, Praśna), which take the philosophical burden directly without an intermediate āraṇyaka layer.',
-      descDeva: 'चार वेदांत केवळ अथर्ववेदाला स्वतंत्र आरण्यक नाही. त्याचे वन-चिंतनात्मक साहित्य मागे गोपथ ब्राह्मणात आणि पुढे तीन शास्त्रीय अथर्वनी उपनिषदांत (मुण्डक, माण्डूक्य, प्रश्न) सामावले गेले आहे — मधल्या आरण्यक स्तराशिवाय हेच उपनिषद थेट तत्त्वज्ञानाचा भार उचलतात.'
+      desc: 'Alone among the four, the Atharvaveda has no surviving independent Āraṇyaka. Reflection of that kind is found in the Gopatha Brāhmaṇa and in its three well-known Upaniṣads (Muṇḍaka, Māṇḍūkya, Praśna).',
+      descDeva: 'चार वेदांपैकी फक्त अथर्ववेदाचे स्वतंत्र आरण्यक उपलब्ध नाही. तसे चिंतन गोपथ ब्राह्मणात आणि मुंडक, मांडूक्य व प्रश्न या उपनिषदांत मिळते.'
     }
   ]
 };
@@ -1631,53 +1631,53 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
   rig: [
     {
       name: 'The Mahāvrata in the forest',
-      nameDeva: 'अरण्यातील महाव्रत',
+      nameDeva: 'अरण्यात वाचलेले महाव्रत',
       citation: 'AĀ 1.1–5',
       citationDeva: 'ऐतरेय आरण्यक १.१–५',
-      summary: 'The Mahāvrata — the great winter-solstice rite the Brāhmaṇa treats publicly — is here read again, esoterically, for the forest-dweller. Every external act is mapped onto an inner correspondence: the chariot race becomes the race of the breaths, the dance becomes the dance of the senses on their objects. The opening move of the entire Āraṇyaka register.',
-      summaryDeva: 'ब्राह्मणात उघडपणे मांडलेले महाव्रत — हिवाळी संक्रांतीचे प्रसिद्ध विधी — येथे वनवासी साधकासाठी पुन्हा गूढ अर्थाने वाचले आहे. प्रत्येक बाह्य कृतीला अंतःस्थ अनुरूपता दिली आहे: रथशर्यत म्हणजे प्राणांची शर्यत, नृत्य म्हणजे विषयांवरील इंद्रियांचे नृत्य. संपूर्ण आरण्यक धाटणीची सुरुवात.'
+      summary: 'The Mahāvrata, a public rite held near the close of the year-long sacrifice, is here explained for those who study it away from the village. The chants and acts of the rite are matched with speech, breath and the parts of the body.',
+      summaryDeva: 'वर्षभराच्या सत्राच्या अखेरीस होणारा महाव्रत विधी इथे गावाबाहेर राहून अभ्यास करणाऱ्यांसाठी समजावला आहे. विधीतली स्तोत्रे आणि कृती यांचा वाणी, प्राण आणि शरीराचे अवयव यांच्याशी संबंध जोडला आहे.'
     },
     {
-      name: 'Vāc — speech as the whole',
-      nameDeva: 'वाक् — वाणी हीच सर्वस्व',
-      citation: 'AĀ 2.4',
-      citationDeva: 'ऐतरेय आरण्यक २.४',
-      summary: 'A long meditation on speech as the carrier of every world. The metres are forms of speech; the gods come into being because they are named; the very fire on the altar is kindled by the recited mantra and not the other way around. A position the Mīmāṃsakas later inherit wholesale.',
-      summaryDeva: 'प्रत्येक लोकाला वाहून नेणारी वाक् — यावर दीर्घ ध्यान. छंद म्हणजे वाणीचे रूप; देव अस्तित्वात येतात कारण त्यांना नावे दिली जातात; वेदीवरील अग्नी सुद्धा पठण केलेल्या मंत्रामुळे प्रज्वलित होतो — उलट क्रमाने नाही. मीमांसक हीच भूमिका पुढे संपूर्णपणे स्वीकारतात.'
+      name: 'Vāc: speech as the rope',
+      nameDeva: 'वाणीची दोरी',
+      citation: 'AĀ 2.1.6',
+      citationDeva: 'ऐतरेय आरण्यक २.१.६',
+      summary: 'A short meditation on speech. Speech is a rope and names are its knots; with speech and names everything is tied together, for everything has a name and is called by it.',
+      summaryDeva: 'वाणी ही दोरी आहे आणि नावे म्हणजे तिच्या गाठी, असे इथे म्हटले आहे. प्रत्येक वस्तूला नाव असते आणि आपण तिला नावानेच हाक मारतो. म्हणून वाणीच्या या दोरीने सगळे काही एकत्र बांधले आहे.'
     },
     {
       name: 'Prāṇa-vidyā — breath as the supreme',
-      nameDeva: 'प्राण-विद्या',
+      nameDeva: 'प्राणविद्या: प्राण सर्वांत श्रेष्ठ',
       citation: 'AĀ 2.1–3',
       citationDeva: 'ऐतरेय आरण्यक २.१–३',
-      summary: 'The contest of the breaths: the gods (eye, ear, mind, speech, prāṇa) try to determine which of them is supreme by withdrawing in turn. The body survives without each — until prāṇa attempts to leave, at which point all the others reach for it in panic. The earliest version of an argument the Upaniṣads will repeat for a thousand years.',
-      summaryDeva: 'प्राणांचा वाद: डोळा, कान, मन, वाणी आणि प्राण हे देव एक-एक करून शरीरातून निघून जाण्याचा प्रयत्न करून आपापले श्रेष्ठत्व ठरवायला निघतात. प्रत्येकाशिवाय शरीर चालू राहते — पण प्राण निघू लागताच इतर सर्व त्याला घट्ट धरून ठेवण्यासाठी धावतात. हजार वर्षे उपनिषदे पुनरुच्चारित करतील त्या युक्तिवादाची सर्वात आरंभीची आवृत्ती.'
+      summary: 'The contest of the powers: speech, sight, hearing, mind and breath try to find out which of them is greatest by leaving the body in turn. The body goes on without each of the others, but when breath leaves, it falls. The Chāndogya and the Bṛhad-āraṇyaka tell the same story.',
+      summaryDeva: 'वाणी, डोळे, कान, मन आणि प्राण यांच्यात ‘सर्वांत मोठा कोण?’ असा वाद होतो. ते एकेक करून शरीरातून निघून जातात. बाकीचे गेले तरी शरीर चालते, पण प्राण जाताच ते कोसळते. हीच कथा छान्दोग्य आणि बृहदारण्यक उपनिषदांतही आहे.'
     },
     {
       name: 'The hidden meaning of the Saṃhitā',
-      nameDeva: 'संहितेचा गुह्यार्थ',
+      nameDeva: 'संहिता म्हणजे जोडणी',
       citation: 'AĀ 3',
       citationDeva: 'ऐतरेय आरण्यक ३',
-      summary: 'A short, dense book — almost entirely lost on a first reading — on what the Saṃhitā is "really" doing. Treats the joining of words (saṃ-hitā) as itself a cosmic act: each junction between two words holds the universe together at one point. A piece of pre-classical philosophy of language that pre-dates Pāṇini and Bhartṛhari by centuries.',
-      summaryDeva: 'एक लहान, घन पुस्तक — पहिल्या वाचनात जवळजवळ संपूर्णपणे गूढ — संहिता "खरोखर" काय करते यावर. शब्दांच्या जोडणीला (सम् + हिता) स्वतः एक वैश्विक कृती मानते: दोन शब्दांमधील प्रत्येक संधी म्हणजे विश्वाला एका बिंदूत बांधून ठेवणारी गाठ. पाणिनि व भर्तृहरि यांच्या शतकानुशतके आधीचे पूर्व-शास्त्रीय भाषाशास्त्र.'
+      summary: 'A short book on the hidden meaning of saṃhitā, the joining of words in recitation. The first word is the earth, the next is the sky, and what joins them is the wind. The same pattern is then found in other pairs. An early piece of Indian thinking about language.',
+      summaryDeva: 'संहिता म्हणजे पठणात शब्द एकमेकांना जोडणे. या जोडणीत पहिला शब्द म्हणजे पृथ्वी, पुढचा म्हणजे आकाश आणि त्यांना जोडणारा वारा, असे इथे म्हटले आहे. अशाच इतर जोड्याही दिल्या आहेत. भाषेविषयी केलेल्या जुन्या विचारांपैकी हा एक आहे.'
     },
     {
-      name: 'The Saṃvarga-vidyā',
-      nameDeva: 'संवर्ग-विद्या',
-      citation: 'Kauṣ. Ā 2',
-      citationDeva: 'कौषीतकि आरण्यक २',
-      summary: 'The doctrine of "the swallower". In the cosmos it is Vāyu, the wind — into which fire, sun and moon all set when they go out. In the body it is Prāṇa, the breath — into which speech, sight, hearing all set when they sleep. One macrocosmic-microcosmic pairing, two names for the same principle. The earliest extended statement of an idea the Chāndogya later expands.',
-      summaryDeva: '"गिळणारा" तत्त्वाचा सिद्धांत. विश्वात तो वायु — ज्यात अग्नी, सूर्य व चंद्र अस्त होताना सामावतात. शरीरात तो प्राण — ज्यात वाणी, दृष्टी, श्रवण सर्व झोपताना सामावतात. एक स्थूल-सूक्ष्म जोडी, एकाच तत्त्वाची दोन नावे. नंतर छान्दोग्य उपनिषदात विस्तारित होणाऱ्या या विचाराचे सर्वात आरंभीचे विस्तृत प्रतिपादन.'
+      name: 'The gods return into the wind',
+      nameDeva: 'सगळे देव वाऱ्यात विलीन होतात',
+      citation: 'Kauṣ. Up. 2.12 (= Kauṣ. Ā 4.12)',
+      citationDeva: 'कौषीतकी उपनिषद २.१२ (= आरण्यक ४.१२)',
+      summary: 'Called daiva parimara, “the dying round of the gods”. When fire, sun, moon and lightning go out, their light passes on and at last enters the wind. In the body, speech, sight, hearing and mind enter the breath in the same way. The Chāndogya teaches a similar idea as the Saṃvarga-vidyā, “the gatherer-in”.',
+      summaryDeva: 'अग्नी, सूर्य, चंद्र आणि वीज मावळतात, तेव्हा त्यांचे तेज शेवटी वाऱ्यात जाते. शरीरात वाणी, डोळे, कान आणि मन शेवटी प्राणात जातात. म्हणजे बाहेर वारा आणि आत प्राण, हेच सर्वांचा आधार आहेत. छान्दोग्य उपनिषदात असाच विचार ‘संवर्गविद्या’ या नावाने येतो.'
     }
   ],
   yajur: [
     {
       name: 'Mahānārāyaṇa — the long invocation',
-      nameDeva: 'महानारायण — दीर्घ आवाहन',
+      nameDeva: 'महानारायण: प्रार्थनांचा संग्रह',
       citation: 'TĀ 10',
       citationDeva: 'तैत्तिरीय आरण्यक १०',
-      summary: 'The tenth and final prapāṭhaka of the Taittirīya Āraṇyaka is itself the Mahānārāyaṇa Upaniṣad. Reads as a long, beautiful liturgical anthology — the Nārāyaṇa-anuvāka, the Medhā-sūkta (prayer for memory), the Tryambaka and the Mṛtyuñjaya — most of the invocations heard at any south-Indian temple’s daily worship come from this single chapter.',
-      summaryDeva: 'तैत्तिरीय आरण्यकाचा दहावा व अखेरचा प्रपाठक म्हणजेच महानारायण उपनिषद. एक दीर्घ, सुंदर पठण-संग्रह — नारायण-अनुवाक, मेधा-सूक्त (बुद्धीसाठी प्रार्थना), त्र्यंबक, मृत्युंजय — दक्षिण भारतीय कोणत्याही मंदिरात दैनिक उपासनेत म्हटली जाणारी बहुतेक आवाहने याच एका अध्यायातून येतात.',
+      summary: 'The tenth and final prapāṭhaka of the Taittirīya Āraṇyaka is itself the Mahānārāyaṇa Upaniṣad. It is a long collection of prayers, among them the Nārāyaṇa-anuvāka and the Medhā-sūkta (prayer for understanding). Several are still used in daily worship, especially in south India.',
+      summaryDeva: 'तैत्तिरीय आरण्यकाचा दहावा, म्हणजे शेवटचा प्रपाठक हेच महानारायण उपनिषद आहे. तो प्रार्थनांचा मोठा संग्रह आहे. नारायण अनुवाक आणि बुद्धीसाठीचे मेधासूक्त त्यातच आहेत. त्यांपैकी अनेक प्रार्थना आजही रोजच्या पूजेत म्हणतात, विशेषतः दक्षिण भारतात.',
       verse: {
         deva: 'अम्भस्यपारे भुवनस्य मध्ये नाकस्य पृष्ठे महतो महीयान् ।\nशुक्रेण ज्योतीꣳषि समनुप्रविष्टः प्रजापतिश्चरति गर्भे अन्तः ॥',
         trans: 'ambhasy apāre bhuvanasya madhye nākasya pṛṣṭhe mahato mahīyān |\nśukreṇa jyotīṃṣi samanupraviṣṭaḥ prajāpatiś carati garbhe antaḥ ||',
@@ -1686,35 +1686,35 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The Aruṇa-ketuka altar',
-      nameDeva: 'अरुणकेतुक विधी',
+      nameDeva: 'अरुणकेतुक अग्नी',
       citation: 'TĀ 1',
       citationDeva: 'तैत्तिरीय आरण्यक १',
-      summary: 'A long, technical first chapter on the Aruṇa-ketuka — the dawn-red fire-altar that the kṛṣṇa-yajurvedin builds at the start of any extended sattra. Treats every brick, every measurement, every accompanying mantra; in the older south Indian tradition still recited (though no longer constructed).',
-      summaryDeva: 'अरुणकेतुक यावरील दीर्घ, तांत्रिक पहिला अध्याय — कोणत्याही दीर्घ सत्राच्या आरंभी कृष्ण यजुर्वेदी जो उषःकालीन ताम्र-रक्त अग्निवेदी रचतो तो. प्रत्येक वीट, प्रत्येक माप, प्रत्येक सोबतचा मंत्र यांचे विवरण; जुन्या दक्षिण भारतीय परंपरेत आजही पठण होते (जरी बांधणी आता होत नाही).'
+      summary: 'The first chapter, on the Āruṇaketuka fire, an altar in which water takes the place of bricks. It gives the mantras and the rules for the rite. The chapter is still widely recited in south India as the Aruṇa-praśna, in worship of the sun.',
+      summaryDeva: 'अरुणकेतुक नावाच्या अग्निवेदीचे वर्णन पहिल्या प्रपाठकात आहे. या वेदीत विटांच्या जागी पाणी वापरतात. विधीचे मंत्र आणि नियम इथे दिले आहेत. दक्षिण भारतात सूर्याच्या उपासनेत हा भाग ‘अरुणप्रश्न’ म्हणून आजही म्हणतात.'
     },
     {
-      name: 'The Cāturhotra — the four-priest contemplation',
-      nameDeva: 'चातुर्होत्र',
+      name: 'The Cāturhotra formulas',
+      nameDeva: 'चातुर्होत्र मंत्र',
       citation: 'TĀ 3',
       citationDeva: 'तैत्तिरीय आरण्यक ३',
-      summary: 'The four hotṛ priests of the great sacrifice are read not as four men but as four cosmic functions — the inward, the outward, the digestive, and the connective. The Vedic ritual scaled down into a meditation any householder can perform without lighting a single fire. A direct ancestor of the antaryāga (inner ritual) literature.',
-      summaryDeva: 'महायज्ञातील चार होता म्हणजे चार पुरुष नव्हे, तर चार वैश्विक कार्ये — अंतर्मुख, बहिर्मुख, पाचक आणि संयोजक. वैदिक विधी अशा प्रमाणावर लघु केला आहे की कोणताही गृहस्थ एकही अग्नी न पेटवता हा विधी ध्यानरूपात करू शकतो. अंतर्याग साहित्याचा थेट पूर्वज.'
+      summary: 'Short formulas that match the parts of the sacrifice with the powers of a person: thought is the ladle, the mind is the ghee, speech is the altar. They let the rite be seen within oneself. The Puruṣa-sūkta also appears in this chapter.',
+      summaryDeva: 'यज्ञातल्या वस्तू आणि माणसाच्या आतल्या शक्ती यांची जोडी लावणारे छोटे मंत्र इथे आहेत. विचार म्हणजे पळी, चित्त म्हणजे तूप आणि वाणी म्हणजे वेदी, असे ते सांगतात. त्यामुळे यज्ञ स्वतःच्या आतही पाहता येतो. पुरुषसूक्तही याच प्रपाठकात येते.'
     },
     {
-      name: 'Pravargya — the inner exposition',
-      nameDeva: 'प्रवर्ग्य — आंतरिक विवरण',
+      name: 'Pravargya: mantras and explanation',
+      nameDeva: 'प्रवर्ग्य: मंत्र आणि अर्थ',
       citation: 'TĀ 4–5',
       citationDeva: 'तैत्तिरीय आरण्यक ४–५',
-      summary: 'Where the Śatapatha treats the Pravargya rite externally — the hot milk in the red-hot pot, the priest who looks into it — the Taittirīya Āraṇyaka treats it internally. The pot is the head; the milk is the mind’s light; the priest looking in is the self looking at itself. The Vedic ritual at the threshold of becoming yoga.',
-      summaryDeva: 'शतपथ प्रवर्ग्य विधी बाह्यपणे मांडतो — तापलेल्या पात्रात गरम दूध, पात्रात पाहणारा पुरोहित — तर तैत्तिरीय आरण्यक तोच विधी अंतर्मुख करून मांडतो. पात्र म्हणजे शिर; दूध म्हणजे मनाचा प्रकाश; पात्रात पाहणारा पुरोहित म्हणजे स्वतःकडे पाहणारा आत्मा. योग होण्याच्या उंबरठ्यावर असलेला वैदिक विधी.'
+      summary: 'The fourth chapter gives the mantras of the Pravargya, the offering of hot milk in a glowing pot, and the fifth explains them. In the story told there, the sacrifice has lost its head, and the Pravargya is the head set back in place.',
+      summaryDeva: 'तापलेल्या भांड्यातल्या दुधाची आहुती म्हणजे प्रवर्ग्य. चौथ्या प्रपाठकात त्याचे मंत्र आहेत आणि पाचव्यात त्यांचा अर्थ आहे. एका कथेत यज्ञाचे डोके तुटते, आणि प्रवर्ग्य म्हणजे ते पुन्हा बसवलेले डोके, असे सांगितले आहे.'
     },
     {
       name: 'The cosmic horse',
-      nameDeva: 'वैश्विक अश्व',
-      citation: 'Bṛh. Ā 1.1 (= ŚB 14.1)',
-      citationDeva: 'बृहदारण्यक १.१ (= शतपथ १४.१)',
-      summary: 'The opening of the Bṛhad-āraṇyaka. The horse of the Aśvamedha is read as the universe itself: its head the dawn, its eye the sun, its breath the wind, its back the heavens, its belly the air, its hooves the earth. The largest ritual the Brāhmaṇa describes is here rewritten as a single cosmic body — and from that move, the Upaniṣadic register takes over.',
-      summaryDeva: 'बृहदारण्यकाची सुरुवात. अश्वमेधाचा अश्व म्हणजे स्वतः विश्व: त्याचे शिर म्हणजे उषा, डोळा सूर्य, श्वास वारा, पाठ स्वर्ग, पोट अंतरिक्ष, खूर पृथ्वी. ब्राह्मणाने वर्णन केलेला सर्वात मोठा विधी येथे एका वैश्विक शरीरात पुनर्लेखन केला आहे — आणि त्या एका हालचालीतून उपनिषदीय धाटणी सुरू होते.',
+      nameDeva: 'विश्वरूपी घोडा',
+      citation: 'Bṛh. Ā 1.1 (= ŚB 10.6.4)',
+      citationDeva: 'बृहदारण्यक १.१ (= शतपथ १०.६.४)',
+      summary: 'The opening of the Bṛhad-āraṇyaka. The horse of the Aśvamedha is seen as the universe itself: its head the dawn, its eye the sun, its breath the wind, its body the year, its back the heavens. A great public rite becomes something to think upon.',
+      summaryDeva: 'बृहदारण्यकाची सुरुवात इथून होते. अश्वमेधाचा घोडा म्हणजे सगळे विश्वच आहे, असे मानून चिंतन करायचे असते. पहाट हे त्याचे डोके, सूर्य हा डोळा, वारा हा श्वास, वर्ष हे शरीर आणि आकाश ही त्याची पाठ आहे.',
       verse: {
         deva: 'ॐ उषा वा अश्वस्य मेध्यस्य शिरः । सूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निर्वैश्वानरः ॥',
         trans: 'oṃ uṣā vā aśvasya medhyasya śiraḥ | sūryaś cakṣur vātaḥ prāṇo vyāttam agnir vaiśvānaraḥ ||',
@@ -1725,37 +1725,37 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
   sama: [
     {
       name: 'Aum as Udgītha',
-      nameDeva: 'उद्गीथरूप ओम्',
+      nameDeva: 'ॐ म्हणजेच उद्गीथ',
       citation: 'JUB 1.1',
-      citationDeva: 'जैमिनीय उपनिषद् ब्राह्मण १.१',
-      summary: 'The Talavakāra opens with a long meditation on the syllable Aum understood not as a sound but as the Udgītha — the "loud chant" that holds every chant together. Every cosmic doublet (sun and moon, breath and speech, day and night) is read as Aum’s two sides; every singer is read as Aum singing itself. The Chāndogya later picks up exactly here.',
-      summaryDeva: 'तलवकार आरण्यकाची सुरुवात ओम् या अक्षराच्या दीर्घ ध्यानाने होते — ध्वनी म्हणून नव्हे तर उद्गीथ म्हणून, अर्थात "उच्चस्वर गायन" जे प्रत्येक गायनाला एकत्र बांधते. प्रत्येक वैश्विक जोडी (सूर्य व चंद्र, श्वास व वाणी, दिवस व रात्र) ओम्-च्या दोन बाजू म्हणून वाचली जाते; प्रत्येक गायक स्वतः ओम् गाणाराच आहे. छान्दोग्य उपनिषद नेमके येथूनच पुढे जाते.'
+      citationDeva: 'जैमिनीय उपनिषद ब्राह्मण १.१',
+      summary: 'The Talavakāra opens with the syllable Aum. Prajāpati draws the essence out of the three Vedas and the three worlds, but one syllable he cannot press any further: Aum. The Chāndogya also begins with Aum as the Udgītha, the main part of the chant.',
+      summaryDeva: 'तलवकार आरण्यक ॐ या अक्षरापासून सुरू होते. प्रजापती तिन्ही वेदांचा रस काढतो, पण ॐ या एका अक्षराचा रस त्याला काढता येत नाही, कारण तेच सर्वांचा रस आहे. छान्दोग्य उपनिषदाची सुरुवातही ॐ म्हणजे उद्गीथ, सामगानाचा मुख्य भाग, अशीच होते.'
     },
     {
       name: 'The inner singer',
-      nameDeva: 'अंतःकरणातील गायक',
+      nameDeva: 'आतला गायक',
       citation: 'JUB 1.45–60',
-      citationDeva: 'जैमिनीय उपनिषद् ब्राह्मण १.४५–६०',
-      summary: 'A sequence of meditations identifying the self with the singer of the Sāmaveda. The outer udgātṛ — the priest who chants at the rite — is read as the visible form of an inner udgātṛ that sings, soundlessly, inside every breathing being. To know the inner singer is to know that the chant has never required a voice.',
-      summaryDeva: 'सामवेदाच्या गायकाशी आत्म्याचे तादात्म्य सांगणारी ध्यानांची मालिका. बाह्य उद्गाता — विधीच्या वेळी गायन करणारा पुरोहित — हा प्रत्येक श्वासयुक्त प्राण्याच्या आत निःशब्दपणे गाणाऱ्या एका अंतर्गत उद्गात्याचे दृश्य रूप आहे. अंतर्गत गायकाला ओळखणे म्हणजे साम-गायनाला आवाजाची मुळातच गरज नव्हती हे ओळखणे.'
+      citationDeva: 'जैमिनीय उपनिषद ब्राह्मण १.४५–६०',
+      summary: 'Meditations that move from the singer at the rite to the powers within a person. Breath, speech and mind are matched with the parts of the chant, so that the udgātṛ, the priest who sings, is seen as breath itself.',
+      summaryDeva: 'यज्ञात गाणाऱ्या उद्गात्यापासून हे चिंतन सुरू होते आणि माणसाच्या आतल्या शक्तींकडे वळते. प्राण, वाणी आणि मन यांची सामगानाच्या भागांशी जोडी लावली आहे. खरा गायक आपल्यातला प्राणच आहे, असे ते सुचवते.'
     },
     {
       name: 'Kena — "by whom is the mind sent?"',
-      nameDeva: 'केन — "कोणाच्या प्रेरणेने?"',
-      citation: 'JUB 4 (= Kena Upaniṣad)',
-      citationDeva: 'जैमिनीय उपनिषद् ब्राह्मण ४ (= केन उपनिषद)',
-      summary: 'The fourth and final chapter of the Talavakāra Āraṇyaka is the Kena Upaniṣad — opening with the unanswerable question "by whom is the mind sent forth on its way?" and answering not with a thing but with the impossibility of grasping the answerer. The Sāmaveda’s contribution to the canon of philosophical Upaniṣads.',
-      summaryDeva: 'तलवकार आरण्यकाचा चौथा व अखेरचा अध्याय म्हणजे केन उपनिषद — "मन कोणाच्या प्रेरणेने प्रवृत्त होते?" या उत्तरहीन प्रश्नाने सुरू होणारे, आणि उत्तर देणाऱ्याला पकडता न येण्याच्या अशक्यतेने त्याचे उत्तर देणारे. तत्त्वज्ञ-उपनिषदांच्या परंपरेला सामवेदाचे योगदान.'
+      nameDeva: 'केन: ‘कोणाच्या प्रेरणेने?’',
+      citation: 'JUB 4.18–21 (= Kena Upaniṣad)',
+      citationDeva: 'जैमिनीय उपनिषद ब्राह्मण ४.१८–२१ (= केन उपनिषद)',
+      summary: 'The Kena Upaniṣad is part of the fourth chapter of the Talavakāra Āraṇyaka. It opens with the question “by whom is the mind sent forth?” and answers that there is something behind the mind which the mind itself cannot grasp.',
+      summaryDeva: 'केन उपनिषद हा तलवकार आरण्यकाच्या चौथ्या अध्यायाचा भाग आहे. ‘मन कोणाच्या प्रेरणेने धावते?’ या प्रश्नाने ते सुरू होते. मनामागे जे आहे ते मनाला पकडता येत नाही, असे त्याचे उत्तर आहे.'
     }
   ],
   atharva: [
     {
       name: 'A canon without an Āraṇyaka',
-      nameDeva: 'आरण्यकाशिवायचा कोश',
+      nameDeva: 'आरण्यक नसलेला वेद',
       citation: '—',
       citationDeva: '—',
-      summary: 'The Atharvaveda is the only one of the four for which no Āraṇyaka has come down to us. The transition from Brāhmaṇa to Upaniṣad happens directly: the Gopatha Brāhmaṇa on one side, the three classical Atharvan Upaniṣads — Muṇḍaka, Māṇḍūkya, Praśna — on the other, with no intermediate forest-layer in between. Most scholars treat this as an original feature of the school rather than evidence of loss.',
-      summaryDeva: 'चार वेदांपैकी अथर्ववेद हाच एकमेव वेद आहे ज्याचा आरण्यक आपल्यापर्यंत पोहोचलेला नाही. ब्राह्मणाकडून उपनिषदाकडे संक्रमण थेट होते: एका बाजूला गोपथ ब्राह्मण, दुसऱ्या बाजूला तीन शास्त्रीय अथर्वनी उपनिषदे — मुण्डक, माण्डूक्य, प्रश्न — आणि मध्ये कोणताही वन-स्तर नाही. बहुतेक अभ्यासक हे शाखेचे मूळ वैशिष्ट्य मानतात, लुप्त झाल्याचा पुरावा नाही.'
+      summary: 'The Atharvaveda is the only one of the four for which no Āraṇyaka has come down to us. On one side stands the Gopatha Brāhmaṇa, on the other the Muṇḍaka, Māṇḍūkya and Praśna Upaniṣads. Whether there never was one, or it was lost, cannot be said with certainty.',
+      summaryDeva: 'चार वेदांपैकी फक्त अथर्ववेदाचे आरण्यक आपल्यापर्यंत आलेले नाही. एका बाजूला गोपथ ब्राह्मण आहे आणि दुसऱ्या बाजूला मुंडक, मांडूक्य व प्रश्न ही उपनिषदे आहेत. आरण्यक मुळातच नव्हते की ते हरवले, हे नक्की सांगता येत नाही.'
     }
   ]
 };
@@ -1765,44 +1765,44 @@ const UPANISHADS_DATA: Record<string, Shakha[]> = {
     {
       name: 'Aitareya Upaniṣad',
       deva: 'ऐतरेय उपनिषद्',
-      category: 'Śākala recension (sits in AĀ 2.4–3)',
-      categoryDeva: 'शाकल शाखा (ऐतरेय आरण्यक २.४–३)',
+      category: 'Śākala recension (AĀ 2.4–6)',
+      categoryDeva: 'शाकल शाखा (ऐतरेय आरण्यक २.४–६)',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '3 chapters · 33 verses',
-      structureDeva: '३ अध्याय · ३३ श्लोक',
+      structureDeva: '३ अध्याय, ३३ मंत्र',
       region: 'Pan-Indian; one of the ten mukhya Upaniṣads',
       regionDeva: 'संपूर्ण भारतात; दहा मुख्य उपनिषदांपैकी एक',
-      desc: 'Cosmogony in three short chapters — the Self alone in the beginning, the act of looking, and the emergence of speech, breath, eye, ear and mind from a single original being. Source of the great mahāvākya prajñānaṃ brahma — "consciousness is Brahman".',
-      descDeva: 'तीन छोट्या अध्यायांत सृष्टि-कथा — प्रारंभी केवळ आत्मा होता, त्याचे पाहण्याचे कार्य, आणि एका मूळ अस्तित्वातून वाणी, श्वास, डोळा, कान व मन यांची उत्पत्ती. प्रसिद्ध महावाक्य "प्रज्ञानं ब्रह्म" — चैतन्य हेच ब्रह्म — याचा स्रोत.'
+      desc: 'A creation story in three short chapters. In the beginning there is the Self alone; he makes the worlds, then a person, from whom come speech, breath, eye, ear and mind, and he enters into them. Source of the mahāvākya prajñānaṃ brahma, “consciousness is Brahman”.',
+      descDeva: 'याच्या तीन छोट्या अध्यायांत सृष्टीची कथा आहे. सुरुवातीला फक्त आत्मा होता. त्याने लोक निर्माण केले, मग माणूस घडवला आणि स्वतः त्याच्यात प्रवेश केला. ‘प्रज्ञानं ब्रह्म’, म्हणजे जाणीव हेच ब्रह्म, हे महावाक्य यातच आहे.'
     },
     {
       name: 'Kauṣītaki Upaniṣad',
-      deva: 'कौषीतकि उपनिषद्',
+      deva: 'कौषीतकी उपनिषद',
       category: 'Bāṣkala / Śāṅkhāyana (sits in Kauṣ Ā 3–6)',
-      categoryDeva: 'बाष्कल / शाङ्खायन (कौषीतकि आरण्यक ३–६)',
+      categoryDeva: 'बाष्कल / शांखायन (कौषीतकी आरण्यक ३–६)',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '4 chapters',
       structureDeva: '४ अध्याय',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'Four chapters of dialogue and analysis. Treats the path of the soul after death (the devayāna and pitṛyāna), the doctrine of prāṇa as the all-engulfing principle (saṃvarga-vidyā), and the identity of breath with the conscious self. Sometimes counted as the eleventh mukhya.',
-      descDeva: 'चार अध्यायांचा संवाद व विवेचन. मरणानंतर आत्म्याच्या मार्गाचे (देवयान व पितृयान), प्राण हाच सर्व-गिळणारा तत्त्व आहे या सिद्धांताचे (संवर्ग-विद्या), आणि श्वास व चेतन-आत्मा यांच्या ऐक्याचे विवेचन. कधीकधी अकरावा मुख्य उपनिषद म्हणून गणला जातो.'
+      desc: 'Four chapters, mostly in dialogue. They treat the soul’s journey after death, breath as that into which all the powers return, and the identity of breath with the conscious self. It is not among the ten principal Upaniṣads but is often listed just after them.',
+      descDeva: 'याच्या चार अध्यायांत बहुतेक संवाद आहेत. मृत्यूनंतर आत्मा कुठे जातो, आणि प्राण व जाणीव एकच कसे, हे त्यात सांगितले आहे. मुख्य दहा उपनिषदांत ते नाही, पण त्यांच्यानंतर त्याचे नाव अनेकदा घेतात.'
     },
     {
       name: 'Other Rigvedic Upaniṣads',
       deva: 'इतर ऋग्वेदी उपनिषदे',
       category: 'Late / sectarian',
-      categoryDeva: 'उत्तरकालीन / पंथीय',
+      categoryDeva: 'उशिराची / पंथांची',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '8 minor Upaniṣads in the Muktikā list',
-      structureDeva: 'मुक्तिका-सूचीत ८ लघु उपनिषदे',
+      structureDeva: 'मुक्तिका यादीत ८ छोटी उपनिषदे',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The Muktikā count of Rigvedic Upaniṣads is ten. Beyond Aitareya and Kauṣītaki, the rest are mostly late and sectarian: Ātmabodha and Nirvāṇa (Vedānta), Mudgala (yoga), Nādabindu (sound-yoga), Akṣamālikā (rosary practice), Bahvṛca, Tripura and Saubhāgya-lakṣmī (Śākta).',
-      descDeva: 'मुक्तिका-सूचीनुसार ऋग्वेदी उपनिषदांची संख्या दहा. ऐतरेय व कौषीतकि सोडल्यास उरलेली बहुतेक उत्तरकालीन व पंथीय: आत्मबोध व निर्वाण (वेदान्त), मुद्गल (योग), नादबिन्दु (नादयोग), अक्षमालिका, बह्वृच, त्रिपुरा व सौभाग्य-लक्ष्मी (शाक्त).'
+      desc: 'The Muktikā list gives ten Rigvedic Upaniṣads. Beyond the Aitareya and the Kauṣītaki, the rest are mostly late and sectarian: Ātmabodha and Nirvāṇa, Mudgala (on the Puruṣa-sūkta), Nādabindu (sound-yoga), Akṣamālikā (the rosary), and Bahvṛca, Tripurā and Saubhāgya-lakṣmī (Śākta).',
+      descDeva: 'मुक्तिका उपनिषदाच्या यादीत ऋग्वेदाची दहा उपनिषदे आहेत. ऐतरेय आणि कौषीतकी सोडली, तर बाकीची बहुतेक उशिराची आहेत. आत्मबोध, निर्वाण, पुरुषसूक्तावरचे मुद्गल, नादयोगाचे नादबिंदू, जपमाळेचे अक्षमालिका, आणि देवीची बह्वृच, त्रिपुरा व सौभाग्यलक्ष्मी अशी त्यांची नावे आहेत.'
     }
   ],
   yajur: [
@@ -1810,99 +1810,99 @@ const UPANISHADS_DATA: Record<string, Shakha[]> = {
       name: 'Bṛhad-āraṇyaka Upaniṣad',
       deva: 'बृहदारण्यक उपनिषद्',
       category: 'Śukla Yajurveda — both recensions',
-      categoryDeva: 'शुक्ल यजुर्वेद — दोन्ही शाखा',
+      categoryDeva: 'शुक्ल यजुर्वेद, दोन्ही शाखा',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '6 adhyāyas — the final book of the Śatapatha Brāhmaṇa',
-      structureDeva: '६ अध्याय — शतपथ ब्राह्मणाचा शेवटचा कांड',
+      structureDeva: '६ अध्याय, शतपथ ब्राह्मणाचा शेवट',
       region: 'North & Central India (Mādhyandina); South & East (Kāṇva)',
-      regionDeva: 'उत्तर व मध्य भारत (माध्यन्दिन); दक्षिण व पूर्व (काण्व)',
-      desc: 'The longest and arguably the deepest of the mukhya Upaniṣads. Yājñavalkya in the court of Janaka, the dialogue with Maitreyī on what survives death, the formula "neti, neti — not this, not this", and the great mahāvākya ahaṃ brahmāsmi — "I am Brahman". The canon’s most-cited Upaniṣad outside the Chāndogya.',
-      descDeva: 'मुख्य उपनिषदांत सर्वात मोठा व बहुधा सर्वात गहन. जनकाच्या राजसभेत याज्ञवल्क्य, मैत्रेयीशी मरणोत्तर काय टिकते यावरील संवाद, "नेति, नेति — हे नाही, हे नाही" हे सूत्र, आणि महावाक्य "अहं ब्रह्मास्मि" — "मीच ब्रह्म आहे". छान्दोग्यानंतर सर्वाधिक उद्धृत उपनिषद.'
+      regionDeva: 'उत्तर व मध्य भारत (माध्यंदिन); दक्षिण व पूर्व (काण्व)',
+      desc: 'The longest of the principal Upaniṣads and one of the oldest. Here are Yājñavalkya in the court of Janaka, the dialogue with Maitreyī on what survives death, the words “neti, neti” (not this, not this), and the mahāvākya ahaṃ brahmāsmi, “I am Brahman”.',
+      descDeva: 'मुख्य उपनिषदांत हे सर्वांत मोठे आहे, आणि सर्वांत जुन्यांपैकीही एक आहे. जनकाच्या सभेतले याज्ञवल्क्य आणि मृत्यूनंतर काय उरते याविषयी मैत्रेयीशी त्यांचा संवाद यात आहे. ‘नेति, नेति’ आणि ‘अहं ब्रह्मास्मि’ (मी ब्रह्म आहे) ही वाक्ये यातलीच आहेत.'
     },
     {
       name: 'Īśa Upaniṣad (Īśāvāsya)',
       deva: 'ईशावास्य उपनिषद्',
       category: 'Śukla Yajurveda — VS ch. 40',
-      categoryDeva: 'शुक्ल यजुर्वेद — वाजसनेयी संहिता अध्याय ४०',
+      categoryDeva: 'शुक्ल यजुर्वेद, वाजसनेयी संहिता अध्याय ४०',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '18 verses',
       structureDeva: '१८ मंत्र',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The shortest of the mukhya, and the only one that sits inside a Saṃhitā rather than at the end of an Āraṇyaka. Eighteen verses on the world "covered by the Lord", on action without grasping, and on the play of immanence and transcendence. Recited as a single sitting; commented on by every major Vedāntin.',
-      descDeva: 'मुख्य उपनिषदांत सर्वात लहान, आणि एकमेव जो आरण्यकाच्या शेवटी नसून थेट संहितेच्या आत आहे. "ईशावास्यमिदं सर्वम्" या जगाविषयी, फलाशी न जोडलेल्या कर्माविषयी, आणि सगुण-निर्गुण खेळाविषयी अठरा मंत्र. एका बैठकीत पठण; प्रत्येक प्रमुख वेदान्ती भाष्यकाराने यावर भाष्य केले आहे.'
+      desc: 'One of the shortest of the principal Upaniṣads, and the only one that stands inside a Saṃhitā. Eighteen verses on the world as covered by the Lord, on acting without grasping, and on a self that is both far and near. Śaṅkara and other Vedāntins have commented on it.',
+      descDeva: 'हे सर्वांत छोट्या मुख्य उपनिषदांपैकी एक आहे, आणि थेट संहितेत असलेले एकमेव आहे. सगळे जग ईश्वराने व्यापले आहे, म्हणून हाव न धरता कर्म करावे, असे त्याचे अठरा मंत्र सांगतात. शंकराचार्य आणि इतर अनेकांनी त्यावर भाष्ये लिहिली आहेत.'
     },
     {
       name: 'Taittirīya Upaniṣad',
       deva: 'तैत्तिरीय उपनिषद्',
       category: 'Kṛṣṇa Yajurveda — Taittirīya (TĀ 7–9)',
-      categoryDeva: 'कृष्ण यजुर्वेद — तैत्तिरीय (आरण्यक ७–९)',
+      categoryDeva: 'कृष्ण यजुर्वेद, तैत्तिरीय (आरण्यक ७–९)',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '3 vallīs — Śikṣā, Brahmānanda, Bhṛgu',
-      structureDeva: '३ वल्ली — शिक्षा, ब्रह्मानन्द, भृगु',
+      structureDeva: '३ वल्ली: शिक्षा, ब्रह्मानंद, भृगू',
       region: 'South India and beyond',
-      regionDeva: 'दक्षिण भारत व पुढे',
+      regionDeva: 'दक्षिण भारत व इतरत्र',
       desc: 'Three short books. The Śikṣā-vallī gives the foundational precepts of Vedic education (satyaṃ vada, dharmaṃ cara). The Brahmānanda-vallī gives the pañca-kośa model — the five sheaths of the self from anna through ānanda. The Bhṛgu-vallī tells of Bhṛgu repeatedly returning to his father Varuṇa with the question "what is Brahman?"',
-      descDeva: 'तीन छोटी पुस्तके. शिक्षा-वल्ली वैदिक शिक्षणाची मूलभूत आदेशवाक्ये देते (सत्यं वद, धर्मं चर). ब्रह्मानन्द-वल्ली पञ्च-कोष सिद्धांत देते — अन्नापासून आनन्दापर्यंत आत्म्याची पाच आवरणे. भृगु-वल्ली वडील वरुणाकडे "ब्रह्म म्हणजे काय?" हा प्रश्न घेऊन वारंवार जाणाऱ्या भृगूची कथा सांगते.'
+      descDeva: 'याच्या तीन भागांना वल्ली म्हणतात. पहिल्या वल्लीत ‘सत्यं वद, धर्मं चर’ (खरे बोल, धर्माने वाग) हा गुरूंचा उपदेश आहे. दुसरीत अन्नापासून आनंदापर्यंतचे माणसाचे पाच थर सांगितले आहेत. तिसरीत ‘ब्रह्म म्हणजे काय?’ असे विचारत भृगू पुन्हा पुन्हा वडिलांकडे जातो.'
     },
     {
       name: 'Kaṭha Upaniṣad',
       deva: 'कठ उपनिषद्',
       category: 'Kṛṣṇa Yajurveda — Kāṭhaka',
-      categoryDeva: 'कृष्ण यजुर्वेद — काठक',
+      categoryDeva: 'कृष्ण यजुर्वेद, काठक',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '2 adhyāyas · 6 vallīs · 119 verses',
-      structureDeva: '२ अध्याय · ६ वल्ली · ११९ मंत्र',
+      structureDeva: '२ अध्याय, ६ वल्ली, ११९ मंत्र',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The boy Naciketas is sent by his father to Yama, lord of death, and asks the secret of what survives. Yama answers in verse — the chariot of the body (with the senses as horses, the mind as reins, the intellect as charioteer), the path "sharp as a razor’s edge", and the famous "uttiṣṭhata jāgrata — arise, awake". The source of much of the Bhagavad-gītā’s imagery.',
-      descDeva: 'पित्याने मृत्यू-देव यमाकडे पाठवलेला नचिकेत बालक त्याला विचारतो: मरणोत्तर काय टिकते? यम पद्यात उत्तर देतो — शरीराचा रथ (इंद्रिये अश्व, मन लगाम, बुद्धी सारथी), "क्षुरस्य धारा निशिता" — वस्तऱ्याच्या धारेसारखा कठीण मार्ग, आणि प्रसिद्ध "उत्तिष्ठत जाग्रत". भगवद्गीतेच्या अनेक प्रतिमांचा स्रोत.'
+      desc: 'The boy Naciketas is sent by his father to Yama, lord of death, and asks what remains when a person dies. Yama answers in verse: the body as a chariot (the senses its horses, the mind the reins, the intellect the charioteer), the path “sharp as a razor’s edge”, and the famous “uttiṣṭhata jāgrata”, arise, awake. Several of its verses reappear, nearly word for word, in the Bhagavad-gītā.',
+      descDeva: 'वडिलांनी यमाकडे पाठवलेला नचिकेत त्याला विचारतो, ‘माणूस मेल्यावर काय उरते?’ यम सांगतो, शरीर हा रथ आहे, इंद्रिये घोडे आहेत, मन लगाम आहे आणि बुद्धी सारथी आहे. ‘उत्तिष्ठत जाग्रत’ (उठा, जागे व्हा) हे शब्द यातलेच आहेत. याचे काही श्लोक गीतेतही जवळजवळ तसेच येतात.'
     },
     {
       name: 'Śvetāśvatara Upaniṣad',
       deva: 'श्वेताश्वतर उपनिषद्',
-      category: 'Kṛṣṇa Yajurveda — independent',
-      categoryDeva: 'कृष्ण यजुर्वेद — स्वतंत्र',
+      category: 'Kṛṣṇa Yajurveda, Śvetāśvatara school',
+      categoryDeva: 'कृष्ण यजुर्वेद, श्वेताश्वतर शाखा',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '6 adhyāyas · 113 verses',
-      structureDeva: '६ अध्याय · ११३ मंत्र',
+      structureDeva: '६ अध्याय, ११३ मंत्र',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'Belongs to a Kṛṣṇa-Yajurveda lineage now mostly lost; the Upaniṣad itself is fully preserved. The earliest Vedic text to treat Iśvara — the personal Lord — as the supreme reality, and the proximate scriptural source for both later Sāṅkhya and Śaiva theism. Sometimes counted as a mukhya, sometimes not.',
-      descDeva: 'आता बहुतेक लुप्त झालेल्या कृष्ण-यजुर्वेदी परंपरेचा भाग; उपनिषद् स्वतःच पूर्णपणे जतन. ईश्वर — व्यक्तिगत परमात्मा — हा परम वास्तव म्हणून प्रस्तुत करणारा सर्वात आरंभीचा वैदिक ग्रंथ, आणि पुढच्या सांख्य व शैव ईश्वरवादाचा निकटतम शास्त्रीय स्रोत. कधी मुख्य म्हणून गणला जातो, कधी नाही.'
+      desc: 'Belongs to a Kṛṣṇa-Yajurveda school now mostly lost, though the Upaniṣad itself is fully preserved. One of the earliest texts to speak at length of a personal Lord, whom it calls Rudra, as the highest reality. It also uses ideas later known from Sāṅkhya and Yoga. Sometimes counted among the principal Upaniṣads, sometimes not.',
+      descDeva: 'हे ज्या शाखेचे आहे ती शाखा आता लुप्त झाली आहे, पण उपनिषद पूर्ण उपलब्ध आहे. भक्ताला हाक मारता येईल असा ईश्वर हेच अंतिम सत्य आहे, असे सविस्तर सांगणाऱ्या सर्वांत जुन्या ग्रंथांपैकी ते एक आहे. त्या ईश्वराला ते रुद्र म्हणते.'
     },
     {
       name: 'Maitrāyaṇī (Maitrī) Upaniṣad',
       deva: 'मैत्रायणी (मैत्री) उपनिषद्',
       category: 'Kṛṣṇa Yajurveda — Maitrāyaṇī',
-      categoryDeva: 'कृष्ण यजुर्वेद — मैत्रायणी',
+      categoryDeva: 'कृष्ण यजुर्वेद, मैत्रायणी',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '7 prapāṭhakas',
       structureDeva: '७ प्रपाठक',
       region: 'Western Maharashtra, Gujarat',
       regionDeva: 'पश्चिम महाराष्ट्र, गुजरात',
-      desc: 'A late Upaniṣad — its Sanskrit mixes Vedic and proto-classical idioms — but rich in early yoga material. Treats the six limbs of the inner discipline (prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi), the syllable Aum as the vehicle, and the meditation on the self in the heart. A direct ancestor of the classical aṣṭāṅga-yoga.',
-      descDeva: 'एक उत्तरकालीन उपनिषद — याची संस्कृत वैदिक व पूर्व-शास्त्रीय भाषा यांचे मिश्रण आहे — परंतु आरंभिक योग-विषयक सामग्रीने समृद्ध. आंतरिक साधनेच्या सहा अंगांवर (प्राणायाम, प्रत्याहार, ध्यान, धारणा, तर्क, समाधि), ओम् अक्षर वाहन म्हणून, आणि हृदयस्थ आत्म्यावरील ध्यानावर विवरण. शास्त्रीय अष्टांगयोगाचा थेट पूर्वज.'
+      desc: 'A late Upaniṣad, but rich in early yoga material. It lists six limbs of inner discipline (prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi) and teaches meditation on Aum and on the self in the heart. The eight limbs of Patañjali’s Yoga-sūtra share five of these.',
+      descDeva: 'हे उशिराचे उपनिषद आहे, पण योगाचा जुना विचार समजण्यासाठी उपयोगी आहे. प्राणायाम, प्रत्याहार, ध्यान, धारणा, तर्क आणि समाधी अशी योगाची सहा अंगे ते सांगते. पतंजलींच्या आठ अंगांत यांतली पाच आहेत.'
     },
     {
       name: 'Other Yajurvedic Upaniṣads',
       deva: 'इतर यजुर्वेदी उपनिषदे',
       category: 'Late / sectarian',
-      categoryDeva: 'उत्तरकालीन / पंथीय',
+      categoryDeva: 'उशिराची / पंथांची',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '19 (Śukla) + 32 (Kṛṣṇa) in the Muktikā list',
-      structureDeva: 'मुक्तिका-सूचीत १९ (शुक्ल) + ३२ (कृष्ण)',
+      structure: '19 (Śukla) + 32 (Kṛṣṇa) in the Muktikā list, principal ones included',
+      structureDeva: 'मुक्तिका यादीत एकूण १९ (शुक्ल) + ३२ (कृष्ण)',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The Mahānārāyaṇa (TĀ 10) and a long tail of late minor Upaniṣads — yoga (Yogatattva, Yogakuṇḍalinī), sannyāsa (Jābāla, Subāla, Paramahaṃsa, Turīyātīta), śaivism (Kālāgnirudra, Pañcabrahma), vaiṣṇavism (Tārasāra) and pan-Vedānta (Sarvasāra, Adhyātma). Together they make the Yajurveda the largest contributor of minor Upaniṣads to the 108.',
-      descDeva: 'महानारायण (तैत्तिरीय आरण्यक १०) आणि उत्तरकालीन लघु उपनिषदांची दीर्घ शृंखला — योग (योगतत्त्व, योगकुण्डलिनी), संन्यास (जाबाल, सुबाल, परमहंस, तुरीयातीत), शैव (कालाग्निरुद्र, पञ्चब्रह्म), वैष्णव (तारसार) आणि सर्व-वेदान्त (सर्वसार, अध्यात्म). एकत्र यांमुळेच यजुर्वेद १०८ मधील सर्वाधिक लघु उपनिषदे देणारा वेद ठरतो.'
+      desc: 'The Mahānārāyaṇa (TĀ 10) and many late minor Upaniṣads: on yoga (Yogatattva, Yogakuṇḍalinī), renunciation (Jābāla, Subāla, Paramahaṃsa, Turīyātīta), Śiva (Kālāgnirudra, Pañcabrahma), Viṣṇu (Tārasāra) and Vedānta (Sarvasāra, Adhyātma). The Yajurveda has the largest share of the 108 in the Muktikā list.',
+      descDeva: 'महानारायण उपनिषदाशिवाय इथे अनेक उशिराची छोटी उपनिषदे आहेत. योगावर योगतत्त्व आणि योगकुंडलिनी, संन्यासावर जाबाल आणि परमहंस, शिवावर कालाग्निरुद्र, वेदांतावर सर्वसार, अशी ती आहेत. मुक्तिका यादीतल्या १०८ पैकी सर्वाधिक उपनिषदे यजुर्वेदाचीच आहेत.'
     }
   ],
   sama: [
@@ -1917,36 +1917,36 @@ const UPANISHADS_DATA: Record<string, Shakha[]> = {
       structureDeva: '८ प्रपाठक',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'Long, narrative, foundational. The dialogues of Uddālaka and his son Śvetaketu (culminating in the mahāvākya tat tvam asi — "that thou art"), the salt-in-water demonstration, the fig-seed demonstration, the meditation on the syllable Aum as udgītha, and Sanatkumāra’s teaching of Nārada that bhūman — the wide, the great — is the highest. The most-quoted Upaniṣad in classical Vedānta.',
-      descDeva: 'दीर्घ, कथात्मक, पायाभूत. उद्दालक व त्याचा पुत्र श्वेतकेतु यांचे संवाद (शेवटी महावाक्य "तत्त्वमसि" — "ते तूच आहेस"), पाण्यातील मीठ व वडाच्या बीचे प्रात्यक्षिक, उद्गीथरूप ओम्-अक्षरावरील ध्यान, आणि सनत्कुमारांनी नारदाला दिलेली "भूमा — विशाल, महान — हाच परम" ही शिकवण. शास्त्रीय वेदान्तात सर्वाधिक उद्धृत उपनिषद.'
+      desc: 'Long and full of stories. Uddālaka teaches his son Śvetaketu (the mahāvākya tat tvam asi, “you are that”) with a banyan seed and with salt in water. It also has the meditation on Aum as udgītha, and Sanatkumāra’s teaching to Nārada that bhūman, the vast, is the highest. It is quoted very often in Vedānta.',
+      descDeva: 'हे मोठे उपनिषद कथांनी भरलेले आहे. उद्दालक आपल्या मुलाला, श्वेतकेतूला, वडाचे बी आणि पाण्यातले मीठ दाखवून ‘तत्त्वमसि’ (ते तूच आहेस) हे समजावतात. ‘जे अमर्याद आहे त्यातच सुख आहे,’ ही सनत्कुमारांनी नारदाला दिलेली शिकवणही यातच आहे.'
     },
     {
       name: 'Kena Upaniṣad',
       deva: 'केनोपनिषद्',
       category: 'Jaiminīya / Talavakāra (JUB 4)',
-      categoryDeva: 'जैमिनीय / तलवकार (जैमिनीय उपनिषद् ब्राह्मण ४)',
+      categoryDeva: 'जैमिनीय / तलवकार (जैमिनीय उपनिषद ब्राह्मण ४)',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '4 sections — opening in verse, closing in prose',
-      structureDeva: '४ खंड — आरंभी पद्य, अखेरीस गद्य',
+      structureDeva: '४ खंड, आधी पद्य आणि मग गद्य',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'A short dialogue on the ground of all faculties. Opens with the question "by whom is the mind sent forth on its way? by whose order does the first breath go forth?" and answers not with a thing but with the impossibility of grasping the answerer. The prose half tells the parable of Indra and the yakṣa, in which the gods themselves do not know whose strength has just won the battle.',
-      descDeva: 'सर्व इंद्रियांच्या आधारावर एक छोटा संवाद. प्रश्न: "मन कोणाच्या प्रेरणेने प्रवृत्त होते? पहिला श्वास कोणाच्या आज्ञेने बाहेर पडतो?" — आणि उत्तर देणाऱ्याला पकडता न येण्याच्या अशक्यतेनेच त्याचे उत्तर. गद्य भाग इंद्र व यक्ष यांचा दृष्टान्त सांगतो: देवांनाच आपापल्या विजयामागे कोणाचे बळ आहे हे कळत नाही.'
+      desc: 'A short dialogue on what lies behind the mind and senses. It opens with the question “by whom is the mind sent forth? by whose order does the first breath go forth?” and answers that the source cannot be known as an object is known. The prose half tells how a mysterious yakṣa humbled the gods, who had taken Brahman’s victory for their own; the goddess Umā explains it to Indra.',
+      descDeva: '‘मन कोणाच्या प्रेरणेने धावते? पहिला श्वास कोणाच्या आज्ञेने चालतो?’ या प्रश्नांनी हे छोटे उपनिषद सुरू होते. गद्य भागात एक कथा आहे. ब्रह्माने मिळवलेला विजय देवांना स्वतःचा वाटतो, तेव्हा एक यक्ष येऊन त्यांचा गर्व उतरवतो. शेवटी उमा इंद्राला खरे काय ते सांगते.'
     },
     {
       name: 'Other Sāmavedic Upaniṣads',
       deva: 'इतर सामवेदी उपनिषदे',
       category: 'Late / sectarian',
-      categoryDeva: 'उत्तरकालीन / पंथीय',
+      categoryDeva: 'उशिराची / पंथांची',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '16 minor Upaniṣads in the Muktikā list',
-      structureDeva: 'मुक्तिका-सूचीत १६ लघु उपनिषदे',
+      structure: '14 minor Upaniṣads in the Muktikā list',
+      structureDeva: 'मुक्तिका यादीत १४ छोटी उपनिषदे',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'A late tail of mostly short Upaniṣads: Jābāla-darśana, Maitreya, Vajrasūcikā (against birth-based hierarchy), Rudrākṣa-jābāla, Yoga-cūḍāmaṇi, Saṃnyāsa, Mahā-vāmana, Vāsudeva and others. Several are explicitly sectarian — Śākta, Śaiva, Vaiṣṇava — and date from well into the second millennium.',
-      descDeva: 'उत्तरकालीन व बहुतेक लहान उपनिषदांची पुच्छ-शृंखला: जाबाल-दर्शन, मैत्रेय, वज्रसूचिका (जन्म-आधारित श्रेणीविरुद्ध), रुद्राक्ष-जाबाल, योग-चूडामणि, संन्यास, महा-वामन, वासुदेव आणि इतर. यांपैकी अनेक स्पष्टपणे पंथीय — शाक्त, शैव, वैष्णव — आणि दुसऱ्या सहस्रकातील.'
+      desc: 'Mostly short and late: Jābāla-darśana, Maitreya, Vajrasūcikā (which denies that birth makes a brahmin), Rudrākṣa-jābāla, Yoga-cūḍāmaṇi, Saṃnyāsa, Mahā, Vāsudeva and others. Several belong to particular traditions, such as the Śaiva or Vaiṣṇava. Their dates are uncertain.',
+      descDeva: 'ही बहुतेक छोटी आणि उशिराची आहेत. जाबालदर्शन, मैत्रेय, रुद्राक्षजाबाल, योगचूडामणी, संन्यास, वासुदेव अशी त्यांची नावे आहेत. जन्मामुळे कोणी ब्राह्मण ठरत नाही, असे वज्रसूचिका उपनिषद सांगते. त्यांचे काळ निश्चित सांगता येत नाहीत.'
     }
   ],
   atharva: [
@@ -1954,57 +1954,57 @@ const UPANISHADS_DATA: Record<string, Shakha[]> = {
       name: 'Muṇḍaka Upaniṣad',
       deva: 'मुण्डक उपनिषद्',
       category: 'Atharvaveda — Śaunakīya',
-      categoryDeva: 'अथर्ववेद — शौनकीय',
+      categoryDeva: 'अथर्ववेद, शौनकीय',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '3 muṇḍakas × 2 khaṇḍas · 64 verses',
-      structureDeva: '३ मुण्डक × २ खंड · ६४ मंत्र',
+      structureDeva: '३ मुंडक, प्रत्येकात २ खंड, ६४ मंत्र',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
       desc: 'Opens with the distinction of higher and lower knowledge (parā vidyā and aparā vidyā). Source of the famous two-bird verse — one eats the fruit, the other only watches — and of the modern Indian republic’s motto satyam eva jayate, "truth alone triumphs". Verse throughout; among the most-recited mukhya Upaniṣads.',
-      descDeva: 'उच्चतर व निम्नतर ज्ञान (परा विद्या व अपरा विद्या) यांच्या भेदाने सुरुवात. प्रसिद्ध द्वा-सुपर्ण ऋचेचा स्रोत — एक पक्षी फळ खातो, दुसरा फक्त पाहतो — आणि आधुनिक भारत-गणराज्याचे बोधवाक्य "सत्यमेव जयते" चा स्रोत. संपूर्णतः पद्य; सर्वाधिक पठण होणाऱ्या मुख्य उपनिषदांपैकी एक.'
+      descDeva: 'परा आणि अपरा, म्हणजे श्रेष्ठ आणि सामान्य विद्येतल्या फरकापासून हे सुरू होते. एकाच झाडावरच्या दोन पक्ष्यांचे प्रसिद्ध चित्र यात आहे. त्यांतला एक फळ खातो आणि दुसरा फक्त पाहतो. ‘सत्यमेव जयते’ हे भारताचे बोधवाक्यही यातूनच घेतले आहे.'
     },
     {
       name: 'Māṇḍūkya Upaniṣad',
       deva: 'माण्डूक्य उपनिषद्',
       category: 'Atharvaveda — Śaunakīya',
-      categoryDeva: 'अथर्ववेद — शौनकीय',
+      categoryDeva: 'अथर्ववेद, शौनकीय',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
-      structure: '12 verses (the shortest mukhya)',
-      structureDeva: '१२ मंत्र (सर्वात लघु मुख्य उपनिषद)',
+      structure: '12 passages (the shortest mukhya)',
+      structureDeva: '१२ मंत्र (सर्वांत छोटे मुख्य उपनिषद)',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'Twelve verses on the four states of consciousness — waking, dream, deep sleep, and turīya, the "fourth" beyond all three — and on the syllable Aum, whose three sounds (a, u, m) correspond to the first three states and whose silence to the fourth. Gauḍapāda’s Kārikā on it, and Śaṅkara’s commentary on the Kārikā, are the foundational works of Advaita Vedānta.',
-      descDeva: 'चेतनेच्या चार अवस्थांवरील बारा मंत्र — जागृति, स्वप्न, सुषुप्ति, आणि या तिघांपलीकडची "चौथी" तुरीय — आणि ओम् अक्षरावर, ज्याचे तीन ध्वनी (अ, उ, म) पहिल्या तीन अवस्थांशी, आणि त्याचे मौन चौथीशी समीकृत. यावरील गौडपादाची कारिका, व त्या कारिकेवरील शंकराचार्यांचे भाष्य — हे अद्वैत वेदान्ताचे पायाभूत ग्रंथ.'
+      desc: 'Twelve short passages on four states of consciousness: waking, dream, deep sleep, and turīya, the “fourth” beyond all three. The three sounds of Aum (a, u, m) stand for the first three, and the soundless Aum for the fourth. Gauḍapāda’s Kārikā on it, with the commentary under Śaṅkara’s name, is a foundation of Advaita Vedānta.',
+      descDeva: 'जागेपण, स्वप्न, गाढ झोप आणि त्यांच्या पलीकडची चौथी अवस्था, तुरीय, यांविषयी याचे बारा मंत्र आहेत. ॐ मधले अ, उ, म हे ध्वनी पहिल्या तीन अवस्थांसाठी आहेत, आणि ध्वनीपलीकडचा ॐ चौथीसाठी आहे. गौडपादांची यावरची कारिका अद्वैत वेदांताचा पाया मानतात.'
     },
     {
       name: 'Praśna Upaniṣad',
       deva: 'प्रश्न उपनिषद्',
       category: 'Atharvaveda — Paippalāda',
-      categoryDeva: 'अथर्ववेद — पैप्पलाद',
+      categoryDeva: 'अथर्ववेद, पैप्पलाद',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '6 questions, prose',
-      structureDeva: '६ प्रश्न, गद्य',
+      structureDeva: '६ प्रश्न, बहुतेक गद्यात',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'Six students approach the sage Pippalāda with six questions: where do creatures come from? what holds the body together? which power is supreme? what happens in sleep and dream? what is gained by meditation on Aum? and what is the being of sixteen parts? Pippalāda answers each in turn — in prose, plainly, and at length.',
-      descDeva: 'सहा जिज्ञासू पिप्पलाद ऋषींकडे सहा प्रश्न घेऊन येतात: प्राणी कोठून येतात? शरीराला कोण धरून ठेवते? कोणती शक्ती सर्वश्रेष्ठ? निद्रा व स्वप्नात काय घडते? ओम्-वर ध्यान केल्याने काय प्राप्त? आणि सोळा कलांचा पुरुष कोण? पिप्पलाद प्रत्येकाला क्रमाने उत्तर देतो — गद्यात, स्पष्ट, विस्ताराने.'
+      desc: 'Six students bring six questions to the sage Pippalāda: where do creatures come from? which powers hold up the body, and which is greatest? where does breath come from? what happens in sleep and dream? what does meditation on Aum bring? and who is the person of sixteen parts? He answers each in turn.',
+      descDeva: 'सहा जिज्ञासू पिप्पलाद ऋषींकडे सहा प्रश्न घेऊन येतात. प्राणी कुठून येतात? शरीर कोण सांभाळते? प्राण कुठून येतो? झोपेत काय होते? ॐ च्या ध्यानाने काय मिळते? सोळा कलांचा पुरुष कोण? पिप्पलाद एकेक करून उत्तरे देतात.'
     },
     {
       name: 'Sectarian Atharva Upaniṣads',
-      deva: 'पंथीय अथर्व उपनिषदे',
+      deva: 'पंथांची अथर्ववेदी उपनिषदे',
       category: 'Late / sectarian',
-      categoryDeva: 'उत्तरकालीन / पंथीय',
+      categoryDeva: 'उशिराची / पंथांची',
       status: 'Fully Extant',
       statusDeva: 'पूर्णपणे उपलब्ध',
       structure: '~28 minor Upaniṣads in the Muktikā list',
-      structureDeva: 'मुक्तिका-सूचीत सुमारे २८ लघु उपनिषदे',
+      structureDeva: 'मुक्तिका यादीत सुमारे २८ छोटी उपनिषदे',
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
-      desc: 'The Atharvaveda is the catch-basin for the largest cluster of minor Upaniṣads. Vaiṣṇava (Nṛsiṃha-tāpinī, Rāma-tāpinī, Gopāla-tāpinī), Śaiva (Atharvaśiras, Kaivalya, Bṛhajjābāla), Śākta (Sītā, Tripura-tāpinī), yoga-and-sannyāsa (Śāṇḍilya, Pāśupata-brahma, Tripādvibhūti). Together they show how late Hindu sectarianism repeatedly reached back to the Veda for legitimation.',
-      descDeva: 'लघु उपनिषदांचा सर्वात मोठा गट अथर्ववेदात पडतो. वैष्णव (नृसिंह-तापिनी, राम-तापिनी, गोपाल-तापिनी), शैव (अथर्वशिर, कैवल्य, बृहज्जाबाल), शाक्त (सीता, त्रिपुर-तापिनी), योग-संन्यास (शाण्डिल्य, पाशुपत-ब्रह्म, त्रिपाद्विभूति). एकत्र हे दर्शवतात की उत्तरकालीन हिंदू पंथवाद वैधतेसाठी पुन्हा पुन्हा वेदाकडे कसा वळला.'
+      desc: 'Many of the minor Upaniṣads of particular traditions are placed under the Atharvaveda. Vaiṣṇava (Nṛsiṃha-tāpinī, Rāma-tāpinī, Gopāla-tāpinī), Śaiva (Atharvaśiras, Śarabha, Bṛhajjābāla), Śākta (Sītā, Tripurā-tāpinī), and others (Śāṇḍilya, Pāśupata-brahma, Tripādvibhūti). They show how later traditions linked themselves to the Veda.',
+      descDeva: 'वेगवेगळ्या पंथांची अनेक छोटी उपनिषदे अथर्ववेदाशी जोडलेली आहेत. वैष्णवांची नृसिंहतापिनी, रामतापिनी आणि गोपालतापिनी, शैवांची अथर्वशिर आणि बृहज्जाबाल, आणि देवीभक्तांची सीता व त्रिपुरातापिनी अशी ती आहेत. नंतरच्या पंथांनी आपले नाते वेदांशी कसे जोडले, हे त्यांवरून दिसते.'
     }
   ]
 };
@@ -2013,11 +2013,11 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
   rig: [
     {
       name: 'Prajñānaṃ brahma — the Rigvedic mahāvākya',
-      nameDeva: 'प्रज्ञानं ब्रह्म — ऋग्वेदाचे महावाक्य',
+      nameDeva: 'प्रज्ञानं ब्रह्म: ऋग्वेदाचे महावाक्य',
       citation: 'Aitareya Up. 3.1.3',
-      citationDeva: 'ऐतरेय उपनिषद् ३.१.३',
-      summary: 'The Aitareya’s final teaching, given as a single noun phrase: prajñānaṃ brahma — "consciousness is Brahman." One of the four classical mahāvākyas (great sayings) of Vedānta, paired with one Upaniṣad per principal Veda. The Rigvedic contribution.',
-      summaryDeva: 'ऐतरेय उपनिषदाची अंतिम शिकवण, एका शब्द-समासात दिलेली: "प्रज्ञानं ब्रह्म" — "चैतन्य हेच ब्रह्म". वेदान्ताच्या चार शास्त्रीय महावाक्यांपैकी एक, प्रत्येक मुख्य वेदाचे एक उपनिषद यांच्याशी जोडलेली. ऋग्वेदाचे योगदान.',
+      citationDeva: 'ऐतरेय उपनिषद ३.१.३',
+      summary: 'The Aitareya’s closing teaching in two words: prajñānaṃ brahma, “consciousness is Brahman”. Vedānta tradition counts it among the four mahāvākyas (great sayings), one from each Veda.',
+      summaryDeva: 'ऐतरेय उपनिषदाची शिकवण या दोन शब्दांत आली आहे. जाणीव हेच ब्रह्म आहे, असा त्यांचा अर्थ आहे. वेदांत परंपरा प्रत्येक वेदातले एक महावाक्य मानते, आणि ऋग्वेदाचे महावाक्य हे आहे.',
       verse: {
         deva: 'प्रज्ञानं ब्रह्म ॥',
         trans: 'prajñānaṃ brahma ||',
@@ -2026,37 +2026,37 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The Self alone in the beginning',
-      nameDeva: 'प्रारंभी केवळ आत्मा',
+      nameDeva: 'सुरुवातीला फक्त आत्मा',
       citation: 'Aitareya Up. 1.1.1',
-      citationDeva: 'ऐतरेय उपनिषद् १.१.१',
-      summary: 'The opening of the Aitareya. In the beginning there was the Self alone; he looked and desired companions. From his looking came speech, breath, sight, hearing and mind; from those, the worlds. A creation narrative not by act but by attention — the Upaniṣadic move beyond the Brāhmaṇa\'s sacrificial cosmogony.',
-      summaryDeva: 'ऐतरेयाची सुरुवात. प्रारंभी केवळ आत्मा होता; त्याने पाहिले व सहकारी इच्छिले. त्याच्या पाहण्यातून वाणी, श्वास, दृष्टी, श्रवण व मन उत्पन्न झाली; त्यांच्यातून लोक. कृतीने नव्हे तर लक्षाने सृष्टि — ब्राह्मणाच्या यज्ञ-सृष्टिकथेपलीकडची उपनिषदीय हालचाल.'
+      citationDeva: 'ऐतरेय उपनिषद १.१.१',
+      summary: 'The opening of the Aitareya. In the beginning there was the Self alone. He thought, “Let me create worlds,” and made them. Then he drew a person out of the waters, and from that person’s mouth, nose, eyes and ears came speech, breath, sight and hearing.',
+      summaryDeva: 'सुरुवातीला फक्त आत्मा होता. ‘मी लोक निर्माण करावेत,’ असा विचार त्याने केला आणि ते निर्माण केले. मग त्याने पाण्यातून एक पुरुष घडवला. त्याच्या तोंडातून वाणी, नाकातून श्वास, डोळ्यांतून दृष्टी आणि कानांतून ऐकणे आले.'
     },
     {
       name: 'Prāṇa as the conscious self',
-      nameDeva: 'प्राण = चेतन-आत्मा',
-      citation: 'Kauṣītaki Up. 2',
-      citationDeva: 'कौषीतकि उपनिषद् २',
-      summary: 'The Kauṣītaki\'s central doctrine: prāṇa, the breath, is itself the prajñātman — the conscious self. Where the Aitareya names consciousness brahman, the Kauṣītaki names it breath. The same identification, two angles. The Chāndogya later weaves both together.',
-      summaryDeva: 'कौषीतकीची मुख्य शिकवण: प्राण — श्वास — हाच प्रज्ञात्मा, चेतन-आत्मा. ऐतरेय जिथे चैतन्याला "ब्रह्म" म्हणतो, कौषीतकि त्याला "प्राण" म्हणते. एकच ओळख, दोन कोनातून. पुढे छान्दोग्य दोन्ही एकत्र विणतो.'
+      nameDeva: 'प्राण म्हणजेच जाणीव',
+      citation: 'Kauṣītaki Up. 3',
+      citationDeva: 'कौषीतकी उपनिषद ३',
+      summary: 'Indra tells King Pratardana, “I am prāṇa, the conscious self.” Breath and consciousness, he says, live together in the body and leave it together. Where the Aitareya calls consciousness Brahman, the Kauṣītaki joins it with breath.',
+      summaryDeva: '‘मी प्राण आहे, मीच जाणणारा आत्मा आहे,’ असे इंद्र प्रतर्दन राजाला सांगतो. प्राण आणि जाणीव शरीरात एकत्र राहतात आणि एकत्रच निघून जातात. म्हणून जो प्राण, तीच जाणीव, असे तो म्हणतो.'
     },
     {
-      name: 'The path of the dead — devayāna and pitṛyāna',
-      nameDeva: 'मृताचा मार्ग — देवयान व पितृयान',
+      name: 'The path of the dead',
+      nameDeva: 'मृत्यूनंतरची वाट',
       citation: 'Kauṣītaki Up. 1',
-      citationDeva: 'कौषीतकि उपनिषद् १',
-      summary: 'The Kauṣītaki opens with the soul\'s journey after death — the two paths the Veda recognises. The devayāna goes through fire, day, the bright half of the moon, and the year, to the world of Brahmā, with no return. The pitṛyāna goes through smoke, night, the dark half, and the half-year, to the moon, and from there back to a new birth.',
-      summaryDeva: 'कौषीतकीची सुरुवात मरणोत्तर आत्म्याच्या प्रवासाने — वेदाने मानलेल्या दोन मार्गांची. देवयान — अग्नी, दिवस, शुक्ल पक्ष, उत्तरायण मार्गे ब्रह्मलोकाकडे, पुनरागमन नाही. पितृयान — धूम, रात्र, कृष्ण पक्ष, दक्षिणायन मार्गे चंद्रलोकाकडे, आणि तेथून पुन्हा नवीन जन्माकडे.'
+      citationDeva: 'कौषीतकी उपनिषद १',
+      summary: 'The Kauṣītaki opens with the soul’s journey after death. All who leave this world go first to the moon, which questions them. Those who cannot answer return as rain and are born again according to their deeds. Those who can answer go on by the devayāna, the path of the gods, to the world of Brahman.',
+      summaryDeva: 'मेल्यावर सगळे आधी चंद्राकडे जातात, आणि चंद्र त्यांना प्रश्न विचारतो, असे हे उपनिषद सांगते. ज्यांना उत्तर देता येत नाही ते पावसाबरोबर परत येतात आणि कर्माप्रमाणे पुन्हा जन्म घेतात. ज्यांना देता येते ते देवयान या वाटेने ब्रह्मलोकाला जातात.'
     }
   ],
   yajur: [
     {
       name: 'Ahaṃ brahmāsmi — the Yajurvedic mahāvākya',
-      nameDeva: 'अहं ब्रह्मास्मि — यजुर्वेदाचे महावाक्य',
+      nameDeva: 'अहं ब्रह्मास्मि: यजुर्वेदाचे महावाक्य',
       citation: 'Bṛhad. Up. 1.4.10',
-      citationDeva: 'बृहदारण्यक उपनिषद् १.४.१०',
-      summary: 'In the beginning there was Brahman alone. It knew itself: "I am Brahman." That moment of self-knowing is the moment of creation — and the standing answer the Vedānta will give to the question "who am I?" The Yajurvedic mahāvākya, paired with the Bṛhad-āraṇyaka.',
-      summaryDeva: 'प्रारंभी केवळ ब्रह्म होते. त्याने स्वतःला जाणले: "अहं ब्रह्मास्मि" — "मीच ब्रह्म आहे". तो स्वतःला जाणण्याचा क्षण म्हणजेच सृष्टीचा क्षण — आणि "मी कोण?" या प्रश्नाला वेदान्ताने नेहमी दिलेले उत्तर. यजुर्वेदाचे महावाक्य, बृहदारण्यकाशी जोडलेले.',
+      citationDeva: 'बृहदारण्यक उपनिषद १.४.१०',
+      summary: 'In the beginning there was Brahman alone. It knew itself, “I am Brahman,” and so it became everything. The Upaniṣad adds that whoever knows this today becomes all this too. Vedānta tradition counts it as the Yajurveda’s mahāvākya.',
+      summaryDeva: 'सुरुवातीला फक्त ब्रह्म होते. ‘मी ब्रह्म आहे,’ असे त्याने स्वतःला ओळखले, आणि म्हणून ते सगळे काही झाले. आजही जो हे जाणतो तो सगळे काही होतो, असे उपनिषद पुढे सांगते. हे यजुर्वेदाचे महावाक्य मानतात.',
       verse: {
         deva: 'अहं ब्रह्मास्मि ॥',
         trans: 'ahaṃ brahmāsmi ||',
@@ -2067,33 +2067,33 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
       name: 'Neti, neti — "not this, not this"',
       nameDeva: 'नेति, नेति',
       citation: 'Bṛhad. Up. 2.3.6 · 4.5.15',
-      citationDeva: 'बृहदारण्यक उपनिषद् २.३.६ · ४.५.१५',
-      summary: 'The Bṛhad-āraṇyaka\'s formula for what the self is not. Every description fails — neti, neti — not this, not this. The negative way (via negativa) of every later Advaita commentator, condensed into two Sanskrit words. The most quoted phrase in any Upaniṣad after tat tvam asi.',
-      summaryDeva: 'आत्मा काय नाही याचे बृहदारण्यकाचे सूत्र. प्रत्येक वर्णन अपुरे पडते — नेति, नेति — हे नाही, हे नाही. प्रत्येक नंतरच्या अद्वैत भाष्यकाराचा निषेधमार्ग (via negativa), दोन संस्कृत शब्दांत एकवटलेला. "तत्त्वमसि" नंतर कोणत्याही उपनिषदातील सर्वाधिक उद्धृत वाक्य.'
+      citationDeva: 'बृहदारण्यक उपनिषद २.३.६, ४.५.१५',
+      summary: '“Not this, not this.” Whatever description you give of the self, it is not that. The Upaniṣad says so because the self cannot be grasped as a thing is grasped. Advaita teachers later made much use of this way of pointing by denial.',
+      summaryDeva: '‘नेति, नेति’ म्हणजे ‘असे नाही, असे नाही’. आत्म्याचे कोणतेही वर्णन केले तरी तो तेवढाच नसतो, कारण वस्तूसारखा तो हातात धरता येत नाही. जे तो नाही ते बाजूला काढत जाण्याची ही रीत अद्वैताच्या आचार्यांनी पुढे खूप वापरली.'
     },
     {
       name: 'Yājñavalkya and Maitreyī',
-      nameDeva: 'याज्ञवल्क्य व मैत्रेयी',
+      nameDeva: 'याज्ञवल्क्य आणि मैत्रेयी',
       citation: 'Bṛhad. Up. 2.4 · 4.5',
-      citationDeva: 'बृहदारण्यक उपनिषद् २.४ · ४.५',
-      summary: 'Before leaving the householder\'s life, Yājñavalkya offers to divide his wealth between his two wives. Maitreyī refuses: "what use is wealth if it cannot make me immortal?" Yājñavalkya answers her — "it is for the love of the self, my dear, that everything is dear" — in one of the most famous passages of philosophical literature anywhere.',
-      summaryDeva: 'गृहस्थाश्रम सोडण्यापूर्वी याज्ञवल्क्य आपली संपत्ती दोन पत्नींत वाटू पाहतो. मैत्रेयी नकार देते: "ज्या संपत्तीने अमर होता येत नाही, तिचा काय उपयोग?" — आणि याज्ञवल्क्य उत्तर देतो: "हे प्रिये, आत्म्याच्या प्रेमामुळेच सर्व काही प्रिय असते" — जगातील तत्त्वज्ञानीय साहित्यातील सर्वात प्रसिद्ध भागांपैकी एक.'
+      citationDeva: 'बृहदारण्यक उपनिषद २.४, ४.५',
+      summary: 'Before leaving the householder’s life, Yājñavalkya offers to divide his wealth between his two wives. Maitreyī asks, “What would I do with that by which I cannot become immortal?” He answers that it is for the love of the self that everything is dear. It is one of the best-known dialogues of the Upaniṣads.',
+      summaryDeva: 'घर सोडण्याआधी याज्ञवल्क्य आपली संपत्ती दोन पत्नींत वाटायला निघतात. मैत्रेयी विचारते, ‘जिने मी अमर होणार नाही, ती संपत्ती घेऊन मी काय करू?’ तेव्हा ते सांगतात, ‘आपल्याला जे जे प्रिय असते, ते आत्म्यासाठीच प्रिय असते.’'
     },
     {
       name: 'Naciketas and Yama',
-      nameDeva: 'नचिकेत व यम',
+      nameDeva: 'नचिकेत आणि यम',
       citation: 'Kaṭha Up. 1',
-      citationDeva: 'कठ उपनिषद् १',
-      summary: 'The boy Naciketas, sent by his father to Death, refuses every gift Yama offers — long life, sons, kingdoms, even the goddess Śrī — and insists on his one real question: what happens at death? Yama tries to dissuade him, fails, and finally answers. The framing for the entire Upaniṣad.',
-      summaryDeva: 'पित्याने मृत्यू-देव यमाकडे पाठवलेला नचिकेत बालक यमाने दिलेली प्रत्येक देणगी नाकारतो — दीर्घायुष्य, पुत्र, राज्ये, स्वतः श्रीदेवी सुद्धा — आणि एकाच खऱ्या प्रश्नावर अडून बसतो: मरणाच्या वेळी काय घडते? यम त्याला परावृत्त करण्याचा प्रयत्न करतो, अपयशी ठरतो, आणि शेवटी उत्तर देतो. संपूर्ण उपनिषदाची चौकट.'
+      citationDeva: 'कठ उपनिषद १',
+      summary: 'The boy Naciketas, sent by his father to Death, is offered long life, sons, land, wealth and heavenly maidens in place of his one question: when a person dies, does something remain or not? He refuses them all. Yama is pleased, and answers.',
+      summaryDeva: 'माणूस मेल्यावर काही उरते की नाही, असा नचिकेताचा प्रश्न आहे. तो सोडून दे, असे म्हणत यम त्याला दीर्घायुष्य, मुले, जमीन, संपत्ती आणि अप्सरा देऊ करतो. नचिकेत काहीच घेत नाही आणि प्रश्नावर ठाम राहतो. यम प्रसन्न होतो आणि उत्तर देतो.'
     },
     {
       name: 'The razor\'s edge',
-      nameDeva: 'क्षुरस्य धारा',
+      nameDeva: 'वस्तऱ्याची धार',
       citation: 'Kaṭha Up. 1.3.14',
-      citationDeva: 'कठ उपनिषद् १.३.१४',
-      summary: 'Yama\'s most-quoted single verse. "Arise, awake — having reached the great ones, learn! Sharp as a razor\'s edge, hard to traverse, is that path, the wise say." Vivekananda took the first line as the motto for his lecture tours; the second line gave Somerset Maugham the title of his novel.',
-      summaryDeva: 'यमाची सर्वाधिक उद्धृत ऋचा. "उठा, जागे व्हा — महाजनांकडे जाऊन जाणून घ्या! वस्तऱ्याच्या धारेसारखा तीक्ष्ण, ओलांडण्यास कठीण असा तो मार्ग आहे, असे ज्ञानी सांगतात." विवेकानंदांनी पहिल्या ओळीला आपल्या व्याख्यानांचे ब्रीद बनवले; दुसऱ्या ओळीने सॉमरसेट मॉमला त्याच्या कादंबरीचे शीर्षक दिले.',
+      citationDeva: 'कठ उपनिषद १.३.१४',
+      summary: 'A famous verse. “Arise, awake, go to the best teachers and learn. The wise say that the path is hard, like the sharp edge of a razor.” Vivekananda often used its opening in his call “Arise, awake, and stop not till the goal is reached”. Somerset Maugham took the title of his novel The Razor’s Edge from the second line.',
+      summaryDeva: '‘उठा, जागे व्हा, चांगल्या गुरूंकडे जाऊन शिका. ही वाट वस्तऱ्याच्या धारेसारखी कठीण आहे, असे ज्ञानी सांगतात,’ असा या मंत्राचा अर्थ आहे. ‘उठा, जागे व्हा’ हे आवाहन विवेकानंदांनी घरोघरी पोहोचवले. सॉमरसेट मॉम यांच्या ‘द रेझर्स एज’ या कादंबरीचे नावही यावरूनच आले.',
       verse: {
         deva: 'उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।\nक्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥',
         trans: 'uttiṣṭhata jāgrata prāpya varān nibodhata |\nkṣurasya dhārā niśitā duratyayā durgaṃ pathas tat kavayo vadanti ||',
@@ -2102,21 +2102,21 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The pañca-kośa — the five sheaths',
-      nameDeva: 'पञ्चकोश',
+      nameDeva: 'पंचकोश: माणसाचे पाच थर',
       citation: 'Taittirīya Up. 2',
-      citationDeva: 'तैत्तिरीय उपनिषद् २',
-      summary: 'The Brahmānanda-vallī gives the model that would organise every later Indian account of the person — five sheaths nested inside each other: the food-body (annamaya), the breath-body (prāṇamaya), the mental body (manomaya), the body of intellect (vijñānamaya), and at the centre the bliss-body (ānandamaya). The Upaniṣad\'s answer to "what am I?"',
-      summaryDeva: 'ब्रह्मानन्द-वल्ली पुढे प्रत्येक भारतीय व्यक्तित्व-विवरणाला आकार देणारा सिद्धांत देते — एकमेकांत बसलेली पाच आवरणे: अन्नमय (अन्न-शरीर), प्राणमय (प्राण-शरीर), मनोमय (मन-शरीर), विज्ञानमय (बुद्धी-शरीर), आणि सर्वात आत आनन्दमय (आनन्द-शरीर). "मी कोण आहे?" या प्रश्नाला उपनिषदाचे उत्तर.'
+      citationDeva: 'तैत्तिरीय उपनिषद २',
+      summary: 'The Brahmānanda-vallī describes a person as five selves, one inside another: of food (annamaya), of breath (prāṇamaya), of mind (manomaya), of understanding (vijñānamaya) and of bliss (ānandamaya). Later Vedānta called them the five sheaths, pañca-kośa.',
+      summaryDeva: 'माणूस म्हणजे एकात एक बसलेले पाच थर आहेत, असे इथे सांगितले आहे. बाहेरून आत ते अन्न, प्राण, मन, बुद्धी आणि आनंद असे येतात. पुढे वेदांतात त्यांनाच पंचकोश म्हणू लागले.'
     }
   ],
   sama: [
     {
       name: 'Tat tvam asi — the Sāmavedic mahāvākya',
-      nameDeva: 'तत्त्वमसि — सामवेदाचे महावाक्य',
+      nameDeva: 'तत्त्वमसि: सामवेदाचे महावाक्य',
       citation: 'Chāndogya Up. 6.8.7',
-      citationDeva: 'छान्दोग्य उपनिषद् ६.८.७',
-      summary: 'Uddālaka teaches his son Śvetaketu the doctrine of the One, and closes each section with the same nine-syllable refrain: tat tvam asi, Śvetaketo — "that thou art." The deepest of the four mahāvākyas. The Sāmavedic contribution, and the verse Śaṅkara reads as the heart of the Upaniṣadic teaching.',
-      summaryDeva: 'उद्दालक आपला पुत्र श्वेतकेतूला एक-तत्त्वाचा सिद्धांत शिकवतो, आणि प्रत्येक खंडाच्या शेवटी तेच नव-अक्षरी पुनरुक्ती करतो: "तत्त्वमसि श्वेतकेतो" — "ते तूच आहेस". चार महावाक्यांतील सर्वात गहन. सामवेदाचे योगदान, आणि शंकराचार्य ज्या ऋचेला उपनिषदीय शिकवणीचे हृदय मानतात ती.',
+      citationDeva: 'छान्दोग्य उपनिषद ६.८.७',
+      summary: 'Uddālaka teaches his son Śvetaketu about the one reality behind everything, and nine times he ends with the same words: tat tvam asi, Śvetaketo, “you are that”. Vedānta tradition counts it as the Sāmaveda’s mahāvākya. Śaṅkara, Rāmānuja and Madhva each explain it differently.',
+      summaryDeva: 'सगळ्याच्या मुळाशी एकच सत्य आहे, हे उद्दालक आपल्या मुलाला, श्वेतकेतूला समजावतात. नऊ वेळा ते त्याच शब्दांनी शेवट करतात, ‘ते तूच आहेस.’ हे सामवेदाचे महावाक्य मानतात. शंकराचार्य, रामानुजाचार्य आणि मध्वाचार्य त्याचा अर्थ वेगवेगळा लावतात.',
       verse: {
         deva: 'स य एषोऽणिमैतदात्म्यमिदं सर्वम् । तत्सत्यम् । स आत्मा । तत्त्वमसि श्वेतकेतो ॥',
         trans: 'sa ya eṣo\'ṇimaitad-ātmyam idaṃ sarvam | tat satyam | sa ātmā | tat tvam asi śvetaketo ||',
@@ -2125,19 +2125,19 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The salt in water',
-      nameDeva: 'पाण्यातील मीठ',
+      nameDeva: 'पाण्यातले मीठ',
       citation: 'Chāndogya Up. 6.13',
-      citationDeva: 'छान्दोग्य उपनिषद् ६.१३',
-      summary: 'Uddālaka asks Śvetaketu to drop a lump of salt into water and bring it back the next morning. The salt cannot be recovered, but every sip of the water tastes of it. "So too — you cannot see the subtle being, but it is everywhere. That subtle being — that thou art." The most elegant teaching demonstration in any Upaniṣad.',
-      summaryDeva: 'उद्दालक श्वेतकेतूला एक मिठाचा खडा पाण्यात टाकून दुसऱ्या सकाळी परत आणण्यास सांगतो. मीठ परत येत नाही, पण पाण्याचा प्रत्येक घोट खारट लागतो. "तसेच — सूक्ष्म तत्त्व तुला दिसत नाही, पण ते सर्वत्र आहे. ते सूक्ष्म तत्त्व — ते तूच आहेस." कोणत्याही उपनिषदातील सर्वात सुंदर शिकवण-प्रात्यक्षिक.'
+      citationDeva: 'छान्दोग्य उपनिषद ६.१३',
+      summary: 'Uddālaka asks Śvetaketu to put a lump of salt in water and come back in the morning. The salt can no longer be seen or taken out, but every sip tastes of it. “In the same way you do not see what is real here, though it is here. That is what you are.”',
+      summaryDeva: 'उद्दालक श्वेतकेतूला मिठाचा खडा पाण्यात टाकायला सांगतात आणि सकाळी बोलावतात. मीठ दिसत नाही आणि बाहेरही काढता येत नाही, पण पाण्याचा प्रत्येक घोट खारट लागतो. ‘सत्यही असेच सगळीकडे आहे, पण दिसत नाही. ते तूच आहेस,’ असे वडील म्हणतात.'
     },
     {
       name: 'By whom is the mind sent?',
-      nameDeva: 'कोणाच्या प्रेरणेने मन?',
+      nameDeva: 'मन कोणाच्या प्रेरणेने धावते?',
       citation: 'Kena Up. 1.1',
-      citationDeva: 'केन उपनिषद् १.१',
-      summary: 'The opening of the Kena — and its whole question in one verse. By whom is the mind sent forth, by whom is the first breath set in motion, by whom is the speech uttered, by whom are the eye and ear yoked? The rest of the Upaniṣad answers by refusing the form of the question.',
-      summaryDeva: 'केनाची सुरुवात — आणि त्याचा संपूर्ण प्रश्न एका ऋचेत. कोणाच्या प्रेरणेने मन प्रवृत्त होते, कोणाच्या आज्ञेने पहिला श्वास बाहेर पडतो, कोणाच्या प्रेरणेने वाणी उच्चारली जाते, डोळा व कान कोण जोडतो? उरलेले उपनिषद प्रश्नाचे रूपच नाकारून उत्तर देते.',
+      citationDeva: 'केन उपनिषद १.१',
+      summary: 'The opening of the Kena puts its whole question in one verse. By whom is the mind sent forth, who sets the first breath in motion, by whom is speech prompted, and which god yokes the eye and the ear? The next verse speaks of “the ear of the ear, the mind of the mind”.',
+      summaryDeva: 'मन कोणाच्या प्रेरणेने धावते? पहिला श्वास कोण चालवतो? आपण कोणाच्या प्रेरणेने बोलतो? डोळे आणि कान कोण कामाला लावतो? केन उपनिषद या प्रश्नांनी सुरू होते. ‘तो कानाचा कान आहे, मनाचे मन आहे,’ असे पुढचा मंत्र सांगतो.',
       verse: {
         deva: 'केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः ।\nकेनेषितां वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति ॥',
         trans: 'keneṣitaṃ patati preṣitaṃ manaḥ kena prāṇaḥ prathamaḥ praiti yuktaḥ |\nkeneṣitāṃ vācam imāṃ vadanti cakṣuḥ śrotraṃ ka u devo yunakti ||',
@@ -2146,11 +2146,11 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Bhūman — the great is bliss',
-      nameDeva: 'भूमा — विशालता हाच आनंद',
+      nameDeva: 'भूमा: जे अमर्याद, तेच सुख',
       citation: 'Chāndogya Up. 7.23–24',
-      citationDeva: 'छान्दोग्य उपनिषद् ७.२३–२४',
-      summary: 'Nārada has studied every Veda, every science, every art — and is still unhappy. Sanatkumāra leads him through a long ladder of provisional answers, each higher than the last, until he reaches the final one: "where one sees nothing else, hears nothing else, knows nothing else — that is the bhūman, the wide. The small is no bliss; the wide alone is bliss."',
-      summaryDeva: 'नारदाने सर्व वेद, सर्व शास्त्रे, सर्व कला अभ्यासल्या आहेत — आणि तरीही तो अप्रसन्न आहे. सनत्कुमार त्याला अस्थायी उत्तरांच्या दीर्घ शिडीवरून चढवतो, प्रत्येक मागच्यापेक्षा उच्च, शेवटी अंतिम उत्तरापर्यंत: "जिथे काही दुसरे दिसत नाही, ऐकू येत नाही, जाणवत नाही — ती भूमा, विशालता. लहान आनंद नाही; विशालता हाच आनंद."'
+      citationDeva: 'छान्दोग्य उपनिषद ७.२३–२४',
+      summary: 'Nārada has studied the Vedas and many sciences, and is still in sorrow. Sanatkumāra leads him step by step to something always greater, until he reaches the last: “Where one sees nothing else, hears nothing else, knows nothing else, that is the bhūman, the vast. There is no happiness in the small; the vast alone is happiness.”',
+      summaryDeva: 'नारदांनी वेद आणि अनेक शास्त्रे शिकली होती, तरी त्यांच्या मनातले दुःख गेले नव्हते. सनत्कुमार त्यांना एकेक पायरी वर नेतात आणि शेवटी सांगतात, ‘थोड्यात सुख नसते. जे अमर्याद आहे तेच सुख आहे.’ या अमर्यादालाच ते भूमा म्हणतात.'
     }
   ],
   atharva: [
@@ -2158,9 +2158,9 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
       name: 'Satyam eva jayate — truth alone triumphs',
       nameDeva: 'सत्यमेव जयते',
       citation: 'Muṇḍaka Up. 3.1.6',
-      citationDeva: 'मुण्डक उपनिषद् ३.१.६',
-      summary: 'The motto of the modern Indian republic. "Truth alone triumphs, not the false. By truth the divine path is stretched out, on which the sages, freed of desire, walk to where the supreme treasure of truth abides." The line is taken from the third book of the Muṇḍaka, abridged to its first four words on the national emblem.',
-      summaryDeva: 'आधुनिक भारत-गणराज्याचे बोधवाक्य. "सत्याचाच विजय होतो, असत्याचा नाही. सत्याने देवयान-मार्ग विस्तारलेला आहे, ज्यावर निष्काम ऋषि सत्याच्या परम निधानाकडे चालत जातात." ही ओळ मुण्डकाच्या तिसऱ्या मुण्डकातून घेतलेली; राष्ट्रीय प्रतीकावर पहिल्या चार शब्दांत संक्षिप्त.',
+      citationDeva: 'मुंडक उपनिषद ३.१.६',
+      summary: 'The national motto of India. “Truth alone triumphs, not untruth. By truth is laid out the path of the gods, on which the sages, their desires fulfilled, go to where the highest treasure of truth is.” The words satyam eva jayate stand below the national emblem.',
+      summaryDeva: '‘सत्याचाच विजय होतो, असत्याचा नाही. देवांकडे जाणारी वाट सत्यानेच तयार झाली आहे,’ असे हा मंत्र सांगतो. ज्यांच्या इच्छा पूर्ण झाल्या आहेत असे ऋषी त्या वाटेने सत्याच्या परम ठेव्याकडे जातात. यातले पहिले शब्द भारताचे बोधवाक्य आहेत.',
       verse: {
         deva: 'सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः ।\nयेनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम् ॥',
         trans: 'satyam eva jayate nānṛtaṃ satyena panthā vitato devayānaḥ |\nyenākramanty ṛṣayo hy āptakāmā yatra tat satyasya paramaṃ nidhānam ||',
@@ -2169,11 +2169,11 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The two birds on the same tree',
-      nameDeva: 'द्वा सुपर्णा — एकाच वृक्षावरचे दोन पक्षी',
+      nameDeva: 'एकाच झाडावरचे दोन पक्षी',
       citation: 'Muṇḍaka Up. 3.1.1',
-      citationDeva: 'मुण्डक उपनिषद् ३.१.१',
-      summary: 'Two birds, friends, perched on the same tree. One eats the sweet fruit; the other only looks on. The image of the individual self and its silent witness, drawn from a single Vedic ṛc and re-used by every later Indian school — Sāṅkhya, Yoga, Vedānta, even the early Buddhists.',
-      summaryDeva: 'एकाच वृक्षावर बसलेले दोन सखा पक्षी. एक गोड फळ खातो; दुसरा फक्त पाहतो. व्यक्तिगत आत्मा व त्याचा मौनी साक्षी यांचे चित्र — एका वैदिक ऋचेतून घेतलेले, आणि नंतरच्या प्रत्येक भारतीय शाखेने पुन्हा वापरलेले — सांख्य, योग, वेदान्त, अगदी आरंभीच्या बौद्धांनी सुद्धा.',
+      citationDeva: 'मुंडक उपनिषद ३.१.१',
+      summary: 'Two birds, close friends, sit in the same tree. One eats the sweet fruit; the other only looks on. The verse comes from the Ṛgveda (1.164.20) and appears again in the Śvetāśvatara. Vedānta usually reads the birds as the individual self and the Lord or witness.',
+      summaryDeva: 'दोन पक्षी एकाच झाडावर बसले आहेत आणि ते मित्र आहेत. एक गोड फळ खातो, दुसरा फक्त पाहतो. हा मंत्र मुळात ऋग्वेदातला (१.१६४.२०) आहे. फळ खाणारा म्हणजे जीव आणि पाहणारा म्हणजे ईश्वर किंवा साक्षी, असा अर्थ वेदांतात लावतात.',
       verse: {
         deva: 'द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।\nतयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति ॥',
         trans: 'dvā suparṇā sayujā sakhāyā samānaṃ vṛkṣaṃ pariṣasvajāte |\ntayor anyaḥ pippalaṃ svādv atty anaśnann anyo abhicākaśīti ||',
@@ -2182,11 +2182,11 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'Aum and the four states',
-      nameDeva: 'ओम् व चार अवस्था',
+      nameDeva: 'ॐ आणि चार अवस्था',
       citation: 'Māṇḍūkya Up. 1',
-      citationDeva: 'माण्डूक्य उपनिषद् १',
-      summary: '"All this is Aum. The whole exposition of it is: what was, what is, what will be — all this is just Aum. And whatever else is beyond the three times — that too is just Aum." The opening verse of the Māṇḍūkya, and the starting point for the whole of Gauḍapāda\'s Kārikā and through it the whole of Advaita Vedānta.',
-      summaryDeva: '"हे सर्व ओम् आहे. त्याचे संपूर्ण विवरण: जे होते, जे आहे, जे होणार आहे — हे सर्व केवळ ओम् आहे. आणि याशिवाय जे काही तीन कालापलीकडे आहे — तेही केवळ ओम् आहे." माण्डूक्याची प्रारंभीची ऋचा, आणि संपूर्ण गौडपाद-कारिकेचा आणि त्याद्वारे संपूर्ण अद्वैत वेदान्ताचा प्रारंभबिंदु.',
+      citationDeva: 'मांडूक्य उपनिषद १',
+      summary: 'The opening of the Māṇḍūkya. “This syllable is all this. What was, what is and what will be, all is only Aum. And whatever else is beyond the three times, that too is only Aum.” Gauḍapāda’s Kārikā, an early work of Advaita Vedānta, starts from this Upaniṣad.',
+      summaryDeva: '‘ॐ हे अक्षर म्हणजेच हे सगळे आहे. जे होते, जे आहे आणि जे होणार आहे, ते सगळे ॐ आहे. या तिन्ही काळांपलीकडे जे आहे, तेही ॐ आहे,’ असे मांडूक्य उपनिषदाचा पहिला मंत्र सांगतो. गौडपादांची कारिका याच उपनिषदावर आहे.',
       verse: {
         deva: 'ओमित्येतदक्षरमिदꣳ सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्वमोङ्कार एव ।\nयच्चान्यत्त्रिकालातीतं तदप्योङ्कार एव ॥',
         trans: 'om ity etad akṣaram idaṃ sarvaṃ tasyopavyākhyānaṃ bhūtaṃ bhavad bhaviṣyad iti sarvam oṅkāra eva |\nyac cānyat trikālātītaṃ tad apy oṅkāra eva ||',
@@ -2195,11 +2195,11 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
     },
     {
       name: 'The six questions to Pippalāda',
-      nameDeva: 'पिप्पलादांना सहा प्रश्न',
+      nameDeva: 'पिप्पलादांना विचारलेले सहा प्रश्न',
       citation: 'Praśna Up. 1–6',
-      citationDeva: 'प्रश्न उपनिषद् १–६',
-      summary: 'Six students — Sukeśā, Satyakāma, Sauryāyaṇī, Kauśalya, Bhāradvāja, Kabandhi — go to Pippalāda and ask, in turn: where do creatures come from? what holds the body together? what is the highest power? what happens in dream and sleep? what is gained by meditating on Aum? and what is the puruṣa of sixteen parts? Each answer is given carefully, in prose, at length.',
-      summaryDeva: 'सहा जिज्ञासू — सुकेशा, सत्यकाम, सौर्यायणी, कौसल्य, भारद्वाज, कबन्धी — पिप्पलाद ऋषींकडे जाऊन क्रमाने विचारतात: प्राणी कोठून येतात? शरीराला कोण धरून ठेवते? सर्वश्रेष्ठ शक्ती कोणती? निद्रा व स्वप्नात काय घडते? ओम्-वर ध्यान केल्याने काय प्राप्त? आणि सोळा कलांचा पुरुष कोण? प्रत्येक उत्तर काळजीपूर्वक, गद्यात, विस्ताराने दिले जाते.'
+      citationDeva: 'प्रश्न उपनिषद १–६',
+      summary: 'Six students, Kabandhī, Bhārgava, Kauśalya, Sauryāyaṇī, Satyakāma and Sukeśā, go to Pippalāda and ask in turn: where do creatures come from? which powers hold up the body? where does breath come from? what happens in sleep and dream? what is gained by meditating on Aum? and who is the person of sixteen parts? Before answering, he asks them to live with him for a year.',
+      summaryDeva: 'कबंधी, भार्गव, कौशल्य, सौर्यायणी, सत्यकाम आणि सुकेशा हे सहा जण पिप्पलाद ऋषींकडे येतात. ‘आधी एक वर्ष इथे राहा, मग विचारा,’ असे ऋषी सांगतात. मग ते क्रमाने प्राणी, शरीर, प्राण, झोप, ॐ आणि सोळा कलांचा पुरुष यांविषयी विचारतात.'
     }
   ]
 };
@@ -2208,7 +2208,7 @@ function ShakhaCard({ shakha, lang }: { shakha: Shakha; lang: string }) {
   const [expanded, setExpanded] = useState(false);
   const statusLabel = lang === 'mr' ? 'स्थिती' : 'Status';
   const structureLabel = lang === 'mr' ? 'रचना' : 'Structure';
-  const regionLabel = lang === 'mr' ? 'मुख्य क्षेत्र' : 'Primary Region';
+  const regionLabel = lang === 'mr' ? 'मुख्य प्रदेश' : 'Primary Region';
   
   const statusVal = lang === 'mr' ? shakha.statusDeva : shakha.status;
   const structureVal = lang === 'mr' ? shakha.structureDeva : shakha.structure;
@@ -2293,7 +2293,7 @@ function KeySuktaCard({ sukta, lang }: { sukta: KeySukta; lang: string }) {
             <span>
               {showVerse 
                 ? (lang === 'mr' ? 'मंत्र लपवा' : 'Hide Verse') 
-                : (lang === 'mr' ? 'मुख्य मंत्र पहा' : 'Show Featured Verse')}
+                : (lang === 'mr' ? 'मंत्र पाहा' : 'Show Featured Verse')}
             </span>
           </button>
           {showVerse && (
@@ -2328,20 +2328,20 @@ function SamhitaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
 
   const intros: Record<string, { en: string; mr: string }> = {
     rig: {
-      en: 'The Rigveda was historically preserved in 21 shakhas (branches) according to Patañjali. Today, the Śākala branch is the only complete surviving textual tradition, while others are known through auxiliary texts or references.',
-      mr: 'पतंजलींच्या महाभाष्यानुसार ऋग्वेदाच्या एकूण २१ शाखा होत्या. आज केवळ शाकल शाखा पूर्ण स्वरूपात उपलब्ध आहे, तर इतर शाखांचे विधी ग्रंथ आणि संदर्भ शिल्लक आहेत।'
+      en: 'According to Patañjali the Rigveda had 21 shakhas (branches). Today the Śākala branch is the one taught and recited almost everywhere; the others are known through rare manuscripts, auxiliary texts or references.',
+      mr: 'ऋग्वेदाच्या २१ शाखा होत्या, असे पतंजलींच्या महाभाष्यात म्हटले आहे. आज जवळजवळ सर्वत्र शाकल शाखाच शिकतात. इतर शाखांची काही दुर्मिळ हस्तलिखिते, विधिग्रंथ किंवा फक्त उल्लेख उरले आहेत.'
     },
     yajur: {
-      en: 'The Yajurveda is split into two major currents: Śukla (White) and Kṛṣṇa (Black), historically comprising 100 or 101 branches. Six main schools are preserved with vibrant oral recitation and distinct liturgical manuals today.',
-      mr: 'यजुर्वेद शुक्ल आणि कृष्ण अशा दोन मुख्य प्रवाहांत विभागलेला असून त्याच्या १०० पेक्षा जास्त ऐतिहासिक शाखा होत्या. आज ६ प्रमुख शाखांचे सस्वर मौखिक पठण आणि विधी ग्रंथ उपलब्ध आहेत।'
+      en: 'The Yajurveda has two major currents, Śukla (White) and Kṛṣṇa (Black), and tradition speaks of 100 or 101 branches. The Saṃhitās of six schools survive. The Mādhyandina, Kāṇva and Taittirīya are widely recited; the others are rare or known only from manuscripts.',
+      mr: 'यजुर्वेदाचे शुक्ल आणि कृष्ण असे दोन प्रवाह आहेत. त्याच्या शंभरावर शाखा होत्या, असे परंपरा सांगते. आज सहा शाखांच्या संहिता उपलब्ध आहेत. त्यांपैकी माध्यंदिन, काण्व आणि तैत्तिरीय शाखांचे पठण मोठ्या प्रमाणावर होते.'
     },
     sama: {
-      en: 'Of the legendary 1,000 shakhas of the Sāmaveda (celebrated as "sahasravartmā"), only three survive today. They preserve distinct musical structures, notation, and styles of choral chanting.',
-      mr: 'सामवेदाच्या प्राचीन १००० शाखांपैकी (सहस्रवर्त्मा सामवेद) आज केवळ तीनच शाखा जतन केल्या गेल्या आहेत. या शाखांच्या संगीत आणि स्वर चिन्हांमध्ये वैशिष्ट्यपूर्ण फरक आहेत।'
+      en: 'Tradition gives the Sāmaveda 1,000 shakhas (“sahasravartmā”, of a thousand paths). Three survive today. They differ in their ways of singing and of writing down the chant.',
+      mr: 'सामवेदाला ‘सहस्रवर्त्मा’, म्हणजे हजार वाटांचा, असे म्हणत. आज त्याच्या तीनच शाखा उपलब्ध आहेत. गाण्याची आणि स्वर लिहिण्याची पद्धत प्रत्येक शाखेत थोडी वेगळी आहे.'
     },
     atharva: {
-      en: 'Historically, the Atharvaveda had 9 shakhas according to the Caraṇavyūha. Today, only two (Śaunakīya and Paippalāda) survive. The Paippalāda branch was recently rediscovered and revived in Odisha.',
-      mr: 'चरणव्यूह ग्रंथानुसार अथर्ववेदाच्या एकूण ९ शाखा होत्या, ज्यापैकी आज शौनकीय आणि पैप्पलाद या दोनच शाखा उपलब्ध आहेत. ओडिशामध्ये पैप्पलाद शाखा पुनरुज्जीवित केली गेली आहे।'
+      en: 'According to the Caraṇavyūha the Atharvaveda had 9 shakhas. Two survive today, the Śaunakīya and the Paippalāda. Manuscripts of the Paippalāda came to scholars’ notice in Odisha in the 20th century, where the tradition had been kept up.',
+      mr: 'अथर्ववेदाच्या ९ शाखा होत्या, असे चरणव्यूह हा ग्रंथ सांगतो. आज शौनकीय आणि पैप्पलाद या दोनच उपलब्ध आहेत. पैप्पलाद शाखा ओडिशात जपली गेली, आणि विसाव्या शतकात तिची हस्तलिखिते अभ्यासकांसमोर आली.'
     }
   };
 
@@ -2359,7 +2359,7 @@ function SamhitaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'shakhas' ? 'is-active' : ''}`}
           onClick={() => setSubTab('shakhas')}
         >
-          {lang === 'mr' ? 'शाखा / संहितेचे प्रकार' : 'Recensions (Shakhas)'}
+          {lang === 'mr' ? 'संहितेच्या शाखा' : 'Recensions (Shakhas)'}
         </button>
         <button
           type="button"
@@ -2368,7 +2368,7 @@ function SamhitaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'suktas' ? 'is-active' : ''}`}
           onClick={() => setSubTab('suktas')}
         >
-          {lang === 'mr' ? 'लोकप्रिय सूक्ते व ऋचा' : 'Key Hymns & Verses'}
+          {lang === 'mr' ? 'प्रसिद्ध सूक्ते आणि ऋचा' : 'Key Hymns & Verses'}
         </button>
       </nav>
 
@@ -2398,19 +2398,19 @@ function BrahmanaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
   const intros: Record<string, { en: string; mr: string }> = {
     rig: {
       en: 'Of the Rigveda’s Brāhmaṇa literature, two complete texts survive: the Aitareya, on the great Soma sacrifices and the Rājasūya consecration, and the Kauṣītaki, on domestic and seasonal rites. A third — the Paiṅgi — is lost but quoted in mediaeval commentaries.',
-      mr: 'ऋग्वेदाच्या ब्राह्मण साहित्यापैकी दोन ग्रंथ संपूर्णपणे टिकले आहेत: सोमयाग व राजसूय अभिषेकावरचे ऐतरेय, आणि गृहस्थ व ऋतु-विधींवरचे कौषीतकि. तिसरे — पैङ्गि — लुप्त आहे पण मध्ययुगीन भाष्यांत उद्धृत.'
+      mr: 'ऋग्वेदाचे दोन ब्राह्मण ग्रंथ पूर्ण उपलब्ध आहेत. ऐतरेय ब्राह्मणात सोमयज्ञ आणि राजसूय अभिषेकाचे वर्णन आहे, तर कौषीतकी ब्राह्मणात रोजचे आणि ऋतूंचे विधी जास्त आहेत. पैंगी हा तिसरा ब्राह्मण लुप्त झाला आहे. जुन्या भाष्यांत त्याचे फक्त उल्लेख मिळतात.'
     },
     yajur: {
       en: 'The Yajurveda’s Brāhmaṇa tradition is dominated by the colossal Śatapatha — the longest text of the Vedic prose canon — preserved in two recensions, Mādhyandina and Kāṇva. Alongside it stands the Taittirīya Brāhmaṇa of the Black-Yajurveda south. Two other Kṛṣṇa-Yajurveda Brāhmaṇas (Maitrāyaṇī and Kāṭhaka) are partly embedded in their Saṃhitās or survive only in fragments.',
-      mr: 'यजुर्वेदाच्या ब्राह्मण परंपरेचे मुख्य प्रतिनिधी म्हणजे प्रचंड शतपथ — वैदिक गद्य परंपरेचा सर्वात मोठा ग्रंथ — जो माध्यन्दिन व काण्व या दोन शाखांत जतन केला आहे. त्याशेजारी कृष्ण यजुर्वेदी दक्षिणेकडचा तैत्तिरीय ब्राह्मण उभा आहे. इतर दोन कृष्ण यजुर्वेदी ब्राह्मण (मैत्रायणी व काठक) अंशतः त्यांच्या संहितेत गुंफलेले किंवा खंडित स्वरूपात उपलब्ध आहेत.'
+      mr: 'यजुर्वेदाचा शतपथ ब्राह्मण हा वेदातल्या गद्याचा सर्वांत मोठा ग्रंथ आहे. तो माध्यंदिन आणि काण्व अशा दोन शाखांत मिळतो. कृष्ण यजुर्वेदाचा मुख्य ब्राह्मण म्हणजे तैत्तिरीय. मैत्रायणी शाखेत स्पष्टीकरण संहितेतच आहे, आणि काठक ब्राह्मणाचे फक्त तुकडे उरले आहेत.'
     },
     sama: {
-      en: 'The Sāmaveda preserves the largest number of Brāhmaṇas of any Veda — eight in the Kauthuma line alone — most of them short, technical, and concerned with the mathematical-musical architecture of the chant. The Jaiminīya Brāhmaṇa stands apart as the longest and most narrative of the eight, with the largest single collection of Vedic legends.',
-      mr: 'सामवेदात कोणत्याही वेदापेक्षा अधिक ब्राह्मण ग्रंथ जतन केले आहेत — एकट्या कौथुम परंपरेत आठ — त्यांपैकी बहुतेक छोटे, तांत्रिक, गायनाच्या गणित-संगीत रचनेविषयीचे. जैमिनीय ब्राह्मण आठांत सर्वात मोठा व कथात्मक — वैदिक कथांचा सर्वात मोठा एकल संग्रह.'
+      en: 'The Sāmaveda has more Brāhmaṇas than any other Veda, eight in the Kauthuma line alone. Most are short, technical works on the chant. The Jaiminīya Brāhmaṇa belongs to a separate school; it is long and very rich in stories.',
+      mr: 'सर्वाधिक ब्राह्मण ग्रंथ सामवेदाचे आहेत. एकट्या कौथुम परंपरेतच आठ आहेत. त्यांपैकी बहुतेक छोटे आहेत आणि सामगानाची तांत्रिक माहिती देतात. जैमिनीय ब्राह्मण वेगळ्या शाखेचा आहे. तो मोठा आहे आणि जुन्या कथांनी भरलेला आहे.'
     },
     atharva: {
-      en: 'The Atharvaveda has only one surviving Brāhmaṇa — the Gopatha — but a remarkable one: late, learned, citation-heavy, and unique in being explicitly an argument for the supremacy of its own Veda. Reads as much like a treatise as a ritual manual.',
-      mr: 'अथर्ववेदाचा एकमेव टिकलेला ब्राह्मण म्हणजे गोपथ — पण एक उल्लेखनीय ग्रंथ: उत्तरकालीन, विद्वत्तापूर्ण, अवतरण-समृद्ध, आणि स्वतःच्याच वेदाच्या श्रेष्ठत्वासाठी खुलेपणाने वाद घालणारा. विधी-पुस्तकाइतकाच शास्त्रीय निबंधासारखा वाटतो.'
+      en: 'The Atharvaveda has only one surviving Brāhmaṇa, the Gopatha. It is late, quotes a great deal from other texts, and argues openly that its own Veda is the highest. In places it reads more like a treatise than a ritual manual.',
+      mr: 'अथर्ववेदाचा गोपथ हा एकच ब्राह्मण उपलब्ध आहे. तो उशिराचा आहे आणि इतर ग्रंथांतली बरीच वाक्ये उद्धृत करतो. आपलाच वेद सर्वांत श्रेष्ठ आहे, असे तो उघडपणे मांडतो.'
     }
   };
 
@@ -2437,7 +2437,7 @@ function BrahmanaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'passages' ? 'is-active' : ''}`}
           onClick={() => setSubTab('passages')}
         >
-          {lang === 'mr' ? 'महत्त्वाची आख्याने व विधी' : 'Key Passages & Rites'}
+          {lang === 'mr' ? 'महत्त्वाच्या कथा आणि विधी' : 'Key Passages & Rites'}
         </button>
       </nav>
 
@@ -2466,20 +2466,20 @@ function AranyakaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
 
   const intros: Record<string, { en: string; mr: string }> = {
     rig: {
-      en: 'The Rigveda preserves two Āraṇyakas in full: the Aitareya, in five books — the third and fourth of which contain the Aitareya Upaniṣad — and the Kauṣītaki, in fifteen chapters with the Kauṣītaki Upaniṣad embedded inside. The boundary between Āraṇyaka and Upaniṣad is, here, a matter of where one stops reading.',
-      mr: 'ऋग्वेदाचे दोन आरण्यक पूर्णपणे टिकले आहेत: पाच आरण्यकांचे ऐतरेय — ज्याच्या तिसऱ्या व चौथ्या आरण्यकांत ऐतरेय उपनिषद आहे — आणि पंधरा अध्यायांचे कौषीतकि, ज्याच्या आत कौषीतकि उपनिषद आहे. आरण्यक व उपनिषद यांच्यातील सीमा येथे फक्त "कुठे वाचणे थांबवायचे" इतकीच आहे.'
+      en: 'The Rigveda preserves two Āraṇyakas in full: the Aitareya, in five books, the second of which contains the Aitareya Upaniṣad, and the Kauṣītaki, in fifteen chapters, with the Kauṣītaki Upaniṣad inside it. Here the line between Āraṇyaka and Upaniṣad is not a sharp one.',
+      mr: 'ऋग्वेदाची दोन आरण्यके पूर्ण उपलब्ध आहेत. ऐतरेय आरण्यकाचे पाच भाग आहेत आणि त्यातल्या दुसऱ्या भागात ऐतरेय उपनिषद आहे. कौषीतकी आरण्यकाचे पंधरा अध्याय आहेत आणि त्यातच कौषीतकी उपनिषद आहे. त्यामुळे आरण्यक कुठे संपते आणि उपनिषद कुठे सुरू होते, हे इथे ठळकपणे दिसत नाही.'
     },
     yajur: {
-      en: 'In the Yajurveda the Āraṇyaka layer is most fully developed. The Śukla line has the Bṛhad-āraṇyaka — which is at once the closing book of the Śatapatha Brāhmaṇa and the Bṛhad-āraṇyaka Upaniṣad. The Kṛṣṇa line has the great Taittirīya Āraṇyaka in ten prapāṭhakas (containing both the Taittirīya and the Mahānārāyaṇa Upaniṣads), alongside the partly-preserved Maitrāyaṇī and the fragmentary Kāṭhaka.',
-      mr: 'यजुर्वेदात आरण्यक स्तर सर्वाधिक विकसित आहे. शुक्ल परंपरेत बृहदारण्यक — जो एकाच वेळी शतपथ ब्राह्मणाचा शेवटचा कांड व बृहदारण्यक उपनिषद आहे. कृष्ण परंपरेत दहा प्रपाठकांचे महान तैत्तिरीय आरण्यक (ज्यात तैत्तिरीय व महानारायण ही दोन्ही उपनिषदे आहेत), त्यासोबत अंशतः जतन झालेले मैत्रायणी व खंडित काठक.'
+      en: 'In the Yajurveda the Āraṇyaka layer is well developed. The Śukla line has the Bṛhad-āraṇyaka, which closes the Śatapatha Brāhmaṇa and is itself an Upaniṣad. The Kṛṣṇa line has the Taittirīya Āraṇyaka in ten prapāṭhakas (containing both the Taittirīya and the Mahānārāyaṇa Upaniṣads). The Maitrāyaṇī school has no separate Āraṇyaka, and the Kāṭhaka survives only in part.',
+      mr: 'यजुर्वेदात आरण्यकांचा भाग मोठा आहे. शुक्ल परंपरेतले बृहदारण्यक हा शतपथ ब्राह्मणाचा शेवट आहे आणि तेच उपनिषदही आहे. कृष्ण परंपरेतल्या तैत्तिरीय आरण्यकाचे दहा प्रपाठक आहेत, आणि त्यात तैत्तिरीय व महानारायण ही उपनिषदे आहेत. काठक आरण्यकाचा काही भागच टिकला आहे.'
     },
     sama: {
-      en: 'The Sāmaveda has only one clearly preserved Āraṇyaka — the Talavakāra (the Jaiminīya Upaniṣad Brāhmaṇa), whose fourth chapter is the Kena Upaniṣad. In the much larger Kauthuma–Rāṇāyanīya line the Āraṇyaka layer is not preserved as a separate book; its function is taken up by the early chapters of the Chāndogya Brāhmaṇa and the opening of the Chāndogya Upaniṣad itself.',
-      mr: 'सामवेदाचा एकमेव स्पष्टपणे जतन झालेला आरण्यक म्हणजे तलवकार (जैमिनीय उपनिषद् ब्राह्मण), ज्याचा चौथा अध्याय केन उपनिषद आहे. खूप मोठ्या कौथुम–राणायनीय परंपरेत आरण्यक स्तर स्वतंत्र ग्रंथ म्हणून जतन झालेला नाही; त्याचे कार्य छान्दोग्य ब्राह्मणाच्या प्रारंभिक अध्यायांनी व स्वतः छान्दोग्य उपनिषदाच्या सुरुवातीनेच पार पाडले आहे.'
+      en: 'The Sāmaveda has one clearly preserved Āraṇyaka, the Talavakāra (the Jaiminīya Upaniṣad Brāhmaṇa), which contains the Kena Upaniṣad. The larger Kauthuma and Rāṇāyanīya line has no separate Āraṇyaka; the opening of the Chāndogya Upaniṣad does the work of one.',
+      mr: 'सामवेदाचे तलवकार हे एकच आरण्यक स्पष्टपणे टिकले आहे. त्याला जैमिनीय उपनिषद ब्राह्मण असेही म्हणतात, आणि केन उपनिषद त्यातच आहे. कौथुम आणि राणायनीय परंपरेत वेगळे आरण्यक नाही. तिथे छान्दोग्य उपनिषदाचा सुरुवातीचा भागच त्याची जागा घेतो.'
     },
     atharva: {
-      en: 'Alone among the four, the Atharvaveda has no surviving Āraṇyaka layer. Its line goes directly from the Gopatha Brāhmaṇa to the three classical Atharvan Upaniṣads — Muṇḍaka, Māṇḍūkya, Praśna — without an intervening forest-book. Whether this is an original feature of the school or evidence of loss is the longest-running open question in Atharvavedic scholarship.',
-      mr: 'चार वेदांत केवळ अथर्ववेदाला उपलब्ध आरण्यक स्तर नाही. त्याची परंपरा थेट गोपथ ब्राह्मणाकडून तीन शास्त्रीय अथर्वनी उपनिषदांकडे — मुण्डक, माण्डूक्य, प्रश्न — कोणत्याही मधल्या वन-ग्रंथाशिवाय जाते. हे शाखेचे मूळ वैशिष्ट्य आहे की लुप्ततेचा पुरावा, हा अथर्ववेदी अभ्यासातील सर्वात दीर्घकाळ टिकलेला खुला प्रश्न आहे.'
+      en: 'Alone among the four, the Atharvaveda has no surviving Āraṇyaka. After the Gopatha Brāhmaṇa come its three well-known Upaniṣads, the Muṇḍaka, Māṇḍūkya and Praśna. Whether there never was an Āraṇyaka or it was lost is not known.',
+      mr: 'चार वेदांपैकी फक्त अथर्ववेदाचे आरण्यक उपलब्ध नाही. गोपथ ब्राह्मणानंतर थेट मुंडक, मांडूक्य आणि प्रश्न ही उपनिषदे येतात. आरण्यक मुळातच नव्हते की ते हरवले, हे माहीत नाही.'
     }
   };
 
@@ -2506,7 +2506,7 @@ function AranyakaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'passages' ? 'is-active' : ''}`}
           onClick={() => setSubTab('passages')}
         >
-          {lang === 'mr' ? 'महत्त्वाची विद्या व आख्याने' : 'Key Vidyās & Passages'}
+          {lang === 'mr' ? 'महत्त्वाचे विचार आणि उतारे' : 'Key Vidyās & Passages'}
         </button>
       </nav>
 
@@ -2535,20 +2535,20 @@ function UpanishadSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
 
   const intros: Record<string, { en: string; mr: string }> = {
     rig: {
-      en: 'The Rigveda contributes two of the ten mukhya Upaniṣads — the Aitareya, embedded in the middle books of its Āraṇyaka, and the Kauṣītaki, embedded in chapters three through six of its own. Both end the Rigvedic line on the mahāvākya prajñānaṃ brahma — "consciousness is Brahman".',
-      mr: 'दहा मुख्य उपनिषदांपैकी दोन ऋग्वेदाची देणगी आहेत — ऐतरेय, जो त्याच्या आरण्यकाच्या मधल्या आरण्यकांत आहे, आणि कौषीतकि, जो त्याच्या आरण्यकाच्या तिसऱ्या ते सहाव्या अध्यायांत आहे. दोन्ही ऋग्वेदी परंपरेची सांगता "प्रज्ञानं ब्रह्म" — "चैतन्य हेच ब्रह्म" — या महावाक्याने करतात.'
+      en: 'The Rigveda has one of the ten principal (mukhya) Upaniṣads, the Aitareya, which stands in the second book of its Āraṇyaka and gives the mahāvākya prajñānaṃ brahma, “consciousness is Brahman”. The Kauṣītaki, chapters three to six of its own Āraṇyaka, is not among the ten but is also old and important.',
+      mr: 'दहा मुख्य उपनिषदांपैकी ऐतरेय हे ऋग्वेदाचे आहे. ते ऐतरेय आरण्यकाच्या दुसऱ्या भागात आहे. ‘प्रज्ञानं ब्रह्म’, म्हणजे जाणीव हेच ब्रह्म, हे महावाक्य त्यातलेच आहे. कौषीतकी उपनिषद त्या दहांत नाही, पण तेही जुने आणि महत्त्वाचे आहे.'
     },
     yajur: {
-      en: 'The Yajurveda gives the canon more Upaniṣads than any other — six of the ten mukhya, between its Śukla and Kṛṣṇa branches, plus the long-recited Mahānārāyaṇa and the philosophically central Śvetāśvatara and Maitrāyaṇī. The Bṛhad-āraṇyaka sets the deep end of the corpus; the Kaṭha tells its most-loved story.',
-      mr: 'इतर कोणत्याही वेदापेक्षा यजुर्वेद कोशाला अधिक उपनिषदे देतो — दहा मुख्यांपैकी सहा, शुक्ल व कृष्ण शाखांमध्ये विभागलेली, शिवाय दीर्घपणे पठण होणारे महानारायण आणि तत्त्वज्ञानदृष्ट्या केंद्रीय श्वेताश्वतर व मैत्रायणी. बृहदारण्यक कोशाची खोली दर्शवते; कठ त्याची सर्वात आवडती कथा सांगते.'
+      en: 'The Yajurveda has more Upaniṣads than any other Veda. Four of the ten principal ones are its own: the Bṛhad-āraṇyaka and Īśa in the Śukla branch, the Taittirīya and Kaṭha in the Kṛṣṇa. To these are added the Mahānārāyaṇa, the Śvetāśvatara and the Maitrāyaṇī. The Kaṭha tells the well-loved story of Naciketas.',
+      mr: 'सर्वाधिक उपनिषदे यजुर्वेदाची आहेत. दहा मुख्यांपैकी चार त्याची आहेत. बृहदारण्यक आणि ईश ही शुक्ल शाखेची, तर तैत्तिरीय आणि कठ ही कृष्ण शाखेची आहेत. महानारायण, श्वेताश्वतर आणि मैत्रायणी ही उपनिषदेही याच वेदाची आहेत. नचिकेताची प्रसिद्ध गोष्ट कठ उपनिषदात आहे.'
     },
     sama: {
-      en: 'The Sāmaveda gives two mukhya Upaniṣads, and they could not be more different. The Chāndogya is the canon\'s longest narrative Upaniṣad, the home of "tat tvam asi" — "that thou art". The Kena is one of its shortest and sharpest, asking by whom the mind is sent forth and answering by refusing the question\'s form.',
-      mr: 'सामवेद दोन मुख्य उपनिषदे देतो, आणि ती परस्परांपासून अधिक वेगळी असू शकत नाहीत. छान्दोग्य हा कोशातील सर्वात मोठा कथात्मक उपनिषद, "तत्त्वमसि" — "ते तूच आहेस" — चे मूळ ठिकाण. केन हा त्याच्या सर्वात लहान व तीक्ष्ण उपनिषदांपैकी एक, मन कोणाच्या प्रेरणेने प्रवृत्त होते हे विचारणारा आणि प्रश्नाचे रूपच नाकारून त्याचे उत्तर देणारा.'
+      en: 'The Sāmaveda has two of the principal Upaniṣads, and they are very different. The Chāndogya is long and full of stories, and is the home of “tat tvam asi”, “you are that”. The Kena is short, and asks by whom the mind is sent forth.',
+      mr: 'सामवेदाची दोन मुख्य उपनिषदे आहेत आणि ती एकमेकांपेक्षा फार वेगळी आहेत. छान्दोग्य मोठे आहे आणि कथांनी भरलेले आहे. ‘तत्त्वमसि’ (ते तूच आहेस) हे वाक्य त्यातलेच आहे. केन छोटे आहे. मन कोणाच्या प्रेरणेने धावते, हा प्रश्न ते विचारते.'
     },
     atharva: {
-      en: 'The Atharvaveda gives three of the ten mukhya — the Muṇḍaka (with the two-bird verse and satyam eva jayate), the twelve-verse Māṇḍūkya (the seed of the whole Advaita tradition), and the prose Praśna of the six questions. Beyond the three, it is the catch-basin for the largest cluster of sectarian minor Upaniṣads in the entire corpus.',
-      mr: 'दहा मुख्यांपैकी तीन अथर्ववेदाचे — मुण्डक (द्वा-सुपर्ण ऋचा व सत्यमेव जयते सह), बारा मंत्रांचे माण्डूक्य (संपूर्ण अद्वैत परंपरेचे बीज), आणि सहा प्रश्नांचा गद्य प्रश्न उपनिषद्. या तिघांच्या पलीकडे, संपूर्ण कोशातील पंथीय लघु उपनिषदांचा सर्वात मोठा गट याच वेदात पडतो.'
+      en: 'The Atharvaveda has three of the ten principal Upaniṣads: the Muṇḍaka (with the two birds and satyam eva jayate), the Māṇḍūkya of twelve short passages, on which an early work of Advaita is based, and the Praśna of the six questions. Many later Upaniṣads of particular traditions are also placed under it.',
+      mr: 'दहा मुख्य उपनिषदांपैकी तीन अथर्ववेदाची आहेत. मुंडकात दोन पक्ष्यांचा मंत्र आणि ‘सत्यमेव जयते’ आहे. मांडूक्यात फक्त बारा मंत्र आहेत, आणि प्रश्न उपनिषदात सहा प्रश्नांची उत्तरे आहेत. नंतरच्या पंथांची अनेक छोटी उपनिषदेही याच वेदाशी जोडली आहेत.'
     }
   };
 
@@ -2566,7 +2566,7 @@ function UpanishadSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'upanishads' ? 'is-active' : ''}`}
           onClick={() => setSubTab('upanishads')}
         >
-          {lang === 'mr' ? 'उपनिषद् ग्रंथ' : 'Upaniṣads'}
+          {lang === 'mr' ? 'उपनिषदे' : 'Upaniṣads'}
         </button>
         <button
           type="button"
@@ -2575,7 +2575,7 @@ function UpanishadSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
           className={`samhita-tab-btn ${subTab === 'passages' ? 'is-active' : ''}`}
           onClick={() => setSubTab('passages')}
         >
-          {lang === 'mr' ? 'महावाक्ये व मुख्य आख्याने' : 'Mahāvākyas & Key Passages'}
+          {lang === 'mr' ? 'महावाक्ये आणि मुख्य उतारे' : 'Mahāvākyas & Key Passages'}
         </button>
       </nav>
 
@@ -2604,10 +2604,10 @@ const STRATA_EN = [
 ];
 
 const STRATA_MR = [
-  { id: 'samhita', name: 'संहिता', deva: 'संहिता', gloss: 'मूळ मंत्र संग्रह. स्तुती आणि विधींचे मंत्र — यज्ञ प्रसंगी पुरोहितांद्वारे म्हटले जाणारे मूळ पठण.' },
-  { id: 'brahmana', name: 'ब्राह्मण', deva: 'ब्राह्मण', gloss: 'यज्ञविधींचे विश्लेषण करणारे गद्य ग्रंथ — विधींचा अर्थ, त्यामागील पौराणिक कथा आणि विश्वाशी त्यांचा संबंध स्पष्ट करणारे ग्रंथ.' },
-  { id: 'aranyaka', name: 'आरण्यक', deva: 'आरण्यक', gloss: '“अरण्य” किंवा वनातील चिंतन ग्रंथ — सांसारिक कर्मांकडून शांत चिंतन आणि साधनेकडे नेणारा मधला टप्पा.' },
-  { id: 'upanishad', name: 'उपनिषद', deva: 'उपनिषद्', gloss: '“जवळ बसून घेतलेले ज्ञान” — प्रत्येक वेदाचा शेवटचा भाग (वेदांत). बाह्य कर्माकडून थेट आत्मज्ञानाकडे वळणारा संवाद.' },
+  { id: 'samhita', name: 'संहिता', deva: 'संहिता', gloss: 'हा मूळ मंत्रांचा संग्रह आहे. यज्ञात पुरोहित जी सूक्ते आणि मंत्र म्हणतात, ते यात आहेत.' },
+  { id: 'brahmana', name: 'ब्राह्मण', deva: 'ब्राह्मण', gloss: 'हे यज्ञ समजावून सांगणारे गद्य ग्रंथ आहेत. विधीचा अर्थ काय, त्यामागची कथा कोणती आणि त्याचा विश्वाशी संबंध काय, हे ते सांगतात.' },
+  { id: 'aranyaka', name: 'आरण्यक', deva: 'आरण्यक', gloss: 'हे अरण्यात, म्हणजे गावापासून दूर राहून शिकायचे ग्रंथ आहेत. विधीकडून चिंतनाकडे नेणारा हा मधला टप्पा आहे.' },
+  { id: 'upanishad', name: 'उपनिषद', deva: 'उपनिषद्', gloss: 'उपनिषद म्हणजे गुरूंच्या जवळ बसून शिकणे. वेदाच्या शेवटी येणारे हे संवाद बाहेरच्या यज्ञाकडून स्वतःच्या आत्म्याकडे वळतात.' },
 ];
 
 function VedaTabs() {
@@ -2677,7 +2677,9 @@ function VedaTabs() {
       <article className="veda-panel" key={veda.id}>
         <div className="veda-panel-l">
           <div className="eyebrow">
-            № 0{VEDAS.findIndex((v) => v.id === active) + 1} of 4 · {lang === 'mr' ? 'वेद' : 'Veda'}
+            {lang === 'mr'
+              ? `वेद ${'१२३४'[VEDAS.findIndex((v) => v.id === active)]} / ४`
+              : `№ 0${VEDAS.findIndex((v) => v.id === active) + 1} of 4 · Veda`}
           </div>
           <h2 style={{ fontSize: 'clamp(2.4rem, 4vw, 3.4rem)', fontStyle: 'italic', fontWeight: 500, margin: '0.7rem 0 0.4rem' }}>{veda.title}</h2>
           <div className="deva-only" style={{ fontFamily: 'var(--font-deva)', fontSize: '1.8rem', color: 'var(--maroon)', lineHeight: 1.4 }}>{veda.deva}</div>
@@ -2694,7 +2696,7 @@ function VedaTabs() {
             </div>
             <div className="kv-row">
               <dt>{t('detail.period')}</dt>
-              <dd>{lang === 'mr' ? 'इ.स.पूर्व १५०० – ६००' : 'c. 1500 – 600 BCE'}</dd>
+              <dd>{lang === 'mr' ? 'सुमारे इ.स.पू. १५०० ते ६०० (अंदाज)' : 'c. 1500 – 600 BCE (estimated)'}</dd>
             </div>
           </dl>
         </div>
@@ -2816,7 +2818,7 @@ export default function VedasView({ contexts }: { contexts: TopicContexts }) {
             <div className="sec-crumb">
               <Link href="/" style={{ color: 'inherit', borderBottom: 0 }}>{t('detail.library')}</Link>
               <span className="sep">→</span>
-              <span>{lang === 'mr' ? 'श्रुति' : 'Śruti'}</span>
+              <span>{lang === 'mr' ? 'श्रुती' : 'Śruti'}</span>
               <span className="sep">→</span>
               <span className="cur">{lang === 'mr' ? 'चार वेद' : 'The Four Vedas'}</span>
             </div>
