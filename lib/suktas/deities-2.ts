@@ -388,33 +388,37 @@ export const VARUNA: Sukta = {
 export const SOMA: Sukta = {
   ...TEXTS['soma-sukta'],
   group: 'deity',
-  cardVerse: 1,
+  cardVerse: 2,
   mr: {
     title: 'सोमसूक्त',
-    source: 'ऋग्वेद ८.४८ (निवडक ११ ऋचा)',
+    source: 'ऋग्वेद ८.४८',
     gist: 'सोम हा एका वनस्पतीचा रस होता आणि देवही होता. तो प्यायल्यावर आलेला आनंद, उत्साह आणि निर्भयपणा या सूक्तात सांगितला आहे. ‘आम्ही सोम प्यायलो, आम्ही अमर झालो’ हे प्रसिद्ध वाक्य यातच आहे.',
     facts: [
       ['ऋषी', 'प्रगाथ काण्व (परंपरेनुसार)'],
       ['देवता', 'सोम'],
-      ['ऋचा', 'एकूण १५. त्यांतल्या ११ इथे दिल्या आहेत.'],
+      ['ऋचा', '१५'],
       ['छंद', 'बहुतेक त्रिष्टुभ्'],
       ['विशेष', 'ऋग्वेदाचे संपूर्ण नववे मंडळ सोमाचे आहे.'],
     ],
     parts: [
       { head: 'आम्ही सोम प्यायलो', meanings: [
         'चांगले विचार देणारा आणि मोकळेपणा मिळवून देणारा तो गोड रस मी प्यायलो आहे. सगळे देव आणि माणसे त्याला मध म्हणतात आणि त्याच्याभोवती जमतात.',
+        'हे सोमा, तू आमच्या आत आला आहेस. आता अदितीसारखा अमर्याद हो आणि देवांचा राग आमच्यापासून दूर कर. इंद्राशी तुझी मैत्री आहे. गाडीला जोडलेली घोडी जशी मुकाट्याने पुढे चालते, तसा तू आम्हाला संपत्तीकडे घेऊन जा.',
         'आम्ही सोम प्यायलो, आम्ही अमर झालो. आम्ही प्रकाशाकडे गेलो आणि आम्हाला देव भेटले. हे अमर सोमा, आता कोणाचे वैर आमचे काय बिघडवणार? माणसाचे कपट आमचे काय वाकडे करणार?',
         'हे सोमा, तू प्यायल्यावर आमच्या हृदयाला सुख दे. वडील मुलाशी वागतात तसा आणि मित्र मित्राशी वागतो तसा प्रेमाने वाग. हे कीर्तिमान सोमा, आम्हाला जगता यावे म्हणून आमचे आयुष्य वाढव.',
         'मी प्यायलेल्या या कीर्तिमान थेंबांनी मोकळेपणा दिला. कातड्याचे पट्टे जसे रथ बांधून ठेवतात, तसे त्यांनी माझे सांधे बांधून ठेवले. त्यांनी मला घसरण्यापासून आणि दुखापतीपासून वाचवावे.',
       ] },
       { head: 'उत्साह आणि प्रकाश', meanings: [
         'घर्षणाने पेटलेल्या अग्नीसारखे मला उजळव. आम्हाला दूरचे पाहू दे आणि आमचे भले कर. हे सोमा, तुझ्या धुंदीत मी स्वतःला श्रीमंत समजतो. तू आत येऊन आम्हाला पोषण दे.',
+        'वडिलांकडून मिळालेल्या संपत्तीचा जसा आनंदाने उपभोग घेतात, तसा आम्ही उत्सुक मनाने तुझा रस पिऊ. हे सोम राजा, सूर्य जसा वसंतातले दिवस मोठे करतो, तसे आमचे आयुष्य वाढव.',
         'हे सोम राजा, आमच्या भल्यासाठी कृपा कर. आम्ही तुझे आहोत आणि तुझा नियम पाळतो, हे लक्षात ठेव. आमच्यात बळ आणि जोश येतो. आम्हाला शत्रूच्या मर्जीवर सोडू नको.',
         'हे सोमा, तू आमच्या शरीराचा रक्षक आहेस. माणसांवर लक्ष ठेवत तू आमच्या प्रत्येक अवयवात बसला आहेस. आम्ही तुझे नियम मोडले, तरी हे देवा, चांगल्या मित्रासारखी आमच्यावर कृपा कर.',
+        'प्यायल्यावर मला इजा करणार नाही, अशा प्रेमळ मित्राची सोबत मला मिळो. हे इंद्रा, हा सोम आता आमच्यात आला आहे. त्याच्यासाठी आणि दीर्घ आयुष्यासाठी मी तुझ्याकडे येतो.',
         'आजार आणि अशक्तपणा निघून गेले. अंधाराच्या शक्ती घाबरून पळाल्या. सोम आपल्या मोठ्या सामर्थ्याने आमच्यात संचारला आहे. जिथे आयुष्य वाढते, तिथे आम्ही पोहोचलो आहोत.',
       ] },
       { head: 'प्रार्थना', meanings: [
         'हे पितरांनो, प्यायलेला सोम आमच्या हृदयात गेला आहे. तो अमर आहे आणि आम्हा मर्त्यांत आला आहे. त्या सोमाची आम्ही आहुती देऊन सेवा करू. त्याची कृपा आणि सद्भावना आमच्यावर राहो.',
+        'हे सोमा, पितरांसोबत तू पृथ्वी आणि आकाश यांना व्यापून राहिला आहेस. आम्ही आहुती देऊन तुझी सेवा करू. आम्ही संपत्तीचे स्वामी होऊ.',
         'हे रक्षण करणाऱ्या देवांनो, आमची बाजू घ्या. झोप आणि रिकामी बडबड यांच्या आहारी आम्ही जाऊ नये. आम्ही नेहमी सोमाचे आवडते राहू आणि शूर मुलांसह सभेत चांगले बोलू.',
         'हे सोमा, तू आम्हाला सगळीकडून जीवनाची शक्ती देतोस. तू प्रकाश मिळवून देतोस आणि माणसांवर लक्ष ठेवतोस. आमच्यात ये, आणि तुझ्या मदतीने मागून व पुढून आमचे रक्षण कर.',
       ] },
@@ -446,7 +450,7 @@ export const SOMA: Sukta = {
     debate: [
       ['सोम म्हणजे दारू होती का?', 'बहुतेक अभ्यासकांना तसे वाटत नाही. तो ताजा काढलेला रस त्याच दिवशी पीत. आंबून दारू होण्याइतका वेळ त्यात नसे. त्याचा परिणाम उत्साह देणारा होता की भास निर्माण करणारा, यावर मतभेद आहेत.'],
     ],
-    text: 'या सूक्तात १५ ऋचा आहेत. इथे त्यांतल्या ११ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. ही त्या काळातल्या विधीची माहिती आहे. कोणतीही वनस्पती सोम समजून घेऊ नये, कारण ती विषारी असू शकते.',
+    text: 'इथे सूक्तातल्या सगळ्या १५ ऋचा दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. ही त्या काळातल्या विधीची माहिती आहे. कोणतीही वनस्पती सोम समजून घेऊ नये, कारण ती विषारी असू शकते.',
     more: [
       { label: 'यज्ञ म्हणजे काय?', path: '/?open=yajna#concepts' },
       { label: 'वरुणसूक्त', path: '/vedas/suktas/varuna-sukta/' },
@@ -454,30 +458,34 @@ export const SOMA: Sukta = {
   },
   en: {
     title: 'Soma Sūkta',
-    source: 'Ṛgveda 8.48 (11 selected verses)',
+    source: 'Ṛgveda 8.48',
     gist: 'Soma was the juice of a plant, and it was also a god. This hymn tells of the joy, energy and freedom from fear that came with drinking it. The famous line “We have drunk the soma, we have become immortal” is from here.',
     facts: [
       ['Seer', 'Pragātha Kāṇva, by tradition'],
       ['Deity', 'Soma'],
-      ['Verses', '15 in all, of which 11 are given here'],
+      ['Verses', '15'],
       ['Metre', 'Mostly triṣṭubh'],
       ['Note', 'The whole of book 9 of the Ṛgveda is about soma.'],
     ],
     parts: [
       { head: 'We have drunk the soma', meanings: [
         'I have tasted the sweet drink that gives good thoughts and opens up freedom. All the gods and all people call it honey and gather around it.',
+        'O Soma, you have entered within us. Be boundless like Aditi, and turn the anger of the gods away from us. You enjoy the friendship of Indra. As a willing mare moves forward in harness, carry us on to wealth.',
         'We have drunk the soma, we have become immortal. We have gone to the light, and we have found the gods. O immortal one, what can anyone’s hatred do to us now? What can the deceit of a mortal do?',
         'O Soma, bring happiness to our hearts when we have drunk you. Be kind as a father is to his son, and as a friend is to a friend. O famous Soma, lengthen our lives so that we may live.',
         'These glorious drops that I have drunk have set me free. They hold my joints together, as leather straps hold a chariot. May they keep me from slipping and from injury.',
       ] },
       { head: 'Energy and light', meanings: [
         'Light me up like a fire kindled by rubbing. Let us see far, and make our lives better. O Soma, in your joy I think of myself as rich. Come into us and make us strong.',
+        'With eager hearts may we enjoy your juice, as people enjoy the wealth left by their fathers. O King Soma, lengthen our lives as the sun lengthens the days of spring.',
         'O King Soma, be gracious for our good. We are yours and we keep your law. Remember that. Strength and spirit rise in us. Do not leave us to the will of our enemy.',
         'O Soma, you are the guardian of our bodies. Watching over people, you have settled in every limb. If we break your laws, O god, still be gracious to us as a good friend.',
+        'May I have the company of a tender-hearted friend who will not harm me when I have drunk him. O Indra, this soma has now been placed within us. For its sake, and for a long life, I come to you.',
         'Sickness and weakness have gone. The powers of darkness have fled in fear. Soma has risen in us with great might. We have come to the place where life grows longer.',
       ] },
       { head: 'A prayer', meanings: [
         'O fathers, the soma we have drunk has entered our hearts. It is immortal, and it has come into us mortals. Let us serve that Soma with an offering, and may his grace and goodwill stay with us.',
+        'O Soma, together with the fathers you have spread over the earth and the sky. Let us serve you with an offering, and may we be masters of wealth.',
         'O protecting gods, speak for us. May neither sleep nor idle chatter rule over us. May we always be dear to Soma, and may we speak well in the assembly with our brave sons.',
         'O Soma, you give us the strength of life from every side. You find the light, and you watch over people. Come into us, and with your help protect us from behind and from the front.',
       ] },
@@ -509,7 +517,7 @@ export const SOMA: Sukta = {
     debate: [
       ['Was soma an alcoholic drink?', 'Most scholars do not think so. The juice was drunk fresh on the day it was pressed, which left no time for it to ferment. They disagree about whether it was a stimulant or something that caused visions.'],
     ],
-    text: 'The hymn has 15 verses. This page gives 11 of them with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. This is information about a ritual of that time. Do not take any plant as soma, because it may be poisonous.',
+    text: 'All 15 verses of the hymn are given here. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. This is information about a ritual of that time. Do not take any plant as soma, because it may be poisonous.',
     more: [
       { label: 'What is yajña?', path: '/?open=yajna#concepts' },
       { label: 'Varuṇa Sūkta', path: '/vedas/suktas/varuna-sukta/' },

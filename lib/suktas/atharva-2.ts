@@ -140,28 +140,41 @@ export const KALA: Sukta = {
 export const BRAHMACHARI: Sukta = {
   ...TEXTS['brahmachari-sukta'],
   group: 'atharva',
-  cardVerse: 7,
+  cardVerse: 16,
   mr: {
     title: 'ब्रह्मचारिसूक्त',
-    source: 'अथर्ववेद ११.५ (निवडक १२ मंत्र)',
+    source: 'अथर्ववेद ११.५',
     gist: 'गुरू शिष्याला तीन रात्री आपल्या पोटात ठेवतात आणि मग त्याचा नवा जन्म होतो, असे हे सूक्त सांगते. साधा विद्यार्थी इथे विश्वाला आधार देणारा होतो. राजा, गुरू आणि देव यांची शक्तीही ब्रह्मचर्यातूनच येते, असे ऋषी म्हणतात.',
     facts: [
       ['ऋषी', 'ब्रह्मा (परंपरेनुसार)'],
       ['देवता', 'ब्रह्मचारी, म्हणजे वेद शिकणारा विद्यार्थी'],
-      ['मंत्र', 'एकूण २६. त्यांतले १२ इथे दिले आहेत.'],
+      ['मंत्र', '२६'],
       ['छंद', 'त्रिष्टुभ्, अनुष्टुभ् आणि इतर'],
       ['काही आवृत्त्यांत', 'क्रमांक ११.७ असा येतो.'],
     ],
     parts: [
       { head: 'विद्यार्थ्याचा नवा जन्म', meanings: [
         'ब्रह्मचारी पृथ्वी आणि आकाश या दोन्हींना प्रेरणा देत फिरतो. त्याच्याबाबत सगळे देव एकमताचे असतात. तो पृथ्वी आणि आकाशाला आधार देतो आणि आपल्या तपाने गुरूंना समाधान देतो.',
+        'पितर, देवगण आणि सगळे देव आपापल्या मार्गाने ब्रह्मचाऱ्याच्या मागे जातात. सहा हजार तीनशे तेहतीस गंधर्वही त्याच्या मागे गेले. तो आपल्या तपाने सगळ्या देवांना तृप्त करतो.',
         'गुरू ब्रह्मचाऱ्याला जवळ घेतात, तेव्हा ते त्याला आपल्या आत गर्भासारखे ठेवतात. ते त्याला तीन रात्री पोटात सांभाळतात. तो जन्मला की त्याला पाहायला देव एकत्र येतात.',
         'ही पृथ्वी म्हणजे पहिली समिधा आहे, आकाश ही दुसरी आहे आणि तिसरीने तो अंतरिक्ष भरतो. समिधा, मेखला, कष्ट आणि तप यांनी ब्रह्मचारी सगळ्या विश्वांना तृप्त करतो.',
       ] },
       { head: 'त्याचा प्रवास', meanings: [
         'ब्रह्मचारी ब्रह्मापासून सर्वांत आधी जन्मला. उष्णता पांघरून तो तपाने उभा राहिला. त्याच्यापासून सर्वश्रेष्ठ वेदज्ञान आणि अमरत्वासह सगळे देव जन्मले.',
         'समिधेने उजळलेला, काळवीटाचे कातडे पांघरलेला, दीक्षा घेतलेला आणि लांब दाढी असलेला ब्रह्मचारी चालतो. तो क्षणात पूर्वेच्या समुद्रापासून उत्तरेच्या समुद्रापर्यंत जातो. सगळी विश्वे एकत्र आणून तो त्यांना पुन्हा पुन्हा घडवतो.',
+        'ब्रह्मचाऱ्याने वेदज्ञान, पाणी, जग, प्रजापती, परमेष्ठी आणि विराज् यांना जन्म दिला. तो अमरत्वाच्या उदरात गर्भ होऊन राहिला. मग इंद्र होऊन त्याने असुरांचा नाश केला.',
+        'गुरूंनी विशाल आणि खोल अशी पृथ्वी आणि आकाश घडवले. ब्रह्मचारी आपल्या तपाने त्या दोघांचे रक्षण करतो. त्याच्याबाबत सगळे देव एकमताचे असतात.',
         'ब्रह्मचाऱ्याने ही विशाल भूमी आणि आकाश सर्वांत आधी भिक्षा म्हणून आणली. त्यांच्या दोन समिधा करून तो पूजा करतो. सगळी विश्वे त्यांच्यावरच आधारलेली आहेत.',
+      ] },
+      { head: 'दोन ठेवी आणि दोन अग्नी', meanings: [
+        'वेदज्ञानाच्या दोन ठेवी गुप्त जागी ठेवल्या आहेत. एक जवळ आहे आणि दुसरी आकाशाच्याही पलीकडे आहे. ब्रह्मचारी आपल्या तपाने त्यांचे रक्षण करतो. ज्याला ब्रह्म कळते, तो ते ज्ञान पूर्णपणे आपलेसे करतो.',
+        'एक अग्नी इथे पृथ्वीवर आहे आणि दुसरा पृथ्वीपासून दूर आहे. पृथ्वी आणि आकाश यांच्यामध्ये ते दोघे एकत्र येतात. त्यांचे बळकट किरण त्या दोघांवर आधारलेले असतात. ब्रह्मचारी आपल्या तपाने त्या किरणांवर उभा राहतो.',
+      ] },
+      { head: 'पाऊस आणि गुरू', meanings: [
+        'गर्जना आणि गडगडाट करत तांबूस ढग जीवन देणारी मोठी शक्ती पृथ्वीवर आणतो. ब्रह्मचारी डोंगरमाथ्यावर आणि जमिनीवर जीवनाचे बीज शिंपतो. त्यामुळे चारही दिशा जिवंत राहतात.',
+        'अग्नी, सूर्य, चंद्र, वारा आणि पाणी यांत ब्रह्मचारी समिधा अर्पण करतो. त्यांच्या ज्वाला ढगांत वेगवेगळ्या फिरतात. त्यांतून तूप, माणूस, पाऊस आणि पाणी मिळते.',
+        'गुरू म्हणजे मृत्यू, वरुण, सोम, वनस्पती आणि दूध आहेत. ढग हे त्यांचे योद्धे होते. त्या ढगांनीच हा प्रकाश आणला.',
+        'वरुण गुरू झाला आणि त्याने आपल्या घरी शुद्ध तूप तयार केले. प्रजापतीकडून त्याला जे जे हवे होते, ते ते ब्रह्मचाऱ्याने मित्र होऊन स्वतःमधून दिले.',
       ] },
       { head: 'सगळ्यांची शक्ती', meanings: [
         'गुरू हा ब्रह्मचारी असतो आणि ब्रह्मचारी म्हणजेच प्रजापती. प्रजापती तेजाने राज्य करतो. तो विराज् झाला आणि मग सामर्थ्यवान इंद्र झाला.',
@@ -169,8 +182,15 @@ export const BRAHMACHARI: Sukta = {
         'ब्रह्मचर्यामुळे मुलीला तरुण पती मिळतो. बैल आणि घोडाही ब्रह्मचर्याच्या बळावरच आपले गवत मिळवतात.',
         'ब्रह्मचर्य आणि तप यांच्या बळावर देवांनी मृत्यूला दूर लोटले. इंद्रानेही ब्रह्मचर्याच्या बळावरच देवांसाठी प्रकाश आणला.',
       ] },
+      { head: 'सगळे त्याच्यापासून जन्मले', meanings: [
+        'वनस्पती, झाडे, झालेले आणि होणारे सगळे, दिवस आणि रात्र, ऋतूंसह वर्ष, हे सगळे ब्रह्मचाऱ्यापासून जन्मले.',
+        'पृथ्वीवरचे आणि आकाशातले प्राणी, रानातले आणि गावातले प्राणी, पंख नसलेले आणि पंख असलेले प्राणी, हे सगळे ब्रह्मचाऱ्यापासून जन्मले.',
+        'प्रजापतीने निर्माण केलेले सगळे जीव आपापल्या शरीरात वेगवेगळा प्राण धारण करतात. ब्रह्मचाऱ्याने जपलेले वेदज्ञान त्या सगळ्यांचे रक्षण करते.',
+        'देवांनी प्रेरणा दिलेले हे तेज झळकत फिरते. त्याच्यापुढे कोणी जाऊ शकत नाही. त्याच्यापासून सर्वश्रेष्ठ वेदज्ञान आणि अमरत्वासह सगळे देव जन्मले.',
+      ] },
       { head: 'शिक्षण पूर्ण झाल्यावर', meanings: [
         'ब्रह्मचारी तेजस्वी ज्ञान धारण करतो. त्याच्यात सगळे देव ओवलेले आहेत. तो श्वास, उच्छ्वास आणि शरीरभर पसरणारा व्यान निर्माण करतो. वाणी, मन, हृदय, ज्ञान आणि बुद्धी यांनाही तो घडवतो.',
+        'आम्हाला चांगली दृष्टी, ऐकण्याची शक्ती आणि कीर्ती दे. अन्न, संततीची शक्ती, रक्त आणि निरोगी पोट दे.',
         'हे सगळे घडवत ब्रह्मचारी समुद्रात, पाण्याच्या पृष्ठभागावर, तप करत उभा राहिला. स्नान करून, पिंगट आणि तेजस्वी झालेला तो पृथ्वीवर खूप शोभून दिसतो.',
       ] },
     ],
@@ -201,7 +221,7 @@ export const BRAHMACHARI: Sukta = {
     debate: [
       ['‘गुरू पोटात ठेवतात’ म्हणजे काय?', 'ती उपमा आहे. आई बाळाला पोटात सांभाळते, तसे गुरू शिष्याला जपतात आणि ज्ञानाने घडवतात. तीन रात्री म्हणजे उपनयनानंतरचा सुरुवातीचा व्रताचा काळ असावा.'],
     ],
-    text: 'या सूक्तात २६ मंत्र आहेत. इथे त्यांतले १२ मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही मंत्रांचे अर्थ अवघड आहेत आणि त्यांवर मतभेद आहेत.',
+    text: 'इथे सूक्तातले सगळे २६ मंत्र दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही मंत्रांचे अर्थ अवघड आहेत आणि त्यांवर मतभेद आहेत.',
     more: [
       { label: 'मेधासूक्त', path: '/vedas/suktas/medha-sukta/' },
       { label: 'शिक्षणाचे चार भाग', path: '/verses/four-quarters-of-learning/' },
@@ -209,25 +229,38 @@ export const BRAHMACHARI: Sukta = {
   },
   en: {
     title: 'Brahmacāri Sūkta',
-    source: 'Atharvaveda 11.5 (12 selected mantras)',
+    source: 'Atharvaveda 11.5',
     gist: 'The teacher carries the pupil within himself for three nights, says this hymn, and then the pupil is born anew. A simple student becomes the one who holds up the universe. The power of kings, teachers and gods also comes from brahmacarya.',
     facts: [
       ['Seer', 'Brahmā, by tradition'],
       ['Deity', 'The brahmacārin, a student of the Veda'],
-      ['Mantras', '26 in all. 12 of them are given here.'],
+      ['Mantras', '26'],
       ['Metre', 'Triṣṭubh, anuṣṭubh and others'],
       ['In some editions', 'It is numbered 11.7.'],
     ],
     parts: [
       { head: 'The student is born anew', meanings: [
         'The brahmacārin moves about, stirring both earth and sky. About him all the gods are of one mind. He supports earth and sky, and he satisfies his teacher with his austerity.',
+        'The fathers, the hosts of gods and all the gods, each in his own way, follow the brahmacārin. Six thousand three hundred and thirty-three gandharvas went after him too. He satisfies all the gods with his austerity.',
         'When the teacher takes the brahmacārin near, he places him within himself like a child in the womb. He carries him in his belly for three nights. When he is born, the gods come together to see him.',
         'This earth is his first fuel stick, the sky is the second, and with the third he fills the space between. With fuel, girdle, hard work and austerity the brahmacārin satisfies the worlds.',
       ] },
       { head: 'His journey', meanings: [
         'The brahmacārin was born first, from Brahman. Clothed in heat, he rose up by austerity. From him were born the highest sacred knowledge and all the gods, together with immortality.',
         'The brahmacārin goes forth, bright with the fuel stick, dressed in black antelope skin, consecrated and long-bearded. In a moment he goes from the eastern sea to the northern sea. He gathers the worlds together and shapes them again and again.',
+        'The brahmacārin gave birth to sacred knowledge, the waters, the world, Prajāpati, Parameṣṭhin and Virāj. He became a child in the womb of immortality. Then he became Indra and crushed the asuras.',
+        'The teacher shaped the earth and the sky, both of them wide and deep. The brahmacārin guards the two with his austerity. About him all the gods are of one mind.',
         'The brahmacārin was the first to bring this wide earth and the sky as alms. He makes them his two fuel sticks and worships. All the worlds rest on them.',
+      ] },
+      { head: 'Two treasures and two fires', meanings: [
+        'Two treasures of sacred knowledge are laid in a secret place. One is near, and the other is beyond the top of the sky. The brahmacārin guards them with his austerity. The one who knows brahman makes that knowledge wholly his own.',
+        'One fire is here on the earth, and the other is far from the earth. The two meet between the earth and the sky. Their strong rays rest upon the two. By his austerity the brahmacārin stands upon those rays.',
+      ] },
+      { head: 'The rain and the teacher', meanings: [
+        'Roaring and thundering, the red cloud brings great life-giving power to the earth. The brahmacārin sprinkles the seed of life on the high ground and on the earth. By it the four directions live.',
+        'The brahmacārin places fuel in the fire, the sun, the moon, the wind and the waters. Their flames move separately in the clouds. From them come ghee, human beings, rain and water.',
+        'The teacher is Death, Varuṇa, Soma, the plants and milk. The clouds were his warriors, and it was they who brought this light.',
+        'Varuṇa became the teacher and made pure ghee in his own home. Whatever he wished for from Prajāpati, the brahmacārin became Mitra, the friend, and gave it from his own self.',
       ] },
       { head: 'The strength of all', meanings: [
         'The teacher is a brahmacārin, and the brahmacārin is Prajāpati. Prajāpati rules in splendour. He became Virāj, and then he became mighty Indra.',
@@ -235,8 +268,15 @@ export const BRAHMACHARI: Sukta = {
         'By brahmacarya a girl finds a young husband. By brahmacarya the ox and the horse too win their grass.',
         'By brahmacarya and austerity the gods drove death away. By brahmacarya Indra brought light to the gods.',
       ] },
+      { head: 'All were born from him', meanings: [
+        'The plants, the trees, all that has been and all that will be, day and night, and the year with its seasons were all born from the brahmacārin.',
+        'The creatures of the earth and of the sky, the wild ones and the tame ones, those without wings and those with wings, were all born from the brahmacārin.',
+        'All the beings made by Prajāpati carry their own breath of life in their own bodies. The sacred knowledge kept in the brahmacārin protects them all.',
+        'This splendour, set in motion by the gods, moves about shining, and no one can go beyond it. From it were born the highest sacred knowledge and all the gods, together with immortality.',
+      ] },
       { head: 'When the studies are complete', meanings: [
         'The brahmacārin carries shining sacred knowledge, and all the gods are woven into him. He brings forth the breath that comes in, the breath that goes out and the breath that spreads through the body. He shapes speech, mind, heart, knowledge and understanding.',
+        'Give us good sight, hearing and fame. Give us food, the power to have children, blood and a healthy belly.',
         'Shaping all these, the brahmacārin stood in the sea, on the back of the waters, practising austerity. When he has bathed, brown and glowing, he shines brightly on the earth.',
       ] },
     ],
@@ -267,7 +307,7 @@ export const BRAHMACHARI: Sukta = {
     debate: [
       ['What does it mean that the teacher carries the pupil in his belly?', 'It is a comparison. As a mother carries her child, the teacher cares for the pupil and shapes him with knowledge. The three nights are probably the first period of vows after the upanayana.'],
     ],
-    text: 'The hymn has 26 mantras. Here are 12 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some of the mantras are difficult, and scholars do not agree on them.',
+    text: 'All 26 mantras of the hymn are given here. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some of the mantras are difficult, and scholars do not agree on them.',
     more: [
       { label: 'Medhā Sūkta', path: '/vedas/suktas/medha-sukta/' },
       { label: 'Four quarters of learning', path: '/verses/four-quarters-of-learning/' },

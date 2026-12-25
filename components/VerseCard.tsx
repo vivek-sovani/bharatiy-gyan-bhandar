@@ -18,7 +18,7 @@ const LATIN = '"Lora", Georgia, serif';
 function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
   const lines: string[] = [];
   let line = '';
-  for (const word of text.split(' ')) {
+  for (const word of text.split(/ (?![।॥])/)) {
     const longer = line ? `${line} ${word}` : word;
     if (line && ctx.measureText(longer).width > width) { lines.push(line); line = word; } else line = longer;
   }

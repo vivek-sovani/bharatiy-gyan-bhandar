@@ -366,15 +366,15 @@ export const SURYA: Sukta = {
 export const USHA: Sukta = {
   ...TEXTS['usha-sukta'],
   group: 'deity',
-  cardVerse: 11,
+  cardVerse: 15,
   mr: {
     title: 'उषासूक्त',
-    source: 'ऋग्वेद १.११३ (निवडक १२ ऋचा)',
+    source: 'ऋग्वेद १.११३',
     gist: 'पहाट रोज नवी असते, पण ती फार जुनीही असते. या सूक्तात उषा आणि रात्र या दोन बहिणी एकाच वाटेने चालतात. ज्यांनी आधी पहाट पाहिली ते गेले, आणि पुढे येणारे ती पाहतील, याचीही ऋषींना जाणीव आहे.',
     facts: [
       ['ऋषी', 'कुत्स आंगिरस (परंपरेनुसार)'],
       ['देवता', 'उषा, म्हणजे पहाट, आणि रात्र'],
-      ['ऋचा', 'एकूण २०. त्यांतल्या १२ इथे दिल्या आहेत.'],
+      ['ऋचा', '२०'],
       ['छंद', 'त्रिष्टुभ्'],
     ],
     parts: [
@@ -391,12 +391,24 @@ export const USHA: Sukta = {
       ] },
       { head: 'आधीच्या आणि पुढच्या पहाटा', meanings: [
         'गेलेल्या पहाटांच्या वाटेने ती चालते, आणि पुढे येणाऱ्या असंख्य पहाटांतली ती पहिली आहे. ती उजळताना जिवंताला उठवते. जो मेला आहे, त्याला मात्र ती जागे करत नाही.',
+        'हे उषे, तू यज्ञाचा अग्नी पेटवायला लावलास आणि सूर्याच्या तेजाने जग उजळलेस. यज्ञ करणार असलेल्या माणसांना तू जागे केलेस. देवांसाठी तू हे फार चांगले काम केले आहेस.',
         'ज्या पहाटा उजळून गेल्या आणि ज्या पुढे उजळतील, त्यांच्यामध्ये ही किती वेळ राहील? ती आधीच्या पहाटांच्या ओढीने चालते आणि पुढच्यांना आनंदाने जाऊन मिळते.',
         'ज्यांनी आधीच्या पहाटा उजळताना पाहिल्या, ते लोक आता राहिले नाहीत. आजची पहाट आम्ही पाहतो आहोत. आणि पुढच्या पहाटा जे पाहतील, ते येत आहेत.',
+        'तू द्वेष दूर करतेस आणि सत्याचे रक्षण करतेस. तुझा जन्मही सत्यातूनच झाला आहे. तू सुख देतेस आणि लोकांच्या तोंडी मधुर शब्द आणतेस. तू शुभ आहेस आणि देवांसाठी यज्ञ घेऊन येतेस. सर्वांत श्रेष्ठ उषे, आज इथे उजळ.',
         'पूर्वीही उषादेवी नेहमी उजळली. आजही ती उजळली आहे, आणि पुढच्या दिवसांतही उजळेल. ती म्हातारी होत नाही आणि मरत नाही. ती आपल्या शक्तीने फिरत राहते.',
+      ] },
+      { head: 'तांबूस घोड्यांचा रथ', meanings: [
+        'आकाशाच्या कडांवर ती आपल्या तेजस्वी अलंकारांनी झळकली. या देवीने रात्रीचे काळे वस्त्र बाजूला सारले. तांबूस घोडे जोडलेल्या सुंदर रथातून उषा येते आणि सगळ्यांना जागे करते.',
+        'जगण्यासाठी लागणारी, हवीहवीशी वाटणारी संपत्ती ती घेऊन येते. स्वतः उजळत ती आपला तेजस्वी ध्वज फडकवते. होऊन गेलेल्या असंख्य पहाटांतली ही शेवटची आणि पुढे उजळणाऱ्या पहाटांतली ही पहिली आहे. अशी उषा आता उजळली आहे.',
       ] },
       { head: 'उठा!', meanings: [
         'उठा! आमच्यात जीव आणि प्राण आला आहे. अंधार गेला आहे आणि उजेड येतो आहे. उषेने सूर्यासाठी वाट मोकळी केली आहे. जिथे आयुष्य वाढते, तिथे आपण पोहोचलो आहोत.',
+      ] },
+      { head: 'शेवटची प्रार्थना', meanings: [
+        'उजळणाऱ्या पहाटांची स्तुती करत गायक एकामागून एक शब्द गुंफतो. हे उदार उषे, तुझी स्तुती करणाऱ्यासाठी आज उजळ. आम्हाला मुलाबाळांसह दीर्घ आयुष्य दे.',
+        'जो माणूस अर्पण करतो, त्याच्यासाठी उजळणाऱ्या पहाटा गायी आणि शूर मुले घेऊन येतात. वाऱ्यासारखी स्तुतिगीते घुमू लागली, की सोम अर्पण करणाऱ्याला घोडे देणाऱ्या या पहाटा लाभोत.',
+        'तू देवांची माता आहेस आणि अदितीचे तेजस्वी रूप आहेस. तू यज्ञाचा ध्वज आहेस. हे महान उषे, उजळत राहा. आमच्या प्रार्थनेचे कौतुक कर आणि आमच्यासाठी उजळ. सगळ्यांना हवीशी वाटणाऱ्या उषे, लोकांमध्ये आम्हाला चांगले स्थान दे.',
+        'यज्ञ करणाऱ्यासाठी आणि स्तुती करणाऱ्यासाठी पहाटा जी अद्भुत आणि मंगल संपत्ती आणतात, ती आम्हाला मिळो. मित्र, वरुण, अदिती, सिंधू, पृथ्वी आणि आकाश यांनी आमची ही प्रार्थना पूर्ण करावी.',
       ] },
     ],
     wheel: {
@@ -411,7 +423,7 @@ export const USHA: Sukta = {
     },
     says: [
       'पहाट रोज येते, म्हणून आपण तिच्याकडे लक्ष देत नाही. ऋषी तिच्याकडे पाहून काळाचा विचार करतात. जे गेले त्यांना ती पुन्हा दिसणार नाही, आणि आपणही एक दिवस जाणार आहोत. म्हणूनच आजची पहाट मौल्यवान आहे.',
-      'सूक्त मृत्यूवर संपत नाही. ते ‘उठा, अंधार गेला आहे’ असे सांगून संपते. आयुष्य थोडे आहे, म्हणून जागे होऊन कामाला लागावे, असा त्याचा सूर आहे.',
+      'पण सूक्त मृत्यूच्या विचारावर थांबत नाही. सोळावी ऋचा ‘उठा, अंधार गेला आहे’ असे सांगते आणि शेवटी दीर्घ आयुष्य व मुलाबाळांसाठी प्रार्थना येते. आयुष्य थोडे आहे, म्हणून जागे होऊन कामाला लागावे, असा त्याचा सूर आहे.',
     ],
     world: [
       ['रोजचे जीवन', 'पहाटे गायी चरायला सोडत, यज्ञाचा अग्नी पेटवत आणि प्रवासाला निघत. म्हणून पहाट हा दिवसातला सर्वांत महत्त्वाचा काळ होता.'],
@@ -426,7 +438,6 @@ export const USHA: Sukta = {
     debate: [
       ['उषेची पूजा पुढे का कमी झाली?', 'पुढच्या काळात विष्णू, शिव आणि देवी यांची पूजा वाढली. पहाटेची देवी मागे पडली. तिचे काही अंश सूर्याच्या पत्नीच्या कथांत आणि छठपूजेत दिसतात, असे काही अभ्यासक म्हणतात.'],
     ],
-    text: 'या सूक्तात २० ऋचा आहेत. इथे त्यांतल्या १२ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे.',
     more: [
       { label: 'दिनचर्या', path: '/living-knowledge/dinacharya/' },
       { label: 'रात्रिसूक्त', path: '/vedas/suktas/ratri-sukta/' },
@@ -434,12 +445,12 @@ export const USHA: Sukta = {
   },
   en: {
     title: 'Uṣas Sūkta',
-    source: 'Ṛgveda 1.113 (12 selected verses)',
+    source: 'Ṛgveda 1.113',
     gist: 'Dawn is new every day, and she is also very old. In this hymn Dawn and Night are two sisters who walk the same road. The poet remembers that those who saw earlier dawns are gone, and that others will come to see the later ones.',
     facts: [
       ['Seer', 'Kutsa Āṅgirasa, by tradition'],
       ['Deity', 'Uṣas, the dawn, and Night'],
-      ['Verses', '20 in all, of which 12 are given here'],
+      ['Verses', '20'],
       ['Metre', 'Triṣṭubh'],
     ],
     parts: [
@@ -456,12 +467,24 @@ export const USHA: Sukta = {
       ] },
       { head: 'Dawns before and dawns to come', meanings: [
         'She follows the path of the dawns that have gone, and she is the first of the endless dawns to come. As she shines she rouses the living, but she does not wake the dead.',
+        'O Dawn, you had the fire kindled, and you lit up the world with the light of the sun. You woke the people who were to worship. This was a very good deed that you did for the gods.',
         'How long will she stay between the dawns that have shone and the dawns that will shine? She moves with longing for the earlier ones and gladly goes to join the others.',
         'The people who saw the earlier dawns shining are gone. Now we are the ones who see her. And those who will see her in the future are on their way.',
+        'You drive hatred away and you guard the truth, for you were born of truth. You bring happiness, and you bring sweet words to people’s lips. You are blessed, and you bring worship to the gods. O best of dawns, shine here today.',
         'The goddess Dawn always shone in the past. She has shone today, and she will shine in the days to come. She does not grow old and does not die. She moves on by her own power.',
+      ] },
+      { head: 'The chariot with red horses', meanings: [
+        'She has shone at the edges of the sky with her bright ornaments. The goddess has thrown off the dark robe of night. Dawn comes in her fine chariot drawn by red horses, and she wakes everyone.',
+        'She brings the good things that people need and long for. As she brightens, she raises her shining banner. She is the last of the countless dawns that have gone, and the first of the dawns that will shine. Now Dawn has brightened.',
       ] },
       { head: 'Arise!', meanings: [
         'Arise! Life and breath have come to us. Darkness has gone, and light is coming. Dawn has cleared a path for the sun. We have reached the place where life grows longer.',
+      ] },
+      { head: 'The last prayer', meanings: [
+        'Praising the shining dawns, the singer weaves one word after another. O generous Dawn, shine today for the one who praises you. Give us a long life, with children.',
+        'For the person who makes offerings, the shining dawns bring cows and brave sons. When songs of praise rise like the wind, may the one who offers soma receive these dawns, who give horses.',
+        'You are the mother of the gods and the bright face of Aditi. You are the banner of the sacrifice. O great Dawn, shine on. Be pleased with our prayer and shine for us. O Dawn whom all desire, give us a good place among the people.',
+        'The dawns bring wonderful and blessed wealth to the one who worships and gives praise. May that wealth be ours. May Mitra, Varuṇa, Aditi, Sindhu, the earth and the sky grant this prayer.',
       ] },
     ],
     wheel: {
@@ -476,7 +499,7 @@ export const USHA: Sukta = {
     },
     says: [
       'Dawn comes every day, so we stop noticing her. The poet looks at her and thinks about time. Those who are gone will not see her again, and one day we too will go. That is why today’s dawn is precious.',
-      'The hymn does not end with death. It ends with “Arise, the darkness has gone.” Life is short, it says, so wake up and get to work.',
+      'The hymn does not stop at the thought of death. Verse 16 says, “Arise, the darkness has gone,” and the end is a prayer for long life and children. Life is short, it says, so wake up and get to work.',
     ],
     world: [
       ['Daily life', 'At dawn people let the cows out to graze, lit the fire for worship and set out on journeys. It was the most important hour of the day.'],
@@ -491,7 +514,6 @@ export const USHA: Sukta = {
     debate: [
       ['Why did the worship of Uṣas fade?', 'In later times the worship of Viṣṇu, Śiva and Devī grew, and the goddess of dawn fell behind. Some scholars see traces of her in stories of the sun’s wife and in the Chhath festival.'],
     ],
-    text: 'The hymn has 20 verses. This page gives 12 of them with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource.',
     more: [
       { label: 'Dinacaryā, the daily routine', path: '/living-knowledge/dinacharya/' },
       { label: 'Rātri Sūkta', path: '/vedas/suktas/ratri-sukta/' },
