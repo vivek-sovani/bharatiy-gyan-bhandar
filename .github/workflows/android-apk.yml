@@ -58,16 +58,22 @@ jobs:
             echo "::warning::ANDROID_APP_KEY is not set, so this APK will not install over an earlier one."
             exit 0
           fi
-          mkdir -p ~/.android
-          printf '%s' "$APP_KEY" | tr -d '[:space:]' | base64 -d > ~/.android/debug.keystore
-          keytool -list -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey
+          KEYSTORE="$RUNNER_TEMP/app-key.p12"
+          printf '%s' "$APP_KEY" | tr -d '[:space:]' | base64 -d > "$KEYSTORE"
+          keytool -list -keystore "$KEYSTORE" -storepass android -alias androiddebugkey
+          echo "ANDROID_APP_KEYSTORE=$KEYSTORE" >> "$GITHUB_ENV"
 
       - name: Build debug APK
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
 
-      - name: Show which key signed the APK
-        run: $ANDROID_HOME/build-tools/35.0.0/apksigner verify --print-certs android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Check which key signed the APK
+        run: |
+          $ANDROID_HOME/build-tools/35.0.0/apksigner verify --print-certs android/app/build/outputs/apk/debug/app-debug.apk | tee certs.txt
+          if [ -n "$ANDROID_APP_KEYSTORE" ]; then
+            want=$(keytool -exportcert -keystore "$ANDROID_APP_KEYSTORE" -storepass android -alias androiddebugkey | sha256sum | cut -d' ' -f1)
+            grep -q "$want" certs.txt || { echo "::error::The APK is not signed with ANDROID_APP_KEY."; exit 1; }
+          fi
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4

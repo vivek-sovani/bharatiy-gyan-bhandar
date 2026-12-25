@@ -24,6 +24,15 @@ android {
         }
     }
     signingConfigs {
+        // CI passes the fixed key for test versions. Without it, Gradle's own debug key is used.
+        debug {
+            if (System.getenv("ANDROID_APP_KEYSTORE")) {
+                storeFile file(System.getenv("ANDROID_APP_KEYSTORE"))
+                storePassword 'android'
+                keyAlias 'androiddebugkey'
+                keyPassword 'android'
+            }
+        }
         release {
             if (keystorePropsFile.exists()) {
                 storeFile rootProject.file(keystoreProps['storeFile'])
