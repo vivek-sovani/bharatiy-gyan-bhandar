@@ -6292,6 +6292,8 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .verse-list-title { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; }
 .verse-list-about { color: var(--ink-soft); }
 .verse-kind a { color: inherit; }
+.sukta-hear { margin: 0.3rem 0 0; }
+.sukta-hear a { display: inline-flex; align-items: center; min-height: 44px; color: var(--maroon); font-weight: 600; }
 .sukta-source { margin: 0.5rem 0 1.4rem; color: var(--ink-soft); }
 .sukta-facts { margin-top: 1.8rem; border-bottom: 1px solid var(--rule); }
 .verse-words.sukta-facts div { grid-template-columns: 6rem minmax(0, 1fr); }

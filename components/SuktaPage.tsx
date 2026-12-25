@@ -43,6 +43,7 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
       <p className="verse-kind"><Link href="/vedas/suktas/">{mr ? 'वेदातली सूक्ते' : 'Hymns of the Vedas'}</Link></p>
       <h1>{x.title}</h1>
       {!mr && <p className="verse-list-deva deva-only" lang="sa">{sukta.name}</p>}
+      {recordings && <p className="sukta-hear"><a href="#listen">{mr ? 'पठण ऐका' : 'Listen to the recitation'}</a></p>}
       <p className="sukta-source">{x.source}</p>
       <p className="verse-meaning">{x.gist}</p>
       <dl className="verse-words sukta-facts">
@@ -50,7 +51,6 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
       </dl>
       <nav className="sukta-jump" aria-label={mr ? 'या पानावर' : 'On this page'}>
         <a href="#read">{mr ? 'सूक्त वाचा' : 'Read the hymn'}</a>
-        {recordings && <a href="#listen">{mr ? 'पठण ऐका' : 'Listen'}</a>}
         <a href="#says">{mr ? 'ते काय सांगते?' : 'What it says'}</a>
         <a href="#world">{mr ? 'त्या काळातले जग' : 'The world around it'}</a>
         <a href="#debate">{mr ? 'प्रश्न आणि मतभेद' : 'Questions and debates'}</a>
