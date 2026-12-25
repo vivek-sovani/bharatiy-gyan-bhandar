@@ -7,9 +7,18 @@ const jpeg = (canvas: HTMLCanvasElement) => new Promise<Uint8Array>((done, fail)
   canvas.toBlob(async (b) => (b ? done(new Uint8Array(await b.arrayBuffer())) : fail(new Error('no picture'))), 'image/jpeg', 0.92);
 });
 
+// A phone's browser runs out of room when dozens of drawn pages stay open, so each is emptied once used.
+export const release = (canvas: HTMLCanvasElement) => { if (!canvas.isConnected) canvas.width = 0; };
+
 // A PDF can hold JPEG pictures as they are, so one picture a page needs no library.
-export async function picturesPdf(canvases: HTMLCanvasElement[], title: string): Promise<Blob> {
-  const pictures = await Promise.all(canvases.map(jpeg));
+export async function picturesPdf(pages: (() => HTMLCanvasElement)[], title: string): Promise<Blob> {
+  const pictures: { width: number; height: number; bytes: Uint8Array }[] = [];
+  for (const page of pages) {
+    const canvas = page();
+    const { width, height } = canvas;
+    pictures.push({ width, height, bytes: await jpeg(canvas) });
+    release(canvas);
+  }
   const parts: Uint8Array[] = [];
   const offsets: number[] = [];
   let size = 0;
@@ -20,16 +29,16 @@ export async function picturesPdf(canvases: HTMLCanvasElement[], title: string):
 
   add('%PDF-1.4\n', new Uint8Array([37, 226, 227, 207, 211, 10]));
   object(1, '<< /Type /Catalog /Pages 2 0 R >>');
-  object(2, `<< /Type /Pages /Count ${canvases.length} /Kids [${canvases.map((_, i) => `${4 + i * 3} 0 R`).join(' ')}] >>`);
+  object(2, `<< /Type /Pages /Count ${pictures.length} /Kids [${pictures.map((_, i) => `${4 + i * 3} 0 R`).join(' ')}] >>`);
   object(3, `<< /Title ${utf16(title)} >>`);
-  canvases.forEach((canvas, i) => {
+  pictures.forEach((picture, i) => {
     const id = 4 + i * 3;
     const w = 576;
-    const h = Math.round((w * canvas.height) / canvas.width);
+    const h = Math.round((w * picture.height) / picture.width);
     const paint = `q ${w} 0 0 ${h} 0 0 cm /P Do Q`;
     object(id, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${w} ${h}] /Resources << /XObject << /P ${id + 2} 0 R >> >> /Contents ${id + 1} 0 R >>`);
     object(id + 1, `<< /Length ${paint.length} >>\nstream\n${paint}\nendstream`);
-    object(id + 2, `<< /Type /XObject /Subtype /Image /Width ${canvas.width} /Height ${canvas.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${pictures[i].length} >>\nstream\n`, pictures[i], '\nendstream');
+    object(id + 2, `<< /Type /XObject /Subtype /Image /Width ${picture.width} /Height ${picture.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${picture.bytes.length} >>\nstream\n`, picture.bytes, '\nendstream');
   });
   const start = size;
   add(`xref\n0 ${offsets.length}\n0000000000 65535 f \n`, ...offsets.slice(1).map((o) => `${String(o).padStart(10, '0')} 00000 n \n`));

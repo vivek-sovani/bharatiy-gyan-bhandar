@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { useLanguage } from '@/lib/LanguageContext';
 import { canShareFile, canShareText, shareFiles, shareText } from '@/lib/share-file';
-import { picturesPdf } from '@/lib/pictures-pdf';
+import { picturesPdf, release } from '@/lib/pictures-pdf';
 import { SITE, address, fullMessage, shortText } from '@/lib/verse-message';
 import type { Card } from '@/lib/verse-cards';
 
@@ -155,7 +155,7 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
 // Chrome refuses to share more than ten files at once, and the card is one of them.
 const MOST = 9;
 
-function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): HTMLCanvasElement[] {
+function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): (() => HTMLCanvasElement)[] {
   const css = getComputedStyle(document.documentElement);
   const color = (name: string) => css.getPropertyValue(name).trim();
   const body = lang === 'mr' ? DEVA : `"Lora", ${DEVA}`;
@@ -165,13 +165,16 @@ function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: stri
   let size = 34;
   let pages = layText(probe, full, size, body, room, !!verse.path);
   while (pages.length > MOST && size > 24) pages = layText(probe, full, --size, body, room, !!verse.path);
-  for (let bigger = size + 1; bigger <= 42; bigger++) {
+  // Too long for one set even in the smallest letters: use an easy size and share it in parts.
+  const inParts = pages.length > MOST;
+  if (inParts) { size = 30; pages = layText(probe, full, size, body, room, !!verse.path); }
+  for (let bigger = size + 1; !inParts && bigger <= 42; bigger++) {
     const next = layText(probe, full, bigger, body, room, !!verse.path);
     if (next.length > pages.length) break;
     size = bigger;
     pages = next;
   }
-  return pages.map((rows, n) => {
+  return pages.map((rows, n) => () => {
     const canvas = document.createElement('canvas');
     canvas.width = W;
     canvas.height = H;
@@ -200,7 +203,7 @@ function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: stri
   });
 }
 
-async function textPages(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): Promise<HTMLCanvasElement[]> {
+async function textPages(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): Promise<(() => HTMLCanvasElement)[]> {
   await Promise.all([
     document.fonts.load(`40px ${DEVA}`, full + verse.deva.join('') + brand + '०१२३४५६७८९/·'),
     document.fonts.load(`40px ${LATIN}`, full + brand + SITE),
@@ -275,8 +278,15 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
       setTextFiles([]);
       const pages = await textPages(page.full, verse, lang, brand);
       if (!live) return;
-      const files = await Promise.all(pages.map((c, i) => toFile(c, `${verse.id}-${lang}-${i + 2}.png`)));
-      if (live && files.every((f) => f !== null)) setTextFiles(files);
+      const files: File[] = [];
+      for (const [i, page] of pages.entries()) {
+        const canvas = page();
+        const made = await toFile(canvas, `${verse.id}-${lang}-${String(i + 2).padStart(pages.length > MOST ? 2 : 1, '0')}.png`);
+        release(canvas);
+        if (!live || !made) return;
+        files.push(made);
+      }
+      setTextFiles(files);
     };
     paint();
     const watch = new MutationObserver(paint);
@@ -286,11 +296,15 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
 
   const caption = shortText(verse, lang, page);
 
-  const share = async (extra: File[]) => {
+  const sets = [textFiles.slice(0, MOST)];
+  for (let i = MOST; i < textFiles.length; i += MOST + 1) sets.push(textFiles.slice(i, i + MOST + 1));
+  const digits = (n: number) => n.toLocaleString(mr ? 'mr-IN-u-nu-deva' : 'en');
+
+  const share = async (extra: File[], first = true) => {
     if (!file) return;
     // WhatsApp drops the pictures when several come with text, so a set goes alone and the text waits on the clipboard.
     if (extra.length) copy('short');
-    try { await shareFiles([file, ...extra], extra.length ? undefined : caption); } catch { /* the reader closed the share sheet */ }
+    try { await shareFiles(first ? [file, ...extra] : extra, extra.length ? undefined : caption); } catch { /* the reader closed the share sheet */ }
   };
   const copy = async (which: 'short' | 'full') => {
     try {
@@ -318,7 +332,7 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     setPdf('busy');
     let made: File;
     try {
-      const blob = await picturesPdf([card, ...await textPages(page.full, verse, lang, brand)], x.title);
+      const blob = await picturesPdf([() => card, ...await textPages(page.full, verse, lang, brand)], x.title);
       made = new File([blob], `${verse.id}-${lang}.pdf`, { type: 'application/pdf' });
     } catch { setPdf('failed'); return; }
     setPdf(null);
@@ -338,8 +352,13 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
           : file && native
           ? <p>{mr ? 'चित्र शेअर करण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर शेअर करता येईल.' : 'Sharing the picture needs the newer version of the app. Until then you can share the text.'}</p>
           : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र शेअर करता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot share the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
+        {canShare && sets.length > 1 && <p>{mr ? `एका वेळी दहाच चित्रे शेअर करता येतात. म्हणून हा मजकूर ${digits(sets.length)} भागांत दिला आहे. सगळी चित्रे एकत्र हवी असतील, तर PDF वापरा.` : `Only ten pictures can be shared at a time, so the text comes in ${sets.length} parts. If you want all the pictures together, use the PDF.`}</p>}
         <div className="verse-share-actions">
-          {canShare && page && <button type="button" className="today-go" onClick={() => share(textFiles)} disabled={!textFiles.length}>{mr ? 'चित्ररूपी मजकूर' : 'Text as pictures'}</button>}
+          {canShare && page && sets.map((set, i) => (
+            <button key={i} type="button" className="today-go" onClick={() => share(set, i === 0)} disabled={!textFiles.length}>
+              {mr ? 'चित्ररूपी मजकूर' : 'Text as pictures'}{sets.length > 1 && (mr ? `: भाग ${digits(i + 1)}/${digits(sets.length)}` : `: part ${i + 1} of ${sets.length}`)}
+            </button>
+          ))}
           {canShare && <button type="button" className={page ? 'verse-mood' : 'today-go'} onClick={() => share([])}>{mr ? 'चित्र आणि थोडक्यात मजकूर' : 'Picture and short text'}</button>}
           {!native && !canShare && <button type="button" className="today-go" onClick={save} disabled={!file}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>}
           {page && file && (!native || canShare) && (

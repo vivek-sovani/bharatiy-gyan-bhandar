@@ -7,12 +7,12 @@ export const GANANAM: Sukta = {
   cardVerse: 0,
   mr: {
     title: 'गणानां त्वा गणपतिं हवामहे',
-    source: 'ऋग्वेद २.२३ (निवडक ऋचा)',
+    source: 'ऋग्वेद २.२३',
     gist: 'पूजा, लग्न किंवा होम सुरू करताना गणपतीसाठी हीच ऋचा म्हणतात. ऋग्वेदात ती ब्रह्मणस्पती या देवाची आहे. तो प्रार्थनेचा स्वामी आहे, आणि त्याला ‘गणपती’ म्हटले आहे. हे सूक्त मार्गदर्शन आणि रक्षण मागते.',
     facts: [
       ['ऋषी', 'गृत्समद'],
       ['देवता', 'ब्रह्मणस्पती, म्हणजेच बृहस्पती'],
-      ['ऋचा', 'सूक्तात १९, इथे निवडक ७'],
+      ['ऋचा', '१९'],
       ['छंद', 'जगती, पंधरावी आणि एकोणिसावी ऋचा त्रिष्टुभ्'],
       ['कधी म्हणतात', 'शुभकार्याच्या सुरुवातीला, गणपतीच्या पूजेत'],
     ],
@@ -20,14 +20,36 @@ export const GANANAM: Sukta = {
       { head: 'आवाहन', meanings: [
         'तू गणांचा अधिपती आहेस. आम्ही तुला बोलावतो. तू कवींमधला श्रेष्ठ कवी आहेस आणि तुझी कीर्ती सर्वांत मोठी आहे. हे ब्रह्मणस्पते, तू प्रार्थनांचा श्रेष्ठ राजा आहेस. आमची हाक ऐक, आमच्या रक्षणासाठी ये आणि इथे आसनावर बस.',
       ] },
+      { head: 'अंधार दूर करणारा', meanings: [
+        'ज्ञानी बृहस्पते, शहाण्या देवांनाही यज्ञातला त्यांचा वाटा तुझ्यामुळेच मिळाला. मोठा सूर्य आपल्या तेजाने पहाटेची किरणे निर्माण करतो, तशा सगळ्या प्रार्थना तू निर्माण करतोस.',
+        'बृहस्पते, निंदा करणाऱ्यांना आणि अंधाराला दूर सारून तू सत्याच्या तेजस्वी रथावर चढतोस. तो रथ शत्रूंना धाक दाखवतो, दुष्ट शक्तींचा नाश करतो, गायींचा कोंडवाडा फोडतो आणि प्रकाश शोधून काढतो.',
+      ] },
       { head: 'वाट दाखवणारा', meanings: [
         'तू लोकांना चांगल्या मार्गाने नेतोस आणि त्यांचे रक्षण करतोस. जो तुला अर्पण करतो, त्याला संकट गाठत नाही. जो प्रार्थनेचा द्वेष करतो, त्याला तू शिक्षा करतोस आणि त्याचा राग मोडतोस. बृहस्पते, हा तुझा मोठेपणा आहे.',
         'ब्रह्मणस्पते, ज्याचा तू रक्षक असतोस, त्याला कुठूनही संकट किंवा वाईट गाठत नाही. शत्रू त्याला हरवू शकत नाहीत आणि दुटप्पी माणसेही त्याचे काही बिघडवू शकत नाहीत. सगळ्या घातक गोष्टी तू त्याच्यापासून दूर करतोस.',
         'तू आमचा राखणदार आहेस. तू वाट तयार करतोस आणि दूरवर पाहतोस. तुझा नियम पाळत आम्ही विचारपूर्वक तुझी स्तुती करतो. जो आमच्यासाठी सापळा रचतो, त्याचे वाईट कृत्य त्याच्यावरच उलटो.',
         'आम्ही काही चूक केलेली नसताना जो उद्धट माणूस लांडग्यासारखा आम्हाला त्रास देतो, त्याला आमच्या वाटेतून दूर कर. देवांच्या पूजेसाठी आमची वाट सोपी कर.',
       ] },
-      { head: 'शेवटची मागणी', meanings: [
+      { head: 'आमची बाजू घे', meanings: [
+        'तू आमच्या शरीरांचे रक्षण करतोस, आमची बाजू मांडतोस आणि आमच्यावर माया करतोस. रक्षणकर्त्या, आम्ही तुला बोलावतो. बृहस्पते, देवांची निंदा करणाऱ्यांना खाली पाड. वाईट वागणाऱ्यांना सर्वोच्च सुख मिळू नये.',
+        'ब्रह्मणस्पते, तू आमची चांगली वाढ करतोस. तुझ्यामुळे आम्हाला माणसांना हवेसे वाटणारे धन मिळो. जवळचे किंवा दूरचे जे शत्रू आमच्यावर चालून येतात, त्या वाईट कर्म करणाऱ्यांना चिरडून टाक.',
+        'बृहस्पते, तू भरभरून देणारा सोबती आहेस. तुझ्यामुळे आम्हाला उत्तम बळ मिळो. आमचे वाईट चिंतणारा आणि आम्हाला फसवू पाहणारा माणूस आमच्यावर सत्ता गाजवू नये. आम्ही चांगले बोलत आणि चांगला विचार करत पुढे जाऊ.',
+        'ब्रह्मणस्पते, तू कोणापुढे नमत नाहीस. तू बलवान आहेस आणि हाक आली की युद्धात धावून जातोस. तू शत्रूला होरपळून काढतोस आणि लढायांत जिंकतोस. तू खरा आहेस आणि ऋणातून सोडवतोस. आपल्या ताकदीचा गर्व असलेल्या उग्र माणसालाही तू ताळ्यावर आणतोस.',
+      ] },
+      { head: 'वाईट हेतूंपासून वाचव', meanings: [
+        'जो देवाला न मानणाऱ्या मनाने आम्हाला इजा करू पाहतो आणि स्वतःला फार मोठा समजून आम्हाला मारू पाहतो, त्याचे शस्त्र आमच्यापर्यंत पोहोचू नये. बृहस्पते, त्या उद्धट आणि वाईट माणसाचा राग आम्ही निष्फळ करू.',
+        'लढायांत बृहस्पतीला बोलवावे आणि नमस्कार करून त्याच्याजवळ जावे. तो स्पर्धांत पुढे जातो आणि एकामागून एक धन मिळवून देतो. आम्हाला इजा करू पाहणाऱ्या शत्रूंचे सगळे हल्ले त्याने रथ मोडावेत तसे मोडून काढले आहेत.',
+        'तुझे सामर्थ्य डोळ्यांसमोर दिसत असूनही ज्यांनी तुझी निंदा केली, त्या दुष्ट शक्तींना तुझ्या सर्वांत तीव्र ज्वाळेने जाळून टाक. बृहस्पते, स्तुती करण्यासारखे तुझे जे सामर्थ्य आहे ते दाखव आणि निंदा करणाऱ्यांना पळवून लाव.',
+      ] },
+      { head: 'धन दे आणि चोरांपासून राख', meanings: [
         'सत्यातून जन्मलेल्या बृहस्पते, जे धन श्रेष्ठ माणसालाही मोलाचे वाटते, जे लोकांमध्ये तेजाने आणि कर्तृत्वाने उठून दिसते आणि सामर्थ्याने चमकते, ते अद्भुत धन आम्हाला दे.',
+        'चोरांच्या ताब्यात आम्हाला देऊ नको. ते कपटातच रमतात आणि दुसऱ्यांच्या अन्नावर डोळा ठेवतात. देवांना सोडून द्यायचा विचार त्यांच्या मनात असतो. बृहस्पते, सामगानापलीकडे काय आहे, हे त्यांना कळत नाही.',
+      ] },
+      { head: 'गायी आणि पाणी मोकळे झाले', meanings: [
+        'सगळ्या जगांतून आणि प्रत्येक सामगानातून कवी त्वष्ट्याने तुला जन्म दिला. ब्रह्मणस्पती ऋणांचा हिशेब ठेवतो आणि ऋण फेडून घेतो. जो मोठे सत्य सांभाळतो, त्याच्यासाठी तो कपटाचा नाश करतो.',
+        'अंगिरसा, तू गायींचा कोंडवाडा उघडलास, तेव्हा तुझा गौरव करण्यासाठी पर्वताने वाट दिली. बृहस्पते, इंद्राला सोबत घेऊन तू अंधाराने वेढलेला पाण्याचा प्रवाह मोकळा केलास.',
+      ] },
+      { head: 'शेवटची मागणी', meanings: [
         'ब्रह्मणस्पते, या सूक्ताला दिशा देणारा तूच आहेस. ते लक्षात घे आणि आमच्या मुलाबाळांना बळ दे. देव ज्याचे रक्षण करतात, ते सगळे मंगल असते. चांगल्या वीर पुत्रांसह आम्ही सभेत मोठ्याने तुझी स्तुती करू.',
       ] },
     ],
@@ -48,7 +70,7 @@ export const GANANAM: Sukta = {
     world: [
       ['समाज', 'गणांमध्ये राहणाऱ्या लोकांना नेता हवा असे. गणपती हा शब्द आधी अशा नेत्यासाठी होता. तो देवाचे खास नाव नंतर झाला.'],
       ['पुरोहितांचे स्थान', 'ब्रह्मणस्पती हा देवांचा पुरोहित आहे. त्याच्या सूक्तांतून, राजाइतकेच महत्त्व मंत्र जाणणाऱ्याला होते, हे दिसते.'],
-      ['अर्थव्यवस्था', 'याच सूक्तातल्या एका ऋचेत (२.२३.१८) त्याने गायींना डोंगरातून मोकळे केले, असे म्हटले आहे. गायी म्हणजे संपत्ती होती आणि त्या चोरल्या जाण्याची भीती असे.'],
+      ['अर्थव्यवस्था', 'याच सूक्तातल्या अठराव्या ऋचेत त्याने गायींना डोंगरातून मोकळे केले, असे म्हटले आहे. गायी म्हणजे संपत्ती होती आणि त्या चोरल्या जाण्याची भीती असे.'],
       ['देवतेचा बदल', 'हत्तीचे तोंड असलेल्या गणपतीच्या मूर्ती गुप्तकाळापासून स्पष्ट दिसतात. त्यानंतर ही जुनी ऋचा त्याच्या पूजेसाठी वापरली जाऊ लागली.'],
     ],
     use: [
@@ -59,7 +81,7 @@ export const GANANAM: Sukta = {
       ['या ऋचेतला गणपती म्हणजे आपला गणपती का?', 'मूळ सूक्तात हत्तीचे तोंड, मोदक किंवा उंदीर यांचा उल्लेख नाही. इथे गणपती हे ब्रह्मणस्पतीचे विशेषण आहे. परंपरेने मात्र दोघांना एक मानले. ज्ञान, वाणी आणि कामाची चांगली सुरुवात या गोष्टी दोघांशीही जोडल्या आहेत.'],
       ['यजुर्वेदात अशीच ऋचा आहे का?', 'शुक्ल यजुर्वेदात (२३.१९) ‘गणानां त्वा गणपतिं हवामहे प्रियाणां त्वा प्रियपतिं हवामहे’ असा मंत्र आहे. सुरुवातीचे शब्द सारखे असले तरी तो वेगळा मंत्र आहे आणि तो अश्वमेध यज्ञात येतो.'],
     ],
-    text: 'सूक्तातल्या १९ ऋचांपैकी १, ४, ५, ६, ७, १५ आणि १९ या ऋचा इथे घेतल्या आहेत. पूजेत बहुतेक वेळा फक्त पहिली ऋचा म्हणतात. पाठ ऋग्वेदाच्या शाकल परंपरेचा आहे आणि विकिस्रोतावरून घेतला आहे. स्वरचिन्हे दिलेली नाहीत.',
+    text: 'इथे सूक्तातल्या सगळ्या १९ ऋचा दिल्या आहेत. पूजेत बहुतेक वेळा फक्त पहिली ऋचा म्हणतात. सोळाव्या ऋचेचा शेवट अवघड आहे आणि अभ्यासक त्याचा अर्थ वेगवेगळा लावतात. पाठ ऋग्वेदाच्या शाकल परंपरेचा आहे आणि विकिस्रोतावरून घेतला आहे. स्वरचिन्हे दिलेली नाहीत.',
     more: [
       { label: 'गणपती अथर्वशीर्ष', path: '/vedas/suktas/ganapati-atharvashirsha/' },
       { label: 'श्रीरुद्र', path: '/vedas/suktas/shri-rudra/' },
@@ -68,12 +90,12 @@ export const GANANAM: Sukta = {
   },
   en: {
     title: 'Gaṇānāṁ Tvā Gaṇapatim',
-    source: 'Ṛgveda 2.23 (selected verses)',
+    source: 'Ṛgveda 2.23',
     gist: 'This verse is said for Gaṇapati when a pūjā, a wedding or a fire offering begins. In the Ṛgveda it is addressed to Brahmaṇaspati, the lord of prayer, who is called “gaṇapati” here. The hymn asks for guidance and protection.',
     facts: [
       ['Seer', 'Gṛtsamada'],
       ['Deity', 'Brahmaṇaspati, who is also Bṛhaspati'],
-      ['Verses', '19 in the hymn, 7 chosen here'],
+      ['Verses', '19'],
       ['Metre', 'Jagatī, with verses 15 and 19 in triṣṭubh'],
       ['When it is said', 'At the start of auspicious work and in the worship of Gaṇapati'],
     ],
@@ -81,14 +103,36 @@ export const GANANAM: Sukta = {
       { head: 'The call', meanings: [
         'You are the lord of the hosts, and we call you. You are the wisest of the wise, and your fame is the highest. O Brahmaṇaspati, you are the foremost king of prayers. Hear us, come with your help and take your seat here.',
       ] },
+      { head: 'The one who drives away the dark', meanings: [
+        'O wise Bṛhaspati, even the far-seeing gods received their share of the sacrifice through you. As the great sun gives birth to the rays of dawn with his light, so you give birth to all prayers.',
+        'O Bṛhaspati, you drive away those who mock and you drive away the darkness, and then you mount the shining chariot of truth. That chariot frightens enemies, kills evil powers, breaks open the cattle pen and finds the light.',
+      ] },
       { head: 'The one who shows the way', meanings: [
         'You lead people along good paths and protect them. Trouble does not reach the one who makes offerings to you. You punish the one who hates prayer, and you break his anger. O Bṛhaspati, this is your greatness.',
         'O Brahmaṇaspati, no trouble or harm from anywhere reaches the one whom you guard well. Enemies do not overcome him, nor do people with two faces. You drive all that is harmful away from him.',
         'You are our guardian. You make the path and you see far. Following your law, we praise you with our thoughts. If someone sets a trap for us, may his own evil destroy him.',
         'If an arrogant man, like a wolf, troubles us when we have done no wrong, turn him away from our path. Make our way easy, so that we may worship the gods.',
       ] },
-      { head: 'The last request', meanings: [
+      { head: 'Take our side', meanings: [
+        'You protect our bodies, you speak for us, and you care for us. O protector, we call you. O Bṛhaspati, strike down those who mock the gods. May those who do evil never reach the highest happiness.',
+        'O Brahmaṇaspati, you make us grow well. Through you may we win the wealth that people long for. Crush the enemies, near or far, who come against us and whose deeds are evil.',
+        'O Bṛhaspati, you are a companion who gives freely. Through you may we win the best strength. May no one who wishes us ill and tries to deceive us rule over us. Speaking well and thinking well, may we go forward.',
+        'O Brahmaṇaspati, you never yield. You are strong, and you go to battle when you are called. You scorch the enemy and win the fight. You are true, and you free us from debt. You tame even the fierce man who is proud of his strength.',
+      ] },
+      { head: 'Save us from evil intentions', meanings: [
+        'Someone with a godless mind wants to harm us. He thinks himself mighty and wants to kill us. O Bṛhaspati, may his weapon not reach us. May we bring to nothing the anger of that arrogant and wicked man.',
+        'Bṛhaspati should be called in battle and approached with a bow. He goes ahead in contests and wins one treasure after another. He has broken all the attacks of enemies who want to harm us, as one breaks chariots.',
+        'Some evil powers mocked you, although your strength was plain to see. Burn them with your hottest flame. O Bṛhaspati, show that power of yours which deserves praise, and scatter those who mock.',
+      ] },
+      { head: 'Give us wealth and keep us from thieves', meanings: [
         'O Bṛhaspati, born of truth, give us that wonderful wealth which even a noble man would value, which shines among people with light and ability, and which glows with strength.',
+        'Do not give us over to thieves. They delight in deceit and are greedy for the food of others. In their hearts they mean to abandon the gods. O Bṛhaspati, they do not know what lies beyond the sacred chant.',
+      ] },
+      { head: 'The cows and the waters set free', meanings: [
+        'The wise Tvaṣṭṛ gave birth to you out of all the worlds and out of every sacred chant. Brahmaṇaspati keeps account of debts and sees that they are paid. He destroys deceit for the one who upholds the great truth.',
+        'O Aṅgiras, when you opened the cattle pen, the mountain made way for your glory. O Bṛhaspati, with Indra beside you, you set free the flood of water that was shut in by darkness.',
+      ] },
+      { head: 'The last request', meanings: [
         'O Brahmaṇaspati, you are the guide of this hymn. Take note of it, and give strength to our children. All that the gods protect is blessed. With good and brave sons, may we praise you aloud in the assembly.',
       ] },
     ],
@@ -109,7 +153,7 @@ export const GANANAM: Sukta = {
     world: [
       ['Society', 'People who lived in groups needed a leader. The word gaṇapati was first used for such a leader. Only later did it become the special name of a god.'],
       ['The place of priests', 'Brahmaṇaspati is the priest of the gods. His hymns show that one who knew the mantras was as important as a king.'],
-      ['Economy', 'Another verse of this hymn (2.23.18) says that he set the cows free from the mountain. Cows were wealth, and people feared that they would be stolen.'],
+      ['Economy', 'Verse 18 of this hymn says that he set the cows free from the mountain. Cows were wealth, and people feared that they would be stolen.'],
       ['How the deity changed', 'Clear images of the elephant-headed Gaṇapati are found from the Gupta age onwards. After that, this old verse came to be used in his worship.'],
     ],
     use: [
@@ -120,7 +164,7 @@ export const GANANAM: Sukta = {
       ['Is the Gaṇapati of this verse the Gaṇapati we know?', 'The original hymn does not mention an elephant’s head, modakas or a mouse. Here “gaṇapati” describes Brahmaṇaspati. But tradition came to see them as one. Knowledge, speech and a good beginning belong to both.'],
       ['Is there a similar mantra in the Yajurveda?', 'The Śukla Yajurveda (23.19) has “gaṇānāṁ tvā gaṇapatiṁ havāmahe priyāṇāṁ tvā priyapatiṁ havāmahe”. The first words are the same, but it is a different mantra, used in the horse sacrifice.'],
     ],
-    text: 'Of the 19 verses we have chosen 1, 4, 5, 6, 7, 15 and 19. In worship, usually only the first is said. The text is that of the Śākala school of the Ṛgveda, taken from Wikisource, without accent marks.',
+    text: 'All 19 verses of the hymn are given here. In worship, usually only the first is said. The end of verse 16 is difficult, and scholars explain it in different ways. The text is that of the Śākala school of the Ṛgveda, taken from Wikisource, without accent marks.',
     more: [
       { label: 'Gaṇapati Atharvaśīrṣa', path: '/vedas/suktas/ganapati-atharvashirsha/' },
       { label: 'Śrī Rudram', path: '/vedas/suktas/shri-rudra/' },
