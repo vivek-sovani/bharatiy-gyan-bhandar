@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import { transliterate } from '@/lib/transliterate';
 import type { Sukta } from '@/lib/suktas';
+import { LISTEN } from '@/lib/suktas/listen';
 import { suktaCard } from '@/lib/verse-message';
 import VerseCard from './VerseCard';
 import VerseWheel from './VerseWheel';
@@ -13,6 +14,7 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
   const { lang } = useLanguage();
   const mr = lang === 'mr';
   const x = sukta[lang];
+  const recordings = LISTEN[sukta.id];
   const digits = (n: number) => n.toLocaleString(mr ? 'mr-IN-u-nu-deva' : 'en');
   const pairs = (list: [string, string][]) => list.map(([head, text]) => (
     <div key={head} className="sukta-point"><h3>{head}</h3><p>{text}</p></div>
@@ -48,6 +50,7 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
       </dl>
       <nav className="sukta-jump" aria-label={mr ? 'या पानावर' : 'On this page'}>
         <a href="#read">{mr ? 'सूक्त वाचा' : 'Read the hymn'}</a>
+        {recordings && <a href="#listen">{mr ? 'पठण ऐका' : 'Listen'}</a>}
         <a href="#says">{mr ? 'ते काय सांगते?' : 'What it says'}</a>
         <a href="#world">{mr ? 'त्या काळातले जग' : 'The world around it'}</a>
         <a href="#debate">{mr ? 'प्रश्न आणि मतभेद' : 'Questions and debates'}</a>
@@ -74,6 +77,24 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
         ))}
         {around(sukta.after, x.after)}
       </section>
+
+      {recordings && (
+        <section id="listen">
+          <h2>{mr ? 'पठण ऐका' : 'Listen to the recitation'}</h2>
+          <p>{mr
+            ? 'खालची पठणे वैदिक परंपरेत शिकलेल्या पठणकर्त्यांची आहेत. दुवा उघडला, की ती YouTube किंवा Spotify वर ऐकता येतात. शाखेप्रमाणे उच्चार आणि काही शब्द इथल्या पाठापेक्षा थोडे वेगळे असू शकतात.'
+            : 'These recitations are by reciters of the Vedic tradition. The links open on YouTube or Spotify. The pronunciation and a few words may differ a little from the text on this page, depending on the school.'}</p>
+          <ul className="sukta-listen">
+            {recordings.map((r) => (
+              <li key={r.url}>
+                <a href={r.url} target="_blank" rel="noopener noreferrer">{r.who[lang]}</a>
+                <span>{r.url.includes('spotify') ? 'Spotify' : 'YouTube'}, {mr ? `सुमारे ${digits(r.minutes)} ${r.minutes === 1 ? 'मिनिट' : 'मिनिटे'}` : `about ${r.minutes} ${r.minutes === 1 ? 'minute' : 'minutes'}`}</span>
+                {r.note && <p>{r.note[lang]}</p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="verse-picture"><VerseWheel key={lang} wheel={x.wheel} name={x.title} /></section>
 
