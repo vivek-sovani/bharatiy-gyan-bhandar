@@ -60,7 +60,6 @@ export const DEVI: Sukta = {
       ['वाक् आंभृणी खरोखर होती का?', 'अनुक्रमणी या जुन्या यादीत तिचे नाव ऋषी म्हणून दिले आहे. काही अभ्यासक तिला खरी कवयित्री मानतात. काहींच्या मते, सूक्तात वाणी बोलते म्हणून तिचेच नाव पुढे ऋषी म्हणून लिहिले गेले. याचे नक्की उत्तर नाही.'],
       ['या सूक्तात ‘मी’ म्हणजे कोण?', 'सूक्तात ‘वाक्’ हा शब्द थेट येत नाही. तरीही परंपरा आणि बहुतेक अभ्यासक ती वाणी आहे, असे मानतात. सायणांच्या मते परब्रह्माशी एकरूप झालेली ऋषिकन्या इथे बोलते.'],
     ],
-    today: 'आज एखाद्याला उत्तर देण्यापूर्वी आपले शब्द एकदा मनात ऐका. ते मदत करतील की दुखावतील, हे पाहा.',
     more: [
       { label: 'सरस्वतीसूक्त', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'खरे बोला, पण गोड बोला', path: '/verses/speak-truth-speak-kindly/' },
@@ -121,7 +120,6 @@ export const DEVI: Sukta = {
       ['Was Vāk Āmbhṛṇī a real person?', 'The old index of the Ṛgveda, the Anukramaṇī, names her as the seer. Some scholars accept her as a real poet. Others think that because Speech is speaking, her name was later written down as the seer. There is no certain answer.'],
       ['Who is the “I” of the hymn?', 'The word vāk does not appear in the hymn itself. Tradition and most scholars still take the speaker to be Speech. Sāyaṇa says that the seer’s daughter speaks here as one with the supreme reality.'],
     ],
-    today: 'Before you answer someone today, hear your words once in your mind. See whether they will help or hurt.',
     more: [
       { label: 'Sarasvatī Sūkta', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'Speak the truth, speak kindly', path: '/verses/speak-truth-speak-kindly/' },
@@ -187,7 +185,6 @@ export const RATRI: Sukta = {
     debate: [
       ['रात्र अंधार कसा दूर करते?', 'दुसऱ्या ऋचेत रात्र प्रकाशाने अंधार दूर करते, असे म्हटले आहे. इथे ताऱ्यांनी भरलेली रात्र म्हणजे देवी आहे, आणि काळाकुट्ट अंधार वेगळा आहे. म्हणूनच त्या देवीकडे अंधारापासून रक्षण मागता येते.'],
     ],
-    today: 'आज झोपण्याआधी दोन मिनिटे दिवे बंद करून आकाश पाहा. किती तारे दिसतात ते मोजा.',
     more: [
       { label: 'उषासूक्त', path: '/vedas/suktas/usha-sukta/' },
       { label: 'योगनिद्रा', path: '/living-knowledge/yoga-nidra/' },
@@ -247,7 +244,6 @@ export const RATRI: Sukta = {
     debate: [
       ['How can night drive away darkness?', 'Verse 2 says that Night drives away darkness with light. Here the starry night is the goddess, and pitch darkness is something else. That is why people can ask her to protect them from the dark.'],
     ],
-    today: 'Before you sleep tonight, switch off the lights for two minutes and look at the sky. Count how many stars you can see.',
     more: [
       { label: 'Uṣas Sūkta', path: '/vedas/suktas/usha-sukta/' },
       { label: 'Yoga nidrā', path: '/living-knowledge/yoga-nidra/' },
@@ -321,7 +317,6 @@ export const SARASWATI: Sukta = {
     debate: [
       ['सरस्वती नदी कुठे गेली?', 'ऋग्वेदाच्या जुन्या भागात ती मोठी नदी आहे. पुढच्या ब्राह्मण ग्रंथांत ती वाळवंटात लुप्त होते, असे सांगितले आहे. म्हणजे नदी आटत गेली, याची आठवण परंपरेतही आहे. प्रयागला ती जमिनीखालून येते, ही नंतरची श्रद्धा आहे.'],
     ],
-    today: 'आज मुलांबरोबर किंवा मित्रांबरोबर एखाद्या पुस्तकाचे एक पान मोठ्याने वाचा.',
     more: [
       { label: 'नदीसूक्त', path: '/vedas/suktas/nadi-sukta/' },
       { label: 'देवीसूक्त', path: '/vedas/suktas/devi-sukta/' },
@@ -389,7 +384,6 @@ export const SARASWATI: Sukta = {
     debate: [
       ['Where did the river Sarasvatī go?', 'In the old part of the Ṛgveda she is a great river. Later Brāhmaṇa texts say that she disappears in the desert. So the tradition itself remembers that the river dried up. The belief that she comes underground to Prayag is a later one.'],
     ],
-    today: 'Read one page of a book aloud today, with children or with friends.',
     more: [
       { label: 'Nadī Sūkta', path: '/vedas/suktas/nadi-sukta/' },
       { label: 'Devī Sūkta', path: '/vedas/suktas/devi-sukta/' },
@@ -455,7 +449,6 @@ export const DURGA: Sukta = {
       ['दुसरा मंत्र नंतरचा आहे का?', 'पहिला मंत्र ऋग्वेदातला आहे. दुर्गेचा मंत्र त्या संहितेत नाही. महानारायण उपनिषद हा तैत्तिरीय आरण्यकाचा शेवटचा, नंतर जोडलेला भाग मानला जातो. त्याचा नक्की काळ माहीत नाही.'],
     ],
     text: 'पाठ संस्कृत विकिस्रोतावरच्या तैत्तिरीय आरण्यकातून (६.२) घेतला आहे. तिथे दक्षिणेकडच्या पद्धतीने शब्द जोडून लिहिले आहेत. इथे ते नेहमीच्या वाचण्याजोग्या रूपात लिहिले आहेत. पहिल्या मंत्रात ‘नि दहाति’ असा ऋग्वेदातला पाठ घेतला आहे. आंध्र पाठात ‘गोभिर्जुष्टम्’ हा सातवा मंत्र आणि त्यानंतर दुर्गा गायत्रीही म्हणतात.',
-    today: 'आज कठीण काळातून जाणाऱ्या एका व्यक्तीला फोन करा आणि ‘मी सोबत आहे’ असे सांगा.',
     more: [
       { label: 'देवीसूक्त', path: '/vedas/suktas/devi-sukta/' },
       { label: 'श्रीसूक्त', path: '/vedas/suktas/shri-sukta/' },
@@ -515,7 +508,6 @@ export const DURGA: Sukta = {
       ['Is the second mantra later?', 'The first mantra is from the Ṛgveda. The mantra to Durgā is not in that collection. The Mahānārāyaṇa Upaniṣad is thought to be the last part of the Taittirīya Āraṇyaka, added later. Its exact date is not known.'],
     ],
     text: 'The text is taken from the Taittirīya Āraṇyaka (6.2) on Sanskrit Wikisource. That edition joins words in the southern way, and here they are written in the usual readable form. In the first mantra we give the Ṛgveda’s reading, “ni dahāti”. The Andhra version adds a seventh mantra, “gobhir juṣṭam”, followed by the Durgā Gāyatrī.',
-    today: 'Call one person who is going through a hard time today and say, “I am with you.”',
     more: [
       { label: 'Devī Sūkta', path: '/vedas/suktas/devi-sukta/' },
       { label: 'Śrī Sūkta', path: '/vedas/suktas/shri-sukta/' },
@@ -576,7 +568,6 @@ export const MEDHA: Sukta = {
       ['हे सूक्त म्हटल्याने स्मरणशक्ती वाढते का?', 'एवढ्यानेच ती वाढते, असा पुरावा नाही. पण शांत बसणे, मन लावणे आणि रोज काही पाठ करणे या सवयी अभ्यासाला मदत करतात. हे सूक्त त्या सवयींचा भाग होते.'],
     ],
     text: 'पाठ संस्कृत विकिस्रोतावरच्या तैत्तिरीय आरण्यकातून (६.३९ ते ६.४२) घेतला आहे. जोडून लिहिलेले शब्द नेहमीच्या रूपात लिहिले आहेत. पहिल्या मंत्रात विकिस्रोतावर ‘जुषमाणा दुरुक्तान्’ आहे. इथे नेहमी म्हटला जाणारा ‘नुदमाना दुरुक्तान्’, म्हणजे ‘वाईट बोलणे दूर करणारी’, हा पाठ घेतला आहे. म्हणताना यापुढे इतर मंत्रही जोडतात.',
-    today: 'आज तुम्हाला आवडलेली एक ओळ किंवा श्लोक पाठ करा, आणि उद्या सकाळी तो न पाहता म्हणून पाहा.',
     more: [
       { label: 'सरस्वतीसूक्त', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'आपण मिळून शिकूया', path: '/verses/let-us-learn-together/' },
@@ -631,7 +622,6 @@ export const MEDHA: Sukta = {
       ['Does reciting it improve memory?', 'There is no evidence that recitation alone does so. But sitting quietly, paying attention and learning something by heart each day are habits that help study. The hymn was part of those habits.'],
     ],
     text: 'The text is taken from the Taittirīya Āraṇyaka (6.39 to 6.42) on Sanskrit Wikisource, with joined words written in their usual form. In the first mantra that edition has “juṣamāṇā duruktān”. We give the reading that is usually recited, “nudamānā duruktān”, which means “driving away bad speech”. Other mantras are often added after these when the hymn is recited.',
-    today: 'Learn by heart one line or verse that you like today, and try to say it tomorrow morning without looking.',
     more: [
       { label: 'Sarasvatī Sūkta', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'Let us learn together', path: '/verses/let-us-learn-together/' },

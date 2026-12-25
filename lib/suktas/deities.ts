@@ -60,7 +60,6 @@ export const AGNI: Sukta = {
     debate: [
       ['सर्वांत आधी रचलेले सूक्त हेच आहे का?', 'नाही. ते ऋग्वेदात पहिले ठेवले आहे, पण सर्वांत जुने नाही. दुसऱ्या ते सातव्या मंडळांतली बरीच सूक्ते त्याहून जुनी मानली जातात. संग्रह करताना अग्नीच्या सूक्ताला सुरुवातीचा मान दिला.'],
     ],
-    today: 'आज संध्याकाळी घरात दिवा लावताना एक मिनिट शांत बसा. शक्य असेल तर घरातल्या सगळ्यांनी मिळून तो लावा.',
     more: [
       { label: 'चार वेद', path: '/vedas/' },
       { label: 'यज्ञ म्हणजे काय?', path: '/?open=yajna#concepts' },
@@ -121,7 +120,6 @@ export const AGNI: Sukta = {
     debate: [
       ['Is this the oldest hymn of the Ṛgveda?', 'No. It is placed first, but it is not the oldest. Many hymns in books 2 to 7 are thought to be older. When the collection was arranged, a hymn to Agni was given the first place.'],
     ],
-    today: 'When you light a lamp at home this evening, sit quietly for a minute. If you can, light it together with everyone in the house.',
     more: [
       { label: 'The four Vedas', path: '/vedas/' },
       { label: 'What is yajña?', path: '/?open=yajna#concepts' },
@@ -184,7 +182,6 @@ export const GAYATRI: Sukta = {
       ['तो म्हटल्याने बुद्धी वाढते का?', 'मंत्र ही प्रार्थना आहे. तो शांतपणे आणि लक्ष देऊन म्हटल्याने मन स्थिर व्हायला मदत होऊ शकते, असे काही छोटे अभ्यास सांगतात. पण तो म्हणताच बुद्धी वाढते, असा पक्का पुरावा नाही.'],
     ],
     text: 'गायत्री मंत्र म्हणजे ऋग्वेदाच्या तिसऱ्या मंडळातल्या ६२ व्या सूक्तातली दहावी ऋचा. तिच्यापुढच्या दोन ऋचाही त्याच सविता देवाच्या आहेत, म्हणून त्याही इथे दिल्या आहेत. पाठ संस्कृत विकिस्रोतावरून घेतला आहे. पहिल्या ओळीत आठऐवजी सात अक्षरे आहेत, म्हणून म्हणताना ‘वरेण्यं’ हा शब्द ‘वरेणियं’ असा म्हणण्याची परंपरा काही ठिकाणी आहे.',
-    today: 'आज एखादे काम सुरू करण्यापूर्वी एक मिनिट थांबा आणि ‘माझे विचार योग्य दिशेने जावेत’ असे मनात म्हणा.',
     more: [
       { label: 'मला प्रकाशाकडे ने', path: '/verses/lead-me-to-light/' },
       { label: 'सूर्यसूक्त', path: '/vedas/suktas/surya-sukta/' },
@@ -241,7 +238,6 @@ export const GAYATRI: Sukta = {
       ['Does it make a person more intelligent?', 'The mantra is a prayer. Some small studies suggest that reciting it calmly and with attention may help to steady the mind. There is no firm evidence that it raises intelligence.'],
     ],
     text: 'The Gāyatrī Mantra is the tenth verse of hymn 62 in the third book of the Ṛgveda. The next two verses are addressed to the same god, Savitṛ, and so they are given here too. The text is taken from Sanskrit Wikisource. The first line has seven syllables instead of eight, and in some traditions “vareṇyaṁ” is therefore pronounced “vareṇiyaṁ”.',
-    today: 'Before you begin a task today, stop for a minute and say to yourself, “May my thoughts go in the right direction.”',
     more: [
       { label: 'Lead me to light', path: '/verses/lead-me-to-light/' },
       { label: 'Sūrya Sūkta', path: '/vedas/suktas/surya-sukta/' },
@@ -304,7 +300,6 @@ export const SURYA: Sukta = {
     debate: [
       ['सूर्यनमस्कार वेदांतले आहेत का?', 'सूर्याला वंदन करणे वेदांत आहे. पण आज आपण करतो तो बारा आसनांचा सूर्यनमस्कार वेदांत सांगितलेला नाही. त्याचे आजचे रूप विसाव्या शतकाच्या सुरुवातीला औंधच्या राजांनी आणि इतरांनी लोकप्रिय केले.'],
     ],
-    today: 'उद्या सकाळी उठल्यावर फोन पाहण्याआधी एक मिनिट खिडकीतून सकाळचा उजेड पाहा. सूर्याकडे थेट पाहू नका.',
     more: [
       { label: 'सूर्यनमस्कार', path: '/living-knowledge/surya-namaskar/' },
       { label: 'गायत्री मंत्र', path: '/vedas/suktas/gayatri-mantra/' },
@@ -361,7 +356,6 @@ export const SURYA: Sukta = {
     debate: [
       ['Is Sūrya Namaskār from the Vedas?', 'Bowing to the sun is in the Vedas. The series of twelve postures that we do today is not. Its present form was made popular early in the twentieth century by the ruler of Aundh and others.'],
     ],
-    today: 'Tomorrow morning, look at the morning light through a window for a minute before you look at your phone. Do not look straight at the sun.',
     more: [
       { label: 'Sūrya Namaskār', path: '/living-knowledge/surya-namaskar/' },
       { label: 'Gāyatrī Mantra', path: '/vedas/suktas/gayatri-mantra/' },
@@ -433,7 +427,6 @@ export const USHA: Sukta = {
       ['उषेची पूजा पुढे का कमी झाली?', 'पुढच्या काळात विष्णू, शिव आणि देवी यांची पूजा वाढली. पहाटेची देवी मागे पडली. तिचे काही अंश सूर्याच्या पत्नीच्या कथांत आणि छठपूजेत दिसतात, असे काही अभ्यासक म्हणतात.'],
     ],
     text: 'या सूक्तात २० ऋचा आहेत. इथे त्यांतल्या १२ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे.',
-    today: 'या आठवड्यात एक दिवस पहाटे उठा आणि आकाशाचा रंग बदलताना पाहा. शक्य असेल तर घरातल्या मोठ्या माणसाला सोबत घ्या.',
     more: [
       { label: 'दिनचर्या', path: '/living-knowledge/dinacharya/' },
       { label: 'रात्रिसूक्त', path: '/vedas/suktas/ratri-sukta/' },
@@ -499,7 +492,6 @@ export const USHA: Sukta = {
       ['Why did the worship of Uṣas fade?', 'In later times the worship of Viṣṇu, Śiva and Devī grew, and the goddess of dawn fell behind. Some scholars see traces of her in stories of the sun’s wife and in the Chhath festival.'],
     ],
     text: 'The hymn has 20 verses. This page gives 12 of them with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource.',
-    today: 'Wake up before sunrise one day this week and watch the sky change colour. If you can, take an older member of your family with you.',
     more: [
       { label: 'Dinacaryā, the daily routine', path: '/living-knowledge/dinacharya/' },
       { label: 'Rātri Sūkta', path: '/vedas/suktas/ratri-sukta/' },

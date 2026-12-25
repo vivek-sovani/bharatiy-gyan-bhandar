@@ -51,7 +51,6 @@ export const KARPURA: Sukta = {
       ['मग तो कोणी लिहिला?', 'काही जण शिवपुराणाचे नाव घेतात. तो विष्णूने शंकर-पार्वतीच्या लग्नात म्हटला, अशी कथाही सांगतात. आम्हाला त्यासाठी नक्की संदर्भ सापडला नाही. म्हणून इथे त्याला पारंपरिक शिवस्तुती म्हटले आहे.'],
     ],
     text: 'इथे नेहमी म्हटला जाणारा पाठ दिला आहे. ‘सदा वसन्तम्’ हे दोन शब्द आहेत: ‘सदा’ म्हणजे नेहमी आणि ‘वसन्तम्’ म्हणजे राहणारा. त्याचा वसंत ऋतूशी संबंध नाही. काही पुस्तकांत ‘सदावसन्तम्’ असे जोडून लिहिलेले असते, पण अर्थ तोच आहे.',
-    today: 'आज आरतीनंतर हा श्लोक म्हणताना एकदा त्याचा अर्थ मनात आणा. घरातल्या लहान मुलांनाही तो अर्थ सांगा.',
     more: [
       { label: 'महामृत्युंजय मंत्र', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'श्रीरुद्र', path: '/vedas/suktas/shri-rudra/' },
@@ -103,7 +102,6 @@ export const KARPURA: Sukta = {
       ['Then who wrote it?', 'Some name the Śiva Purāṇa, and a story says that Viṣṇu sang it at the wedding of Śiva and Pārvatī. We could not find an exact reference for this. So we call it a traditional praise of Śiva.'],
     ],
     text: 'This is the version that is usually recited. “Sadā vasantam” is two words: sadā means always, and vasantam means dwelling. It has nothing to do with vasanta, the spring season. Some books join them as “sadāvasantam”, but the meaning is the same.',
-    today: 'When you recite this verse after the āratī today, think of its meaning once. Tell the meaning to the children at home too.',
     more: [
       { label: 'Mahāmṛtyuñjaya Mantra', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'Śrī Rudram', path: '/vedas/suktas/shri-rudra/' },

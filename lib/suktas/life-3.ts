@@ -68,7 +68,6 @@ export const OSHADHI: Sukta = {
       ['या सूक्तावरून औषध घेता येईल का?', 'नाही. कोणत्या रोगासाठी कोणती वनस्पती आणि किती घ्यावी, हे त्यात सांगितलेले नाही. आजार असेल तर डॉक्टरांचा सल्ला घ्यावा.'],
     ],
     text: 'या सूक्तात २३ ऋचा आहेत. इथे त्यांतल्या १५ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे.',
-    today: 'आज घराजवळची एक वनस्पती ओळखा आणि तिचे नाव शिका. शक्य असेल तर कुंडीत तुळस किंवा गवती चहा लावा.',
     more: [
       { label: 'औषधी वनस्पतींचे ज्ञान', path: '/living-knowledge/herbal-pharmacopoeia/' },
       { label: 'सोमसूक्त', path: '/vedas/suktas/soma-sukta/' },
@@ -137,7 +136,6 @@ export const OSHADHI: Sukta = {
       ['Can we take medicine by following this hymn?', 'No. It does not say which plant is for which disease, or how much to take. If you are ill, please see a doctor.'],
     ],
     text: 'The hymn has 23 verses. Here are 15 of them with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource.',
-    today: 'Get to know one plant near your home today and learn its name. If you can, grow tulasī or lemongrass in a pot.',
     more: [
       { label: 'Knowledge of medicinal plants', path: '/living-knowledge/herbal-pharmacopoeia/' },
       { label: 'Soma Sūkta', path: '/vedas/suktas/soma-sukta/' },
@@ -207,7 +205,6 @@ export const NADI: Sukta = {
       ['सरस्वती यमुना आणि सतलज यांच्यामध्ये होती का?', 'पाचव्या ऋचेत गंगा, यमुना, सरस्वती, शुतुद्री असा क्रम आहे. म्हणून ती यमुना आणि सतलज यांच्यामधली नदी असावी, असे अनेक अभ्यासक मानतात. आजची घग्गर-हाकरा त्याच भागात आहे.'],
       ['मरुद्वृधा कोणती नदी?', 'ती चिनाब आणि झेलम यांचा एकत्र झालेला प्रवाह असावा, असे काहींना वाटते, तर काहींना ती एक वेगळी उपनदी वाटते. आर्जीकीया हिची ओळखही नक्की नाही.'],
     ],
-    today: 'आज तुमच्या नळाला येणारे पाणी कोणत्या नदीचे किंवा तलावाचे आहे, हे शोधून काढा.',
     more: [
       { label: 'सरस्वतीसूक्त', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'नद्या स्वतःचे पाणी पीत नाहीत', path: '/verses/rivers-do-not-drink-their-water/' },
@@ -271,7 +268,6 @@ export const NADI: Sukta = {
       ['Did the Sarasvatī lie between the Yamunā and the Sutlej?', 'Verse 5 gives the order Gaṅgā, Yamunā, Sarasvatī, Śutudrī. So many scholars think that the river lay between the Yamunā and the Sutlej. Today’s Ghaggar-Hakra is in that area.'],
       ['Which river was the Marudvṛdhā?', 'Some think it was the joined stream of the Chenab and the Jhelum, and others think it was a separate tributary. The Ārjīkīyā is not certain either.'],
     ],
-    today: 'Find out today which river or lake the water in your tap comes from.',
     more: [
       { label: 'Sarasvatī Sūkta', path: '/vedas/suktas/saraswati-sukta/' },
       { label: 'Rivers do not drink their own water', path: '/verses/rivers-do-not-drink-their-water/' },

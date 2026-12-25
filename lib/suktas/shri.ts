@@ -99,7 +99,6 @@ export const SHRI: Sukta = {
       ['श्री आणि लक्ष्मी एकच आहेत का?', 'या सूक्तात त्या एक आहेत. पण शुक्ल यजुर्वेदात ‘श्री आणि लक्ष्मी या तुझ्या दोन पत्नी आहेत’ असे म्हटले आहे (३१.२२). हे वाक्य पुरुषसूक्ताला जोडून येते. म्हणजे सुरुवातीला त्या दोन वेगळ्या देवी असाव्यात, आणि पुढे त्या एक झाल्या.'],
     ],
     text: 'या सूक्ताचे अनेक पाठ आहेत. इथे नेहमी म्हटला जाणारा पाठ दिला आहे. ऋग्वेदाच्या खिलसूक्तांच्या संग्रहातल्या पाठाशी आणि आणखी दोन पाठांशी तो ताडून पाहिला आहे. त्या संग्रहात काही शब्द वेगळे आहेत. उदाहरणार्थ, ‘हस्तिनादप्रबोधिनीम्’ऐवजी ‘हस्तिनादप्रमोदिनीम्’ आणि ‘पद्मिनीमीम्’ऐवजी ‘पद्मनेमिम्’. १३ वी आणि १४ वी या ऋचाही काही पोथ्यांत वेगळ्या क्रमाने किंवा वेगळ्या शब्दांत येतात. ‘पद्मानने’ वगैरे पुढचे श्लोक नंतर जोडलेले आहेत, म्हणून ते इथे दिलेले नाहीत.',
-    today: 'आज घरातली एखादी साधी गोष्ट वाया जाऊ देऊ नका. उरलेले अन्न कोणाला तरी द्या, किंवा गळणारा नळ दुरुस्त करा. सूक्तातली लक्ष्मी अन्नात आणि पाण्यात राहते.',
     more: [
       { label: 'पुरुषसूक्त', path: '/vedas/suktas/purusha-sukta/' },
       { label: 'चार वेद', path: '/vedas/' },
@@ -182,7 +181,6 @@ export const SHRI: Sukta = {
       ['Are Śrī and Lakṣmī the same?', 'In this hymn they are. But the White Yajurveda says, “Śrī and Lakṣmī are your two wives” (31.22), in a passage attached to the Puruṣa Sūkta. So they were probably two goddesses at first, and became one later.'],
     ],
     text: 'This hymn has come down in several versions. The page gives the version that is usually recited. It was checked against the text in the collection of the Ṛgveda’s khila hymns and against two other copies. The khila collection has a few different words, such as “hastināda-pramodinīm” for “hastināda-prabodhinīm” and “padmanemim” for “padminīm īm”. Verses 13 and 14 also appear in a different order or with different words in some copies. The verses that follow, beginning “padmānane”, were added later and are not given here.',
-    today: 'Save one simple thing in your house from being wasted today. Give leftover food to someone, or mend a dripping tap. The Lakṣmī of this hymn lives in food and in water.',
     more: [
       { label: 'Puruṣa Sūkta', path: '/vedas/suktas/purusha-sukta/' },
       { label: 'The four Vedas', path: '/vedas/' },

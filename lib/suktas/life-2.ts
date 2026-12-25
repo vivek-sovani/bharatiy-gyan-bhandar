@@ -71,7 +71,6 @@ export const VIVAHA: Sukta = {
       ['वधूचे आधी तीन पती होते का?', 'ऋचा ४० आणि ४१ मध्ये सोम, गंधर्व आणि अग्नी हे तिचे पहिले पती आणि माणूस चौथा, असे म्हटले आहे. परंपरेत त्याचा अर्थ मुलीच्या वाढीच्या तीन टप्प्यांचे रक्षक देव असा सांगतात. ती माणसांशी झालेली लग्ने नव्हती.'],
     ],
     text: 'या सूक्तात ४७ ऋचा आहेत. इथे लग्नाची गोष्ट आणि मुख्य आशीर्वाद सांगणाऱ्या १६ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. लग्नविधीत गृह्यसूत्रांप्रमाणे शब्द थोडे बदलू शकतात.',
-    today: 'आज आपल्या जोडीदाराला किंवा घरातल्या जवळच्या माणसाला सांगा, की त्याच्या सोबतीतली कोणती गोष्ट तुम्हाला आवडते.',
     more: [
       { label: 'संज्ञानसूक्त', path: '/vedas/suktas/sanjnana-sukta/' },
       { label: 'सूर्यसूक्त', path: '/vedas/suktas/surya-sukta/' },
@@ -143,7 +142,6 @@ export const VIVAHA: Sukta = {
       ['Did the bride have three husbands before?', 'Verses 40 and 41 say that Soma, the Gandharva and Agni were her first husbands and the man is the fourth. Tradition explains them as the gods who guard three stages of a girl’s growth. They were not human marriages.'],
     ],
     text: 'The hymn has 47 verses. Here are 16 that tell the story of the wedding and give the main blessings, with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. In the wedding rite the words may differ slightly, according to the Gṛhyasūtra that is followed.',
-    today: 'Tell your partner, or someone close to you at home, one thing that you love about their company.',
     more: [
       { label: 'Saṁjñāna Sūkta', path: '/vedas/suktas/sanjnana-sukta/' },
       { label: 'Sūrya Sūkta', path: '/vedas/suktas/surya-sukta/' },
@@ -221,7 +219,6 @@ export const YAMA: Sukta = {
     debate: [
       ['यम नंतर भयंकर का झाला?', 'ऋग्वेदात तो पितरांचा राजा आहे. पुढे कर्म आणि न्याय यांचा विचार वाढत गेला, तसे लोक त्याच्याकडे चांगल्या-वाईटाचा हिशोब पाहणारा धर्मराज आणि मग शिक्षा देणारा देव म्हणून पाहू लागले.'],
     ],
-    today: 'आज घरातल्या एका दिवंगत व्यक्तीची एक चांगली आठवण लहान मुलांना सांगा.',
     more: [
       { label: 'महामृत्युंजय मंत्र', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'जे कापता येत नाही', path: '/verses/what-cannot-be-cut/' },
@@ -293,7 +290,6 @@ export const YAMA: Sukta = {
     debate: [
       ['Why did Yama become fearsome later?', 'In the Ṛgveda he is king of the ancestors. As ideas of karma and justice grew, he came to be seen as Dharmarāja, who weighs good and evil, and then as the god who punishes.'],
     ],
-    today: 'Tell the children at home one happy memory of someone in the family who has died.',
     more: [
       { label: 'Mahāmṛtyuñjaya Mantra', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'What cannot be cut', path: '/verses/what-cannot-be-cut/' },

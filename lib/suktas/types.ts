@@ -14,7 +14,6 @@ export type SuktaText = {
   debate: [string, string][];
   // Which reading is printed; left out when it is the plain Śākala text of the Ṛgveda.
   text?: string;
-  today: string;
   more: { label: string; path: string }[];
 };
 
@@ -23,6 +22,7 @@ export const SUKTA_GROUPS = {
   deity: { mr: 'देवता', en: 'The gods' },
   goddess: { mr: 'देवी', en: 'The goddesses' },
   life: { mr: 'रोजचे जगणे', en: 'Everyday life' },
+  daily: { mr: 'पूजेत आणि संध्येत म्हटले जाणारे', en: 'Said in worship and daily prayer' },
   prayer: { mr: 'प्रार्थना आणि शांती', en: 'Prayer and peace' },
   atharva: { mr: 'अथर्ववेदातली सूक्ते', en: 'Hymns of the Atharvaveda' },
   stotra: { mr: 'वेदांच्या बाहेरचे, पण रोज म्हटले जाणारे', en: 'Not from the Vedas, but recited every day' },

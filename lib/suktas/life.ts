@@ -70,7 +70,6 @@ export const AKSHA: Sukta = {
       ['त्रेपन्न की दीडशे फासे?', '‘त्रिपञ्चाशः’ या शब्दाचा अर्थ त्रेपन्न असाही होतो आणि तीन वेळा पन्नास असाही होतो. काही भाषांतरांत त्रेपन्न, तर काहींत दीडशे असा अर्थ घेतला आहे. खेळाचे नियम माहीत नसल्याने नक्की सांगता येत नाही.'],
       ['हा जुगारी खरा माणूस होता का?', 'काही अभ्यासक ही खऱ्या अनुभवाची कहाणी मानतात. काहींच्या मते कवीने जुगाऱ्याची भूमिका घेऊन लिहिले आहे. कोणताही अर्थ घेतला, तरी सूक्ताचा प्रभाव तितकाच राहतो.'],
     ],
-    today: 'आज ज्या सवयीत तुमचा खूप वेळ जातो, ती एक तास बाजूला ठेवा. तो वेळ घरच्यांना द्या.',
     more: [
       { label: 'दानसूक्त', path: '/vedas/suktas/dana-sukta/' },
       { label: 'माणूस कसा घसरतो', path: '/verses/how-we-fall/' },
@@ -141,7 +140,6 @@ export const AKSHA: Sukta = {
       ['Fifty-three dice or a hundred and fifty?', 'The word tripañcāśaḥ can mean fifty-three or three times fifty, and translations are divided. We do not know the rules of the game, so we cannot be sure.'],
       ['Was this a real person?', 'Some scholars read it as real experience. Others think that a poet took on the part of a gambler. The hymn is just as powerful either way.'],
     ],
-    today: 'Take the habit that eats up most of your time and put it aside for one hour today. Give that hour to your family.',
     more: [
       { label: 'Dāna Sūkta', path: '/vedas/suktas/dana-sukta/' },
       { label: 'How we fall', path: '/verses/how-we-fall/' },
@@ -210,7 +208,6 @@ export const MANDUKA: Sukta = {
     debate: [
       ['ही चेष्टा आहे की प्रार्थना?', 'काही जुन्या पाश्चात्त्य अभ्यासकांना यात ब्राह्मणांची थट्टा दिसली. इतर अभ्यासक म्हणतात, की शेवटी बेडकांकडे वरदान मागितले आहे, म्हणून ती पावसासाठीची खरी प्रार्थना आहे. दोन्ही गोष्टी एकत्रही असू शकतात.'],
     ],
-    today: 'आज पाच मिनिटे बाहेर बसा आणि पक्षी, किडे किंवा बेडूक यांचे किती वेगवेगळे आवाज येतात ते मोजा.',
     more: [
       { label: 'पर्जन्यसूक्त', path: '/vedas/suktas/parjanya-sukta/' },
       { label: 'पावसाचे पाणी साठवणे', path: '/living-knowledge/water-harvesting/' },
@@ -273,7 +270,6 @@ export const MANDUKA: Sukta = {
     debate: [
       ['Is it a joke or a prayer?', 'Some early Western scholars saw it as making fun of brahmins. Others point out that it ends by asking the frogs for blessings, so it is a real prayer for rain. It may well be both.'],
     ],
-    today: 'Sit outside for five minutes today and count how many different sounds of birds, insects or frogs you hear.',
     more: [
       { label: 'Parjanya Sūkta', path: '/vedas/suktas/parjanya-sukta/' },
       { label: 'Water harvesting', path: '/living-knowledge/water-harvesting/' },
@@ -342,7 +338,6 @@ export const DANA: Sukta = {
     debate: [
       ['आठवी ऋचा म्हणजे कोडे आहे का?', 'एक, दोन, तीन आणि चार पायांचे कोण, यावर वेगवेगळी उत्तरे आहेत. एक पाय असलेला म्हणजे सूर्य, दोन पाय असलेला म्हणजे माणूस, तीन पाय असलेला म्हणजे काठी घेतलेला म्हातारा आणि चार पाय असलेला म्हणजे कुत्रा, असा एक प्रचलित अर्थ आहे. पण तो नक्की नाही.'],
     ],
-    today: 'आज स्वयंपाक करताना एका माणसाचे जेवण जास्त करा आणि ते गरज असलेल्या कोणाला तरी द्या.',
     more: [
       { label: 'दान ही संकल्पना', path: '/?open=dana#concepts' },
       { label: 'दिल्याने वाढणारे धन', path: '/verses/wealth-that-grows-when-you-give-it/' },
@@ -405,7 +400,6 @@ export const DANA: Sukta = {
     debate: [
       ['Is verse 8 a riddle?', 'People have given different answers about who has one, two, three and four feet. In one common reading they are the sun, a man, an old man with a stick, and a dog. It is not certain.'],
     ],
-    today: 'When you cook today, make enough for one more person and give it to someone who needs it.',
     more: [
       { label: 'The concept of dāna', path: '/?open=dana#concepts' },
       { label: 'Wealth that grows when you give it', path: '/verses/wealth-that-grows-when-you-give-it/' },

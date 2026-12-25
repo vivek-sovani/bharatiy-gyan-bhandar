@@ -53,7 +53,6 @@ export const SANJNANA: Sukta = {
     debate: [
       ['ऋग्वेदाचा शेवट याच सूक्ताने होतो का?', 'आज प्रचलित असलेल्या शाकल पाठात होय. बाष्कल पाठाचा शेवट वेगळा होता, असे परंपरेने सांगितले जाते. त्यात ‘तच्छं योरावृणीमहे’ ही शांतीची प्रार्थना शेवटी होती, असे म्हणतात.'],
     ],
-    today: 'आज घरात एखादा निर्णय घेताना प्रत्येकाचे मत विचारा, अगदी लहान मुलांचेही.',
     more: [
       { label: 'आपण मिळून शिकूया', path: '/verses/let-us-learn-together/' },
       { label: 'अग्निसूक्त', path: '/vedas/suktas/agni-sukta/' },
@@ -107,7 +106,6 @@ export const SANJNANA: Sukta = {
     debate: [
       ['Does the Ṛgveda really end with this hymn?', 'In the Śākala version that we have today, yes. Tradition says that the Bāṣkala version had a different ending, with the prayer for peace “tac chaṁ yor āvṛṇīmahe”.'],
     ],
-    today: 'When you make a decision at home today, ask everyone for their view, even the small children.',
     more: [
       { label: 'Let us learn together', path: '/verses/let-us-learn-together/' },
       { label: 'Agni Sūkta', path: '/vedas/suktas/agni-sukta/' },
@@ -165,7 +163,6 @@ export const MRITYUNJAYA: Sukta = {
       ['तो ऋग्वेदाच्या सूक्तात नंतर आला का?', '७.५९ हे सूक्त मरुतांचे आहे. त्याच्या शेवटी ही एकच ऋचा रुद्राची आहे, आणि जुन्या पदपाठात तिची शब्दफोड नाही. म्हणून ती यजुर्वेदातून तिथे आली असावी, असे अनेक अभ्यासक मानतात.'],
     ],
     text: 'पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. ‘मामृतात्’ हा शब्द ‘मा अमृतात्’, म्हणजे ‘अमृतापासून नको’, असा फोडतात. म्हणताना ‘त्र्यम्बकम्’ हा शब्द ‘त्रियम्बकम्’ असा म्हटला, की छंदातली अक्षरे पूर्ण होतात.',
-    today: 'आज आजारी असलेल्या एका ओळखीच्या व्यक्तीला फोन करा आणि त्यांना काही मदत हवी आहे का, ते विचारा.',
     more: [
       { label: 'श्रीरुद्र आणि चमक', path: '/vedas/suktas/shri-rudra/' },
       { label: 'यमसूक्त', path: '/vedas/suktas/yama-sukta/' },
@@ -217,7 +214,6 @@ export const MRITYUNJAYA: Sukta = {
       ['Was it added later to the hymn?', 'Hymn 7.59 is addressed to the Maruts, and only this last verse is to Rudra. The old Padapāṭha does not divide its words. So many scholars think that it came into the hymn from the Yajurveda.'],
     ],
     text: 'The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. “Māmṛtāt” is divided as “mā amṛtāt”, which means “not from immortality”. When “tryambakam” is said as “triyambakam”, the line has its full number of syllables.',
-    today: 'Call someone you know who is ill today and ask whether they need any help.',
     more: [
       { label: 'Śrī Rudram and Camakam', path: '/vedas/suktas/shri-rudra/' },
       { label: 'Yama Sūkta', path: '/vedas/suktas/yama-sukta/' },
@@ -293,7 +289,6 @@ export const RUDRA: Sukta = {
       ['हडप्पा मुद्रेवरचा देव म्हणजे हाच पशुपती का?', 'मोहेंजोदडोच्या एका मुद्रेवर प्राण्यांनी वेढलेली आकृती आहे. तिला काहींनी आद्य शिव म्हटले. आज अनेक अभ्यासक याबद्दल शंका घेतात. त्या आकृतीच्या अर्थाबद्दल मतभेद आहेत आणि मुद्रेवरची लिपीही अजून वाचता आलेली नाही.'],
     ],
     text: 'नमक आणि चमक यांचे प्रत्येकी ११ अनुवाक आहेत. इथे त्यांतले ११ मंत्र किंवा मंत्रांचे भाग दिले आहेत. पहिले चार नमकाच्या पहिल्या अनुवाकातले आहेत. त्यानंतरचे ३, ४, ८ आणि १० या अनुवाकांतले आहेत. शेवटचे तीन चमकाच्या ३, ४ आणि ५ या अनुवाकांतले आहेत. चमकातले हे मंत्र म्हणजे पूर्ण अनुवाक नाहीत, तर त्यांचे काही भाग आहेत. पाठ विकिस्रोतावरच्या तैत्तिरीय संहितेतून घेतला आहे. अभिषेकासाठी संपूर्ण पाठ जाणकारांकडून शिकावा.',
-    today: 'आज तुमच्यासाठी काम करणाऱ्या एका व्यक्तीला नमस्कार करा आणि तिचे आभार माना, मग ती व्यक्ती सुतार असो, प्लंबर असो किंवा सफाई कामगार असो.',
     more: [
       { label: 'महामृत्युंजय मंत्र', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'कर्पूरगौरं', path: '/vedas/suktas/karpura-gauram/' },
@@ -363,7 +358,6 @@ export const RUDRA: Sukta = {
       ['Is the figure on the Harappan seal this same Paśupati?', 'A seal from Mohenjo-daro shows a figure surrounded by animals, and some have called it an early Śiva. Many scholars doubt it today. They do not agree on what the figure shows, and the script on the seal has still not been read.'],
     ],
     text: 'The Namakam and the Camakam have 11 sections each. Here are 11 mantras or parts of mantras. The first four are from section 1 of the Namakam, and the next four are from sections 3, 4, 8 and 10. The last three are from sections 3, 4 and 5 of the Camakam, and they are not whole sections. The text is from the Taittirīya Saṁhitā on Wikisource. For an abhiṣeka, please learn the whole text from someone who knows it.',
-    today: 'Greet and thank one person who does work for you today, such as a carpenter, a plumber or a cleaner.',
     more: [
       { label: 'Mahāmṛtyuñjaya Mantra', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'Karpūra Gauraṁ', path: '/vedas/suktas/karpura-gauram/' },

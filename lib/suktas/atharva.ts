@@ -76,7 +76,6 @@ export const BHUMI: Sukta = {
       ['हे आजच्या अर्थाने राष्ट्रगीत आहे का?', 'काही लेखकांनी त्याला पहिले राष्ट्रगीत म्हटले आहे. पण त्या काळात आजच्यासारखा देश नव्हता. सूक्तातली ‘पृथिवी’ म्हणजे सगळी धरती, आणि कधी कवीची स्वतःची भूमी असाही अर्थ होतो. तो एका देशापुरता मर्यादित नाही.'],
     ],
     text: 'या सूक्तात ६३ मंत्र आहेत. इथे त्यांतले २० मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे.',
-    today: 'आज एक मूठ माती हातात घ्या आणि तिचा वास घ्या. शक्य असेल तर एक झाड लावा किंवा आधीच्या झाडाला पाणी घाला.',
     more: [
       { label: 'देवराया', path: '/living-knowledge/sacred-groves/' },
       { label: 'पर्जन्यसूक्त', path: '/vedas/suktas/parjanya-sukta/' },
@@ -153,7 +152,6 @@ export const BHUMI: Sukta = {
       ['Is it a national anthem in today’s sense?', 'Some writers have called it the first national anthem. But there was no country like today’s in that age. Pṛthivī in the hymn is the whole earth, and at times the poet’s own land. It is not limited to one country.'],
     ],
     text: 'The hymn has 63 mantras. Here are 20 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource.',
-    today: 'Take a handful of soil today and smell it. If you can, plant a tree, or water one that is already there.',
     more: [
       { label: 'Sacred groves', path: '/living-knowledge/sacred-groves/' },
       { label: 'Parjanya Sūkta', path: '/vedas/suktas/parjanya-sukta/' },
@@ -224,7 +222,6 @@ export const PRANA: Sukta = {
       ['प्राण म्हणजे ऑक्सिजन का?', 'नाही. प्राण ही जगण्याच्या शक्तीची कल्पना आहे. त्यात श्वास येतो, पण पाऊस, सूर्य आणि चंद्रही येतात. ऑक्सिजन हा एक वायू आहे आणि त्याचा शोध अठराव्या शतकात लागला.'],
     ],
     text: 'या सूक्तात २६ मंत्र आहेत. इथे त्यांतले ११ मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही आवृत्त्यांत याचा क्रमांक ११.६ असा येतो.',
-    today: 'आज तीन वेळा एक मिनिट थांबा आणि श्वास बदलण्याचा प्रयत्न न करता तो येताना आणि जाताना फक्त पाहा.',
     more: [
       { label: 'प्राणायाम', path: '/living-knowledge/pranayama/' },
       { label: 'प्राण ही संकल्पना', path: '/?open=prana#concepts' },
@@ -289,7 +286,6 @@ export const PRANA: Sukta = {
       ['Is prāṇa oxygen?', 'No. Prāṇa is the idea of a power of life. It includes breath, but also rain, the sun and the moon. Oxygen is a gas, and it was discovered in the eighteenth century.'],
     ],
     text: 'The hymn has 26 mantras. Here are 11 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some editions number it 11.6.',
-    today: 'Stop three times today for one minute. Do not try to change your breath. Only watch it come and go.',
     more: [
       { label: 'Prāṇāyāma', path: '/living-knowledge/pranayama/' },
       { label: 'The concept of prāṇa', path: '/?open=prana#concepts' },

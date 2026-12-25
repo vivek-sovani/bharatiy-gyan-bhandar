@@ -65,7 +65,6 @@ export const KALA: Sukta = {
       ['काळाचीच पूजा करणारा पंथ होता का?', 'श्वेताश्वतर उपनिषदात ‘काळ हेच जगाचे कारण आहे का?’ असा प्रश्न येतो. म्हणजे असे मानणारे विचारवंत होते. पण त्यांचा वेगळा मोठा पंथ होता, हे निश्चितपणे सांगता येत नाही.'],
     ],
     text: 'पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. एकोणिसावे कांड हे अथर्ववेदाचा नंतर जोडलेला भाग मानले जाते.',
-    today: 'तुम्ही ‘नंतर करू’ म्हणून जी कामे पुढे ढकलत आहात, त्यांतले एक छोटे काम आज आत्ताच पूर्ण करा.',
     more: [
       { label: 'काळ गेला नाही, आपणच गेलो', path: '/verses/time-did-not-pass-we-did/' },
       { label: 'काळाचे चक्र', path: '/living-knowledge/cyclical-time/' },
@@ -131,7 +130,6 @@ export const KALA: Sukta = {
       ['Was there a school that worshipped time?', 'The Śvetāśvatara Upaniṣad asks, “Is time the cause of the world?” So there were thinkers who held this view. We cannot say for certain that they formed a large school.'],
     ],
     text: 'The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Book 19 is thought to be a later addition to the Atharvaveda.',
-    today: 'Take one small task that you keep putting off, and finish it right now.',
     more: [
       { label: 'Time did not pass, we did', path: '/verses/time-did-not-pass-we-did/' },
       { label: 'The cycle of time', path: '/living-knowledge/cyclical-time/' },
@@ -204,7 +202,6 @@ export const BRAHMACHARI: Sukta = {
       ['‘गुरू पोटात ठेवतात’ म्हणजे काय?', 'ती उपमा आहे. आई बाळाला पोटात सांभाळते, तसे गुरू शिष्याला जपतात आणि ज्ञानाने घडवतात. तीन रात्री म्हणजे उपनयनानंतरचा सुरुवातीचा व्रताचा काळ असावा.'],
     ],
     text: 'या सूक्तात २६ मंत्र आहेत. इथे त्यांतले १२ मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही मंत्रांचे अर्थ अवघड आहेत आणि त्यांवर मतभेद आहेत.',
-    today: 'तुम्हाला काही चांगले शिकवणाऱ्या एका शिक्षकांना आज फोन करा किंवा संदेश पाठवा, आणि त्यांचे आभार माना.',
     more: [
       { label: 'मेधासूक्त', path: '/vedas/suktas/medha-sukta/' },
       { label: 'शिक्षणाचे चार भाग', path: '/verses/four-quarters-of-learning/' },
@@ -271,7 +268,6 @@ export const BRAHMACHARI: Sukta = {
       ['What does it mean that the teacher carries the pupil in his belly?', 'It is a comparison. As a mother carries her child, the teacher cares for the pupil and shapes him with knowledge. The three nights are probably the first period of vows after the upanayana.'],
     ],
     text: 'The hymn has 26 mantras. Here are 12 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some of the mantras are difficult, and scholars do not agree on them.',
-    today: 'Call or write to one teacher who taught you something good, and thank them.',
     more: [
       { label: 'Medhā Sūkta', path: '/vedas/suktas/medha-sukta/' },
       { label: 'Four quarters of learning', path: '/verses/four-quarters-of-learning/' },

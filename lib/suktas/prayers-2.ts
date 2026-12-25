@@ -58,7 +58,6 @@ export const SHIVASANKALPA: Sukta = {
       ['संकल्प केल्याने तसे घडते का?', 'फक्त मनात आणल्याने गोष्टी घडत नाहीत. पण स्पष्ट ध्येय ठरवून कधी, कुठे आणि कसे करायचे हे ठरवले, तर ते पूर्ण होण्याची शक्यता वाढते, असे मानसशास्त्रातले अनेक अभ्यास सांगतात.'],
     ],
     text: 'पाठ शुक्ल यजुर्वेदाच्या माध्यंदिन शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. तिथे उवट आणि महीधर यांच्या भाष्यासह हे सूक्त दिले आहे. काही परंपरांत याच नावाखाली सहापेक्षा जास्त मंत्र म्हणतात.',
-    today: 'आज झोपण्याआधी उद्यासाठी एक चांगला संकल्प करा. तो कधी आणि कसा पूर्ण करायचा, हेही ठरवा.',
     more: [
       { label: 'मन शांत होते तेव्हा', path: '/verses/when-the-mind-settles/' },
       { label: 'गायत्री मंत्र', path: '/vedas/suktas/gayatri-mantra/' },
@@ -117,7 +116,6 @@ export const SHIVASANKALPA: Sukta = {
       ['Does a resolve make things happen?', 'Things do not happen only because we think of them. But many studies in psychology say that we are more likely to reach a clear goal when we also decide when, where and how we will act.'],
     ],
     text: 'The text is that of the Mādhyandina school of the Śukla Yajurveda, taken from Sanskrit Wikisource, where it is given with the commentaries of Uvaṭa and Mahīdhara. In some traditions more than six mantras are recited under this name.',
-    today: 'Before you sleep tonight, make one good resolve for tomorrow. Decide when and how you will do it.',
     more: [
       { label: 'When the mind settles', path: '/verses/when-the-mind-settles/' },
       { label: 'Gāyatrī Mantra', path: '/vedas/suktas/gayatri-mantra/' },
@@ -131,11 +129,11 @@ export const SHANTI: Sukta = {
   cardVerse: 3,
   mr: {
     title: 'शांतिमंत्र',
-    source: 'यजुर्वेद, ऋग्वेद आणि उपनिषदे (६ मंत्र)',
+    source: 'यजुर्वेद, ऋग्वेद आणि उपनिषदे (९ मंत्र)',
     gist: 'शिकायला बसताना, पूजा संपताना आणि सभेच्या शेवटी हे मंत्र म्हणतात. गुरू आणि शिष्य यांच्यात वैर नसावे, कानांनी चांगले ऐकावे आणि आकाशापासून गवतापर्यंत सगळीकडे शांती असावी, अशी त्यांत इच्छा आहे. अंधारातून उजेडाकडे नेण्याची प्रार्थनाही त्यांत आहे.',
     facts: [
-      ['मंत्र', '६ प्रसिद्ध शांतिमंत्र'],
-      ['स्रोत', 'तैत्तिरीय आरण्यक, ऋग्वेद १.८९, शुक्ल यजुर्वेद ३६.१७ आणि बृहदारण्यक उपनिषद ५.१ व १.३.२८'],
+      ['मंत्र', '९ प्रसिद्ध शांतिमंत्र'],
+      ['स्रोत', 'तैत्तिरीय आरण्यक, ऋग्वेद १.८९, शुक्ल यजुर्वेद ३६.१७ आणि बृहदारण्यक उपनिषद ५.१ व १.३.२८. शेवटचे तीन तैत्तिरीय, केन आणि ऐतरेय उपनिषदांच्या सुरुवातीचे आहेत.'],
       ['कधी म्हणतात', 'उपनिषदांच्या पाठाआधी आणि नंतर, आणि पूजेच्या शेवटी'],
       ['शेवट', 'शेवटी ‘ॐ शान्तिः शान्तिः शान्तिः’ असे म्हणतात. त्यात ‘शांती’ हा शब्द तीन वेळा येतो.'],
     ],
@@ -155,6 +153,13 @@ export const SHANTI: Sukta = {
       ] },
       { head: 'अंधारातून उजेडाकडे', meanings: [
         'जे खरे नाही त्यापासून मला खऱ्याकडे ने. अंधारातून मला उजेडाकडे ने. मृत्यूपासून मला अमृताकडे ने.',
+      ] },
+      { head: 'खरे बोलेन', meanings: [
+        'मित्र आणि वरुण आमच्यासाठी सुखकारक असोत. अर्यमा, इंद्र आणि बृहस्पती सुखकारक असोत. मोठी पावले टाकणारा विष्णू आमच्यासाठी सुखकारक असो. ब्रह्माला नमस्कार. हे वायो, तुला नमस्कार. तूच प्रत्यक्ष ब्रह्म आहेस आणि मी तुलाच प्रत्यक्ष ब्रह्म म्हणेन. मी योग्य तेच बोलेन, मी सत्य बोलेन. ते ब्रह्म माझे रक्षण करो आणि शिकवणाऱ्याचे रक्षण करो.',
+      ] },
+      { head: 'शरीर आणि मन तयार असावे', meanings: [
+        'माझे सगळे अवयव, वाणी, प्राण, डोळे, कान, बळ आणि सगळी इंद्रिये पुष्ट होवोत. सगळे काही उपनिषदांत सांगितलेले ब्रह्म आहे. मी ब्रह्माला नाकारू नये आणि ब्रह्माने मला दूर करू नये. आमच्यात कधीही दुरावा नसो. मी आत्म्याच्या चिंतनात रमलो असताना, उपनिषदांनी सांगितलेले सगळे गुण माझ्यात येवोत.',
+        'माझी वाणी मनाशी जुळलेली असो आणि माझे मन वाणीशी जुळलेले असो. हे प्रकाशरूप ब्रह्म, तू माझ्यासमोर प्रकट हो. वाणी आणि मन यांनी मला वेदाचे ज्ञान आणून द्यावे. मी जे शिकलो ते मला सोडून जाऊ नये. या अभ्यासात मी दिवस आणि रात्र एक करीन. मी योग्य तेच बोलेन, मी सत्य बोलेन. ते माझे रक्षण करो आणि शिकवणाऱ्याचे रक्षण करो.',
       ] },
     ],
     wheel: {
@@ -185,8 +190,7 @@ export const SHANTI: Sukta = {
       ['‘सह नाववतु’ जेवणाआधी म्हणायचे का?', 'मूळ मंत्र गुरू आणि शिष्य यांच्या अभ्यासासाठी आहे. ‘भुनक्तु’ या शब्दाचा अर्थ पोषण देणे असाही आहे, आणि सगळ्यांनी एकत्र म्हणण्यासारखा तो आहे. म्हणून अनेक शाळांत तो जेवणाआधी म्हणू लागले.'],
       ['एलियट भारतीय होते का?', 'नाही. ते अमेरिकेतल्या हार्वर्ड विद्यापीठात संस्कृत शिकले होते. त्यांच्या कवितेत बृहदारण्यक उपनिषदातली ‘द द द’ ही गोष्टही येते.'],
     ],
-    text: 'हे सहाही मंत्र वेगवेगळ्या ग्रंथांतले आहेत. पहिले तीन तैत्तिरीय आरण्यकातल्या पाठाप्रमाणे आहेत. दुसरा आणि तिसरा मंत्र ऋग्वेदातही (१.८९.८ आणि ६) आहेत. चौथा शुक्ल यजुर्वेद ३६.१७ मधला आहे. पाचवा बृहदारण्यक उपनिषदातला आहे आणि तो ईशावास्य उपनिषदाच्या आधीही म्हणतात. सहावाही बृहदारण्यक उपनिषदातलाच (१.३.२८) आहे. मुळात तो सोमयज्ञात यजमानाने म्हणायचा मंत्र होता. आज तो शांतिमंत्र म्हणून सगळीकडे म्हटला जातो.',
-    today: 'ज्या व्यक्तीशी तुमचे मतभेद झाले आहेत, तिची आज आठवण करा आणि ‘तिचे मन शांत राहो’ असे मनात म्हणा.',
+    text: 'हे नऊ मंत्र वेगवेगळ्या ग्रंथांतले आहेत. पहिले तीन तैत्तिरीय आरण्यकातल्या पाठाप्रमाणे आहेत. दुसरा आणि तिसरा मंत्र ऋग्वेदातही (१.८९.८ आणि ६) आहेत. चौथा शुक्ल यजुर्वेद ३६.१७ मधला आहे. पाचवा बृहदारण्यक उपनिषदातला आहे आणि तो ईशावास्य उपनिषदाच्या आधीही म्हणतात. सहावाही बृहदारण्यक उपनिषदातलाच (१.३.२८) आहे. मुळात तो सोमयज्ञात यजमानाने म्हणायचा मंत्र होता. आज तो शांतिमंत्र म्हणून सगळीकडे म्हटला जातो. सातवा तैत्तिरीय उपनिषदाच्या सुरुवातीला येतो. आठवा सामवेदाशी जोडलेल्या केन उपनिषदाआधी आणि नववा ऋग्वेदाशी जोडलेल्या ऐतरेय उपनिषदाआधी म्हणतात.',
     more: [
       { label: 'असतो मा सद्गमय: गोष्ट आणि अर्थ', path: '/verses/lead-me-to-light/' },
       { label: 'आपण मिळून शिकूया', path: '/verses/let-us-learn-together/' },
@@ -195,11 +199,11 @@ export const SHANTI: Sukta = {
   },
   en: {
     title: 'Śānti Mantras',
-    source: 'Yajurveda, Ṛgveda and Upaniṣads (6 mantras)',
+    source: 'Yajurveda, Ṛgveda and Upaniṣads (9 mantras)',
     gist: 'These mantras are said when we sit down to learn, when worship ends and when a meeting closes. They wish that teacher and pupil may not quarrel, that our ears may hear what is good, and that there may be peace everywhere, from the sky to the grass. They also ask to be led from darkness to light.',
     facts: [
-      ['Mantras', '6 well-known peace mantras'],
-      ['Sources', 'Taittirīya Āraṇyaka, Ṛgveda 1.89, Śukla Yajurveda 36.17 and Bṛhadāraṇyaka Upaniṣad 5.1 and 1.3.28'],
+      ['Mantras', '9 well-known peace mantras'],
+      ['Sources', 'Taittirīya Āraṇyaka, Ṛgveda 1.89, Śukla Yajurveda 36.17 and Bṛhadāraṇyaka Upaniṣad 5.1 and 1.3.28. The last three open the Taittirīya, Kena and Aitareya Upaniṣads.'],
       ['When they are said', 'Before and after reciting the Upaniṣads, and at the end of worship'],
       ['Ending', '“Oṁ śāntiḥ śāntiḥ śāntiḥ”, with peace said three times'],
     ],
@@ -219,6 +223,13 @@ export const SHANTI: Sukta = {
       ] },
       { head: 'From darkness to light', meanings: [
         'Lead me from what is not real to what is real. Lead me from darkness to light. Lead me from death to what does not die.',
+      ] },
+      { head: 'I will speak the truth', meanings: [
+        'May Mitra and Varuṇa be kind to us. May Aryaman, Indra and Bṛhaspati be kind to us. May Viṣṇu of the wide strides be kind to us. Salutation to Brahman. Salutation to you, O Vāyu. You are Brahman before our eyes, and I will call you so. I will say what is right. I will say what is true. May it protect me, and may it protect the teacher.',
+      ] },
+      { head: 'Body and mind made ready', meanings: [
+        'May my limbs, speech, breath, eyes, ears, strength and all my senses be well nourished. Everything is the Brahman of the Upaniṣads. May I never deny Brahman, and may Brahman never turn me away. May there be no distance between us. As I delight in the Self, may all the virtues taught in the Upaniṣads live in me.',
+        'May my speech rest in my mind, and may my mind rest in my speech. O shining Brahman, show yourself to me. May speech and mind bring me the knowledge of the Veda. May what I have learnt not leave me. In this study I will join day and night. I will say what is right. I will say what is true. May it protect me, and may it protect the teacher.',
       ] },
     ],
     wheel: {
@@ -249,8 +260,7 @@ export const SHANTI: Sukta = {
       ['Is “saha nāv avatu” a prayer before meals?', 'The mantra was made for a teacher and pupil who study together. But “bhunaktu” can also mean to nourish, and it suits a group. So many schools began to say it before meals.'],
       ['Was Eliot Indian?', 'No. He studied Sanskrit at Harvard University in the United States. His poem also uses the story of “da da da” from the Bṛhadāraṇyaka Upaniṣad.'],
     ],
-    text: 'The six mantras come from different texts. The first three follow the Taittirīya Āraṇyaka. The second and third are also in the Ṛgveda (1.89.8 and 6). The fourth is Śukla Yajurveda 36.17. The fifth is from the Bṛhadāraṇyaka Upaniṣad, and it is also said before the Īśāvāsya Upaniṣad. The sixth is from the same Bṛhadāraṇyaka Upaniṣad (1.3.28). At first it was said by the person for whom a Soma sacrifice was held. Today people everywhere say it as a peace mantra.',
-    today: 'Think of someone you have disagreed with today, and wish in your mind, “May they have peace.”',
+    text: 'The nine mantras come from different texts. The first three follow the Taittirīya Āraṇyaka. The second and third are also in the Ṛgveda (1.89.8 and 6). The fourth is Śukla Yajurveda 36.17. The fifth is from the Bṛhadāraṇyaka Upaniṣad, and it is also said before the Īśāvāsya Upaniṣad. The sixth is from the same Bṛhadāraṇyaka Upaniṣad (1.3.28). At first it was said by the person for whom a Soma sacrifice was held. Today people everywhere say it as a peace mantra. The seventh opens the Taittirīya Upaniṣad. The eighth is said before the Kena Upaniṣad, which belongs to the Sāmaveda, and the ninth before the Aitareya Upaniṣad, which belongs to the Ṛgveda.',
     more: [
       { label: 'Asato mā: its story and meaning', path: '/verses/lead-me-to-light/' },
       { label: 'Let us learn together', path: '/verses/let-us-learn-together/' },

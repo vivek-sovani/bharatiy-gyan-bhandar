@@ -789,6 +789,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Aghamarṣaṇa Sūkta',
       nameDeva: 'अघमर्षण सूक्त',
+      page: 'aghamarshana-sukta',
       citation: 'RV 10.190',
       citationDeva: 'ऋग्वेद १०.१९०',
       summary: 'A short creation hymn declaring that ṛta (order) and satya (truth) were born first from tapas (heat); recited in the rite of washing away sins.',

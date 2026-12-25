@@ -69,7 +69,6 @@ export const INDRA: Sukta = {
       ['वृत्र म्हणजे धरण होते का?', 'काही अभ्यासकांनी वृत्र म्हणजे सिंधू संस्कृतीतले बांध असावेत, असे सुचवले होते. त्याचा पक्का पुरावा नाही. बहुतेक अभ्यासक ही गोष्ट पाऊस, नद्या आणि ऋतुबदल यांच्याशी जोडतात.'],
       ['इंद्राचे महत्त्व पुढे का कमी झाले?', 'ऋग्वेदात सर्वाधिक सूक्ते इंद्राची आहेत. पुढे टोळ्यांऐवजी शेती करणारी राज्ये झाली, आणि विष्णू व शिव यांची भक्ती वाढली. तेव्हा इंद्र पावसाचा आणि स्वर्गाचा राजा एवढाच राहिला.'],
     ],
-    today: 'आज घरातला किंवा सोसायटीतला एखादा गळणारा नळ किंवा तुंबलेला पाण्याचा मार्ग शोधा आणि तो दुरुस्त करायला सांगा.',
     more: [
       { label: 'पाणी साठवण्याच्या पद्धती', path: '/living-knowledge/water-harvesting/' },
       { label: 'पर्जन्यसूक्त', path: '/vedas/suktas/parjanya-sukta/' },
@@ -139,7 +138,6 @@ export const INDRA: Sukta = {
       ['Was Vṛtra a dam?', 'Some scholars once suggested that Vṛtra stood for the dams of the Indus civilisation. There is no firm evidence for it. Most connect the story with rain, rivers and the change of seasons.'],
       ['Why did Indra become less important?', 'Indra has more hymns in the Ṛgveda than any other god. Later, farming kingdoms took the place of tribes, and devotion to Viṣṇu and Śiva grew. Indra was then left as the king of rain and of heaven.'],
     ],
-    today: 'Find a dripping tap or a blocked drain at home or in your building today, and ask for it to be mended.',
     more: [
       { label: 'Ways of saving water', path: '/living-knowledge/water-harvesting/' },
       { label: 'Parjanya Sūkta', path: '/vedas/suktas/parjanya-sukta/' },
@@ -201,7 +199,6 @@ export const VISHNU: Sukta = {
       ['ऋग्वेदात विष्णू लहान देव होता का?', 'त्याची सूक्ते थोडी आहेत आणि तो अनेकदा इंद्राचा सोबती आहे. म्हणून त्याला तेव्हा कमी महत्त्व होते, असे म्हणतात. पण सगळी विश्वे त्याच्या तीन पावलांत राहतात, असे सांगणारे हे सूक्त त्याला खूप मोठे मानते.'],
       ['या सूक्तात वामन आणि बळी आहेत का?', 'नाही. इथे फक्त तीन पावले आहेत. वामनाचे रूप आणि बळीराजाची गोष्ट पुढच्या ग्रंथांत आली.'],
     ],
-    today: 'आज बसमध्ये, रांगेत किंवा घरातल्या बोलण्यात एका माणसासाठी जागा करून द्या.',
     more: [
       { label: 'पुराणे', path: '/puranas/' },
       { label: 'पुरुषसूक्त', path: '/vedas/suktas/purusha-sukta/' },
@@ -257,7 +254,6 @@ export const VISHNU: Sukta = {
       ['Was Viṣṇu a minor god in the Ṛgveda?', 'He has few hymns and is often a companion of Indra, so people say he mattered less then. But this hymn says that all the worlds live in his three steps, and it holds him to be very great.'],
       ['Are Vāmana and Bali in this hymn?', 'No. Only the three steps are here. The dwarf and the story of King Bali came in later texts.'],
     ],
-    today: 'Make room for one person today, on a bus, in a queue or in a conversation at home.',
     more: [
       { label: 'The Purāṇas', path: '/puranas/' },
       { label: 'Puruṣa Sūkta', path: '/vedas/suktas/purusha-sukta/' },
@@ -323,7 +319,6 @@ export const VARUNA: Sukta = {
     debate: [
       ['या सूक्तात पापाची कल्पना ख्रिस्ती धर्मासारखी आहे का?', 'काही युरोपीय अभ्यासकांनी त्याची तुलना बायबलमधल्या क्षमेच्या स्तोत्रांशी केली. दोन्हींत चूक मान्य केली आहे. पण इथे सगळ्या मानवजातीचे मूळ पाप अशी कल्पना नाही. नियम मोडला आणि मित्र दुखावला, असा विचार आहे.'],
     ],
-    today: 'कोणी तुमच्यावर रागावले असेल, तर आज त्यांना शांतपणे विचारा: ‘माझे काय चुकले?’ उत्तर मध्येच न थांबवता ऐका.',
     more: [
       { label: 'ऋत म्हणजे काय?', path: '/?open=rta#concepts' },
       { label: 'अक्षसूक्त', path: '/vedas/suktas/aksha-sukta/' },
@@ -383,7 +378,6 @@ export const VARUNA: Sukta = {
     debate: [
       ['Is sin here the same as in Christianity?', 'Some European scholars compared this hymn with the psalms of forgiveness in the Bible. Both admit a fault. But the hymn has no idea of an original sin shared by all humankind. Its thought is that a law was broken and a friend was hurt.'],
     ],
-    today: 'If someone is upset with you, ask them calmly today, “What did I do wrong?” Listen to the answer without interrupting.',
     more: [
       { label: 'What is ṛta?', path: '/?open=rta#concepts' },
       { label: 'Akṣa Sūkta', path: '/vedas/suktas/aksha-sukta/' },
@@ -453,7 +447,6 @@ export const SOMA: Sukta = {
       ['सोम म्हणजे दारू होती का?', 'बहुतेक अभ्यासकांना तसे वाटत नाही. तो ताजा काढलेला रस त्याच दिवशी पीत. आंबून दारू होण्याइतका वेळ त्यात नसे. त्याचा परिणाम उत्साह देणारा होता की भास निर्माण करणारा, यावर मतभेद आहेत.'],
     ],
     text: 'या सूक्तात १५ ऋचा आहेत. इथे त्यांतल्या ११ ऋचा मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. ही त्या काळातल्या विधीची माहिती आहे. कोणतीही वनस्पती सोम समजून घेऊ नये, कारण ती विषारी असू शकते.',
-    today: 'आज मित्रांबरोबर चहा किंवा सरबत घेताना फोन बाजूला ठेवा आणि एकमेकांशी मनमोकळे बोला.',
     more: [
       { label: 'यज्ञ म्हणजे काय?', path: '/?open=yajna#concepts' },
       { label: 'वरुणसूक्त', path: '/vedas/suktas/varuna-sukta/' },
@@ -517,7 +510,6 @@ export const SOMA: Sukta = {
       ['Was soma an alcoholic drink?', 'Most scholars do not think so. The juice was drunk fresh on the day it was pressed, which left no time for it to ferment. They disagree about whether it was a stimulant or something that caused visions.'],
     ],
     text: 'The hymn has 15 verses. This page gives 11 of them with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. This is information about a ritual of that time. Do not take any plant as soma, because it may be poisonous.',
-    today: 'When you have tea or a cool drink with friends today, put the phone aside and talk openly with one another.',
     more: [
       { label: 'What is yajña?', path: '/?open=yajna#concepts' },
       { label: 'Varuṇa Sūkta', path: '/vedas/suktas/varuna-sukta/' },
@@ -586,7 +578,6 @@ export const PARJANYA: Sukta = {
     debate: [
       ['पर्जन्य आणि इंद्र एकच आहेत का?', 'दोघेही पावसाशी जोडलेले आहेत. इंद्र वृत्राशी लढून पाणी सोडवतो, तर पर्जन्य म्हणजे प्रत्यक्ष पडणारा पाऊस. पुढे दोघांतला फरक पुसट झाला आणि इंद्रालाच पावसाचा देव म्हणू लागले.'],
     ],
-    today: 'पुढच्या पावसात पाच मिनिटे सुरक्षित जागी उभे राहा आणि फक्त त्याचा आवाज ऐका. छतावरचे पाणी साठवता येईल का, तेही पाहा.',
     more: [
       { label: 'पाणी साठवण्याच्या पद्धती', path: '/living-knowledge/water-harvesting/' },
       { label: 'मंडूकसूक्त', path: '/vedas/suktas/manduka-sukta/' },
@@ -649,7 +640,6 @@ export const PARJANYA: Sukta = {
     debate: [
       ['Are Parjanya and Indra the same?', 'Both are linked with rain. Indra fights Vṛtra and frees the waters, while Parjanya is the falling rain itself. Later the difference faded, and Indra alone came to be called the god of rain.'],
     ],
-    today: 'In the next rain, stand in a safe place for five minutes and only listen to it. See also whether the water from your roof can be saved.',
     more: [
       { label: 'Ways of saving water', path: '/living-knowledge/water-harvesting/' },
       { label: 'Maṇḍūka Sūkta', path: '/vedas/suktas/manduka-sukta/' },

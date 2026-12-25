@@ -60,7 +60,6 @@ export function suktaText(s: Sukta, lang: Lang): string {
       return ['', ...lines, `${no.toLocaleString(mr ? 'mr-IN-u-nu-deva' : 'en')}. ${m}`];
     })]),
     '', `*${mr ? 'यातून काय कळते?' : 'What it tells us'}*`, ...x.says,
-    '', `*${mr ? 'आज एवढेच करून पाहा' : 'Try this today'}*`, x.today,
     '', mr ? 'भारतीय ज्ञान भंडार' : 'Bhāratīya Jñāna Bhaṇḍāra', link(suktaCard(s)),
   ].join('\n');
 }

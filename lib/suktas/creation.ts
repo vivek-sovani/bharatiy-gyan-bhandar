@@ -60,7 +60,6 @@ export const NASADIYA: Sukta = {
       ['हे सूक्त नास्तिक आहे का?', 'त्यात देवाला नाकारलेले नाही. पण देव सृष्टीनंतर आले, असे म्हटले आहे. आणि सगळ्यांवर लक्ष ठेवणाऱ्यालाही कदाचित माहीत नसेल, अशी शंका घेतली आहे. सायणांनी त्यातून परमेश्वरच जगाचे कारण आहे असा अर्थ काढला. अनेक आधुनिक अभ्यासकांच्या मते ऋषींनी हा प्रश्न अनुत्तरितच ठेवला आहे.'],
       ['यात महास्फोट, म्हणजे बिग बँग, सांगितला आहे का?', 'नाही. बिग बँगचा सिद्धांत दूरच्या आकाशगंगांच्या मोजमापांवर आधारलेला आहे. या सूक्तात तशी मोजमापे नाहीत. ‘सुरुवातीला काय होते?’ हा प्रश्न मात्र दोन्हींत सारखाच आहे.'],
     ],
-    today: 'आज कोणी एखादा प्रश्न विचारला आणि त्याचे उत्तर येत नसेल, तर ‘मला माहीत नाही, आपण शोधूया’ असे म्हणा.',
     more: [
       { label: 'चार वेद', path: '/vedas/' },
       { label: 'उपनिषदे', path: '/upanishads/' },
@@ -121,7 +120,6 @@ export const NASADIYA: Sukta = {
       ['Is this hymn atheist?', 'It does not deny God. But it says that the gods came after creation, and it wonders whether even the one who watches over everything knows the answer. Sāyaṇa read it as saying that the supreme Lord is the cause of the world. Many modern scholars feel that the question is left open.'],
       ['Does it describe the Big Bang?', 'No. The Big Bang theory rests on measurements of distant galaxies, and the hymn has no such measurements. What the two share is the question: what was there at the beginning?'],
     ],
-    today: 'If someone asks you a question today and you do not know the answer, say, “I don’t know. Let us find out.”',
     more: [
       { label: 'The four Vedas', path: '/vedas/' },
       { label: 'The Upaniṣads', path: '/upanishads/' },
@@ -193,7 +191,6 @@ export const HIRANYAGARBHA: Sukta = {
       ['‘कस्मै देवाय’ हा प्रश्न आहे की नाव?', '‘कस्मै’ म्हणजे ‘कोणाला?’ पण ब्राह्मण ग्रंथांनी ‘क’ हे प्रजापतीचेच नाव मानले. मग त्या ओळीचा अर्थ ‘क नावाच्या देवाला आहुती देऊया’ असा होतो. बहुतेक आधुनिक अभ्यासक तो खरा प्रश्नच मानतात.'],
       ['दहावी ऋचा नंतर जोडली का?', 'नऊ ऋचा प्रश्नाने संपतात, आणि दहावी उत्तर देते. पदपाठ या जुन्या पाठात दहाव्या ऋचेची शब्दफोड दिलेली नाही. म्हणून ती थोडी नंतर जोडली असावी, असे अनेकांना वाटते.'],
     ],
-    today: 'आज सूर्य उगवताना किंवा मावळताना एक मिनिट थांबा, आणि ‘हे सगळे कशाच्या आधारावर चालले आहे?’ असा प्रश्न स्वतःला विचारा.',
     more: [
       { label: 'चार वेद', path: '/vedas/' },
       { label: 'नासदीय सूक्त', path: '/vedas/suktas/nasadiya-sukta/' },
@@ -259,7 +256,6 @@ export const HIRANYAGARBHA: Sukta = {
       ['Is “kasmai devāya” a question or a name?', '“Kasmai” means “to whom?” But the Brāhmaṇa texts took “Ka” to be a name of Prajāpati. The line then means, “Let us make our offering to the god Ka.” Most modern scholars take it as a real question.'],
       ['Was the tenth verse added later?', 'Nine verses end in a question and the tenth gives the answer. The old word-by-word text, the Padapāṭha, does not divide the words of the tenth verse. Many scholars therefore think it was added a little later.'],
     ],
-    today: 'Stop for a minute at sunrise or sunset today and ask yourself, “What holds all this up?”',
     more: [
       { label: 'The four Vedas', path: '/vedas/' },
       { label: 'Nāsadīya Sūkta', path: '/vedas/suktas/nasadiya-sukta/' },
@@ -336,7 +332,6 @@ export const ASYA_VAMIYA: Sukta = {
       ['दोन पक्षी कोण?', 'उपनिषदांनी त्यांना जीव आणि ईश्वर मानले. काही अभ्यासकांना ते सूर्य आणि चंद्र वाटतात, तर काहींच्या मते एक पक्षी ज्ञान मिळवणारा आणि दुसरा फक्त पाहणारा आहे. ऋषींनी मात्र याचे उत्तर दिलेले नाही.'],
     ],
     text: 'या सूक्तात ५२ ऋचा आहेत. त्यांतल्या अनेक आजही कोड्यासारख्या आहेत. इथे सर्वांत प्रसिद्ध आणि समजायला सोप्या अशा १२ ऋचा त्यांच्या मूळ क्रमांकांसह दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे.',
-    today: 'आज कोणाशी मतभेद झाला, तर ‘आपण एकाच गोष्टीला दोन नावे देतो आहोत का?’ असे आधी तपासून पाहा.',
     more: [
       { label: 'उपनिषदे', path: '/upanishads/' },
       { label: 'नासदीय सूक्त', path: '/vedas/suktas/nasadiya-sukta/' },
@@ -407,7 +402,6 @@ export const ASYA_VAMIYA: Sukta = {
       ['Who are the two birds?', 'The Upaniṣads take them as the living self and the Lord. Some scholars see the sun and the moon, and others see one who seeks knowledge and one who only watches. The poet does not give the answer.'],
     ],
     text: 'The hymn has 52 verses, and many of them are still riddles. This page gives 12 of the most famous and clearest, with their original numbers. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource.',
-    today: 'If you disagree with someone today, first check whether the two of you are giving two names to the same thing.',
     more: [
       { label: 'The Upaniṣads', path: '/upanishads/' },
       { label: 'Nāsadīya Sūkta', path: '/vedas/suktas/nasadiya-sukta/' },

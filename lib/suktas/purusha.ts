@@ -96,7 +96,6 @@ export const PURUSHA: Sukta = {
       ['हे सूक्त नंतर जोडले गेले का?', 'या सूक्ताची भाषा ऋग्वेदातल्या जुन्या सूक्तांपेक्षा नवी वाटते. ऋचा, सामे आणि यजुर्मंत्र अशी वेदांची विभागणीही त्यात दिसते. म्हणून बहुतेक अभ्यासक ते उशिराचे सूक्त मानतात. बाराव्या ऋचेबद्दल मतभेद आहेत. ती आणखी नंतर घातली असावी, असे काही जणांना वाटते.'],
     ],
     text: 'इथला पाठ ऋग्वेदाच्या शाकल शाखेचा आहे. तो सायणभाष्यासह छापलेल्या पाठाशी ताडून पाहिला आहे. स्वरचिन्हे इथे दिलेली नाहीत. हेच सूक्त थोड्या फरकाने शुक्ल यजुर्वेदाच्या ३१ व्या अध्यायात, तैत्तिरीय आरण्यकात आणि अथर्ववेदात (१९.६) येते. तिथे ऋचांचा क्रम आणि काही शब्द वेगळे आहेत. दुसऱ्या ऋचेचा शेवट समजायला अवघड आहे आणि त्याचे अनेक अर्थ लावले गेले आहेत.',
-    today: 'आज कोणाचे तरी काम पाहून ‘ही व्यक्ती माझ्याच शरीराचा भाग असती, तर?’ असा विचार करा. सफाई करणारी व्यक्ती, बसचा चालक किंवा भाजीवाली, कोणीही चालेल. त्या व्यक्तीचे नाव विचारा आणि तिचे आभार माना.',
     more: [
       { label: 'श्रीसूक्त', path: '/vedas/suktas/shri-sukta/' },
       { label: 'चार वेद', path: '/vedas/' },
@@ -176,7 +175,6 @@ export const PURUSHA: Sukta = {
       ['Was the hymn added later?', 'Its language looks newer than that of the older hymns, and it already knows the Vedas as verses, chants and formulas. For these reasons most scholars count it among the late hymns. Opinions differ about verse 12, which some think was added later still.'],
     ],
     text: 'The text here follows the Śākala recension of the Ṛgveda and was checked against the text printed with Sāyaṇa’s commentary. Accent marks are left out. The same hymn appears with small differences in chapter 31 of the White Yajurveda, in the Taittirīya Āraṇyaka and in the Atharvaveda (19.6), where the order of verses and some words are different. The end of verse 2 is difficult and has been explained in several ways.',
-    today: 'Look at someone’s work today and ask yourself, “What if this were part of my own body?” It could be a cleaner, a bus driver or a vegetable seller. Ask the person’s name and thank them.',
     more: [
       { label: 'Śrī Sūkta', path: '/vedas/suktas/shri-sukta/' },
       { label: 'The four Vedas', path: '/vedas/' },

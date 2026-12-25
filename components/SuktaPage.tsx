@@ -91,11 +91,6 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
           : 'This is the text of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. The accent marks are not shown, so anyone who wants to learn to recite the hymn should learn it by ear from a teacher.')}</p>
       </section>
 
-      <section className="verse-today">
-        <h2>{mr ? 'आज एवढेच करून पाहा' : 'Try this today'}</h2>
-        <p>{x.today}</p>
-      </section>
-
       <VerseCard key={`${sukta.id}-${lang}`} verse={card} />
 
       <nav className="verse-more" aria-label={mr ? 'पुढे वाचा' : 'Read on'}>

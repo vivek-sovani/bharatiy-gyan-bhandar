@@ -1,6 +1,9 @@
 import { BHUMI, PRANA } from './suktas/atharva';
 import { BRAHMACHARI, KALA } from './suktas/atharva-2';
 import { ASYA_VAMIYA, HIRANYAGARBHA, NASADIYA } from './suktas/creation';
+import { GANAPATI, PUSHPANJALI } from './suktas/daily';
+import { GANANAM, SVASTI } from './suktas/daily-2';
+import { AGHAMARSHANA, APAH, PAVAMANA } from './suktas/daily-3';
 import { AGNI, GAYATRI, SURYA, USHA } from './suktas/deities';
 import { INDRA, PARJANYA, SOMA, VARUNA, VISHNU } from './suktas/deities-2';
 import { DEVI, DURGA, MEDHA, RATRI, SARASWATI } from './suktas/goddesses';
@@ -21,6 +24,7 @@ export const SUKTAS: Sukta[] = [
   AGNI, GAYATRI, SURYA, USHA, INDRA, VISHNU, VARUNA, SOMA, PARJANYA,
   SHRI, DEVI, RATRI, SARASWATI, DURGA, MEDHA,
   AKSHA, MANDUKA, VIVAHA, YAMA, OSHADHI, DANA, NADI,
+  GANAPATI, PUSHPANJALI, GANANAM, SVASTI, APAH, PAVAMANA, AGHAMARSHANA,
   SANJNANA, MRITYUNJAYA, RUDRA, SHIVASANKALPA, SHANTI,
   BHUMI, PRANA, KALA, BRAHMACHARI,
   KARPURA,
