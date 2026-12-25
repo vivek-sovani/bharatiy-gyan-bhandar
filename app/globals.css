@@ -223,7 +223,7 @@ a:hover { color: var(--gold-deep); }
 .hdr-inner {
   display: flex;
   align-items: center;
-  gap: 2.5rem;
+  gap: 1.5rem;
   padding: 0.85rem 0;
 }
 .hdr-mark { display: flex; align-items: center; gap: 0.85rem; min-width: 0; margin-right: auto; }
@@ -232,8 +232,9 @@ a:hover { color: var(--gold-deep); }
 .hdr-mark .name-en { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.005em; white-space: nowrap; }
 .hdr-mark .name-de { font-family: var(--font-deva); font-size: 0.85rem; color: var(--maroon); margin-top: 1px; white-space: nowrap; }
 
-.hdr-nav { display: flex; gap: 1.6rem; }
+.hdr-nav { display: flex; gap: 1.05rem; }
 .hdr-nav a {
+  white-space: nowrap;
   font-family: var(--font-display);
   font-weight: 500;
   font-size: 0.98rem;
@@ -307,10 +308,12 @@ a:hover { color: var(--gold-deep); }
   border-radius: 4px; color: var(--ink-faint);
 }
 
-@media (max-width: 1400px) {
-  .hdr-nav { gap: 1.15rem; }
+@media (max-width: 1440px) {
+  .hdr-inner { gap: 1.1rem; }
+  .hdr-nav { gap: 0.85rem; }
+  .hdr-nav a { font-size: 0.93rem; }
 }
-@media (max-width: 1200px) {
+@media (max-width: 1260px) {
   .hdr-burger { display: inline-flex; }
 
   /* The primary nav collapses into a dropdown panel under the header. */
@@ -344,6 +347,7 @@ a:hover { color: var(--gold-deep); }
   .hdr-nav a {
     display: block;
     padding: 0.8rem 1.5rem;
+    font-size: 0.98rem;
     border-bottom: 1px solid var(--rule);
   }
   .hdr-nav a:last-child { border-bottom: 0; }
