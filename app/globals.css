@@ -6302,7 +6302,7 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .sukta-rc p { margin: 0; max-width: 42rem; }
 .sukta-rc span { display: block; }
 .sukta-rc .sukta-deva { font-family: var(--font-deva); font-size: clamp(1.08rem, 4.2vw, 1.35rem); line-height: 1.8; color: var(--maroon); margin-bottom: 0.5rem; }
-.sukta-rc .verse-translit { font-style: italic; color: var(--ink-soft); margin-bottom: 0.5rem; }
+.sukta-rc .verse-translit { overflow-wrap: anywhere; font-style: italic; color: var(--ink-soft); margin-bottom: 0.5rem; }
 .sukta-point p { margin: 0; max-width: 42rem; }
 .card-dialog { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; margin: auto; overflow: auto; color: var(--ink); background: var(--paper); border: 1px solid var(--rule-strong); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; letter-spacing: normal; text-transform: none; text-align: left; white-space: normal; }
 .card-dialog::backdrop { background: rgba(28, 18, 12, 0.55); }

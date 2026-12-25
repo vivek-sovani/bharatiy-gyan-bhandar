@@ -1,0 +1,280 @@
+import { TEXTS } from './texts';
+import type { Sukta } from './types';
+
+export const KALA: Sukta = {
+  ...TEXTS['kala-sukta'],
+  group: 'atharva',
+  cardVerse: 5,
+  mr: {
+    title: 'कालसूक्त',
+    source: 'अथर्ववेद १९.५३',
+    gist: 'काळ हा सात लगामांचा, हजार डोळ्यांचा घोडा आहे, आणि सगळी विश्वे त्याच्या रथाची चाके आहेत. देव, सूर्य, मन आणि श्वास हे सगळे काळातूनच जन्मले, असे हे सूक्त सांगते.',
+    facts: [
+      ['ऋषी', 'भृगू (परंपरेनुसार)'],
+      ['देवता', 'काल, म्हणजे काळ'],
+      ['मंत्र', '१०'],
+      ['छंद', 'पहिले चार त्रिष्टुभ्, पुढचे बहुतेक अनुष्टुभ्'],
+      ['पुढचे सूक्त', '१९.५४ हेही काळाबद्दलच आहे.'],
+    ],
+    parts: [
+      { head: 'काळाचा घोडा', meanings: [
+        'काळ नावाचा घोडा सात लगामांनी रथ ओढतो. त्याला हजार डोळे आहेत, तो म्हातारा होत नाही आणि त्याच्यात भरपूर शक्ती आहे. विचारी ज्ञानी लोक त्याच्यावर स्वार होतात. सगळी विश्वे ही त्याची चाके आहेत.',
+        'हा काळ सात चाके ओढतो. त्याला सात तुंबे आहेत आणि त्याचा आस अमर आहे. तो या सगळ्या विश्वांना प्रकट करतो. तो पहिला देव म्हणून पुढे जात राहतो.',
+        'काळावर एक भरलेला घडा ठेवला आहे. तो आपल्याला अनेक रूपांत दिसतो. काळ या सगळ्या विश्वांच्या समोर उभा आहे. तो सर्वांत उंच आकाशात आहे, असे म्हणतात.',
+      ] },
+      { head: 'पिता आणि पुत्र', meanings: [
+        'त्यानेच सगळी विश्वे एकत्र आणली आणि त्यानेच त्या सगळ्यांना वेढले. तो त्यांचा पिता असूनही त्यांचा मुलगा झाला. त्याच्यापेक्षा मोठे दुसरे तेज नाही.',
+        'काळाने ते आकाश निर्माण केले आणि काळानेच या पृथ्वी निर्माण केल्या. जे झाले आणि जे होणार आहे, ते सगळे काळाच्या प्रेरणेने त्याच्यातच पसरले आहे.',
+      ] },
+      { head: 'सगळे काळात आहे', meanings: [
+        'काळाने सगळे अस्तित्व निर्माण केले. काळातच सूर्य तापतो. सगळे जीव काळातच आहेत. काळातच डोळ्यांना दिसते.',
+        'काळातच मन आहे, काळातच श्वास आहे आणि काळातच नावे सामावलेली आहेत. योग्य काळ आला, की ही सगळी प्रजा आनंदित होते.',
+        'काळातच तप आहे, काळातच सर्वश्रेष्ठ तत्त्व आहे आणि काळातच ब्रह्म सामावलेले आहे. काळ हाच सगळ्यांचा स्वामी आहे. तो प्रजापतीचाही पिता होता.',
+      ] },
+      { head: 'काळापासून सृष्टी', meanings: [
+        'त्याच्याच प्रेरणेने हे जग चालू झाले, त्याच्यापासूनच ते जन्मले आणि त्याच्यातच ते टिकून आहे. काळच ब्रह्म होऊन परमेष्ठीला धारण करतो.',
+        'काळाने प्रजा निर्माण केली आणि सुरुवातीला काळानेच प्रजापतीला निर्माण केले. स्वतःहून जन्मलेला कश्यप काळापासून आला आणि तपही काळापासूनच जन्मले.',
+      ] },
+    ],
+    wheel: {
+      ask: 'काळाचे एक चित्र निवडा.',
+      items: [
+        ['घोडा', 'अश्वः', 'काळ थांबत नाही आणि मागे वळत नाही. धावणाऱ्या घोड्याची उपमा त्याला अगदी योग्य वाटते.'],
+        ['स्वार', 'आरोहन्ति कवयः', 'काळाला अडवता येत नाही. पण ज्ञानी लोक त्याच्याबरोबर चालायला शिकतात.'],
+        ['भरलेला घडा', 'पूर्णः कुम्भः', 'या चित्राचा नक्की अर्थ माहीत नाही. काही जणांना तो सूर्य वाटतो, तर काहींना पूर्ण चंद्र किंवा भरभराट.'],
+        ['पिता आणि पुत्र', 'पिता सन्', 'काळ सगळ्यांना जन्म देतो. प्रत्येक नवा दिवस मात्र मुलासारखा त्याच्यातूनच पुन्हा जन्मतो.'],
+        ['योग्य वेळ', 'कालेनागतेन', 'पाऊस, पीक आणि सण वेळेवर आले की सगळे आनंदित होतात, असे सातवा मंत्र म्हणतो.'],
+      ],
+    },
+    says: [
+      'सहसा आपण म्हणतो, की देवाने काळ निर्माण केला. इथे उलट आहे. काळानेच प्रजापतीला, म्हणजे निर्माण करणाऱ्या देवाला, जन्म दिला, असे सूक्त सांगते.',
+      'काळाबद्दल भीती नाही, तर आदर आहे. मन, श्वास आणि सूर्य सगळे त्याच्यातच चालतात, म्हणून त्याच्याशी भांडण्याऐवजी त्याच्याबरोबर चालावे, असे यातून वाटते.',
+    ],
+    world: [
+      ['विज्ञान', 'दिवस, महिने, ऋतू आणि वर्ष यांचे मोजमाप यज्ञासाठी आवश्यक होते. काळाकडे इतके लक्ष देण्यामागे हेही एक कारण असावे. वेदांग ज्योतिष हा ग्रंथ पुढे याच गरजेतून तयार झाला.'],
+      ['शेती', 'पेरणी आणि कापणी यांच्या वेळा चुकल्या तर वर्ष वाया जात असे. ‘काळ आला की सगळे आनंदित होतात’ यामागे तो अनुभव असावा.'],
+      ['विचारांचा प्रवास', 'भगवद्गीतेत कृष्ण म्हणतो, ‘मी काळ आहे.’ पुढे शिवाला महाकाल म्हटले गेले. वैशेषिक दर्शनाने काळाला एक स्वतंत्र द्रव्य मानले.'],
+      ['इतर संस्कृती', 'इराणी परंपरेत ‘झुर्वान’ नावाची काळाची देवता होती, आणि ग्रीसमध्ये ‘ख्रोनोस’ म्हणजे काळ ही कल्पना आली. दोन्हींचा या सूक्ताशी थेट संबंध होता, असा पुरावा नाही.'],
+    ],
+    use: [
+      'हे सूक्त पूजेत फारसे म्हणत नाहीत. तत्त्वज्ञानाच्या अभ्यासात त्याला फार महत्त्व आहे.',
+      'नववर्ष, कालगणना आणि पंचांग यांच्याबद्दलच्या व्याख्यानांत यातले मंत्र सांगितले जातात.',
+    ],
+    debate: [
+      ['सात लगाम म्हणजे काय?', 'सायणभाष्यात सहा ऋतू आणि अधिक महिन्याचा सातवा असा अर्थ दिला आहे. इतर काहींना ते सूर्याचे सात किरण वाटतात. कवीने स्वतः ते सांगितलेले नाही.'],
+      ['काळाचीच पूजा करणारा पंथ होता का?', 'श्वेताश्वतर उपनिषदात ‘काळ हेच जगाचे कारण आहे का?’ असा प्रश्न येतो. म्हणजे असे मानणारे विचारवंत होते. पण त्यांचा वेगळा मोठा पंथ होता, हे निश्चितपणे सांगता येत नाही.'],
+    ],
+    text: 'पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. एकोणिसावे कांड हे अथर्ववेदाचा नंतर जोडलेला भाग मानले जाते.',
+    today: 'आज जे काम तुम्ही ‘नंतर करू’ म्हणून पुढे ढकलता आहात, त्यातले एक छोटे काम आत्ताच पूर्ण करा.',
+    more: [
+      { label: 'काळ गेला नाही, आपणच गेलो', path: '/verses/time-did-not-pass-we-did/' },
+      { label: 'काळाचे चक्र', path: '/living-knowledge/cyclical-time/' },
+    ],
+  },
+  en: {
+    title: 'Kāla Sūkta',
+    source: 'Atharvaveda 19.53',
+    gist: 'Time is a horse with seven reins and a thousand eyes, and all the worlds are the wheels of its chariot. The hymn says that gods, sun, mind and breath are all born from time.',
+    facts: [
+      ['Seer', 'Bhṛgu, by tradition'],
+      ['Deity', 'Kāla, time'],
+      ['Mantras', '10'],
+      ['Metre', 'The first four are in triṣṭubh and most of the rest in anuṣṭubh'],
+      ['Next hymn', '19.54 is also about time.'],
+    ],
+    parts: [
+      { head: 'The horse of time', meanings: [
+        'Time, the horse, draws the chariot with seven reins. He has a thousand eyes, never grows old and is full of strength. Wise poets mount him. All the worlds are his wheels.',
+        'Time draws seven wheels. He has seven hubs, and his axle never dies. He reveals all these worlds. He goes on and on as the first of the gods.',
+        'A full jar has been placed upon time. We see him in many forms. He stands facing all these worlds. They say that he is in the highest heaven.',
+      ] },
+      { head: 'Father and son', meanings: [
+        'It was he who brought the worlds together, and it was he who went around them all. He was their father, and he became their son. There is no splendour higher than his.',
+        'Time gave birth to that sky, and time gave birth to these earths. All that was and all that will be is spread out in time, moved by him.',
+      ] },
+      { head: 'Everything is in time', meanings: [
+        'Time created all that exists. In time the sun burns. In time are all beings. In time the eye sees.',
+        'In time is mind, in time is breath and in time are names held together. When the right time comes, all these creatures rejoice.',
+        'In time is austerity, in time is the highest and in time is Brahman held. Time is lord of all. He was the father even of Prajāpati.',
+      ] },
+      { head: 'Creation from time', meanings: [
+        'By him this world was set in motion, from him it was born and on him it rests. Time became Brahman, and he supports Parameṣṭhin.',
+        'Time created the creatures, and in the beginning time created Prajāpati. The self-born Kaśyapa came from time, and austerity was born from time.',
+      ] },
+    ],
+    wheel: {
+      ask: 'Choose one picture of time.',
+      items: [
+        ['Horse', 'Aśvaḥ', 'Time does not stop and does not turn back. A running horse is a fitting picture for it.'],
+        ['Riders', 'The poets mount him', 'We cannot stop time. But the wise learn to move with it.'],
+        ['Full jar', 'Pūrṇaḥ kumbhaḥ', 'We do not know for certain what this picture means. Some think of the sun, and others of the full moon or of plenty.'],
+        ['Father and son', 'Pitā san', 'Time gives birth to everything. Yet each new day is born from it again, like a child.'],
+        ['The right time', 'When time has come', 'Mantra 7 says that everyone rejoices when the time comes, as with rain, harvest and festivals.'],
+      ],
+    },
+    says: [
+      'We usually say that God created time. Here it is the other way round. Time gave birth to Prajāpati, the god who creates.',
+      'The hymn does not fear time. It honours it. Mind, breath and sun all move within time, so it seems better to walk with it than to fight it.',
+    ],
+    world: [
+      ['Science', 'Days, months, seasons and years had to be measured for the sacrifices. That may be one reason for this close attention to time. The Vedāṅga Jyotiṣa later grew from the same need.'],
+      ['Farming', 'If the time for sowing or harvest was missed, the whole year was lost. This experience may lie behind the words “when time has come, all rejoice”.'],
+      ['Later thought', 'In the Bhagavad Gītā Kṛṣṇa says, “I am time.” Later Śiva was called Mahākāla. The Vaiśeṣika school took time to be a substance of its own.'],
+      ['Other cultures', 'Iranian tradition had a deity of time called Zurvan, and in Greece time was called Chronos. There is no evidence that either was directly linked with this hymn.'],
+    ],
+    use: [
+      'The hymn is rarely used in worship. It is very important in the study of philosophy.',
+      'Its mantras are quoted in talks on the new year, on reckoning time and on the almanac.',
+    ],
+    debate: [
+      ['What are the seven reins?', 'Sāyaṇa’s commentary explains them as the six seasons, with the extra month as the seventh. Others think of seven rays of the sun. The poet does not tell us.'],
+      ['Was there a school that worshipped time?', 'The Śvetāśvatara Upaniṣad asks, “Is time the cause of the world?” So there were thinkers who held this view. We cannot say for certain that they formed a large school.'],
+    ],
+    text: 'The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Book 19 is thought to be a later addition to the Atharvaveda.',
+    today: 'Take one small task that you keep putting off, and finish it right now.',
+    more: [
+      { label: 'Time did not pass, we did', path: '/verses/time-did-not-pass-we-did/' },
+      { label: 'The cycle of time', path: '/living-knowledge/cyclical-time/' },
+    ],
+  },
+};
+
+export const BRAHMACHARI: Sukta = {
+  ...TEXTS['brahmachari-sukta'],
+  group: 'atharva',
+  cardVerse: 7,
+  mr: {
+    title: 'ब्रह्मचारिसूक्त',
+    source: 'अथर्ववेद ११.५ (निवडक १२ मंत्र)',
+    gist: 'गुरू शिष्याला तीन रात्री आपल्या पोटात ठेवतात आणि मग त्याचा नवा जन्म होतो, असे हे सूक्त सांगते. साधा विद्यार्थी इथे विश्वाला आधार देणारा होतो. राजा, गुरू आणि देव यांची शक्तीही ब्रह्मचर्यातूनच येते, असे ऋषी म्हणतात.',
+    facts: [
+      ['ऋषी', 'ब्रह्मा (परंपरेनुसार)'],
+      ['देवता', 'ब्रह्मचारी, म्हणजे वेद शिकणारा विद्यार्थी'],
+      ['मंत्र', 'एकूण २६. त्यांतले १२ इथे दिले आहेत.'],
+      ['छंद', 'त्रिष्टुभ्, अनुष्टुभ् आणि इतर'],
+      ['काही आवृत्त्यांत', 'क्रमांक ११.७ असा येतो.'],
+    ],
+    parts: [
+      { head: 'विद्यार्थ्याचा नवा जन्म', meanings: [
+        'ब्रह्मचारी पृथ्वी आणि आकाश या दोन्हींना प्रेरणा देत फिरतो. त्याच्याबाबत सगळे देव एकमताचे असतात. तो पृथ्वी आणि आकाशाला आधार देतो आणि आपल्या तपाने गुरूंना समाधान देतो.',
+        'गुरू ब्रह्मचाऱ्याला जवळ घेतात, तेव्हा ते त्याला आपल्या आत गर्भासारखे ठेवतात. ते त्याला तीन रात्री पोटात सांभाळतात. तो जन्मला की त्याला पाहायला देव एकत्र येतात.',
+        'ही पृथ्वी म्हणजे पहिली समिधा आहे, आकाश ही दुसरी आहे आणि तिसरीने तो अंतरिक्ष भरतो. समिधा, मेखला, कष्ट आणि तप यांनी ब्रह्मचारी सगळ्या लोकांना तृप्त करतो.',
+      ] },
+      { head: 'त्याचा प्रवास', meanings: [
+        'ब्रह्मचारी ब्रह्मापासून सर्वांत आधी जन्मला. उष्णता पांघरून तो तपाने उभा राहिला. त्याच्यापासून ब्राह्मणाचे श्रेष्ठ ज्ञान आणि अमरत्वासह सगळे देव जन्मले.',
+        'समिधेने उजळलेला, काळवीटाचे कातडे पांघरलेला, दीक्षा घेतलेला आणि लांब दाढी असलेला ब्रह्मचारी चालतो. तो क्षणात पूर्वेच्या समुद्रापासून उत्तरेच्या समुद्रापर्यंत जातो. लोकांना एकत्र करून तो त्यांना पुन्हा पुन्हा घडवतो.',
+        'ब्रह्मचाऱ्याने ही विशाल भूमी आणि आकाश सर्वांत आधी भिक्षा म्हणून आणली. त्यांच्या दोन समिधा करून तो पूजा करतो. सगळी विश्वे त्यांच्यावरच आधारलेली आहेत.',
+      ] },
+      { head: 'सगळ्यांची शक्ती', meanings: [
+        'गुरू हा ब्रह्मचारी असतो आणि ब्रह्मचारी म्हणजेच प्रजापती. प्रजापती तेजाने राज्य करतो. तो विराज् झाला आणि मग सामर्थ्यवान इंद्र झाला.',
+        'ब्रह्मचर्य आणि तप यांच्या बळावर राजा राष्ट्राचे रक्षण करतो. गुरूही स्वतःच्या ब्रह्मचर्यामुळेच शिष्याची इच्छा धरतात.',
+        'ब्रह्मचर्यामुळे मुलीला तरुण पती मिळतो. बैल आणि घोडाही ब्रह्मचर्याच्या बळावरच आपले गवत मिळवतात.',
+        'ब्रह्मचर्य आणि तप यांनी देवांनी मृत्यूला दूर लोटले. इंद्रानेही ब्रह्मचर्यानेच देवांसाठी प्रकाश आणला.',
+      ] },
+      { head: 'शिक्षण पूर्ण झाल्यावर', meanings: [
+        'ब्रह्मचारी तेजस्वी ज्ञान धारण करतो. त्याच्यात सगळे देव ओवलेले आहेत. तो श्वास, उच्छ्वास आणि व्यान निर्माण करतो. वाणी, मन, हृदय, ज्ञान आणि बुद्धी यांनाही तो घडवतो.',
+        'हे सगळे घडवत ब्रह्मचारी समुद्रात, पाण्याच्या पृष्ठभागावर, तप करत उभा राहिला. स्नान करून, पिंगट आणि तेजस्वी झालेला तो पृथ्वीवर खूप शोभून दिसतो.',
+      ] },
+    ],
+    wheel: {
+      ask: 'विद्यार्थ्याच्या प्रवासाची एक पायरी निवडा.',
+      items: [
+        ['उपनयन', 'गुरूजवळ नेणे', 'मुंज म्हणजे शिष्याला गुरूजवळ नेणे. त्यातून त्याचा दुसरा जन्म होतो, असे मानत. ‘द्विज’ या शब्दामागे हीच कल्पना आहे.'],
+        ['समिधा', 'रोज लाकडे आणणे', 'शिष्य रोज समिधा आणून गुरूंच्या घरचा अग्नी जपत असे. शिक्षणात पुस्तकाइतकेच रोजचे कामही होते.'],
+        ['मेखला', 'कमरेची दोरी', 'मुंज गवताची मेखला बांधत. मराठीत ‘मुंज’ हे नाव त्यावरूनच आले आहे.'],
+        ['भिक्षा', 'घरोघरी जाणे', 'शिष्य भिक्षा मागत असे. श्रीमंत असो की गरीब, सगळ्यांना नम्रता शिकावी लागे. नवव्या मंत्रात तो पृथ्वीच भिक्षा म्हणून आणतो.'],
+        ['स्नान', 'शिक्षण पूर्ण', 'शिक्षण संपल्यावर शिष्य विधीने स्नान करत असे. त्याला ‘स्नातक’ म्हणत. पदवीधरासाठी आजही हाच शब्द वापरतात.'],
+      ],
+    },
+    says: [
+      'सूक्तात विद्यार्थी हा जगाच्या मध्यभागी आहे. राजा आणि देवही त्याच शिस्तीवर टिकतात. म्हणजे शिकणे हेच सगळ्या शक्तीचे मूळ मानले आहे.',
+      'इथे ब्रह्मचर्य म्हणजे फक्त लग्न न करणे नाही. ब्रह्म, म्हणजे वेद किंवा सत्य, यासाठी केलेले शिस्तबद्ध जगणे, असा त्याचा मोठा अर्थ आहे.',
+    ],
+    world: [
+      ['शिक्षण', 'गुरूंच्या घरी राहणे, समिधा आणणे, भिक्षा मागणे आणि कष्ट करणे, या शिक्षणपद्धतीचे हे सर्वांत जुने सविस्तर वर्णन आहे.'],
+      ['मुलींचे शिक्षण', 'अठराव्या मंत्रात मुलीच्या ब्रह्मचर्याचा उल्लेख आहे. त्यावरून मुलीही वेद शिकत असाव्यात, असे काही अभ्यासक म्हणतात. इतरांच्या मते त्याचा अर्थ फक्त संयम असा आहे.'],
+      ['राज्यव्यवस्था', 'राजाने आधी स्वतःवर राज्य करावे, मगच राष्ट्र राखता येते, असा विचार सतराव्या मंत्रात आहे. पुढे कौटिल्यानेही राजाला इंद्रियांवर विजय मिळवायला सांगितले.'],
+      ['समाज', 'भिक्षेमुळे सगळा गाव विद्यार्थ्यांच्या शिक्षणाला हातभार लावत असे. पण हे शिक्षण सगळ्या वर्गांना खुले नव्हते, हेही लक्षात ठेवायला हवे.'],
+    ],
+    use: [
+      'उपनयनाच्या वेळी आणि गुरुकुलांतल्या कार्यक्रमांत यातले मंत्र म्हणतात.',
+      '‘ब्रह्मचर्येण तपसा राजा राष्ट्रं वि रक्षति’ हे वाक्य शिस्त आणि नेतृत्व यांबद्दल बोलताना सांगितले जाते.',
+    ],
+    debate: [
+      ['‘गुरू पोटात ठेवतात’ म्हणजे काय?', 'ती उपमा आहे. आई बाळाला पोटात सांभाळते, तसे गुरू शिष्याला जपतात आणि ज्ञानाने घडवतात. तीन रात्री म्हणजे उपनयनानंतरचा सुरुवातीचा व्रताचा काळ असावा.'],
+    ],
+    text: 'या सूक्तात २६ मंत्र आहेत. इथे त्यांतले १२ मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही मंत्रांचे अर्थ अवघड आहेत आणि त्यांवर मतभेद आहेत.',
+    today: 'तुम्हाला काही चांगले शिकवणाऱ्या एका शिक्षकांना आज फोन करा किंवा संदेश पाठवा, आणि त्यांचे आभार माना.',
+    more: [
+      { label: 'मेधासूक्त', path: '/vedas/suktas/medha-sukta/' },
+      { label: 'शिक्षणाचे चार भाग', path: '/verses/four-quarters-of-learning/' },
+    ],
+  },
+  en: {
+    title: 'Brahmacāri Sūkta',
+    source: 'Atharvaveda 11.5 (12 selected mantras)',
+    gist: 'The teacher carries the pupil within himself for three nights, says this hymn, and then the pupil is born anew. A simple student becomes the one who holds up the universe. The power of kings, teachers and gods also comes from brahmacarya.',
+    facts: [
+      ['Seer', 'Brahmā, by tradition'],
+      ['Deity', 'The brahmacārin, a student of the Veda'],
+      ['Mantras', '26 in all. 12 of them are given here.'],
+      ['Metre', 'Triṣṭubh, anuṣṭubh and others'],
+      ['In some editions', 'It is numbered 11.7.'],
+    ],
+    parts: [
+      { head: 'The student is born anew', meanings: [
+        'The brahmacārin moves about, stirring both earth and sky. About him all the gods are of one mind. He supports earth and sky, and he satisfies his teacher with his austerity.',
+        'When the teacher takes the brahmacārin near, he places him within himself like a child in the womb. He carries him in his belly for three nights. When he is born, the gods come together to see him.',
+        'This earth is his first fuel stick, the sky is the second, and with the third he fills the space between. With fuel, girdle, hard work and austerity the brahmacārin satisfies the worlds.',
+      ] },
+      { head: 'His journey', meanings: [
+        'The brahmacārin was born first, from Brahman. Clothed in heat, he rose up by austerity. From him were born the highest sacred knowledge and all the gods, together with immortality.',
+        'The brahmacārin goes forth, bright with the fuel stick, dressed in black antelope skin, consecrated and long-bearded. In a moment he goes from the eastern sea to the northern sea. He gathers the worlds together and shapes them again and again.',
+        'The brahmacārin was the first to bring this wide earth and the sky as alms. He makes them his two fuel sticks and worships. All the worlds rest on them.',
+      ] },
+      { head: 'The strength of all', meanings: [
+        'The teacher is a brahmacārin, and the brahmacārin is Prajāpati. Prajāpati rules in splendour. He became Virāj, and then he became mighty Indra.',
+        'By brahmacarya and austerity a king protects his realm. By his own brahmacarya a teacher wishes for a pupil.',
+        'By brahmacarya a girl finds a young husband. By brahmacarya the ox and the horse too win their grass.',
+        'By brahmacarya and austerity the gods drove death away. By brahmacarya Indra brought light to the gods.',
+      ] },
+      { head: 'When the studies are complete', meanings: [
+        'The brahmacārin carries shining sacred knowledge, and all the gods are woven into him. He brings forth the breath that comes in, the breath that goes out and the breath that spreads through the body. He shapes speech, mind, heart, knowledge and understanding.',
+        'Shaping all these, the brahmacārin stood in the sea, on the back of the waters, practising austerity. When he has bathed, brown and glowing, he shines brightly on the earth.',
+      ] },
+    ],
+    wheel: {
+      ask: 'Choose one step in the student’s journey.',
+      items: [
+        ['Upanayana', 'Taken to the teacher', 'Upanayana means bringing the pupil to the teacher. It was seen as a second birth, and the word dvija, “twice-born”, comes from this idea.'],
+        ['Fuel sticks', 'Samidh', 'Each day the pupil brought wood and tended the fire of the teacher’s home. Daily work was as much a part of education as study.'],
+        ['Girdle', 'Mekhalā', 'A girdle of muñja grass was tied around the waist. The Marathi word munj for this ceremony comes from it.'],
+        ['Alms', 'Bhikṣā', 'Pupils went from house to house for food. Rich or poor, all had to learn humility. In mantra 9 the student brings the earth itself as alms.'],
+        ['The bath', 'Studies complete', 'At the end of his studies the pupil took a ritual bath and was called a snātaka. Indian languages still use this word for a graduate.'],
+      ],
+    },
+    says: [
+      'The student stands at the centre of the world in this hymn. Kings and gods depend on the same discipline. Learning is seen as the root of all strength.',
+      'Brahmacarya here is more than not being married. It is a disciplined life lived for brahman, which means the Veda or the truth.',
+    ],
+    world: [
+      ['Education', 'Living in the teacher’s home, bringing fuel, asking for alms and working hard: this is the oldest detailed picture of that way of learning.'],
+      ['Education of girls', 'Mantra 18 mentions the brahmacarya of a girl. Some scholars take it to mean that girls too studied the Veda. Others think that it means only self-restraint.'],
+      ['Politics', 'Mantra 17 says that a king must first rule himself before he can protect his realm. Later Kauṭilya also told kings to master their senses.'],
+      ['Society', 'By giving alms the whole village helped to educate the students. We should also remember that this education was not open to every class.'],
+    ],
+    use: [
+      'Mantras of the hymn are recited at the upanayana and at events in traditional schools.',
+      '“Brahmacaryeṇa tapasā rājā rāṣṭraṁ vi rakṣati” is quoted when people speak about discipline and leadership.',
+    ],
+    debate: [
+      ['What does it mean that the teacher carries the pupil in his belly?', 'It is a comparison. As a mother carries her child, the teacher cares for the pupil and shapes him with knowledge. The three nights are probably the first period of vows after the upanayana.'],
+    ],
+    text: 'The hymn has 26 mantras. Here are 12 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some of the mantras are difficult, and scholars do not agree on them.',
+    today: 'Call or write to one teacher who taught you something good, and thank them.',
+    more: [
+      { label: 'Medhā Sūkta', path: '/vedas/suktas/medha-sukta/' },
+      { label: 'Four quarters of learning', path: '/verses/four-quarters-of-learning/' },
+    ],
+  },
+};

@@ -693,6 +693,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Saṃjñāna Sūkta',
       nameDeva: 'संज्ञान सूक्त',
+      page: 'sanjnana-sukta',
       citation: 'RV 10.191',
       citationDeva: 'ऋग्वेद १०.१९१',
       summary: 'The final hymn of the Rigveda, offering a powerful prayer for unity, harmony in speech, collective assembly, and common minds.',
@@ -837,6 +838,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Śrī Rudram (Namakam)',
       nameDeva: 'श्रीरुद्रम् (नमकम्)',
+      page: 'shri-rudra',
       citation: 'TS 4.5 / VS 16',
       citationDeva: 'तैत्तिरीय ४.५ / वाजसनेयी १६',
       summary: 'A magnificent hymn addressed to Rudra (Shiva) in both his fierce and benevolent aspects, invoking peace, protection, and universal well-being.',
@@ -850,6 +852,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Camakam',
       nameDeva: 'चमकम्',
+      page: 'shri-rudra',
       citation: 'TS 4.7',
       citationDeva: 'तैत्तिरीय ४.७',
       summary: 'A companion hymn to Sri Rudram, praying for daily physical, mental, agricultural, and spiritual blessings using the repeating refrain "ca me" (and to me).',
@@ -863,6 +866,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Śivasaiṅkalpa Sūkta',
       nameDeva: 'शिवसङ्कल्प सूक्त',
+      page: 'shivasankalpa-sukta',
       citation: 'VS 34.1-6',
       citationDeva: 'वाजसनेयी ३४.१-६',
       summary: 'A beautiful prayer of six verses from the Shukla Yajurveda, focusing on the mind and requesting that it always resolve upon noble and auspicious thoughts.',
@@ -889,6 +893,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Mahāmṛtyuñjaya Mantra',
       nameDeva: 'महामृत्युंजय मंत्र',
+      page: 'mahamrityunjaya-mantra',
       citation: 'VS 3.60 / TS 1.8.6',
       citationDeva: 'वाजसनेयी ३.६० / तैत्तिरीय १.८.६',
       summary: 'A verse to Tryambaka (Rudra, later Shiva), asking to be freed from death as a ripe cucumber comes away from its stalk.',
@@ -902,6 +907,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Śānti Mantra',
       nameDeva: 'शांतिमंत्र',
+      page: 'shanti-mantra',
       citation: 'VS 36.17',
       citationDeva: 'वाजसनेयी ३६.१७',
       summary: 'A prayer for peace in the sky, the air, the earth, waters, plants and trees, in the gods and in Brahman, and finally in oneself.',
@@ -984,6 +990,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Bhūmi Sūkta (Pṛthivī Sūkta)',
       nameDeva: 'भूमि सूक्त (पृथ्वी सूक्त)',
+      page: 'bhumi-sukta',
       citation: 'AV 12.1',
       citationDeva: 'अथर्ववेद १२.१',
       summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
@@ -997,6 +1004,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Prāṇa Sūkta',
       nameDeva: 'प्राण सूक्त',
+      page: 'prana-sukta',
       citation: 'AV 11.4',
       citationDeva: 'अथर्ववेद ११.४',
       summary: 'A profound hymn glorifying Prāṇa (the vital breath/life-force) as the supreme ruler of all beings, which animates the universe.',
@@ -1010,6 +1018,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Kāla Sūkta',
       nameDeva: 'काल सूक्त',
+      page: 'kala-sukta',
       citation: 'AV 19.53-54',
       citationDeva: 'अथर्ववेद १९.५३-५४',
       summary: 'A philosophical hymn that pictures Time (Kāla) as a horse with seven reins, the maker of heaven and earth and the ruler of all.',
@@ -1023,6 +1032,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Brahma-Cārī Sūkta',
       nameDeva: 'ब्रह्मचारी सूक्त',
+      page: 'brahmachari-sukta',
       citation: 'AV 11.5',
       citationDeva: 'अथर्ववेद ११.५',
       summary: 'Praises the Vedic student (Brahmachari), whose discipline and austerity (Tapas) are said to hold up earth and heaven.',
