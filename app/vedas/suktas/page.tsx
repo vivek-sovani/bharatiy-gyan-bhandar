@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <Header />
-      <SuktaList suktas={SUKTAS.map((s) => ({ id: s.id, deva: s.name, mr: brief(s.mr), en: brief(s.en) }))} />
+      <SuktaList suktas={SUKTAS.map((s) => ({ id: s.id, group: s.group, deva: s.name, mr: brief(s.mr), en: brief(s.en) }))} />
       <Footer />
     </>
   );

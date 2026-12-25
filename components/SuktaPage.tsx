@@ -1,12 +1,15 @@
 'use client';
 
+import { useMemo } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import { transliterate } from '@/lib/transliterate';
 import type { Sukta } from '@/lib/suktas';
+import { suktaCard } from '@/lib/verse-message';
+import VerseCard from './VerseCard';
 import VerseWheel from './VerseWheel';
 
-export default function SuktaPage({ sukta }: { sukta: Sukta }) {
+export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: string; mr: string; en: string } }) {
   const { lang } = useLanguage();
   const mr = lang === 'mr';
   const x = sukta[lang];
@@ -14,6 +17,7 @@ export default function SuktaPage({ sukta }: { sukta: Sukta }) {
   const pairs = (list: [string, string][]) => list.map(([head, text]) => (
     <div key={head} className="sukta-point"><h3>{head}</h3><p>{text}</p></div>
   ));
+  const card = useMemo(() => suktaCard(sukta), [sukta]);
   let n = 0;
 
   return (
@@ -38,12 +42,13 @@ export default function SuktaPage({ sukta }: { sukta: Sukta }) {
         {x.parts.map((part) => (
           <div key={part.head} className="sukta-part">
             <h3>{part.head}</h3>
-            <ol start={n + 1}>
+            <ol>
               {part.meanings.map((meaning) => {
+                const no = sukta.nums?.[n] ?? n + 1;
                 const deva = sukta.verses[n++].split('\n');
                 return (
-                  <li key={n} className="sukta-rc">
-                    <span className="sukta-no" aria-hidden="true">{digits(n)}</span>
+                  <li key={no} value={no} className="sukta-rc">
+                    <span className="sukta-no" aria-hidden="true">{digits(no)}</span>
                     <div>
                       <p className="sukta-deva deva-only" lang="sa">{deva.map((l) => <span key={l}>{l}</span>)}</p>
                       {!mr && <p className="verse-translit">{deva.map((l) => <span key={l}>{transliterate(l)}</span>)}</p>}
@@ -81,7 +86,9 @@ export default function SuktaPage({ sukta }: { sukta: Sukta }) {
 
       <section>
         <h2>{mr ? 'इथे कोणता पाठ दिला आहे?' : 'Which text is given here?'}</h2>
-        <p className="verse-note">{x.text}</p>
+        <p className="verse-note">{x.text ?? (mr
+          ? 'इथे ऋग्वेदाच्या शाकल शाखेचा पाठ दिला आहे. तो संस्कृत विकिस्रोतावरून घेतला आहे. त्यात स्वरचिन्हे दिलेली नाहीत. म्हणून सूक्त म्हणायला शिकायचे असेल, तर ते जाणकारांकडून ऐकून शिकावे.'
+          : 'This is the text of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. The accent marks are not shown, so anyone who wants to learn to recite the hymn should learn it by ear from a teacher.')}</p>
       </section>
 
       <section className="verse-today">
@@ -89,8 +96,14 @@ export default function SuktaPage({ sukta }: { sukta: Sukta }) {
         <p>{x.today}</p>
       </section>
 
+      <VerseCard key={`${sukta.id}-${lang}`} verse={card} />
+
       <nav className="verse-more" aria-label={mr ? 'पुढे वाचा' : 'Read on'}>
-        <p>{x.more.map((m) => <Link key={m.path} href={m.path}>{m.label}</Link>)}</p>
+        <Link className="today-go" href={`/vedas/suktas/${next.id}/`}>{mr ? 'पुढचे सूक्त' : 'Next hymn'}: {next[lang]}</Link>
+        <p>
+          <Link href="/vedas/suktas/">{mr ? 'सगळी सूक्ते' : 'All hymns'}</Link>
+          {x.more.map((m) => <Link key={m.path} href={m.path}>{m.label}</Link>)}
+        </p>
       </nav>
     </main>
   );

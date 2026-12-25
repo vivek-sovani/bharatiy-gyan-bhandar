@@ -2,7 +2,8 @@ import type { Sukta } from './types';
 
 export const SHRI: Sukta = {
   id: 'shri-sukta',
-  veda: 'rig',
+  group: 'goddess',
+  cardVerse: 0,
   name: 'श्रीसूक्तम्',
   verses: [
     'हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥',

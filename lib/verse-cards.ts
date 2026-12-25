@@ -1,5 +1,6 @@
 type CardText = { title: string; meaning: string; source: string };
-export type Card = { id: string; subhashit?: number; deva: string[]; mr: CardText; en: CardText };
+// A hymn's card carries the address of its page; the others live under /verses/.
+export type Card = { id: string; path?: string; subhashit?: number; deva: string[]; mr: CardText; en: CardText };
 
 const NITI = { mr: 'भर्तृहरी, नीतिशतक', en: 'Bhartṛhari, Nītiśataka' };
 const VAIRAGYA = { mr: 'भर्तृहरी, वैराग्यशतक', en: 'Bhartṛhari, Vairāgyaśataka' };

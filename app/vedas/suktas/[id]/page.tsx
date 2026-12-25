@@ -15,17 +15,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const s = SUKTAS.find((x) => x.id === id);
   if (!s) return {};
-  return withOg('vedas', { title: `${s.mr.title} · ${s.en.title}`, description: s.mr.gist });
+  return withOg(`verses/${s.id}`, { title: `${s.mr.title} · ${s.en.title}`, description: s.mr.gist });
 }
 
 export default async function Page({ params }: Props) {
   const { id } = await params;
-  const sukta = SUKTAS.find((x) => x.id === id);
-  if (!sukta) notFound();
+  const at = SUKTAS.findIndex((x) => x.id === id);
+  if (at < 0) notFound();
+  const sukta = SUKTAS[at];
+  const next = SUKTAS[(at + 1) % SUKTAS.length];
   return (
     <>
       <Header />
-      <SuktaPage sukta={sukta} />
+      <SuktaPage sukta={sukta} next={{ id: next.id, mr: next.mr.title, en: next.en.title }} />
       <Footer />
     </>
   );

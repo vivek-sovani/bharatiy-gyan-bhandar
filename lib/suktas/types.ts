@@ -12,16 +12,33 @@ export type SuktaText = {
   world: [string, string][];
   use: string[];
   debate: [string, string][];
-  text: string;
+  // Which reading is printed; left out when it is the plain Śākala text of the Ṛgveda.
+  text?: string;
   today: string;
   more: { label: string; path: string }[];
 };
 
+export const SUKTA_GROUPS = {
+  creation: { mr: 'विश्व आणि मोठे प्रश्न', en: 'The universe and the big questions' },
+  deity: { mr: 'देवता', en: 'The gods' },
+  goddess: { mr: 'देवी', en: 'The goddesses' },
+  life: { mr: 'रोजचे जगणे', en: 'Everyday life' },
+  prayer: { mr: 'प्रार्थना आणि शांती', en: 'Prayer and peace' },
+  atharva: { mr: 'अथर्ववेदातली सूक्ते', en: 'Hymns of the Atharvaveda' },
+  stotra: { mr: 'वेदांच्या बाहेरचे, पण रोज म्हटले जाणारे', en: 'Not from the Vedas, but recited every day' },
+} as const;
+
+export type SuktaGroup = keyof typeof SUKTA_GROUPS;
+
 export type Sukta = {
   id: string;
-  veda: 'rig' | 'yajur' | 'sama' | 'atharva';
+  group: SuktaGroup;
   name: string;
   verses: string[];
+  // The verses' own numbers, when the page gives a selection.
+  nums?: number[];
+  // The verse on the share card, counted from 0.
+  cardVerse: number;
   mr: SuktaText;
   en: SuktaText;
 };

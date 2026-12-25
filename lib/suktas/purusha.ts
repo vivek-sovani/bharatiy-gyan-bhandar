@@ -2,7 +2,8 @@ import type { Sukta } from './types';
 
 export const PURUSHA: Sukta = {
   id: 'purusha-sukta',
-  veda: 'rig',
+  group: 'creation',
+  cardVerse: 0,
   name: 'पुरुषसूक्तम्',
   verses: [
     'सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।\nस भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम् ॥',

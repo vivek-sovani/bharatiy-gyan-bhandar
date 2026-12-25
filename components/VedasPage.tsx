@@ -677,6 +677,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Nāsadīya Sūkta',
       nameDeva: 'नासदीय सूक्त',
+      page: 'nasadiya-sukta',
       citation: 'RV 10.129',
       citationDeva: 'ऋग्वेद १०.१२९',
       summary: 'The famous Hymn of Creation exploring the origin of the cosmos with deep philosophical inquiry, famously questioning: "Who knows whence it first came into being?"',
@@ -707,6 +708,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Gāyatrī Mantra (from Savitṛ Sūkta)',
       nameDeva: 'गायत्री मंत्र (सवितृ सूक्त)',
+      page: 'gayatri-mantra',
       citation: 'RV 3.62.10',
       citationDeva: 'ऋग्वेद ३.६२.१०',
       summary: 'The most widely recited Rigvedic verse, addressed to the solar deity Savitṛ, praying that he inspire our understanding.',
@@ -722,6 +724,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Vāk Sūkta / Devī Sūkta',
       nameDeva: 'वाक् सूक्त / देवी सूक्त',
+      page: 'devi-sukta',
       citation: 'RV 10.125',
       citationDeva: 'ऋग्वेद १०.१२५',
       summary: 'A profound hymn where the goddess Vāk (Speech/Cosmic Power) speaks in the first person, declaring herself as the sustaining energy of the entire universe.',
@@ -737,6 +740,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Hiraṇyagarbha Sūkta',
       nameDeva: 'हिरण्यगर्भ सूक्त',
+      page: 'hiranyagarbha-sukta',
       citation: 'RV 10.121',
       citationDeva: 'ऋग्वेद १०.१२१',
       summary: 'Hymn to the "Golden Womb/Child", celebrating the source of all light, life, and creation, asking rhetorically: "To which deity should we offer our worship?"',
@@ -752,6 +756,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Agni Sūkta',
       nameDeva: 'अग्निसूक्त',
+      page: 'agni-sukta',
       citation: 'RV 1.1',
       citationDeva: 'ऋग्वेद १.१',
       summary: 'The very first hymn of the Rigveda, by the seer Madhucchandas, invoking Agni as the priest of the sacrifice and the messenger who carries offerings between humans and the gods.',

@@ -1,4 +1,4 @@
-// Draws public/og/verses/<id>.jpg, the picture a chat app shows for a verse link, from the card on each built verse page.
+// Draws public/og/verses/<id>.jpg, the picture a chat app shows for a verse link, from the card on each built verse and hymn page.
 // Run after a verse's words change: npm run build && node scripts/verse-previews.cjs   (needs Playwright)
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -18,15 +18,18 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
     fs.createReadStream(file).pipe(res);
   }).listen(0);
   const base = `http://localhost:${server.address().port}`;
-  const ids = fs.readdirSync(path.join(OUT, 'verse-text')).map((f) => f.replace('.json', ''));
+  const pages = fs.readdirSync(path.join(OUT, 'verse-text')).map((f) => {
+    const id = f.replace('.json', '');
+    return { id, at: JSON.parse(fs.readFileSync(path.join(OUT, 'verse-text', f), 'utf8')).path ?? `/verses/${id}/` };
+  });
   fs.mkdirSync(TO, { recursive: true });
   const browser = await chromium.launch();
   const context = await browser.newContext();
   await context.addInitScript(() => { localStorage['bgb-lang'] = 'mr'; localStorage['bgb-theme'] = 'cream'; });
   await Promise.all([0, 1, 2, 3].map(async (k) => {
     const page = await context.newPage();
-    for (let i = k; i < ids.length; i += 4) {
-      await page.goto(`${base}/verses/${ids[i]}/`, { waitUntil: 'domcontentloaded' });
+    for (let i = k; i < pages.length; i += 4) {
+      await page.goto(`${base}${pages[i].at}`, { waitUntil: 'domcontentloaded' });
       // A save button that is ready means the card has been drawn with its fonts.
       await page.locator('.verse-share-actions .today-go:not([disabled])').waitFor();
       const jpg = await page.evaluate(() => {
@@ -40,10 +43,10 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
         ctx.drawImage(card, 90, 0, 720, 900);
         return c.toDataURL('image/jpeg', 0.85).split(',')[1];
       });
-      fs.writeFileSync(path.join(TO, `${ids[i]}.jpg`), Buffer.from(jpg, 'base64'));
+      fs.writeFileSync(path.join(TO, `${pages[i].id}.jpg`), Buffer.from(jpg, 'base64'));
     }
   }));
   await browser.close();
   server.close();
-  console.log(`verse previews: ${ids.length} → public/og/verses/`);
+  console.log(`verse previews: ${pages.length} → public/og/verses/`);
 })();

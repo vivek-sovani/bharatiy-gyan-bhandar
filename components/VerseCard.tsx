@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { useLanguage } from '@/lib/LanguageContext';
 import { canShareFile, canShareText, shareFiles, shareText } from '@/lib/share-file';
-import { SITE, fullMessage, shortText } from '@/lib/verse-message';
+import { SITE, address, fullMessage, shortText } from '@/lib/verse-message';
 import type { Card } from '@/lib/verse-cards';
 
 export type CardVerse = Omit<Card, 'subhashit'>;
@@ -60,6 +60,13 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
   ctx.textAlign = 'center';
   ctx.textBaseline = 'alphabetic';
 
+  if (verse.path) {
+    let big = 60;
+    do { big -= 2; ctx.font = `600 ${big}px ${body}`; } while (ctx.measureText(x.title).width > W - 180);
+    ctx.fillStyle = color('--gold-deep');
+    ctx.fillText(x.title, W / 2, 342);
+  }
+
   let size = verse.deva.length > 1 ? 58 : 88;
   ctx.font = `${size}px ${DEVA}`;
   const widest = Math.max(...verse.deva.map((l) => ctx.measureText(l).width));
@@ -68,7 +75,7 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
 
   let small = 42;
   let lines: string[] = [];
-  const top = 300;
+  const top = verse.path ? 390 : 300;
   const bottom = H - 150;
   const heightOf = () => verse.deva.length * verseGap + 80 + lines.length * small * 1.55 + 70;
   do {
@@ -103,12 +110,12 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
   ctx.fillText(SITE, W / 2, H - 82);
 }
 
-type Row = { kind: 'title' | 'head' | 'text' | 'gap'; text: string };
-const HEIGHT = { title: 1.9, head: 1.75, text: 1.55, gap: 0.7 };
-const SCALE = { title: 1.35, head: 1.15, text: 1, gap: 1 };
+type Row = { kind: 'title' | 'head' | 'verse' | 'text' | 'gap'; text: string };
+const HEIGHT = { title: 1.9, head: 1.75, verse: 1.55, text: 1.55, gap: 0.7 };
+const SCALE = { title: 1.35, head: 1.15, verse: 1, text: 1, gap: 1 };
 
 // WhatsApp cuts the text under a picture at 1024 characters, so the full text travels as pictures too.
-function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body: string, room: number): Row[][] {
+function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body: string, room: number, whole: boolean): Row[][] {
   const rows: Row[] = [];
   // The last two lines are the archive's name and the link, which every page carries in its footer.
   const all = full.split('\n').slice(0, -2);
@@ -117,7 +124,7 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
     // The verse itself stands at the head of every page.
     if (i > 0 && i < source && /[\u0900-\u097F]/.test(line)) return;
     const bold = /^\*(.*)\*$/.exec(line);
-    const kind = !line ? 'gap' : bold ? (i ? 'head' : 'title') : 'text';
+    const kind = !line ? 'gap' : bold ? (i ? 'head' : 'title') : /[।॥]$/.test(line) ? 'verse' : 'text';
     ctx.font = `${size * SCALE[kind]}px ${body}`;
     for (const text of wrap(ctx, bold ? bold[1] : line, W - 200)) rows.push({ kind, text });
   });
@@ -126,7 +133,15 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
   rows.forEach((row, i) => {
     const need = (n: number) => rows.slice(i, i + n).reduce((sum, x) => sum + HEIGHT[x.kind] * size, 0);
     // A heading never stays behind at the foot of a page without its text.
-    if (used + need(row.kind === 'head' ? 3 : 1) > room) { pages.push([]); used = 0; }
+    let together = row.kind === 'head' ? 3 : 1;
+    // In a hymn each verse stays on one page with its meaning.
+    if (whole && rows[i - 1]?.kind === 'gap') {
+      const from = row.kind === 'head' && rows[i + 1]?.kind === 'gap' ? i + 2 : i;
+      const end = rows.findIndex((x, k) => k > from && x.kind === 'gap');
+      const block = (end < 0 ? rows.length : end) - i;
+      if (need(block) <= room) together = block;
+    }
+    if (used + need(together) > room) { pages.push([]); used = 0; }
     if (row.kind === 'gap' && !used) return;
     pages[pages.length - 1].push(row);
     used += HEIGHT[row.kind] * size;
@@ -134,7 +149,11 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
   return pages.filter((page) => page.some((row) => row.kind !== 'gap'));
 }
 
-function drawText(full: string, id: string, deva: string[], lang: 'mr' | 'en', brand: string): HTMLCanvasElement[] {
+// Chrome refuses to share more than ten files at once, and the card is one of them.
+const MOST = 9;
+
+function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): HTMLCanvasElement[] {
+  const { deva } = verse;
   const css = getComputedStyle(document.documentElement);
   const color = (name: string) => css.getPropertyValue(name).trim();
   const body = lang === 'mr' ? DEVA : `"Lora", ${DEVA}`;
@@ -143,9 +162,10 @@ function drawText(full: string, id: string, deva: string[], lang: 'mr' | 'en', b
   const room = H - 190 - top;
   const probe = document.createElement('canvas').getContext('2d')!;
   let size = 34;
-  let pages = layText(probe, full, size, body, room);
+  let pages = layText(probe, full, size, body, room, !!verse.path);
+  while (pages.length > MOST && size > 24) pages = layText(probe, full, --size, body, room, !!verse.path);
   for (let bigger = size + 1; bigger <= 42; bigger++) {
-    const next = layText(probe, full, bigger, body, room);
+    const next = layText(probe, full, bigger, body, room, !!verse.path);
     if (next.length > pages.length) break;
     size = bigger;
     pages = next;
@@ -187,7 +207,7 @@ function drawText(full: string, id: string, deva: string[], lang: 'mr' | 'en', b
     const digits = (v: number) => v.toLocaleString(lang === 'mr' ? 'mr-IN-u-nu-deva' : 'en');
     ctx.fillText(`${brand} · ${digits(n + 1)}/${digits(pages.length)}`, W / 2, H - 122);
     ctx.font = `22px ${LATIN}`;
-    ctx.fillText(`${SITE}/verses/${id}`, W / 2, H - 82);
+    ctx.fillText(address(verse).replace(/\/$/, ''), W / 2, H - 82);
     return canvas;
   });
 }
@@ -229,8 +249,9 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     const paint = async () => {
       // The Devanagari font loads in pieces, only for letters asked for, so ask with the real text.
       await Promise.all([
-        document.fonts.load(`40px ${DEVA}`, verse.deva.join('') + x.meaning + x.source + brand),
-        document.fonts.load(`40px ${LATIN}`, x.meaning + SITE),
+        document.fonts.load(`40px ${DEVA}`, verse.deva.join('') + x.title + x.meaning + x.source + brand),
+        document.fonts.load(`40px ${LATIN}`, x.title + x.meaning + SITE),
+        document.fonts.load(`600 40px ${mr ? DEVA : LATIN}`, x.title),
       ]).catch(() => {});
       const canvas = ref.current;
       if (!live || !canvas) return;
@@ -260,7 +281,7 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
         document.fonts.load(`40px ${LATIN}`, page.full + brand + SITE),
       ]).catch(() => {});
       if (!live) return;
-      const files = await Promise.all(drawText(page.full, verse.id, verse.deva, lang, brand).map((c, i) => toFile(c, `${verse.id}-${lang}-${i + 2}.png`)));
+      const files = await Promise.all(drawText(page.full, verse, lang, brand).map((c, i) => toFile(c, `${verse.id}-${lang}-${i + 2}.png`)));
       if (live && files.every((f) => f !== null)) setTextFiles(files);
     };
     paint();
@@ -279,14 +300,14 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
   };
   const copy = async (which: 'short' | 'full') => {
     try {
-      await navigator.clipboard.writeText(which === 'full' ? fullMessage(page!.full, verse.id, lang) : caption);
+      await navigator.clipboard.writeText(which === 'full' ? fullMessage(page!.full, verse, lang) : caption);
       setCopied(which);
       setTimeout(() => setCopied(null), 2500);
     } catch { /* clipboard unavailable */ }
   };
   const sendFull = async () => {
     if (!sendsText) { copy('full'); return; }
-    try { await shareText(fullMessage(page!.full, verse.id, lang)); } catch { /* the reader closed the share sheet */ }
+    try { await shareText(fullMessage(page!.full, verse, lang)); } catch { /* the reader closed the share sheet */ }
   };
   const save = () => {
     if (!file) return;
@@ -305,7 +326,7 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
       <div>
         <h2>{mr ? 'कोणाला तरी पाठवा' : 'Send it to someone'}</h2>
         {canShare
-          ? <p>{mr ? '‘चित्ररूपी मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात जातो. त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : '“Text as pictures” sends the verse card and the whole text, with its story, as pictures. The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
+          ? <p>{mr ? (verse.path ? '‘चित्ररूपी मजकूर’ निवडल्यास ऋचेचे चित्र आणि ऋचांचा अर्थ चित्रांच्या रूपात जातो.' : '‘चित्ररूपी मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात जातो.') + ' त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : (verse.path ? '“Text as pictures” sends the verse card and the verses with their meaning as pictures.' : '“Text as pictures” sends the verse card and the whole text, with its story, as pictures.') + ' The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
           : file && native
           ? <p>{mr ? 'चित्र पाठवण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर पाठवता येईल.' : 'Sending the picture needs the newer version of the app. Until then you can send the text.'}</p>
           : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र पाठवता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot send the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
