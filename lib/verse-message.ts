@@ -34,3 +34,13 @@ export function fullText(v: Verse, lang: Lang): string {
     '', mr ? 'भारतीय ज्ञान भंडार' : 'Bhāratīya Jñāna Bhaṇḍāra', link(v.id),
   ].join('\n');
 }
+
+// WhatsApp folds a long message behind "Read more", so the link and a word about the rest go above the fold.
+export function fullMessage(full: string, id: string, lang: Lang): string {
+  const parts = full.split('\n\n');
+  const [note, open] = lang === 'mr'
+    ? ['📖 गोष्ट आणि बाकीचा मजकूर याच संदेशात खाली आहे. तो दिसत नसेल, तर ‘Read more’ वर टॅप करा.', '🔗 वेबसाइटवर वाचण्यासाठी:']
+    : ['📖 The story and the rest are below in this message. If you cannot see them, tap “Read more”.', '🔗 To read it on the website:'];
+  parts.splice(1, 0, `${note}\n${open}\n${link(id)}`);
+  return parts.join('\n\n');
+}

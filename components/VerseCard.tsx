@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { useLanguage } from '@/lib/LanguageContext';
 import { canShareFile, canShareText, shareFiles, shareText } from '@/lib/share-file';
-import { SITE, shortText } from '@/lib/verse-message';
+import { SITE, fullMessage, shortText } from '@/lib/verse-message';
 import type { Card } from '@/lib/verse-cards';
 
 export type CardVerse = Omit<Card, 'subhashit'>;
@@ -279,14 +279,14 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
   };
   const copy = async (which: 'short' | 'full') => {
     try {
-      await navigator.clipboard.writeText(which === 'full' ? page!.full : caption);
+      await navigator.clipboard.writeText(which === 'full' ? fullMessage(page!.full, verse.id, lang) : caption);
       setCopied(which);
       setTimeout(() => setCopied(null), 2500);
     } catch { /* clipboard unavailable */ }
   };
   const sendFull = async () => {
     if (!sendsText) { copy('full'); return; }
-    try { await shareText(page!.full); } catch { /* the reader closed the share sheet */ }
+    try { await shareText(fullMessage(page!.full, verse.id, lang)); } catch { /* the reader closed the share sheet */ }
   };
   const save = () => {
     if (!file) return;
