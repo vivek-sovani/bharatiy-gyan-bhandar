@@ -772,6 +772,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Nadī Sūkta (River Hymn)',
       nameDeva: 'नदी सूक्त',
+      page: 'nadi-sukta',
       citation: 'RV 10.75',
       citationDeva: 'ऋग्वेद १०.७५',
       summary: 'A hymn to the rivers, naming and praising the great waters of the Sapta-Sindhu from the Gaṅgā in the east to the Sindhu and beyond — a vital source for the geography of Vedic India.',
@@ -802,6 +803,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Akṣa Sūkta (The Gambler\'s Lament)',
       nameDeva: 'अक्ष सूक्त (द्यूत सूक्त)',
+      page: 'aksha-sukta',
       citation: 'RV 10.34',
       citationDeva: 'ऋग्वेद १०.३४',
       summary: 'A very human hymn in which a gambler laments his ruin by the dice and the loss of his wife and home. It ends with the advice to leave the dice and work the field.',
@@ -817,6 +819,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Maṇḍūka Sūkta (Hymn of the Frogs)',
       nameDeva: 'मण्डूक सूक्त (बेडकांचे सूक्त)',
+      page: 'manduka-sukta',
       citation: 'RV 7.103',
       citationDeva: 'ऋग्वेद ७.१०३',
       summary: 'A vivid hymn comparing the frogs that croak in chorus at the first monsoon rains to Vedic priests chanting in unison around the sacrificial fire.',
