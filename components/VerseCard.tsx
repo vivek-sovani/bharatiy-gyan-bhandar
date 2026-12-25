@@ -121,7 +121,7 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
   const all = full.split('\n').slice(0, -2);
   const source = all.findIndex((line) => line.startsWith('— '));
   all.forEach((line, i) => {
-    // The verse itself stands at the head of every page.
+    // The card that goes first already shows the verse.
     if (i > 0 && i < source && /[\u0900-\u097F]/.test(line)) return;
     const bold = /^\*(.*)\*$/.exec(line);
     // A mantra's line can end without a danda, so look ahead to the one that closes the verse.
@@ -156,13 +156,10 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
 const MOST = 9;
 
 function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): HTMLCanvasElement[] {
-  // A hymn's pages carry every verse in order, so only a single verse stands at the head.
-  const deva = verse.path ? [] : verse.deva;
   const css = getComputedStyle(document.documentElement);
   const color = (name: string) => css.getPropertyValue(name).trim();
   const body = lang === 'mr' ? DEVA : `"Lora", ${DEVA}`;
-  const verseGap = 52;
-  const top = deva.length ? 130 + deva.length * verseGap : 90;
+  const top = 90;
   const room = H - 190 - top;
   const probe = document.createElement('canvas').getContext('2d')!;
   let size = 34;
@@ -184,21 +181,6 @@ function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: stri
     ctx.strokeStyle = color('--gold');
     ctx.lineWidth = 4;
     ctx.strokeRect(40, 40, W - 80, H - 80);
-    ctx.textAlign = 'center';
-    ctx.fillStyle = color('--maroon');
-    if (deva.length) {
-      let verseSize = 36;
-      ctx.font = `${verseSize}px ${DEVA}`;
-      const widest = Math.max(...deva.map((l) => ctx.measureText(l).width));
-      if (widest > W - 180) verseSize = Math.floor((verseSize * (W - 180)) / widest);
-      ctx.font = `${verseSize}px ${DEVA}`;
-      deva.forEach((l, i) => ctx.fillText(l, W / 2, 118 + i * verseGap));
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(W / 2 - 90, top - 22);
-      ctx.lineTo(W / 2 + 90, top - 22);
-      ctx.stroke();
-    }
     ctx.textAlign = 'left';
     let y = top;
     for (const row of rows) {
