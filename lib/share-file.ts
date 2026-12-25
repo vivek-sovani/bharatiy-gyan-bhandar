@@ -25,9 +25,9 @@ const base64 = (file: File) => new Promise<string>((ok, fail) => {
   r.readAsDataURL(file);
 });
 
-export async function shareFile(file: File, text: string): Promise<void> {
-  if (!Capacitor.isNativePlatform()) return navigator.share({ files: [file], text });
+export async function shareFiles(files: File[], text: string): Promise<void> {
+  if (!Capacitor.isNativePlatform()) return navigator.share({ files, text });
   const [{ Filesystem, Directory }, { Share }] = await Promise.all([import('@capacitor/filesystem'), import('@capacitor/share')]);
-  const { uri } = await Filesystem.writeFile({ path: file.name, data: await base64(file), directory: Directory.Cache });
-  await Share.share({ text, files: [uri] });
+  const saved = await Promise.all(files.map(async (f) => Filesystem.writeFile({ path: f.name, data: await base64(f), directory: Directory.Cache })));
+  await Share.share({ text, files: saved.map((x) => x.uri) });
 }
