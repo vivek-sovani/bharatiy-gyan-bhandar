@@ -1,0 +1,298 @@
+import type { TopicDay } from './types';
+
+const Q_MR = 'आजचा प्रश्न';
+const Q_EN = 'Today’s question';
+
+export const T4: TopicDay[] = [
+  {
+    day: 211, topic: 'cotton-indigo', emoji: '👖', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'रंगारी निळीच्या कुंडातून कापड बाहेर काढतो. पण ते निळं नसतं, चक्क *हिरवट* असतं! आणि मग डोळ्यांदेखत निळं होतं.\n\nकशामुळे?',
+      options: ['उन्हामुळे', 'हवेमुळे', 'मिठामुळे', 'रंगाऱ्याच्या फुंकरीमुळे'],
+      reveal: 'हवा लागली, की रंग खुलतो! कुंड तयार झालं की नाही, हे कळायला रंगाऱ्याकडे सूत्रं नव्हती. तो कुंडाचा *वास घ्यायचा, चव घ्यायचा* आणि फेस पाहायचा.',
+      tease: 'इंग्रजांनी ढाक्याच्या विणकरांचे *अंगठे कापले*, असं आपण ऐकलं आहे. खरंच तसं झालं होतं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A dyer lifts a cloth out of the indigo vat. But it isn’t blue, it is *greenish*! Then it turns blue before your eyes.\n\nWhat does that?',
+      options: ['The sun', 'The air', 'Salt', 'The dyer blowing on it'],
+      reveal: 'The moment air touches it, the blue appears! And the dyer had no formulas to tell him when the vat was ready. He *smelled it, tasted it* and looked at the foam.',
+      tease: 'People say the British *cut off the thumbs* of the weavers of Dhaka. Did that really happen?',
+    },
+  },
+  {
+    day: 212, topic: 'five-elements', emoji: '🏺', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'मातीचं मडकं घ्या. त्यात *माती* आहे. *पाण्याने* ती मऊ झाली, *वाऱ्याने* वाळली, *आगीने* पक्की झाली. पंचमहाभूतांपैकी चार झाली!\n\nमग पाचवं मडक्यात कुठे आहे?',
+      options: ['आतल्या रिकाम्या जागेत', 'मडक्याच्या रंगात', 'कुंभाराच्या हातात', 'मडक्याच्या काठावर'],
+      reveal: 'पाचवं म्हणजे *आकाश*, सगळ्यांना जागा देणारं! आणि मडक्यात सगळ्यात उपयोगाची तीच रिकामी जागा. ती नसती, तर पाणी भरलं असतं कुठे? 😊',
+      tease: 'अंगठीत विशिष्ट *खडा* घातला, की शरीरातली पंचमहाभूतं संतुलित होतात, असं म्हणतात. त्याला काही पुरावा आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Take a clay pot. There is *earth* in it. *Water* made it soft, *wind* dried it, *fire* made it hard. That is four of the five elements!\n\nWhere in the pot is the fifth?',
+      options: ['In the empty space inside', 'In its colour', 'In the potter’s hands', 'On its rim'],
+      reveal: 'The fifth is *ākāśa*, space, which gives everything room! And that emptiness is the most useful part of a pot. Without it, where would the water go? 😊',
+      tease: 'Some people wear *gemstone rings* to balance the five elements in the body. Is there any evidence for it?',
+    },
+  },
+  {
+    day: 213, topic: 'arthashastra', emoji: '🪙', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'कर कोणालाच आवडत नाही. पण खजिना रिकामा असेल, तर राज्य चालणार कसं?\n\nम्हणून कौटिल्यांचं अर्थशास्त्र एक *उपमा* देतं. कर कसा घ्यावा?',
+      options: ['ऊस पिळावा तसा', 'मासे जाळ्यात पकडावेत तसा', 'गाय दोहावी तसा', 'पिकलेलं फळ तोडावं तसा'],
+      reveal: 'कच्चं फळ तोडलं, तर फळ वाया जातं आणि झाडही दुखावतं. म्हणून *वेळ पाहून* घ्यायचं! आणि शेतकऱ्याला बियाणं द्यावं, तलाव बांधावेत, हेही राजाचंच काम.',
+      tease: 'याच पुस्तकात राजाचे *हेर* गावोगाव फिरतात, तेही वेष बदलून. ते कोणकोणते वेष घेतात?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Nobody likes taxes. But how can a kingdom run on an empty treasury?\n\nSo Kauṭilya’s Arthaśāstra offers a *picture*. How should taxes be collected?',
+      options: ['Like pressing sugar cane', 'Like netting fish', 'Like milking a cow', 'Like plucking ripe fruit'],
+      reveal: 'Pluck it unripe, and the fruit is lost and the tree is hurt too. So wait for the *right time*! The king also had to give farmers seed and build reservoirs.',
+      tease: 'In the same book the king’s *spies* go everywhere in disguise. What do they dress up as?',
+    },
+  },
+  {
+    day: 214, topic: 'atom', emoji: '✨', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'खिडकीतून ऊन येतं, आणि त्यात धुळीचे कण नाचतात. वैशेषिक म्हणायचे, डोळ्यांना दिसणारी सगळ्यात *लहान* वस्तू हीच.\n\nत्यांच्या हिशेबाने अशा एका कणात किती परमाणू?',
+      options: ['एकच', 'सहा', 'एक हजार', 'मोजताच येणार नाहीत'],
+      reveal: 'दोन परमाणूंची एक जोडी, आणि तीन जोड्यांचा एक धूलिकण! हे गणित नंतरच्या ग्रंथांतलं. त्यांनी ते *विचार करून* मांडलं, मोजून नाही. म्हणून आजचा अणू वेगळा.',
+      tease: 'या शाळेचे मुनी *कणाद*. या नावाचा अर्थ "कण खाणारा"! असं नाव त्यांना कसं पडलं असेल?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Sunlight comes through the window, and specks of dust dance in it. The Vaiśeṣika thinkers said this is the *smallest* thing the eye can see.\n\nBy their count, how many atoms are in one speck?',
+      options: ['Just one', 'Six', 'A thousand', 'Too many to count'],
+      reveal: 'Two atoms make a pair, and three pairs make a speck! The sum comes from the school’s later books. They *thought it out* and never measured it, so today’s atom is a different thing.',
+      tease: 'The sage of this school was *Kaṇāda*. His name means “grain-eater”! How might he have got it?',
+    },
+  },
+  {
+    day: 215, topic: 'cyclical-time', emoji: '🎡', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'ऋग्वेदातलं एक कोडं सोडवा! *बारा आऱ्यांचं* एक चाक आकाशाभोवती फिरत राहतं. ते कधीच जुनं होत नाही.\n\nहे चाक म्हणजे काय?',
+      options: ['सूर्याचा रथ', 'चंद्र', 'कुंभाराचं चाक', 'वर्ष'],
+      reveal: 'वर्ष फिरून येतं, पण *तेच* वर्ष परत येत नाही. वसंत पुन्हा येतो, तोवर झाडाच्या खोडात एक वर्तुळ वाढलेलं असतं. चाक फिरतं, आणि पुढेही जातं!',
+      tease: 'काळ चाकासारखा फिरतो, तर मग सगळं *जसंच्या तसं* पुन्हा घडणार का? हाच मेसेज तुम्ही पुन्हा वाचणार का? 😄',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Here is a riddle from the Ṛgveda! A wheel with *twelve spokes* keeps turning around the sky, and it never grows old.\n\nWhat is it?',
+      options: ['The sun’s chariot', 'The moon', 'A potter’s wheel', 'The year'],
+      reveal: 'The year comes round, but never the *same* year. By the time spring returns, the tree has grown one more ring. The wheel turns, and it also rolls forward!',
+      tease: 'If time goes round like a wheel, will everything happen again *exactly* as before? Will you read this very message again? 😄',
+    },
+  },
+  {
+    day: 216, topic: 'variolation', emoji: '💪', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'अठराव्या शतकातलं बंगाल. गावात *टीकादार* आला आहे. तो मुलाच्या दंडावर हलकेच ओरखडा काढतो, आणि त्यावर कापसाचा बोळा ठेवतो.\n\nत्या बोळ्याला काय लावलेलं असायचं?',
+      options: ['देवीच्या फोडातला अंश', 'हळद आणि मध', 'कडुलिंबाचा रस', 'गंगेचं पाणी'],
+      reveal: 'सौम्य देवी येऊन गेली, की मोठी देवी सहसा येत नसे. पण यात *धोका* होता. शंभरातले एक-दोन दगावत, आणि इतरांनाही लागण होई. म्हणून सुरक्षित लस आल्यावर ही पद्धत थांबली.',
+      tease: 'ही पद्धत प्राचीन *संस्कृत ग्रंथांत* सांगितलेली आहे, असं कधीकधी वाचायला मिळतं. खरंच आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Bengal in the eighteenth century. The *ṭīkādār* has come to the village. He lightly scratches a child’s arm and lays a bit of cotton on it.\n\nWhat was on the cotton?',
+      options: ['Matter from smallpox sores', 'Turmeric and honey', 'Neem juice', 'Water from the Gaṅgā'],
+      reveal: 'A mild smallpox usually kept the severe one away. But it was *risky*. One or two in a hundred died, and others could catch it. So it was given up once a safer vaccine came.',
+      tease: 'You sometimes read that this method is described in ancient *Sanskrit books*. Is it really?',
+    },
+  },
+  {
+    day: 217, topic: 'self-inquiry', emoji: '🪞', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'एक कथा आहे. समाज ज्याला अस्पृश्य मानायचा, अशा एका माणसाला शंकराचार्य म्हणाले, "बाजूला हो." त्याने विचारलं, "कोणी बाजूला व्हायचं? *शरीराने, की आत्म्याने?*"\n\nमग शंकराचार्यांनी काय केलं?',
+      options: ['ते रागावून निघून गेले', 'ते त्याच्यासमोर नतमस्तक झाले', 'त्यांनी दुसरी वाट धरली', 'त्यांनी शिष्यांना बोलावलं'],
+      reveal: 'दोघांत एकच आत्मा, मग दूर व्हायचं कोणी आणि कोणापासून? कथा सुंदर आहे. पण अद्वैत मानणाऱ्या समाजातही *अस्पृश्यता* शतकानुशतकं चालू राहिली, हेही विसरायला नको.',
+      tease: 'अद्वैतावरच्या एका मोठ्या ग्रंथाला लेखकाने *आपल्या पत्नीचं नाव* दिलं, असं सांगतात. तिने असं काय केलं होतं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'In one story Śaṅkara tells a man treated as untouchable to step aside. The man asks, “Who should step aside, *the body or the self?*”\n\nWhat does Śaṅkara do?',
+      options: ['He walks off angrily', 'He bows before him', 'He takes another path', 'He calls his pupils'],
+      reveal: 'If the same self is in both, who can move away from whom? It is a beautiful story. But let us remember that *untouchability* went on for centuries, even among people who believed this.',
+      tease: 'They say a great scholar of this school named his book *after his wife*. What had she done?',
+    },
+  },
+  {
+    day: 218, topic: 'nyaya-logic', emoji: '📱', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'ग्रुपवर एक मेसेज आला. खरा मानायचा का? न्यायशास्त्र विचारतं, "*तुला हे कसं कळलं?*" आणि ज्ञानाचे फक्त चार मार्ग मानतं.\n\nयांतलं कोणतं त्या यादीत *नाही*?',
+      options: ['स्वतः पाहिलं', 'खुणेवरून अनुमान केलं', 'विश्वासू माणसाने सांगितलं', '"सगळे असंच म्हणतात"'],
+      reveal: 'चौथा मार्ग म्हणजे साम्यावरून ओळखणं. म्हणून पुढचा मेसेज पाठवण्याआधी शांतपणे विचारा, "*हे कशावरून?*" आणि हाच प्रश्न स्वतःला विचारणं तर जास्तच कठीण! 😄',
+      tease: 'न्यायसूत्रांत वाद घालतानाच्या *लबाड्यांची* चक्क यादी आहे. ती लोकांना लबाडी शिकवायला दिली होती का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A message lands in the group. Should you believe it? The Nyāya school asks, “*How do you know?*” and accepts only four ways of knowing.\n\nWhich of these is *not* on its list?',
+      options: ['I saw it myself', 'I inferred it from a sign', 'Someone trustworthy told me', '“Everybody says so”'],
+      reveal: 'The fourth way is recognising by similarity. So before you forward the next message, calmly ask, “*How do we know?*” Asking yourself the same thing is even harder! 😄',
+      tease: 'The Nyāya-sūtras actually list the *dirty tricks* people use in a debate. Was that to teach people to cheat?',
+    },
+  },
+  {
+    day: 219, topic: 'shatkarma', emoji: '👃', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'शरीर आतून स्वच्छ करायला हठयोग्यांनी काही *विचित्र* क्रिया सांगितल्या. बहुतेक घरी करण्यासारख्या नाहीत!\n\nपण त्यांतली एक आज नाक-कान-घशाचे डॉक्टरही सुचवतात. कोणती?',
+      options: ['मिठाच्या पाण्याने नाक धुणं', 'लांब कापड गिळणं', 'भरपूर मिठाचं पाणी पिणं', 'ज्योतीकडे एकटक पाहणं'],
+      reveal: 'सर्दीत त्याने आराम मिळू शकतो. पण पाणी *उकळून थंड केलेलं* किंवा निर्जंतुकच हवं. नळाचं पाणी कधीच नको! कापड गिळल्याने किंवा खूप मिठाचं पाणी प्यायल्याने मात्र इजा होऊ शकते, ते करून पाहू नका.',
+      tease: 'ज्योतीकडे एकटक पाहणं म्हणजे *त्राटक*. त्याने चष्मा जातो, असं म्हणतात. खरंच जातो का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'The haṭha yogis had some *strange* ways of cleaning the body from inside. Most are not for trying at home!\n\nBut one of them is suggested by ear, nose and throat doctors today. Which?',
+      options: ['Rinsing the nose with salt water', 'Swallowing a long cloth', 'Drinking lots of salt water', 'Gazing at a flame'],
+      reveal: 'It can bring relief in a cold. But the water must be *boiled and cooled*, or sterile. Never use tap water! Swallowing cloth or lots of salt water can injure you, so please don’t.',
+      tease: 'Some say that *trāṭaka*, gazing steadily at a flame, can free you from your glasses. Can it really?',
+    },
+  },
+  {
+    day: 220, topic: 'diamonds', emoji: '💎', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'आज हिरा म्हटलं, की आपण त्याची *चमक* पाहतो. पण जुने भारतीय कारागीर हिरा घासताना दुसरीच गोष्ट जपायचे.\n\nत्यांना चमकेपेक्षा कशाचं मोल जास्त होतं?',
+      options: ['रंगाचं', 'गोल आकाराचं', 'वजनाचं', 'राजाच्या पसंतीचं'],
+      reveal: 'खडा शक्य तितका मोठा राहायला हवा! आणि इतकी कठीण वस्तू घासायची कशाने? *हिऱ्याच्याच पुडीने.* आज दिसणारे झगमगते पैलू पुढे युरोपातल्या कारागिरांनी विकसित केले.',
+      tease: '*गोवळकोंड्याचे* हिरे जगभर प्रसिद्ध आहेत. पण गोवळकोंड्यात खरंच हिऱ्याची खाण होती का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Today we look at a diamond for its *sparkle*. But when the old Indian masters ground a stone, they were careful about something else.\n\nWhat mattered to them more than sparkle?',
+      options: ['Its colour', 'A round shape', 'Its weight', 'The king’s taste'],
+      reveal: 'The stone had to stay as big as possible! And what can grind something so hard? Only *diamond dust*. The glittering cut we know today was worked out later, in Europe.',
+      tease: 'The diamonds of *Golconda* are famous all over the world. But was there really a diamond mine at Golconda?',
+    },
+  },
+  {
+    day: 221, topic: 'vegetarian-living', emoji: '🦚', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'सम्राट अशोकाने आपल्या *स्वयंपाकघराची* गोष्ट खडकावर कोरून ठेवली! तिथे आता रोज किती प्राणी मारले जातात, हे त्याने मोकळेपणाने सांगितलं.\n\nकिती?',
+      options: ['एकही नाही', 'तीन', 'शंभर', 'एक हजार'],
+      reveal: '*दोन मोर आणि एक हरीण.* आणि पुढे तेही मारणार नाही, असंही त्याने लिहिलं. आपण अजून पूर्ण बदललो नाही, हे एका सम्राटाने सगळ्यांसमोर मान्य केलं!',
+      tease: 'भारत म्हणजे शाकाहारी लोकांचा देश, असं म्हणतात. पण २०२१ च्या पाहणीत शंभरातल्या *किती जणांनी* स्वतःला शाकाहारी म्हटलं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Emperor Aśoka had news of his own *kitchen* carved on rock! He says openly how many animals are still killed there each day.\n\nHow many?',
+      options: ['None', 'Three', 'A hundred', 'A thousand'],
+      reveal: '*Two peacocks and one deer.* And these too, he promised, would be spared later on. An emperor told everybody that he hadn’t quite changed yet!',
+      tease: 'India is called a land of vegetarians. But in a survey published in 2021, *how many in a hundred* called themselves vegetarian?',
+    },
+  },
+  {
+    day: 222, topic: 'vastu', emoji: '🕳️', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'घर बांधायचं आहे. जमीन चांगली आहे का? जुन्या वास्तुग्रंथांत एक युक्ती आहे. *खड्डा खणा*, आणि तीच माती परत त्यात भरा.\n\nजमीन चांगली कधी समजायची?',
+      options: ['माती उरली तर', 'माती कमी पडली तर', 'खड्ड्यात पाणी लागलं तर', 'खड्ड्यात सोनं सापडलं तर'],
+      reveal: 'माती किती घट्ट आहे, याचा त्यावरून *अंदाज* येतो. कमी पडली, तर दुसरी जागा शोधायची! आजचे अभियंते यापेक्षा अचूक चाचण्या करतात, पण विचार तोच. आधी जमिनीला विचारा.',
+      tease: '*फेंगशुई* म्हणजे चीनचं वास्तुशास्त्रच, असं अनेकांना वाटतं. दोन्ही खरंच एकच आहेत का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You want to build a house. Is the ground any good? The old vāstu books have a trick. *Dig a pit*, then fill it again with the same earth.\n\nWhen is the ground good?',
+      options: ['If some earth is left over', 'If there isn’t enough earth', 'If the pit fills with water', 'If you find gold in it'],
+      reveal: 'It gives you an *idea* of how firm the soil is. Not enough earth? Then look for another place! Engineers have better tests today, but the thought is the same. First ask the ground.',
+      tease: 'Many people think that *Feng Shui* is simply the Chinese vāstu. Are the two really the same?',
+    },
+  },
+  {
+    day: 223, topic: 'jantar-mantar', emoji: '☀️', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'बागेतल्या छोट्या सूर्यघड्याळात सावली सरकताना दिसतच नाही. पण जयपूरचं सूर्यघड्याळ आहे *आठ-नऊ मजली* इमारतीएवढं!\n\nतिथली सावली एका मिनिटात किती सरकते?',
+      options: ['केसाच्या जाडीएवढी', 'तांदळाच्या दाण्याएवढी', 'सुमारे सहा सेंटिमीटर', 'सुमारे एक मीटर'],
+      reveal: 'म्हणजे वेळ *चालताना दिसते*! सवाई जयसिंहांना पितळेची उपकरणं नको होती, कारण ती झिजतात आणि थरथरतात. म्हणून त्यांनी दगडाचीच यंत्रं बांधली. जे हलतच नाही, ते थरथरणार कसं?',
+      tease: 'त्या घड्याळातली वेळ आपल्या मनगटावरच्या घड्याळाशी *जुळत नाही*. मग चूक कोणाची?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'On a small sundial you can’t see the shadow move at all. But the sundial in Jaipur is as high as a building of *eight or nine storeys*!\n\nHow far does its shadow move in one minute?',
+      options: ['The width of a hair', 'The length of a rice grain', 'About six centimetres', 'About a metre'],
+      reveal: 'So you can *watch time walking*! King Jaisingh was tired of brass instruments, which wear out and tremble. So he built his in stone. What cannot move cannot shake.',
+      tease: 'The time on that sundial *doesn’t match* the watch on your wrist. So which of them is wrong?',
+    },
+  },
+  {
+    day: 224, topic: 'rasashastra', emoji: '⚗️', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'जुने रसायनाचार्य भट्टीपाशी बसून *पाऱ्यावर* प्रयोग करायचे. त्यांची दोन मोठी स्वप्नं होती. एक, पाऱ्याचं सोनं करायचं.\n\nआणि दुसरं?',
+      options: ['हवेत उडायचं', 'अमर व्हायचं', 'अदृश्य व्हायचं', 'पाऊस पाडायचा'],
+      reveal: 'दोन्ही जमलं नाही! पण त्या नादात ते *रसायनशास्त्रज्ञ* झाले. जस्त काढण्याची रीत त्यांना कळली. पाऱ्याची वाफ विषारी असते. तो धोक्याचा आहे, हे त्यांनाही माहीत होतं. ते त्याची तुलना *रानटी जनावराशी* करायचे.',
+      tease: 'काही औषधांत आजही पारा असतो. तो "शुद्ध" केला, की *निर्धोक* होतो, असं सांगतात. हे सिद्ध झालं आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'The old alchemists sat at their furnaces, working on *mercury*. They had two great dreams. One was to turn it into gold.\n\nAnd the other?',
+      options: ['To fly', 'To live forever', 'To become invisible', 'To make it rain'],
+      reveal: 'Neither worked! But on the way they became *chemists*, and learnt how to extract zinc. Mercury vapour is poisonous, and they knew the danger. They compared the metal with a *wild animal*.',
+      tease: 'Some medicines still contain mercury. People say that “purifying” it makes it *harmless*. Has that been proved?',
+    },
+  },
+  {
+    day: 225, topic: 'yoga-nidra', emoji: '😴', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'शांत पडलो आहोत. एक आवाज सांगतो, "उजव्या हाताचा अंगठा, पहिलं बोट, दुसरं बोट…" ही *योगनिद्रा*.\n\nसूचना ऐकत करायची ही पद्धत कधी तयार झाली?',
+      options: ['वेदकाळात', 'बुद्धांच्या काळात', 'शिवाजी महाराजांच्या काळात', 'विसाव्या शतकात'],
+      reveal: '*शब्द* मात्र जुना आहे. शेषावर झोपलेल्या विष्णूची झोप म्हणजे योगनिद्रा! आजची पद्धत मुंगेरच्या स्वामी सत्यानंदांनी १९७६ च्या पुस्तकातून प्रसिद्ध केली. जुने विधी आणि अंग सैल सोडण्याच्या नव्या पद्धती तिच्यात एकत्र आल्या.',
+      tease: 'एक तास योगनिद्रा म्हणजे *चार तास झोप*, असं अनेकदा ऐकायला मिळतं. ते खरं आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You are lying still. A voice says, “Right thumb, second finger, third finger…” This is *yoga nidrā*.\n\nWhen was this guided exercise put together?',
+      options: ['In Vedic times', 'In the Buddha’s time', 'In Shivaji Maharaj’s time', 'In the twentieth century'],
+      reveal: 'Only the *word* is old. It was the name for Viṣṇu’s sleep on the serpent Śeṣa! Svāmī Satyānanda of Munger made today’s exercise known in his book of 1976. It joins old ritual with modern relaxation.',
+      tease: 'One hour of yoga nidrā equals *four hours of sleep*, people often say. Is that true?',
+    },
+  },
+  {
+    day: 226, topic: 'many-valued-logic', emoji: '📜', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'जैसलमेर आणि पाटणच्या जैन ग्रंथभांडारांत शतकानुशतकं पोथ्या जपल्या आहेत. त्यात जैनांचे स्वतःचे ग्रंथ आहेतच.\n\nपण *आणखी कोणाचे* ग्रंथ त्यांनी इतक्या प्रेमाने सांभाळले?',
+      options: ['फक्त राजांचे', 'फक्त कवींचे', 'आपल्या विरोधकांचे', 'कोणाचेच नाही'],
+      reveal: 'सत्याला अनेक बाजू असतात, हे त्यांनी नुसतं म्हटलं नाही, *कपाटातही* दाखवलं! 📚 इतरत्र हरवलेले कितीतरी ग्रंथ आज आपल्याला वाचायला मिळतात, ते त्यांच्यामुळेच.',
+      tease: 'वर्षातून एकदा जैन लोक सगळ्या ओळखीच्या माणसांना *एकच वाक्य* म्हणतात. ते कोणतं, आणि त्याचा अर्थ काय?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'The Jain libraries of Jaisalmer and Pāṭaṇ have looked after manuscripts for centuries. The Jains’ own books are there, of course.\n\nBut *whose books* did they care for as well?',
+      options: ['Only those of kings', 'Only those of poets', 'Those of their opponents', 'Nobody else’s'],
+      reveal: 'They didn’t only say that truth has many sides. They showed it with their *cupboards* too! 📚 Many lost works have come down to us only because of them.',
+      tease: 'Once a year Jains say *one sentence* to everyone they know. What is it, and what does it mean?',
+    },
+  },
+  {
+    day: 227, topic: 'vasudhaiva-kutumbakam', emoji: '🌍', answer: 1,
+    mr: {
+      label: 'मालिकेचा शेवटचा प्रश्न',
+      ask: 'सुमारे दोन हजार वर्षांपूर्वी एका *तमिळ कवीने* एक सुंदर ओळ लिहिली:\n\n*"प्रत्येक गाव आपलंच गाव, आणि सगळे आपलेच ______."*\n\nरिकामी जागा भरा!',
+      options: ['सोयरे', 'पाहुणे', 'शेजारी', 'गिऱ्हाईक'],
+      reveal: '*वसुधैव कुटुम्बकम्* हेच सांगतं. "हा माझा, तो परका" ही रेघ जमिनीवर नसते, आपल्या डोक्यात असते. आणि या विचारापाशीच आपला *२२७ दिवसांचा* प्रवास पूर्ण होतो.',
+      tease: 'रोज सोबत राहिलात, मनापासून आभार! 🙏 आज एवढंच करा. जी व्यक्ती रोज दिसते, पण जिचं *नाव* माहीत नाही, तिला नाव विचारा.',
+      cta: 'या श्लोकाची गोष्ट इथे वाचा',
+    },
+    en: {
+      label: 'The last question of the series',
+      ask: 'Perhaps two thousand years ago a *Tamil poet* wrote a beautiful line:\n\n*“Every town is our town, everyone is our ______.”*\n\nFill in the blank!',
+      options: ['kin', 'guest', 'neighbour', 'customer'],
+      reveal: '*Vasudhaiva kuṭumbakam* says the same: the whole earth is a family. The line between “mine” and “stranger” is only in our heads. And with this thought our journey of *227 days* is complete.',
+      tease: 'Thank you, dear friends, for your company! 🙏 One small thing for today: ask the *name* of somebody you see every day but don’t know.',
+      cta: 'Read the story of this verse here',
+    },
+  },
+];

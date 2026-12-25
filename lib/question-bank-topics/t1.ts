@@ -1,0 +1,296 @@
+import type { TopicDay } from './types';
+
+const Q_MR = 'आजचा प्रश्न';
+const Q_EN = 'Today’s question';
+
+export const T1: TopicDay[] = [
+  {
+    day: 160, topic: 'chess', emoji: '♟️', answer: 2,
+    mr: {
+      label: 'नवी मालिका सुरू! आजचा प्रश्न',
+      ask: 'आपलं *बुद्धिबळ* फिरत फिरत युरोपात पोहोचलं. तिथे रथाचा झाला किल्ला, आणि राजाशेजारचा मंत्री तर चक्क राणी झाला!\n\nमग आपल्या *हत्तीचं* काय झालं?',
+      options: ['विदूषक', 'धर्मगुरू', 'जहाज', 'पळून गेला'],
+      reveal: 'प्रत्येक देशाने सोंगट्यांना आपले कपडे घातले. पायदळ, घोडे, हत्ती आणि रथ, असं चार अंगांचं सैन्य म्हणून मूळ नाव *चतुरंग*. २०२४ मध्ये चेन्नईचा अठरा वर्षांचा गुकेश त्यात जगज्जेता झाला!',
+      tease: 'रावणासाठी *मंदोदरीने* बुद्धिबळ शोधलं, असं सांगतात. खरं आहे का ते?',
+    },
+    en: {
+      label: 'A new series begins! Today’s question',
+      ask: 'Our *chess* travelled and travelled until it came to Europe. There the chariot became a castle, and the minister beside the king even became a queen!\n\nSo what became of our *elephant*?',
+      options: ['A jester', 'A bishop', 'A ship', 'It ran away'],
+      reveal: 'Every country dressed the pieces in its own clothes. Foot soldiers, horses, elephants and chariots: an army with four limbs, hence the old name *caturaṅga*. In 2024 Gukesh of Chennai became world champion at eighteen!',
+      tease: 'People say that *Mandodarī* invented chess for Rāvaṇa. Is it true?',
+    },
+  },
+  {
+    day: 161, topic: 'decimal-system', emoji: '🔢', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: '१८८८ हा आकडा लिहायला आपल्याला चार अंक पुरतात. तोच *रोमन* पद्धतीत लिहायचा आहे.\n\nकिती अक्षरं लागतील?',
+      options: ['चार', 'आठ', 'तेरा', 'अठरा'],
+      reveal: 'MDCCCLXXXVIII! आता याला सातने गुणून दाखवा. 😄 आपल्याकडे अंकाची किंमत त्याची *जागाच* सांगते. तोच ५ कधी पाच, कधी पन्नास, कधी पाचशे. म्हणून दहा खुणांत जगातला कुठलाही आकडा मावतो.',
+      tease: 'ही पद्धत भारतातून जगभर गेली. मग या अंकांना *अरबी अंक* का म्हणतात?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'To write 1888, we need just four digits. Now write the same number in *Roman* numerals.\n\nHow many letters does it take?',
+      options: ['Four', 'Eight', 'Thirteen', 'Eighteen'],
+      reveal: 'MDCCCLXXXVIII! Now try to multiply that by seven. 😄 In our system the *place* tells you the value. The same 5 can be five, fifty or five hundred. So ten signs are enough for any number.',
+      tease: 'This system went out into the world from India. So why are they called *Arabic* numerals?',
+    },
+  },
+  {
+    day: 162, topic: 'yoga-eight-limbs', emoji: '🪜', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'योग म्हटलं, की आपल्याला आसनं आठवतात. पण पतंजलींच्या योगाची *आठ अंगं* आहेत, आणि त्यात आसन येतं तिसरं.\n\nमग *सगळ्यांत पहिलं* काय?',
+      options: ['श्वास रोखणं', 'डोळे मिटून बसणं', 'लवकर उठणं', 'इतरांशी नीट वागणं'],
+      reveal: 'त्याला म्हणतात *यम*. त्यातच एक आहे अपरिग्रह, म्हणजे गरजेपेक्षा जास्त साठवू नका. कपाट आवरलं, की मनही हलकं वाटतं ना? पतंजलींना ते नक्की पटलं असतं! 😊',
+      tease: 'योग म्हणजे मन शांत होणं. मग मनात येणारे विचार *दाबून टाकायचे* का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Say “yoga”, and we think of postures. But Patañjali’s yoga has *eight limbs*, and posture is only the third.\n\nSo what comes *first of all*?',
+      options: ['Holding the breath', 'Sitting with closed eyes', 'Getting up early', 'Treating others well'],
+      reveal: 'It is called *yama*. One part of it is aparigraha: don’t store up more than you need. Tidy a cupboard and the mind feels lighter too, doesn’t it? Patañjali would surely have agreed! 😊',
+      tease: 'Yoga means that the mind grows still. So should we *push our thoughts down*?',
+    },
+  },
+  {
+    day: 163, topic: 'preventive-medicine', emoji: '🩺', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'समजा, गावात कोणीच आजारी नाही. मग वैद्याला सुट्टी? 😄\n\nनाही! आजार बरा करणं हे आयुर्वेदाचं *दुसरं* काम आहे. *पहिलं* कोणतं?',
+      options: ['औषधांची नावं पाठ करणं', 'निरोगी माणसाला निरोगी ठेवणं', 'राजाची नाडी पाहणं', 'जंगलात मुळ्या शोधणं'],
+      reveal: 'वेळेवर झोप, भुकेपुरतं जेवण, थोडा व्यायाम आणि ऋतूप्रमाणे खाणं. हे सल्ले तर आजचे डॉक्टरही देतात! पण आजार झालाच, तर मात्र आधी डॉक्टरांकडे जायचं.',
+      tease: 'आयुर्वेद *वेदांइतकाच* जुना आहे, असं आपण ऐकतो. ते कितपत खरं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Suppose nobody in the village is ill. A holiday for the physician, then? 😄\n\nNo! Curing illness is only the *second* task of Āyurveda. What is the *first*?',
+      options: ['Learning the names of medicines', 'Keeping healthy people healthy', 'Feeling the king’s pulse', 'Looking for roots in the forest'],
+      reveal: 'Sleep on time, eat only as much as your hunger asks, take a little exercise, and eat by the season. Doctors today say the same! But if illness does come, go to a doctor first.',
+      tease: 'We often hear that Āyurveda is as old as the *Vedas*. How far is that true?',
+    },
+  },
+  {
+    day: 164, topic: 'earth-rotation', emoji: '🌍', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'आर्यभट म्हणाले, पृथ्वी *स्वतःभोवती फिरते*. पुढच्या मोठमोठ्या ज्योतिषांना ते पटलं नाही. ते म्हणाले, "असं असतं, तर ______ घरी परत कसा आला असता?"\n\nरिकामी जागा भरा!',
+      options: ['घरट्यातून उडालेला पक्षी', 'शेतावर गेलेला शेतकरी', 'समुद्रावर गेलेला नावाडी', 'रात्री उशिरा आलेला नवरा'],
+      reveal: 'पक्षी उडाला, आणि तेवढ्यात घरटंच पुढे निघून गेलं तर? शंका अगदी स्वाभाविक होती! आर्यभटांचं म्हणणं फार थोड्यांना पटलं. पण १९७५ मध्ये भारताने आपल्या पहिल्या उपग्रहाला त्यांचंच नाव दिलं. 🛰️',
+      tease: 'शाळेतल्या गणितातला *‘साइन’* हा शब्द संस्कृतातून निघाला, आणि तोही एका चुकीमुळे! कोणती चूक?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Āryabhaṭa said that the earth *turns*. Great astronomers after him did not believe it. “If that were so,” they said, “how would ______ ever get home?”\n\nFill in the blank!',
+      options: ['a bird that left its nest', 'a farmer out in his field', 'a sailor out at sea', 'a husband who is out late'],
+      reveal: 'What if the bird flies up, and the nest moves on without it? It was a natural doubt! Very few people accepted Āryabhaṭa’s idea. But in 1975 India gave his name to its first satellite. 🛰️',
+      tease: 'The word *“sine”* in school mathematics goes back to Sanskrit, and only through a mistake! What was the mistake?',
+    },
+  },
+  {
+    day: 165, topic: 'sacred-groves', emoji: '🌳', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'डोंगरावर एक गर्द रान. कुंपण नाही, पहारेकरी नाही, पाटीसुद्धा नाही. तरी तिथली काडीही कोणी मोडत नाही!\n\nकारण गावाने ते रान *कोणाचं* मानलंय?',
+      options: ['पाटलाचं', 'वाघाचं', 'देवाचं', 'सरकारचं'],
+      reveal: 'हीच आपली *देवराई*. इथून लाकूड नेलं, तर ती देवाचीच चोरी! अनेक ठिकाणी पडलेली फांदीही उचलत नाहीत. म्हणून काही दुर्मीळ झाडं आज फक्त अशाच रानांत उरली आहेत.',
+      tease: 'अशी देवाची रानं फक्त *भारतातच* आहेत का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A thick green wood on a hillside. No fence, no guard, not even a sign. And yet nobody breaks so much as a twig!\n\nTo *whom* does the wood belong, in the eyes of the village?',
+      options: ['The headman', 'The tiger', 'A god', 'The government'],
+      reveal: 'This is a *devrāī*, a sacred grove. Take wood from here, and you are stealing from the god! In many places even a fallen branch stays where it is. Some rare plants now survive only in such groves.',
+      tease: 'Are there sacred groves only in *India*?',
+    },
+  },
+  {
+    day: 166, topic: 'phonetics', emoji: '👄', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'मोठ्याने म्हणा: *क… च… ट… त… प…*\n\nसावकाश म्हणताना आवाज तोंडात कुठे तयार होतो, तिकडे लक्ष द्या. आपली मुळाक्षरं या क्रमाने का मांडली आहेत?',
+      options: ['घशापासून ओठांपर्यंत जातात म्हणून', 'सोप्यापासून अवघडापर्यंत जातात म्हणून', 'लिहायला सोपी पडतात म्हणून', 'असंच, काही कारण नाही'],
+      reveal: '‘क’ घशाजवळ, ‘च’ टाळूला, ‘त’ दातांना, आणि ‘प’ म्हणताना ओठ मिटतात! म्हणजे शाळेत आपण पाठ केली, ती नुसती यादी नव्हती. तो आपल्या *तोंडाचा नकाशा* होता!',
+      tease: 'वेद शेकडो वर्षं पाठ करूनच जपले. मग ते *लिहायला मनाई* होती का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Say this aloud: *ka… ca… ṭa… ta… pa…* (ca as in “church”)\n\nGo slowly, and feel where in your mouth each sound is made. Why do Indian alphabets follow this order?',
+      options: ['It goes from throat to lips', 'It goes from easy to hard', 'It is easier to write', 'No reason at all'],
+      reveal: 'Ka is made near the throat, ca at the palate, ta at the teeth, and for pa the lips close! So what Indian children learn by heart at school is no mere list. It is a *map of the mouth*!',
+      tease: 'For centuries the Vedas were kept alive by memory alone. Was it *forbidden* to write them down?',
+    },
+  },
+  {
+    day: 167, topic: 'iron-pillar', emoji: '🌧️', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'सायकल एक पावसाळा बाहेर ठेवली, की साखळी गंजते. दिल्लीतला *लोखंडी खांब* सोळाशे पावसाळे उघड्यावर उभा आहे, आणि जवळजवळ तसाच आहे!\n\nत्याला कोण सांभाळतं?',
+      options: ['एक गुप्त धातू', 'दर वर्षी लावलेलं तेल', 'खांबावर कोरलेला मंत्र', 'त्याच्यावरचाच गंज'],
+      reveal: 'गंज नेहमी लोखंड खातो. इथे मात्र त्याचा पातळ, घट्ट थर बसला, आणि तोच आतल्या लोखंडाची राखण करतो! लोखंडात राहून गेलेल्या फॉस्फरसमुळे हे घडलं. लोहारांना त्याची कल्पनाही नव्हती.',
+      tease: 'या खांबावर एकदा *तोफेचा गोळा* झाडला होता, असं मानतात. मग काय झालं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Leave a bicycle out for one monsoon, and the chain rusts. The *iron pillar* of Delhi has stood in the open for some 1,600 monsoons, almost unharmed!\n\nWhat protects it?',
+      options: ['A secret metal', 'Oil, rubbed on every year', 'A mantra carved on it', 'Its own rust'],
+      reveal: 'Rust usually eats iron. But here it formed a thin, tight layer, and that layer guards the iron beneath! Phosphorus left behind in the metal made it possible. The smiths never knew.',
+      tease: 'It is believed that someone once fired a *cannonball* at this pillar. What happened?',
+    },
+  },
+  {
+    day: 168, topic: 'purusharthas', emoji: '⚖️', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: '"मजा कशाला करायची? वेळ वाया जातो!" असं म्हणणारं कोणीतरी प्रत्येक घरात असतं. 😄 *कामसूत्राकडे* त्यांच्यासाठी उत्तर तयार आहे.\n\nआनंद माणसाला कशाइतका गरजेचा आहे?',
+      options: ['सोन्याइतका', 'अन्नाइतका', 'औषधाइतका', 'सुट्टीइतका'],
+      reveal: 'पण अर्थशास्त्र म्हणतं, आधी पैसा, त्याच्याशिवाय धर्मही करता येत नाही. आणि धर्मशास्त्र म्हणतं, आधी धर्म! प्रत्येकाला आपलाच विषय मोठा. शेवटी शहाणपण कशात? *तिन्हींचा तोल* सांभाळण्यात.',
+      tease: '*मास्लो* यांचा गरजांचा पिरॅमिड ऐकला असेल. आपले पुरुषार्थ म्हणजे तेच का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: '“Why have fun? It’s a waste of time!” Every family has someone who says so. 😄 The *Kāmasūtra* has an answer ready for them.\n\nJoy, it says, is as necessary to us as what?',
+      options: ['Gold', 'Food', 'Medicine', 'A holiday'],
+      reveal: 'But the Arthaśāstra says money first, for without it you cannot even practise dharma. And the lawbooks say dharma first! Each thinks its own subject the greatest. The wise answer? Keep *all three in balance*.',
+      tease: 'You may have heard of *Maslow’s* pyramid of needs. Are the puruṣārthas, our aims of life, the same thing?',
+    },
+  },
+  {
+    day: 169, topic: 'negative-numbers', emoji: '➖', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'शून्याहून लहान संख्यांचे नियम ब्रह्मगुप्तांनी *६२८ मध्ये* लिहून ठेवले. त्यानंतर हजार वर्षांनीही युरोपातल्या विद्वानांना त्या पटत नव्हत्या.\n\n१६३७ मध्ये *देकार्त* यांनी अशा उत्तरांना काय म्हटलं?',
+      options: ['खोटी', 'अशुभ', 'आळशी', 'भुताटकीची'],
+      reveal: 'पुढे शून्याच्या डावीकडे रेषेवर त्या काढून दाखवल्या, तेव्हा कुठे लोकांना पटल्या. आपल्याकडे त्यांचं नावच साधं होतं: *ऋण*, म्हणजे कर्ज. आणि कर्ज खोटं नसतं, हे कोणीही सांगेल! 😄',
+      tease: '*भास्कराचार्यांच्या* माकडांच्या कोड्याला दोन उत्तरं येतात. त्यातलं एक त्यांनी चक्क सोडून दिलं. का बरं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Brahmagupta wrote down the rules for numbers below zero *in 628*. A thousand years later scholars in Europe still did not trust them.\n\nWhat did *Descartes* call such answers in 1637?',
+      options: ['False', 'Unlucky', 'Lazy', 'Ghostly'],
+      reveal: 'Only when they were drawn on a line, to the left of zero, did people feel at home with them. In India they had a simple name: *ṛṇa*, debt. And a debt is never false, as anyone will tell you! 😄',
+      tease: '*Bhāskara’s* puzzle about monkeys has two answers. He simply threw one of them away. Why?',
+    },
+  },
+  {
+    day: 170, topic: 'asanas', emoji: '🧘', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'अय्यंगार यांच्या १९६६ च्या पुस्तकात सुमारे *दोनशे* आसनं आहेत. जुन्या हठप्रदीपिकेत *पंधरा*.\n\nमग त्याहून जुन्या, पतंजलींच्या *योगसूत्रांत* किती आसनांची नावं आहेत?',
+      options: ['चौऱ्याऐंशी', 'बत्तीस', 'बारा', 'एकाचंही नाही'],
+      reveal: 'तिथे फक्त एक नियम आहे: आसन *स्थिर* असावं, आणि *सुखाचं* असावं. शरीर जागं आहे, पण झगडत नाही, अशी जागा शोधायची. कदाचित ती बँकेच्या रांगेतही सापडेल! 😄',
+      tease: '"माझे हात पायाच्या बोटांपर्यंत पोहोचतच नाहीत!" अंग *ताठ* असलेल्यांना योग जमतो का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Iyengar’s book of 1966 shows about *two hundred* postures. The old Haṭhapradīpikā has *fifteen*.\n\nAnd Patañjali’s *Yoga-sūtras*, which are older still? How many postures do they name?',
+      options: ['Eighty-four', 'Thirty-two', 'Twelve', 'Not a single one'],
+      reveal: 'They give just one rule: a posture should be *steady* and *comfortable*. Find the place where the body is awake but not struggling. You may even find it in the queue at the bank! 😄',
+      tease: '“But I can’t even reach my toes!” Can people with a *stiff* body do yoga?',
+    },
+  },
+  {
+    day: 171, topic: 'meditation', emoji: '🍵', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: '*‘ध्यान’* हा आपला शब्द प्रवासाला निघाला. चीनमध्ये पोहोचला, आणि तिथे त्याचं झालं *‘चान’*.\n\nपुढे तो जपानला गेला. तिथे त्याचं काय झालं?',
+      options: ['हायकू', 'कराटे', 'झेन', 'बोन्साय'],
+      reveal: 'शब्द बदलला, पण काम तेच राहिलं. शांत बसायचं, आणि लक्ष एका गोष्टीवर ठेवायचं. ही साधना बौद्ध धर्माबरोबर आशियाभर पोहोचली. हिंदू, जैन आणि सूफी साधकांनाही ती ओळखीची होती.',
+      tease: 'गीतेत अर्जुन म्हणतो, "मन धरून ठेवणं फार अवघड आहे." त्याला ते *काय धरण्याइतकं* अवघड वाटतं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'The Sanskrit word *dhyāna*, meditation, set out on a journey. It reached China, and there it became *chán*.\n\nThen it went on to Japan. What did it become there?',
+      options: ['Haiku', 'Karate', 'Zen', 'Bonsai'],
+      reveal: 'The word changed, but the work stayed the same. Sit quietly, and rest your attention on one thing. The practice spread across Asia with Buddhism. Hindus, Jains and Sufis knew it too.',
+      tease: 'In the Gītā, Arjuna says that the mind is very hard to hold. As hard as holding *what*?',
+    },
+  },
+  {
+    day: 172, topic: 'sushruta-surgery', emoji: '🔪', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'तुम्हाला शस्त्रक्रिया शिकायची आहे, आणि गुरू आहेत *सुश्रुत*. पहिला दिवस. हातात शस्त्र आहे, आणि छातीत धडधड!\n\nपहिला काप *कशावर* घ्यायचा?',
+      options: ['केळीच्या पानावर', 'भोपळा किंवा काकडीवर', 'मातीच्या बाहुलीवर', 'शेजारच्या विद्यार्थ्यावर'],
+      reveal: 'काप सरळ आणि सारखा खोल आहे का, ते भोपळा लगेच सांगतो. मग पाण्याने भरलेली कातडी पिशवी उघडायची. हात पुरता *स्थिर* झाला, की मगच माणसाजवळ जायचं!',
+      tease: 'त्या काळात *मोतीबिंदूवर* शस्त्रक्रिया करत होते का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You want to learn surgery, and your teacher is *Suśruta*. It is your first day. There is a blade in your hand, and your heart is pounding!\n\nWhat do you *cut first*?',
+      options: ['A banana leaf', 'A gourd or a cucumber', 'A clay doll', 'The student next to you'],
+      reveal: 'A gourd shows at once whether the cut is straight and equally deep everywhere. Next comes a leather bag full of water. Only when the hand is quite *steady* may it go near a human being!',
+      tease: 'Did they operate on *cataracts* in those days?',
+    },
+  },
+  {
+    day: 173, topic: 'solar-year', emoji: '☀️', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'आजच्यासारखं घड्याळ नाही, दुर्बीण नाही. तरी *आर्यभटांनी* ४९९ मध्ये वर्षाची लांबी सांगितली.\n\nआजच्या मोजमापाशी ताडून पाहिलं, तर ते कितीने चुकले?',
+      options: ['तीन मिनिटांनी', 'तीन तासांनी', 'तीन दिवसांनी', 'तीन आठवड्यांनी'],
+      reveal: 'युक्ती अशी: एकच वर्ष मोजलं आणि अर्धा दिवस चुकला, तर ती चूक मोठी. पण *शंभर* वर्षं मोजून अर्धाच दिवस चुकला, तर एका वर्षाच्या वाट्याला येतात फक्त सात मिनिटं!',
+      tease: 'सूर्य उत्तरेकडे वळतो २१ डिसेंबरच्या सुमारास. मग *मकरसंक्रांत* १४ जानेवारीला का येते?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'No modern clock, no telescope. And still, in 499, *Āryabhaṭa* told us how long a year is.\n\nCompared with today’s measurement, how far out was he?',
+      options: ['Three minutes', 'Three hours', 'Three days', 'Three weeks'],
+      reveal: 'The trick: measure a single year, and a mistake of half a day is a big one. But count a *hundred* years and be wrong by half a day, and each year’s share is only seven minutes!',
+      tease: 'The sun turns north around 21 December. So why does *Makara Saṅkrānti* fall on 14 January?',
+    },
+  },
+  {
+    day: 174, topic: 'algebra', emoji: '🐎', answer: 2,
+    mr: {
+      label: 'आजचं कोडं',
+      ask: 'तुमच्याकडे ३०० रुपये आणि सहा घोडे आहेत. मित्राकडे दहा घोडे आहेत, पण त्याच्यावर १०० रुपयांचं कर्ज आहे. तरी दोघेही *सारखेच श्रीमंत*!\n\nमग एका घोड्याची किंमत किती?',
+      options: ['५० रुपये', '१०० रुपये', '१५० रुपये', '४०० रुपये'],
+      reveal: 'दोघांनाही शंभर रुपये द्या. दोघांचेही सहा घोडे बाजूला करा. आता तुमच्याकडे ४०० रुपये, आणि मित्राकडे चार घोडे! *भास्कराचार्यांनी* हे कोडं सुमारे ११५० मध्ये घातलं होतं.',
+      tease: '१६५७ मध्ये *फर्मा* यांनी युरोपातल्या गणितज्ञांना एक कोडं घातलं. भारतात ते आधीच सुटलं होतं! कोणतं कोडं?',
+    },
+    en: {
+      label: 'Today’s puzzle',
+      ask: 'You have 300 rupees and six horses. Your friend has ten horses, but also a debt of 100 rupees. And yet you are both *equally rich*!\n\nSo what does one horse cost?',
+      options: ['50 rupees', '100 rupees', '150 rupees', '400 rupees'],
+      reveal: 'Give both of you a hundred rupees. Then take six horses away from each. Now you have 400 rupees, and your friend has four horses! *Bhāskara* set this puzzle around 1150.',
+      tease: 'In 1657 *Fermat* set the mathematicians of Europe a puzzle. In India it had been solved long before! Which puzzle?',
+    },
+  },
+  {
+    day: 175, topic: 'vrikshayurveda', emoji: '🌿', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'एक जुना श्लोक म्हणतो: दहा विहिरींबरोबर एक बावडी. दहा बावड्यांबरोबर एक तळं. दहा तळ्यांबरोबर एक मुलगा.\n\nआणि *दहा मुलांबरोबर* एक काय?',
+      options: ['मुलगी', 'गुरू', 'देऊळ', 'झाड'],
+      reveal: 'झाड एवढं मोलाचं, तर त्याला वैद्यही हवाच! सुमारे हजार वर्षांपूर्वी *सुरपालाने* झाडांच्या आजारांवर तीनशेहून जास्त श्लोकांचा ग्रंथ लिहिला. खोडाच्या जखमेला लेप, आणि किडींना धुरी!',
+      tease: 'फांदी तोडली, की झाडाला *दुखतं* का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'An old verse says: ten wells are worth one pond. Ten ponds are worth one lake. Ten lakes are worth one son.\n\nAnd *ten sons* are worth one what?',
+      options: ['Daughter', 'Teacher', 'Temple', 'Tree'],
+      reveal: 'If a tree is worth so much, it needs a doctor too! About a thousand years ago *Surapāla* wrote more than three hundred verses on the care of trees. A paste for wounded bark, and smoke against insects!',
+      tease: 'When we cut a branch, does the tree feel *pain*?',
+    },
+  },
+  {
+    day: 176, topic: 'raga-natyashastra', emoji: '🎼', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'तेराव्या शतकात *शार्ङ्गदेवांनी* संगीतावरचा मोठा ग्रंथ लिहिला, संगीतरत्नाकर. पण देवगिरीच्या यादवांच्या दरबारात त्यांचं काम वेगळंच होतं.\n\nकोणतं?',
+      options: ['हत्ती सांभाळणं', 'तलवारी घडवणं', 'हिशेब पाहणं', 'पाहुण्यांना वाढणं'],
+      reveal: 'दिवसा आकडे आणि संध्याकाळी सूर, असंच आयुष्य असावं त्यांचं! 🎶 गंमत म्हणजे याच राजाच्या दरबारात गणितज्ञ *भास्कराचार्यांचा नातूही* होता. एकाच दरबारात गणितही फुललं, आणि गाणंही.',
+      tease: 'राग गायला आणि *पाऊस पडला*, अशी तानसेनाची गोष्ट आपण ऐकतो. खरंच असं होतं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'In the thirteenth century *Śārṅgadeva* wrote a great book on music, the Saṅgīta-ratnākara. But at the Yādava court of Devagiri he had quite another job.\n\nWhich?',
+      options: ['Looking after the elephants', 'Forging swords', 'Keeping the accounts', 'Serving the guests'],
+      reveal: 'Numbers by day and music in the evening: we can imagine his life like that! 🎶 And the grandson of *Bhāskara*, the mathematician, was at the same king’s court. Mathematics and music flourished side by side.',
+      tease: 'They say that Tānsen sang a rāga and *the rain came down*. Can that really happen?',
+    },
+  },
+];

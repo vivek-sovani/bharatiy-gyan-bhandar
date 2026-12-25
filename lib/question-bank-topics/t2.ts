@@ -1,0 +1,296 @@
+import type { TopicDay } from './types';
+
+const Q_MR = 'आजचा प्रश्न';
+const Q_EN = 'Today’s question';
+
+export const T2: TopicDay[] = [
+  {
+    day: 177, topic: 'pranayama', emoji: '🎪', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'एकदा शरीरात भांडण झालं. *"सगळ्यांत मोठा कोण?"* मग एकेक जण शरीर सोडून बाहेर जाऊन आला. जगणं चालूच राहिलं!\n\nपण एक जण नुसता निघू लागला, आणि बाकीचे सगळे घाबरले. तो कोण?',
+      options: ['डोळे', 'कान', 'श्वास', 'जीभ'],
+      reveal: 'तंबूच्या खुंट्या उपटाव्यात, तसे बाकीचे सगळे त्याच्यामागे ओढले जाऊ लागले! ही गोष्ट उपनिषदातली आहे. श्वासाची गंमत अशी, की तो झोपेतही आपोआप चालतो, आणि मनात आलं तर आपण त्याला सावकाशही करू शकतो.',
+      tease: 'दीर्घ श्वास घेतला, की शांत वाटतं. ते *जास्त ऑक्सिजन* मिळतो म्हणून का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'There was once a quarrel inside the body. *“Who is the greatest?”* One after another they went away for a while, and life simply went on!\n\nBut when one of them merely got up to leave, all the others panicked. Who was it?',
+      options: ['The eyes', 'The ears', 'The breath', 'The tongue'],
+      reveal: 'All the others were pulled along with it, like tent pegs out of the ground! The story is from the Upaniṣads. Breath is special: it runs by itself while we sleep, yet we can slow it down when we wish.',
+      tease: 'A slow, deep breath makes us feel calm. Is that because we get *more oxygen*?',
+    },
+  },
+  {
+    day: 178, topic: 'wootz-steel', emoji: '⚔️', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'दक्षिण भारतातला एक लोहार मातीच्या छोट्या भांड्यात लोखंडाचे तुकडे ठेवतो. त्यात अजून काहीतरी घालतो, तोंड बंद करतो, आणि भांडं तासन्‌तास आगीत ठेवतो. आत तयार होतं *उत्तम पोलाद!*\n\nत्याने आत काय घातलं?',
+      options: ['मीठ आणि लिंबू', 'लाकूड आणि पानं', 'दूध आणि मध', 'जुनी नाणी'],
+      reveal: 'लाकडातला आणि पानांतला कार्बन लोखंडात शिरतो, आणि त्याचं पोलाद होतं. त्याच्या पात्यावर पाण्यासारख्या लहरी दिसत. ‘दमास्कसच्या’ म्हणून गाजलेल्या अनेक तलवारींचं पोलाद आपल्याकडच्या खेड्यांतून गेलं होतं!',
+      tease: '२००६ मध्ये अशा एका जुन्या तलवारीत कार्बनच्या अतिसूक्ष्म नळ्या सापडल्या. मग त्या लोहारांना *नॅनोतंत्रज्ञान* माहीत होतं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A smith in south India puts bits of iron into a small clay pot. He adds something else, seals the pot and leaves it in the fire for hours. Inside, *fine steel* is born!\n\nWhat did he add?',
+      options: ['Salt and lemon', 'Wood and leaves', 'Milk and honey', 'Old coins'],
+      reveal: 'The iron takes up carbon from the wood and leaves, and turns into steel. Blades made from it had a pattern like rippling water. Many of the famous “Damascus” swords began in the villages of south India!',
+      tease: 'In 2006 tiny tubes of carbon were found in an old blade like this. So did the smiths know *nanotechnology*?',
+    },
+  },
+  {
+    day: 179, topic: 'herbal-pharmacopoeia', emoji: '🐐', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'रानात हजारो वनस्पती. एक बरं करते, एक पोट भरते, आणि एक जीव घेते! दिसायला मात्र बऱ्याचशा सारख्याच.\n\nत्या ओळखायला *कोणाकडून* शिकावं, असं थोर वैद्य चरक सांगतात?',
+      options: ['शेळ्या-मेंढ्या चारणाऱ्यांकडून', 'राजवैद्यांकडून', 'मसाल्याच्या व्यापाऱ्यांकडून', 'काशीच्या पंडितांकडून'],
+      reveal: 'शेळ्या कोणता पाला टाळतात, हे त्यांना रोज दिसायचं! पण ती वनस्पती केव्हा आणि कशी वापरायची, हे मात्र वैद्यालाच कळलं पाहिजे, असंही चरक म्हणतात. त्यांनी पाचशे औषधं पन्नास गटांत नीट मांडून ठेवली.',
+      tease: '१९९५ मध्ये अमेरिकेत दोघांनी चक्क *हळदीने जखम भरण्याचं* पेटंट मिळवलं. पुढे त्या पेटंटचं काय झालं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A forest holds thousands of plants. One heals, one feeds, and one kills! And they often look alike.\n\n*From whom* should we learn to tell them apart, according to the great physician Caraka?',
+      options: ['From goatherds and shepherds', 'From the king’s physician', 'From spice merchants', 'From the pandits of Kāśī'],
+      reveal: 'Every day they could see which leaves the goats left alone! But when and how to use a plant is for the physician to know, Caraka adds. He arranged five hundred remedies neatly in fifty groups.',
+      tease: 'In 1995 two researchers in America were given a patent on *healing wounds with turmeric*. What became of it?',
+    },
+  },
+  {
+    day: 180, topic: 'trigonometry', emoji: '🏹', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'कॅल्क्युलेटरवर *sin* असं एक बटण असतं. या ‘साइन’ शब्दाचा प्रवास भारतातून सुरू झाला, आणि वाटेत तो एकदा चुकीचा वाचला गेला!\n\nमूळ संस्कृत शब्दाचा अर्थ काय होता?',
+      options: ['समुद्राची लाट', 'पाप 😄', 'डोंगराचा उतार', 'धनुष्याची दोरी'],
+      reveal: 'दोरी म्हणजे *ज्या*. अरबीत तिचं जीबा झालं. पुढे कोणीतरी ते जैब असं वाचलं, म्हणजे खाडी. लॅटिनमध्ये खाडीला सायनस म्हणतात, आणि त्याचंच झालं साइन. धनुष्याच्या दोरीची चक्क खाडी झाली!',
+      tease: 'शब्द आपला, आणि आर्यभटांचं कोष्टकही आपलं. मग *त्रिकोणमिती* भारतानेच शोधली का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Every scientific calculator has a button marked *sin*. The word “sine” set out from India, and on the way it was misread once!\n\nWhat did the original Sanskrit word mean?',
+      options: ['A wave of the sea', 'A sin, of course 😄', 'The slope of a hill', 'A bowstring'],
+      reveal: 'The string was *jyā*. In Arabic it became jība, and later somebody read that as jayb, a bay. The Latin for bay is sinus, and so we say sine. The bowstring had turned into a bay!',
+      tease: 'The word came from India, and so did Āryabhaṭa’s table. So did India invent *trigonometry*?',
+    },
+  },
+  {
+    day: 181, topic: 'ashrama', emoji: '🎒', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: '"मी सगळं सोडून *संन्यास* घेतोय!" असं म्हणून एक जण घराबाहेर पडला. पण बायकोमुलांची काहीच सोय केली नाही.\n\nकौटिल्यांच्या अर्थशास्त्रात अशा माणसासाठी काय सांगितलं आहे?',
+      options: ['गावाने त्याचा सत्कार करावा', 'राजाने त्याला जमीन द्यावी', 'त्याला दंड करावा', 'त्याला आश्रम बांधून द्यावा'],
+      reveal: 'अध्यात्म ही जबाबदारी टाळायची सबब नाही! राजांना आणखी एक काळजी असायची. सगळेच तरुण संन्यासी झाले, तर शेती कोण करणार, आणि कर कोण भरणार? 😄',
+      tease: 'विद्यार्थी, गृहस्थ, वानप्रस्थ, आणि शेवटी संन्यास. मग प्रत्येकाने शेवटी *संन्यास घ्यायलाच* हवा का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: '“I am giving up everything to become a *renouncer*!” says a man, and walks out of the house. He has arranged nothing for his wife and children.\n\nWhat does Kauṭilya’s Arthaśāstra say should happen to him?',
+      options: ['The village should honour him', 'The king should give him land', 'He should pay a fine', 'He should be built a hermitage'],
+      reveal: 'Spirituality is no excuse for running away from responsibility! Kings had another worry too. If every young man became a renouncer, who would work in the fields, and who would pay the taxes? 😄',
+      tease: 'Student, householder, forest-dweller, and at last renouncer. So *must* everybody renounce the world in the end?',
+    },
+  },
+  {
+    day: 182, topic: 'circumference-planets', emoji: '🌍', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'पृथ्वीचा घेर मोजायचा आहे, पण जगाला फेरी मारायला वेळ नाही! 😄\n\nभास्कराचार्यांनी एक सोपी रीत सांगितली. दक्षिणेचं एक गाव, उत्तरेचं एक गाव, आणि आकाशातली *एक गोष्ट*. कोणती?',
+      options: ['इंद्रधनुष्य', 'ध्रुवतारा', 'पौर्णिमेचा चंद्र', 'मंगळ'],
+      reveal: 'उत्तरेला जावं, तसा ध्रुवतारा वर चढतो. तो बरोबर एक अंश वर येईपर्यंत चालायचं, ते अंतर मोजायचं, आणि त्याला ३६० ने गुणायचं. झाली पृथ्वी मोजून! छोटा तुकडा मोजला, की सगळ्याचा हिशेब लागतो.',
+      tease: 'पृथ्वी वस्तूंना आपल्याकडे ओढते, असंही भास्कराचार्यांनी लिहिलं. मग *गुरुत्वाकर्षण* न्यूटनच्या आधी त्यांनीच शोधलं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You want to measure the Earth, but you have no time to travel around it! 😄\n\nBhāskara describes an easy way. Take one town in the south, one town in the north, and *one thing* in the sky. Which?',
+      options: ['A rainbow', 'The pole star', 'The full moon', 'Mars'],
+      reveal: 'The further north you go, the higher the pole star stands. Walk until it is exactly one degree higher, measure the way, and multiply by 360. There is your Earth! Measure a small piece, and you can calculate the whole.',
+      tease: 'Bhāskara also wrote that the Earth pulls things towards itself. So did he discover *gravity* before Newton?',
+    },
+  },
+  {
+    day: 183, topic: 'layered-psyche', emoji: '🍥', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'समोर गरम जिलेबी! आपल्या आत *चौघं* बोलू लागतात. एक म्हणतो, "खाऊ का नको?" दुसरा ठरवतो, "आज नको." तिसरा म्हणतो, "मला अडवणारे तुम्ही कोण?"\n\nवेदान्तानुसार चौथा काय करतो?',
+      options: ['लहानपणीच्या जिलेबीची चव आठवतो', 'गुपचूप एक उचलतो', 'डोळे मिटून झोपतो', 'शेजाऱ्याला विचारतो'],
+      reveal: 'चौथ्याचं नाव *चित्त*, आठवणी जपणारं. घुटमळतं ते मन, ठरवते ती बुद्धी, आणि "मी, मी" करतो तो अहंकार. आणि या चौघांची गडबड शांतपणे पाहणारा साक्षी त्यांच्याहूनही वेगळा मानतात!',
+      tease: 'याच पानावर एक जुनं निरोपाचं भाषण आहे. गुरू शिष्यांना म्हणतात, आमचं *सगळंच* घेऊ नका. मग काय घ्यायचं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A hot jalebi in front of you! *Four voices* wake up inside. One says, “Shall I, shan’t I?” The second decides, “Not today.” The third says, “Who are you to stop me?”\n\nWhat does the fourth do, according to Vedānta?',
+      options: ['Remembers the jalebis of childhood', 'Quietly takes one', 'Shuts its eyes and sleeps', 'Asks the neighbour'],
+      reveal: 'The fourth is *citta*, the keeper of memories. The mind wavers, the intellect decides, and the ego says “I, I”. And the witness who quietly watches all four is thought to be somebody else again!',
+      tease: 'The same page has a very old farewell speech. Teachers tell their pupils not to copy *everything* they do. What should they take?',
+    },
+  },
+  {
+    day: 184, topic: 'organic-farming', emoji: '🌾', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: '१९०५ मध्ये इंग्रज शास्त्रज्ञ अल्बर्ट हॉवर्ड शेती *शिकवायला* बिहारमध्ये आले. पाहतात तर काय, इथले शेतकरी काहीच फवारत नव्हते, तरी पिकं निरोगी!\n\nकाही वर्षांनी ते या शेतकऱ्यांना काय म्हणू लागले?',
+      options: ['माझे मदतनीस', 'माझे विद्यार्थी', 'नशीबवान लोक', 'माझे प्राध्यापक'],
+      reveal: 'शिकवायला आले, आणि स्वतःच शिकून गेले! शेतकऱ्यांच्या रीतीवरूनच त्यांनी इंदूरला कंपोस्ट खताची पद्धत तयार केली. इंग्लंडमधल्या सेंद्रिय शेतीच्या चळवळीनेही त्यातून पुष्कळ घेतलं. 🌱',
+      tease: 'मग उद्यापासून सगळीकडे सेंद्रिय शेतीच करायची का? २०२१ मध्ये एका देशाने रासायनिक खतावर *एका रात्रीत* बंदी घातली. पुढे काय झालं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'In 1905 the English botanist Albert Howard came to Bihar to *teach* farming. To his surprise, the farmers there sprayed nothing, and still their crops were healthy!\n\nWhat did he call these farmers a few years later?',
+      options: ['My helpers', 'My students', 'Lucky people', 'My professors'],
+      reveal: 'He came to teach, and he was the one who learned! From the farmers’ own practice he worked out a method of making compost at Indore. The organic movement in England learned a great deal from it. 🌱',
+      tease: 'So should everybody go organic tomorrow? In 2021 one country banned artificial fertiliser *overnight*. What happened next?',
+    },
+  },
+  {
+    day: 185, topic: 'mimamsa-hermeneutics', emoji: '✍️', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'वेद कोणी लिहिले? मीमांसा या शास्त्राचे पंडित म्हणत, *"कोणीच नाही!"* माणसाने नाही, आणि देवानेही नाही.\n\nते असं का म्हणत?',
+      options: ['तेव्हा कागदच नव्हता', 'लेखकाचं नाव हरवलं होतं', 'लेखक असला, की चूक होऊ शकते', 'देवाचं अक्षर वाचता येत नव्हतं 😄'],
+      reveal: 'लेखकच नाही, तर चुकणार कोण? पटो न पटो, युक्तिवाद हुशार आहे! पण मग एक अडचण आली. एखादं वाक्य कळलं नाही, तर विचारायचं कोणाला? म्हणून त्यांनी वाक्याचा अर्थ लावायचे नियमच तयार केले.',
+      tease: 'यज्ञातल्या तुपासाठी आणि समिधांसाठी केलेले हे नियम पुढे चक्क *न्यायालयात* पोहोचले. तिथे त्यांचा काय उपयोग झाला?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Who wrote the Vedas? *“Nobody!”* said the scholars of Mīmāṃsā, the old science of reading a text. No human being, and not God either.\n\nWhy did they say so?',
+      options: ['There was no paper then', 'The author’s name was lost', 'An author can make mistakes', 'God’s handwriting is hard to read 😄'],
+      reveal: 'If there is no author, who can be wrong? Agree or not, it is a clever argument! But it left them with a problem. When a sentence was unclear, whom could they ask? So they made rules for working out its meaning.',
+      tease: 'These rules were made for ghee and firewood, and yet they ended up in *courts of law*. What use were they there?',
+    },
+  },
+  {
+    day: 186, topic: 'calculus', emoji: '♾️', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'केरळच्या माधवांनी *π* काढायला एक न संपणारी बेरीज शोधली. तिच्यातल्या वीस संख्या घेतल्या, तरी फक्त सुरुवातीचा ३ बरोबर येतो!\n\nमग त्यांच्याच परंपरेतली *एक छोटी दुरुस्ती* शेवटी जोडली. आता दशांश चिन्हापुढचे किती अंक बरोबर येतात?',
+      options: ['एक', 'दोन', 'चार', 'आठ'],
+      reveal: 'वीस संख्या त्याच, आणि उत्तर एकदम अचूक! त्यांनी एक हुशार प्रश्न विचारला होता: आपण इथेच थांबलो, तर अजून किती बाकी राहील? हे सगळं कुठल्या विद्यापीठात नाही, तर केरळमधल्या छोट्या गावांत घडलं.',
+      tease: 'कॉलेजात ज्याने घाम फुटतो, ते *कॅल्क्युलस* मग केरळातच जन्मलं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Mādhava of Kerala found an endless sum that leads to *π*. Add up its first twenty terms, and only the 3 at the front is right!\n\nThen his school added *one small correction* at the end. How many decimal places are right now?',
+      options: ['One', 'Two', 'Four', 'Eight'],
+      reveal: 'The same twenty terms, and suddenly such a fine answer! They had asked a clever question: if we stop here, how much is still missing? And all this happened not in a great university but in the villages of Kerala.',
+      tease: 'So was *calculus*, which students sweat over today, born in Kerala?',
+    },
+  },
+  {
+    day: 187, topic: 'surya-namaskar', emoji: '🌅', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'सूर्याची पूजा वेदकाळापासून चालत आली आहे. पण *सूर्यनमस्कार* म्हणजे एका लयीत बारा स्थिती.\n\nआज आपण घालतो तो हा क्रम किती जुना असेल?',
+      options: ['जेमतेम शंभर वर्षं', 'पाचशे वर्षं', 'दोन हजार वर्षं', 'पाच हजार वर्षं'],
+      reveal: 'आणि तो जगभर पोहोचला, त्यात मोठा वाटा सातारा जिल्ह्यातल्या *औंधच्या राजांचा!* भवानराव पंतप्रतिनिधी घरच्यांसोबत रोज नमस्कार घालायचे. १९२८ मध्ये त्यांनी त्यावर पुस्तक लिहिलं, आणि शाळांत मुलींनाही नमस्कार शिकवले.',
+      tease: 'मग सूर्यनमस्कार औंधच्या राजांनीच *शोधले* का? ते स्वतः काय म्हणायचे?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'People have worshipped the sun since the time of the Vedas. The *sūrya namaskāra* is something more: twelve positions flowing into one another.\n\nHow old is the sequence we practise today?',
+      options: ['Hardly more than 100 years', '500 years', '2,000 years', '5,000 years'],
+      reveal: 'Its great champion was a king, the *Raja of Aundh* in Satara district! Bhavānrāv Pantpratinidhi practised it every day with his family. In 1928 he wrote a book about it, and he brought it into his schools, for girls as well.',
+      tease: 'So did the Raja *invent* the sun salutation? What did he say about it himself?',
+    },
+  },
+  {
+    day: 188, topic: 'dinacharya', emoji: '🪥', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'दात घासा, जीभ साफ करा, अंगाला तेल लावा, अंघोळ करा. चौदाशे वर्षांपूर्वी वाग्भट वैद्यांनी पूर्ण दिवस असा लिहून ठेवला.\n\nपुढे ते म्हणतात, *यांनाही* आपल्यासारखंच वागवा. कोणाला?',
+      options: ['राजाच्या घोड्यांना', 'किड्या-मुंग्यांना', 'घरातल्या मांजरीला', 'शेजाऱ्यांना'],
+      reveal: 'त्याच अध्यायात आणखी सांगितलं आहे: गरजू माणसाला मदत करा, आणि कठोर बोलू नका. म्हणजे स्वच्छ शरीर ही दिनचर्येची अर्धी गोष्ट झाली. स्वच्छ वागणं ही उरलेली अर्धी! 🐜',
+      tease: '"तेलाची गुळणी करा, सगळे आजार जातील!" असं इंटरनेटवर वाचतो. चरकांनी ती *नेमकी कशासाठी* सांगितली होती?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Clean your teeth, clean your tongue, rub in oil, take a bath. Fourteen hundred years ago the physician Vāgbhaṭa wrote down a whole day like this.\n\nAnd then he says, treat *these* like yourself too. Whom?',
+      options: ['The king’s horses', 'Insects and ants', 'The family cat', 'The neighbours'],
+      reveal: 'The same chapter also says: help those in need, and do not speak harshly. So a clean body is only half of the daily routine. Clean conduct is the other half! 🐜',
+      tease: '“Rinse with oil, and every illness will go!” we read on the internet. What did Caraka *really* recommend it for?',
+    },
+  },
+  {
+    day: 189, topic: 'zinc-distillation', emoji: '💨', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'बहुतेक धातू आगीत वितळतात आणि तिथेच राहतात. *जस्त* मात्र चक्क वाफ होऊन उडून जातं! त्यामुळे लोहारांना ते कधी दिसायचंच नाही.\n\nराजस्थानातल्या जावरच्या लोकांनी त्याला शेवटी कसं पकडलं?',
+      options: ['मोठं ओलं कापड टाकून', 'फक्त थंडीत काम करून', 'भांडं उलटं ठेवून', 'वाफेच्या मागे धावून 😄'],
+      reveal: 'वर आग, आणि खाली थंडावा! वाफेला खालीच उतरावं लागायचं, आणि थंड नळीत तिचा धातू होऊन थेंब थेंब पडायचा. त्या मातीच्या भांड्यांचे ढीग इतके मोठे आहेत, की तिथे त्यांच्या टेकड्याच झाल्या आहेत.',
+      tease: '१७३८ मध्ये इंग्लंडच्या विल्यम चँपियनने अशाच पद्धतीचं पेटंट घेतलं. ती तो *भारताकडून* शिकला होता का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Most metals melt in the fire. *Zinc* turns into vapour and simply flies away! So the smiths never even saw it.\n\nHow did the people of Zawar in Rajasthan catch it in the end?',
+      options: ['With a big wet cloth', 'By working only in winter', 'By turning the pot upside down', 'By running after the vapour 😄'],
+      reveal: 'Fire above, and coolness below! The vapour could only go down, and in the cool neck it turned to metal and fell drop by drop. So many clay pots were used that whole hills there are made of the broken pieces.',
+      tease: 'In 1738 William Champion in England patented a very similar method. Had he learned it *from India*?',
+    },
+  },
+  {
+    day: 190, topic: 'panchanga', emoji: '🌙', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'लगध नावाच्या आचार्यांनी हिशेब केला. सूर्याची पाच वर्षं होतात, तेवढ्यात चंद्राचे *६२ महिने* होतात. पण वर्षाला बारा महिने धरले, तर कॅलेंडरमध्ये तेवढे बसत नाहीत!\n\nमग पाच वर्षांत किती महिने *जास्तीचे* घालायचे?',
+      options: ['एक', 'दोन', 'पाच', 'बारा'],
+      reveal: 'पाच गुणिले बारा म्हणजे साठ, आणि वर दोन! ते घातले, की पाच वर्षांनी सूर्य आणि चंद्र पुन्हा एकत्र सुरुवात करतात. एवढी सुंदर युक्ती सांगणारे लगध कोण होते, कुठे राहायचे, हे मात्र कोणालाच माहीत नाही.',
+      tease: 'लगधांच्या ग्रंथातलं *आकाश* तीन हजार वर्षांहून जुनं वाटतं. भाषा मात्र बरीच नंतरची! हे कसं शक्य आहे?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A teacher called Lagadha did a sum. While the sun takes five years, the moon completes *62 months*. But with twelve months to a year, they don’t all fit into the calendar!\n\nHow many *extra* months must we add in five years?',
+      options: ['One', 'Two', 'Five', 'Twelve'],
+      reveal: 'Five times twelve is sixty, and two are left over! Slip them in, and after five years the sun and the moon start together again. And who was Lagadha, who taught such a lovely trick? Nobody knows, nor where he lived.',
+      tease: 'The *sky* in Lagadha’s book seems to be more than three thousand years old. But its language looks much later! How can that be?',
+    },
+  },
+  {
+    day: 191, topic: 'mindfulness', emoji: '🧘', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'सकाळी दात घासताना हात इथे, आणि मन मात्र कचेरीत! मनाला या क्षणात आणायची एक भारतीय साधना अमेरिकेत प्रसिद्ध झाली, तीही एका *खाऊमुळे*. तो पाहायचा, हुंगायचा, आणि तीन मिनिटं चावायचा.\n\nकोणता खाऊ?',
+      options: ['मनुका', 'शेंगदाणा', 'चॉकलेट', 'च्युइंगम'],
+      reveal: 'एक मनुका, आणि तीन मिनिटं! 😊 या साधनेला पाली भाषेत *सती* म्हणतात, म्हणजे आठवण. कसली? आपण इथे आहोत, याची! बुद्धांनी शिकवलेली ही गोष्ट १९७९ मध्ये अमेरिकेतल्या एका रुग्णालयात पोहोचली.',
+      tease: 'मग सजग राहायचं, म्हणजे मनात *एकही विचार* येऊ द्यायचा नाही का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You brush your teeth, but your mind is already at the office! An Indian exercise for coming back to this moment became famous in America through a *little snack*. You look at it, smell it, and chew it for three minutes.\n\nWhat is it?',
+      options: ['A raisin', 'A peanut', 'A piece of chocolate', 'Chewing gum'],
+      reveal: 'One raisin, three whole minutes! 😊 In Pāli the practice is called *sati*, remembering. Remembering what? That we are here! The Buddha taught it, and in 1979 it reached a hospital in America.',
+      tease: 'So does being mindful mean letting *no thoughts at all* into your head?',
+    },
+  },
+  {
+    day: 192, topic: 'pi', emoji: '⭕', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'वर्तुळाचा घेर त्याच्या रुंदीच्या किती पट? आर्यभटांनी सुमारे १५०० वर्षांपूर्वी उत्तर काढलं: *३.१४१६*. चार स्थळांपर्यंत अगदी बरोबर!\n\nमग त्यांनी त्यापुढे एक छोटासा शब्द जोडला. त्याचा अर्थ काय?',
+      options: ['"नक्की"', '"गुप्त ठेवा"', '"मीच पहिला"', '"जवळपास"'],
+      reveal: 'तो शब्द आहे *आसन्न*. "घेर एवढाच असतो," असं ते म्हणाले नाहीत. "त्याच्या जवळपास असतो," असं म्हणाले! एवढं अचूक उत्तर हाती असतानाही, आपण जवळ आलोय, पोहोचलो नाही, हे त्यांना माहीत होतं.',
+      tease: 'आणि शाळेत आपण वापरायचो ते *२२/७*? तीच π ची खरी किंमत का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'How many times does a circle’s width go into the line around it? Some 1,500 years ago Āryabhaṭa worked it out: *3.1416*. Right to four places!\n\nThen he added one small word. What does it mean?',
+      options: ['“Certainly”', '“Keep this secret”', '“I was first”', '“Nearly”'],
+      reveal: 'The word is *āsanna*. He did not say that the answer is this number. He said that it is near to it! Even with such a fine value in his hand, he knew that he had come close and had not arrived.',
+      tease: 'And the *22/7* we all used at school? Is that the true value of π?',
+    },
+  },
+  {
+    day: 193, topic: 'food-as-medicine', emoji: '🎶', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'चरकसंहितेत आजारी माणसाच्या खोलीचं वर्णन आहे. स्वच्छ खोली, औषधं, प्रेमाने काळजी घेणारी माणसं.\n\nआणि रुग्णाचं *मन रमावं* म्हणून आणखी काय?',
+      options: ['बोलणारा पोपट', 'सोन्याचा आरसा', 'गाणी', 'मिठाईचं ताट'],
+      reveal: 'पण अशी खोली परवडायची ती राजांना आणि श्रीमंतांना! बाकीच्यांचा आधार म्हणजे आजीचा बटवा: सुंठ, ओवा, हळद. घरोघरी आरोग्य सांभाळणाऱ्या त्या बायकांची नावं मात्र कोणीच लिहून ठेवली नाहीत.',
+      tease: '"नैसर्गिक आहे ना, मग *काहीच अपाय नाही*!" असं आपण सहज म्हणतो. चरकांना हे पटलं असतं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'The Caraka-saṃhitā describes a room for the sick. A clean room, medicines, and kind people to look after the patient.\n\nAnd what else, to *cheer the patient up*?',
+      options: ['A talking parrot', 'A golden mirror', 'Songs', 'A plate of sweets'],
+      reveal: 'But only kings and the rich could afford such a room! Everyone else relied on grandmother’s little bag: dry ginger, ajwain, turmeric. These women looked after health in every home, and nobody wrote down their names.',
+      tease: '“It’s natural, so it *can’t do any harm*!” we like to say. Would Caraka have agreed?',
+    },
+  },
+];

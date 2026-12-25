@@ -5,8 +5,10 @@ import Link from 'next/link';
 import { Glyph } from './Ornaments';
 import { Bubble, SITE_URL, copyText, fmtDate, isoToday } from './DailyShared';
 import {
-  BANK_FIRST, BANK_LAST, QUESTION_BANK, bankPath, bankStep, buildBankMessage, type BankLang, type BankSlot,
+  BANK_FIRST, BANK_LAST, QUESTION_BANK, bankPath, buildBankMessage, type BankDay, type BankLang, type BankSlot,
 } from '@/lib/question-bank';
+import { COMPLETE_PATH_ID, JOURNEYS } from '@/lib/journeys-data';
+import type { TopicNames } from '@/lib/topic-names';
 
 const KEY = 'bgb-question-bank';
 
@@ -28,7 +30,9 @@ const SLOTS: { id: BankSlot; label: string }[] = [
 ];
 const logKey = (day: number, slot: BankSlot) => `${day}-${slot}`;
 
-export default function QuestionBank() {
+const STEPS = JOURNEYS.find((j) => j.id === COMPLETE_PATH_ID)!.steps;
+
+export default function QuestionBank({ topics }: { topics: TopicNames }) {
   const [prog, setProg] = useState<Progress | null>(null);
   const [view, setView] = useState<number | null>(null);
   const [copied, setCopied] = useState<BankSlot | null>(null);
@@ -49,6 +53,7 @@ export default function QuestionBank() {
 
   if (!prog) return <section className="frame"><div className="shell"><p className="vx-lede">Loading your next question…</p></div></section>;
 
+  const titleOf = (d: BankDay) => (d.topic ? topics[d.topic].en : STEPS[d.day - 1].title);
   const next = prog.day - BANK_FIRST;
   const finished = next >= QUESTION_BANK.length;
   const shown = view ?? Math.min(next, QUESTION_BANK.length - 1);
@@ -116,7 +121,7 @@ export default function QuestionBank() {
         </div>
         <p className="vx-lede">
           Days {BANK_FIRST} to {BANK_LAST}. In the morning, send the question. In the evening, send the answer with a new question
-          that the day’s page answers.
+          that the day’s page answers. Days 1 to 159 follow the Complete Path. The days after that take the Living Knowledge topics.
         </p>
 
         <div className="dp-langs" id="qb-top" role="group" aria-label="Language of the message">
@@ -128,7 +133,7 @@ export default function QuestionBank() {
 
         <div className="dp-meta">
           <span className="dp-day">{isNext ? 'Your next question' : 'Previewing'} · Day {entry.day}</span>
-          <span>{bankStep(entry.day).title}</span>
+          <span>{titleOf(entry)}</span>
         </div>
         {finished && view === null && (
           <p className="dp-preview-note">You have posted the whole bank. Pick any day below to send it again.</p>
@@ -182,7 +187,7 @@ export default function QuestionBank() {
               <li key={d.day} className={i === shown ? 'is-today' : ''}>
                 <button type="button" onClick={() => show(i)}>
                   <span className="dp-s-n">{d.day}</span>
-                  <span className="dp-s-t">{d.emoji} {bankStep(d.day).title}</span>
+                  <span className="dp-s-t">{d.emoji} {titleOf(d)}</span>
                   <span className="dp-s-d">{postedOn ? fmtDate(postedOn) : i === next ? 'next' : ''}</span>
                   <span className="dp-s-m">{postedOn ? '✓' : ''}</span>
                 </button>

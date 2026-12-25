@@ -3,8 +3,9 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import type { BankDay } from '@/lib/question-bank';
+import type { TopicNames } from '@/lib/topic-names';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
-import { COMPLETE_PATH_ID } from '@/lib/journeys-data';
+import { COMPLETE_PATH_ID, JOURNEYS } from '@/lib/journeys-data';
 import { EMPTY_QUIZ, QUIZ_SIZE, dayNumber, liveStreak, quizPick, readQuiz, saveAnswers, type QuizState } from '@/lib/quiz';
 import { useQuizText } from './TodayCards';
 
@@ -23,7 +24,7 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-export default function Quiz() {
+export default function Quiz({ topics }: { topics: TopicNames }) {
   const { lang, t, n } = useQuizText();
   const [bank, setBank] = useState<Bank | null>(null);
   const [failed, setFailed] = useState(false);
@@ -62,8 +63,8 @@ export default function Quiz() {
   }
 
   const set: BankDay[] = quizPick(bank.QUESTION_BANK, extra ? day + EXTRA_AHEAD + extra : day);
-  const stepsMr = JOURNEYS_MR.find((j) => j.id === COMPLETE_PATH_ID)!.steps;
-  const titleOf = (q: BankDay) => (lang === 'mr' ? stepsMr[q.day - 1] : bank.bankStep(q.day)).title;
+  const steps = (lang === 'mr' ? JOURNEYS_MR : JOURNEYS).find((j) => j.id === COMPLETE_PATH_ID)!.steps;
+  const titleOf = (q: BankDay) => (q.topic ? topics[q.topic][lang] : steps[q.day - 1].title);
   const go = (i: number) => { moved.current = true; setIndex(i); };
 
   const answer = (i: number) => {
@@ -88,7 +89,7 @@ export default function Quiz() {
               <span>
                 <span aria-label={answers[i] === q.answer ? t('quiz.right') : t('quiz.wrong')} role="img">{answers[i] === q.answer ? '✓' : '✕'}</span> {titleOf(q)}
               </span>
-              <Link href={bank.bankStep(q.day).path}>{t('quiz.read')}</Link>
+              <Link href={bank.bankPage(q.day)}>{t('quiz.read')}</Link>
             </li>
           ))}
         </ul>
@@ -139,7 +140,7 @@ export default function Quiz() {
           <button type="button" className="today-go" onClick={() => go(index + 1)}>
             {t(index < QUIZ_SIZE - 1 ? 'quiz.next' : 'quiz.finish')}
           </button>
-          <Link className="today-alt" href={bank.bankStep(q.day).path}>{t('quiz.read')}: {titleOf(q)}</Link>
+          <Link className="today-alt" href={bank.bankPage(q.day)}>{t('quiz.read')}: {titleOf(q)}</Link>
         </div>
       )}
     </section>

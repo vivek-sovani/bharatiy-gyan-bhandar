@@ -1,3 +1,4 @@
+// WARNING: lib/mahavakya-data.ts has been rewritten by hand since. Running this script again would overwrite that work.
 // Parses the two source markdown collections into committed TS data files.
 //
 //   node scripts/parse-content.mjs

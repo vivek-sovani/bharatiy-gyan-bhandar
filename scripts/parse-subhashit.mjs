@@ -1,3 +1,4 @@
+// WARNING: lib/subhashit-data.ts has been rewritten by hand since. Running this script again would overwrite that work.
 // Builds lib/subhashit-data.ts from the six Bhartṛhari śataka markdown files
 // (English + Marathi per śataka). Run with Node >= 22.6 (imports the .ts transliterator):
 //   SUBHASHIT_EN_DIR=... SUBHASHIT_MR_DIR=... node scripts/parse-subhashit.mjs

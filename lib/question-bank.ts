@@ -3,6 +3,10 @@
 // promise something the page does not have. Marathi and English are written separately.
 
 import { COMPLETE_PATH_ID, JOURNEYS } from './journeys-data';
+import { T1 } from './question-bank-topics/t1';
+import { T2 } from './question-bank-topics/t2';
+import { T3 } from './question-bank-topics/t3';
+import { T4 } from './question-bank-topics/t4';
 
 export type BankLang = 'mr' | 'en';
 export type BankSlot = 'morning' | 'evening';
@@ -20,12 +24,12 @@ type BankText = {
   cta?: string;
 };
 
-export type BankDay = { day: number; emoji: string; answer: 1 | 2 | 3 | 4; mr: BankText; en: BankText };
+export type BankDay = { day: number; topic?: string; emoji: string; answer: 1 | 2 | 3 | 4; mr: BankText; en: BankText };
 
 const Q_MR = 'आजचा प्रश्न';
 const Q_EN = 'Today’s question';
 
-export const QUESTION_BANK: BankDay[] = [
+const PATH_DAYS: BankDay[] = [
   {
     day: 1, emoji: '📚', answer: 2,
     mr: {
@@ -2747,12 +2751,19 @@ export const QUESTION_BANK: BankDay[] = [
   },
 ];
 
+// Days 1 to 159 follow the Complete Path. The days after that take the Living Knowledge topics the path does not visit.
+export const QUESTION_BANK: BankDay[] = [...PATH_DAYS, ...T1, ...T2, ...T3, ...T4];
+
 export const BANK_FIRST = QUESTION_BANK[0].day;
 export const BANK_LAST = QUESTION_BANK[QUESTION_BANK.length - 1].day;
 
 const STEPS = JOURNEYS.find((j) => j.id === COMPLETE_PATH_ID)!.steps;
-export const bankStep = (day: number) => STEPS[day - 1];
-export const bankPath = (day: number) => `${bankStep(day).path}?j=${COMPLETE_PATH_ID}&s=${day - 1}`;
+export const bankPage = (day: number) => {
+  const { topic } = QUESTION_BANK[day - 1];
+  return topic ? `/living-knowledge/${topic}/` : STEPS[day - 1].path;
+};
+export const bankPath = (day: number) =>
+  QUESTION_BANK[day - 1].topic ? bankPage(day) : `${bankPage(day)}?j=${COMPLETE_PATH_ID}&s=${day - 1}`;
 
 const toDeva = (n: number) => String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[+d]);
 const KEYCAPS = ['1️⃣', '2️⃣', '3️⃣', '4️⃣'];

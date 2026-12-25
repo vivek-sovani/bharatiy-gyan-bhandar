@@ -1,0 +1,296 @@
+import type { TopicDay } from './types';
+
+const Q_MR = 'आजचा प्रश्न';
+const Q_EN = 'Today’s question';
+
+export const T3: TopicDay[] = [
+  {
+    day: 194, topic: 'ahimsa-ecology', emoji: '🐜', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'जैन साधू एका गावाहून दुसऱ्या गावाला पायी जातात. पण *पावसाळा* लागला, की प्रवास थांबतो.\n\nकशामुळे?',
+      options: ['साधूंकडे छत्री नसते', 'वाटेत नद्यांना पूर येतो', 'जमीन बारीक जीवांनी भरलेली असते', 'पावसाळ्यात सगळे सण असतात'],
+      reveal: 'एरवीही ते पुढची वाट हळूच झाडतात आणि पाणी गाळून घेतात. कोणालाच इजा न करता जगता येत नाही, हे त्यांना माहीत आहे. मग निदान *कमी* इजा कशी होईल, एवढंच ते पाहतात.',
+      tease: '"अहिंसा परमो धर्मः" याच्यापुढे "धर्मासाठी हिंसाही योग्य" असं खरंच *महाभारतात* आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Jain monks go on foot from village to village. But when the *rains* come, they stop travelling.\n\nWhy?',
+      options: ['They have no umbrellas', 'The rivers are in flood', 'The ground is full of life', 'It is the festival season'],
+      reveal: 'At other times too they gently sweep the path before them and strain their water. They know that nobody can live without doing any harm. So they ask how to do *less* of it.',
+      tease: '“Ahiṁsā is the highest dharma.” Does the *Mahābhārata* really go on to say, “and so is violence for the sake of dharma”?',
+    },
+  },
+  {
+    day: 195, topic: 'panchatantra', emoji: '🦁', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'राजाची तीन मुलं, आणि तिघांनाही अभ्यासाचा कंटाळा! ऐंशी वर्षांचे *विष्णुशर्मा* म्हणाले, "सहा महिन्यांत यांना राजनीतीत हुशार करतो. नाही जमलं, तर..."\n\nतर काय?',
+      options: ['"माझं नाव बदला!"', '"माझी दाढी कापा!"', '"मला तुरुंगात टाका!"', '"माझे पैसे परत घ्या!"'],
+      reveal: 'पैसे तर त्यांना नकोच होते! त्यांनी नियम पाठ करून घेतले नाहीत, गोष्टी सांगितल्या. "पुढे काय झालं?" असं विचारता विचारता मुलं *राजकारण* शिकली. तेच हे पंचतंत्र.',
+      tease: 'मग *इसापच्या* गोष्टीही भारतातूनच गेल्या का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A king has three sons, and all three are bored by lessons. *Viṣṇuśarman*, eighty years old, says, “I’ll make them masters of statecraft in six months. If I fail…”\n\nWhat then?',
+      options: ['“Change my name!”', '“Cut off my beard!”', '“Throw me into prison!”', '“Take your money back!”'],
+      reveal: 'He didn’t want any money at all! He gave them no rules to learn by heart, only stories. The boys kept asking what happened next, and so they learnt *politics*. That is the Pañcatantra.',
+      tease: 'So did *Aesop’s* fables come from India too?',
+    },
+  },
+  {
+    day: 196, topic: 'dharma-ethics', emoji: '⛰️', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'सम्राट *अशोकांनी* कलिंगचं युद्ध जिंकलं. मग त्यांनी मोठमोठ्या खडकांवर लेख कोरून घेतले.\n\nत्या युद्धाबद्दल त्यांनी काय कोरलं?',
+      options: ['शत्रूंची नावं', 'आपल्या हत्तींची संख्या', 'जिंकलेल्या राज्याचा नकाशा', 'झालेला पश्चात्ताप'],
+      reveal: 'युद्धात असंख्य माणसं मेली होती. जिंकलेल्या राजाने आपलं दुःख दगडावर कोरावं, असं इतिहासात क्वचितच घडतं. दया, सत्य आणि सगळ्या पंथांचा आदर, हाच त्यांचा *धम्म*.',
+      tease: 'धम्म म्हणजेच आपला धर्म. मग धर्म म्हणजे इंग्रजीतलं *religion* का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Emperor *Aśoka* won the war in Kaliṅga. Afterwards he had words carved on great rocks.\n\nWhat did he say there about the war?',
+      options: ['The names of his enemies', 'How many elephants he had', 'A map of the conquered land', 'That he was sorry'],
+      reveal: 'Vast numbers of people had died. It is very rare in history for a king to win and then carve his remorse in stone. Kindness, truth and respect for every school: that was his *dhamma*.',
+      tease: 'Dhamma is the same word as dharma. So does dharma simply mean *religion*?',
+    },
+  },
+  {
+    day: 197, topic: 'binary-combinatorics', emoji: '🧴', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'अत्तराचं दुकान. समोर *सोळा* सुगंधी द्रव्यं आहेत. प्रत्येक अत्तरात त्यातली कोणतीही *चार* मिसळायची.\n\nअशी किती वेगवेगळी अत्तरं बनतील?',
+      options: ['६४', '१,८२०', '२५६', 'सोळा लाख'],
+      reveal: 'दीड हजार वर्षांपूर्वी *वराहमिहिरांनी* हाच प्रश्न विचारला आणि बरोबर उत्तर दिलं. कवितेच्या लयी मोजणारं गणितच इथे चालतं. कवितेतून ते थेट अत्तराच्या दुकानात पोहोचलं!',
+      tease: '१, २, ३, ५, ८, १३... या संख्यांना *फिबोनाची* यांचं नाव आहे. पण त्यांच्याआधी ही ओळ कोणी सांगितली होती?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You are in a perfume shop with *sixteen* scents in front of you. Each perfume is a mixture of any *four* of them.\n\nHow many different perfumes can you make?',
+      options: ['64', '1,820', '256', '1.6 million'],
+      reveal: 'About 1,500 years ago *Varāhamihira* asked this very question and gave the right answer. The same mathematics counts the rhythms of poetry. From verse it had walked straight into the perfume shop!',
+      tease: '1, 2, 3, 5, 8, 13… These numbers are named after *Fibonacci*. But who had described them before him?',
+    },
+  },
+  {
+    day: 198, topic: 'karma-yoga', emoji: '🛋️', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'रविवार. तुम्ही ठरवलं, "आज मी *काहीही* करणार नाही!"\n\nगीतेतल्या कृष्णाच्या मते हे किती वेळ जमेल?',
+      options: ['दिवसभर', 'जेवणाची वेळ होईपर्यंत', 'तासभर', 'एक क्षणही नाही'],
+      reveal: 'अगदी शांत बसलात, तरी श्वास चालू असतो आणि मन इकडेतिकडे धावत असतं! काम टाळून त्यातून सुटका होत नाही. म्हणून ते करायचं की नाही, यापेक्षा *कसं* करायचं, हा खरा प्रश्न आहे.',
+      tease: '"काम हीच पूजा," असं *गीतेत* खरंच म्हटलंय का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'It is Sunday, and you have decided: “Today I’ll do *nothing at all*!”\n\nHow long can you keep it up, according to Kṛṣṇa in the Gītā?',
+      options: ['All day', 'Until lunch', 'About an hour', 'Not even a moment'],
+      reveal: 'Sit as quietly as you like, you still breathe, and your mind runs about! We can’t get away from work by avoiding it. So the real question isn’t whether to act, but *how*.',
+      tease: '“Work is worship.” Does the *Gītā* really say that?',
+    },
+  },
+  {
+    day: 199, topic: 'nakshatras', emoji: '🌙', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'पौर्णिमेचा गोल चंद्र पुढे रोज थोडा थोडा *बारीक* होत जातो.\n\nतैत्तिरीय संहितेतल्या जुन्या गोष्टीत याचं कारण काय सांगितलंय?',
+      options: ['सासऱ्यांनी दिलेला शाप', 'एकादशीचे उपवास', 'राहूशी झालेलं भांडण', 'सूर्याने चोरलेला प्रकाश'],
+      reveal: 'चंद्राने सत्तावीस बहिणींशी लग्न केलं, पण राहायचा मात्र *रोहिणीकडेच*! त्या शापानंतर त्याला सगळ्यांकडे पाळीपाळीने जावं लागतं. त्या सत्तावीस जणी म्हणजे आपली सत्तावीस नक्षत्रं.',
+      tease: 'जन्माच्या नक्षत्रावरून माणसाचा *स्वभाव* कळतो का? जयंत नारळीकरांनी याची चाचणी घेतली होती. काय निघालं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'After the full moon, the moon grows a little *thinner* every night.\n\nWhy does this happen, according to an old Vedic story?',
+      options: ['His father-in-law cursed him', 'He fasts too often', 'He had a fight with Rāhu', 'The sun stole his light'],
+      reveal: 'The Moon married twenty-seven sisters but wanted to stay only with *Rohiṇī*! Since the curse he has had to visit them all in turn. The sisters are the twenty-seven nakṣatras, his stops across the sky.',
+      tease: 'Can your birth star tell people what you are *like*? Jayant Narlikar and his colleagues put astrologers to the test. What came out?',
+    },
+  },
+  {
+    day: 200, topic: 'sugar', emoji: '🍬', answer: 3,
+    mr: {
+      label: 'दोनशेवा दिवस! आजचा प्रश्न',
+      ask: 'संस्कृतात *खंड* म्हणजे तुकडा. हा शब्द फारसी, अरबी आणि फ्रेंच अशा भाषांमधून फिरत इंग्रजीत पोहोचला.\n\nतिथे त्याचं काय झालं?',
+      options: ['केक', 'कँडल', 'कँडी', 'कुकी'],
+      reveal: 'आणि *शुगर* हा शब्दही आपल्या ‘शर्करा’वरूनच आला. शर्करा म्हणजे बारीक खडे. साखरेचे दाणे तसेच दिसले, म्हणून त्यांनाही तेच नाव मिळालं! दोनशेव्या दिवशी तोंड गोड करायला हवंच. 😊',
+      tease: 'पण मग *गूळ* साखरेपेक्षा चांगला असतो का?',
+    },
+    en: {
+      label: 'Day two hundred! Today’s question',
+      ask: 'In Sanskrit *khaṇḍa* means a piece. The word travelled through Persian, Arabic and French until it reached English.\n\nWhat did it become there?',
+      options: ['Cake', 'Candle', 'Candy', 'Cookie'],
+      reveal: 'And *sugar* comes from our śarkarā, a word that also means gravel. The grains looked like tiny stones, and so they were given the same name! Something sweet for the two hundredth day. 😊',
+      tease: 'So is *jaggery* better for you than sugar?',
+    },
+  },
+  {
+    day: 201, topic: 'agni-digestion', emoji: '🔥', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'आयुर्वेद म्हणतो, पोटात एक *चूल* पेटलेली आहे. म्हणून जेवताना पोट गच्च भरायचं नाही, एक भाग रिकामा ठेवायचा.\n\nकशासाठी?',
+      options: ['गोड पदार्थासाठी', 'ज्वाळेला हवा मिळावी म्हणून', 'धान्य वाचावं म्हणून', 'अचानक आलेल्या पाहुण्यासाठी'],
+      reveal: 'चुलीत लाकडं ठासून भरली, तर ती विझते. तसंच हे! अन्न दोनदा शिजतं, आधी भांड्यात आणि मग पोटात, अशी ही कल्पना. खरी आग तिथे नसते, पण *चित्र* मात्र झकास आहे.',
+      tease: 'मग जेवताना *गार पाणी* प्यायलं, तर पचन बिघडतं का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Āyurveda says that there is a *hearth* burning in your belly. So don’t fill your stomach right up. Leave one part empty.\n\nWhat for?',
+      options: ['For dessert', 'To give the flame some air', 'To save grain', 'In case a guest drops in'],
+      reveal: 'Stuff a hearth with wood, and the fire goes out. Food is cooked twice, the idea goes, first in the pot and then in the belly. There is no real fire there, but it is a fine *picture*.',
+      tease: 'So does *cold water* with a meal upset your digestion?',
+    },
+  },
+  {
+    day: 202, topic: 'sulba-sutras', emoji: '🧱', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: 'यज्ञासाठी विटांची वेदी बांधायची आहे, आणि यजमानाला हवाय *स्वर्ग*!\n\nशुल्बसूत्रांनुसार वेदीचा आकार कसा असावा?',
+      options: ['कासवासारखा', 'शिडीसारखा', 'चाकासारखा', 'गरुडासारखा'],
+      reveal: 'कारण गरुड उंच उडतो! पाच थर, आणि प्रत्येक थरात दोनशे विटा. पुढच्या वेळी वेदी मोठी करायची, पण आकार तोच ठेवायचा. हे कोडं सोडवता सोडवता *भूमिती* घडत गेली.',
+      tease: 'असा गरुड बांधून केलेला यज्ञ *आजही* कुठे होतो का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'You are building a brick altar for a sacrifice, and what you want is *heaven*!\n\nWhich shape do the old books of the cord, the Śulba-sūtras, tell you to choose?',
+      options: ['A tortoise', 'A ladder', 'A wheel', 'A falcon'],
+      reveal: 'Because the falcon flies high! It had five layers of two hundred bricks each. The next time it had to be bigger, but with exactly the same shape. Out of puzzles like this grew *geometry*.',
+      tease: 'Is this rite with its brick bird still performed *today*?',
+    },
+  },
+  {
+    day: 203, topic: 'kalaripayattu', emoji: '⚔️', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'केरळच्या *कलरिपयट्टू* या युद्धकलेत एक तलवार इतकी लवचिक असते, की ती अंगावरच बाळगता येते.\n\nकशी?',
+      options: ['पागोट्यात लपवून', 'कमरेला पट्ट्यासारखी गुंडाळून', 'बासरीत घालून', 'केसांत माळून'],
+      reveal: 'तिला *उरुमी* म्हणतात. ती फिरवणाऱ्यालाही सहज जखमी करते, म्हणून बरीच वर्षं शिकलेल्यांच्याच हाती देतात. आणि लढायला शिकवणारे गुरूच मोडलेलं हाडही बसवून देतात!',
+      tease: 'ही कला *बोधिधर्मांनी* चीनमधल्या शाओलिनला नेली, असं सांगतात. खरंच का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: '*Kalaripayattu* is the old martial art of Kerala. One of its swords is so flexible that you can carry it on your body.\n\nHow?',
+      options: ['Hidden in a turban', 'Round the waist, like a belt', 'Inside a flute', 'Woven into the hair'],
+      reveal: 'It is called the *urumi*. It can easily wound the person swinging it, so only advanced pupils may use it. And the master who teaches you to strike will also set your broken bones!',
+      tease: 'People say that *Bodhidharma* took this art to the Shaolin monastery in China. Did he?',
+    },
+  },
+  {
+    day: 204, topic: 'water-harvesting', emoji: '🌧️', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'राजस्थानातलं गाव. लोकांनी मातीचा बुटका बांध घालून पावसाचं पाणी अडवलं. काही आठवड्यांत ते सगळं *गायब* झालं, आणि तरी गाव खूश!\n\nपाणी गेलं कुठे?',
+      options: ['उन्हाने उडून गेलं', 'शेजारच्या गावाने नेलं', 'जमिनीत मुरलं', 'उंटांनी पिऊन टाकलं'],
+      reveal: 'जमिनीखाली ते उन्हाने उडून जात नाही, आणि आसपासच्या विहिरींना पाणी येतं. सगळ्यांत चांगला जलाशय आपल्या *पायांखालीच* आहे! या बांधाला तिथे जोहड म्हणतात.',
+      tease: 'राजस्थानातल्या चाँद बावडीला सुमारे *३,५०० पायऱ्या* आहेत. त्या फक्त शोभेसाठी आहेत का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'In a village in Rajasthan people build a low wall of earth to hold back the rain. A few weeks later all the water has *vanished*, and the village is delighted!\n\nWhere did it go?',
+      options: ['The sun dried it up', 'The next village took it', 'It sank into the ground', 'The camels drank it'],
+      reveal: 'Down there the sun can’t dry it up, and it fills the wells all around. The best reservoir is right *beneath our feet*! In Rajasthan such a wall is called a johad.',
+      tease: 'Chand Baori, a stepwell in Rajasthan, has about *3,500 steps*. Are they only there to look beautiful?',
+    },
+  },
+  {
+    day: 205, topic: 'gunas', emoji: '🔢', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: 'तारे, झाडं, माणसं, मनातले विचार... जगात एकूण किती गोष्टी आहेत? *सांख्य* दर्शनाने त्या खरोखर मोजल्या!\n\nउत्तर किती आलं?',
+      options: ['पंचवीस', 'एकशे आठ', 'चौऱ्याऐंशी लाख', 'अजून मोजणं चालू आहे'],
+      reveal: 'चोवीस मूळ तत्त्वांतून सगळं जग बनतं. पंचविसावं तत्त्व काहीच करत नाही, *फक्त पाहतं*. आणि ते म्हणजे तुम्ही! "मी किती हुशार!" हा विचारसुद्धा त्या चोविसांतच मोडतो. 😄',
+      tease: 'पण पाहणारा जर काहीच करत नाही, तर शेवटी *मुक्त* कोण होतं?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'Stars, trees, people, thoughts… How many things are there in the world? The thinkers of *Sāṅkhya* really did count them!\n\nWhat was their answer?',
+      options: ['Twenty-five', 'A hundred and eight', 'Eight million four hundred thousand', 'They are still counting'],
+      reveal: 'Twenty-four basic things make up the whole world. The twenty-fifth does nothing. It *only looks on*, and that one is you! Even the thought “How clever I am” belongs to the twenty-four. 😄',
+      tease: 'But if the one who looks on does nothing, who is it that is *set free*?',
+    },
+  },
+  {
+    day: 206, topic: 'cosmic-time', emoji: '⏳', answer: 4,
+    mr: {
+      label: Q_MR,
+      ask: '*ब्रह्मदेवाचा* एक दिवस म्हणजे आपली ४३२ कोटी वर्षं! समजा, तो दिवस फक्त २४ तासांचा आहे.\n\nमग माणसाचं शंभर वर्षांचं आयुष्य त्यात किती वेळ चालेल?',
+      options: ['एक तास', 'एक मिनिट', 'दहा सेकंद', 'पापणी लवण्याहूनही कमी'],
+      reveal: 'फक्त ०.००२ सेकंद! आणि पुराणं म्हणतात, ब्रह्मदेवही कायमचा नसतो. त्याची शंभर वर्षं झाली, की दुसरा येतो. इतके मोठे आकडे ऐकले, की माणूस आपोआप *नम्र* होतो.',
+      tease: 'पृथ्वीचं वय साधारण ४५४ कोटी वर्षं आहे. मग प्राचीन भारतीयांना ते *माहीत होतं* का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'One day of *Brahmā* lasts 4.32 billion of our years! Suppose that day had only 24 hours.\n\nHow long would a human life of a hundred years take?',
+      options: ['An hour', 'A minute', 'Ten seconds', 'Less than a blink'],
+      reveal: 'Just 0.002 seconds! And even Brahmā doesn’t last for ever, the Purāṇas say. After a hundred of his years another one comes. Numbers like these make a person *modest*.',
+      tease: 'The Earth is about 4.54 billion years old. So did people in ancient India *know* its age?',
+    },
+  },
+  {
+    day: 207, topic: 'fasting', emoji: '🍽️', answer: 2,
+    mr: {
+      label: Q_MR,
+      ask: 'एकादशीला घरात साबुदाण्याच्या खिचडीचा वास दरवळतो. आज *उपवास* ना!\n\nपण या शब्दाचा मूळ अर्थ काय?',
+      options: ['पोट रिकामं ठेवणं', 'जवळ राहणं', 'मन शुद्ध करणं', 'साबुदाणा खाणं'],
+      reveal: 'उप म्हणजे जवळ, वास म्हणजे राहणं. कोणाच्या जवळ? कोणी म्हणेल देवाच्या, कोणी म्हणेल स्वतःच्या. न जेवणं ही फक्त तिथे नेणारी एक वाट. उपवास *रागाचा* किंवा फोनचाही करता येतो!',
+      tease: '२०१६ चं *नोबेल* उपवासाच्या फायद्यांसाठी मिळालं, असं फॉरवर्डमध्ये वाचलंय? ते खरं आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'On Ekādaśī many Marathi kitchens smell of sago and peanuts. It is a day of *upavāsa*, fasting!\n\nBut what did the word upavāsa first mean?',
+      options: ['Keeping the stomach empty', 'Staying near', 'Cleaning the mind', 'Eating sago'],
+      reveal: 'Near to whom? Some would say to God, others would say to oneself. Going without food was only a way of getting there. One can also fast from *anger*, or from the telephone!',
+      tease: 'Have you read that the *Nobel Prize* of 2016 was given for the benefits of fasting? Is that true?',
+    },
+  },
+  {
+    day: 208, topic: 'infinity', emoji: '🏨', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: 'एका हॉटेलात *अनंत* खोल्या आहेत, आणि सगळ्या भरलेल्या! रात्री आणखी एक पाहुणा येतो. मॅनेजर हसून म्हणतो, "या, जागा आहे!"\n\nतो जागा कशी करतो?',
+      options: ['नवी खोली बांधतो', 'स्वतःची खोली देतो', 'प्रत्येकाला पुढच्या खोलीत पाठवतो', 'एकाला बाहेर काढतो'],
+      reveal: 'एकमधला दोनमध्ये, दोनमधला तीनमध्ये. खोली *एक* रिकामी! हे कोडं गणिती हिल्बर्ट यांचं. पण अनंताचेही प्रकार असतात, हा विचार जैन मुनींनी कितीतरी आधी केला. त्यांनी पाच प्रकार सांगितले.',
+      tease: 'एखाद्या संख्येला *शून्याने* भागलं, तर काय मिळतं? भास्कराचार्यांचं उत्तर एक होतं, आजच्या गणिताचं दुसरंच आहे!',
+    },
+    en: {
+      label: Q_EN,
+      ask: 'A hotel has *infinitely* many rooms, and every one is taken! Late at night one more guest arrives. “Come in,” smiles the manager, “there is room!”\n\nHow does he do it?',
+      options: ['He builds a new room', 'He gives up his own', 'Everyone moves up one room', 'He throws somebody out'],
+      reveal: 'One goes to two, two goes to three, and room *one* is free! The puzzle is the mathematician Hilbert’s. But long before him Jain monks were already sorting the infinite. They named five kinds.',
+      tease: 'What do you get if you divide a number by *zero*? Bhāskarācārya had one answer, and mathematics today has another!',
+    },
+  },
+  {
+    day: 209, topic: 'marma-points', emoji: '📍', answer: 1,
+    mr: {
+      label: Q_MR,
+      ask: '*सुश्रुतांनी* शरीरावरच्या १०७ खास जागा मोजल्या. त्यांना मर्मं म्हणतात.\n\nशस्त्रक्रिया करणाऱ्या शिष्यांना त्यांनी या जागांबद्दल काय सांगितलं?',
+      options: ['इथे हात घसरू देऊ नका', 'इथूनच सुरुवात करा', 'इथे जोरात दाबा', 'इथे तेल लावायला विसरू नका'],
+      reveal: 'जखम केवढी, यापेक्षा ती *कुठे* झाली, यावर जीव अवलंबून असतो. बाण लागलेल्या माणसांवर उपचार करताना हे कळलं. म्हणून त्यांनी त्वचेखालच्या धोक्याच्या जागांचा जणू नकाशाच काढला.',
+      tease: 'मर्मावर नुसतं बोट लावलं, आणि माणूस *कोसळला*! असं खरंच होतं, की फक्त चित्रपटात?',
+    },
+    en: {
+      label: Q_EN,
+      ask: '*Suśruta* counted 107 special places on the body. They are called marmas.\n\nWhat did he tell his pupils in surgery about them?',
+      options: ['Don’t let your knife slip here', 'Always begin here', 'Press hard here', 'Don’t forget to put oil here'],
+      reveal: 'Whether a person lives depends less on how big a wound is than on *where* it is. People learnt this while treating arrow wounds. And so he drew a kind of map of the dangers beneath the skin.',
+      tease: 'One light touch on a marma, and the man *drops dead*! Can that happen, or only in films?',
+    },
+  },
+  {
+    day: 210, topic: 'equanimity', emoji: '🎻', answer: 3,
+    mr: {
+      label: Q_MR,
+      ask: '"आपल्या हातात काय आहे आणि काय नाही, हे ओळखा." रोमन साम्राज्यात *एपिक्टेटस* हे शिकवत होते. गीतेतल्या कृष्णासारखंच वाटतं ना?\n\nशिक्षक होण्याआधी एपिक्टेटस कोण होते?',
+      options: ['सम्राट', 'सेनापती', 'गुलाम', 'नट'],
+      reveal: 'अभ्यास आपल्या हातात, पण पेपरात काय येईल, ते नाही! म्हणून आपलं काम मनापासून करायचं आणि निकालाने कोसळायचं नाही. गीतेत या समतोलाला *समत्व* म्हणतात, आणि तो सरावाने जमतो.',
+      tease: 'पण मग पहिला नंबर आला, तर *लाडू वाटायचे* की नाही? गीतेची हरकत आहे का?',
+    },
+    en: {
+      label: Q_EN,
+      ask: '“Know what is in your power and what is not.” So taught *Epictetus* in the Roman Empire. Doesn’t he sound like Kṛṣṇa in the Gītā?\n\nWhat had he been before he was a teacher?',
+      options: ['An emperor', 'A general', 'A slave', 'An actor'],
+      reveal: 'You can study, but you can’t choose the exam questions! So do your work with all your heart, and don’t let the result knock you down. The Gītā calls this balance *samatva*, and it can be practised.',
+      tease: 'But if you come first in class, may you hand out *laḍḍūs*? Does the Gītā object?',
+    },
+  },
+];

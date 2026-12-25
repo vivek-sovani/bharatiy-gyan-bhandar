@@ -105,7 +105,7 @@ export default function DailyPost() {
           The sequence moves on only when you mark a post as sent, so a missed day never skips a reading.
         </p>
         <p className="dp-last">
-          For days 70 to 100 there is also a shorter version: <Link className="dp-link" href="/daily/questions/">a question in the morning, the answer in the evening</Link>.
+          There is also a shorter version: <Link className="dp-link" href="/daily/questions/">a question in the morning, the answer in the evening</Link>.
         </p>
 
         <div className="dp-intro">
