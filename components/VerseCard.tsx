@@ -305,12 +305,12 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
       <div>
         <h2>{mr ? 'कोणाला तरी पाठवा' : 'Send it to someone'}</h2>
         {canShare
-          ? <p>{mr ? '‘चित्र आणि संपूर्ण मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात जातो. त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : '“Picture and full text” sends the verse card and the whole text, with its story, as pictures. The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
+          ? <p>{mr ? '‘चित्ररूपी मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात जातो. त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : '“Text as pictures” sends the verse card and the whole text, with its story, as pictures. The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
           : file && native
           ? <p>{mr ? 'चित्र पाठवण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर पाठवता येईल.' : 'Sending the picture needs the newer version of the app. Until then you can send the text.'}</p>
           : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र पाठवता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot send the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
         <div className="verse-share-actions">
-          {canShare && page && <button type="button" className="today-go" onClick={() => share(textFiles)} disabled={!textFiles.length}>{mr ? 'चित्र आणि संपूर्ण मजकूर' : 'Picture and full text'}</button>}
+          {canShare && page && <button type="button" className="today-go" onClick={() => share(textFiles)} disabled={!textFiles.length}>{mr ? 'चित्ररूपी मजकूर' : 'Text as pictures'}</button>}
           {canShare && <button type="button" className={page ? 'verse-mood' : 'today-go'} onClick={() => share([])}>{mr ? 'चित्र आणि थोडक्यात मजकूर' : 'Picture and short text'}</button>}
           {!native && !canShare && <button type="button" className="today-go" onClick={save} disabled={!file}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>}
           {page && (
