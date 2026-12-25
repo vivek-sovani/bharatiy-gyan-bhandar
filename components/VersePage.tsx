@@ -67,7 +67,7 @@ export default function VersePage({ verse, next }: { verse: Verse; next: { id: s
         <p>{x.today}</p>
       </section>
 
-      <VerseCard key={lang} verse={verse} />
+      <VerseCard key={`${verse.id}-${lang}`} verse={verse} />
 
       <nav className="verse-more" aria-label={mr ? 'पुढे वाचा' : 'Read on'}>
         <Link className="today-go" href={`/verses/${next.id}/`}>{mr ? 'पुढचा श्लोक' : 'Next verse'}: {next[lang]}</Link>

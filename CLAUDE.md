@@ -129,7 +129,7 @@ cd android && ./gradlew bundleRelease
 
 `lib/useRandomVerse.ts` — picks random verse post-mount (SSR-safe, avoids hydration mismatch). Used by Hero (Mahāvākyas) and DailyStrip (Subhāṣitas). Both open a `VerseModal`, which links to the verse's own page.
 
-Verse pages live in `lib/verses/` (collected in `lib/verses.ts`); share cards in `lib/verse-cards.ts`. A card's text matches its page.
+Verse pages live in `lib/verses/` (collected in `lib/verses.ts`); share cards in `lib/verse-cards.ts`. A card's text matches its page. The link-preview pictures in `public/og/verses/` are drawn from the cards: after changing a verse's words, build, run `node scripts/verse-previews.cjs`, and build again.
 
 ---
 
