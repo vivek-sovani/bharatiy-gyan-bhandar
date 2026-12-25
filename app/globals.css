@@ -6287,6 +6287,23 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .verse-list-deva { font-family: var(--font-deva); color: var(--maroon); }
 .verse-list-title { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; }
 .verse-list-about { color: var(--ink-soft); }
+.verse-kind a { color: inherit; }
+.sukta-source { margin: 0.5rem 0 1.4rem; color: var(--ink-soft); }
+.sukta-facts { margin-top: 1.8rem; border-bottom: 1px solid var(--rule); }
+.verse-words.sukta-facts div { grid-template-columns: 6rem minmax(0, 1fr); }
+.sukta-facts dt { font-family: inherit; }
+.sukta-jump { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; margin-top: 1.2rem; }
+.sukta-jump a { display: inline-flex; align-items: center; min-height: 44px; color: var(--maroon); }
+.verse section[id] { scroll-margin-top: 5rem; }
+.sukta-part h3, .sukta-point h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; line-height: 1.35; margin: 1.8rem 0 0.4rem; color: var(--gold-deep); }
+.sukta-part ol { list-style: none; margin: 0; padding: 0; }
+.sukta-rc { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); padding: 1.2rem 0; border-top: 1px solid var(--rule); }
+.sukta-no { font-family: var(--font-deva); font-size: 1.15rem; line-height: 1.8; color: var(--gold-deep); }
+.sukta-rc p { margin: 0; max-width: 42rem; }
+.sukta-rc span { display: block; }
+.sukta-rc .sukta-deva { font-family: var(--font-deva); font-size: clamp(1.08rem, 4.2vw, 1.35rem); line-height: 1.8; color: var(--maroon); margin-bottom: 0.5rem; }
+.sukta-rc .verse-translit { font-style: italic; color: var(--ink-soft); margin-bottom: 0.5rem; }
+.sukta-point p { margin: 0; max-width: 42rem; }
 .card-dialog { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; margin: auto; overflow: auto; color: var(--ink); background: var(--paper); border: 1px solid var(--rule-strong); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; letter-spacing: normal; text-transform: none; text-align: left; white-space: normal; }
 .card-dialog::backdrop { background: rgba(28, 18, 12, 0.55); }
 .card-dialog-in { position: relative; padding: 2.6rem 1.6rem 1.6rem; }

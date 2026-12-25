@@ -413,6 +413,7 @@ interface Shakha {
 }
 
 interface KeySukta {
+  page?: string;
   name: string;
   nameDeva: string;
   citation: string;
@@ -660,6 +661,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
     {
       name: 'Puruṣa Sūkta',
       nameDeva: 'पुरुषसूक्त',
+      page: 'purusha-sukta',
       citation: 'RV 10.90',
       citationDeva: 'ऋग्वेद १०.९०',
       summary: 'A famous hymn on the cosmic being (Purusha), picturing the world and human society as coming from his body.',
@@ -2282,6 +2284,7 @@ function KeySuktaCard({ sukta, lang }: { sukta: KeySukta; lang: string }) {
       </div>
       <p className="sukta-desc">{summary}</p>
       {detail && <p className="sukta-detail">{detail}</p>}
+      {sukta.page && <p className="verse-to-cards"><Link href={`/vedas/suktas/${sukta.page}/`}>{lang === 'mr' ? 'संपूर्ण सूक्त अर्थासह वाचा →' : 'Read the whole hymn with its meaning →'}</Link></p>}
       {sukta.verse && (
         <>
           <button 
@@ -2833,6 +2836,9 @@ export default function VedasView({ contexts }: { contexts: TopicContexts }) {
                 Ṛg, Yajur, Sāma and Atharva: four collections, kept by heart for some three thousand years. Each has four layers and leads from the outer rite to the inner question: <em>saṃhitā, brāhmaṇa, āraṇyaka, upaniṣad.</em>
               </p>
             )}
+            <p className="verse-to-cards">
+              <Link href="/vedas/suktas/">{lang === 'mr' ? 'महत्त्वाची सूक्ते, प्रत्येक ऋचेच्या अर्थासह →' : 'Major hymns, with the meaning of every verse →'}</Link>
+            </p>
           </div>
           <div className="sec-hero-img-wrap">
             <img

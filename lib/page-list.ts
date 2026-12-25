@@ -14,6 +14,7 @@ import { SCIENCES as SCIENCES_EN } from './sciences-data';
 import { SCIENCES as SCIENCES_MR } from './sciences-data_mr';
 import { SECTION_DETAILS as DETAILS_EN } from './section-data';
 import { SECTION_DETAILS as DETAILS_MR } from './section-data_mr';
+import { SUKTAS } from './suktas';
 import { VERSES } from './verses';
 import { contextsFor } from './topic-contexts';
 import type { TopicContext } from './topic-context';
@@ -96,6 +97,11 @@ export function pageEntries(): SearchEntry[] {
     add('verse', `/verses/${v.id}/`,
       { title: v.en.title, about: v.en.meaning, more: words(plainLines(v.deva), v.translit.join(' '), v.en.source, v.en.storyTitle) },
       { title: v.mr.title, about: v.mr.meaning, more: words(plainLines(v.deva), v.mr.source, v.mr.storyTitle) }, []);
+  }
+  for (const s of SUKTAS) {
+    add('topic', `/vedas/suktas/${s.id}/`,
+      { title: s.en.title, about: s.en.gist, more: words(s.name, s.en.source, plainLines(s.verses)) },
+      { title: s.mr.title, about: s.mr.gist, more: words(s.name, s.mr.source, plainLines(s.verses)) }, []);
   }
   return out;
 }
