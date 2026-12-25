@@ -131,11 +131,11 @@ export const SHANTI: Sukta = {
   cardVerse: 3,
   mr: {
     title: 'शांतिमंत्र',
-    source: 'यजुर्वेद, ऋग्वेद आणि उपनिषदे (५ मंत्र)',
-    gist: 'शिकायला बसताना, पूजा संपताना आणि सभेच्या शेवटी हे मंत्र म्हणतात. गुरू आणि शिष्य यांच्यात वैर नसावे, कानांनी चांगले ऐकावे आणि आकाशापासून गवतापर्यंत सगळीकडे शांती असावी, अशी त्यांत इच्छा आहे.',
+    source: 'यजुर्वेद, ऋग्वेद आणि उपनिषदे (६ मंत्र)',
+    gist: 'शिकायला बसताना, पूजा संपताना आणि सभेच्या शेवटी हे मंत्र म्हणतात. गुरू आणि शिष्य यांच्यात वैर नसावे, कानांनी चांगले ऐकावे आणि आकाशापासून गवतापर्यंत सगळीकडे शांती असावी, अशी त्यांत इच्छा आहे. अंधारातून उजेडाकडे नेण्याची प्रार्थनाही त्यांत आहे.',
     facts: [
-      ['मंत्र', '५ प्रसिद्ध शांतिमंत्र'],
-      ['स्रोत', 'तैत्तिरीय आरण्यक, ऋग्वेद १.८९, शुक्ल यजुर्वेद ३६.१७ आणि बृहदारण्यक उपनिषद ५.१'],
+      ['मंत्र', '६ प्रसिद्ध शांतिमंत्र'],
+      ['स्रोत', 'तैत्तिरीय आरण्यक, ऋग्वेद १.८९, शुक्ल यजुर्वेद ३६.१७ आणि बृहदारण्यक उपनिषद ५.१ व १.३.२८'],
       ['कधी म्हणतात', 'उपनिषदांच्या पाठाआधी आणि नंतर, आणि पूजेच्या शेवटी'],
       ['शेवट', 'शेवटी ‘ॐ शान्तिः शान्तिः शान्तिः’ असे म्हणतात. त्यात ‘शांती’ हा शब्द तीन वेळा येतो.'],
     ],
@@ -152,6 +152,9 @@ export const SHANTI: Sukta = {
       ] },
       { head: 'पूर्णता', meanings: [
         'ते पूर्ण आहे आणि हेही पूर्ण आहे. पूर्णातूनच पूर्ण येते. पूर्णातून पूर्ण काढून घेतले, तरी जे उरते तेही पूर्णच असते.',
+      ] },
+      { head: 'अंधारातून उजेडाकडे', meanings: [
+        'जे खरे नाही त्यापासून मला खऱ्याकडे ने. अंधारातून मला उजेडाकडे ने. मृत्यूपासून मला अमृताकडे ने.',
       ] },
     ],
     wheel: {
@@ -182,21 +185,21 @@ export const SHANTI: Sukta = {
       ['‘सह नाववतु’ जेवणाआधी म्हणायचे का?', 'मूळ मंत्र गुरू आणि शिष्य यांच्या अभ्यासासाठी आहे. ‘भुनक्तु’ या शब्दाचा अर्थ पोषण देणे असाही आहे, आणि सगळ्यांनी एकत्र म्हणण्यासारखा तो आहे. म्हणून अनेक शाळांत तो जेवणाआधी म्हणू लागले.'],
       ['एलियट भारतीय होते का?', 'नाही. ते अमेरिकेतल्या हार्वर्ड विद्यापीठात संस्कृत शिकले होते. त्यांच्या कवितेत बृहदारण्यक उपनिषदातली ‘द द द’ ही गोष्टही येते.'],
     ],
-    text: 'हे पाचही मंत्र वेगवेगळ्या ग्रंथांतले आहेत. पहिले तीन तैत्तिरीय आरण्यकातल्या पाठाप्रमाणे आहेत. दुसरा आणि तिसरा मंत्र ऋग्वेदातही (१.८९.८ आणि ६) आहेत. चौथा शुक्ल यजुर्वेद ३६.१७ मधला आहे. पाचवा बृहदारण्यक उपनिषदातला आहे आणि तो ईशावास्य उपनिषदाच्या आधीही म्हणतात.',
+    text: 'हे सहाही मंत्र वेगवेगळ्या ग्रंथांतले आहेत. पहिले तीन तैत्तिरीय आरण्यकातल्या पाठाप्रमाणे आहेत. दुसरा आणि तिसरा मंत्र ऋग्वेदातही (१.८९.८ आणि ६) आहेत. चौथा शुक्ल यजुर्वेद ३६.१७ मधला आहे. पाचवा बृहदारण्यक उपनिषदातला आहे आणि तो ईशावास्य उपनिषदाच्या आधीही म्हणतात. सहावाही बृहदारण्यक उपनिषदातलाच (१.३.२८) आहे. मुळात तो सोमयज्ञात यजमानाने म्हणायचा मंत्र होता. आज तो शांतिमंत्र म्हणून सगळीकडे म्हटला जातो.',
     today: 'ज्या व्यक्तीशी तुमचे मतभेद झाले आहेत, तिची आज आठवण करा आणि ‘तिचे मन शांत राहो’ असे मनात म्हणा.',
     more: [
-      { label: 'असतो मा सद्गमय', path: '/verses/lead-me-to-light/' },
+      { label: 'असतो मा सद्गमय: गोष्ट आणि अर्थ', path: '/verses/lead-me-to-light/' },
       { label: 'आपण मिळून शिकूया', path: '/verses/let-us-learn-together/' },
       { label: 'पूर्ण आणि तरीही पूर्ण', path: '/verses/whole-and-still-whole/' },
     ],
   },
   en: {
     title: 'Śānti Mantras',
-    source: 'Yajurveda, Ṛgveda and Upaniṣads (5 mantras)',
-    gist: 'These mantras are said when we sit down to learn, when worship ends and when a meeting closes. They wish that teacher and pupil may not quarrel, that our ears may hear what is good, and that there may be peace everywhere, from the sky to the grass.',
+    source: 'Yajurveda, Ṛgveda and Upaniṣads (6 mantras)',
+    gist: 'These mantras are said when we sit down to learn, when worship ends and when a meeting closes. They wish that teacher and pupil may not quarrel, that our ears may hear what is good, and that there may be peace everywhere, from the sky to the grass. They also ask to be led from darkness to light.',
     facts: [
-      ['Mantras', '5 well-known peace mantras'],
-      ['Sources', 'Taittirīya Āraṇyaka, Ṛgveda 1.89, Śukla Yajurveda 36.17 and Bṛhadāraṇyaka Upaniṣad 5.1'],
+      ['Mantras', '6 well-known peace mantras'],
+      ['Sources', 'Taittirīya Āraṇyaka, Ṛgveda 1.89, Śukla Yajurveda 36.17 and Bṛhadāraṇyaka Upaniṣad 5.1 and 1.3.28'],
       ['When they are said', 'Before and after reciting the Upaniṣads, and at the end of worship'],
       ['Ending', '“Oṁ śāntiḥ śāntiḥ śāntiḥ”, with peace said three times'],
     ],
@@ -213,6 +216,9 @@ export const SHANTI: Sukta = {
       ] },
       { head: 'Wholeness', meanings: [
         'That is whole, and this too is whole. From the whole comes the whole. Take the whole from the whole, and what remains is still whole.',
+      ] },
+      { head: 'From darkness to light', meanings: [
+        'Lead me from what is not real to what is real. Lead me from darkness to light. Lead me from death to what does not die.',
       ] },
     ],
     wheel: {
@@ -243,10 +249,10 @@ export const SHANTI: Sukta = {
       ['Is “saha nāv avatu” a prayer before meals?', 'The mantra was made for a teacher and pupil who study together. But “bhunaktu” can also mean to nourish, and it suits a group. So many schools began to say it before meals.'],
       ['Was Eliot Indian?', 'No. He studied Sanskrit at Harvard University in the United States. His poem also uses the story of “da da da” from the Bṛhadāraṇyaka Upaniṣad.'],
     ],
-    text: 'The five mantras come from different texts. The first three follow the Taittirīya Āraṇyaka. The second and third are also in the Ṛgveda (1.89.8 and 6). The fourth is Śukla Yajurveda 36.17. The fifth is from the Bṛhadāraṇyaka Upaniṣad, and it is also said before the Īśāvāsya Upaniṣad.',
+    text: 'The six mantras come from different texts. The first three follow the Taittirīya Āraṇyaka. The second and third are also in the Ṛgveda (1.89.8 and 6). The fourth is Śukla Yajurveda 36.17. The fifth is from the Bṛhadāraṇyaka Upaniṣad, and it is also said before the Īśāvāsya Upaniṣad. The sixth is from the same Bṛhadāraṇyaka Upaniṣad (1.3.28). At first it was said by the person for whom a Soma sacrifice was held. Today people everywhere say it as a peace mantra.',
     today: 'Think of someone you have disagreed with today, and wish in your mind, “May they have peace.”',
     more: [
-      { label: 'Asato mā sad gamaya', path: '/verses/lead-me-to-light/' },
+      { label: 'Asato mā: its story and meaning', path: '/verses/lead-me-to-light/' },
       { label: 'Let us learn together', path: '/verses/let-us-learn-together/' },
       { label: 'Whole and still whole', path: '/verses/whole-and-still-whole/' },
     ],
