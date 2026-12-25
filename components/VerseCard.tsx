@@ -60,12 +60,10 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
   ctx.textAlign = 'center';
   ctx.textBaseline = 'alphabetic';
 
-  if (verse.path) {
-    let big = 60;
-    do { big -= 2; ctx.font = `600 ${big}px ${body}`; } while (ctx.measureText(x.title).width > W - 180);
-    ctx.fillStyle = color('--gold-deep');
-    ctx.fillText(x.title, W / 2, 342);
-  }
+  let big = 60;
+  do { big -= 2; ctx.font = `600 ${big}px ${body}`; } while (ctx.measureText(x.title).width > W - 180);
+  ctx.fillStyle = color('--gold-deep');
+  ctx.fillText(x.title, W / 2, 342);
 
   let size = verse.deva.length > 1 ? 58 : 88;
   ctx.font = `${size}px ${DEVA}`;
@@ -75,7 +73,7 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
 
   let small = 42;
   let lines: string[] = [];
-  const top = verse.path ? 390 : 300;
+  const top = 390;
   const bottom = H - 150;
   const heightOf = () => verse.deva.length * verseGap + 80 + lines.length * small * 1.55 + 70;
   do {
@@ -100,7 +98,8 @@ function draw(canvas: HTMLCanvasElement, verse: CardVerse, lang: 'mr' | 'en', br
   for (const l of lines) { ctx.fillText(l, W / 2, y); y += small * 1.55; }
 
   ctx.fillStyle = color('--gold-deep');
-  ctx.font = `30px ${body}`;
+  let cite = 31;
+  do { cite -= 1; ctx.font = `${cite}px ${body}`; } while (ctx.measureText(x.source).width > W - 160);
   ctx.fillText(x.source, W / 2, y + 26);
 
   ctx.fillStyle = color('--ink');
@@ -124,7 +123,10 @@ function layText(ctx: CanvasRenderingContext2D, full: string, size: number, body
     // The verse itself stands at the head of every page.
     if (i > 0 && i < source && /[\u0900-\u097F]/.test(line)) return;
     const bold = /^\*(.*)\*$/.exec(line);
-    const kind = !line ? 'gap' : bold ? (i ? 'head' : 'title') : /[।॥]$/.test(line) ? 'verse' : 'text';
+    // A mantra's line can end without a danda, so look ahead to the one that closes the verse.
+    const close = whole ? all.findIndex((l, k) => k >= i && (!l || l.endsWith('॥'))) : -1;
+    const isVerse = /[।॥]$/.test(line) || (close >= 0 && !!all[close]);
+    const kind = !line ? 'gap' : bold ? (i ? 'head' : 'title') : isVerse ? 'verse' : 'text';
     ctx.font = `${size * SCALE[kind]}px ${body}`;
     for (const text of wrap(ctx, bold ? bold[1] : line, W - 200)) rows.push({ kind, text });
   });
