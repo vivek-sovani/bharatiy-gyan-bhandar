@@ -1,20 +1,20 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
 import { Mandala, Glyph } from './Ornaments';
 import type { Subhashit } from '@/lib/subhashit-data';
 import { useLanguage } from '@/lib/LanguageContext';
 import { useDailyVerse } from '@/lib/useRandomVerse';
 import VerseModal from './VerseModal';
 import ShareButton from './ShareButton';
+import type { Card } from '@/lib/verse-cards';
 
-type Shown = Subhashit & { cardId?: string };
+type Shown = Subhashit & { card?: Card };
 
 const loadAll = async (): Promise<Shown[]> => {
   const [m, c] = await Promise.all([import('@/lib/subhashit-data'), import('@/lib/verse-cards')]);
-  const ids = new Map(c.CARDS.map((x) => [x.subhashit, x.id]));
-  return m.SUBHASHITS.map((s) => ({ ...s, cardId: ids.get(s.id) }));
+  const cards = new Map(c.CARDS.map((x) => [x.subhashit, x]));
+  return m.SUBHASHITS.map((s) => ({ ...s, card: cards.get(s.id) }));
 };
 
 export default function DailyStrip({ first }: { first: Subhashit }) {
@@ -57,11 +57,6 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
             <button className="verse-next" onClick={next} title={t('verse.next')}>
               ↻ {t('verse.next')}
             </button>
-            {sub.cardId && (
-              <Link className="verse-next" href={`/verses/cards/#${sub.cardId}`}>
-                {lang === 'mr' ? 'चित्र पाठवा' : 'Send as a picture'}
-              </Link>
-            )}
             <ShareButton
               deva={sub.deva}
               translit={sub.translit}
@@ -69,6 +64,7 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
               explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
               source={sub.source}
               label={t('verse.subhashit_label')}
+              card={sub.card}
             />
           </div>
         </div>
@@ -82,7 +78,8 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
         meaning={meaning}
         explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
         source={sub.source}
-        page={sub.cardId}
+        page={sub.card?.id}
+        card={sub.card}
       />
     </section>
   );

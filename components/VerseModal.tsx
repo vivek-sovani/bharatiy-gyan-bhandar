@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import ShareButton from './ShareButton';
+import type { CardVerse } from './VerseCard';
 
 type VerseModalProps = {
   open: boolean;
@@ -15,6 +16,7 @@ type VerseModalProps = {
   explanation: string;
   source?: string;
   page?: string;
+  card?: CardVerse;
 };
 
 export default function VerseModal({
@@ -27,6 +29,7 @@ export default function VerseModal({
   explanation,
   source,
   page,
+  card,
 }: VerseModalProps) {
   const { lang, t } = useLanguage();
 
@@ -107,6 +110,7 @@ export default function VerseModal({
             source={source}
             label={title}
             className="verse-modal-share"
+            card={card}
           />
         </div>
       </div>

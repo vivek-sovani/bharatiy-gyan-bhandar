@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import type { Mahavakya } from '@/lib/mahavakya-data';
+import { mahavakyaCard } from '@/lib/mahavakya-card';
 import { JOURNEYS as JOURNEYS_EN, COMPLETE_PATH_ID } from '@/lib/journeys-data';
 import { JOURNEYS as JOURNEYS_MR } from '@/lib/journeys-data_mr';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -20,6 +21,7 @@ export default function Hero({ first }: { first: Mahavakya }) {
   const [showModal, setShowModal] = useState(false);
   const { lang, t } = useLanguage();
   const { verse: vakya, next, isToday } = useDailyVerse(first, loadAll);
+  const card = useMemo(() => mahavakyaCard(vakya), [vakya]);
 
   // Progress reads localStorage — deferred to a post-mount effect so the
   // server-rendered and first client render agree (no hydration mismatch).
@@ -103,6 +105,7 @@ export default function Hero({ first }: { first: Mahavakya }) {
                   explanation={lang === 'mr' ? vakya.explanationMr : vakya.explanationEn}
                   source={vakya.source}
                   label={t('verse.mahavakya_label')}
+                  card={card}
                 />
               </span>
             </div>
@@ -142,6 +145,7 @@ export default function Hero({ first }: { first: Mahavakya }) {
         explanation={lang === 'mr' ? vakya.explanationMr : vakya.explanationEn}
         source={vakya.source}
         page={vakya.page}
+        card={card}
       />
     </section>
   );

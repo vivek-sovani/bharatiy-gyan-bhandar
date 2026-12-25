@@ -1,16 +1,18 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
 import { useLanguage } from '@/lib/LanguageContext';
+import { canShareFile, canShareText, shareFile, shareText } from '@/lib/share-file';
+import { SITE, shortText } from '@/lib/verse-message';
 import type { Card } from '@/lib/verse-cards';
 
-type CardVerse = Omit<Card, 'subhashit'>;
+export type CardVerse = Omit<Card, 'subhashit'>;
 
 const W = 1080;
 const H = 1350;
 const DEVA = '"Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif';
 const LATIN = '"Lora", Georgia, serif';
-const SITE = 'vivek-sovani.github.io/bharatiy-gyan-bhandar';
 
 function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
   const lines: string[] = [];
@@ -108,7 +110,25 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
   const ref = useRef<HTMLCanvasElement>(null);
   const [file, setFile] = useState<File | null>(null);
   const [canShare, setCanShare] = useState(false);
+  const [native, setNative] = useState(false);
+  const [copied, setCopied] = useState<'short' | 'full' | null>(null);
+  const [page, setPage] = useState<{ title: string; story: string; full: string } | null>(null);
+  const [sendsText, setSendsText] = useState(false);
   const brand = mr ? 'भारतीय ज्ञान भंडार' : 'Bhāratīya Jñāna Bhaṇḍāra';
+
+  useEffect(() => {
+    setNative(Capacitor.isNativePlatform());
+    setSendsText(canShareText());
+  }, []);
+
+  useEffect(() => {
+    let live = true;
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/verse-text/${verse.id}.json`)
+      .then((r) => r.json())
+      .then((all) => { if (live) setPage(all[lang]); })
+      .catch(() => { /* offline: only the short message can be sent */ });
+    return () => { live = false; };
+  }, [verse.id, lang]);
 
   useEffect(() => {
     let live = true;
@@ -125,7 +145,7 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
         if (!live || !b) return;
         const f = new File([b], `${verse.id}-${lang}.png`, { type: 'image/png' });
         setFile(f);
-        setCanShare(!!navigator.canShare?.({ files: [f] }));
+        setCanShare(canShareFile(f));
       }, 'image/png');
     };
     paint();
@@ -134,17 +154,22 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     return () => { live = false; watch.disconnect(); };
   }, [verse, x, lang, brand]);
 
-  // Inside the Android app the address is localhost, so the link is always built on the public site.
-  const pageUrl = () => {
-    const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
-    const { pathname, hash } = window.location;
-    return `https://${SITE}${pathname.slice(pathname.startsWith(base) ? base.length : 0)}${hash}`;
-  };
-  const caption = () => `*${x.title}*\n${verse.deva.join('\n')}\n\n${x.meaning}\n\n${pageUrl()}`;
+  const caption = shortText(verse, lang, page);
 
   const share = async () => {
     if (!file) return;
-    try { await navigator.share({ files: [file], text: caption() }); } catch { /* the reader closed the share sheet */ }
+    try { await shareFile(file, caption); } catch { /* the reader closed the share sheet */ }
+  };
+  const copy = async (which: 'short' | 'full') => {
+    try {
+      await navigator.clipboard.writeText(which === 'full' ? page!.full : caption);
+      setCopied(which);
+      setTimeout(() => setCopied(null), 2500);
+    } catch { /* clipboard unavailable */ }
+  };
+  const sendFull = async () => {
+    if (!sendsText) { copy('full'); return; }
+    try { await shareText(page!.full); } catch { /* the reader closed the share sheet */ }
   };
   const save = () => {
     if (!file) return;
@@ -155,18 +180,29 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
-  const whatsapp = () => window.open(`https://wa.me/?text=${encodeURIComponent(caption())}`, '_blank', 'noopener');
+  const whatsapp = () => window.open(`https://wa.me/?text=${encodeURIComponent(caption)}`, '_blank', 'noopener');
 
   return (
     <section className="verse-share">
       <canvas ref={ref} width={W} height={H} role="img" aria-label={`${x.title}. ${x.meaning}`} />
       <div>
         <h2>{mr ? 'कोणाला तरी पाठवा' : 'Send it to someone'}</h2>
-        <p>{mr ? 'हे चित्र WhatsApp वर किंवा स्टेटसला ठेवता येते.' : 'You can send this picture on WhatsApp or put it in your status.'}</p>
+        {canShare
+          ? <p>{mr ? 'चित्रासोबत श्लोक, अर्थ आणि लिंक जाते. लिंक न उघडणाऱ्यांसाठी गोष्टीसह संपूर्ण मजकूर वेगळ्या संदेशात पाठवा.' : 'The verse, its meaning and the link go with the picture. For people who will not open a link, send the full text with the story as a separate message.'}</p>
+          : file && native
+          ? <p>{mr ? 'चित्र पाठवण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर पाठवता येईल.' : 'Sending the picture needs the newer version of the app. Until then you can send the text.'}</p>
+          : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र पाठवता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot send the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
         <div className="verse-share-actions">
-          {canShare && <button type="button" className="today-go" onClick={share}>{mr ? 'चित्र पाठवा' : 'Share the picture'}</button>}
-          <button type="button" className={canShare ? 'verse-mood' : 'today-go'} onClick={save} disabled={!file}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>
-          {!canShare && <button type="button" className="verse-mood" onClick={whatsapp}>{mr ? 'WhatsApp वर मजकूर पाठवा' : 'Send the text on WhatsApp'}</button>}
+          {canShare && <button type="button" className="today-go" onClick={share}>{mr ? 'चित्र आणि थोडक्यात मजकूर' : 'Picture and short text'}</button>}
+          {!native && !canShare && <button type="button" className="today-go" onClick={save} disabled={!file}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>}
+          {page && (
+            <button type="button" className="verse-mood" onClick={sendFull}>
+              <span aria-live="polite">{copied === 'full' ? (mr ? 'संपूर्ण मजकूर कॉपी झाला' : 'Full text copied') : sendsText ? (mr ? 'संपूर्ण मजकूर पाठवा' : 'Send the full text') : (mr ? 'संपूर्ण मजकूर कॉपी करा' : 'Copy the full text')}</span>
+            </button>
+          )}
+          {!canShare && <button type="button" className="verse-mood" onClick={whatsapp}>{mr ? 'WhatsApp वर थोडक्यात मजकूर' : 'Short text on WhatsApp'}</button>}
+          <button type="button" className="verse-mood" onClick={() => copy('short')}><span aria-live="polite">{copied === 'short' ? (mr ? 'मजकूर कॉपी झाला' : 'Text copied') : (mr ? 'थोडक्यात मजकूर कॉपी करा' : 'Copy the short text')}</span></button>
+          {!native && canShare && <button type="button" className="verse-mood" onClick={save}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>}
         </div>
       </div>
     </section>

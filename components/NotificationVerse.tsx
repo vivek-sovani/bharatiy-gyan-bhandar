@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { useLanguage } from '@/lib/LanguageContext';
+import { mahavakyaCard } from '@/lib/mahavakya-card';
+import { CARDS } from '@/lib/verse-cards';
 import { dailyIndex } from '@/lib/useRandomVerse';
 import { OPEN_VERSE_EVENT, consumePendingOpen, initNotifications, isNativeApp, loadVerses } from '@/lib/notifications';
 import VerseModal from './VerseModal';
@@ -42,12 +44,13 @@ export default function NotificationVerse() {
     const v = verses.mahavakyas[dailyIndex(verses.mahavakyas.length)];
     return (
       <VerseModal open onClose={close} title={v.title} deva={v.deva} translit={v.translit}
-        meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} />
+        meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} page={v.page} card={mahavakyaCard(v)} />
     );
   }
   const v = verses.subhashits[dailyIndex(verses.subhashits.length)];
+  const card = CARDS.find((c) => c.subhashit === v.id);
   return (
     <VerseModal open onClose={close} deva={v.deva} translit={v.translit}
-      meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} />
+      meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} page={card?.id} card={card} />
   );
 }

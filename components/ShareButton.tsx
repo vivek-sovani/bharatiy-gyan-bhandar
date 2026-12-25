@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { useLanguage } from '@/lib/LanguageContext';
+import VerseCard, { type CardVerse } from './VerseCard';
 
 type ShareButtonProps = {
   deva: string;
@@ -11,6 +12,7 @@ type ShareButtonProps = {
   source?: string;
   label?: string;
   className?: string;
+  card?: CardVerse;
 };
 
 function buildShareText(
@@ -61,10 +63,11 @@ function buildShareText(
   return parts.join('\n');
 }
 
-export default function ShareButton({ deva, translit, meaning, explanation, source, label, className }: ShareButtonProps) {
+export default function ShareButton({ deva, translit, meaning, explanation, source, label, className, card }: ShareButtonProps) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
   const { lang, t } = useLanguage();
 
   useEffect(() => {
@@ -78,11 +81,23 @@ export default function ShareButton({ deva, translit, meaning, explanation, sour
     return () => document.removeEventListener('mousedown', handler);
   }, [open]);
 
+  const showCard = open && !!card;
+  useEffect(() => {
+    const d = dialog.current;
+    if (!showCard || !d) return;
+    d.showModal();
+    // Escape must close only this window, not the explanation window it was opened from.
+    const keep = (e: KeyboardEvent) => { if (e.key === 'Escape') e.stopPropagation(); };
+    d.addEventListener('keydown', keep);
+    return () => d.removeEventListener('keydown', keep);
+  }, [showCard]);
+
   const url = typeof window !== 'undefined' ? window.location.href : '';
   const footer = t('verse.share_footer');
   const shareText = buildShareText(deva, translit, meaning, explanation, source, label, lang, footer, url);
 
   const handleClick = async () => {
+    if (card) { setOpen(true); return; }
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {
         await navigator.share({ title: label || 'Bhāratīya Jñāna Bhaṇḍāra', text: shareText, url });
@@ -111,11 +126,25 @@ export default function ShareButton({ deva, translit, meaning, explanation, sour
         aria-label={t('verse.share')}
         title={t('verse.share')}
         aria-expanded={open}
-        aria-haspopup="menu"
+        aria-haspopup={card ? 'dialog' : 'menu'}
       >
         ↗ {t('verse.share')}
       </button>
-      {open && (
+      {showCard && (
+        <dialog
+          ref={dialog}
+          className="card-dialog"
+          aria-label={t('verse.share')}
+          onClose={() => setOpen(false)}
+          onClick={(e) => { if (e.target === e.currentTarget) dialog.current?.close(); }}
+        >
+          <div className="card-dialog-in">
+            <button type="button" className="verse-modal-close" onClick={() => dialog.current?.close()} aria-label={t('verse.close')}>×</button>
+            <VerseCard key={`${card.id}-${lang}`} verse={card} />
+          </div>
+        </dialog>
+      )}
+      {open && !card && (
         <div className="share-menu" role="menu">
           <button className="share-item" role="menuitem" onClick={handleCopy}>
             {copied ? t('verse.copied') : t('verse.copy')}

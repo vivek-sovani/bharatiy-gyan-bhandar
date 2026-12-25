@@ -6287,4 +6287,11 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .verse-list-deva { font-family: var(--font-deva); color: var(--maroon); }
 .verse-list-title { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; }
 .verse-list-about { color: var(--ink-soft); }
+.card-dialog { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; margin: auto; overflow: auto; color: var(--ink); background: var(--paper); border: 1px solid var(--rule-strong); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; letter-spacing: normal; text-transform: none; text-align: left; white-space: normal; }
+.card-dialog::backdrop { background: rgba(28, 18, 12, 0.55); }
+.card-dialog-in { position: relative; padding: 2.6rem 1.6rem 1.6rem; }
+.card-dialog .verse-share { margin-top: 0; }
+.card-dialog h2 { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.25; color: var(--ink); margin-bottom: 0.6rem; }
+.card-dialog p { margin: 0 0 1.2rem; }
+@media (max-width: 700px) { .card-dialog .verse-share { gap: 1.2rem; } .card-dialog canvas { width: min(100%, 15rem); margin: 0 auto; } }
 @media (max-width: 700px) { .verse-share { grid-template-columns: minmax(0, 1fr); } .verse-words div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; } .verse .verse-said { grid-template-columns: minmax(0, 1fr); gap: 0; } }
