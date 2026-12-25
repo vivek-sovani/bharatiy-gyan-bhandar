@@ -759,7 +759,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "kena",
     "title": "केन",
-    "epithet": "मनाची चालना कोणामुळे?"
+    "epithet": "मन कोणामुळे चालते?"
    },
    {
     "id": "katha",
@@ -826,12 +826,12 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "mimamsa",
     "title": "मीमांसा",
-    "epithet": "काळजीपूर्वक वाचनाचे दर्शन"
+    "epithet": "वेद बारकाईने वाचणारे दर्शन"
    },
    {
     "id": "vedanta",
     "title": "वेदांत",
-    "epithet": "शेवटच्या प्रश्नाचे दर्शन"
+    "epithet": "अंतिम प्रश्नांचे दर्शन"
    }
   ],
   "vedanta-schools": [
@@ -853,7 +853,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "dvaita",
     "title": "द्वैत",
-    "epithet": "दोन आहेत, हे किती चांगले!"
+    "epithet": "दोन असतील, तरच प्रेम शक्य"
    },
    {
     "id": "bhedabheda",
@@ -892,7 +892,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "yantra",
     "title": "यंत्र",
-    "epithet": "हलणारे भाग नसलेले मशीन"
+    "epithet": "हलणारे भाग नसलेले यंत्र"
    },
    {
     "id": "sri-yantra",
@@ -917,7 +917,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "ritual-yantras",
     "title": "पूजेची आणि संरक्षक यंत्रे",
-    "epithet": "गळ्यात बांधता येणारी व्यवस्था"
+    "epithet": "गळ्यात बांधायचे यंत्र"
    }
   ],
   "tantra-texts": [
@@ -961,7 +961,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "vaishnava",
     "title": "वैष्णव आगम",
-    "epithet": "सर्वांत मोठा लहान होतो"
+    "epithet": "भक्तांसाठी लहान होणारा देव"
    },
    {
     "id": "shakta",
@@ -995,12 +995,12 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "alpana",
     "title": "अल्पना आणि अरिपन",
-    "epithet": "तांदळाने लिहिलेल्या इच्छा"
+    "epithet": "पिठाच्या रेघांतून देवीला मागणे"
    },
    {
     "id": "mandana",
     "title": "मांडणा",
-    "epithet": "घर नवे कपडे घालते"
+    "epithet": "मातीच्या घराचा नवा साज"
    },
    {
     "id": "pookalam",
@@ -1010,7 +1010,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "sacred-geometry",
     "title": "मंगल उंबरठा",
-    "epithet": "या म्हणणारी, पण जपून म्हणणारी रेघ"
+    "epithet": "‘या, पण जपून’ असे सांगणारी रेघ"
    }
   ],
   "lifestyle": [
@@ -1081,7 +1081,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "shaiva",
     "title": "शैव पुराणे",
-    "epithet": "न मोजता येणारा प्रकाश"
+    "epithet": "अंत नसलेला प्रकाश"
    }
   ],
   "dharmashastra": [
@@ -1093,7 +1093,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "yajnavalkya",
     "title": "याज्ञवल्क्यस्मृती",
-    "epithet": "छोटी, नेटकी, आणि न्यायालयात फार काळ चाललेली"
+    "epithet": "छोटी, नेटकी, आणि न्यायालयांत फार काळ वापरलेली"
    },
    {
     "id": "narada",
@@ -1115,7 +1115,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "kamandaka",
     "title": "कामंदकीय नीतिसार",
-    "epithet": "पाठ करता येईल असा कौटिल्य"
+    "epithet": "पाठ करता येईल असे अर्थशास्त्र"
    },
    {
     "id": "shukra",
@@ -1198,7 +1198,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "bana",
     "title": "बाणभट्ट",
-    "epithet": "गद्याला गायला लावणारा भटक्या"
+    "epithet": "गद्यात संगीत आणणारा भटक्या"
    },
    {
     "id": "mahakavya",
@@ -1213,7 +1213,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "jayadeva",
     "title": "जयदेव",
-    "epithet": "संस्कृतला गायला लावणारा कवी"
+    "epithet": "संस्कृतात गोड गीते रचणारा कवी"
    }
   ],
   "sciences": [
@@ -1245,7 +1245,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "kerala",
     "title": "केरळ गणित-संप्रदाय",
-    "epithet": "माधव आणि त्यांचा वंश"
+    "epithet": "माधव आणि त्यांची शिष्यपरंपरा"
    },
    {
     "id": "pingala",
@@ -1279,7 +1279,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "jnaneshwar",
     "title": "ज्ञानेश्वर",
-    "epithet": "त्यांनी मराठीला सर्वांत उंच गोष्टी बोलायला लावले"
+    "epithet": "त्यांनी गीतेचे तत्त्वज्ञान मराठीत आणले"
    },
    {
     "id": "namdev",
@@ -1294,7 +1294,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "tukaram",
     "title": "तुकाराम",
-    "epithet": "दिवाळखोर वाणी, ज्याच्या घरी शब्दांची रत्ने होती"
+    "epithet": "दिवाळखोर वाणी, पण घरात शब्दांची रत्ने"
    },
    {
     "id": "ramdas",
@@ -1304,7 +1304,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "sant-mandali",
     "title": "संतमंडळी",
-    "epithet": "दारातून, जात्यापासून आणि कुंभारवाड्यातून आलेले आवाज"
+    "epithet": "दारातून, जात्यावरून आणि कुंभारवाड्यातून आलेले अभंग"
    }
   ],
   "parallel": [
@@ -1358,7 +1358,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "krishnamurti",
     "title": "जे. कृष्णमूर्ती",
-    "epithet": "तुमच्यासाठी दुसरे कोणी पाहू शकत नाही"
+    "epithet": "सत्य ज्याचे त्यानेच पाहायचे"
    }
   ],
   "gita": [

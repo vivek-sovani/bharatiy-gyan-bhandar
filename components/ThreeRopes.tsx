@@ -45,7 +45,7 @@ export default function ThreeRopes() {
       </div>
       <figcaption>
         {mr
-          ? 'तीन गुण गीता १४.५–९ वरून. गजर आमचा!'
+          ? 'तीन गुण गीता १४.५–९ वरून. गजराचे उदाहरण आमचे!'
           : 'The three guṇas after Gītā 14.5–9. The alarm clock is ours.'}
       </figcaption>
     </figure>

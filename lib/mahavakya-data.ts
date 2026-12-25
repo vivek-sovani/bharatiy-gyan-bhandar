@@ -382,7 +382,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     source: "ब्रह्मसूत्र १.१.१",
     meaningEn: "Now, therefore, comes the wish to know Brahman. The search for what lies at the root of the whole world starts here.",
     explanationEn: "This is the very first line of the Brahmasūtra, which tradition credits to Bādarāyaṇa. The work was made to show how the statements of the Upaniṣads fit together.",
-    meaningMr: "आता, म्हणून, ब्रह्म म्हणजे काय ते जाणून घेण्याची इच्छा. सगळ्या जगाच्या मुळाशी काय आहे, हा शोध इथून सुरू होतो.",
+    meaningMr: "म्हणून आता ब्रह्म म्हणजे काय, ते जाणून घेण्याची इच्छा धरावी. सगळ्या जगाच्या मुळाशी काय आहे, हा शोध इथून सुरू होतो.",
     explanationMr: "ब्रह्मसूत्रांचे हे पहिलेच सूत्र आहे. परंपरेनुसार ही सूत्रे बादरायणांनी रचली. उपनिषदांतल्या विधानांची नीट संगती लावण्यासाठी ती लिहिली आहेत.",
     page: "now-the-question-of-brahman",
   },
@@ -394,8 +394,8 @@ export const MAHAVAKYAS: Mahavakya[] = [
     source: "मीमांसासूत्र १.१.१",
     meaningEn: "Now, therefore, comes the wish to know dharma. Careful thinking about what ought to be done starts here.",
     explanationEn: "This is the first line of Jaimini’s Mīmāṃsāsūtra. The old commentator Śabara explains that it has in mind a student who has learned the Veda by heart but has not yet examined what it means.",
-    meaningMr: "आता, म्हणून, धर्म म्हणजे काय ते जाणून घेण्याची इच्छा. काय करायला हवे, याचा नीट विचार इथून सुरू होतो.",
-    explanationMr: "जैमिनींच्या मीमांसासूत्रांचे हे पहिले सूत्र आहे. ज्याने वेद पाठ केले आहेत, पण त्यांचा अर्थ अजून तपासलेला नाही, अशा विद्यार्थ्याला समोर ठेवून ते सांगितले आहे, असे जुने भाष्यकार शबर समजावतात.",
+    meaningMr: "म्हणून आता धर्म म्हणजे काय, ते जाणून घेण्याची इच्छा धरावी. काय करायला हवे, याचा नीट विचार इथून सुरू होतो.",
+    explanationMr: "जैमिनींच्या मीमांसासूत्रांचे हे पहिले सूत्र आहे. ज्याने वेद पाठ केले आहेत, पण त्यांचा अर्थ अजून तपासलेला नाही, अशा विद्यार्थ्यासाठी ते सांगितले आहे, असे जुने भाष्यकार शबर समजावतात.",
     page: "now-the-question-of-dharma",
   },
   {
@@ -575,7 +575,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "I become the fire called Vaiśvānara and live in the bodies of all that breathe. Together with prāṇa and apāna, I digest the four kinds of food.",
     explanationEn: "Kṛṣṇa says this to Arjuna. In the two verses before it he says that he is the light of the sun, the strength that holds up the earth, and the sap in the plants. Then he turns from the world outside to our own bodies.",
     meaningMr: "मी वैश्वानर नावाचा अग्नी होऊन सगळ्या प्राण्यांच्या शरीरात राहतो. प्राण आणि अपान यांच्या सोबतीने मी चार प्रकारचे अन्न पचवतो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. याच्या आधीच्या दोन श्लोकांत ते म्हणतात की सूर्याचे तेज, पृथ्वीचा आधार आणि वनस्पतींचा रस हेही मीच आहे. मग ते बाहेरच्या जगातून आपल्या शरीरात येतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. याच्या आधीच्या दोन श्लोकांत ते म्हणतात की सूर्याचे तेज, पृथ्वीचा आधार आणि वनस्पतींचा रस हेही मीच आहे. बाहेरच्या जगाविषयी सांगून झाल्यावर ते या श्लोकात आपल्या शरीराकडे वळतात.",
     page: "the-fire-that-digests-food",
   },
   {

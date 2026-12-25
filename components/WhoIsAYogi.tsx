@@ -49,7 +49,7 @@ export default function WhoIsAYogi() {
       </div>
       <figcaption>
         {mr
-          ? 'कुलार्णव तंत्राच्या पहिल्या उल्लासातली थट्टा, आमच्या शब्दांत. विधी टाकून द्या असे तो म्हणत नाही. ज्ञानाशिवाय ते पुरेसे नाहीत, एवढेच.'
+          ? 'कुलार्णव तंत्राच्या पहिल्या उल्लासातली थट्टा, आमच्या शब्दांत. विधी टाकून द्या असे हे तंत्र म्हणत नाही. ज्ञानाशिवाय विधी पुरेसे नाहीत, एवढेच.'
           : 'The mockery comes from the first chapter of the Kulārṇava Tantra, in our words. It does not say that such practices are wrong, only that without knowledge they are not enough.'}
       </figcaption>
     </figure>

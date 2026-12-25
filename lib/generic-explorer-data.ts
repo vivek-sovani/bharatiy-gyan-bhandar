@@ -65,7 +65,7 @@ export const GENERIC_EXPLORERS: Record<string, GenericConfig> = {
         name: { en: 'Logic + Physics', mr: 'तर्क + पदार्थविज्ञान' },
         blurb: {
           en: 'Nyāya gives the rules of debate and valid knowledge; Vaiśeṣika gives the categories and atoms of the physical world.',
-          mr: 'न्याय वाद व प्रमाणाचे नियम देतो; वैशेषिक पदार्थांची वर्गवारी व परमाणुवाद.',
+          mr: 'न्याय दर्शनात वाद आणि प्रमाण यांचे नियम आहेत; वैशेषिकात पदार्थांची वर्गवारी आणि परमाणुवाद आहे.',
         },
         items: [{ id: 'nyaya', a: -200, b: 150 }, { id: 'vaisheshika', a: -200, b: 100 }],
         seers: [seer('gautama-nyaya', -180), seer('kanada', -160)],
@@ -75,7 +75,7 @@ export const GENERIC_EXPLORERS: Record<string, GenericConfig> = {
         name: { en: 'Theory + Practice', mr: 'सिद्धांत + साधना' },
         blurb: {
           en: 'Sāṅkhya maps consciousness and matter; Yoga turns that map into a discipline of the mind.',
-          mr: 'सांख्य चैतन्य व प्रकृतीचा नकाशा देते; योग त्याचे मनाच्या साधनेत रूपांतर करतो.',
+          mr: 'सांख्य दर्शन चैतन्य आणि प्रकृती यांची मांडणी सांगते; योग त्यानुसार मनाची साधना कशी करायची ते सांगतो.',
         },
         items: [{ id: 'sankhya', a: -600, b: 350 }, { id: 'yoga', a: -200, b: 400 }],
         seers: [seer('kapila', -550), seer('patanjali', -150)],
@@ -85,7 +85,7 @@ export const GENERIC_EXPLORERS: Record<string, GenericConfig> = {
         name: { en: 'Ritual + Knowledge', mr: 'कर्म + ज्ञान' },
         blurb: {
           en: 'Pūrva-Mīmāṃsā reads the Veda as duty and rite; Vedānta reads the same Veda as knowledge of Brahman.',
-          mr: 'पूर्व-मीमांसा वेद कर्तव्य व यज्ञ म्हणून वाचते; वेदान्त तोच वेद ब्रह्मज्ञान म्हणून.',
+          mr: 'पूर्व-मीमांसा वेदांचा अर्थ कर्तव्य आणि यज्ञ यांच्या दृष्टीने लावते; वेदान्त त्याच वेदांत ब्रह्मज्ञान शोधतो.',
         },
         items: [{ id: 'mimamsa', a: -300, b: -100 }, { id: 'vedanta', a: -200, b: 200 }],
         seers: [seer('jaimini', -250), seer('badarayana', -100)],

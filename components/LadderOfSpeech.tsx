@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['3. Paśyantī', 'The word one sees', 'The thought is there, whole. Not yet any language, no before or after.'],
     mr: ['३. पश्यन्ती', 'दिसणारा शब्द', 'विचार आहे, अख्खा. अजून भाषा नाही, आधी-नंतर नाही.'] },
   { en: ['4. And down there?', 'Quiet', 'Here grammar becomes a yoga: from the word back to where it comes from.'],
-    mr: ['४. आणि त्याखाली?', 'शांतता', 'इथे व्याकरणाचा योग होतो: शब्दापासून तो येतो तिथपर्यंत परत.'] },
+    mr: ['४. आणि त्याखाली?', 'शांतता', 'इथे व्याकरणाचा योग होतो: शब्दापासून त्याच्या उगमापर्यंत परत जायचे.'] },
 ];
 
 export default function LadderOfSpeech() {

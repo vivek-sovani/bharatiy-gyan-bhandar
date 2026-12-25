@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['A stone', 'Break it', 'It breaks into pieces. And the pieces?'],
-    mr: ['दगड', 'फोडा', 'तुकडे झाले. आणि तुकड्यांचे?'] },
+    mr: ['दगड', 'फोडा', 'तुकडे झाले. आता तुकड्यांचेही तुकडे करायचे?'] },
   { en: ['A grain', 'Grind it', 'Still parts. On and on?'],
     mr: ['कण', 'दळा', 'अजूनही भाग आहेतच. असेच चालू राहणार?'] },
   { en: ['A mote in the sunbeam', 'Look closely', 'The smallest thing that can still be seen. In the school’s reckoning it consists of six atoms.'],

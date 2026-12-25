@@ -58,7 +58,7 @@ export const SCHOOL_EDGES: SchoolEdge[] = [
   {
     a: 'nyaya', b: 'carvaka', kind: 'debate',
     en: 'Cārvāka accepts only perception and rejects inference; Nyāya builds its whole method on defending inference.',
-    mr: 'चार्वाक फक्त प्रत्यक्ष दिसणारे मानतो आणि अनुमान नाकारतो. न्यायाची सगळी पद्धत मात्र अनुमानावरच उभी आहे.',
+    mr: 'चार्वाक फक्त प्रत्यक्ष दिसणारे मानतो आणि अनुमान नाकारतो. न्यायाची सगळी पद्धत मात्र अनुमानावरच आधारलेली आहे.',
   },
   {
     a: 'mimamsa', b: 'bauddha', kind: 'debate',

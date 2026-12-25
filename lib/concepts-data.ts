@@ -2755,7 +2755,7 @@ export const CONCEPTS: Concept[] = [
     deva: 'स्याद्वाद',
     seal: 'स्या',
     gloss: 'The logic of "in some respect"',
-    glossDeva: 'स्यात्‌वादाचे सप्तभंगी तर्क',
+    glossDeva: 'स्याद्वादाची सप्तभंगी',
     domain: 'heterodox',
     source: 'Jaina',
     sourceDeva: 'जैन',

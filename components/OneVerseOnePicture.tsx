@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['The treasure nobody can steal', 'Learning', 'No thief takes it, no king, no brother asks for his share. And if you spend it, it grows.'],
     mr: ['न चोरता येणारा ठेवा', 'विद्या', 'चोर नेत नाही, राजा नेत नाही, भाऊ वाटणी मागत नाही. आणि खर्च केली, की वाढते!'] },
   { en: ['The small and the wide', '“The whole earth is a family”', '“This one is ours, that one a stranger,” is how the small-minded count. For the generous the whole earth is a family.'],
-    mr: ['छोटे मन, मोठे मन', '‘वसुधैव कुटुम्बकम्’', '‘हा आपला, तो परका’, असे छोट्या मनाची माणसे मोजतात. उदार माणसाला सगळी पृथ्वीच कुटुंब वाटते.'] },
+    mr: ['छोटे मन, मोठे मन', '‘वसुधैव कुटुम्बकम्’', '‘हा आपला, तो परका’, असा भेद छोट्या मनाची माणसे करतात. उदार माणसाला सगळी पृथ्वीच कुटुंब वाटते.'] },
 ];
 
 export default function OneVerseOnePicture() {

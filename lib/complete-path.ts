@@ -46,13 +46,13 @@ const EXTRA_STEPS: Record<string, { why: { en: string; mr: string } }> = {
   '/kavya/': {
     why: {
       en: 'The great forms of Sanskrit literature: epic poem, drama, lyric and tale.',
-      mr: 'महाकाव्य, नाटक, खंडकाव्य आणि कथा हे संस्कृत साहित्याचे प्रमुख प्रकार इथे भेटतात.',
+      mr: 'महाकाव्य, नाटक, खंडकाव्य आणि कथा हे संस्कृत साहित्याचे प्रमुख प्रकार इथे पाहायला मिळतात.',
     },
   },
   '/kavya-poets/': {
     why: {
       en: 'Meet the poets — Kālidāsa, Bāṇa, Daṇḍin, Jayadeva — and what each gave the language.',
-      mr: 'कालिदास, बाण, दंडी आणि जयदेव या कवींना भेटू, आणि प्रत्येकाने भाषेला काय दिले ते पाहू.',
+      mr: 'कालिदास, बाण, दंडी आणि जयदेव या कवींची ओळख करून घेऊ, आणि प्रत्येकाने भाषेला काय दिले ते पाहू.',
     },
   },
   '/agamas/': {
@@ -88,7 +88,7 @@ const EXTRA_STEPS: Record<string, { why: { en: string; mr: string } }> = {
   '/modern/': {
     why: {
       en: 'Where it leads: the reformers and thinkers who carried these ideas into the modern age.',
-      mr: 'हे सगळे विचार आधुनिक काळात आणणारे सुधारक आणि विचारवंत शेवटी भेटतात.',
+      mr: 'हे सगळे विचार आधुनिक काळात आणणारे सुधारक आणि विचारवंत यांची ओळख शेवटी होते.',
     },
   },
 };

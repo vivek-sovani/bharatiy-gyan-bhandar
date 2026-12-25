@@ -487,7 +487,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     // Timeline
     'timeline.eyebrow': 'काळाच्या क्रमाने',
     'timeline.title': 'ऐतिहासिक कालरेषा',
-    'timeline.prompt': 'तपशील पाहण्यासाठी कोणत्याही प्रवाहावर क्लिक करा',
+    'timeline.prompt': 'तपशील पाहण्यासाठी कोणत्याही विभागावर क्लिक करा',
     // Grid
     'grid.eyebrow': 'संपूर्ण संग्रह',
     'grid.title': 'संपूर्ण संग्रह चाळा',
@@ -505,7 +505,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'contrib.detail.contributions': 'प्रमुख योगदान',
     'contrib.detail.legacy': 'पुढच्या काळावरचा प्रभाव',
     'contrib.detail.works': 'प्रमुख ग्रंथ',
-    'contrib.detail.explore': 'संग्रहणात अधिक पहा',
+    'contrib.detail.explore': 'संग्रहात आणखी पाहा',
     'contrib.detail.close': 'बंद करा',
     // Core concepts
     'concepts.eyebrow': 'पायाभूत विचार',
@@ -518,7 +518,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'concepts.detail.appears': 'कोणत्या ग्रंथांत',
     'concepts.detail.first': 'पहिला उल्लेख',
     'concepts.detail.referred': 'पुढे काय झाले',
-    'concepts.detail.explore': 'संग्रहणात अधिक पहा',
+    'concepts.detail.explore': 'संग्रहात आणखी पाहा',
     'concepts.detail.close': 'बंद करा',
     // Dinacharya
     'dina.eyebrow': 'जीवनशैली',
@@ -536,10 +536,10 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.sec_about': 'माहिती',
     'footer.samvat': '© विक्रम संवत् २०८३',
     'footer.setin': 'अक्षरे: कॉर्मोरंट, लोरा आणि तिरो देवनागरी संस्कृत',
-    'footer.license': 'एक खुले संग्रहण · CC BY-SA 4.0',
+    'footer.license': 'एक खुला संग्रह · CC BY-SA 4.0',
     // Details
-    'detail.back': '← संग्रहणाकडे परत',
-    'detail.continue': 'संग्रहणात वाचन सुरू ठेवा',
+    'detail.back': '← संग्रहाकडे परत',
+    'detail.continue': 'संग्रहात वाचन सुरू ठेवा',
     'detail.the_opening': 'प्रारंभ',
     'detail.at_a_glance': 'एका दृष्टीक्षेपात',
     'detail.practice_focused': 'हा विभाग प्रत्यक्ष आचरणाबद्दल आहे. काय वाचावे याची पूर्ण यादी संदर्भांत पाहा.',
@@ -557,7 +557,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'lk.title': 'भारतीय ज्ञानाने जगाला काय दिले',
     'lk.title_short': 'जिवंत ज्ञान',
     'lk.meta': '{count} योगदाने · नऊ क्षेत्रे',
-    'lk.note_label': 'एक प्रामाणिक नोंद:',
+    'lk.note_label': 'एक गोष्ट स्पष्ट करायला हवी:',
     'lk.prompt': 'एक क्षेत्र निवडा, आणि त्यातल्या ज्या गोष्टीबद्दल वाचायचे आहे तिच्यावर क्लिक करा.',
     'lk.count': '{n} योगदाने',
     'lk.debated': 'यावर मतभेद आहेत',
@@ -653,7 +653,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'spine.begin': 'सुरुवातीपासून वाचा',
     'spine.continue': 'पुढे चालू ठेवा · क्र. {n}',
     'spine.walked': '{total} पैकी {n} वाचले',
-    'spine.see_all': 'संपूर्ण मार्ग पहा →',
+    'spine.see_all': 'संपूर्ण मार्ग पाहा →',
   }
 };
 

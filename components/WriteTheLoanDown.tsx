@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['3. How much, at what rate', 'Sum and interest', '1¼ per cent a month on security was thought fair.'],
     mr: ['३. किती, आणि व्याज', 'रक्कम आणि दर', 'तारण असेल, तर महिन्याला सव्वा टक्का रास्त मानत.'] },
   { en: ['4. Who saw it', 'Witnesses', 'Several, honest ones, who gain nothing from it.'],
-    mr: ['४. कोणी पाहिले', 'साक्षीदार', 'एकाहून जास्त, प्रामाणिक, आणि यात काही मिळणार नसलेले.'] },
+    mr: ['४. कोणी पाहिले', 'साक्षीदार', 'एकाहून जास्त साक्षीदार हवेत, प्रामाणिक, आणि ज्यांना यातून काही मिळणार नाही असे.'] },
   { en: ['5. In one’s own hand', '“What’s written above is agreed by me”', 'Signature of the debtor and the scribe. Done!'],
     mr: ['५. स्वतःच्या हाताने', '‘वर लिहिलेले मला मान्य’', 'ऋणको आणि लेखकाची सही. झाले!'] },
 ];

@@ -184,7 +184,7 @@ export default function UpavedaDetail({ id, contexts }: { id: string; contexts: 
               
                   <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
                     <div className="sec-kv-row">
-                      <dt>{lang === 'mr' ? 'मुख्य वेद जोडणी' : 'Paired Veda'}</dt>
+                      <dt>{lang === 'mr' ? 'कोणत्या वेदाशी संबंध' : 'Paired Veda'}</dt>
                       <dd style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaPair}</dd>
                     </div>
                     <div className="sec-kv-row">

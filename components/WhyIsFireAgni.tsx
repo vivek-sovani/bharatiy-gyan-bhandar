@@ -7,7 +7,7 @@ const ITEMS = [
   { word: ['agra + nī', 'अग्र + नी'], en: ['The one in front', 'He leads the way', 'Agni goes ahead of the others: agraṇī, “leader”. At every sacrifice he is brought forward first.'],
     mr: ['सगळ्यांच्या पुढे', 'जो पुढे चालतो', 'अग्नी सगळ्यांच्या पुढे असतो: अग्रणी. प्रत्येक यज्ञात आधी त्यालाच पुढे आणतात.'] },
   { word: ['aṅga + nī', 'अंग + नी'], en: ['The one who swallows', 'He makes it part of himself', 'Whatever fire touches becomes fire. It turns everything it leans on into its own limb, aṅga.'],
-    mr: ['सामावून घेणारा', 'जो स्वतःचे अंग बनवतो', 'आग ज्याला लागते ते आगच होते. ज्याच्याकडे झुकते त्याला ती आपले अंग बनवून टाकते.'] },
+    mr: ['सामावून घेणारा', 'जो सगळ्याला आपले अंग बनवतो', 'आग ज्याला लागते ते आगच होते. ज्याच्याकडे झुकते त्याला ती आपले अंग बनवून टाकते.'] },
   { word: ['a + knopana', 'अ + क्नोपन'], en: ['The one who dries', 'He makes nothing wet', 'So says the teacher Sthaulāṣṭhīvi. Water wets, fire does not. Quite right, but does a word come about like that?'],
     mr: ['कोरडे करणारा', 'जो भिजवत नाही', 'हे मत आचार्य स्थौलाष्ठीवींचे. पाणी भिजवते, आग भिजवत नाही. खरेच की! पण शब्द असा तयार होतो का?'] },
   { word: ['i + añj/dah + nī', 'इ + अञ्ज्/दह् + नी'], en: ['Three verbs', 'Go, shine or burn, lead', 'Śākapūṇi takes one sound from each of three verbs: a, g, ni. Clever! Perhaps a little too clever.'],

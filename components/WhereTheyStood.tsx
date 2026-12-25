@@ -11,9 +11,9 @@ const ITEMS = [
   { x: 214, y: 192, en: ['Janābāī', 'At the grindstone', 'She worked in Nāmdev’s house. In her songs Viṭṭhal comes to her, grinds with her, and picks the lice from her hair.'],
     mr: ['जनाबाई', 'जात्यापाशी', 'त्या नामदेवांच्या घरी राबत. त्यांच्या अभंगांत विठ्ठलच त्यांच्याकडे येतो, दळू लागतो, आणि केसही विंचरून देतो.'] },
   { x: 236, y: 118, en: ['Muktābāī', 'Before a closed door', 'Her big brother Jñāneśvar, hurt, had locked himself in. The little sister stands outside: “ताटी उघडा ज्ञानेश्वरा”. Open the door!'],
-    mr: ['मुक्ताबाई', 'बंद ताटीपुढे', 'मोठा भाऊ ज्ञानेश्वर दुखावून दार लावून बसला. धाकटी बहीण बाहेरून म्हणते: ‘ताटी उघडा ज्ञानेश्वरा.’ या अभंगांनाच म्हणतात ताटीचे अभंग.'] },
+    mr: ['मुक्ताबाई', 'बंद ताटीपुढे', 'मोठा भाऊ ज्ञानेश्वर दुखावून दार लावून बसला. धाकटी बहीण बाहेरून म्हणते: ‘ताटी उघडा ज्ञानेश्वरा.’ या अभंगांनाच ‘ताटीचे अभंग’ म्हणतात.'] },
   { x: 134, y: 92, en: ['Kānhopātrā', 'At the god’s feet', 'A courtesan’s daughter whom a sultan wanted for his palace. She fled to Viṭṭhal and died there, the legend tells. A tree in the temple recalls her.'],
-    mr: ['कान्होपात्रा', 'देवाच्या पायाशी', 'गणिकेची मुलगी. सुलतानाने तिला बोलावले, तेव्हा तिने विठ्ठलाकडे धाव घेतली आणि तिथेच प्राण सोडला, अशी कथा आहे. मंदिरातला एक वृक्ष तिची आठवण आहे.'] },
+    mr: ['कान्होपात्रा', 'देवाच्या पायाशी', 'गणिकेची मुलगी. सुलतानाने तिला बोलावले, तेव्हा तिने विठ्ठलाकडे धाव घेतली आणि तिथेच प्राण सोडला, अशी कथा आहे. मंदिरातला एक वृक्ष आजही तिची आठवण करून देतो.'] },
 ];
 
 export default function WhereTheyStood() {

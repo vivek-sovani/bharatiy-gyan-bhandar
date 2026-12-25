@@ -16,11 +16,11 @@ const ASKERS = [
   { id: 'aryabhata',
     icon: <><circle className="sawal-line" cx="80" cy="80" r="46" /><path className="sawal-line" d="M80 34v92M34 80h92" /><circle className="sawal-gold" cx="118" cy="54" r="7" /><circle className="sawal-warm" cx="80" cy="80" r="10" /></>,
     en: ['The calendar-maker', '“Where will the moon be?”', 'Feasts, weddings and sowing all wait for his answer. Answer: a table of sines, a good circle, and the bold thought that it is we who turn.', 'Āryabhaṭa'],
-    mr: ['पंचांगकर्ता', '“चंद्र त्या दिवशी कुठे असेल?”', 'सण, लग्न, पेरणी, सगळे त्याच्या उत्तरासाठी थांबलेले. उत्तर: ज्यांचे कोष्टक, वर्तुळाचे नेमके माप, आणि ‘फिरतो आहोत ते आपणच’ हा धाडसी विचार.', 'आर्यभट'] },
+    mr: ['पंचांगकर्ता', '“चंद्र त्या दिवशी कुठे असेल?”', 'सण, लग्न, पेरणी, सगळे त्याच्या उत्तरासाठी थांबलेले असते. उत्तर: ‘ज्या’ म्हणजे साइनचे कोष्टक, वर्तुळाचे नेमके माप, आणि ‘फिरतो आहोत ते आपणच’ हा धाडसी विचार.', 'आर्यभट'] },
   { id: 'brahmagupta',
     icon: <><path className="sawal-line" d="M80 34v84M56 118h48M36 52h88" /><path className="sawal-line" d="M36 52l-14 30h28zM124 52l-14 30h28z" /><circle className="sawal-gold" cx="36" cy="76" r="6" /><circle className="sawal-hole" cx="124" cy="76" r="6" /></>,
     en: ['Anyone with a debt', '“What is less than nothing?”', 'You own two coins and owe five. What do you have? Answer: a debt of three. With that, numbers go on below zero.', 'Brahmagupta'],
-    mr: ['कर्जदार', '“काहीच नसण्यापेक्षा कमी काय?”', 'जवळ दोन नाणी आहेत आणि देणे पाचांचे. मग तुमच्याकडे आहे किती? उत्तर: तीनचे ऋण. आणि इथून संख्या शून्याच्या खाली उतरल्या.', 'ब्रह्मगुप्त'] },
+    mr: ['कर्जदार', '“काहीच नसण्यापेक्षा कमी काय?”', 'जवळ दोन नाणी आहेत आणि देणे आहे पाच नाण्यांचे. मग तुमच्याकडे आहे किती? उत्तर: तीन नाण्यांचे ऋण. आणि इथून संख्या शून्याच्या खाली उतरल्या.', 'ब्रह्मगुप्त'] },
   { id: 'bhaskara',
     icon: <><ellipse className="sawal-gold" cx="76" cy="84" rx="26" ry="17" /><path className="sawal-line" d="M66 69v30M78 67v34M90 71v26M102 84l12 0M72 66c-16-26 8-34 12-2M80 66c10-30 34-18 8 2" /></>,
     en: ['The pupil', '“Does this have to be so dull?”', 'No. Answer: count bees on jasmine, a peacock after a snake, a lotus in the wind. Maths as a poem to a girl named Līlāvatī.', 'Bhāskara'],
@@ -28,7 +28,7 @@ const ASKERS = [
   { id: 'kerala',
     icon: <><circle className="sawal-line" cx="80" cy="78" r="46" /><path className="sawal-warm-line" d="M80 32l40 23v46l-40 23-40-23V55z" /><path className="sawal-gold-line" d="M80 32l23 6 17 17 6 23-6 23-17 17-23 6-23-6-17-17-6-23 6-23 17-17z" /></>,
     en: ['The impatient astronomer', '“When does the circle come out exactly?”', 'Never. Answer: write it as a sum without end, and work out how much is still missing when you stop.', 'Mādhava and his school'],
-    mr: ['उतावळा ज्योतिषी', '“वर्तुळाचे माप पुरते कधी सुटेल?”', 'कधीच नाही. उत्तर: न संपणारी बेरीज मांडा, आणि थांबाल तिथे किती उरले आहे तेही काढा.', 'माधव आणि त्याची परंपरा'] },
+    mr: ['उतावळा ज्योतिषी', '“वर्तुळाचे अगदी अचूक माप कधी मिळेल?”', 'कधीच नाही. उत्तर: न संपणारी बेरीज मांडा, आणि थांबाल तिथे किती उरले आहे तेही काढा.', 'माधव आणि त्यांची परंपरा'] },
 ];
 
 export default function WhoAskedFirst() {
@@ -43,7 +43,7 @@ export default function WhoAskedFirst() {
       <div className="lotus">
         <svg className="wheel-svg sawal-svg" viewBox="0 0 160 150" aria-hidden="true"><g key={asker.id}>{asker.icon}</g></svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'गणित प्रश्नातून जन्मते. कोणाचा प्रश्न ऐकायचा?' : 'Mathematics begins with somebody’s question. Whose would you like to hear?'}</p>
+          <p className="begam-ask">{mr ? 'गणिताची सुरुवात प्रश्नातून होते. कोणाचा प्रश्न ऐकायचा?' : 'Mathematics begins with somebody’s question. Whose would you like to hear?'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'प्रश्न विचारणारा निवडा' : 'Choose who asks'}>
             {ASKERS.map((a, i) => (
               <button key={a.id} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? a.mr : a.en)[0]}</button>

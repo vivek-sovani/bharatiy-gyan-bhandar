@@ -57,9 +57,9 @@ The funny part: the astronomers did not drive Rāhu away. They gave him a *new j
 
 यांना म्हणतात *वेदांगं.*
 
-पुढे ही मुलं मोठी झाली! व्याकरणातून पाणिनी आला, ज्योतिषातून आर्यभटाची वाट निघाली, आणि कल्पसूत्रांतून भूमिती.
+पुढे यांतूनच मोठी शास्त्रं घडली! व्याकरणातून पाणिनी आला, ज्योतिषातून आर्यभटाची वाट निघाली, आणि कल्पसूत्रांतून भूमिती.
 
-एक जुनी वही जपताना सहा शास्त्रं जन्माला आली. 📖
+एक जुनी वही जपताना सहा शास्त्रं तयार झाली. 📖
 
 पुढचे काही दिवस एकेका अंगाला भेटू.`,
       thought: 'तुमच्या घरातली कोणती जुनी गोष्ट समजावून सांगणारं आता कोणीच उरलेलं नाही?',
@@ -102,7 +102,7 @@ Over the next few days we shall meet the limbs one by one.`,
 
 दर वर्षी *११ दिवसांचा* फरक! तीन वर्षांत महिनाभर. काहीच केलं नाही, तर सोळा वर्षांनी दिवाळी ऐन उन्हाळ्यात! 🥵
 
-मग उपाय काय? साधा आहे: अंतर महिन्याएवढं झालं, की एक महिना *मधे घालायचा.* तोच आपला *अधिक मास.*
+मग उपाय काय? साधा आहे: फरक महिन्याएवढा झाला, की एक महिना *मधे घालायचा.* तोच आपला *अधिक मास.*
 
 ही युक्ती दोन हजारांहून जास्त वर्षांची जुनी. *वेदांगज्योतिष* नावाच्या छोट्या ग्रंथात लगधाचा हिशेब आहे: पाच वर्षांत दोन महिने वाढवा.
 
@@ -517,15 +517,15 @@ So somebody had understood: what the hands know is knowledge too. ✋📖`,
   '/upavedas/ayurveda/': {
     mr: {
       title: 'आयुर्वेद: जीवनाचं शास्त्र',
-      tagline: 'शरीर, ऋतू आणि दिनचर्या यांचं एकत्र गणित.',
+      tagline: 'शरीर, ऋतू आणि दिनचर्या यांचा मेळ.',
       body: `आयुर्वेद म्हणजे फक्त औषधं नाहीत. *चरकसंहिते*तच त्याची व्याख्या आहे: "आयुर्वेदयतीत्यायुर्वेदः", म्हणजे जे आयुष्याचं ज्ञान देतं तो आयुर्वेद.
 
 याची रचना *त्रिदोष* (वात, पित्त, कफ), *सप्त धातू* आणि दिवसभर तसंच ऋतूंनुसार बदलणाऱ्या शरीराच्या लयीवर आधारलेली आहे. म्हणून यात *दिनचर्या* आणि *ऋतुचर्या* यांना औषधाइतकंच महत्त्व आहे. आयुर्वेदाला आठ अंगं आहेत (*अष्टांग*): कायचिकित्सा, बालचिकित्सा, शल्य, विषचिकित्सा, रसायन आणि इतर.
 
-एक रोचक नोंद: *सुश्रुतसंहिते*त नाकाची पुनर्रचना (गालावरील त्वचेचा वापर करून) वर्णन केली आहे. १७९४ मध्ये इंग्लंडमधील एका नियतकालिकाने पुण्यात अशाच पद्धतीने नाकावर शस्त्रक्रिया झाल्याची बातमी छापली, आणि त्यातून युरोपीय शल्यचिकित्सकांना प्रेरणा मिळाली, असं मानलं जातं.
+एक लक्षवेधी नोंद: गालावरची त्वचा वापरून नाक पुन्हा कसं घडवायचं, याचं वर्णन *सुश्रुतसंहिते*त आहे. १७९४ मध्ये इंग्लंडमधील एका नियतकालिकाने पुण्यात झालेल्या अशाच एका शस्त्रक्रियेची बातमी छापली (तिथे कपाळाची त्वचा वापरली होती), आणि त्यातून युरोपीय शल्यचिकित्सकांना प्रेरणा मिळाली, असं मानलं जातं.
 
 चरक, सुश्रुत आणि वाग्भट यांचे ग्रंथ आजही वापरात आहेत.`,
-      thought: 'तुमची आजी-आजोबांची कोणती दिनचर्येची सवय आज तुम्ही विसरला आहात?',
+      thought: 'तुमच्या आजी-आजोबांच्या दिनचर्येतली कोणती सवय आज तुम्ही विसरला आहात?',
     },
     en: {
       title: 'Āyurveda: The Science of Life',
@@ -534,7 +534,7 @@ So somebody had understood: what the hands know is knowledge too. ✋📖`,
 
 Its structure rests on the three *doṣas* (vāta, pitta, kapha), seven *dhātus* (body tissues) and the rhythm of the body through the day and across the seasons. That is why *dinacaryā* (daily routine) and *ṛtucaryā* (seasonal routine) matter as much as any medicine. It has eight branches (*aṣṭāṅga*), including internal medicine, paediatrics, surgery, toxicology and rejuvenation.
 
-One interesting record: the *Suśruta-saṃhitā* describes rebuilding a nose using skin from the cheek. In 1794 an English magazine reported a similar nose operation witnessed in Pune, and this is said to have inspired European surgeons.
+One interesting record: the *Suśruta-saṃhitā* describes rebuilding a nose using skin from the cheek. In 1794 an English magazine reported a similar nose operation witnessed in Pune, this time with skin from the forehead, and this is said to have inspired European surgeons.
 
 The works of Caraka, Suśruta and Vāgbhaṭa are still in clinical use today.`,
       thought: 'Which daily habit of your grandparents have you quietly dropped?',

@@ -7,7 +7,7 @@ const ITEMS = [
   { script: 'शास्त्र', en: ['The pandits', 'In Sanskrit and Bengali: “Show me the verse!”', 'He quotes their own books back at them. Manu asks the widow to live simply, not to die. In 1818 and 1820 he published dialogues on this.'],
     mr: ['पंडित', 'संस्कृत आणि बंगालीत: ‘वचन दाखवा!’', 'ते त्यांचेच ग्रंथ त्यांच्यापुढे ठेवतात. मनू विधवेला साधेपणाने जगायला सांगतो, मरायला नाही. १८१८ आणि १८२० मध्ये त्यांनी यावर संवाद छापले.'] },
   { script: 'সংবাদ', en: ['Neighbours', 'In Bengali: a newspaper', 'From 1821 the Sambād Kaumudī spoke in the language of Calcutta’s streets. A reform nobody can read reaches nobody.'],
-    mr: ['शेजारी', 'बंगालीत: वर्तमानपत्र', '१८२१ पासून ‘संवाद कौमुदी’ कोलकात्याच्या लोकांच्या भाषेत बोलू लागली. जी सुधारणा कोणाला वाचताच येत नाही, ती कोणापर्यंत पोहोचणार?'] },
+    mr: ['शेजारी', 'बंगालीत: वर्तमानपत्र', '१८२१ पासून ‘संवाद कौमुदी’ कोलकात्याच्या लोकांच्या भाषेत निघू लागली. जी सुधारणा कोणाला वाचताच येत नाही, ती कोणापर्यंत पोहोचणार?'] },
   { script: 'مرآت', en: ['Muslim scholars', 'In Persian and Arabic: one God', 'His first book was in Persian, with an Arabic preface. In 1822 came a Persian paper. He closed it in 1823 in protest against the new press rules.'],
     mr: ['मुस्लिम विद्वान', 'फारसी आणि अरबीत: देव एकच', 'त्यांचे पहिले पुस्तक फारसीत होते, प्रस्तावना अरबीत. १८२२ मध्ये फारसी वर्तमानपत्र काढले, आणि छपाईवरच्या नव्या बंधनांच्या निषेधात १८२३ मध्ये बंदही केले.'] },
   { script: 'Sir,', en: ['The governor', 'In English: the law', 'In 1823 he asked for teaching in mathematics and science. On 4 December 1829 Bentinck banned satī in Bengal.'],

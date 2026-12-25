@@ -11,9 +11,9 @@ const ITEMS = [
   { en: ['3. Gone', '“Did I reply to that message?”', 'After four breaths the mind is somewhere else. It happens to everybody.'],
     mr: ['३. गेले!', '‘त्या मेसेजला उत्तर दिले का मी?’', 'चार श्वासांनंतर मन दुसरीकडे. सगळ्यांचे असेच होते.'] },
   { en: ['4. Back', 'Bring it back, without scolding', 'This is the practice. Not staying put, but coming back.'],
-    mr: ['४. परत', 'न रागावता परत आणा', 'साधना हीच. एका जागी राहणे नाही, परत येणे.'] },
+    mr: ['४. परत', 'न रागावता परत आणा', 'हीच खरी साधना. मन एका जागी राहणे नव्हे, तर त्याला पुन्हा पुन्हा परत आणणे.'] },
   { en: ['5. Again', 'And again', '“Wherever the restless mind wanders, from there bring it back” (Gītā 6.26). The rest is patience.'],
-    mr: ['५. पुन्हा', 'आणि पुन्हा', '‘चंचल मन जिथे जिथे जाईल, तिथून तिथून त्याला परत आणावे’ (गीता ६.२६). बाकी धीर.'] },
+    mr: ['५. पुन्हा', 'आणि पुन्हा', '‘चंचल मन जिथे जिथे जाईल, तिथून तिथून त्याला परत आणावे’ (गीता ६.२६). बाकी फक्त धीर हवा.'] },
 ];
 
 export default function BringItBack() {
@@ -49,7 +49,7 @@ export default function BringItBack() {
       </div>
       <figcaption>
         {mr
-          ? 'योगसूत्र २.४६ आणि गीता ६.२६ नुसार. फोन आमचा.'
+          ? 'योगसूत्र २.४६ आणि गीता ६.२६ नुसार. फोनचे उदाहरण आमचे.'
           : 'After Yoga-sūtra 2.46 and Gītā 6.26. The phone is ours.'}
       </figcaption>
     </figure>

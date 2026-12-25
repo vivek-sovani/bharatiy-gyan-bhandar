@@ -177,7 +177,7 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
               <div className="sec-panel">
                 <div className="sec-panel-l">
                   <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                    <Glyph /> {lang === 'mr' ? 'आगम प्रवाह परिचय' : 'Āgama Stream Profile'}
+                    <Glyph /> {lang === 'mr' ? 'आगम प्रवाहांचा परिचय' : 'Āgama Stream Profile'}
                   </div>
               
                   <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>

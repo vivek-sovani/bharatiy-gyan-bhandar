@@ -461,7 +461,7 @@ export const BRAHMANAS_DATA: Record<string, VedicText[]> = {
       structure: '30 Chapters',
       structureDeva: '३० अध्याय',
       desc: 'Covers the daily fire ritual (Agnihotra), the seasonal sacrifices, and the soma rites. Explains the meaning behind each act.',
-      descDeva: 'रोजचे अग्निहोत्र, ऋतूंप्रमाणे होणारे यज्ञ आणि सोमयज्ञ यांचे वर्णन यात आहे. प्रत्येक विधी का करायचा आणि त्याचा अर्थ काय, हेही तो सांगतो.'
+      descDeva: 'रोजचे अग्निहोत्र, ऋतूंप्रमाणे होणारे यज्ञ आणि सोमयज्ञ यांचे वर्णन यात आहे. प्रत्येक विधी का करायचा आणि त्याचा अर्थ काय, हेही यात सांगितले आहे.'
     }
   ],
   yajur: [

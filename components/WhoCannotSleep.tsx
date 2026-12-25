@@ -9,7 +9,7 @@ const ITEMS = [
   { en: ['The one without means', 'a task and nothing to do it with', 'He goes over it again and again, and it is never enough.'],
     mr: ['साधने नसलेला', 'काम आहे, पण हातात काही नाही', 'पुन्हा पुन्हा हिशेब करतो. पुरतच नाही.'] },
   { en: ['The one who has lost everything', 'his possessions are gone', 'The hand reaches in the dark for what isn’t there any more.'],
-    mr: ['सर्वस्व गमावलेला', 'धन गेलेला', 'अंधारात हात चाचपडतो, जे आता नाहीच, त्यासाठी.'] },
+    mr: ['सर्वस्व गमावलेला', 'धन गेलेला', 'जे आता नाहीच, त्यासाठी अंधारात हात चाचपडतो.'] },
   { en: ['The one in love', 'full of longing', 'Three o’clock at night, and that one face.'],
     mr: ['प्रेमात पडलेला', 'ओढ लागलेला', 'रात्रीचे तीन, आणि डोळ्यांसमोर तोच चेहरा.'] },
   { en: ['The thief', 'for professional reasons', 'He works at night. That was a joke, even two thousand years ago.'],

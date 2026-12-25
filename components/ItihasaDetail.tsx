@@ -122,7 +122,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'प्रमुख सिद्धांत संकल्पना' : 'Key Ethical Concepts'}</div>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'प्रमुख सिद्धांत आणि संकल्पना' : 'Key Ethical Concepts'}</div>
               <h2>{lang === 'mr' ? 'महाकाव्याचे मुख्य सिद्धांत' : 'Core Philosophical & Moral Tenets'}</h2>
             </div>
           </div>

@@ -9,7 +9,7 @@ const ITEMS = [
   { en: ['2. In the word?', '“Bring …”', 'Bring what? A word on its own leaves you waiting.'],
     mr: ['२. शब्दात?', '‘आण …’', 'काय आण? एकटा शब्द वाट पाहायला लावतो.'] },
   { en: ['3. In the sentence?', '“Bring the cow!”', 'Now you get up. For Bhartṛhari the sentence is the real unit.'],
-    mr: ['३. वाक्यात?', '‘गाय आण!’', 'आता तुम्ही उठता. भर्तृहरींच्या मते खरा एकक वाक्यच.'] },
+    mr: ['३. वाक्यात?', '‘गाय आण!’', 'आता तुम्ही उठता. भर्तृहरींच्या मते खरे एकक वाक्यच.'] },
   { en: ['4. In a flash', 'sphoṭa, “bursting open”', 'The sounds come one after another, the meaning comes all at once, like a picture.'],
     mr: ['४. एका क्षणात', 'स्फोट, म्हणजे उमलणे', 'ध्वनी एकामागून एक येतात. अर्थ मात्र एकदम उमटतो, चित्रासारखा.'] },
 ];

@@ -7,7 +7,7 @@ const ITEMS = [
   { calm: 3, en: ['Everyone else is happier', 'जनीं सर्वसूखी असा कोण आहे', '“Who in this world is happy in everything? Search, O mind, and look for yourself.” (Verse 11.) He doesn’t console you, he sets you a task.'],
     mr: ['बाकी सगळे मजेत आहेत', 'जनीं सर्वसूखी असा कोण आहे', '‘विचारें मना तूंचि शोधूनि पाहें.’ (श्लोक ११) ते समजूत काढत नाहीत, शोधायला लावतात!'] },
   { calm: 1, en: ['I’m furious', 'नको रे मना क्रोध हा खेदकारी', '“No, my mind, not anger, it only brings regret.” (Verse 6.) He speaks to the mind as to a child one is fond of.'],
-    mr: ['मला खूप राग आलाय', 'नको रे मना क्रोध हा खेदकारी', 'राग शेवटी पश्चात्तापच देतो. (श्लोक ६) ‘नको रे’ म्हणताना ते मनाशी लाडक्या मुलासारखे बोलतात.'] },
+    mr: ['मला खूप राग आलाय', 'नको रे मना क्रोध हा खेदकारी', 'रागातून शेवटी पश्चात्तापच हाती येतो. (श्लोक ६) ‘नको रे’ म्हणताना ते मनाशी लाडक्या मुलासारखे बोलतात.'] },
   { calm: 2, en: ['Someone was nasty to me', 'मना बोलणे नीच सोशीत जावें', '“Bear with low words, and speak gently yourself.” (Verse 7.) Hard to do. That is why one repeats the verses daily.'],
     mr: ['कोणीतरी वाईट बोललं', 'मना बोलणे नीच सोशीत जावें', '‘स्वयें सर्वदा नम्र वाचे वदावें.’ (श्लोक ७) अवघड आहे. म्हणूनच हे श्लोक रोज म्हणायचे!'] },
   { calm: 4, en: ['What will remain of me?', 'देहे त्यागितां कीर्ति मागे उरावी', '“When the body goes, may a good name stay behind.” (Verse 8.) Like sandalwood, he adds: it wears away, and it pleases others.'],

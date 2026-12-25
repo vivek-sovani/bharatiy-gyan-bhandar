@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['The animal?', '“What has a dewlap, a tail, a hump, hooves and horns, is that the word?”', 'No, says Patañjali. That is the thing.'],
-    mr: ['तो प्राणी?', '‘पोळी, शेपूट, वशिंड, खूर, शिंगे असलेले ते म्हणजे शब्द का?’', 'नाही, पतंजली म्हणतात. ती वस्तू झाली.'] },
+    mr: ['तो प्राणी?', '‘गळ्याखालची पोळी, शेपूट, वशिंड, खूर, शिंगे असलेले ते म्हणजे शब्द का?’', 'पतंजली म्हणतात, नाही. ती वस्तू झाली.'] },
   { en: ['The movement?', 'Walking, blinking?', 'No. That is an action.'],
     mr: ['हालचाल?', 'चालणे, डोळे मिचकावणे?', 'नाही. ती क्रिया.'] },
   { en: ['The colour?', 'White, dark, brown?', 'No. That is a quality.'],
@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['What all cows share?', 'Cow-ness?', 'No. That is the form, the class.'],
     mr: ['सगळ्या गायींत सारखे असते ते?', 'गाय-पण?', 'नाही. ती आकृती, जात.'] },
   { en: ['What then?', '“That by whose utterance we grasp the thing with dewlap and tail”', 'Or simply: the sound that means something.'],
-    mr: ['मग काय?', '‘जे उच्चारताच पोळी-शेपटीवाली ती कळते, ते’', 'किंवा सरळ सांगायचे, तर अर्थ देणारा ध्वनी.'] },
+    mr: ['मग काय?', '‘जे उच्चारताच पोळी आणि शेपूट असलेली वस्तू कळते, ते’', 'किंवा सरळ सांगायचे, तर अर्थ देणारा ध्वनी.'] },
 ];
 
 export default function WhatIsTheWordCow() {

@@ -6,7 +6,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 const ITEMS = [
   { d: 'M0 34C-16 24 -18 6 0 -4C18 6 16 24 0 34ZM-14 12L-34 4L-40 14M14 12L34 4L40 14M-14 22L-32 26M14 22L32 26M0 -4C2 -22 22 -26 24 -44C25 -54 14 -58 10 -50',
     en: ['The scorpion', 'विंचू चावला', '“A scorpion stung me, what shall I do!” The crowd laughs. But the scorpion is called desire and anger. Against it helps a paste of clarity, sattva.'],
-    mr: ['विंचू', 'विंचू चावला वृश्चिक चावला', '‘अगगग, विंचू चावला!’ लोक पोट धरून हसतात. पण हा विंचू आहे काम आणि क्रोध. त्याच्यावर उतारा सत्त्वगुणाचा.'] },
+    mr: ['विंचू', 'विंचू चावला वृश्चिक चावला', '‘अगगग, विंचू चावला!’ लोक पोट धरून हसतात. पण हा विंचू म्हणजे काम आणि क्रोध. त्याच्यावर उतारा सत्त्वगुणाचा.'] },
   { d: 'M-30 34C-30 0 -18 -8 0 -8C18 -8 30 0 30 34ZM-14 -24A14 16 0 1 0 14 -24A14 16 0 1 0 -14 -24M0 -48V-56M-8 34C-8 20 8 20 8 34',
     en: ['The daughter-in-law', 'सत्वर पाव गे मला, भवानी आई', 'She promises the goddess a roḍgā, a thick bread, if only she will rid her of the in-laws one by one! What is to go, in truth, is the whole family of “I” and “mine”.'],
     mr: ['वैतागलेली सून', 'सत्वर पाव गे मला, भवानी आई', '‘रोडगा वाहीन तुला!’ सासू, सासरे, नणंद, सगळ्यांना ने, असा नवस ती बोलते. खरे तर जायला हवे ते ‘मी’ आणि ‘माझे’चे अख्खे कुटुंब!'] },

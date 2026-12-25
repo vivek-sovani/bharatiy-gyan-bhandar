@@ -93,14 +93,14 @@ export const T3: TopicDay[] = [
     day: 199, topic: 'nakshatras', emoji: '🌙', answer: 1,
     mr: {
       label: Q_MR,
-      ask: 'पौर्णिमेचा गोल चंद्र पुढे रोज थोडा थोडा *बारीक* होत जातो.\n\nतैत्तिरीय संहितेतल्या जुन्या गोष्टीत याचं कारण काय सांगितलंय?',
+      ask: 'पौर्णिमेचा गोल चंद्र पुढे रोज थोडा थोडा *बारीक* होत जातो.\n\nएका जुन्या गोष्टीत याचं कारण काय सांगितलंय?',
       options: ['सासऱ्यांनी दिलेला शाप', 'एकादशीचे उपवास', 'राहूशी झालेलं भांडण', 'सूर्याने चोरलेला प्रकाश'],
       reveal: 'चंद्राने सत्तावीस बहिणींशी लग्न केलं, पण राहायचा मात्र *रोहिणीकडेच*! त्या शापानंतर त्याला सगळ्यांकडे पाळीपाळीने जावं लागतं. त्या सत्तावीस जणी म्हणजे आपली सत्तावीस नक्षत्रं.',
       tease: 'जन्माच्या नक्षत्रावरून माणसाचा *स्वभाव* कळतो का? जयंत नारळीकरांनी याची चाचणी घेतली होती. काय निघालं?',
     },
     en: {
       label: Q_EN,
-      ask: 'After the full moon, the moon grows a little *thinner* every night.\n\nWhy does this happen, according to an old Vedic story?',
+      ask: 'After the full moon, the moon grows a little *thinner* every night.\n\nWhy does this happen, according to an old story?',
       options: ['His father-in-law cursed him', 'He fasts too often', 'He had a fight with Rāhu', 'The sun stole his light'],
       reveal: 'The Moon married twenty-seven sisters but wanted to stay only with *Rohiṇī*! Since the curse he has had to visit them all in turn. The sisters are the twenty-seven nakṣatras, his stops across the sky.',
       tease: 'Can your birth star tell people what you are *like*? Jayant Narlikar and his colleagues put astrologers to the test. What came out?',

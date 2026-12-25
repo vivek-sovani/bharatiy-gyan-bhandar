@@ -7,9 +7,9 @@ const ITEMS = [
   { en: ['1. Eighteen times', '“Not yet”', 'Rāmānuja walks to his teacher at Tirukkōṣṭiyūr again and again. He wants the great mantra. Each time he’s sent away.'],
     mr: ['१. अठरा वेळा', '‘अजून नाही’', 'महामंत्र मिळावा म्हणून रामानुज तिरुक्कोट्टियूरच्या गुरूंकडे पुन्हा पुन्हा चालत जातात. प्रत्येक वेळी परत पाठवले जाते.'] },
   { en: ['2. The secret', '“Whoever hears it is saved. Whoever betrays it goes to hell.”', 'At last he’s told it, under a promise of silence.'],
-    mr: ['२. गुपित', '‘ऐकणारा तरतो. फोडणारा नरकात जातो.’', 'शेवटी मंत्र मिळतो, पण कोणाला सांगायचा नाही या वचनावर.'] },
+    mr: ['२. गुपित', '‘ऐकणारा तरतो. फोडणारा नरकात जातो.’', 'शेवटी मंत्र मिळतो, पण तो कोणाला सांगायचा नाही, या अटीवर.'] },
   { en: ['3. The tower', 'He climbs up and calls it out', 'To all, whoever is standing there.'],
-    mr: ['३. गोपूर', 'तो वर चढतो आणि मोठ्याने सांगतो', 'खाली उभ्या असलेल्या सगळ्यांना, कोणीही असो.'] },
+    mr: ['३. गोपूर', 'ते वर चढतात आणि मोठ्याने सांगतात', 'खाली उभ्या असलेल्या सगळ्यांना, कोणीही असो.'] },
   { en: ['4. The answer', '“Then I’ll gladly go to hell”', '“If so many are saved for it.” The teacher embraces him.'],
     mr: ['४. उत्तर', '‘मग मी आनंदाने नरकात जाईन’', '‘एवढे लोक तरणार असतील, तर!’ गुरू त्यांना मिठी मारतात.'] },
 ];

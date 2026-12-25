@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['Chew them together', 'Red!', 'Where did it come from? From nowhere else. It arose when the things came together.'],
     mr: ['एकत्र चावा', 'लाल!', 'हा आला कुठून? बाहेरून नाही. सगळे एकत्र आले, तेव्हा तो उपजला.'] },
   { en: ['And you?', 'Earth, water, fire, air', 'Nothing in them thinks. But put together as a body, they do. When the body falls apart, that ends too, says the Cārvāka.'],
-    mr: ['आणि तुम्ही?', 'पृथ्वी, पाणी, तेज, वायू', 'यातले काहीच विचार करत नाही. पण शरीर म्हणून एकत्र आले, की करते. शरीर गेले, की तेही गेले, असे चार्वाक म्हणतो.'] },
+    mr: ['आणि तुम्ही?', 'पृथ्वी, पाणी, तेज, वायू', 'यातले काहीच विचार करत नाही. पण ते शरीर म्हणून एकत्र आले, की विचार सुरू होतो. शरीर गेले, की विचारही संपतो, असे चार्वाक म्हणतो.'] },
 ];
 
 export default function WhereDoesRedComeFrom() {

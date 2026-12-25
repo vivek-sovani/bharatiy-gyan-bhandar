@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['Śiva', 'The trident', 'The gods are beaten. From their anger comes a light, and the light becomes a woman.'],
-    mr: ['शिव', 'त्रिशूळ', 'देव हरले आहेत. त्यांच्या क्रोधातून तेज निघते, आणि त्या तेजाची होते एक स्त्री.'] },
+    mr: ['शिव', 'त्रिशूळ', 'देव हरले आहेत. त्यांच्या क्रोधातून तेज निघते, आणि त्या तेजातून एक स्त्री प्रकट होते.'] },
   { en: ['Viṣṇu', 'The discus', 'Each gives her a copy of what he does best.'],
     mr: ['विष्णू', 'चक्र', 'प्रत्येक देव आपल्या सर्वांत प्रभावी शस्त्राची प्रतिकृती तिला देतो.'] },
   { en: ['Vāyu', 'The bow', 'And two quivers full of arrows.'],
@@ -15,7 +15,7 @@ const ITEMS = [
   { en: ['The Himālaya', 'A lion', 'The mountain sends her something to ride on.'],
     mr: ['हिमालय', 'सिंह', 'पर्वत तिला वाहन देतो.'] },
   { en: ['Together', 'Now nobody can beat her', 'What none of them could do alone, she does. Mahiṣa, the buffalo, falls.'],
-    mr: ['सगळे एकत्र', 'आता तिला कोणी हरवू शकत नाही', 'एकट्यादुकट्याला जे जमले नाही, ते ती करते. महिषासुर पडतो.'] },
+    mr: ['सगळे एकत्र', 'आता तिला कोणी हरवू शकत नाही', 'कोणा एका देवाला जे जमले नाही, ते ती करते. महिषासुर मारला जातो.'] },
 ];
 
 export default function EveryGodGaveSomething() {

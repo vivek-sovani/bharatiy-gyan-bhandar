@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['3. Wind', '“I can carry off everything on earth!”', '“Then carry this.” Vāyu blows and blows. The blade doesn’t even tremble.'],
     mr: ['३. वायू', '‘पृथ्वीवरचे सगळे मी उडवू शकतो!’', '‘मग हे उडव.’ वायू जोर लावतो, आणखी लावतो. काडी थरथरतही नाही.'] },
   { en: ['4. Indra', 'Gone!', 'Indra himself comes. The being vanishes. He could go home now. He stays where he is, and wonders.'],
-    mr: ['४. इंद्र', 'नाहीसा!', 'आता स्वतः इंद्र येतो, आणि यक्ष दिसेनासा होतो. तो परत जाऊ शकला असता. तो तिथेच थांबतो, विचार करत.'] },
+    mr: ['४. इंद्र', 'नाहीसा!', 'आता स्वतः इंद्र येतो, आणि यक्ष दिसेनासा होतो. इंद्र परत जाऊ शकला असता. पण तो विचार करत तिथेच थांबतो.'] },
   { en: ['5. Umā', '“That was brahman”', 'A radiant woman, Umā Haimavatī, tells him: the victory was never yours. Because he waited, Indra was the first to understand.'],
     mr: ['५. उमा', '‘ते ब्रह्म होते’', 'तेजस्वी उमा हैमवती त्याला सांगते: तो विजय तुमचा नव्हताच. इंद्र थांबला, म्हणून त्यालाच हे आधी कळले.'] },
 ];

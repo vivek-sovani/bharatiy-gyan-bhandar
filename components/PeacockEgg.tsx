@@ -7,7 +7,7 @@ const ITEMS = [
   { en: ['1. The egg', 'A clear fluid', 'Break it open: no blue, no green, no feathers.'],
     mr: ['१. अंडे', 'पारदर्शक रस', 'फोडून पाहिले, तर निळा नाही, हिरवा नाही, पिसे नाहीत.'] },
   { en: ['2. The peacock', 'All the colours!', 'And yet it all came from the egg. Everything was there, only not apart.'],
-    mr: ['२. मोर', 'सगळे रंग!', 'आणि आले मात्र त्या अंड्यातूनच. सगळे होतेच, फक्त वेगवेगळे नव्हते.'] },
+    mr: ['२. मोर', 'सगळे रंग!', 'पण मोर आला तो त्या अंड्यातूनच. त्यात सगळे होतेच, फक्त वेगवेगळे नव्हते.'] },
   { en: ['3. Before you speak', 'Everything at once', 'You know what you want to say. But there are no words yet, no order.'],
     mr: ['३. बोलण्याआधी', 'सगळे एकदम', 'काय सांगायचे ते माहीत असते. पण शब्द नसतात, क्रमही नसतो.'] },
   { en: ['4. As you speak', 'Word after word', 'Now the one thought spreads its tail.'],

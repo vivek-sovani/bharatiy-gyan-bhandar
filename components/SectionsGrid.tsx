@@ -56,7 +56,7 @@ export const ERAS_META: EraMeta[] = [
     period: 'c. 1800 CE – Present',
     periodDeva: 'इ.स. १८०० – वर्तमान',
     gloss: 'The critical re-reading, interpretation, and revival of the Indic corpus in the modern world — reformers, mystics, poets, jurists, and activists who remade the tradition for a republic.',
-    glossDeva: 'जुने ग्रंथ आणि विचार या काळात नव्याने वाचले गेले. त्यांतले काय ठेवायचे आणि काय बदलायचे, यावर मोठी चर्चा झाली.',
+    glossDeva: 'या काळात लोकांनी जुने ग्रंथ आणि विचार नव्या नजरेने वाचले. त्यांतले काय ठेवायचे आणि काय बदलायचे, यावर मोठी चर्चा झाली.',
   },
   {
     id: 'all',

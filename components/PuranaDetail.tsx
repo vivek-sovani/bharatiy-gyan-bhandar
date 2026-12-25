@@ -68,7 +68,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
       <section className="frame">
         <div className="shell">
           <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Glyph /> {lang === 'mr' ? 'पुराण वर्गीकरण परिचय' : 'Purāṇa Group Profile'}
+            <Glyph /> {lang === 'mr' ? 'पुराणांच्या वर्गीकरणाचा परिचय' : 'Purāṇa Group Profile'}
           </div>
           
           <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>

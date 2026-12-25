@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['Together', 'One carries, one shows the way', 'So the world begins: mind, senses, body, earth. And the one on top believes that he is walking.'],
     mr: ['दोघे मिळून', 'एक वाहतो, एक वाट दाखवतो', 'असे जग सुरू होते: बुद्धी, इंद्रिये, शरीर, पृथ्वी. आणि वर बसलेल्याला वाटते, चालतो आहे मीच!'] },
   { en: ['Arrived', 'They part', 'When the difference is seen, there is nothing more to do. That is kaivalya, freedom.'],
-    mr: ['पोहोचले', 'दोघे वेगळे होतात', 'फरक दिसला, की काम संपले. हेच कैवल्य, हीच मुक्ती.'] },
+    mr: ['पोहोचले', 'दोघे वेगळे होतात', 'दोघांतला फरक कळला, की काम संपले. हेच कैवल्य, हीच मुक्ती.'] },
 ];
 
 export default function BlindAndLame() {

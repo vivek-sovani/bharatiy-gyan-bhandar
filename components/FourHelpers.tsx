@@ -55,7 +55,7 @@ export default function FourHelpers() {
       </div>
       <figcaption>
         {mr
-          ? 'रोजच्या जगण्यातल्या चार विद्या. परंपरेने त्यांना चार वेदांच्या शेजारी बसवले. गाव आमचे.'
+          ? 'रोजच्या जगण्यातल्या चार विद्या. परंपरेने त्या चार वेदांशी जोडल्या आहेत. गावाची कल्पना आमची.'
           : 'Four crafts of daily life that tradition placed beside the four Vedas. The village is ours.'}
       </figcaption>
     </figure>

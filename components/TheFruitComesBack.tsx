@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['3. The officer', 'gives it to a courtesan', 'And he in turn has someone else on his mind.'],
     mr: ['३. अधिकारी', 'एका गणिकेला देतो', 'आणि त्याच्या मनात आणखी तिसरीच.'] },
   { en: ['4. The courtesan', 'gives it to the king', '“What would I do with eternal life? Our good king should have it.” The circle is closed.'],
-    mr: ['४. गणिका', 'राजाला देते', '‘मी अमर होऊन काय करू? आपल्या चांगल्या राजालाच मिळू दे.’ आणि वर्तुळ पूर्ण होते.'] },
+    mr: ['४. गणिका', 'राजाला देते', '‘मी अमर होऊन काय करू? आपल्या चांगल्या राजालाच मिळू दे.’ आणि फळ पुन्हा राजाच्या हाती येते.'] },
   { en: ['5. The king', 'puts down his crown', 'He looks at the fruit and understands. So the legend goes. A verse says it like this: “She of whom I always think does not care for me.”'],
     mr: ['५. राजा', 'मुकुट उतरवतो', 'तो फळाकडे पाहतो, आणि सगळे कळते. अशी ही आख्यायिका. श्लोकात ते असे येते: ‘जिचा मी सतत विचार करतो, तिला माझी पर्वाच नाही.’'] },
 ];

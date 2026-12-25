@@ -7,7 +7,7 @@ const ITEMS = [
   { gone: -1, en: ['All three', 'A union of trinity', 'Liberty, equality and fraternity hang together, said Ambedkar. To take one away is to defeat the very purpose of democracy.'],
     mr: ['तिन्ही', 'तिघांची एकजूट', 'स्वातंत्र्य, समता आणि बंधुता एकमेकांना धरून आहेत, असे आंबेडकर म्हणाले. एक काढले, की लोकशाहीचा हेतूच संपतो.'] },
   { gone: 1, en: ['Without equality', 'The few rule the many', 'Everyone may do what they like. But only those who have something can. “Supremacy of the few over the many,” he called it.'],
-    mr: ['समता काढा', 'मूठभरांचे राज्य', 'सगळ्यांना सगळे करायची मुभा आहे. पण करू शकतात ते ज्यांच्याकडे आहे तेच. थोड्यांची अनेकांवर सत्ता.'] },
+    mr: ['समता काढा', 'मूठभरांचे राज्य', 'सगळ्यांना सगळे करायची मुभा आहे. पण ज्यांच्याकडे साधने आहेत, तेच ते करू शकतात. थोड्यांची अनेकांवर सत्ता.'] },
   { gone: 0, en: ['Without liberty', 'Nobody stirs any more', 'All are equal, but nobody dares to do anything. Equality without liberty would kill individual initiative.'],
     mr: ['स्वातंत्र्य काढा', 'कोणी हालतच नाही', 'सगळे सारखे, पण काही करून पाहायची हिंमत कोणाचीच नाही. व्यक्तीची उमेदच मरते.'] },
   { gone: 2, en: ['Without fraternity', 'Then it takes a policeman', 'Laws stand in the book. But if we don’t feel for each other, it takes a constable to enforce them.'],

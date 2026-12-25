@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['Who sends my mind?', 'Kena', 'You didn’t decide to have your last thought. Where did it come from, then?'],
-    mr: ['माझे मन कोण धाडते?', 'केन', 'मनात आलेला शेवटचा विचार तुम्ही ठरवून आणला नव्हता. मग तो आला कुठून?'] },
+    mr: ['माझे मन कोण चालवते?', 'केन', 'मनात आलेला शेवटचा विचार तुम्ही ठरवून आणला नव्हता. मग तो आला कुठून?'] },
   { en: ['Is there one key to everything?', 'Muṇḍaka', '“What must I know so that I know everything?” asks Śaunaka, a man with a big household.'],
     mr: ['सगळ्याची एकच किल्ली आहे का?', 'मुंडक', '‘काय कळले, की सगळे कळते?’ मोठ्या घराचे धनी शौनक विचारतात.'] },
   { en: ['Who is awake while I sleep?', 'Praśna, Māṇḍūkya', 'In deep sleep there is no world and no I. And in the morning you say, “I slept well.” Who noticed?'],

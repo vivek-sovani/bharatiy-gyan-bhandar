@@ -5,13 +5,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['1. “Now, therefore”', 'athāto brahma-jijñāsā', 'Now the wish to know Brahman. Not a claim but a question opens the book.'],
-    mr: ['१. ‘आता, म्हणून’', 'अथातो ब्रह्मजिज्ञासा', 'आता ब्रह्म जाणण्याची इच्छा. ग्रंथ उत्तराने नाही, प्रश्नाने उघडतो.'] },
+    mr: ['१. ‘आता, म्हणून’', 'अथातो ब्रह्मजिज्ञासा', 'आता ब्रह्म जाणण्याची इच्छा. ग्रंथाची सुरुवात उत्तराने नाही, प्रश्नाने होते.'] },
   { en: ['2. “From which”', 'janmādy asya yataḥ', 'That from which this world comes, in which it lives, into which it returns.'],
     mr: ['२. ‘ज्यातून’', 'जन्माद्यस्य यतः', 'ज्यातून हे जग येते, ज्यात जगते, ज्यात परत जाते, ते.'] },
   { en: ['3. “Its source”', 'śāstra-yonitvāt', 'How do we know of it? Through the texts. You can’t see it as you see a tree.'],
     mr: ['३. ‘कळते कशातून’', 'शास्त्रयोनित्वात्', 'हे कळते कसे? शास्त्रातून. झाडासारखे ते डोळ्यांना दिसत नाही.'] },
   { en: ['4. “It all fits together”', 'tat tu samanvayāt', 'Many Upaniṣads, many voices. But all of them point to one thing.'],
-    mr: ['४. ‘सगळे जुळते’', 'तत्तु समन्वयात्', 'अनेक उपनिषदे, अनेक आवाज. पण सगळे एकाचकडे बोट दाखवतात.'] },
+    mr: ['४. ‘सगळे जुळते’', 'तत्तु समन्वयात्', 'उपनिषदे अनेक, त्यांतली वचनेही अनेक. पण सगळी एकाकडेच बोट दाखवतात.'] },
 ];
 
 export default function FourShortSentences() {

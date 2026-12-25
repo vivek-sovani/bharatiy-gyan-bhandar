@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['4. A cool head', '“Oh! I left it on the tree”', '“Why didn’t you say so? We monkeys keep our hearts up there. Quick, let’s go back!”'],
     mr: ['४. शांत डोके', '‘अरेरे! काळीज झाडावरच राहिले’', '‘आधी सांगायचे ना! आम्ही माकडे काळीज झाडावरच ठेवतो. चल लवकर, घेऊन येऊ!’'] },
   { en: ['5. One jump', '“Whoever has two hearts?”', 'The monkey is back on his tree. The friendship is gone. Keeping your wits in trouble gets you across, says the text. Losing what you have gained is the title of this book.'],
-    mr: ['५. एक उडी', '‘दोन काळजे कोणाला असतात का?’', 'माकड झाडावर परत. मैत्री मात्र गेली. संकटात ज्याची बुद्धी जागी, तो पार होतो. आणि हातचे घालवणे, हेच तर या तंत्राचे नाव.'] },
+    mr: ['५. एक उडी', '‘दोन काळजे कोणाला असतात का?’', 'माकड झाडावर परत. मैत्री मात्र गेली. संकटात ज्याची बुद्धी जागी, तो पार होतो. आणि हातचे गमावणे, हेच तर या तंत्राचे नाव.'] },
 ];
 
 export default function MonkeyAndCrocodile() {

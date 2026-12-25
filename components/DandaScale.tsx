@@ -54,7 +54,7 @@ const CASES: Case[] = [
     ],
     note: {
       en: 'Now the scale turns over. The lower the speaker’s rank, the harsher the penalty.',
-      mr: 'इथे तराजू उलटा होतो. बोलणारा जितका खालच्या वर्णाचा, तितकी शिक्षा कठोर.',
+      mr: 'इथे हिशेब उलटा होतो. बोलणारा जितका खालच्या वर्णाचा, तितकी शिक्षा कठोर.',
     },
   },
   {

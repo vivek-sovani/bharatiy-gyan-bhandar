@@ -44,7 +44,7 @@ export default function BhriguKeepsAsking() {
       </div>
       <figcaption>
         {mr
-          ? 'तैत्तिरीय उपनिषद, वल्ली ३. दुसऱ्या वल्लीत हेच पाच एकाच्या आत एक कोश म्हणून येतात.'
+          ? 'तैत्तिरीय उपनिषद, वल्ली ३. दुसऱ्या वल्लीत हेच पाच, एकाच्या आत एक असलेले कोश म्हणून येतात.'
           : 'After Taittirīya Upaniṣad 3. In chapter 2 the same five appear as sheaths, one within the other.'}
       </figcaption>
     </figure>

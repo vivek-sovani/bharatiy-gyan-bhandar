@@ -7,11 +7,11 @@ const ITEMS = [
   { en: ['Fear', '“Where the mind is without fear and the head is held high”', 'The first wall is in the head. As a boy he ran away from school because he was afraid there.'],
     mr: ['भीती', 'जिथे मनात भय नाही, आणि मान ताठ आहे', 'पहिली भिंत डोक्यातच असते. लहानपणी त्यांना शाळेची भीती वाटे, म्हणून ते शाळा सोडून पळाले.'] },
   { en: ['Price', '“Where knowledge is free”', 'Free means two things: it costs nothing, and it is not on a lead.'],
-    mr: ['किंमत', 'जिथे ज्ञान मुक्त आहे', 'मुक्त याचे दोन अर्थ: त्याला पैसे पडत नाहीत, आणि त्याच्या गळ्यात दोरीही नाही.'] },
+    mr: ['किंमत', 'जिथे ज्ञान मुक्त आहे', 'मुक्त याचे दोन अर्थ: त्यासाठी पैसे पडत नाहीत, आणि त्याच्यावर कोणाचे बंधनही नाही.'] },
   { en: ['Fences', '“not been broken up into fragments by narrow domestic walls”', 'Caste, province, nation, too. He loved his country and distrusted nationalism.'],
     mr: ['कुंपणे', 'जिथे घराघरांच्या भिंतींनी जगाचे तुकडे केलेले नाहीत', 'जात, प्रांत, आणि राष्ट्रसुद्धा. त्यांचे देशावर प्रेम होते, पण राष्ट्रवादावर विश्वास नव्हता.'] },
   { en: ['Habit', '“the dreary desert sand of dead habit”', 'Reason is a clear stream, he writes. It must not run dry there.'],
-    mr: ['सवय', 'जिथे विवेकाचा झरा रूढींच्या वाळवंटात आटत नाही', 'ते बुद्धीला स्वच्छ झरा म्हणतात. मेलेल्या सवयींच्या वाळूत तो जिरून जाता कामा नये.'] },
+    mr: ['सवय', 'जिथे विवेकाचा झरा रूढींच्या वाळवंटात आटत नाही', 'ते बुद्धीला स्वच्छ झरा म्हणतात. निर्जीव रूढींच्या वाळूत तो जिरून जाता कामा नये.'] },
   { en: ['Morning', '“Into that heaven of freedom, my Father, let my country awake.”', 'All the walls are gone. What is left is a tree, and somebody singing beneath it.'],
     mr: ['पहाट', 'त्या स्वातंत्र्याच्या स्वर्गात माझा देश जागा होवो', 'सगळ्या भिंती गेल्या. उरले एक झाड, आणि त्याखाली गाणारे कोणीतरी.'] },
 ];

@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['4. Last of all', 'Amṛta', 'Dhanvantari brings it. The quarrel begins at once.'],
     mr: ['४. शेवटी', 'अमृत', 'धन्वंतरी ते घेऊन येतात. आणि लगेच भांडण सुरू!'] },
   { en: ['And today?', 'Whoever churns gets poison first', 'That’s how people use the story: in every big undertaking the bitter comes before the good.'],
-    mr: ['आणि आज?', 'घुसळले, की आधी विषच येते', 'लोक या गोष्टीचा वापर असाच करतात: मोठ्या कामात आधी कडू, मग गोड.'] },
+    mr: ['आणि आज?', 'घुसळले, की आधी विषच येते', 'लोक आजही या गोष्टीचा असा दाखला देतात: मोठ्या कामात आधी कडू अनुभव येतात, चांगले फळ नंतर मिळते.'] },
 ];
 
 export default function WhatTheSeaGaveUp() {

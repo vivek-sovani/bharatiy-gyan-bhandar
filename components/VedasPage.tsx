@@ -151,7 +151,7 @@ const VEDAS_EN: Veda[] = [
         title: 'Sāmavedic Āraṇyakas',
         deva: 'सामवेद आरण्यकानि',
         details: [
-          'Chāndogya Āraṇyaka — Details meditation on the sacred syllable Om (Pranava).',
+          'Opening of the Chāndogya Upaniṣad (there is no separate Āraṇyaka): teaches meditation on the sacred syllable Om (Pranava).',
           'Talavakāra Āraṇyaka (or Jaiminīya Upaniṣad Brāhmaṇa) — Explores sound, breath, and the cosmos.'
         ]
       },
@@ -338,7 +338,7 @@ const VEDAS_MR: Veda[] = [
         title: 'सामवेदातील आरण्यक ग्रंथ',
         deva: 'सामवेद आरण्यकानि',
         details: [
-          'छान्दोग्य आरण्यक: ॐ या अक्षराचे ध्यान कसे करावे, हे यात सांगितले आहे.',
+          'छान्दोग्य उपनिषदाचा सुरुवातीचा भाग (वेगळे आरण्यक नाही): ॐ या अक्षराचे ध्यान कसे करावे, हे यात सांगितले आहे.',
           'तलवकार आरण्यक: नाद, श्वास आणि विश्व यांचा एकमेकांशी असलेला संबंध यात सांगितला आहे.'
         ]
       },
@@ -1548,7 +1548,7 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       region: 'South India',
       regionDeva: 'दक्षिण भारत',
       desc: 'The Āraṇyaka of the Taittirīya school, in ten prapāṭhakas. Its seventh, eighth and ninth are the Taittirīya Upaniṣad; its tenth is the Mahānārāyaṇa Upaniṣad, the source of many often-recited Vedic prayers (Medhā-sūkta, Nārāyaṇa-anuvāka). The first six are the Āraṇyaka proper.',
-      descDeva: 'हे तैत्तिरीय शाखेचे आरण्यक आहे. त्याचे सातवा, आठवा आणि नववा प्रपाठक म्हणजे तैत्तिरीय उपनिषद, आणि दहावा म्हणजे महानारायण उपनिषद. मेधासूक्तासारख्या नेहमी म्हटल्या जाणाऱ्या अनेक प्रार्थना त्यातूनच आल्या आहेत.'
+      descDeva: 'हे तैत्तिरीय शाखेचे आरण्यक आहे. त्यातला सातवा, आठवा आणि नववा प्रपाठक म्हणजे तैत्तिरीय उपनिषद, आणि दहावा म्हणजे महानारायण उपनिषद. मेधासूक्तासारख्या नेहमी म्हटल्या जाणाऱ्या अनेक प्रार्थना त्यातूनच आल्या आहेत.'
     },
     {
       name: 'Maitrāyaṇī Āraṇyaka',
@@ -1592,7 +1592,7 @@ const ARANYAKAS_DATA: Record<string, Shakha[]> = {
       region: 'Preserved in Kerala and Tamil Nadu',
       regionDeva: 'केरळ व तमिळनाडूत जतन',
       desc: 'The Sāmaveda’s only clearly preserved Āraṇyaka. The Kena Upaniṣad, a short dialogue on what lies behind the senses, is part of its fourth chapter. The other chapters give Sāmavedic meditations: on Aum as Udgītha, and on the links between breath, chant and the world.',
-      descDeva: 'सामवेदाचे स्पष्टपणे टिकलेले हे एकच आरण्यक आहे. इंद्रियांमागे कोणती शक्ती आहे, हे विचारणारे केन उपनिषद याच्या चौथ्या अध्यायात आहे. इतर अध्यायांत ॐ, प्राण आणि सामगान यांच्यावरचे चिंतन आहे.'
+      descDeva: 'सामवेदाचे निश्चितपणे उपलब्ध असलेले हे एकच आरण्यक आहे. इंद्रियांमागे कोणती शक्ती आहे, हे विचारणारे केन उपनिषद याच्या चौथ्या अध्यायात आहे. इतर अध्यायांत ॐ, प्राण आणि सामगान यांच्यावरचे चिंतन आहे.'
     },
     {
       name: 'Chāndogya Āraṇyaka',
@@ -2199,7 +2199,7 @@ const UPANISHAD_PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'Praśna Up. 1–6',
       citationDeva: 'प्रश्न उपनिषद १–६',
       summary: 'Six students, Kabandhī, Bhārgava, Kauśalya, Sauryāyaṇī, Satyakāma and Sukeśā, go to Pippalāda and ask in turn: where do creatures come from? which powers hold up the body? where does breath come from? what happens in sleep and dream? what is gained by meditating on Aum? and who is the person of sixteen parts? Before answering, he asks them to live with him for a year.',
-      summaryDeva: 'कबंधी, भार्गव, कौशल्य, सौर्यायणी, सत्यकाम आणि सुकेशा हे सहा जण पिप्पलाद ऋषींकडे येतात. ‘आधी एक वर्ष इथे राहा, मग विचारा,’ असे ऋषी सांगतात. मग ते क्रमाने प्राणी, शरीर, प्राण, झोप, ॐ आणि सोळा कलांचा पुरुष यांविषयी विचारतात.'
+      summaryDeva: 'कबंधी, भार्गव, कौसल्य, सौर्यायणी, सत्यकाम आणि सुकेशा हे सहा जण पिप्पलाद ऋषींकडे येतात. ‘आधी एक वर्ष इथे राहा, मग विचारा,’ असे ऋषी सांगतात. मग ते क्रमाने प्राणी, शरीर, प्राण, झोप, ॐ आणि सोळा कलांचा पुरुष यांविषयी विचारतात.'
     }
   ]
 };
@@ -2475,7 +2475,7 @@ function AranyakaSubPanel({ vedaId, lang }: { vedaId: string; lang: string }) {
     },
     sama: {
       en: 'The Sāmaveda has one clearly preserved Āraṇyaka, the Talavakāra (the Jaiminīya Upaniṣad Brāhmaṇa), which contains the Kena Upaniṣad. The larger Kauthuma and Rāṇāyanīya line has no separate Āraṇyaka; the opening of the Chāndogya Upaniṣad does the work of one.',
-      mr: 'सामवेदाचे तलवकार हे एकच आरण्यक स्पष्टपणे टिकले आहे. त्याला जैमिनीय उपनिषद ब्राह्मण असेही म्हणतात, आणि केन उपनिषद त्यातच आहे. कौथुम आणि राणायनीय परंपरेत वेगळे आरण्यक नाही. तिथे छान्दोग्य उपनिषदाचा सुरुवातीचा भागच त्याची जागा घेतो.'
+      mr: 'सामवेदाचे तलवकार हे एकच आरण्यक निश्चितपणे उपलब्ध आहे. त्याला जैमिनीय उपनिषद ब्राह्मण असेही म्हणतात, आणि केन उपनिषद त्यातच आहे. कौथुम आणि राणायनीय परंपरेत वेगळे आरण्यक नाही. तिथे छान्दोग्य उपनिषदाचा सुरुवातीचा भागच त्याची जागा घेतो.'
     },
     atharva: {
       en: 'Alone among the four, the Atharvaveda has no surviving Āraṇyaka. After the Gopatha Brāhmaṇa come its three well-known Upaniṣads, the Muṇḍaka, Māṇḍūkya and Praśna. Whether there never was an Āraṇyaka or it was lost is not known.',

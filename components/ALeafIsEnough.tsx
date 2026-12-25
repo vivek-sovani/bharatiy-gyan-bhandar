@@ -7,13 +7,13 @@ const ITEMS = [
   { en: ['A leaf', 'Patra', 'Pick it up from the path. It costs nothing.'],
     mr: ['एक पान', 'पत्र', 'वाटेवरून उचला. पैसे पडत नाहीत.'] },
   { en: ['A flower', 'Puṣpa', 'By evening it has withered. It was there, though, when it was given.'],
-    mr: ['एक फूल', 'पुष्प', 'संध्याकाळपर्यंत ते सुकेल. पण दिले, तेव्हा ते होते.'] },
+    mr: ['एक फूल', 'पुष्प', 'संध्याकाळपर्यंत ते सुकेल. पण अर्पण केले, तेव्हा ते ताजे होते.'] },
   { en: ['A fruit', 'Phala', 'You could have eaten it yourself. That is why it counts.'],
     mr: ['एक फळ', 'फल', 'तुम्हीच खाऊ शकला असता. म्हणूनच त्याला मोल आहे.'] },
   { en: ['Water', 'Toya', 'Even someone who has nothing at all can give a handful of water.'],
     mr: ['पाणी', 'तोय', 'ज्याच्याकडे काहीच नाही, तोही ओंजळभर पाणी देऊ शकतो.'] },
   { en: ['Nothing in your hands', '“Whatever you do” (9.27)', 'The next verse goes even further: whatever you do, whatever you eat, whatever you give. The day itself becomes the gift.'],
-    mr: ['रिकामे हात', '‘जे जे करशील’ (९.२७)', 'पुढचा श्लोक आणखी पुढे जातो: जे करशील, जे खाशील, जे देशील. सगळा दिवसच भेट होतो.'] },
+    mr: ['रिकामे हात', '‘जे जे करशील’ (९.२७)', 'पुढच्या श्लोकात याहून जास्त सांगितले आहे: जे करशील, जे खाशील, जे देशील. सगळा दिवसच देवाला अर्पण होतो.'] },
 ];
 
 export default function ALeafIsEnough() {

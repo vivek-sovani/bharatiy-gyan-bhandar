@@ -5,13 +5,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['A', 'Waking', 'The mouth opens. So does the day: world, work, people. Attention goes outward.'],
-    mr: ['अ', 'जागेपण', 'तोंड उघडते, तसा दिवसही उघडतो. जग, काम, माणसे. लक्ष बाहेर.'] },
+    mr: ['अ', 'जागेपण', 'तोंड उघडते, तसा दिवस सुरू होतो. जग, काम, माणसे. लक्ष बाहेर.'] },
   { en: ['U', 'Dreaming', 'The lips grow round. The eyes are shut, and still there are streets, faces, fear. Attention goes inward.'],
     mr: ['उ', 'स्वप्न', 'ओठ गोल होतात. डोळे मिटलेले, तरी रस्ते दिसतात, चेहरे दिसतात, भीती वाटते. लक्ष आत.'] },
   { en: ['M', 'Deep sleep', 'The lips close. No wish, no dream. Everything flows together into one.'],
     mr: ['म्', 'गाढ झोप', 'ओठ मिटतात. इच्छा नाही, स्वप्नही नाही. सगळे एकात मिसळून गेलेले.'] },
   { en: ['…', 'And then?', 'No sound any more. The text calls this only “the fourth”. It isn’t another state beside the three, but that in which all three come and go.'],
-    mr: ['…', 'आणि मग?', 'आता आवाजच नाही. ग्रंथ त्याला फक्त ‘चौथे’ म्हणतो. ती या तिघींशेजारची आणखी एक अवस्था नाही. तिन्ही जिच्यात येतात आणि जातात, ती.'] },
+    mr: ['…', 'आणि मग?', 'आता आवाजच नाही. ग्रंथ त्याला फक्त ‘चौथे’ म्हणतो. ही त्या तिन्हींसारखी आणखी एक अवस्था नाही. त्या तिन्ही अवस्था जिच्यात येतात आणि जातात, ती ही.'] },
 ];
 
 export default function MouthAndSilence() {

@@ -14,7 +14,7 @@ const ITEMS = [
   { x: 128, y: 218, en: ['Narsī', 'The boy who fed the god', 'Many hold Narsī near Hiṅgolī to be his birthplace, others Pandharpur. As a child, says the legend, he begged Viṭṭhal to eat, until the god ate.'],
     mr: ['नरसी', 'देवाला जेवू घालणारा मुलगा', 'हिंगोलीजवळचे नरसी हे त्यांचे जन्मगाव, असे अनेक जण मानतात. काही जण पंढरपूर म्हणतात. लहानपणी ‘देवा, जेव ना’ म्हणत ते हटून बसले, आणि देव जेवला, अशी कथा आहे.'] },
   { x: 72, y: 286, en: ['Pandharpur', 'The half-baked pot', 'Gorā the potter tapped the heads of the sants like pots. Nāmdev’s turned out to be still unbaked! In Maharashtra everyone knows this story.'],
-    mr: ['पंढरपूर', 'कच्चे मडके', 'गोरोबाकाकांनी संतांच्या डोक्यावर थापटण्याने मडक्यासारखे थापटून पाहिले. नामदेवांचे मडके कच्चे निघाले! ही गोष्ट सगळ्यांच्या ओठांवर आहे.'] },
+    mr: ['पंढरपूर', 'कच्चे मडके', 'गोरोबाकाकांनी संतांच्या डोक्यावर थापटण्याने मडक्यासारखे थापटून पाहिले. नामदेवांचे मडके कच्चे निघाले! ही गोष्ट आजही सगळे सांगतात.'] },
   { x: 112, y: 206, en: ['Auṇḍhā', 'The feet on the liṅga', 'There sat Visobā Khecar with his feet on the liṅga. “Then put them where God is not!” he said. Nāmdev found no such place, and had found his guru.'],
     mr: ['औंढा नागनाथ', 'पिंडीवरचे पाय', 'विसोबा खेचर पिंडीवर पाय ठेवून पडले होते. म्हणाले, ‘जिथे देव नाही, तिथे ठेव माझे पाय!’ तशी जागा नामदेवांना सापडली नाही. गुरू मात्र सापडले.'] },
   { x: 92, y: 62, en: ['Ghumān', 'Twenty years in Punjab', 'After Jñāneśvar’s death he went north, tradition says. In Ghumān stands a shrine for “Bābā Nāmdev”, and a fair is held there every year.'],
@@ -46,7 +46,7 @@ export default function SongGoesNorth() {
           <text x={item.x + 14} y={item.y + 5}>{(mr ? item.mr : item.en)[0]}</text>
         </svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'एक शिंपी गात गात निघतो. त्यांच्यासोबत प्रवास करा.' : 'A tailor sets off and sings. Travel with him.'}</p>
+          <p className="begam-ask">{mr ? 'गात गात निघालेल्या एका शिंप्यासोबत प्रवास करा.' : 'A tailor sets off and sings. Travel with him.'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'मुक्काम निवडा' : 'Choose a stop'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>

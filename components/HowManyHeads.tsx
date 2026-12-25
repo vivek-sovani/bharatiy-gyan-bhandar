@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { n: 10, en: ['Ten', 'The great gods', 'Viṣṇu and Śiva are measured with ten. No living person has such proportions, and that is just the point.'],
-    mr: ['दहा', 'मोठे देव', 'विष्णू आणि शिव दहा तालांचे. जिवंत माणूस कधीच इतका उंच-सडपातळ नसतो. मुद्दा नेमका तोच!'] },
+    mr: ['दहा', 'मोठे देव', 'विष्णू आणि शिव दहा तालांचे. जिवंत माणूस कधीच इतका उंच-सडपातळ नसतो. म्हणूनच तर देवांना हे माप!'] },
   { n: 9, en: ['Nine', 'Heavenly beings', 'Nine face-lengths, slim and graceful: for many gods, yakṣas and the figures on temple walls.'],
     mr: ['नऊ', 'स्वर्गातले', 'नऊ ताल, सडपातळ आणि डौलदार. अनेक देवता, यक्ष, आणि देवळाच्या भिंतीवरच्या आकृत्या.'] },
   { n: 8, en: ['Eight', 'People like us', 'So the books say. Take a ruler: how often does your head, from crown to chin, fit into your height? With most of us it is seven to eight times.'],

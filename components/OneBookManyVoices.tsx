@@ -9,11 +9,11 @@ const ITEMS = [
   { en: ['9.3', '“A woman is never fit for independence.”', 'Father, husband, son: somebody is always to guard her. This stands in the same book.'],
     mr: ['९.३', '‘स्त्री स्वातंत्र्याला पात्र नाही.’', 'आधी वडील, मग नवरा, मग मुलगा तिचे रक्षण करणार. हेही त्याच पुस्तकात आहे.'] },
   { en: ['8.270', 'Harsh punishments for a śūdra', 'For the same insult a brahmin pays far less, or goes nearly free. People were measured by their birth.'],
-    mr: ['८.२७०', 'शूद्राला कठोर शिक्षा', 'त्याच अपमानाला ब्राह्मणाला फार कमी शिक्षा. माणसाला जन्मावरून मोजले जाई.'] },
+    mr: ['८.२७०', 'शूद्राला कठोर शिक्षा', 'त्याच अपमानाला ब्राह्मणाला फार कमी शिक्षा. माणसाची किंमत जन्मावरून ठरवली जाई.'] },
   { en: ['10.63', '“Non-violence, truth, no theft, purity, self-control: dharma for all.”', 'And this for everybody, whatever their birth.'],
     mr: ['१०.६३', '‘अहिंसा, सत्य, अस्तेय, शौच, इंद्रियनिग्रह: सर्वांचा धर्म.’', 'आणि हे मात्र सगळ्यांसाठी, जन्म कोणताही असो.'] },
   { en: ['1927', 'A fire in Mahāḍ', 'On 25 December, at a gathering led by B. R. Ambedkar, the book was burnt, as a sign against untouchability.'],
-    mr: ['१९२७', 'महाडची होळी', '२५ डिसेंबरला डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील परिषदेत हा ग्रंथ जाळण्यात आला, अस्पृश्यतेविरुद्धची खूण म्हणून.'] },
+    mr: ['१९२७', 'महाडची होळी', '२५ डिसेंबरला डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील परिषदेत हा ग्रंथ जाळण्यात आला, अस्पृश्यतेचा निषेध म्हणून.'] },
 ];
 
 export default function OneBookManyVoices() {

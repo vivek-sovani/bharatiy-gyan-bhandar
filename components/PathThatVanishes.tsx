@@ -9,7 +9,7 @@ const ITEMS = [
   { en: ['With a book?', 'Then you know the words', 'The word “tree” is not the tree. Whoever has the word ready often no longer looks up.'],
     mr: ['पुस्तकाने?', 'मग तुम्हाला शब्द कळतात', '‘झाड’ हा शब्द म्हणजे झाड नाही. शब्द तयार असला, की वर बघायचेच राहून जाते.'] },
   { en: ['With a method?', 'Then you practise what you expect', 'Ten steps to silence? What you find at the end is what the method promised at the beginning.'],
-    mr: ['पद्धतीने?', 'मग अपेक्षित तेच मिळते', 'शांततेकडे जाणाऱ्या दहा पायऱ्या? पद्धतीने सुरुवातीला जे कबूल केले, तेच शेवटी सापडते.'] },
+    mr: ['पद्धतीने?', 'मग अपेक्षित तेच मिळते', 'शांततेकडे जाणाऱ्या दहा पायऱ्या? पद्धतीत सुरुवातीलाच जे गृहीत धरलेले असते, तेच शेवटी सापडते.'] },
   { en: ['With a faith?', 'Then you are comforted', 'Faith gives comfort and belonging. But it also divides: mine and yours. He wanted to see what is there without it.'],
     mr: ['श्रद्धेने?', 'मग धीर मिळतो', 'श्रद्धा आधार देते, आपलेपणा देते. पण ती माझी आणि तुझी अशी वाटणीही करते. तिच्याशिवाय काय दिसते, ते त्यांना पाहायचे होते.'] },
   { en: ['And without a path?', '“Truth is a pathless land”', 'Look at your anger as you look at a cloud. Don’t condemn it, don’t justify it. Just look.'],

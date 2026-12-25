@@ -94,14 +94,14 @@ export const CARDS: Card[] = [
     id: 'three-things-happen-to-money',
     subhashit: 43,
     deva: ['दानं भोगो नाशस्तिस्रो गतयो भवन्ति वित्तस्य ।', 'यो न ददाति न भुङ्क्ते तस्य तृतीया गतिर्भवति ॥'],
-    mr: { title: 'पैशाच्या तीन वाटा', source: NITI.mr, meaning: 'पैशाच्या तीनच वाटा असतात: देणे, उपभोगणे आणि नाश. जो देतही नाही आणि उपभोगतही नाही, त्याच्या पैशाला तिसरी वाट मिळते.' },
+    mr: { title: 'पैशाच्या तीन वाटा', source: NITI.mr, meaning: 'पैशाच्या तीनच वाटा असतात: देणे, उपभोगणे आणि नाश. जो देतही नाही आणि उपभोगतही नाही, त्याचा पैसा तिसऱ्या वाटेने जातो.' },
     en: { title: 'Three things happen to money', source: NITI.en, meaning: 'Money goes in one of three ways: it is given, it is enjoyed, or it is lost. If you neither give it nor enjoy it, it goes the third way.' },
   },
   {
     id: 'wealth-that-grows-when-you-give-it',
     subhashit: 16,
     deva: ['हर्तुर्याति न गोचरं किमपि शं पुष्णाति यत् सर्वदा-', 'ऽप्यर्थिभ्यः प्रतिपाद्यमानमनिशं प्राप्नोति वृद्धिं पराम् ।', 'कल्पान्तेष्वपि न प्रयाति निधनं विद्याख्यमन्तर्धनं', 'येषां तान् प्रति मानमुज्झत नृपाः कस्तैः सह स्पर्धते ॥'],
-    mr: { title: 'दिल्याने वाढणारे धन', source: NITI.mr, meaning: 'विद्या हे असे धन आहे, जे चोराला दिसत नाही, जे नेहमी भले करते आणि दिल्याने वाढतच जाते. ते युगाच्या शेवटीही नष्ट होत नाही. राजांनो, असे धन असणाऱ्यांपुढे गर्व करू नका. त्यांची बरोबरी कोण करणार?' },
+    mr: { title: 'दिल्याने वाढणारे धन', source: NITI.mr, meaning: 'विद्या हे धन चोराला दिसत नाही. ते नेहमी भले करते आणि दिल्याने वाढतच जाते. ते युगाच्या शेवटीही नष्ट होत नाही. राजांनो, असे धन असणाऱ्यांपुढे गर्व करू नका. त्यांची बरोबरी कोण करणार?' },
     en: { title: 'Wealth that grows when you give it', source: NITI.en, meaning: 'Learning is wealth that no thief can see. It always does good, it grows when you give it away, and it is not lost even at the end of an age. Kings, do not be proud before those who have it. Who can compete with them?' },
   },
   {
@@ -231,7 +231,7 @@ export const CARDS: Card[] = [
   {
     id: 'rivers-do-not-drink-their-water',
     deva: ["पिबन्ति नद्यः स्वयमेव नाम्भः","स्वयं न खादन्ति फलानि वृक्षाः ।","नादन्ति सस्यं खलु वारिवाहाः","परोपकाराय सतां विभूतयः ॥"],
-    mr: { title: 'नदी स्वतःचे पाणी पीत नाही', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "नद्या स्वतःचे पाणी पीत नाहीत, झाडे स्वतःची फळे खात नाहीत आणि ढग आपण पिकवलेले धान्य खात नाहीत. सज्जनांकडे जे असते, ते दुसऱ्यांच्या उपयोगासाठी असते." },
+    mr: { title: 'नदी स्वतःचे पाणी पीत नाही', source: "प्रसिद्ध सुभाषित, कवी अज्ञात", meaning: "नद्या स्वतःचे पाणी पीत नाहीत, झाडे स्वतःची फळे खात नाहीत आणि ढग आपल्या पाण्यावर पिकलेले धान्य खात नाहीत. सज्जनांकडे जे असते, ते दुसऱ्यांच्या उपयोगासाठी असते." },
     en: { title: 'Rivers do not drink their own water', source: "Well-known subhāṣita, author unknown", meaning: "Rivers do not drink their own water, trees do not eat their own fruit, and clouds do not eat the grain they help to grow. What good people have is there to help others." },
   },
   {
@@ -291,7 +291,7 @@ export const CARDS: Card[] = [
   {
     id: 'four-quarters-of-learning',
     deva: ["आचार्यात्पादमादत्ते पादं शिष्यः स्वमेधया ।","पादं सब्रह्मचारिभ्यः पादं कालक्रमेण च ॥"],
-    mr: { title: 'सगळेच गुरू शिकवत नाहीत', source: "प्रसिद्ध सुभाषित; असाच विचार महाभारतात, उद्योगपर्वात आहे", meaning: "शिष्य पाव भाग गुरूंकडून शिकतो, पाव भाग स्वतःच्या बुद्धीने शिकतो, पाव भाग सोबत्यांकडून शिकतो आणि उरलेला पाव भाग काळाबरोबर शिकतो." },
+    mr: { title: 'गुरूंकडून शिकतो तो पाव भागच', source: "प्रसिद्ध सुभाषित; असाच विचार महाभारतात, उद्योगपर्वात आहे", meaning: "शिष्य पाव भाग गुरूंकडून शिकतो, पाव भाग स्वतःच्या बुद्धीने शिकतो, पाव भाग सोबत्यांकडून शिकतो आणि उरलेला पाव भाग काळाबरोबर शिकतो." },
     en: { title: 'A teacher gives you only a quarter', source: "A well-known subhāṣita; a similar thought is in the Mahābhārata, Udyogaparva", meaning: "A student takes one quarter from the teacher, one quarter from his or her own intelligence, one quarter from fellow students, and the last quarter as time goes by." },
   },
   {

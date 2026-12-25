@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['Pañcavaṭī', 'A golden deer', 'Too beautiful to be true. Sītā is carried off.'],
     mr: ['पंचवटी', 'सोन्याचे हरीण', 'खरे वाटू नये इतके सुंदर. सीतेचे अपहरण होते.'] },
   { en: ['Kiṣkindhā', 'Friendship', 'Rāma, who has lost everything, finds Hanumān.'],
-    mr: ['किष्किंधा', 'मैत्री', 'सगळे हरवलेल्या रामाला हनुमान भेटतो.'] },
+    mr: ['किष्किंधा', 'मैत्री', 'सगळे काही गमावलेल्या रामाला हनुमान भेटतो.'] },
   { en: ['The sea', 'A bridge of stones', 'Everyone carries what they can.'],
     mr: ['समुद्र', 'दगडांचा सेतू', 'प्रत्येक जण जमेल तेवढे उचलतो.'] },
   { en: ['Laṅkā, and home', 'A victory that hurts', 'Sītā is free, but the questions begin. To this day the Uttara-kāṇḍa gives people no peace.'],
@@ -51,7 +51,7 @@ export default function RoadToLanka() {
       </div>
       <figcaption>
         {mr
-          ? 'हा ढोबळ आराखडा आहे, नकाशा नाही. अनेक ठिकाणांवर एकाहून जास्त प्रदेश हक्क सांगतात.'
+          ? 'हा ढोबळ आराखडा आहे, नकाशा नाही. अनेक ठिकाणे आपल्याच भागात आहेत, असे एकाहून जास्त प्रदेशांतले लोक सांगतात.'
           : 'A rough sketch, not a map. Several places are claimed by more than one region.'}
       </figcaption>
     </figure>
