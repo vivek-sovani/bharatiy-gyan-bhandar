@@ -7,6 +7,9 @@ export type SuktaText = {
   facts: [string, string][];
   // One meaning for each ṛc, in order, under headings that say what each group is about.
   parts: { head: string; meanings: string[] }[];
+  // For the verses said before and after the hymn.
+  before?: { head: string; meaning: string };
+  after?: { head: string; meaning: string };
   wheel: NonNullable<VerseText['wheel']>;
   says: string[];
   world: [string, string][];
@@ -39,6 +42,9 @@ export type Sukta = {
   nums?: number[];
   // The verse on the share card, counted from 0.
   cardVerse: number;
+  // Said before and after the hymn, but not part of it, so they carry no number.
+  before?: string;
+  after?: string;
   mr: SuktaText;
   en: SuktaText;
 };

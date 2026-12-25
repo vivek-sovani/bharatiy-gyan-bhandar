@@ -51,14 +51,17 @@ export function suktaText(s: Sukta, lang: Lang): string {
   const x = s[lang];
   const mr = lang === 'mr';
   let n = 0;
+  const around = (verse?: string, note?: { head: string; meaning: string }) => (verse && note ? ['', `*${note.head}*`, '', ...verse.split('\n'), note.meaning] : []);
   return [
     `*${x.title}*`, `— ${x.source}`, '', x.gist,
+    ...around(s.before, x.before),
     ...x.parts.flatMap((p) => ['', `*${p.head}*`, ...p.meanings.flatMap((m) => {
       const lines = s.verses[n].split('\n');
       const no = s.nums?.[n] ?? n + 1;
       n++;
       return ['', ...lines, `${no.toLocaleString(mr ? 'mr-IN-u-nu-deva' : 'en')}. ${m}`];
     })]),
+    ...around(s.after, x.after),
     '', `*${mr ? 'यातून काय कळते?' : 'What it tells us'}*`, ...x.says,
     '', mr ? 'भारतीय ज्ञान भंडार' : 'Bhāratīya Jñāna Bhaṇḍāra', link(suktaCard(s)),
   ].join('\n');

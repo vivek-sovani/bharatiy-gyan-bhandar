@@ -19,6 +19,22 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
   ));
   const card = useMemo(() => suktaCard(sukta), [sukta]);
   let n = 0;
+  const verse = (text: string, meaning: string) => {
+    const deva = text.split('\n');
+    return (
+      <div>
+        <p className="sukta-deva deva-only" lang="sa">{deva.map((l) => <span key={l}>{l}</span>)}</p>
+        {!mr && <p className="verse-translit">{deva.map((l) => <span key={l}>{transliterate(l)}</span>)}</p>}
+        <p>{meaning}</p>
+      </div>
+    );
+  };
+  const around = (text?: string, note?: { head: string; meaning: string }) => text && note && (
+    <div className="sukta-part">
+      <h3>{note.head}</h3>
+      <div className="sukta-rc"><span className="sukta-no" aria-hidden="true" />{verse(text, note.meaning)}</div>
+    </div>
+  );
 
   return (
     <main className="verse shell">
@@ -39,27 +55,24 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
 
       <section id="read">
         <h2>{mr ? 'सूक्त आणि त्याचा अर्थ' : 'The hymn and its meaning'}</h2>
+        {around(sukta.before, x.before)}
         {x.parts.map((part) => (
           <div key={part.head} className="sukta-part">
             <h3>{part.head}</h3>
             <ol>
               {part.meanings.map((meaning) => {
                 const no = sukta.nums?.[n] ?? n + 1;
-                const deva = sukta.verses[n++].split('\n');
                 return (
                   <li key={no} value={no} className="sukta-rc">
                     <span className="sukta-no" aria-hidden="true">{digits(no)}</span>
-                    <div>
-                      <p className="sukta-deva deva-only" lang="sa">{deva.map((l) => <span key={l}>{l}</span>)}</p>
-                      {!mr && <p className="verse-translit">{deva.map((l) => <span key={l}>{transliterate(l)}</span>)}</p>}
-                      <p>{meaning}</p>
-                    </div>
+                    {verse(sukta.verses[n++], meaning)}
                   </li>
                 );
               })}
             </ol>
           </div>
         ))}
+        {around(sukta.after, x.after)}
       </section>
 
       <section className="verse-picture"><VerseWheel key={lang} wheel={x.wheel} name={x.title} /></section>

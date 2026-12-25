@@ -5,6 +5,8 @@ export const RUDRA: Sukta = {
   ...TEXTS['shri-rudra'],
   group: 'prayer',
   cardVerse: 28,
+  before: 'आपातालनभःस्थलान्तभुवनब्रह्माण्डमाविस्फुर-\nज्ज्योतिः स्फाटिकलिङ्गमौलिविलसत्पूर्णेन्दुवान्तामृतैः ।\nअस्तोकाप्लुतमेकमीशमनिशं रुद्रानुवाकाञ्जपन्\nध्यायेदीप्सितसिद्धये ध्रुवपदं विप्रोऽभिषिञ्चेच्छिवम् ॥',
+  after: 'इडा देवहूर्मनुर्यज्ञनीर्बृहस्पतिरुक्थामदानि शंसिषत् ।\nविश्वे देवाः सूक्तवाचः पृथिवि मातर्मा मा हिंसीः ।\nमधु मनिष्ये मधु जनिष्ये मधु वक्ष्यामि मधु वदिष्यामि ।\nमधुमतीं देवेभ्यो वाचमुद्यासं शुश्रूषेण्यां मनुष्येभ्यः ।\nतं मा देवा अवन्तु शोभायै पितरोऽनु मदन्तु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥',
   mr: {
     title: 'श्रीरुद्र आणि चमक',
     source: 'तैत्तिरीय संहिता ४.५ आणि ४.७',
@@ -16,6 +18,8 @@ export const RUDRA: Sukta = {
       ['वेद', 'कृष्ण यजुर्वेद. शुक्ल यजुर्वेदातही ते आहे (अध्याय १६ आणि १८).'],
       ['इतर नावे', 'शतरुद्रीय, रुद्राध्याय'],
     ],
+    before: { head: 'ध्यान श्लोक: नमकाआधी', meaning: 'पाताळापासून आकाशापर्यंत सगळे ब्रह्मांड उजळवणाऱ्या, स्फटिकासारख्या शिवलिंगाचे ध्यान करावे. त्याच्या मस्तकावरच्या पूर्ण चंद्रातून अमृत झरते आणि ते लिंग त्यात सतत न्हाऊन निघते. रुद्राचे अनुवाक म्हणत त्या एकमेव आणि अढळ ईश्वराचे ध्यान करावे आणि त्याला अभिषेक करावा. त्यामुळे मनातली इच्छा पूर्ण होते.' },
+    after: { head: 'शांतिपाठ: चमकानंतर', meaning: 'इडा देवांना बोलावते, मनू यज्ञ पुढे नेतो आणि बृहस्पती आनंद देणारी स्तोत्रे म्हणतो. विश्वेदेव सूक्ते म्हणतात. हे पृथ्वीमाते, मला इजा करू नको. मी गोड विचार करीन, गोड काम करीन आणि गोड बोलेन. देवांना गोड वाटेल आणि माणसांना ऐकावेसे वाटेल, असे मी बोलेन. देव माझे रक्षण करोत, म्हणजे माझे बोलणे शोभून दिसेल. पितरांनाही त्याचा आनंद होवो.' },
     parts: [
       { head: 'नमक, अनुवाक १: राग शांत होवो', meanings: [
         'हे रुद्रा, तुझ्या रागाला नमस्कार आणि तुझ्या बाणालाही नमस्कार. तुझ्या धनुष्याला नमस्कार आणि तुझ्या दोन्ही बाहूंना नमस्कार.',
@@ -162,7 +166,7 @@ export const RUDRA: Sukta = {
       ['रुद्र आणि शिव एकच आहेत का?', 'ऋग्वेदात रुद्र भयंकर धनुर्धारी आहे आणि त्याची सूक्ते थोडीच आहेत. श्रीरुद्रात त्याला शिव, शंकर, नीलकंठ आणि पशुपती अशी नावे मिळतात. पुढच्या शिवाचे रूप इथेच घडताना दिसते, असे अभ्यासक मानतात.'],
       ['हडप्पा मुद्रेवरचा देव म्हणजे हाच पशुपती का?', 'मोहेंजोदडोच्या एका मुद्रेवर प्राण्यांनी वेढलेली आकृती आहे. तिला काहींनी आद्य शिव म्हटले. आज अनेक अभ्यासक याबद्दल शंका घेतात. त्या आकृतीच्या अर्थाबद्दल मतभेद आहेत आणि मुद्रेवरची लिपीही अजून वाचता आलेली नाही.'],
     ],
-    text: 'इथे नमक आणि चमक यांचे सगळे ११-११ अनुवाक संपूर्ण दिले आहेत. वाचायला सोपे जावे म्हणून त्यांचे ७० गट केले आहेत आणि प्रत्येक गटाला क्रमांक दिला आहे. हे क्रमांक मूळ पाठातले नाहीत. पाठ विकिस्रोतावरच्या तैत्तिरीय संहितेतून घेतला आहे. त्यात स्वरचिन्हे दिलेली नाहीत. काही जुन्या शब्दांच्या अर्थाबद्दल मतभेद आहेत. तिथे परंपरेत रूढ असलेला अर्थ दिला आहे. अभिषेकासाठी म्हणायला शिकायचे असेल, तर ते जाणकारांकडून ऐकून शिकावे.',
+    text: 'इथे नमक आणि चमक यांचे सगळे ११-११ अनुवाक संपूर्ण दिले आहेत. वाचायला सोपे जावे म्हणून त्यांचे ७० गट केले आहेत आणि प्रत्येक गटाला क्रमांक दिला आहे. हे क्रमांक मूळ पाठातले नाहीत. नमकाआधीचा ध्यान श्लोक आणि चमकानंतरचा शांतिपाठ अभिषेकाच्या सोयीसाठी दिला आहे. ध्यान श्लोक वेदातला नाही, तो परंपरेने म्हणतात. शांतिपाठ तैत्तिरीय संहितेतलाच आहे (३.३.२). घराण्याप्रमाणे आणि मंदिराप्रमाणे हे पाठ थोडे वेगळे असतात. पाठ विकिस्रोतावरच्या तैत्तिरीय संहितेतून घेतला आहे. त्यात स्वरचिन्हे दिलेली नाहीत. काही जुन्या शब्दांच्या अर्थाबद्दल मतभेद आहेत. तिथे परंपरेत रूढ असलेला अर्थ दिला आहे. अभिषेकासाठी म्हणायला शिकायचे असेल, तर ते जाणकारांकडून ऐकून शिकावे.',
     more: [
       { label: 'महामृत्युंजय मंत्र', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'कर्पूरगौरं', path: '/vedas/suktas/karpura-gauram/' },
@@ -179,6 +183,8 @@ export const RUDRA: Sukta = {
       ['Veda', 'The Black Yajurveda. It is in the White Yajurveda too (chapters 16 and 18).'],
       ['Other names', 'Śatarudrīya, Rudrādhyāya'],
     ],
+    before: { head: 'Dhyāna verse: before the Namakam', meaning: 'Meditate on the crystal-like Śivaliṅga, whose light fills the universe from the underworld to the sky. Nectar flows from the full moon on its crown and bathes it without end. Reciting the sections of the Rudra, meditate on that one unchanging Lord and pour the abhiṣeka, so that your wish may be fulfilled.' },
+    after: { head: 'Peace prayer: after the Camakam', meaning: 'Iḍā calls the gods, Manu leads the sacrifice, and Bṛhaspati recites the hymns that bring joy. All the gods speak the hymns. O Mother Earth, do not harm me. I will think sweet thoughts, do sweet deeds and speak sweet words. May my speech be sweet to the gods and pleasant for people to hear. May the gods protect me so that my speech is graceful, and may the fathers rejoice in it.' },
     parts: [
       { head: 'Namakam, section 1: May your anger be calm', meanings: [
         'I bow to your anger, O Rudra, and I bow to your arrow. I bow to your bow, and I bow to your two arms.',
@@ -325,7 +331,7 @@ export const RUDRA: Sukta = {
       ['Are Rudra and Śiva the same?', 'In the Ṛgveda Rudra is a fierce archer with only a few hymns. In the Śrī Rudram he is called Śiva, Śaṅkara, Nīlagrīva and Paśupati. Scholars see the later Śiva taking shape here.'],
       ['Is the figure on the Harappan seal this same Paśupati?', 'A seal from Mohenjo-daro shows a figure surrounded by animals, and some have called it an early Śiva. Many scholars doubt it today. They do not agree on what the figure shows, and the script on the seal has still not been read.'],
     ],
-    text: 'All 11 sections of the Namakam and all 11 sections of the Camakam are given here in full. To make them easier to read, we have divided them into 70 groups and numbered them. These numbers are not part of the original text. The text is from the Taittirīya Saṁhitā on Wikisource, and the accent marks are not shown. The meaning of some old words is uncertain, and there we give the traditional meaning. Anyone who wants to recite it at an abhiṣeka should learn it by ear from a teacher.',
+    text: 'All 11 sections of the Namakam and all 11 sections of the Camakam are given here in full. To make them easier to read, we have divided them into 70 groups and numbered them. These numbers are not part of the original text. The dhyāna verse before the Namakam and the peace prayer after the Camakam are given to help at an abhiṣeka. The dhyāna verse is traditional and does not come from the Veda. The peace prayer is from the Taittirīya Saṁhitā itself (3.3.2). Families and temples differ a little in what they recite. The text is from the Taittirīya Saṁhitā on Wikisource, and the accent marks are not shown. The meaning of some old words is uncertain, and there we give the traditional meaning. Anyone who wants to recite it at an abhiṣeka should learn it by ear from a teacher.',
     more: [
       { label: 'Mahāmṛtyuñjaya Mantra', path: '/vedas/suktas/mahamrityunjaya-mantra/' },
       { label: 'Karpūra Gauraṁ', path: '/vedas/suktas/karpura-gauram/' },
