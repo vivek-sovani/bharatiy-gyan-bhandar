@@ -727,8 +727,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       detail: 'Spoken in the first person by the goddess Vāk (Speech), whom tradition calls the daughter of the seer Ambhṛṇa. She declares that she moves with the Rudras, Vasus and Ādityas, bends the bow for Rudra, and makes mighty whomever she loves. The Śākta tradition holds the hymn in special honour and recites it with the Devī Māhātmya.',
       detailDeva: 'वाक् ही अंभृण ऋषींची कन्या होती, असे परंपरा सांगते. ती म्हणते, मी रुद्र, वसू आणि आदित्यांबरोबर फिरते, रुद्रासाठी धनुष्य ताणते, आणि ज्याच्यावर माझे प्रेम असते त्याला मी बळ देते. देवीच्या उपासनेत या सूक्ताला मोठा मान आहे. देवीमाहात्म्याबरोबर ते म्हटले जाते.',
       verse: {
-        deva: 'अहमेव वात इव प्रवाम्य आरभमाणा भुवनानि विश्वा ।\nपरो दिवा पर एना पृथिव्यैतावती महिना संबभूव ॥',
-        trans: 'ahameva vāta iva pravāmyārabhamāṇā bhuvanāni viśvā |\nparo divā para enā pṛthivyaitāvatī mahinā saṃbabhūva ||',
+        deva: 'अहमेव वात इव प्र वाम्यारभमाणा भुवनानि विश्वा ।\nपरो दिवा पर एना पृथिव्यैतावती महिना संबभूव ॥',
+        trans: 'ahameva vāta iva pra vāmyārabhamāṇā bhuvanāni viśvā |\nparo divā para enā pṛthivyaitāvatī mahinā saṃbabhūva ||',
         cite: 'RV 10.125.8'
       }
     },
@@ -832,8 +832,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summary: 'A magnificent hymn addressed to Rudra (Shiva) in both his fierce and benevolent aspects, invoking peace, protection, and universal well-being.',
       summaryDeva: 'रुद्राच्या उग्र आणि शांत अशा दोन्ही रूपांना या मंत्रांत नमस्कार केला आहे. त्याने राग आवरावा आणि सर्वांचे रक्षण करावे, अशी प्रार्थना त्यात आहे.',
       verse: {
-        deva: 'नमस्ते रुद्र मन्यव उतोत इषवे नमः ।\nनमस्ते अस्तु धन्वने बाहुभ्यामुत ते नमः ॥',
-        trans: 'namaste rudra manyava utota iṣave namaḥ |\nnamaste astu dhanvane bāhubhyāmuta te namaḥ ||',
+        deva: 'नमस्ते रुद्र मन्यव उतो त इषवे नमः ।\nनमस्ते अस्तु धन्वने बाहुभ्यामुत ते नमः ॥',
+        trans: 'namaste rudra manyava uto ta iṣave namaḥ |\nnamaste astu dhanvane bāhubhyāmuta te namaḥ ||',
         cite: 'TS 4.5.1.1'
       }
     },
@@ -858,8 +858,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summary: 'A beautiful prayer of six verses from the Shukla Yajurveda, focusing on the mind and requesting that it always resolve upon noble and auspicious thoughts.',
       summaryDeva: 'शुक्ल यजुर्वेदातल्या सहा मंत्रांचे हे प्रसिद्ध सूक्त आहे. ‘माझ्या मनात नेहमी चांगले संकल्प असोत,’ अशी प्रार्थना प्रत्येक मंत्राच्या शेवटी येते.',
       verse: {
-        deva: 'यज्जाग्रतो दूरमुदैति दैवं तदु सुप्तस्य तथैवेति ।\nदूरङ्गमं ज्योतिषां ज्योतिरेकं तन्मे मनः शिवसङ्कल्पमस्तु ॥',
-        trans: 'yajjāgrato dūramudaiti daivaṃ tadu suptasya tathaiveti |\ndūraṅgamaṃ jyotiṣāṃ jyotirekaṃ tanme manaḥ śivasaṅkalpamastu ||',
+        deva: 'यज्जाग्रतो दूरमुदैति दैवं तदु सुप्तस्य तथैवैति ।\nदूरङ्गमं ज्योतिषां ज्योतिरेकं तन्मे मनः शिवसङ्कल्पमस्तु ॥',
+        trans: 'yajjāgrato dūramudaiti daivaṃ tadu suptasya tathaivaiti |\ndūraṅgamaṃ jyotiṣāṃ jyotirekaṃ tanme manaḥ śivasaṅkalpamastu ||',
         cite: 'VS 34.1'
       }
     },
@@ -872,7 +872,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summaryDeva: 'शुक्ल यजुर्वेद संहितेचा चाळिसावा, म्हणजे शेवटचा अध्याय हेच ईशोपनिषद आहे. आसक्ती न ठेवता कर्म कसे करावे आणि स्वतःला कसे ओळखावे, हे त्यात सांगितले आहे.',
       verse: {
         deva: 'ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥',
-        trans: 'iśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam ||',
+        trans: 'īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam ||',
         cite: 'VS 40.1'
       }
     },
@@ -898,7 +898,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summaryDeva: 'आकाश, पृथ्वी, पाणी, वनस्पती, देव आणि ब्रह्म या सगळ्यांत शांती असो, अशी ही प्रार्थना आहे. ‘ती शांती मलाही मिळो,’ असे शेवटी म्हटले आहे.',
       verse: {
         deva: 'द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।\nवनस्पतयः शान्तिर्विश्वेदेवाः शान्तिर्ब्रह्म शान्तिः सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥',
-        trans: 'dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntih |\nvanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntih śāntireva śāntih sā mā śāntiredhi ||',
+        trans: 'dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntiḥ |\nvanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntiḥ śāntireva śāntiḥ sā mā śāntiredhi ||',
         cite: 'VS 36.17'
       }
     }
@@ -951,8 +951,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summary: 'Chants sung while the Soma juice is pressed and strained, praising the drink as it flows clear.',
       summaryDeva: 'सोमरस गाळून शुद्ध करताना ही सामे गातात. पवमान म्हणजे गाळला जाणारा, शुद्ध होणारा सोम. त्याचीच स्तुती यात आहे.',
       verse: {
-        deva: 'उच्चा ते जातम् अंधसो दिवि सद्भूम्य आ ददे ।\nउग्रं शर्म महि श्रवः ॥',
-        trans: 'uccā te jātam andhaso divi sadbhūmya ā dade |\nugraṃ śarma mahi śravaḥ ||',
+        deva: 'उच्चा ते जातम् अंधसो दिवि सद्भूम्या ददे ।\nउग्रं शर्म महि श्रवः ॥',
+        trans: 'uccā te jātam andhaso divi sad bhūmyā dade |\nugraṃ śarma mahi śravaḥ ||',
         cite: 'SV 1.467'
       }
     },
@@ -965,7 +965,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summaryDeva: 'ज्येष्ठ साम म्हणजे मोठ्या मानाची काही निवडक सामे. त्यांच्या पठणाने पाप दूर होते, असे परंपरा मानते. खालच्या ऋचेत अग्नीची स्तुती आहे.',
       verse: {
         deva: 'मूर्धानं दिवो अरतिं पृथिव्या वैश्वानरमृत आ जातमग्निम् ।\nकविं सम्राजमतिथिं जनानामासन्ना पात्रं जनयन्त देवाः ॥',
-        trans: 'mūrdhānaṃ divo aratiṃ pṛthivyā vaiśvānarāmṛta ā jātamagnim |\nkaviṃ samrājamatitiṃ janānāmāsannā pātraṃ janayenta devāḥ ||',
+        trans: 'mūrdhānaṃ divo aratiṃ pṛthivyā vaiśvānaramṛta ā jātamagnim |\nkaviṃ samrājamatithiṃ janānāmāsannā pātraṃ janayanta devāḥ ||',
         cite: 'SV 1.67'
       }
     }
@@ -979,8 +979,8 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
       summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो, अशी प्रार्थनाही आहे.',
       verse: {
-        deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता मयू ।\nतस्यै  हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
-        trans: 'śilā bhūmi raśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā mayū |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
+        deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता धृता ।\nतस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
+        trans: 'śilā bhūmir aśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā dhṛtā |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
         cite: 'AV 12.1.26 / 12.1.12'
       }
     },
@@ -1045,7 +1045,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       summaryDeva: 'काम म्हणजे इच्छा. सृष्टीच्या आरंभी मनाचे पहिले बीज म्हणून इच्छाच होती, असे हे सूक्त सांगते, आणि तिच्याकडे समृद्धी मागते.',
       verse: {
         deva: 'कामस्तदग्रे समवर्तत मनसो रेतः प्रथमं यदासीत् ।\nस काम कामेन बृहता सयोनी रायस्पोषं यजमानाय धेहि ॥',
-        trans: 'kāmastadgre samavartata manaso retaḥ prathamaṃ yadāsīt |\nsa kāma kāmena bṛhatā sayonī rāyaspoṣaṃ yajamānāya dhēhi ||',
+        trans: 'kāmastadagre samavartata manaso retaḥ prathamaṃ yadāsīt |\nsa kāma kāmena bṛhatā sayonī rāyaspoṣaṃ yajamānāya dhehi ||',
         cite: 'AV 19.52.1'
       }
     }

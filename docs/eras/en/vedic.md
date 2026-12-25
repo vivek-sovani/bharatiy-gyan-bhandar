@@ -34,21 +34,21 @@ Preserves 8 additional hymns (Vālakhilya) and other supplementary texts. Closel
 
 ###### Āśvalāyana Saṃhitā — आश्वलायन संहिता
 
-**Status:** Lost Saṃhitā (Ritual texts extant) · **Structure:** Auxiliary ritual works (Shrauta & Grihya Sutras) survive · **Region:** Historically popular in Maharashtra & South India
+**Status:** Rare Saṃhitā (Ritual texts extant) · **Region:** Historically popular in Maharashtra & South India
 
-The independent Samhita is lost, but the ritual manuals (Sutras) written by sage Ashvalayana (disciple of Shaunaka) are the primary authority for Rigvedic rites in many parts of India.
+The Samhita is no longer recited as a separate branch, though an edition from manuscripts appeared in 2009. The Shrauta and Grihya Sutras of Ashvalayana, traditionally a disciple of Shaunaka, remain a main authority for Rigvedic rites in many parts of India.
 
 ###### Śāṅkhāyana / Kauṣītaki — शाङ्खायन / कौषीतकी
 
-**Status:** Lost Saṃhitā (Brahmana & Upanishad extant) · **Region:** Historically Gujarat & Rajasthan
+**Status:** Rare Saṃhitā (Brahmana & Upanishad extant) · **Region:** Historically Gujarat & Rajasthan
 
-While the main mantra collection is lost, its Brahmana, Aranyaka, and Upanishad are fully preserved and form an important intellectual lineage of Rigvedic ritualism.
+Its Saṃhitā is rare and has been published from manuscripts. Its Brahmana, Aranyaka, and Upanishad are fully preserved and form an important lineage of Rigvedic ritual and thought.
 
 ###### Māṇḍukāyana — माण्डूकायन
 
-**Status:** Lost · **Structure:** None surviving · **Region:** Historically Northern India
+**Status:** Lost · **Structure:** None surviving · **Region:** Region uncertain
 
-Mentioned by ancient grammarians and lexicographers like Shaunaka in the Rigveda Pratisakhya, but no text or oral tradition survives today.
+Named in the Caraṇavyūha as one of the five branches of the Rigveda, but no text or oral tradition survives today.
 
 ##### Core teachings
 
@@ -102,13 +102,13 @@ dhiyo yo naḥ pracodayāt ||” — RV 3.62.10
 
 **Status:** Fully Extant · **Role:** Hotṛ (Recitant) · **Structure:** 40 Chapters, 8 Books (Pañcikās)
 
-Focuses heavily on the soma sacrifice, the fire altar, and the grand royal consecration rites (Rājasūya). Details the priestly roles of the Hotri and contains the moral allegory of Sunahshepa.
+Focuses heavily on the soma sacrifice, the daily fire offering, and the royal consecration (Rājasūya). Details the duties of the Hotri priest and contains the story of Sunahshepa.
 
-###### Kauṣītaki Brāhmaṇa (Śāṅkhāyana) — कौषीतकी ब्राह्मण (शाङ्खायन)
+###### Kauṣītaki Brāhmaṇa (Śāṅkhāyana) — कौषीतकी ब्राह्मण (शांखायन)
 
 **Status:** Fully Extant · **Role:** Hotṛ (Recitant) · **Structure:** 30 Chapters
 
-Focuses on the daily fire ritual (Agnihotra), seasonal sacrifices, and domestic offerings. Explains the mystical and spiritual rationale behind each external gesture.
+Covers the daily fire ritual (Agnihotra), the seasonal sacrifices, and the soma rites. Explains the meaning behind each act.
 
 ##### Brāhmaṇa teachings
 
@@ -116,41 +116,45 @@ Focuses on the daily fire ritual (Agnihotra), seasonal sacrifices, and domestic 
 
 **Citation:** AB 7.13-18
 
-A moral legend highlighting absolute devotion to Varuna and the devas. Demonstrates that sincere prayer and chanting are superior to physical sacrifices.
+Śunaḥśepa, sold by his own father to be sacrificed, is bound to the stake. He prays to Varuṇa and other gods with verses of the Ṛgveda, and his bonds fall away.
 
-> ऋचां त्वचमुपमञ्जरीं मन्यन्त एते समाम्नायाः ।
-> तस्माच्छ्रेष्ठतमो लोके पुरुषः सत्यमुच्यते ॥
-> “ṛcāṃ tvacamupamañjarīṃ manyante ete samāmnāyāḥ |
-tasmācchreṣṭhatamo loke puruṣaḥ satyamucyate ||” — AB 7.15
+> अथ ह शुनःशेप ईक्षांचक्रेऽमानुषमिव वै मा विशसिष्यन्ति ।
+> हन्ताहं देवता उपधावानीति ॥
+> “atha ha śunaḥśepa īkṣāṃcakre 'mānuṣam iva vai mā viśasiṣyanti |
+hantāhaṃ devatā upadhāvānīti ||” — AB 7.16
 
 ###### Royal Consecration (Rājasūya)
 
-**Citation:** AB 7.1-8.4
+**Citation:** AB 7.13-8.28
 
-The elaborate ritual for consecrating a king. Details the 16-step ceremony where the monarch is ritually reborn and empowered by cosmic forces, establishing the divine right to rule.
+The elaborate ritual for consecrating a king. The Brāhmaṇa describes the sprinkling, the words spoken over the king, the oath he takes, and the powers of the gods he is said to receive.
 
-> अभिषिच्यतेऽयं राजा सोमेन साम्राज्येन ।
-> स देवानां प्रियो भवति ॥
-> “abhiṣicyate'yaṃ rājā somena sāmrājyena |
-sa devānāṃ priyo bhavati ||” — AB 8.4
+> याभिरिन्द्रमभ्यषिञ्चत्प्रजापतिः सोमं राजानं वरुणं यमं मनुम् ।
+> ताभिरद्भिरभिषिञ्चामि त्वामहं राज्ञां त्वमधिराजो भवेह ॥
+> “yābhir indram abhyaṣiñcat prajāpatiḥ somaṃ rājānaṃ varuṇaṃ yamaṃ manum |
+tābhir adbhir abhiṣiñcāmi tvām ahaṃ rājñāṃ tvam adhirājo bhaveha ||” — AB 8.7
 
 ###### The Three Fires (Agnitraya)
 
-**Citation:** AB 1.1
+**Citation:** AB 5.32
 
-Explains the cosmic correspondence of the three ritual fires — Gārhapatya (household), Āhavanīya (offering), and Dakṣiṇa (southern/ancestral) — with earth, heaven, and atmosphere respectively.
+Prajāpati tells the gods how to mend a fault in the sacrifice: offer in the Gārhapatya (household) fire with the word bhūḥ, in the southern fire (called Anvāhāryapacana here) with bhuvaḥ, and in the Āhavanīya (offering) fire with svaḥ. The three words stand for earth, air and heaven.
 
-> गार्हपत्यो वै पृथिवी आहवनीयो द्यौः दक्षिणाग्निरन्तरिक्षम् ।
-> “gārhapatyo vai pṛthivī āhavanīyo dyauḥ dakṣiṇāgnirantarikṣam |” — AB 1.1
+> यदि वो यज्ञ ऋक्त आर्तिर्भवति भूरिति गार्हपत्ये जुहवाथ ।
+> यदि यजुष्टो भुव इत्याग्नीध्रीयेऽन्वाहार्यपचने वा हविर्यज्ञेषु ।
+> यदि सामतः स्वरित्याहवनीये ॥
+> “yadi vo yajña ṛkta ārtir bhavati bhūr iti gārhapatye juhavātha |
+yadi yajuṣṭo bhuva ity āgnīdhrīye 'nvāhāryapacane vā haviryajñeṣu |
+yadi sāmataḥ svar ity āhavanīye ||” — AB 5.32
 
 ###### Agnihotra as Inner Worship
 
-**Citation:** KB 2.5
+**Citation:** KB 2.7
 
 The Kauṣītaki Brāhmaṇa's teaching that the daily fire ritual (Agnihotra) is not merely an external act but a meditation on the vital breath (Prāṇa) and the cosmic rhythms of sunrise and sunset.
 
-> प्राणो वा अग्निहोत्रम् । प्राणे हूयमाने सर्वाणि भूतानि हूयन्ते ।
-> “prāṇo vā agnihotram | prāṇe hūyamāne sarvāṇi bhūtāni hūyante |” — KB 2.5
+> प्राण एवापाने जुहोत्यपानः प्राणे ॥
+> “prāṇa evāpāne juhoty apānaḥ prāṇe ||” — KB 2.7
 
 ##### Āraṇyakas
 
@@ -160,24 +164,24 @@ The Kauṣītaki Brāhmaṇa's teaching that the daily fire ritual (Agnihotra) i
 
 Discusses the symbolic meaning of the Mahāvrata ritual. Transitions from external fire sacrifices to internal meditation on the vital breath (Prāṇa) as the cosmic pillar.
 
-###### Kauṣītaki Āraṇyaka (Śāṅkhāyana) — कौषीतकी आरण्यक (शाङ्खायन)
+###### Kauṣītaki Āraṇyaka (Śāṅkhāyana) — कौषीतकी आरण्यक (शांखायन)
 
 **Status:** Fully Extant · **Role:** Hotṛ (Forest Meditator) · **Structure:** 15 Chapters
 
-Focuses on the internal fire sacrifice (Antar-Agnihotra), where the breath and mind act as the offerings and the self is the fire.
+Teaches the inner fire sacrifice (Antar-Agnihotra), in which speech and breath themselves are the offerings.
 
 ##### Āraṇyaka teachings
 
 ###### Prāṇa as Cosmic Support
 
-**Citation:** AA 2.1.8
+**Citation:** AA 2.1.6
 
-Sage Mahidasa Aitareya instructs that the vital breath (Prana) is the internal support of the body, just as the sun supports the sky.
+The vital breath (Prāṇa) holds everything up, says the Aitareya Āraṇyaka. As it supports this wide space, so it supports all beings, down to the ants.
 
-> प्राणो वै शरीरस्य स्तम्भः ।
-> यो वै प्राणं ब्रह्मेति वेदास्य देवा वशमायन्ति ॥
-> “prāṇo vai śarīrasya stambhaḥ |
-yo vai prāṇaṃ brahmeti vedāsya devā vaśamāyanti ||” — AA 2.1.8
+> सोऽयमाकाशः प्राणेन बृहत्या विष्टब्धः ।
+> तद्यथायमाकाशः प्राणेन बृहत्या विष्टब्ध एवं सर्वाणि भूतान्या पिपीलिकाभ्यः प्राणेन बृहत्या विष्टब्धानीत्येवं विद्यात् ॥
+> “so 'yam ākāśaḥ prāṇena bṛhatyā viṣṭabdhaḥ |
+tad yathāyam ākāśaḥ prāṇena bṛhatyā viṣṭabdha evaṃ sarvāṇi bhūtāny ā pipīlikābhyaḥ prāṇena bṛhatyā viṣṭabdhānīty evaṃ vidyāt ||” — AA 2.1.6
 
 ##### Upaniṣads of this Veda
 
@@ -204,7 +208,7 @@ Consciousness is Brahman. Declares that the supreme intelligence animating the u
 > एष ब्रह्मा एष इन्द्र एष प्रजापतिरेते सर्वे देवाः ।
 > प्रज्ञाननेत्रो लोकः प्रज्ञा प्रतिष्ठा प्रज्ञानं ब्रह्म ॥
 > “eṣa brahmā eṣa indra eṣa prajāpatirete sarve devāḥ |
-prajñānetro lokaḥ prajñā pratiṣṭhā prañjānaṃ brahma ||” — AU 3.1.3
+prajñānetro lokaḥ prajñā pratiṣṭhā prajñānaṃ brahma ||” — AU 3.1.3
 
 #### Yajurveda
 
@@ -214,7 +218,7 @@ prajñānetro lokaḥ prajñā pratiṣṭhā prañjānaṃ brahma ||” — AU 
 
 **Category:** Śukla Yajurveda · **Status:** Fully Extant · **Structure:** 40 Adhyāyas (chapters), 1,975 Kandikās (verses) · **Region:** Dominant in North and Central India
 
-Named after sage Yajnavalkya (Vajasaneya) and the midday sun. It is the most popular Shukla Yajurveda recension, recited with a distinctive pronunciation where 'ya' becomes 'ja' and 'va' becomes 'ba' in specific contexts.
+Traditionally traced to Yajnavalkya (Vajasaneya) and his pupil Madhyandina. It is the most popular Shukla Yajurveda recension, recited with a distinctive pronunciation where ‘ya’ becomes ‘ja’ and ‘ṣa’ becomes ‘kha’ in specific contexts.
 
 ###### Vājasaneyi Kāṇva — वाजसनेयी काण्व
 
@@ -232,19 +236,19 @@ Named after sage Tittiri. The most widely chanted and preserved Black Yajurveda 
 
 **Category:** Kṛṣṇa Yajurveda · **Status:** Fully Extant · **Structure:** 4 Kāṇḍas, 54 Prapāṭhakas, 3,144 mantras · **Region:** Preserved in Western Maharashtra and Gujarat
 
-Named after sage Maitri. It preserves archaic linguistic features and unique ritual details. Today, a small community of priests in Nashik and Nandurbar (Maharashtra) maintains its oral chanting.
+Traditionally linked with sage Maitri. It preserves archaic linguistic features and unique ritual details. A small number of families in Maharashtra and Gujarat, including around Nashik and Nandurbar, have kept up its oral chanting.
 
 ###### Kāṭhaka / Kaṭha Saṃhitā — काठक / कठ संहिता
 
 **Category:** Kṛṣṇa Yajurveda · **Status:** Fully Extant · **Structure:** 5 Books, 40 Chapters · **Region:** Historically from Kashmir & Punjab
 
-Originally flourished in Kashmir. Textually preserves ancient forms of prose commentary, containing teachings referenced by Pāṇini.
+Originally flourished in Kashmir. It preserves old forms of prose commentary, and Pāṇini’s grammar mentions the Kaṭha school by name.
 
 ###### Kapiṣṭhala-Kaṭha — कपिष्ठल-कठ संहिता
 
 **Category:** Kṛṣṇa Yajurveda · **Status:** Partially Extant · **Structure:** Fragmentary books · **Region:** Historically Punjab region
 
-A closely related branch to the Katha school, surviving only in fragmented manuscripts. It retains very archaic accentuation systems.
+A closely related branch to the Katha school, surviving only in fragmented manuscripts.
 
 ##### Core teachings
 
@@ -274,7 +278,7 @@ dūraṅgamaṃ jyotiṣāṃ jyotirekaṃ tanme manaḥ śivasaṅkalpamastu ||
 
 **Citation:** TS 1.8.6 / RV 7.59.12
 
-A powerful mantra seeking liberation from death and decay, comparing spiritual liberation to a cucumber detaching effortlessly from its vine.
+A verse to Tryambaka (Rudra, later Shiva), asking to be freed from death as a ripe cucumber comes away easily from its vine.
 
 > त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।
 > उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥
@@ -285,12 +289,12 @@ urvārukamiva bandhanānmṛtyormukṣīya māmṛtāt ||” — TS 1.8.6.2
 
 **Citation:** VS 36.17
 
-A grand invocation of peace for the entire cosmos, praying for tranquility in the sky, earth, waters, plants, trees, and the ultimate Brahman.
+A prayer for peace in the sky, the air, the earth, waters, plants and trees, in the gods and in Brahman, and finally in oneself.
 
 > द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।
 > वनस्पतयः शान्तिर्विश्वेदेवाः शान्तिर्ब्रह्म शान्तिः सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥
-> “dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntih |
-vanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntih śāntireva śāntih sā mā śāntiredhi ||” — VS 36.17
+> “dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntiḥ |
+vanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntiḥ śāntireva śāntiḥ sā mā śāntiredhi ||” — VS 36.17
 
 ##### Brāhmaṇas
 
@@ -304,7 +308,7 @@ The largest prose work of the Vedic canon (meaning "One Hundred Paths"). Details
 
 **Category:** Kṛṣṇa Yajurveda · **Status:** Fully Extant · **Role:** Adhvaryu (Officiant) · **Structure:** 3 Books (Ashtakas)
 
-Contains explanations of domestic and community rituals, the cosmic significance of sacrificial timings, and details the astronomical constellations (Nakshatras) and early dialogues of Nachiketas.
+Continues the Taittirīya Saṃhitā with explanations of the sacrifices. It includes offerings to the lunar constellations (Nakshatras), used to fix the times of rites, and an early version of the Nachiketas story.
 
 ##### Brāhmaṇa teachings
 
@@ -312,62 +316,56 @@ Contains explanations of domestic and community rituals, the cosmic significance
 
 **Citation:** SB 1.8.1
 
-The earliest Indic account of a global deluge. Manu shelters a tiny fish that grows to guide his ship to safety amidst the rising waters.
+The earliest surviving Indic account of a great flood. Manu shelters a tiny fish that grows and later guides his ship to safety on a northern mountain.
 
-> मनवे ह वै प्रातर्हस्तेऽवनेग्यमुदकमाहरन् ।
-> तस्य ह हस्त आवनेग्यमुदकमानिन्युस्तत्र मत्स्यः समाबभूव ॥
-> “manave ha vai prātahaste'vanēgyamudakamāharan |
-tasya ha hasta āvanēgyamudakamāninyustatra matsyaḥ samābabhūva ||” — SB 1.8.1.1
+> मनवे ह वै प्रातः । अवनेग्यमुदकमाजह्रुर्यथेदं पाणिभ्यामवनेजनायाहरन्ति ।
+> एवं तस्यावनेनिजानस्य मत्स्यः पाणी आपेदे ॥
+> “manave ha vai prātaḥ | avanegyam udakam ājahrur yathedaṃ pāṇibhyām avanejanāyāharanti |
+evaṃ tasyāvanenijānasya matsyaḥ pāṇī āpede ||” — SB 1.8.1
 
 ###### Purūravas and Urvaśī
 
-**Citation:** SB 11.5.1
+**Citation:** SB 11.5.1 / RV 10.95
 
-The poignant love story of mortal king Purūravas and celestial nymph Urvaśī. One of the oldest surviving dramatic narratives in world literature, later retold by Kālidāsa.
+The love story of the mortal king Purūravas and the celestial nymph Urvaśī. A dialogue between them is already in the Ṛgveda (10.95); the Śatapatha tells the story around it, and Kālidāsa later made a play of it. The line below opens the Ṛgveda dialogue: the king begs her to stay and talk.
 
-> उर्वशी ह वै अप्सरा पुरूरवसमैडमभिवव्राज ।
-> सा हास्मै प्रतिजज्ञे ॥
-> “urvaśī ha vai apsarā purūravasamaiḍamabhivvavrāja |
-sā hāsmai pratijajñe ||” — SB 11.5.1.1
+> हये जाये मनसा तिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु ।
+> “haye jāye manasā tiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu |” — RV 10.95.1
 
 ###### The Agnicayana (Fire Altar)
 
 **Citation:** SB 6.1-9.5
 
-The monumental description of constructing the great fire altar in the shape of a cosmic eagle (Śyena). Encodes advanced geometry including early forms of the Pythagorean theorem.
+A detailed description of building the great fire altar, often in the shape of a hawk (Śyena). Laying it out needed careful measuring. The geometrical rules for such altars, including the relation now called the Pythagorean theorem, are stated in the later Śulba-sūtras.
 
-> प्रजापतिर्वा इदमग्र एक एवास ।
-> सोऽकामयत बहु स्यां प्रजायेयेति ।
-> स तपोऽतप्यत ॥
-> “prajāpatirvā idamagra eka evāsa |
-so'kāmayata bahu syāṃ prajāyeyeti |
-sa tapo'tapyata ||” — SB 6.1.1.1
+> स यः स पुरुषः प्रजापतिरभवत् ।
+> अयमेव स योऽयमग्निश्चीयते ॥
+> “sa yaḥ sa puruṣaḥ prajāpatir abhavat |
+ayam eva sa yo 'yam agniś cīyate ||” — SB 6.1.1
 
 ###### Prajāpati's Self-Creation
 
 **Citation:** SB 6.1.1
 
-Prajāpati (the creator) produces the universe through intense austerity (Tapas). After creation, he feels exhausted and disintegrated, and the ritual fire altar reconstructs him — a powerful metaphor for cosmic renewal.
+Prajāpati, the creator, brings forth the world through austerity (Tapas). Having created, he is worn out and falls apart, and the building of the fire altar puts him together again.
 
-> प्रजापतिरकामयत प्रजायेयेति ।
-> स तपोऽतप्यत ।
-> स तपस्तप्त्वा इदं सर्वमसृजत यदिदं किं च ॥
-> “prajāpatir akāmayata prajāyeyeti |
-sa tapo'tapyata |
-sa tapas taptvā idaṃ sarvam asṛjata yad idaṃ kiṃ ca ||” — SB 6.1.1.1
+> सोऽयं पुरुषः प्रजापतिरकामयत भूयान्त्स्यां प्रजायेयेति ।
+> सोऽश्राम्यत्स तपोऽतप्यत ॥
+> “so 'yaṃ puruṣaḥ prajāpatir akāmayata bhūyānt syāṃ prajāyeyeti |
+so 'śrāmyat sa tapo 'tapyata ||” — SB 6.1.1
 
 ###### Nachiketas's First Appearance
 
 **Citation:** TB 3.11.8
 
-The earliest reference to the Nachiketas legend. A young boy, given to Death by his father's rash vow, becomes the prototype of the fearless seeker of truth — later elaborated in the Kaṭha Upaniṣad.
+The earliest full version of the Nachiketas legend. A boy, given to Death by his father in a moment of anger, wins three boons there. The Kaṭha Upaniṣad later retells the story at greater length.
 
-> नचिकेता ह वै गौतमः पितरं प्रोवाच ।
-> तत कस्मै मां दास्यतीति ।
-> मृत्यवे त्वा ददामीति ॥
-> “naciketā ha vai gautamaḥ pitaraṃ provāca |
-tat kasmai māṃ dāsyatīti |
-mṛtyave tvā dadāmīti ||” — TB 3.11.8.1
+> उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ ।
+> तस्य ह नचिकेता नाम पुत्र आस । …
+> तत कस्मै मां दास्यसीति ॥
+> “uśan ha vai vājaśravasaḥ sarvavedasaṃ dadau |
+tasya ha naciketā nāma putra āsa | …
+tata kasmai māṃ dāsyasīti ||” — TB 3.11.8
 
 ##### Āraṇyakas
 
@@ -375,13 +373,13 @@ mṛtyave tvā dadāmīti ||” — TB 3.11.8.1
 
 **Category:** Śukla Yajurveda · **Status:** Fully Extant · **Role:** Adhvaryu (Forest Meditator) · **Structure:** 6 Chapters
 
-The "Great Forest Text" found at the close of the Satapatha Brahmana. Interprets the horse sacrifice cosmically and introduces early concepts of karma and transmigration.
+The “Great Forest Text” at the close of the Satapatha Brahmana. It sees the horse sacrifice as an image of the cosmos and contains some of the early teaching on karma and rebirth.
 
 ###### Taittirīya Āraṇyaka — तैत्तिरीय आरण्यक
 
 **Category:** Kṛṣṇa Yajurveda · **Status:** Fully Extant · **Role:** Adhvaryu (Forest Meditator) · **Structure:** 10 Chapters (Prapathakas)
 
-Contains details of internal sacrifices, rules of Yajñopavīta (sacred thread), daily prayers (Sandhyāvandana), and the famous Mahānārāyaṇa portion which praises the supreme soul.
+Contains mantras and explanations for several rites, rules on the sacred thread (Yajñopavīta) and daily recitation, and the famous Mahānārāyaṇa portion, a long collection of prayers.
 
 ##### Āraṇyaka teachings
 
@@ -389,12 +387,12 @@ Contains details of internal sacrifices, rules of Yajñopavīta (sacred thread),
 
 **Citation:** BA 1.1
 
-A meditation where the sacrificial horse is seen as the cosmos itself: dawn is its head, wind is its breath, and the stars are its body.
+A meditation where the sacrificial horse is seen as the cosmos itself: dawn is its head, the sun its eye, wind its breath, and the year its body.
 
 > उषा वा अश्वस्य मेध्यस्य शिरः ।
-> सूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निवैश्वानरः ॥
+> सूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निर्वैश्वानरः ॥
 > “uṣā vā aśvasya medhyasya śiraḥ |
-sūryāścakṣurvātaḥ prāṇo vyāttamagnirvaiśvānaraḥ ||” — BA 1.1.1
+sūryaś cakṣur vātaḥ prāṇo vyāttam agnir vaiśvānaraḥ ||” — BA 1.1.1
 
 ##### Upaniṣads of this Veda
 
@@ -402,7 +400,7 @@ sūryāścakṣurvātaḥ prāṇo vyāttamagnirvaiśvānaraḥ ||” — BA 1.1
 
 **Category:** Śukla Yajurveda · **Status:** Fully Extant · **Role:** Adhvaryu (Vedānta Sage) · **Structure:** 6 Chapters
 
-The largest and oldest Upanishad, famous for dialogues of Sage Yajnavalkya with Maitreyi and Gargi on the nature of the self. Contains the Mahāvākya "Ahaṃ Brahmāsmi" (I am Brahman).
+The longest of the principal Upanishads and one of the oldest, famous for the dialogues of Sage Yajnavalkya with Maitreyi and Gargi on the nature of the self. Contains the Mahāvākya “Ahaṃ Brahmāsmi” (I am Brahman).
 
 ###### Īśa Upaniṣad — ईश उपनिषद्
 
@@ -455,7 +453,7 @@ Prevalent in Karnataka, Maharashtra, and Odisha. It is textually very close to t
 
 **Status:** Fully Extant · **Structure:** Distinct musical notation system · **Region:** Kerala and Tamil Nadu
 
-An ancient and highly distinct recension, preserved primarily in Kerala and Tamil Nadu. Its musical notation and chanting system are older and differ significantly from the Kauthuma branch.
+A distinct recension, preserved primarily in Kerala and Tamil Nadu. Its musical notation and chanting differ significantly from the Kauthuma branch, and many scholars consider them older.
 
 ##### Core teachings
 
@@ -463,7 +461,7 @@ An ancient and highly distinct recension, preserved primarily in Kerala and Tami
 
 **Citation:** SV Gāna Tradition
 
-A magnificent melody sung to express cosmic grandeur and strength. In the Bhagavad Gita (10.35), Lord Krishna declares: "Of hymns, I am the Bṛhat-sāma."
+A grand melody sung in the great Soma rites and linked in the Brāhmaṇas with the sky. In the Bhagavad Gita (10.35) Krishna says: “Of sāmans I am the Bṛhat-sāman.” The verse below is Gita 10.22, where he calls himself the Sāmaveda among the Vedas.
 
 > वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।
 > इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥
@@ -472,9 +470,9 @@ indriyāṇāṃ manaścāsmi bhūtānāmasmi cetanā ||” — Bhagavad Gītā 
 
 ###### Rathantara Sāma
 
-**Citation:** SV 1.1.1
+**Citation:** SV 1.233
 
-One of the oldest and most sacred melodies of the Sāmaveda, traditionally associated with the cosmic order (Ṛta) and the movement of the sun.
+One of the most honoured melodies of the Sāmaveda, linked in the Brāhmaṇas with the earth, as the Bṛhat is with the sky. It is sung on the verse “abhi tvā śūra nonumaḥ”. The verse shown below is the opening of the Sāmaveda.
 
 > अग्न आ याहि वीतये गृणानो हव्यदातये ।
 > नि होता सत्सि बर्हिषि ॥
@@ -485,7 +483,7 @@ ni hotā satsi barhiṣi ||” — SV 1.1.1
 
 **Citation:** SV 1.169
 
-A beautiful melody chanted to invoke absolute harmony, natural growth, and peace, symbolizing the vital breath (Prana) and cosmic integration.
+A gentle melody sung on the verse “kayā naś citra” to bring peace and to set right what may have gone wrong in a rite.
 
 > कया नश्चित्र आ भुवदूती सदावृधः सखा ।
 > कया शचिष्ठया वृता ॥
@@ -494,134 +492,132 @@ kayā śaciṣṭhayā vṛtā ||” — SV 1.169
 
 ##### Brāhmaṇas
 
-###### Pañcaviṃśa Brāhmaṇa (Tāṇḍya) — पञ्चविंश ब्राह्मण (ताण्ड्य)
+###### Pañcaviṃśa Brāhmaṇa (Tāṇḍya) — पंचविंश ब्राह्मण (तांड्य)
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 25 Books
 
-Focuses on Sāmavedic choral chants and melodies. Details purification rituals like Vrātyastoma to readmit those who have strayed from the Vedic lifestyle back into society.
+Focuses on Sāmavedic chants and the rites in which they are sung. Describes the Vrātyastoma, by which people living outside the Vedic ritual order were admitted into it.
 
 ###### Ṣaḍviṃśa Brāhmaṇa — षड्विंश ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 5 Chapters (serves as 26th book)
 
-An appendix to the Pancavimsha. Its final part (Adbhuta Brahmana) is the earliest Indic text discussing unfavorable astrological signs, earthquakes, dreams, and their remedies.
+An appendix to the Pancavimsha. Its final part (Adbhuta Brahmana) is an early Indic text on bad omens such as earthquakes, meteors and dreams, and on the rites to counter them.
 
 ###### Jaiminīya Brāhmaṇa — जैमिनीय ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 3 Books
 
-A vast depository of legends and stories about sages. Explains the origin, tuning, and metaphysical powers of specific musical pitches and Sāman melodies.
+A large store of legends about gods and sages, told to explain the origin and power of particular Sāman chants.
 
 ###### Sāmavidhāna Brāhmaṇa — सामविधान ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 3 Prapathakas
 
-Prescribes which specific Sāman chants to employ for particular ritual and spiritual purposes. Acts as a practical manual linking melodies to their intended effects — from healing ailments to invoking rain.
+Prescribes which Sāman chants to use for which purpose, from relief in illness to bringing rain. A practical manual of what each chant was believed to do.
 
 ###### Ārṣeya Brāhmaṇa — आर्षेय ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** Catalog text
 
-Catalogs the Ṛṣis (seers/composers) associated with each Sāman melody. Serves as a reference index linking every chant to its founding sage and providing the lineage of authorship.
+Lists the names of the Sāman chants, many of them taken from the Ṛṣi (seer) linked with each. Serves as an index to the chants.
 
 ###### Devatādhyāya Brāhmaṇa — देवताध्याय ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** Catalog text
 
-Lists the presiding deity (Devatā) for each Sāman chant. A companion text to the Ārṣeya Brāhmaṇa — while the latter identifies the seer, this text identifies the divine patron of each melody.
+Lists the presiding deity (Devatā) of the Sāman chants. It goes together with the Ārṣeya Brāhmaṇa: that text points to the seer, this one to the deity.
 
 ###### Vaṃśa Brāhmaṇa — वंश ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** Single chapter
 
-Preserves the guru-śiṣya paramparā (teacher-student lineage) of the Sāmaveda tradition. Considered the oldest surviving record of an Indian intellectual lineage, tracing the chain of transmission across generations.
+Preserves the teacher-student lineage (guru-śiṣya paramparā) of the Sāmaveda tradition, naming the teachers through whom it was handed down. The Bṛhadāraṇyaka Upaniṣad has similar lists.
 
 ###### Mantra Brāhmaṇa (Chāndogya) — मंत्र ब्राह्मण (छान्दोग्य)
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 2 Prapathakas
 
-Explains the chants and mantras used in domestic ceremonies — marriage (vivāha), funeral (antyeṣṭi), and other sacraments (saṃskāras). Bridges the gap between Vedic ritual and household life.
+Collects the mantras used in domestic ceremonies: marriage (vivāha), the birth of a child, initiation, and other sacraments (saṃskāras). Links Vedic ritual with household life.
 
 ###### Saṃhitopaniṣad Brāhmaṇa — संहितोपनिषद् ब्राह्मण
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Chanter) · **Structure:** 5 Chapters
 
-Deals with the phonetic rules of combining (sandhi) Sāman syllables during continuous chanting. Treats the science of phonetics (śikṣā) as a spiritual discipline, uniting sound and meditation.
+Deals with the ways of reciting the Sāmaveda text and the results each is said to bring, and with the duties of teacher and pupil.
 
 ##### Brāhmaṇa teachings
 
 ###### Melodic Conquest
 
-**Citation:** PB 6.1
+**Citation:** PB 8.3
 
-Explains how the devas vanquished chaotic forces not with physical armor, but by matching the musical notes and frequencies of the Sāmans.
+On the power given to the Sāman chants: when the gods and the asuras were fighting over the worlds, Prajāpati gave the gods a sāman, the Kāleya, and with it they drove the asuras out.
 
-> देवा वै सामभिः सर्वांल्लभन्त ।
-> तस्मात् सामगानं परमं साधनमुच्यते ॥
-> “devā vai sāmabhiḥ sarvāṃllabhanta |
-tasmāt sāmagānaṃ paramaṃ sādhanamucyate ||” — PB 6.1.2
+> देवाश्च वा असुराश्चैषु लोकेष्वस्पर्धन्त ।
+> ते देवाः प्रजापतिमुपाधावन् । तेभ्य एतत्साम प्रायच्छत् ॥
+> “devāś ca vā asurāś caiṣu lokeṣv aspardhanta |
+te devāḥ prajāpatim upādhāvan | tebhya etat sāma prāyacchat ||” — PB 8.3
 
 ###### Vrātyastoma (Readmission Rite)
 
 **Citation:** PB 17.1-4
 
-The remarkable ritual for readmitting Vrātyas (those who had fallen outside the Vedic fold) back into society. One of the earliest concepts of social reintegration and redemption in world literature.
+The rite for admitting Vrātyas, people living outside the Vedic ritual order, or taking them back into it.
 
-> व्रात्यस्तोमेन वै देवा व्रात्यानभ्यवर्तयन् ।
-> ते पुनर्वेदमविशन् ॥
-> “vrātyastomena vai devā vrātyān abhyavartayan |
-te punar vedam aviśan ||” — PB 17.1.2
+> हीना वा एते हीयन्ते ये व्रात्यां प्रवसन्ति । …
+> षोडशो वा एतत्स्तोमः समाप्तुमर्हति ॥
+> “hīnā vā ete hīyante ye vrātyāṃ pravasanti | …
+ṣoḍaśo vā etat stomaḥ samāptum arhati ||” — PB 17.1.2
 
 ###### Adbhuta (Ominous Portents)
 
-**Citation:** ŚB 5.1-5
+**Citation:** ṢB 6 (book 5 in some editions)
 
-The Ṣaḍviṃśa Brāhmaṇa's fascinating final section (Adbhuta Brāhmaṇa) cataloging earthquakes, eclipses, unusual animal behavior, and dreams as cosmic signals, with prescribed Śānti rituals to avert calamity.
+The final section of the Ṣaḍviṃśa Brāhmaṇa (Adbhuta Brāhmaṇa) lists earthquakes, meteors, strange happenings and dreams as signs, with the Śānti rites to be performed for each.
 
-> अथ यदद्भुतानि प्रादुर्भवन्ति ।
-> तेषां शान्तिं कुर्वीत ॥
-> “atha yad adbhutāni prādurbhavanti |
-teṣāṃ śāntiṃ kurvīta ||” — ŚB 5.1
+> अथातोऽद्भुतानां कर्मणां शान्तिं व्याख्यास्यामः ॥
+> “athāto 'dbhutānāṃ karmaṇāṃ śāntiṃ vyākhyāsyāmaḥ ||” — ṢB 6.1.1
 
-###### Origin of the Seven Musical Notes
+###### Origin of the Sāman Chant
 
-**Citation:** JB 1.1.1
+**Citation:** JB 1.321
 
-The Jaiminīya Brāhmaṇa's account of how the seven musical notes (saptasvara) emerged from the cosmic sacrifice, linking the Indian musical octave to Vedic ritual cosmology.
+The Jaiminīya Brāhmaṇa says Prajāpati created the sacrifice and gave it to the gods, the morning pressing with the Gāyatra chant and the later two with sāmans. Later works such as the Nāradīya Śikṣā name the seven notes of the chant and match them with the notes of secular music.
 
-> प्रजापतिर्यज्ञमसृजत ।
-> तस्माद्वाक्सृष्टा सामाभवत् ।
-> सामगानात् सप्तस्वराः प्रादुर्भवन् ॥
-> “prajāpatir yajñam asṛjata |
-tasmād vāk sṛṣṭā sāmābhavat |
-sāmagānāt saptasvarāḥ prādurbhavan ||” — JB 1.1.1
+> प्रजापतिर्यज्ञमसृजत । तं देवेभ्यः प्रायच्छत् ।
+> गायत्रेणैव प्रातस्सवनं प्रायच्छत् ।
+> सामभिर्माध्यंदिनं सवनं तृतीयसवनं च ॥
+> “prajāpatir yajñam asṛjata | taṃ devebhyaḥ prāyacchat |
+gāyatreṇaiva prātassavanaṃ prāyacchat |
+sāmabhir mādhyaṃdinaṃ savanaṃ tṛtīyasavanaṃ ca ||” — JB 1.321
 
 ##### Āraṇyakas
 
 ###### Chāndogya Āraṇyaka — छान्दोग्य आरण्यक
 
-**Status:** Fully Extant · **Role:** Udgātṛ (Forest Meditator) · **Structure:** Forms initial part of Chandogya Upanishad
+**Status:** Within the Chāndogya Upaniṣad · **Role:** Udgātṛ (Forest Meditator) · **Structure:** Forms initial part of Chandogya Upanishad
 
-Details meditation on the sacred chant Om (Pranava) and links the musical pitch of Sāman singing to the planetary cycles and seasonal winds.
+Not a separate book. The opening of the Chandogya Upanishad teaches meditation on Om (Pranava) and links the parts of the Sāman chant with the seasons, the rain and the worlds.
 
 ###### Talavakāra Āraṇyaka (Jaiminīya Upaniṣad Brāhmaṇa) — तलवकार आरण्यक (जैमिनीय उपनिषद ब्राह्मण)
 
 **Status:** Fully Extant · **Role:** Udgātṛ (Forest Meditator) · **Structure:** 4 Chapters
 
-Discusses the correspondences of speech, vital breath, and sound. It transitions directly into the famous Kena Upanishad.
+Discusses the links between speech, breath, chant and the world. The famous Kena Upanishad is part of its fourth chapter.
 
 ##### Āraṇyaka teachings
 
 ###### Om as Immortal Sound
 
-**Citation:** TA 1.1 (JUB)
+**Citation:** JUB 1.1
 
-Meditation on Om as the source of all human speech and the immortal essence of cosmic energy.
+Prajāpati drew out the essence of the three Vedas, but there was one syllable whose essence he could not take: Om. It became speech itself.
 
-> ओमित्येतदक्षरमुद्गीथमुपासीत ।
-> तस्योपव्याख्यानं सर्वं हि वाङ् मयम् ॥
-> “omityetadakṣaramudgīthamupāsīta |
-tasyopavyākhyānaṃ sarvaṃ hi vāṅ mayam ||” — TA 1.1.1
+> अथैकस्यैवाक्षरस्य रसं नाशक्नोदादातुमोमित्येतस्यैव ।
+> सेयं वागभवत् । ओमेव नामैषा ॥
+> “athaikasyaivākṣarasya rasaṃ nāśaknod ādātum om ity etasyaiva |
+seyaṃ vāg abhavat | om eva nāmaiṣā ||” — JUB 1.1
 
 ##### Upaniṣads of this Veda
 
@@ -662,9 +658,9 @@ The standard, most popular, and fully preserved recension of the Atharvaveda, co
 
 ###### Paippalāda Saṃhitā — पैप्पलाद संहिता
 
-**Status:** Fully Extant / Recently Restored · **Structure:** 20 Kāṇḍas, different order and additional hymns · **Region:** Odisha and parts of Kashmir
+**Status:** Fully Extant (from manuscripts) · **Structure:** 20 Kāṇḍas, different order and additional hymns · **Region:** Odisha and parts of Kashmir
 
-An older recension containing different arrangements and additional hymns. It was rediscovered in Kashmir and is actively preserved in Odisha.
+A recension many scholars consider older, with a different arrangement and additional hymns. A manuscript came to light in Kashmir, and the tradition is still kept up in Odisha.
 
 ##### Core teachings
 
@@ -672,12 +668,12 @@ An older recension containing different arrangements and additional hymns. It wa
 
 **Citation:** AV 12.1
 
-A magnificent 63-verse hymn to Mother Earth, celebrated as the world's earliest anthem of ecological consciousness and harmony between humans and nature.
+A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.
 
-> शिला भूमिरश्मा पांसुः सा भूमिः संधृता मयू ।
-> तस्यै  हिरण्यवक्षसे पृथिव्या अकरं नमः ॥
+> शिला भूमिरश्मा पांसुः सा भूमिः संधृता धृता ।
+> तस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥
 > माता भूमिः पुत्रो अहं पृथिव्याः ॥
-> “śilā bhūmi raśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā mayū |
+> “śilā bhūmir aśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā dhṛtā |
 tasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||
 mātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||” — AV 12.1.26 / 12.1.12
 
@@ -696,7 +692,7 @@ yo bhūtaḥ sarvasyeśvaro yasmin sarvaṃ pratiṣṭhitam ||” — AV 11.4.1
 
 **Citation:** AV 19.53-54
 
-A profound philosophical hymn that personifies Time (Kāla) as the primordial horse, the generator of heaven and earth, and the supreme ruler of all.
+A philosophical hymn that pictures Time (Kāla) as a horse with seven reins, the maker of heaven and earth and the ruler of all.
 
 > कालो अश्वो वहति सप्तरश्मिः सहस्राक्षो अजरो भूरिरेताः ।
 > तमारोहन्ति कवयो विपश्चितस्तस्य चक्रा भुवनानि विश्वा ॥
@@ -717,36 +713,32 @@ The only surviving Brāhmaṇa of the Atharvaveda. Focuses on the role of the su
 
 **Citation:** GB 1.1.38
 
-Exalts the Gayatri mantra as the absolute source from which the four Vedas emerged, framing it as the starting point of wisdom.
+Praises the Gayatri mantra as the mother of the Vedas. The Gopatha Brāhmaṇa treats it as the verse from which sacred learning begins.
 
-> ओङ्कारं पृच्छामः कोऽयं धातुः किं प्रातिपदिकं किमक्षरम् ।
-> तस्माद् गायत्री वेदानां माता संबभूव ॥
-> “oṅkāraṃ pṛcchāmaḥ ko'yaṃ dhātuḥ kiṃ prātipadikaṃ kimakṣaram |
-tasmād gāyatrī vedānāṃ mātā saṃbabhūva ||” — GB 1.1.38
+> अनन्तां श्रियमश्नुते य एवं वेद ।
+> यश्चैवं विद्वानेवमेतां वेदानां मातरं सावित्रीं संपदमुपनिषदमुपास्त इति ब्राह्मणम् ॥
+> “anantāṃ śriyam aśnute ya evaṃ veda |
+yaś caivaṃ vidvān evam etāṃ vedānāṃ mātaraṃ sāvitrīṃ saṃpadam upaniṣadam upāsta iti brāhmaṇam ||” — GB 1.1.38
 
 ###### The Brahman Priest's Vigil
 
-**Citation:** GB 1.2.1-18
+**Citation:** GB 1.3.2
 
 Explains the unique role of the Brahman priest — the silent fourth officiant who oversees the entire sacrifice without performing any active role, but who corrects errors through mental mantras.
 
-> ब्रह्मा वाव यज्ञस्य दक्षिणतो निषीदति ।
-> स मनसा यज्ञमभिरक्षति ॥
-> “brahmā vāva yajñasya dakṣiṇato niṣīdati |
-sa manasā yajñam abhirakṣati ||” — GB 1.2.1
+> मनसैव ब्रह्मा यज्ञस्यान्यतरं पक्षं संस्करोति ॥
+> “manasaiva brahmā yajñasyānyataraṃ pakṣaṃ saṃskaroti ||” — GB 1.3.2
 
 ###### Praṇava (Om) as Seed of Creation
 
-**Citation:** GB 1.1.1-25
+**Citation:** GB 1.1.16-22
 
-The Gopatha Brāhmaṇa's teaching that the syllable Om preceded all creation and is the acoustic seed from which the four Vedas, all speech, and the entire cosmos emanated.
+The Gopatha Brāhmaṇa tells how Brahmā, newly created, wondered by which single syllable he could know all the worlds, gods and Vedas. He lived in restraint and saw the syllable Om, and through its parts he came to know them all.
 
-> ओमित्येतदक्षरमिदं सर्वम् ।
-> तस्माद्ओमिति ब्राह्मणः प्रवक्ष्यन्नाह ।
-> ओमित्याश्रावयति ॥
-> “om ity etad akṣaram idaṃ sarvam |
-tasmād om iti brāhmaṇaḥ pravakṣyann āha |
-om ity āśrāvayati ||” — GB 1.1.1
+> स ब्रह्मचर्यमचरत् ।
+> स ओमित्येतदक्षरमपश्यत् ॥
+> “sa brahmacaryam acarat |
+sa om ity etad akṣaram apaśyat ||” — GB 1.1.16
 
 ##### Āraṇyakas
 
@@ -754,7 +746,7 @@ om ity āśrāvayati ||” — GB 1.1.1
 
 **Status:** No Surviving Text · **Structure:** N/A
 
-The Atharvaveda has no surviving independent Āraṇyaka text. Its transition from ritual directly to philosophy is preserved in the Gopatha Brāhmaṇa.
+The Atharvaveda has no surviving independent Āraṇyaka text. Some reflection of that kind is found in the Gopatha Brāhmaṇa.
 
 ##### Āraṇyaka teachings
 
@@ -762,12 +754,12 @@ The Atharvaveda has no surviving independent Āraṇyaka text. Its transition fr
 
 **Citation:** AV Tradition
 
-In the absence of an Aranyaka, the Atharvaveda emphasizes that physical actions are merely preparation for inner wisdom (Tapas).
+The Atharvaveda has no Āraṇyaka, but its Muṇḍaka Upaniṣad ranks knowledge above ritual and gives austerity (Tapas) a place in creation. The verse below is from it.
 
 > तपसा चीयते ब्रह्म ततोऽन्नमभिजायते ।
 > अन्नात् प्राणो मनः सत्यं लोकाः कर्मसु चामृतम् ॥
 > “tapasā cīyate brahma tato'nnamabhijāyate |
-annāt prāṇo mana's satyaṃ lokāḥ karmasu cāmṛtam ||” — Mundaka 1.1.8
+annāt prāṇo manaḥ satyaṃ lokāḥ karmasu cāmṛtam ||” — Muṇḍaka 1.1.8
 
 ##### Upaniṣads of this Veda
 
@@ -787,20 +779,20 @@ Shortest major Upanishad; maps out the four states of consciousness (waking, dre
 
 **Status:** Fully Extant · **Role:** Brahman (Vedānta Sage) · **Structure:** 6 Questions
 
-Six seekers ask Sage Pippalāda six fundamental questions about the source of creation, life-force (Prana), waking, dreaming, and the nature of consciousness.
+Six seekers ask Sage Pippalāda six questions about the source of creatures, the powers that hold up the body, breath, sleep and dream, meditation on Om, and the person of sixteen parts.
 
 ##### Upaniṣad teachings
 
 ###### Ayam Ātmā Brahma
 
-**Citation:** Māṇḍūkya Upaniṣad 1.2
+**Citation:** Māṇḍūkya Upaniṣad 2
 
 This Self is Brahman. Declares that the individual soul residing in all beings is identical to the infinite Brahman.
 
 > सर्वं ह्येतद् ब्रह्म अयमात्मा ब्रह्म ।
 > सोऽयमात्मा चतुष्पात् ॥
 > “sarvaṃ hyetad brahma ayamātmā brahma |
-so'yamātmā catuṣpāt ||” — MU 1.2
+so'yamātmā catuṣpāt ||” — MU 2
 
 ---
 
@@ -856,98 +848,99 @@ The system operates around the balance of the Tridoṣas (biological humors) and
 
 #### Dhanurveda — धनुर्वेद
 
-**Veda Pair:** Yajurveda · **Texts:** Vasiṣṭha Dhanurveda-saṃhitā, Agni Purāṇa (Warfare sections)
+**Veda Pair:** Yajurveda
 
-> चतुष्पादं धनुर्वेदं प्रवक्ष्याम्यनुपूर्वशः ।
-> यस्य ज्ञानेन देवेन्द्रो विजयं समवाप्तवान् ॥
-> *catuṣpādaṃ dhanurvedaṃ pravakṣyāmyanupūrvaśaḥ | yasya jñānena devendro vijayaṃ samavāptavān ||*
-> “I shall now systematically expound the four-footed Dhanurveda, the supreme science through whose knowledge even the lord of heaven obtained victory.” — Vasiṣṭha Dhanurveda-saṃhitā · 1.1
+> चतुष्पादं धनुर्वेदं वदे पञ्चविधं द्विज ।
+> रथनागाश्वपत्तीनां योधांश्चाश्रित्य कीर्तितम् ॥
+> *catuṣpādaṃ dhanurvedaṃ vade pañcavidhaṃ dvija | rathanāgāśvapattīnāṃ yodhāṃś cāśritya kīrtitam ||*
+> “I shall tell you of the four-footed Dhanurveda, which is of five kinds. It is taught with regard to the warriors on chariots, elephants and horses, on foot, and wrestlers.” — Agni Purāṇa 249.1 (counted 248.1 in some editions)
 
-Dhanurveda, the Upaveda of the Yajurveda, is the ancient Indian science of warfare, combat, and martial strategy. The name literally means "knowledge of the bow," highlighting the primary status that archery held in early Indian military discipline.
+Dhanurveda means knowledge of the bow, and stands for all fighting arts.
 
-It encompasses the study of various weapons, physical conditioning, chariot and cavalry maneuvering, and complex army formations (Vyūha). Crucially, Dhanurveda is grounded in Yuddha-dharma—the moral code of war—which dictates that combat must be fought with honor, prohibiting the targeting of unarmed soldiers, surrendering foes, or using cruel and deceitful methods.
+The Agni Purāṇa sorts weapons by a simple question: does it leave the hand?
 
 ##### Branches
 
-- **Mukta:** Thrown weapons, such as arrows, spears, and discuss/disks.
+- **Thrown by a device:** Yantra-mukta: arrows from the bow, stones from the sling.
 
-- **Amukta:** Unthrown weapons, including swords, maces, shields, and daggers.
+- **Thrown by hand:** Pāṇi-mukta: stones, spears and the like.
 
-- **Muktāmukta:** Weapons that can be thrown or held close, such as javelins and tridents.
+- **Thrown and drawn back:** Mukta-sandhārita: a weapon on a line or one that is recovered.
 
-- **Yantramukta:** Mechanical projectile devices, slings, and siege weaponry.
+- **Never thrown:** Amukta: sword and club, held in the hand.
 
-- **Bāhu-yuddha:** Unarmed close combat, wrestling, and pressure-point striking.
+- **No weapon at all:** Bāhu-yuddha: wrestling with bare arms.
 
 ##### Concepts
 
-- **Yuddha-dharma (Chivalry & Ethics) (युद्धधर्म):** The ethical code governing combat: protecting non-combatants, banning poisoned weapons, and ensuring fair matchups.
+- **Stance (स्थान):** Ālīḍha: right knee bent, left leg stretched back or away. Pratyālīḍha is the mirror image. Many figures of gods stand like this.
 
-- **Dhanurvidyā (Sacred Archery) (धनुर्विद्या):** The discipline of archery, treated not just as a physical skill but as a deep meditative practice.
+- **Formation (व्यूह):** The shape of an army: staff, cart, bird, sea-beast, needle, lotus.
 
-- **Marmasthāna (Vital Points) (मर्मस्थान):** The study of 107 vital energy spots on the body used for self-defense and martial healing.
+- **Rules of battle (युद्धधर्म):** No strike against someone unarmed, asleep, wounded or asking for mercy. An ideal, and often broken.
 
 #### Gāndharvaveda — गान्धर्ववेद
 
-**Veda Pair:** Sāmaveda · **Texts:** Nāṭya-śāstra of Bharata Muni, Saṅgīta-ratnākara · **Focus:** Aesthetics, classical music, dance, dramaturgy, and theater
+**Veda Pair:** Sāmaveda · **Texts:** Nāṭyaśāstra, Bṛhaddeśī, Saṅgīta-ratnākara
 
-> गीतं वाद्यं च नृत्यं च त्रयं सङ्गीतमुच्यते ।
-> मार्गदेशीविभागेन तद् द्वेधा परिकीर्तितम् ॥
-> *gītaṃ vādyaṃ ca nṛtyaṃ ca trayaṃ saṅgītamucyate | mārgadeśīvibhāgena tad dvedhā parikīrtitam ||*
-> “Vocal music, instrumental music, and dance are together called Saṅgīta. It is classified into two paths: Mārga (classical/sacred) and Deśī (regional/folk).” — Saṅgīta-ratnākara · 1.1.21
+> गीतं वाद्यं तथा नृत्तं त्रयं सङ्गीतमुच्यते ।
+> *gītaṃ vādyaṃ tathā nṛttaṃ trayaṃ saṅgītam ucyate |*
+> “Song, instrumental music and dance, these three together are called saṅgīta.” — Saṅgīta-ratnākara 1.1.21
 
-Gāndharvaveda, the Upaveda of the Sāmaveda, is the comprehensive study of music, dance, theater, and aesthetics. Rooted in the melodic chants of the Sāman priests, it views the arts not merely as entertainment, but as a path to spiritual absorption and liberation (Mokṣa).
+The Gandharvas are the musicians of heaven. The science of music is named after them.
 
-The foundational authority, Bharata Muni's Nāṭya-śāstra, systematizes the rules of performance, defining the revolutionary Rasa theory. According to this theory, art succeeds when it evokes a refined, universal emotional state (Rasa) in the spectator, shifting them from temporary personal emotions into pure, transcendent experience.
+There is no old book called Gāndharvaveda. What we know comes from the Nāṭyaśāstra and its successors.
 
 ##### Branches
 
-- **Saṅgīta (Vocal Music):** The science of voice production, melodic cycles (Rāgas), and vocal techniques.
+- **Song (gīta):** The voice comes first. The other two follow it.
 
-- **Vādya (Instrumental Music):** The study of musical instruments divided into stringed, wind, percussion, and solid categories.
+- **Playing (vādya):** Four kinds of instrument: with strings, with skin, with breath, and solid ones like cymbals.
 
-- **Nṛtya & Nṛtta (Dance):** Expressive and pure physical dance, using complex footwork and mudras (hand gestures).
+- **Dance (nṛtta, nṛtya):** Pure movement to the beat, or movement that tells a story.
 
-- **Nāṭya (Dramaturgy):** The art of theatrical production, stagecraft, scriptwriting, and performance.
+- **Theatre (nāṭya):** Where all of this comes together.
 
 ##### Concepts
 
-- **Rasa Theory (Aesthetics) (रस):** The eight (later nine) fundamental emotional responses evoked in the audience through artistic expression.
+- **The finest step (श्रुति):** The smallest difference in pitch that an ear can catch. An octave has twenty-two of them by the old count.
 
-- **Saptasvara (Seven Notes) (सप्तस्वर):** The seven primary musical notes: Sa, Ri, Ga, Ma, Pa, Dha, and Ni, representing cosmic vibrations.
+- **Melody with a character (राग):** Not a scale and not a song, but a mood with rules: which notes, how to climb, where to linger.
 
-- **Tāla (Rhythmic Cycles) (ताल):** The structural time cycles and rhythmic beats that organize musical and dance performances.
+- **Cycle of beats (ताल):** Time that turns in a circle. When everybody meets on the first beat, the hall nods along.
 
 #### Sthāpatyaveda — स्थापत्यवेद
 
-**Veda Pair:** Ṛgveda · **Texts:** Mānasāra, Mayamatam, Samarāṅगाणा-sūtradhāra · **Focus:** Architecture, sacred geometry, town planning, and sculpture
+**Veda Pair:** Atharvaveda (the lists differ) · **Texts:** Mayamata, Mānasāra, Samarāṅgaṇa-sūtradhāra
 
-> प्रासाद-शयन-यानानि मञ्चकादि यथाविधि ।
-> वास्तुसंज्ञं गृहं तत्र वसतां सुखदायकम् ॥
-> *prāsāda-śayana-yānāni mañcakādi yathāvidhi | vāstusaṃjñaṃ gṛhaṃ tatra vasatāṃ sukhadāyakam ||*
-> “Temples, beds, vehicles, and thrones must be built in accordance with the sacred science. A home constructed according to Vāstu rules brings peace and happiness to those who dwell within.” — Mayamatam · 1.2
+> अमर्त्याश्चैव मर्त्याश्च यत्र यत्र वसन्ति हि ।
+> तद्वस्त्विति मतं तज्ज्ञैस्तद्भेदं च वदाम्यहम् ॥
+> *amartyāś caiva martyāś ca yatra yatra vasanti hi | tad vastv iti mataṃ tajjñais tadbhedaṃ ca vadāmy aham ||*
+> “Wherever immortals and mortals dwell, that the experts call vastu, a dwelling place. I shall tell of its kinds.” — Mayamata 2.1
 
-Sthāpatyaveda, the Upaveda of the Ṛgveda, is the science of architecture, engineering, civil planning, and iconography. It bridges physical utility with cosmic alignment, ensuring that human structures exist in harmony with natural currents and forces.
+Sthapati is the master builder. Sthāpatya is his art.
 
-Central to this discipline is the Vāstu-puruṣa-maṇḍala—a grid diagram that represents the cosmic being bound to the earth. Houses, temples, and entire cities are laid out according to these grids, assigning specific rooms or public areas to elements (like water, fire, and wind) based on their cardinal directions to promote health and prosperity.
+It includes everything from testing the soil to opening the eyes of the finished figure.
 
 ##### Branches
 
-- **Vāstu-śāstra:** The design and alignment of houses, palaces, public buildings, and civil works.
+- **Choosing the site:** Smell, colour, water and firmness of the soil.
 
-- **Śilpa-śāstra:** Iconography, proportions of divine statues, and the art of rock sculpture.
+- **House and town:** Rooms, courtyards, streets, wells and gates.
 
-- **Citrakalā:** Traditional painting, murals, and visual rendering on walls and canvases.
+- **Temple:** From the ground plan to the pot on the spire.
 
-- **Bhūmi-lakṣaṇa:** Soil testing, site selection, topography, and hydrological surveying.
+- **Figures:** Measures, posture, hands and ornaments of the gods.
+
+- **Painting:** Plaster, colours and lines on the wall.
 
 ##### Concepts
 
-- **Vāstu-puruṣa-maṇḍala (वास्तुपुरुषमण्डल):** The sacred grid plan representing the cosmic man, used to determine the energetic layout of buildings.
+- **Dwelling place (वास्तु):** Everything in which someone lives: ground, building, vehicle and even seat.
 
-- **Ṣaḍāṅga (Six Proportions) (षडङ्ग):** The six mathematical ratios used to ensure structural strength, aesthetic balance, and cosmic alignment.
+- **Measure (ताल):** The length of the face, usually divided into twelve finger-breadths. From it the whole body is calculated.
 
-- **Sūtradhāra (Master Architect) (सूत्रधार):** The lead architect and engineer who holds the direct string of measurements and directs construction.
+- **Holder of the cord (सूत्रधार):** The master builder. In the theatre the director bears the same name, for he too holds the threads.
 
 ---
 
@@ -962,182 +955,186 @@ The auxiliary disciplines that make the Veda intelligible — phonetics, ritual,
 
 #### Śikṣā — शिक्षा
 
-**Limb:** Mouth (मुखम्) · **Metaphor:** The organ of pronunciation and articulation · **Authority Text:** Pāṇinīya Śikṣā, Yājñavalkya Śikṣā · **Key Author:** Pāṇini, Yājñavalkya
+**Limb:** The nose (घ्राणम्) · **Metaphor:** Sound and breath · **Authority Text:** Pāṇinīya Śikṣā, Yājñavalkya Śikṣā and others · **Key Author:** Teachers of the Vedic schools
 
 > व्याघ्री यथा हरेत्पुत्रान्दंष्ट्राभ्यां न च पीडयेत् ।
 > भीता पतनभेदाभ्यां तद्वद्वर्णान्प्रयोजयेत् ॥
 > *vyāghrī yathā haret putrān daṃṣṭrābhyāṃ na ca pīḍayet | bhītā patana-bhedābhyāṃ tadvad varṇān prayojayet ||*
-> “Just as a tigress carries her cubs in her mouth, holding them firmly with her teeth but never biting or hurting them, and ever fearful of dropping them, so should a chanter articulate every single syllable of the Veda — neither holding too tightly nor letting go too loosely.” — Pāṇinīya Śikṣā · 25
+> “As a tigress carries her cubs between her teeth without hurting them, afraid both of dropping and of biting them, so should one handle the sounds.” — Pāṇinīya Śikṣā 25
 
-Śikṣā is the science of vocal pronunciation and phonetics. It is described as the "mouth" of the Veda because the Vedic hymns are meant to be heard and recited, not silently read. Precision in accentuation is considered crucial; a single mispronounced vowel or shifted accent could alter the entire meaning of a mantra and ruin the efficacy of a ritual.
+Śikṣā is the science of pronunciation: sound, pitch, length and flow.
 
-Historically, Śikṣā texts created the most rigorous phonetic classifications of any ancient civilization. They mapped the exact places of articulation in the vocal tract and the types of effort required to produce consonants and vowels. This rigid preservation is the sole reason why the Vedas have survived in their original acoustic form for over three millennia without any dialectal drift.
+To protect the text, the schools invented patterns in which words are recited forwards and backwards. A mistake shows itself.
 
 ##### Subdivisions
 
-- **Varna (Letters):** The study of individual sounds, categorized into vowels (svara) and consonants (vyañjana).
+- **Sound (varṇa):** Which sound is it? k and kh are not the same.
 
-- **Svara (Accents):** The three Vedic accents: Udātta (high-pitched), Anudātta (low-pitched), and Svarita (circumflex).
+- **Pitch (svara):** High, low or falling: the voice moves up and down.
 
-- **Mātrā (Quantity):** The duration of a sound, measured in Kalās or moments: short (hrasva), long (dīrgha), or prolated (pluta).
+- **Length (mātrā):** Short, long or drawn out: one, two or three beats.
 
-- **Bala (Articulation):** The force or effort of pronunciation, divided into internal and external articulatory efforts.
+- **Force (bala):** How firmly does the tongue touch?
 
-- **Sāma (Recitation):** The melody, rhythm, and uniformity of continuous chanting.
+- **Evenness (sāma):** Neither too fast nor too slow, and not in a sing-song.
 
-- **Santāna (Sandhi):** The phonetic rules governing the combination of words and syllables in continuous speech.
+- **Flow (santāna):** How do words join when they are spoken together?
 
 ##### Key Concepts
 
-- **Sthāna (Articulation Points) (स्थान):** The eight places where sounds are formed in the mouth and throat (Kanṭha, Tālu, Mūrdhā, Danta, Oṣṭha, Nāsikā, Urash, and Jihvāmūla).
+- **Place (स्थान):** Where does the sound arise? In the throat, at the palate, at the teeth, at the lips. Say ka, ca, ṭa, ta, pa slowly, and feel it travel forward.
 
-- **Pratna (Effort) (प्रयत्न):** The muscular effort required for articulation: internal (ābhyantara) like contact, and external (bāhya) like aspiration.
+- **Effort (प्रयत्न):** Does the tongue touch, or only come close? Does breath come with it?
 
-- **Uccāraṇa (Recitation Rules) (उच्चारण):** Prescriptions for avoiding defects in chanting, such as reciting too fast, murmuring, or swallowing syllables.
+- **Bad reciters (पाठकाधम):** The Pāṇinīya Śikṣā lists six of them: the one who sings it, the one who hurries, the one who nods his head, the one who reads from a page, the one who does not know the meaning, and the one with a weak voice.
 
 #### Kalpa — कल्प
 
-**Limb:** Arms (हस्तौ) · **Metaphor:** The organ of action and execution · **Authority Text:** Kalpasūtras (Śrauta, Gṛhya, Dharma, Śulba) · **Key Author:** Baudhāyana, Āpastamba, Āśvalāyana
+**Limb:** The hands (हस्तौ) · **Metaphor:** They do what has been said · **Authority Text:** The Kalpa-sūtras of the different schools · **Key Author:** Baudhāyana, Āpastamba, Āśvalāyana and others
 
-> दीर्घचतुरस्रस्याक्ष्णया रज्जुः पार्श्वमानी तिर्यङ्मानी च यत्पृथग्भूते कुरुतस्तदुभयं करोतीति ॥
-> *dīrghacaturasrasyākṣṇayā rajjuḥ pārśvamānī tiryaṅmānī ca yat pṛthagbhūte kurutastadubhayaṃ karotīti ||*
-> “The diagonal rope of a rectangle produces both areas which the flank (long) side and the horizontal (short) side produce separately. (This is the earliest known formulation of what later became known as the Pythagorean theorem).” — Baudhāyana Śulba-sūtra · 1.48
+> इष एकपद्यूर्जे द्विपदी रायस्पोषाय त्रिपदी मायोभव्याय चतुष्पदी
+> प्रजाभ्यः पञ्चपद्यृतुभ्यः षट्पदी सखा सप्तपदी भव ॥
+> *iṣa ekapady ūrje dvipadī rāyaspoṣāya tripadī māyobhavyāya catuṣpadī prajābhyaḥ pañcapady ṛtubhyaḥ ṣaṭpadī sakhā saptapadī bhava ||*
+> “For food take one step, for strength two, for prosperity three, for well-being four, for children five, for the seasons six. With the seventh step be my friend.” — Āśvalāyana Gṛhya-sūtra 1.7.19
 
-Kalpa is the science of ritual application and conducts. It represents the "arms" of the Veda because it translates abstract Vedic sound into physical, structured action. It is written in the form of Sūtras (dense, aphoristic guidelines) that cover every aspect of a person's ritual, family, and civic duties.
+Kalpa consists of handbooks in short rules. They begin with the great fire rites and end with everyday life.
 
-The Kalpasūtras are categorized into four distinct layers. Among these, the Śulba-sūtras are of particular historical interest to science as they contain the oldest manuals for geometric construction of fire altars, embodying advanced mathematical principles (such as early formulations of the Pythagorean theorem) centuries before Greek geometry arose.
+Among them are also the oldest Indian books on geometry, because an altar has to be measured.
 
 ##### Subdivisions
 
-- **Śrauta-sūtra:** Prescribes instructions for the grand, public sacrifices (Yajñas) involving the three sacred fires and multiple priests.
+- **Śrauta-sūtra:** The great public rites with three fires and many priests.
 
-- **Gṛhya-sūtra:** Details domestic rituals and life-cycle ceremonies (Saṃskāras) such as birth, marriage, initiation (Upanayana), and funerals.
+- **Gṛhya-sūtra:** The rites at home: birth, naming, first food, schooling, wedding, death.
 
-- **Dharma-sūtra:** Exposes code of ethics, social conduct, law codes, and duties (Dharma) of individuals at various life stages.
+- **Dharma-sūtra:** How to live with others: duties, livelihood, inheritance, the king.
 
-- **Śulba-sūtra:** The mathematical manuals prescribing geometry for designing, aligning, and building fire altars.
+- **Śulba-sūtra:** Rope and pegs: how to lay out an altar exactly.
 
 ##### Key Concepts
 
-- **Saṃskāra (Sacraments) (संस्कार):** The purificatory rites (usually 16) that mark transition phases of a human life from conception to cremation.
+- **Rite of passage (संस्कार):** A rite that marks a new stage in life. The word also means to polish or refine.
 
-- **Yajña (Sacrifice) (यज्ञ):** Ritual offerings made into the fire to cosmic deities, serving as an expression of gratitude and maintaining cosmic order (Ṛta).
+- **Offering (यज्ञ):** Something is given into the fire, and with it goes the wish that the world may stay in order.
 
-- **Vāstu (Sacred Space) (वास्तु):** Principles of layout and alignment of the sacrificial arena and altars to cosmic directions.
+- **Seven steps (सप्तपदी):** The heart of the wedding rite: seven steps together, and at the end there is friendship.
 
 #### Vyākaraṇa — व्याकरण
 
-**Limb:** Face/Mouth (मुखं व्याकरणं स्मृतम्) · **Metaphor:** The organ of formal speech and semantic structure · **Authority Text:** Aṣṭādhyāyī, Mahābhāṣya · **Key Author:** Pāṇini, Patañjali, Kātyāyana
+**Limb:** The mouth (मुखम्) · **Metaphor:** Without it the Veda cannot speak · **Authority Text:** Aṣṭādhyāyī and Mahābhāṣya · **Key Author:** Pāṇini, Kātyāyana, Patañjali
 
-> नृत्तावसाने नटराजराजो ननाद ढक्कां नवपञ्चवारम् ।
-> उद्धर्तुकामः सनकादिसिद्धान्नेतद्विमर्शे शिवसूत्रजालम् ॥
-> *nṛttāvasāne naṭarājarājo nanāda ḍhakkāṃ navapañcavāram | uddhartukāmaḥ sanakādisiddhān netadvimarśe śivasūtrajālam ||*
-> “At the end of his cosmic dance, Śiva, the King of Dancers, sounded his drum fourteen times, desiring to uplift the sages Sanaka and others. Thus emerged the Shiva Sutras (fourteen sets of phonemes), serving as the foundational catalog of Sanskrit sounds for Panini.” — Nandikeśvara Kāśikā · 1
+> यथा घटेन कार्यं करिष्यन् कुम्भकारकुलं गत्वाह कुरु घटं कार्यमनेन करिष्यामीति ।
+> न तावच्छब्दान् प्रयोक्ष्यमाणो वैयाकरणकुलं गत्वाह कुरु शब्दान् प्रयोक्ष्य इति ॥
+> *yathā ghaṭena kāryaṃ kariṣyan kumbhakārakulaṃ gatvāha kuru ghaṭaṃ kāryam anena kariṣyāmīti | na tāvac chabdān prayokṣyamāṇo vaiyākaraṇakulaṃ gatvāha kuru śabdān prayokṣya iti ||*
+> “Whoever needs a pot goes to the potter and says: “Make me a pot, I need one.” But nobody who wants to speak goes to the grammarian and says: “Make me some words, I want to use them!”” — Patañjali, Mahābhāṣya, Paspaśāhnika
 
-Vyākaraṇa is the grammar and linguistic analysis of Sanskrit. It is considered the "face" or "mouth" of the Veda because it clarifies the structural laws of speech. Pāṇini’s Aṣṭādhyāyī is the foundational text of this science, consisting of nearly 4,000 aphorisms (sūtras) that function like an algebraic algorithm or generative programming language to derive all classical and Vedic Sanskrit words from core roots and suffixes.
+Tradition calls grammar the mouth, and also the most important, of the six limbs.
 
-Grammarians within this tradition are revered as sages. The trio of Pāṇini, Kātyāyana, and Patañjali (known as the Munitraya) established a level of formal logic in language analysis that preceded modern generative linguistics by twenty-five centuries.
+Its great discovery: words are not a heap but grow from about two thousand roots by rules.
 
 ##### Subdivisions
 
-- **Dhātupāṭha (Verb Roots):** The list of approximately 2,000 verbal roots (dhātus) from which all nouns and verbs are derived.
+- **Sūtra-pāṭha:** The rules themselves, about four thousand of them.
 
-- **Gaṇapāṭha (Nominal Groups):** Groupings of nouns that share similar declensions or grammatical behaviors.
+- **Dhātu-pāṭha:** The list of roots, close to two thousand.
 
-- **Śivasūtra (Phoneme Inventory):** The fourteen verses that organize sounds in a way that allows Pāṇini's rules to refer to groups of sounds concisely.
+- **Gaṇa-pāṭha:** Lists of words that behave alike.
 
-- **Aṣṭādhyāyī (Core Rules):** The eight chapters of generative rules describing phonetic shifts, word compounding, and case terminations.
+- **Śiva-sūtras:** The sounds in fourteen groups, so that rules can name them briefly.
 
 ##### Key Concepts
 
-- **Prakṛti & Pratyaya (Base & Suffix) (प्रकृति-प्रत्यय):** The core linguistic methodology of splitting any word into its semantic root and its morphological suffix.
+- **Base and ending (प्रकृति-प्रत्यय):** What is the core of the word, and what has been added? This question opens nearly every Sanskrit word.
 
-- **Sandhi (Phonetic Junction) (सन्धि):** Rules governing how sounds merge or shift when they come in contact with each other at word boundaries.
+- **Joining sounds (सन्धि):** Where two sounds meet, they change: sūrya + udaya becomes sūryodaya.
 
-- **Kāraka (Case Relations) (कारक):** The semantic relation between the action (verb) and the participants (nouns) in a sentence, forming the basis of Sanskrit syntax.
+- **Who does what (कारक):** Doer, thing done, instrument, receiver, source, place. Six roles in every action.
 
 #### Nirukta — निरुक्त
 
-**Limb:** Ears (श्रोत्रम्) · **Metaphor:** The organ of hearing and semantic comprehension · **Authority Text:** Nirukta of Yāska · **Key Author:** Yāska
+**Limb:** The ear (श्रोत्रम्) · **Metaphor:** Hearing is not yet understanding · **Authority Text:** Nirukta, a commentary on the Nighaṇṭu · **Key Author:** Yāska
 
-> चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च ॥
-> *catvāri padajātāni nāmākhyāte copasarganipātāśca ||*
-> “There are four distinct classes of words: the nouns (nāma), the verbs (ākhyāta), the prepositions or prefixes (upasarga), and the particles or conjunctions (nipāta).” — Yāska · Nirukta · 1.1
+> स्थाणुरयं भारहारः किलाभूदधीत्य वेदं न विजानाति योऽर्थम् ।
+> योऽर्थज्ञ इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा ॥
+> *sthāṇur ayaṃ bhārahāraḥ kilābhūd adhītya vedaṃ na vijānāti yo ’rtham | yo ’rthajña it sakalaṃ bhadram aśnute nākam eti jñānavidhūtapāpmā ||*
+> “A post that carries a load is the one who has learnt the Veda and does not know its meaning. Whoever knows the meaning attains all that is good and, cleansed by knowledge, reaches heaven.” — Quoted in Nirukta 1.18
 
-Nirukta is the science of etymology and semantics. It represents the "ears" of the Veda because it is concerned with understanding the meaning of what is heard. It was written by the sage Yāska as a systematic commentary on the Nighaṇṭu — a glossary of rare, archaic, and difficult Vedic words.
+Grammar asks how a word is built. Nirukta asks what it says.
 
-Yāska's primary thesis was that all nouns are ultimately derived from verbal roots (dhātus). This semantic principle was a massive leap forward in lexicography, allowing interpreters to extract the deep inner meanings of Vedic hymns rather than relying on literal, superficial interpretations.
+Yāska works like a detective: he collects places where a word occurs, hears what others think of it, and then decides. Sometimes he leaves several answers standing.
 
 ##### Subdivisions
 
-- **Naighanṭuka Kānḍa:** The collection of synonymous words grouped together to clarify semantic fields.
+- **Naighaṇṭuka:** Lists of synonyms: twenty-one words for earth, fifteen for gold.
 
-- **Naigama Kānḍa:** A collection of difficult, homonymous words that occur in specific Vedic contexts.
+- **Naigama:** Difficult words and words with several meanings.
 
-- **Daivata Kānḍa:** The classification of deities and cosmic powers, mapped across the three regions of earth, atmosphere, and heaven.
+- **Daivata:** The names of the gods, arranged by earth, air and sky.
 
 ##### Key Concepts
 
-- **Padajāta (Parts of Speech) (पदजात):** The division of language into four distinct parts: Nāma (nouns), Ākhyāta (verbs), Upasarga (prefixes), and Nipāta (particles).
+- **Kinds of words (पदजात):** Nouns, verbs, prefixes and particles: every word belongs to one of these four.
 
-- **Nirvacana (Derivation) (निर्वाचन):** The etymological rules for tracing any noun back to its action root, even when phonetic shifts have obscured the connection.
+- **Explanation (निर्वचन):** Finding the action in a word. If the sound does not fit, start from the meaning.
 
-- **Arthajñāna (Value of Meaning) (अर्थज्ञान):** The philosophical principle that reciting mantras without knowing their meaning is useless, comparing such a reciter to a pillar carrying weight.
+- **Knowing the meaning (अर्थज्ञान):** Whoever recites without understanding is like a post with a load on it.
 
 #### Chandas — छन्दस्
 
-**Limb:** Feet (पादौ) · **Metaphor:** The organ of support and movement · **Authority Text:** Chandaḥ-sūtra of Piṅgala · **Key Author:** Piṅgala · **Scope:** Poetic metres, syllable weight, rhythm, and combinatorics.
+**Limb:** The feet (पादौ) · **Metaphor:** On them the verse walks · **Authority Text:** Chandaḥ-sūtra · **Key Author:** Piṅgala
 
 > सानुस्वारश्च दीर्घश्च विसर्गी च गुरुर्भवेत् ।
-> वर्णो गुरुर्विज्ञेयः गद्यपद्येऽपि सर्वथा ॥
-> *sānusvāraśca dīrghaśca visargī ca gururbhavet | varṇo gururvijñeyaḥ gadyapadye'pi sarvathā ||*
-> “A syllable containing a short vowel followed by an anusvara, a long vowel, or followed by a visarga, is to be recognized as heavy (Guru) in both prose and verse.” — Piṅgala Chandaḥ-sūtra · Traditional metric rule
+> वर्णः संयोगपूर्वश्च तथा पादान्तगोऽपि वा ॥
+> *sānusvāraś ca dīrghaś ca visargī ca gurur bhavet | varṇaḥ saṃyogapūrvaś ca tathā pādāntago ’pi vā ||*
+> “A syllable is heavy when it has an anusvāra, a long vowel or a visarga, or when two consonants follow it. The last one in a foot may be counted as heavy too.” — Rule of thumb in the later handbooks of metre
 
-Chandas is the study of poetic metre. It is called the "feet" of the Veda because it forms the rhythmic support on which the hymns stand and move. Vedic literature is entirely poetic, and its chants are categorized strictly by the number of syllables per line.
+Vedic metres are recognised above all by the number of their syllables. Later metres also lay down which are short and which are long.
 
-Piṅgala's Chandaḥ-sūtra is the earliest known systematic treatment of this science. In his attempt to calculate all possible combinations of light and heavy syllables, Piṅgala laid down algebraic formulas that contain the earliest historical descriptions of binary numbers, combinatorial mathematics, and the "Meru-Prastāra" (which is now known in the West as Pascal's triangle).
+Piṅgala asked how many patterns are possible at all. The mathematics behind this has a page of its own.
 
 ##### Subdivisions
 
-- **Vedic Metres:** Metres defined strictly by syllable count (Akṣara-vṛtta), dominated by the seven primary metres.
+- **Vedic metres:** The syllables are counted. Seven are the most important.
 
-- **Classical Metres:** Later metres defined by the arrangement of light and heavy syllables (Mātrā-vṛtta).
+- **Syllable metres (vṛtta):** Every short and long has its fixed place, as in Kālidāsa’s Mandākrāntā.
 
-- **Meru-Prastāra:** A geometric representation of combinations of syllables, equivalent to the binomial expansion triangle.
+- **Beat metres (jāti):** Here the beats are counted: a short syllable is one, a long one two. Āryā is of this kind.
 
 ##### Key Concepts
 
-- **Laghu & Guru (Syllable Weight) (लघु-गुरु):** The distinction between light/short (Laghu, 1 beat) and heavy/long (Guru, 2 beats) syllables based on vowel length and following clusters.
+- **Short and long (लघु-गुरु):** A short syllable takes one beat, a long one two. Everything else is built from these.
 
-- **Gana (Metrical Feet) (गण):** Groups of three syllables used in classical metres, classified into eight standard types (Ya, Ma, Ta, Ra, Ja, Bha, Ja, Sa).
+- **Groups of three (गण):** Three syllables make a gaṇa. There are eight kinds: ya, ma, ta, ra, ja, bha, na and sa.
 
-- **Prastāra (Permutation) (प्रस्तार):** The systematic methods for writing down and counting all possible metrical patterns of a given length.
+- **Breathing place (यति):** The small pause within a long line. If it falls in the middle of a word, the ear is offended.
 
 #### Jyotiṣa — ज्योतिष
 
-**Limb:** Eyes (नेत्रम्) · **Metaphor:** The organ of vision and cosmic alignment · **Authority Text:** Vedāṅga-jyotiṣa of Lagadha · **Key Author:** Lagadha
+**Limb:** The eye (चक्षुः) · **Metaphor:** It sees when the time has come · **Authority Text:** Vedāṅga-jyotiṣa, in two versions · **Key Author:** Lagadha, by tradition
 
 > यथा शिखा मयूराणां नागानां मणयो यथा ।
 > तद्वद्वेदाङ्गशास्त्राणां गणितं मूर्धनि स्थितम् ॥
 > *yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā | tadvad vedāṅgaśāstrāṇāṃ gaṇitaṃ mūrdhani sthitam ||*
-> “Just as the crest stands on the head of a peacock, and the jewel on the hood of a cobra, so does the science of mathematics (astronomy) stand at the very head of all the Vedāṅga auxiliary sciences.” — Lagadha · Vedāṅga-jyotiṣa · 35
+> “As the crest of the peacock, as the jewel of the serpent, so calculation stands at the head of all the Vedāṅga sciences.” — Vedāṅga-jyotiṣa
 
-Jyotiṣa is the science of astronomy and celestial timing. It represents the "eyes" of the Veda because it allows the tradition to see the cosmic time and perform sacrifices in alignment with celestial movements. Vedic rituals are tied strictly to solar and lunar cycles, solstices, and lunar mansions.
+The Vedāṅga-jyotiṣa is a slim book about days, months and stars. It counts five years as one round and adds two months in the course of it.
 
-The earliest text, the Vedāṅga-jyotiṣa of sage Lagadha, lays out a luni-solar calendar of a five-year cycle (Yuga). It details the positions of the sun and moon relative to the twenty-seven Nakṣatras (lunar mansions). This mathematical discipline later evolved into the classical Indian astronomy of Aryabhata and Varahamihira.
+Out of this came the later astronomy of Āryabhaṭa and Varāhamihira, and in the end the almanac we still use.
 
 ##### Subdivisions
 
-- **Siddhānta (Mathematical Astronomy):** Calculations of planetary positions, eclipses, and orbits.
+- **Siddhānta:** The calculating part: where do sun, moon and planets stand?
 
-- **Saṃhitā (Mundane Astrology):** The study of celestial events, earthquakes, and omen patterns on a collective scale.
+- **Saṃhitā:** Signs for the whole country: weather, comets, earthquakes, harvest.
 
-- **Horā (Natal Astrology):** The study of natal charts and individual timings, which developed extensively in the classical post-Vedic period.
+- **Horā:** Horoscopes for a single person. This part came later, and its name goes back to the Greek hōra, “hour”.
 
 ##### Key Concepts
 
-- **Nakṣatra (Lunar Mansions) (नक्षत्र):** The twenty-seven segments of the ecliptic through which the moon passes during its sidereal orbit.
+- **Lunar mansion (नक्षत्र):** Twenty-seven groups of stars along the moon’s path. The moon spends about a night in each.
 
-- **Ayana (Solstices) (अयन):** The six-month paths of the sun: Uttarāyaṇa (northward journey) and Dakṣiṇāyana (southward journey).
+- **Lunar day (तिथि):** A thirtieth part of a moon month. A little shorter than a day, which is why the almanac sometimes drops one.
 
-- **Muhūrta (Auspicious Moment) (मुहूर्त):** A unit of time (approximately 48 minutes) utilized to find the perfect moment to initiate any ritual or task.
+- **Turning of the sun (अयन):** For half the year the sunrise moves north, and for half the year south.
+
+- **Extra month (अधिक मास):** The month put in so that moon and sun walk in step again.

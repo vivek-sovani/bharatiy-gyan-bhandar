@@ -348,7 +348,7 @@ export const SUKTAS_DATA: Record<string, VedicTeaching[]> = {
       summaryDeva: 'आकाश, पृथ्वी, पाणी, वनस्पती, देव आणि ब्रह्म या सगळ्यांत शांती असो, अशी ही प्रार्थना आहे. ‘ती शांती मलाही मिळो,’ असे शेवटी म्हटले आहे.',
       verse: {
         deva: 'द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः ।\nवनस्पतयः शान्तिर्विश्वेदेवाः शान्तिर्ब्रह्म शान्तिः सर्वं शान्तिः शान्तिरेव शान्तिः सा मा शान्तिरेधि ॥',
-        trans: 'dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntih |\nvanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntih śāntireva śāntih sā mā śāntiredhi ||',
+        trans: 'dyauḥ śāntirantarikṣaṃ śāntiḥ pṛthivī śāntirāpaḥ śāntiroṣadhayaḥ śāntiḥ |\nvanaspatayaḥ śāntirviśvedevāḥ śāntirbrahma śāntiḥ sarvaṃ śāntiḥ śāntireva śāntiḥ sā mā śāntiredhi ||',
         cite: 'VS 36.17'
       }
     }
@@ -403,8 +403,8 @@ export const SUKTAS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
       summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो, अशी प्रार्थनाही आहे.',
       verse: {
-        deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता मयू ।\nतस्यै  हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
-        trans: 'śilā bhūmi raśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā mayū |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
+        deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता धृता ।\nतस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
+        trans: 'śilā bhūmir aśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā dhṛtā |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
         cite: 'AV 12.1.26 / 12.1.12'
       }
     },
@@ -630,9 +630,9 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'Śunaḥśepa, sold by his own father to be sacrificed, is bound to the stake. He prays to Varuṇa and other gods with verses of the Ṛgveda, and his bonds fall away.',
       summaryDeva: 'शुनःशेपाला त्याच्या वडिलांनीच बळी देण्यासाठी विकले होते. खांबाला बांधलेला असताना त्याने ऋचा म्हणत वरुण आणि इतर देवांची प्रार्थना केली, आणि त्याची बंधने गळून पडली.',
       verse: {
-        deva: 'ऋचां त्वचमुपमञ्जरीं मन्यन्त एते समाम्नायाः ।\nतस्माच्छ्रेष्ठतमो लोके पुरुषः सत्यमुच्यते ॥',
-        trans: 'ṛcāṃ tvacamupamañjarīṃ manyante ete samāmnāyāḥ |\ntasmācchreṣṭhatamo loke puruṣaḥ satyamucyate ||',
-        cite: 'AB 7.15'
+        deva: 'अथ ह शुनःशेप ईक्षांचक्रेऽमानुषमिव वै मा विशसिष्यन्ति ।\nहन्ताहं देवता उपधावानीति ॥',
+        trans: 'atha ha śunaḥśepa īkṣāṃcakre \'mānuṣam iva vai mā viśasiṣyanti |\nhantāhaṃ devatā upadhāvānīti ||',
+        cite: 'AB 7.16'
       }
     },
     {
@@ -643,35 +643,35 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'The elaborate ritual for consecrating a king. The Brāhmaṇa describes the sprinkling, the words spoken over the king, the oath he takes, and the powers of the gods he is said to receive.',
       summaryDeva: 'राजाला अभिषेक करण्याचा विधी इथे सविस्तर सांगितला आहे. अभिषेकाचे मंत्र, राजाने घ्यायची शपथ आणि देवांकडून त्याला मिळणारे बळ यांचे वर्णन त्यात आहे.',
       verse: {
-        deva: 'अभिषिच्यतेऽयं राजा सोमेन साम्राज्येन ।\nस देवानां प्रियो भवति ॥',
-        trans: 'abhiṣicyate\'yaṃ rājā somena sāmrājyena |\nsa devānāṃ priyo bhavati ||',
-        cite: 'AB 8.4'
+        deva: 'याभिरिन्द्रमभ्यषिञ्चत्प्रजापतिः सोमं राजानं वरुणं यमं मनुम् ।\nताभिरद्भिरभिषिञ्चामि त्वामहं राज्ञां त्वमधिराजो भवेह ॥',
+        trans: 'yābhir indram abhyaṣiñcat prajāpatiḥ somaṃ rājānaṃ varuṇaṃ yamaṃ manum |\ntābhir adbhir abhiṣiñcāmi tvām ahaṃ rājñāṃ tvam adhirājo bhaveha ||',
+        cite: 'AB 8.7'
       }
     },
     {
       name: 'The Three Fires (Agnitraya)',
       nameDeva: 'तीन अग्नी (अग्नित्रय)',
-      citation: 'AB 1.1',
-      citationDeva: 'ऐतरेय १.१',
-      summary: 'Explains the cosmic correspondence of the three ritual fires — Gārhapatya (household), Āhavanīya (offering), and Dakṣiṇa (southern/ancestral) — with earth, heaven, and atmosphere respectively.',
-      summaryDeva: 'यज्ञात तीन अग्नी असतात. गार्हपत्य हा घरातला अग्नी म्हणजे पृथ्वी, आहुतीचा आहवनीय अग्नी म्हणजे आकाश आणि दक्षिण अग्नी म्हणजे त्यांच्यामधले अंतरिक्ष, असे ब्राह्मण ग्रंथ सांगतात.',
+      citation: 'AB 5.32',
+      citationDeva: 'ऐतरेय ५.३२',
+      summary: 'Prajāpati tells the gods how to mend a fault in the sacrifice: offer in the Gārhapatya (household) fire with the word bhūḥ, in the southern fire (called Anvāhāryapacana here) with bhuvaḥ, and in the Āhavanīya (offering) fire with svaḥ. The three words stand for earth, air and heaven.',
+      summaryDeva: 'यज्ञात चूक झाली तर ती कशी सुधारायची, हे प्रजापती देवांना सांगतात. गार्हपत्य अग्नीत ‘भूः’ म्हणून, दक्षिण अग्नीत ‘भुवः’ म्हणून आणि आहवनीय अग्नीत ‘स्वः’ म्हणून आहुती द्यायची. हे तीन शब्द म्हणजे पृथ्वी, अंतरिक्ष आणि स्वर्ग.',
       verse: {
-        deva: 'गार्हपत्यो वै पृथिवी आहवनीयो द्यौः दक्षिणाग्निरन्तरिक्षम् ।',
-        trans: 'gārhapatyo vai pṛthivī āhavanīyo dyauḥ dakṣiṇāgnirantarikṣam |',
-        cite: 'AB 1.1'
+        deva: 'यदि वो यज्ञ ऋक्त आर्तिर्भवति भूरिति गार्हपत्ये जुहवाथ ।\nयदि यजुष्टो भुव इत्याग्नीध्रीयेऽन्वाहार्यपचने वा हविर्यज्ञेषु ।\nयदि सामतः स्वरित्याहवनीये ॥',
+        trans: 'yadi vo yajña ṛkta ārtir bhavati bhūr iti gārhapatye juhavātha |\nyadi yajuṣṭo bhuva ity āgnīdhrīye \'nvāhāryapacane vā haviryajñeṣu |\nyadi sāmataḥ svar ity āhavanīye ||',
+        cite: 'AB 5.32'
       }
     },
     {
       name: 'Agnihotra as Inner Worship',
       nameDeva: 'अग्निहोत्र: आतली उपासना',
-      citation: 'KB 2.5',
-      citationDeva: 'कौषीतकी २.५',
+      citation: 'KB 2.7',
+      citationDeva: 'कौषीतकी २.७',
       summary: 'The Kauṣītaki Brāhmaṇa\'s teaching that the daily fire ritual (Agnihotra) is not merely an external act but a meditation on the vital breath (Prāṇa) and the cosmic rhythms of sunrise and sunset.',
       summaryDeva: 'रोजचे अग्निहोत्र म्हणजे फक्त अग्नीत आहुती देणे नाही. आपला श्वास आणि सूर्याचे उगवणे-मावळणे यांच्यावर मन लावणे हाही त्याचा भाग आहे, असे कौषीतकी परंपरा सांगते.',
       verse: {
-        deva: 'प्राणो वा अग्निहोत्रम् । प्राणे हूयमाने सर्वाणि भूतानि हूयन्ते ।',
-        trans: 'prāṇo vā agnihotram | prāṇe hūyamāne sarvāṇi bhūtāni hūyante |',
-        cite: 'KB 2.5'
+        deva: 'प्राण एवापाने जुहोत्यपानः प्राणे ॥',
+        trans: 'prāṇa evāpāne juhoty apānaḥ prāṇe ||',
+        cite: 'KB 2.7'
       }
     }
   ],
@@ -684,22 +684,22 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'The earliest surviving Indic account of a great flood. Manu shelters a tiny fish that grows and later guides his ship to safety on a northern mountain.',
       summaryDeva: 'ही भारतातली महापुराची सर्वांत जुनी उपलब्ध कथा आहे. मनूने एका छोट्या माशाला वाचवले. पुढे महापूर आला, तेव्हा त्याच माशाने मनूची नाव उत्तरेच्या पर्वताकडे ओढून नेली.',
       verse: {
-        deva: 'मनवे ह वै प्रातर्हस्तेऽवनेग्यमुदकमाहरन् ।\nतस्य ह हस्त आवनेग्यमुदकमानिन्युस्तत्र मत्स्यः समाबभूव ॥',
-        trans: 'manave ha vai prātahaste\'vanēgyamudakamāharan |\ntasya ha hasta āvanēgyamudakamāninyustatra matsyaḥ samābabhūva ||',
-        cite: 'SB 1.8.1.1'
+        deva: 'मनवे ह वै प्रातः । अवनेग्यमुदकमाजह्रुर्यथेदं पाणिभ्यामवनेजनायाहरन्ति ।\nएवं तस्यावनेनिजानस्य मत्स्यः पाणी आपेदे ॥',
+        trans: 'manave ha vai prātaḥ | avanegyam udakam ājahrur yathedaṃ pāṇibhyām avanejanāyāharanti |\nevaṃ tasyāvanenijānasya matsyaḥ pāṇī āpede ||',
+        cite: 'SB 1.8.1'
       }
     },
     {
       name: 'Purūravas and Urvaśī',
       nameDeva: 'पुरूरवा आणि उर्वशी',
-      citation: 'SB 11.5.1',
-      citationDeva: 'शतपथ ११.५.१',
-      summary: 'The love story of the mortal king Purūravas and the celestial nymph Urvaśī. A dialogue between them is already in the Ṛgveda (10.95); the Śatapatha tells the story around it, and Kālidāsa later made a play of it.',
-      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासाने याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले.',
+      citation: 'SB 11.5.1 / RV 10.95',
+      citationDeva: 'शतपथ ११.५.१ / ऋग्वेद १०.९५',
+      summary: 'The love story of the mortal king Purūravas and the celestial nymph Urvaśī. A dialogue between them is already in the Ṛgveda (10.95); the Śatapatha tells the story around it, and Kālidāsa later made a play of it. The line below opens the Ṛgveda dialogue: the king begs her to stay and talk.',
+      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासाने याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले. खालची ओळ ऋग्वेदातल्या संवादाची सुरुवात आहे. राजा तिला थांबून बोलण्याची विनंती करतो.',
       verse: {
-        deva: 'उर्वशी ह वै अप्सरा पुरूरवसमैडमभिवव्राज ।\nसा हास्मै प्रतिजज्ञे ॥',
-        trans: 'urvaśī ha vai apsarā purūravasamaiḍamabhivvavrāja |\nsā hāsmai pratijajñe ||',
-        cite: 'SB 11.5.1.1'
+        deva: 'हये जाये मनसा तिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु ।',
+        trans: 'haye jāye manasā tiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu |',
+        cite: 'RV 10.95.1'
       }
     },
     {
@@ -710,9 +710,9 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'A detailed description of building the great fire altar, often in the shape of a hawk (Śyena). Laying it out needed careful measuring. The geometrical rules for such altars, including the relation now called the Pythagorean theorem, are stated in the later Śulba-sūtras.',
       summaryDeva: 'मोठी अग्निवेदी कशी रचायची, हे इथे सविस्तर सांगितले आहे. ती बहुधा श्येन, म्हणजे ससाणा, या पक्ष्याच्या आकाराची असते. अशा वेदींच्या मापांचे भूमितीचे नियम पुढे शुल्बसूत्रांत दिले आहेत.',
       verse: {
-        deva: 'प्रजापतिर्वा इदमग्र एक एवास ।\nसोऽकामयत बहु स्यां प्रजायेयेति ।\nस तपोऽतप्यत ॥',
-        trans: 'prajāpatirvā idamagra eka evāsa |\nso\'kāmayata bahu syāṃ prajāyeyeti |\nsa tapo\'tapyata ||',
-        cite: 'SB 6.1.1.1'
+        deva: 'स यः स पुरुषः प्रजापतिरभवत् ।\nअयमेव स योऽयमग्निश्चीयते ॥',
+        trans: 'sa yaḥ sa puruṣaḥ prajāpatir abhavat |\nayam eva sa yo \'yam agniś cīyate ||',
+        cite: 'SB 6.1.1'
       }
     },
     {
@@ -723,9 +723,9 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'Prajāpati, the creator, brings forth the world through austerity (Tapas). Having created, he is worn out and falls apart, and the building of the fire altar puts him together again.',
       summaryDeva: 'प्रजापतीने तप करून जग निर्माण केले. त्यानंतर तो थकला आणि त्याचे शरीर विखुरले. अग्निवेदी रचणे म्हणजे त्याला पुन्हा एकत्र जोडणे, असे शतपथ सांगते.',
       verse: {
-        deva: 'प्रजापतिरकामयत प्रजायेयेति ।\nस तपोऽतप्यत ।\nस तपस्तप्त्वा इदं सर्वमसृजत यदिदं किं च ॥',
-        trans: 'prajāpatir akāmayata prajāyeyeti |\nsa tapo\'tapyata |\nsa tapas taptvā idaṃ sarvam asṛjata yad idaṃ kiṃ ca ||',
-        cite: 'SB 6.1.1.1'
+        deva: 'सोऽयं पुरुषः प्रजापतिरकामयत भूयान्त्स्यां प्रजायेयेति ।\nसोऽश्राम्यत्स तपोऽतप्यत ॥',
+        trans: 'so \'yaṃ puruṣaḥ prajāpatir akāmayata bhūyānt syāṃ prajāyeyeti |\nso \'śrāmyat sa tapo \'tapyata ||',
+        cite: 'SB 6.1.1'
       }
     },
     {
@@ -736,9 +736,9 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'The earliest full version of the Nachiketas legend. A boy, given to Death by his father in a moment of anger, wins three boons there. The Kaṭha Upaniṣad later retells the story at greater length.',
       summaryDeva: 'नचिकेताची कथा इथे सर्वांत आधी मिळते. वडिलांनी रागाच्या भरात त्याला मृत्यूला देऊन टाकले, आणि त्याने मृत्यूकडून तीन वर मिळवले. हीच गोष्ट पुढे कठ उपनिषदात विस्ताराने येते.',
       verse: {
-        deva: 'नचिकेता ह वै गौतमः पितरं प्रोवाच ।\nतत कस्मै मां दास्यतीति ।\nमृत्यवे त्वा ददामीति ॥',
-        trans: 'naciketā ha vai gautamaḥ pitaraṃ provāca |\ntat kasmai māṃ dāsyatīti |\nmṛtyave tvā dadāmīti ||',
-        cite: 'TB 3.11.8.1'
+        deva: 'उशन्ह वै वाजश्रवसः सर्ववेदसं ददौ ।\nतस्य ह नचिकेता नाम पुत्र आस । …\nतत कस्मै मां दास्यसीति ॥',
+        trans: 'uśan ha vai vājaśravasaḥ sarvavedasaṃ dadau |\ntasya ha naciketā nāma putra āsa | …\ntata kasmai māṃ dāsyasīti ||',
+        cite: 'TB 3.11.8'
       }
     }
   ],
@@ -746,14 +746,14 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
     {
       name: 'Melodic Conquest',
       nameDeva: 'सामगानाने मिळवलेला विजय',
-      citation: 'PB 6.1',
-      citationDeva: 'पंचविंश ६.१',
-      summary: 'On the power given to the Sāman chants: the Brāhmaṇas often tell how the gods overcame the asuras by chant and not by weapons alone.',
-      summaryDeva: 'देवांनी असुरांवर शस्त्रांनीच नाही, तर सामगानानेही विजय मिळवला, अशा कथा ब्राह्मण ग्रंथांत अनेकदा येतात. सामगानात मोठे बळ आहे, असे त्या काळी मानत.',
+      citation: 'PB 8.3',
+      citationDeva: 'पंचविंश ८.३',
+      summary: 'On the power given to the Sāman chants: when the gods and the asuras were fighting over the worlds, Prajāpati gave the gods a sāman, the Kāleya, and with it they drove the asuras out.',
+      summaryDeva: 'देव आणि असुर यांच्यात लोकांसाठी स्पर्धा चालू होती. तेव्हा प्रजापतीने देवांना ‘कालेय’ नावाचे साम दिले, आणि ते गाऊन देवांनी असुरांना हाकलून लावले. सामगानात मोठे बळ आहे, असे त्या काळी मानत.',
       verse: {
-        deva: 'देवा वै सामभिः सर्वांल्लभन्त ।\nतस्मात् सामगानं परमं साधनमुच्यते ॥',
-        trans: 'devā vai sāmabhiḥ sarvāṃllabhanta |\ntasmāt sāmagānaṃ paramaṃ sādhanamucyate ||',
-        cite: 'PB 6.1.2'
+        deva: 'देवाश्च वा असुराश्चैषु लोकेष्वस्पर्धन्त ।\nते देवाः प्रजापतिमुपाधावन् । तेभ्य एतत्साम प्रायच्छत् ॥',
+        trans: 'devāś ca vā asurāś caiṣu lokeṣv aspardhanta |\nte devāḥ prajāpatim upādhāvan | tebhya etat sāma prāyacchat ||',
+        cite: 'PB 8.3'
       }
     },
     {
@@ -764,35 +764,35 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'The rite for admitting Vrātyas, people living outside the Vedic ritual order, or taking them back into it.',
       summaryDeva: 'व्रात्य म्हणजे वैदिक विधींच्या चौकटीबाहेर राहणारे लोक. त्यांना त्या परंपरेत सामावून घेण्यासाठी हा विधी करत.',
       verse: {
-        deva: 'व्रात्यस्तोमेन वै देवा व्रात्यानभ्यवर्तयन् ।\nते पुनर्वेदमविशन् ॥',
-        trans: 'vrātyastomena vai devā vrātyān abhyavartayan |\nte punar vedam aviśan ||',
+        deva: 'हीना वा एते हीयन्ते ये व्रात्यां प्रवसन्ति । …\nषोडशो वा एतत्स्तोमः समाप्तुमर्हति ॥',
+        trans: 'hīnā vā ete hīyante ye vrātyāṃ pravasanti | …\nṣoḍaśo vā etat stomaḥ samāptum arhati ||',
         cite: 'PB 17.1.2'
       }
     },
     {
       name: 'Adbhuta (Ominous Portents)',
       nameDeva: 'अद्भुत (अपशकुन आणि शांती)',
-      citation: 'ŚB 5.1-5',
-      citationDeva: 'षड्विंश ५.१–५',
+      citation: 'ṢB 6 (book 5 in some editions)',
+      citationDeva: 'षड्विंश ६ (काही आवृत्त्यांत ५)',
       summary: 'The final section of the Ṣaḍviṃśa Brāhmaṇa (Adbhuta Brāhmaṇa) lists earthquakes, meteors, strange happenings and dreams as signs, with the Śānti rites to be performed for each.',
       summaryDeva: 'भूकंप, उल्का, विचित्र घटना आणि स्वप्ने यांना अपशकुन मानून त्यांची यादी इथे दिली आहे. प्रत्येकासाठी कोणता शांतिविधी करायचा, हेही सांगितले आहे.',
       verse: {
-        deva: 'अथ यदद्भुतानि प्रादुर्भवन्ति ।\nतेषां शान्तिं कुर्वीत ॥',
-        trans: 'atha yad adbhutāni prādurbhavanti |\nteṣāṃ śāntiṃ kurvīta ||',
-        cite: 'ŚB 5.1'
+        deva: 'अथातोऽद्भुतानां कर्मणां शान्तिं व्याख्यास्यामः ॥',
+        trans: 'athāto \'dbhutānāṃ karmaṇāṃ śāntiṃ vyākhyāsyāmaḥ ||',
+        cite: 'ṢB 6.1.1'
       }
     },
     {
       name: 'Origin of the Sāman Chant',
       nameDeva: 'सामगानाची उत्पत्ती',
-      citation: 'JB 1.1.1',
-      citationDeva: 'जैमिनीय १.१.१',
-      summary: 'The Jaiminīya tradition traces the Sāman chant to Prajāpati, the sacrifice and speech. Later works such as the Nāradīya Śikṣā name the seven notes of the chant and match them with the notes of secular music.',
-      summaryDeva: 'सामगान प्रजापती, यज्ञ आणि वाणी यांच्यापासून आले, असे जैमिनीय परंपरा मानते. सामगानाचे सात स्वर आणि संगीतातले सात स्वर यांची जोडी नारदीय शिक्षेसारख्या नंतरच्या ग्रंथांनी लावली.',
+      citation: 'JB 1.321',
+      citationDeva: 'जैमिनीय १.३२१',
+      summary: 'The Jaiminīya Brāhmaṇa says Prajāpati created the sacrifice and gave it to the gods, the morning pressing with the Gāyatra chant and the later two with sāmans. Later works such as the Nāradīya Śikṣā name the seven notes of the chant and match them with the notes of secular music.',
+      summaryDeva: 'प्रजापतीने यज्ञ निर्माण केला आणि सामगानासह तो देवांना दिला, असे जैमिनीय ब्राह्मण सांगतो. सामगानाचे सात स्वर आणि संगीतातले सात स्वर यांची जोडी नारदीय शिक्षेसारख्या नंतरच्या ग्रंथांनी लावली.',
       verse: {
-        deva: 'प्रजापतिर्यज्ञमसृजत ।\nतस्माद्वाक्सृष्टा सामाभवत् ।\nसामगानात् सप्तस्वराः प्रादुर्भवन् ॥',
-        trans: 'prajāpatir yajñam asṛjata |\ntasmād vāk sṛṣṭā sāmābhavat |\nsāmagānāt saptasvarāḥ prādurbhavan ||',
-        cite: 'JB 1.1.1'
+        deva: 'प्रजापतिर्यज्ञमसृजत । तं देवेभ्यः प्रायच्छत् ।\nगायत्रेणैव प्रातस्सवनं प्रायच्छत् ।\nसामभिर्माध्यंदिनं सवनं तृतीयसवनं च ॥',
+        trans: 'prajāpatir yajñam asṛjata | taṃ devebhyaḥ prāyacchat |\ngāyatreṇaiva prātassavanaṃ prāyacchat |\nsāmabhir mādhyaṃdinaṃ savanaṃ tṛtīyasavanaṃ ca ||',
+        cite: 'JB 1.321'
       }
     }
   ],
@@ -805,35 +805,35 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'Praises the Gayatri mantra as the mother of the Vedas. The Gopatha Brāhmaṇa treats it as the verse from which sacred learning begins.',
       summaryDeva: 'गायत्री मंत्राला इथे वेदांची माता म्हटले आहे. वेदांचे शिक्षण याच मंत्रापासून सुरू होते, म्हणून गोपथ ब्राह्मण त्याला मोठा मान देतो.',
       verse: {
-        deva: 'ओङ्कारं पृच्छामः कोऽयं धातुः किं प्रातिपदिकं किमक्षरम् ।\nतस्माद् गायत्री वेदानां माता संबभूव ॥',
-        trans: 'oṅkāraṃ pṛcchāmaḥ ko\'yaṃ dhātuḥ kiṃ prātipadikaṃ kimakṣaram |\ntasmād gāyatrī vedānāṃ mātā saṃbabhūva ||',
+        deva: 'अनन्तां श्रियमश्नुते य एवं वेद ।\nयश्चैवं विद्वानेवमेतां वेदानां मातरं सावित्रीं संपदमुपनिषदमुपास्त इति ब्राह्मणम् ॥',
+        trans: 'anantāṃ śriyam aśnute ya evaṃ veda |\nyaś caivaṃ vidvān evam etāṃ vedānāṃ mātaraṃ sāvitrīṃ saṃpadam upaniṣadam upāsta iti brāhmaṇam ||',
         cite: 'GB 1.1.38'
       }
     },
     {
       name: 'The Brahman Priest\'s Vigil',
       nameDeva: 'ब्रह्मा पुरोहिताची शांत देखरेख',
-      citation: 'GB 1.2.1-18',
-      citationDeva: 'गोपथ १.२.१–१८',
+      citation: 'GB 1.3.2',
+      citationDeva: 'गोपथ १.३.२',
       summary: 'Explains the unique role of the Brahman priest — the silent fourth officiant who oversees the entire sacrifice without performing any active role, but who corrects errors through mental mantras.',
       summaryDeva: 'यज्ञात ब्रह्मा हा चौथा पुरोहित गप्प बसून सगळीकडे लक्ष ठेवतो. कोणी चुकले, तर तो मनात मंत्र म्हणून ती चूक सुधारतो. म्हणून त्याला यज्ञाचा रक्षक म्हणतात.',
       verse: {
-        deva: 'ब्रह्मा वाव यज्ञस्य दक्षिणतो निषीदति ।\nस मनसा यज्ञमभिरक्षति ॥',
-        trans: 'brahmā vāva yajñasya dakṣiṇato niṣīdati |\nsa manasā yajñam abhirakṣati ||',
-        cite: 'GB 1.2.1'
+        deva: 'मनसैव ब्रह्मा यज्ञस्यान्यतरं पक्षं संस्करोति ॥',
+        trans: 'manasaiva brahmā yajñasyānyataraṃ pakṣaṃ saṃskaroti ||',
+        cite: 'GB 1.3.2'
       }
     },
     {
       name: 'Praṇava (Om) as Seed of Creation',
       nameDeva: 'ॐ: सृष्टीचे बीज',
-      citation: 'GB 1.1.1-25',
-      citationDeva: 'गोपथ १.१.१–२५',
-      summary: 'The Gopatha Brāhmaṇa teaches that the syllable Om came first, and that the Vedas, speech and the worlds unfolded from it.',
-      summaryDeva: 'सर्वांत आधी ॐ हे अक्षर होते, आणि त्यातूनच वेद, वाणी आणि सगळे लोक निर्माण झाले, असे गोपथ ब्राह्मण सांगतो.',
+      citation: 'GB 1.1.16-22',
+      citationDeva: 'गोपथ १.१.१६–२२',
+      summary: 'The Gopatha Brāhmaṇa tells how Brahmā, newly created, wondered by which single syllable he could know all the worlds, gods and Vedas. He lived in restraint and saw the syllable Om, and through its parts he came to know them all.',
+      summaryDeva: 'सगळे लोक, देव आणि वेद एकाच अक्षरातून कसे अनुभवता येतील, असा प्रश्न ब्रह्मदेवाला पडला. त्याने ब्रह्मचर्य पाळले, आणि त्याला ॐ हे अक्षर दिसले. त्यातूनच त्याला हे सगळे अनुभवता आले, असे गोपथ ब्राह्मण सांगतो.',
       verse: {
-        deva: 'ओमित्येतदक्षरमिदं सर्वम् ।\nतस्माद्ओमिति ब्राह्मणः प्रवक्ष्यन्नाह ।\nओमित्याश्रावयति ॥',
-        trans: 'om ity etad akṣaram idaṃ sarvam |\ntasmād om iti brāhmaṇaḥ pravakṣyann āha |\nom ity āśrāvayati ||',
-        cite: 'GB 1.1.1'
+        deva: 'स ब्रह्मचर्यमचरत् ।\nस ओमित्येतदक्षरमपश्यत् ॥',
+        trans: 'sa brahmacaryam acarat |\nsa om ity etad akṣaram apaśyat ||',
+        cite: 'GB 1.1.16'
       }
     }
   ]
@@ -941,14 +941,14 @@ export const ARANYAKAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
     {
       name: 'Prāṇa as Cosmic Support',
       nameDeva: 'प्राण: सगळ्याचा आधार',
-      citation: 'AA 2.1.8',
-      citationDeva: 'ऐतरेय आरण्यक २.१.८',
-      summary: 'Sage Mahidasa Aitareya instructs that the vital breath (Prana) is the internal support of the body, just as the sun supports the sky.',
-      summaryDeva: 'प्राण हा शरीराचा खांब आहे, असे महिदास ऐतरेय सांगतात. सूर्य जसा आकाशाचा आधार, तसा प्राण शरीराचा आधार आहे.',
+      citation: 'AA 2.1.6',
+      citationDeva: 'ऐतरेय आरण्यक २.१.६',
+      summary: 'The vital breath (Prāṇa) holds everything up, says the Aitareya Āraṇyaka. As it supports this wide space, so it supports all beings, down to the ants.',
+      summaryDeva: 'प्राण सगळ्याला आधार देतो, असे ऐतरेय आरण्यक सांगते. हे आकाश जसे प्राणावर टिकून आहे, तसे सगळे जीवही, अगदी मुंगीपर्यंत, प्राणावरच टिकून आहेत.',
       verse: {
-        deva: 'प्राणो वै शरीरस्य स्तम्भः ।\nयो वै प्राणं ब्रह्मेति वेदास्य देवा वशमायन्ति ॥',
-        trans: 'prāṇo vai śarīrasya stambhaḥ |\nyo vai prāṇaṃ brahmeti vedāsya devā vaśamāyanti ||',
-        cite: 'AA 2.1.8'
+        deva: 'सोऽयमाकाशः प्राणेन बृहत्या विष्टब्धः ।\nतद्यथायमाकाशः प्राणेन बृहत्या विष्टब्ध एवं सर्वाणि भूतान्या पिपीलिकाभ्यः प्राणेन बृहत्या विष्टब्धानीत्येवं विद्यात् ॥',
+        trans: 'so \'yam ākāśaḥ prāṇena bṛhatyā viṣṭabdhaḥ |\ntad yathāyam ākāśaḥ prāṇena bṛhatyā viṣṭabdha evaṃ sarvāṇi bhūtāny ā pipīlikābhyaḥ prāṇena bṛhatyā viṣṭabdhānīty evaṃ vidyāt ||',
+        cite: 'AA 2.1.6'
       }
     }
   ],
@@ -961,8 +961,8 @@ export const ARANYAKAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summary: 'A meditation where the sacrificial horse is seen as the cosmos itself: dawn is its head, the sun its eye, wind its breath, and the year its body.',
       summaryDeva: 'यज्ञातला घोडा म्हणजे सगळे विश्वच आहे, असे मानून हे चिंतन करायचे असते. पहाट हे त्याचे डोके, सूर्य हा डोळा, वारा हा श्वास आणि वर्ष हे त्याचे शरीर आहे.',
       verse: {
-        deva: 'उषा वा अश्वस्य मेध्यस्य शिरः ।\nसूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निवैश्वानरः ॥',
-        trans: 'uṣā vā aśvasya medhyasya śiraḥ |\nsūryāścakṣurvātaḥ prāṇo vyāttamagnirvaiśvānaraḥ ||',
+        deva: 'उषा वा अश्वस्य मेध्यस्य शिरः ।\nसूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निर्वैश्वानरः ॥',
+        trans: 'uṣā vā aśvasya medhyasya śiraḥ |\nsūryaś cakṣur vātaḥ prāṇo vyāttam agnir vaiśvānaraḥ ||',
         cite: 'BA 1.1.1'
       }
     }
@@ -971,14 +971,14 @@ export const ARANYAKAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
     {
       name: 'Om as Immortal Sound',
       nameDeva: 'ॐ: न संपणारा नाद',
-      citation: 'TA 1.1 (JUB)',
-      citationDeva: 'तलवकार आरण्यक १.१',
-      summary: 'Meditation on Om as the essence of speech and as the syllable that does not perish.',
-      summaryDeva: 'ॐ हे कधी न संपणारे अक्षर आहे आणि सगळ्या वाणीचे सार आहे, असे मानून त्याचे ध्यान करायचे असते.',
+      citation: 'JUB 1.1',
+      citationDeva: 'जैमिनीय उपनिषद ब्राह्मण १.१',
+      summary: 'Prajāpati drew out the essence of the three Vedas, but there was one syllable whose essence he could not take: Om. It became speech itself.',
+      summaryDeva: 'प्रजापतीने तिन्ही वेदांचे सार काढून घेतले, पण एका अक्षराचे सार त्याला काढता आले नाही. ते अक्षर म्हणजे ॐ. तेच वाणी झाले.',
       verse: {
-        deva: 'ओमित्येतदक्षरमुद्गीथमुपासीत ।\nतस्योपव्याख्यानं सर्वं हि वाङ् मयम् ॥',
-        trans: 'omityetadakṣaramudgīthamupāsīta |\ntasyopavyākhyānaṃ sarvaṃ hi vāṅ mayam ||',
-        cite: 'TA 1.1.1'
+        deva: 'अथैकस्यैवाक्षरस्य रसं नाशक्नोदादातुमोमित्येतस्यैव ।\nसेयं वागभवत् । ओमेव नामैषा ॥',
+        trans: 'athaikasyaivākṣarasya rasaṃ nāśaknod ādātum om ity etasyaiva |\nseyaṃ vāg abhavat | om eva nāmaiṣā ||',
+        cite: 'JUB 1.1'
       }
     }
   ],
@@ -992,7 +992,7 @@ export const ARANYAKAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summaryDeva: 'अथर्ववेदाचे आरण्यक नाही, पण त्याचे मुंडक उपनिषद ज्ञानाला विधीपेक्षा वरचे स्थान देते. ब्रह्म तपाने विस्तारते आणि त्यातून अन्न, प्राण आणि मन येतात, असे खालचा मंत्र सांगतो.',
       verse: {
         deva: 'तपसा चीयते ब्रह्म ततोऽन्नमभिजायते ।\nअन्नात् प्राणो मनः सत्यं लोकाः कर्मसु चामृतम् ॥',
-        trans: 'tapasā cīyate brahma tato\'nnamabhijāyate |\nannāt prāṇo mana\u0027s satyaṃ lokāḥ karmasu cāmṛtam ||',
+        trans: 'tapasā cīyate brahma tato\'nnamabhijāyate |\nannāt prāṇo manaḥ satyaṃ lokāḥ karmasu cāmṛtam ||',
         cite: 'Muṇḍaka 1.1.8'
       }
     }
@@ -1161,7 +1161,7 @@ export const UPANISHADS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       summaryDeva: 'जाणीव हेच ब्रह्म आहे. देव, माणसे आणि प्राणी या सगळ्यांना जी जाणीव चालवते, तीच अंतिम सत्य आहे, असे हे वाक्य सांगते.',
       verse: {
         deva: 'एष ब्रह्मा एष इन्द्र एष प्रजापतिरेते सर्वे देवाः ।\nप्रज्ञाननेत्रो लोकः प्रज्ञा प्रतिष्ठा प्रज्ञानं ब्रह्म ॥',
-        trans: 'eṣa brahmā eṣa indra eṣa prajāpatirete sarve devāḥ |\nprajñānetro lokaḥ prajñā pratiṣṭhā prañjānaṃ brahma ||',
+        trans: 'eṣa brahmā eṣa indra eṣa prajāpatirete sarve devāḥ |\nprajñānetro lokaḥ prajñā pratiṣṭhā prajñānaṃ brahma ||',
         cite: 'AU 3.1.3'
       }
     }
