@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { useLanguage } from '@/lib/LanguageContext';
 import { canShareFile, canShareText, shareFiles, shareText } from '@/lib/share-file';
+import { picturesPdf } from '@/lib/pictures-pdf';
 import { SITE, address, fullMessage, shortText } from '@/lib/verse-message';
 import type { Card } from '@/lib/verse-cards';
 
@@ -214,6 +215,14 @@ function drawText(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: stri
   });
 }
 
+async function textPages(full: string, verse: CardVerse, lang: 'mr' | 'en', brand: string): Promise<HTMLCanvasElement[]> {
+  await Promise.all([
+    document.fonts.load(`40px ${DEVA}`, full + verse.deva.join('') + brand + '०१२३४५६७८९/·'),
+    document.fonts.load(`40px ${LATIN}`, full + brand + SITE),
+  ]).catch(() => {});
+  return drawText(full, verse, lang, brand);
+}
+
 const toFile = (canvas: HTMLCanvasElement, name: string) => new Promise<File | null>((done) => {
   canvas.toBlob((b) => done(b && new File([b], name, { type: 'image/png' })), 'image/png');
 });
@@ -230,6 +239,7 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
   const [copied, setCopied] = useState<'short' | 'full' | null>(null);
   const [page, setPage] = useState<{ title: string; story: string; full: string } | null>(null);
   const [sendsText, setSendsText] = useState(false);
+  const [pdf, setPdf] = useState<'busy' | 'failed' | null>(null);
   const brand = mr ? 'भारतीय ज्ञान भंडार' : 'Bhāratīya Jñāna Bhaṇḍāra';
 
   useEffect(() => {
@@ -278,12 +288,9 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     let live = true;
     const paint = async () => {
       setTextFiles([]);
-      await Promise.all([
-        document.fonts.load(`40px ${DEVA}`, page.full + verse.deva.join('') + brand + '०१२३४५६७८९/·'),
-        document.fonts.load(`40px ${LATIN}`, page.full + brand + SITE),
-      ]).catch(() => {});
+      const pages = await textPages(page.full, verse, lang, brand);
       if (!live) return;
-      const files = await Promise.all(drawText(page.full, verse, lang, brand).map((c, i) => toFile(c, `${verse.id}-${lang}-${i + 2}.png`)));
+      const files = await Promise.all(pages.map((c, i) => toFile(c, `${verse.id}-${lang}-${i + 2}.png`)));
       if (live && files.every((f) => f !== null)) setTextFiles(files);
     };
     paint();
@@ -311,14 +318,28 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     if (!sendsText) { copy('full'); return; }
     try { await shareText(fullMessage(page!.full, verse, lang)); } catch { /* the reader closed the share sheet */ }
   };
-  const save = () => {
-    if (!file) return;
-    const url = URL.createObjectURL(file);
+  const download = (f: File) => {
+    const url = URL.createObjectURL(f);
     const a = document.createElement('a');
     a.href = url;
-    a.download = file.name;
+    a.download = f.name;
     a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  };
+  const save = () => { if (file) download(file); };
+  const savePdf = async () => {
+    const card = ref.current;
+    if (!card || !page) return;
+    setPdf('busy');
+    let made: File;
+    try {
+      const blob = await picturesPdf([card, ...await textPages(page.full, verse, lang, brand)], x.title);
+      made = new File([blob], `${verse.id}-${lang}.pdf`, { type: 'application/pdf' });
+    } catch { setPdf('failed'); return; }
+    setPdf(null);
+    if (!native) { download(made); return; }
+    // The app's web view cannot download, so Android's share sheet offers Files, Drive or WhatsApp.
+    try { await shareFiles([made]); } catch { /* the reader closed the share sheet */ }
   };
   const whatsapp = () => window.open(`https://wa.me/?text=${encodeURIComponent(caption)}`, '_blank', 'noopener');
 
@@ -326,16 +347,21 @@ export default function VerseCard({ verse }: { verse: CardVerse }) {
     <section className="verse-share">
       <canvas ref={ref} width={W} height={H} role="img" aria-label={`${x.title}. ${x.meaning}`} />
       <div>
-        <h2>{mr ? 'कोणाला तरी पाठवा' : 'Send it to someone'}</h2>
+        <h2>{mr ? 'शेअर करा' : 'Share'}</h2>
         {canShare
-          ? <p>{mr ? (verse.path ? '‘चित्ररूपी मजकूर’ निवडल्यास ऋचेचे चित्र आणि ऋचांचा अर्थ चित्रांच्या रूपात जातो.' : '‘चित्ररूपी मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात जातो.') + ' त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : (verse.path ? '“Text as pictures” sends the verse card and the verses with their meaning as pictures.' : '“Text as pictures” sends the verse card and the whole text, with its story, as pictures.') + ' The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
+          ? <p>{mr ? (verse.path ? '‘चित्ररूपी मजकूर’ निवडल्यास ऋचेचे चित्र आणि ऋचांचा अर्थ चित्रांच्या रूपात शेअर होतो.' : '‘चित्ररूपी मजकूर’ निवडल्यास श्लोकाचे चित्र आणि गोष्टीसह सगळा मजकूर चित्रांच्या रूपात शेअर होतो.') + ' त्याच वेळी थोडक्यात मजकूर आणि लिंक कॉपी होते. ती चित्रांखाली पेस्ट करा.' : (verse.path ? '“Text as pictures” shares the verse card and the verses with their meaning as pictures.' : '“Text as pictures” shares the verse card and the whole text, with its story, as pictures.') + ' The short text and link are copied at the same time, so you can paste them under the pictures.'}</p>
           : file && native
-          ? <p>{mr ? 'चित्र पाठवण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर पाठवता येईल.' : 'Sending the picture needs the newer version of the app. Until then you can send the text.'}</p>
-          : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र पाठवता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot send the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
+          ? <p>{mr ? 'चित्र शेअर करण्यासाठी ॲपची नवी आवृत्ती लागते. तोपर्यंत मजकूर शेअर करता येईल.' : 'Sharing the picture needs the newer version of the app. Until then you can share the text.'}</p>
+          : file && <p>{mr ? 'या ब्राउझरमधून चित्र आणि मजकूर एकत्र शेअर करता येत नाही. चित्र जतन करून संदेशाला जोडा, आणि मजकूर कॉपी करून त्याखाली पेस्ट करा.' : 'This browser cannot share the picture and text together. Save the picture, attach it to your message, then copy the text and paste it below.'}</p>}
         <div className="verse-share-actions">
           {canShare && page && <button type="button" className="today-go" onClick={() => share(textFiles)} disabled={!textFiles.length}>{mr ? 'चित्ररूपी मजकूर' : 'Text as pictures'}</button>}
           {canShare && <button type="button" className={page ? 'verse-mood' : 'today-go'} onClick={() => share([])}>{mr ? 'चित्र आणि थोडक्यात मजकूर' : 'Picture and short text'}</button>}
           {!native && !canShare && <button type="button" className="today-go" onClick={save} disabled={!file}>{mr ? 'चित्र जतन करा' : 'Save the picture'}</button>}
+          {page && file && (!native || canShare) && (
+            <button type="button" className="verse-mood" onClick={savePdf} disabled={pdf === 'busy'}>
+              <span aria-live="polite">{pdf === 'busy' ? (mr ? 'PDF तयार होत आहे' : 'Preparing the PDF') : pdf === 'failed' ? (mr ? 'PDF तयार झाली नाही. पुन्हा प्रयत्न करा' : 'The PDF was not made. Try again') : native ? (mr ? 'PDF जतन किंवा शेअर करा' : 'Save or share the PDF') : (mr ? 'चित्ररूपी मजकूर PDF मध्ये डाउनलोड करा' : 'Download the pictures as a PDF')}</span>
+            </button>
+          )}
           {page && (
             <button type="button" className="verse-mood" onClick={sendFull}>
               <span aria-live="polite">{copied === 'full' ? (mr ? 'संपूर्ण मजकूर कॉपी झाला' : 'Full text copied') : sendsText ? (mr ? 'फक्त संपूर्ण मजकूर' : 'Only the full text') : (mr ? 'संपूर्ण मजकूर कॉपी करा' : 'Copy the full text')}</span>

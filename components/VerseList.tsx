@@ -29,7 +29,7 @@ export default function VerseList({ verses }: { verses: ListedVerse[] }) {
           <button key={m} type="button" className="verse-mood" aria-pressed={m === mood} onClick={() => setMood(m === mood ? null : m)}>{MOODS[m][lang]}</button>
         ))}
       </div>
-      <p className="verse-to-cards"><Link href="/verses/cards/">{mr ? 'WhatsApp वर पाठवण्यासाठी चित्रे' : 'Pictures to send on WhatsApp'}</Link></p>
+      <p className="verse-to-cards"><Link href="/verses/cards/">{mr ? 'WhatsApp वर शेअर करण्यासाठी चित्रे' : 'Pictures to share on WhatsApp'}</Link></p>
       <div aria-live="polite">
         {KINDS.map((k) => {
           const group = shown.filter((v) => v.kind === k.kind);

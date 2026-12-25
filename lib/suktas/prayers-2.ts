@@ -185,6 +185,7 @@ export const SHANTI: Sukta = {
     text: 'हे पाचही मंत्र वेगवेगळ्या ग्रंथांतले आहेत. पहिले तीन तैत्तिरीय आरण्यकातल्या पाठाप्रमाणे आहेत. दुसरा आणि तिसरा मंत्र ऋग्वेदातही (१.८९.८ आणि ६) आहेत. चौथा शुक्ल यजुर्वेद ३६.१७ मधला आहे. पाचवा बृहदारण्यक उपनिषदातला आहे आणि तो ईशावास्य उपनिषदाच्या आधीही म्हणतात.',
     today: 'ज्या व्यक्तीशी तुमचे मतभेद झाले आहेत, तिची आज आठवण करा आणि ‘तिचे मन शांत राहो’ असे मनात म्हणा.',
     more: [
+      { label: 'असतो मा सद्गमय', path: '/verses/lead-me-to-light/' },
       { label: 'आपण मिळून शिकूया', path: '/verses/let-us-learn-together/' },
       { label: 'पूर्ण आणि तरीही पूर्ण', path: '/verses/whole-and-still-whole/' },
     ],
@@ -245,6 +246,7 @@ export const SHANTI: Sukta = {
     text: 'The five mantras come from different texts. The first three follow the Taittirīya Āraṇyaka. The second and third are also in the Ṛgveda (1.89.8 and 6). The fourth is Śukla Yajurveda 36.17. The fifth is from the Bṛhadāraṇyaka Upaniṣad, and it is also said before the Īśāvāsya Upaniṣad.',
     today: 'Think of someone you have disagreed with today, and wish in your mind, “May they have peace.”',
     more: [
+      { label: 'Asato mā sad gamaya', path: '/verses/lead-me-to-light/' },
       { label: 'Let us learn together', path: '/verses/let-us-learn-together/' },
       { label: 'Whole and still whole', path: '/verses/whole-and-still-whole/' },
     ],
