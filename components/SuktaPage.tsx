@@ -9,6 +9,7 @@ import { LISTEN } from '@/lib/suktas/listen';
 import { suktaCard } from '@/lib/verse-message';
 import VerseCard from './VerseCard';
 import VerseWheel from './VerseWheel';
+import ReadAloud from './ReadAloud';
 
 export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: string; mr: string; en: string } }) {
   const { lang } = useLanguage();
@@ -44,6 +45,7 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
       <h1>{x.title}</h1>
       {!mr && <p className="verse-list-deva deva-only" lang="sa">{sukta.name}</p>}
       {recordings && <p className="sukta-hear"><a href="#listen">{mr ? 'पठण ऐका' : 'Listen to the recitation'}</a></p>}
+      <ReadAloud />
       <p className="sukta-source">{x.source}</p>
       <p className="verse-meaning">{x.gist}</p>
       <dl className="verse-words sukta-facts">

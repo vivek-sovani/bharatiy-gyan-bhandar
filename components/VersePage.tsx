@@ -8,6 +8,7 @@ import VerseCard from './VerseCard';
 import WhichOfThree from './WhichOfThree';
 import SixMarks from './SixMarks';
 import VerseWheel from './VerseWheel';
+import ReadAloud from './ReadAloud';
 
 const PICTURES: Record<string, React.ReactNode> = {
   'tat-tvam-asi': <SaltInWater />,
@@ -24,6 +25,7 @@ export default function VersePage({ verse, next }: { verse: Verse; next: { id: s
     <main className="verse shell">
       <p className="verse-kind">{verse.kind === 'mahavakya' ? (mr ? 'महावाक्य' : 'Great saying') : (mr ? 'सुभाषित' : 'Verse of good counsel')}</p>
       <h1>{x.title}</h1>
+      <ReadAloud />
       <blockquote className="verse-lines">
         <p className="deva-only" lang="sa">{verse.deva.map((l) => <span key={l}>{l}</span>)}</p>
         {!mr && <p className="verse-translit">{verse.translit.map((l) => <span key={l}>{l}</span>)}</p>}

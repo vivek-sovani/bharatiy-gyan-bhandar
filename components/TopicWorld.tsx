@@ -3,6 +3,7 @@
 import type { ReactNode } from 'react';
 import { Glyph } from './Ornaments';
 import InfluenceLotus, { EvidenceTag } from './InfluenceLotus';
+import ReadAloud from './ReadAloud';
 import { STORY_FIGURES } from './figures/StoryFigures';
 import type { TopicContext } from '@/lib/topic-context';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -48,6 +49,7 @@ export default function TopicWorld({
     <>
       <section className="frame tw-top">
         <div className="shell">
+          <ReadAloud />
           <nav className="tw-jump" aria-label={mr ? 'या पानावर' : 'On this page'}>
             {links.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
           </nav>
