@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>हिंदी नमूना पन्ने</title>
+<meta name="claude:search" content="Hindi sample pages of a digital library of Indian knowledge: a home page, a Shiva hymn, a Krishna story, the Shaiva Puranas and the Gita's vision of the universal form. A reader opens each page from the strip at the top and can switch between Hindi and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:#4a1712;color:#fff;font:15px/1.4 "Noto Sans Devanagari","Tiro Devanagari Hindi",system-ui,sans-serif}
+nav{display:flex;gap:6px;padding:6px 10px;overflow-x:auto;flex:none}
+nav a{flex:none;color:#fff;text-decoration:none;padding:10px 14px;border-radius:6px}
+nav a[aria-current]{background:#fff;color:#4a1712}
+nav a:focus-visible,#note a:focus-visible{outline:2px solid #ffd08a}
+iframe{flex:1;width:100%;border:0;background:#fbf5e6;min-height:0}
+#note{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);background:#4a1712;border:1px solid #fff;border-radius:8px;padding:12px 18px}
+#note a{color:#ffd08a}
+</style>
+</head>
+<body>
+<nav aria-label="नमूना पन्ने">
+<a href="#home">होम पेज</a><a href="#karpura">कर्पूरगौरं</a><a href="#calves">बछड़ों वाली कथा</a><a href="#shaiva">शैव पुराण</a><a href="#vishva">विश्वरूप दर्शन</a>
+</nav>
+<iframe id="page" title="नमूना पन्ना"></iframe>
+<div id="note" role="status" hidden></div>
+<script>
+{
+const pages = ['home', 'karpura', 'calves', 'shaiva', 'vishva'];
+const frame = document.getElementById('page');
+const note = document.getElementById('note');
+let timer;
+function show() {
+  const name = location.hash.slice(1);
+  const page = pages.includes(name) ? name : 'home';
+  frame.src = page + '.html';
+  note.hidden = true;
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.getAttribute('href') === '#' + page) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+}
+function say(html) {
+  note.innerHTML = html;
+  note.hidden = false;
+  clearTimeout(timer);
+  timer = setTimeout(() => { note.hidden = true; }, 6000);
+}
+addEventListener('hashchange', show);
+addEventListener('message', e => {
+  if (e.source !== frame.contentWindow || !e.data) return;
+  if (e.data.bgb === 'go' && pages.includes(e.data.page)) location.hash = e.data.page;
+  if (e.data.bgb === 'missing') say('यह पन्ना नमूने में नहीं है।');
+  if (e.data.bgb === 'marathi') say('मराठी पन्ने <a href="https://vivek-sovani.github.io/bharatiy-gyan-bhandar/">live साइट</a> पर हैं।');
+});
+show();
+}
+</script>
+</body>
+</html>
