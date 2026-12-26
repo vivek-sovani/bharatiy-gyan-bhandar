@@ -695,7 +695,7 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'SB 11.5.1 / RV 10.95',
       citationDeva: 'शतपथ ११.५.१ / ऋग्वेद १०.९५',
       summary: 'The love story of the mortal king Purūravas and the celestial nymph Urvaśī. A dialogue between them is already in the Ṛgveda (10.95); the Śatapatha tells the story around it, and Kālidāsa later made a play of it. The line below opens the Ṛgveda dialogue: the king begs her to stay and talk.',
-      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासांनी याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले. खालची ओळ ऋग्वेदातल्या संवादाची सुरुवात आहे. राजा तिला थांबून बोलण्याची विनंती करतो.',
+      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासाने याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले. खालची ओळ ऋग्वेदातल्या संवादाची सुरुवात आहे. राजा तिला थांबून बोलण्याची विनंती करतो.',
       verse: {
         deva: 'हये जाये मनसा तिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु ।',
         trans: 'haye jāye manasā tiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu |',

@@ -1198,7 +1198,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "bana",
     "title": "बाणभट्ट",
-    "epithet": "गद्यात संगीत आणणारे लेखक"
+    "epithet": "गद्यात संगीत आणणारा लेखक"
    },
    {
     "id": "mahakavya",

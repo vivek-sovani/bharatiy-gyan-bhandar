@@ -22,7 +22,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I bow to the calm light that no space or time can limit, and whose nature is endless, pure awareness. It can be known only through one’s own experience.",
     explanationEn: "The Nītiśataka opens with this bow. The poet names no particular god. He folds his hands before an awareness that has no shape, no place and no end. You cannot learn the taste of a fruit from someone else’s description, and he says the same is true of this light.",
     meaningMr: "ज्याला दिशा, काळ अशा कोणत्याही मर्यादा नाहीत आणि जे अनंत, शुद्ध चैतन्य आहे, त्या शांत तेजाला नमस्कार असो. ते फक्त स्वतःच्या अनुभवातूनच ओळखता येते.",
-    explanationMr: "नीतिशतकाची सुरुवात या नमस्काराने होते. कवी इथे कोणत्याही देवाचे नाव घेत नाहीत. ज्याला रूप नाही, जागा नाही आणि अंत नाही, अशा चैतन्यापुढे ते हात जोडतात. फळाची चव जशी स्वतः चाखूनच कळते, तसेच या तेजाचेही आहे, असे त्यांना म्हणायचे आहे.",
+    explanationMr: "नीतिशतकाची सुरुवात या नमस्काराने होते. कवी इथे कोणत्याही देवाचे नाव घेत नाही. ज्याला रूप नाही, जागा नाही आणि अंत नाही, अशा चैतन्यापुढे तो हात जोडतो. फळाची चव जशी स्वतः चाखूनच कळते, तसेच या तेजाचेही आहे, असे त्याला म्हणायचे आहे.",
     source: "Nītiśataka, verse 1",
   },
   {
@@ -33,7 +33,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The woman I think of all the time does not care for me. She wants another man, and he has lost his heart to someone else, while yet another woman pines for me. Shame on her, on him, on the god of love, on this woman, and on me!",
     explanationEn: "Everyone here is running after someone else, and nobody gets the love they want. The poet is angry with them all, but he does not spare himself at the end. Madana is the god of love. A well-known story ties this verse to King Bhartṛhari giving up his throne, but that is a traditional tale.",
     meaningMr: "मी जिचा सतत विचार करतो, तिला माझ्यात रस नाही. तिला दुसराच कोणी आवडतो, त्याचे मन तिसरीवर जडले आहे आणि इकडे माझ्यासाठी कोणी वेगळीच झुरते आहे. तिचा, त्याचा, मदनाचा, हिचा आणि माझाही धिक्कार असो!",
-    explanationMr: "इथे प्रत्येक जण दुसऱ्याच्या मागे धावतो आहे आणि कोणालाच हवे ते प्रेम मिळत नाही. कवी सगळ्यांवर चिडतात, आणि शेवटी स्वतःलाही सोडत नाहीत. मदन म्हणजे प्रेमाचा देव. या श्लोकावरून राजा भर्तृहरीच्या वैराग्याची गोष्ट सांगितली जाते, पण ती परंपरेने चालत आलेली कथा आहे.",
+    explanationMr: "इथे प्रत्येक जण दुसऱ्याच्या मागे धावतो आहे आणि कोणालाच हवे ते प्रेम मिळत नाही. कवी सगळ्यांवर चिडतो, आणि शेवटी स्वतःलाही सोडत नाही. मदन म्हणजे प्रेमाचा देव. या श्लोकावरून राजा भर्तृहरीच्या वैराग्याची गोष्ट सांगितली जाते, पण ती परंपरेने चालत आलेली कथा आहे.",
     source: "Nītiśataka, verse 2",
   },
   {
@@ -44,7 +44,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "It is easy to satisfy someone who knows nothing, and easier still to satisfy someone who knows well. But not even Brahmā can satisfy a person who is puffed up with a little knowledge.",
     explanationEn: "This verse comes near the very start of the Nītiśataka. In the verses that follow, Bhartṛhari jokes that you might one day press oil out of sand, but you will never win over a stubborn fool.",
     meaningMr: "काहीच न कळणाऱ्याला समजावणे सोपे असते आणि जाणकाराला समजावणे त्याहून सोपे असते. पण थोड्याशा ज्ञानाने फुगलेल्या माणसाचे समाधान ब्रह्मदेवही करू शकत नाही.",
-    explanationMr: "हा श्लोक नीतिशतकाच्या अगदी सुरुवातीला येतो. पुढच्या श्लोकांत भर्तृहरी गमतीने म्हणतात, एक वेळ वाळूतून तेल काढता येईल, पण हट्टी मूर्खाची समजूत घालता येणार नाही.",
+    explanationMr: "हा श्लोक नीतिशतकाच्या अगदी सुरुवातीला येतो. पुढच्या श्लोकांत भर्तृहरी गमतीने म्हणतो, एक वेळ वाळूतून तेल काढता येईल, पण हट्टी मूर्खाची समजूत घालता येणार नाही.",
     source: "Nītiśataka, verse 3",
   },
   {
@@ -55,7 +55,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A good person who falls comes up again like a ball. A bad one falls like a lump of clay and stays there.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet takes two things every child knows, a ball and a lump of clay, and uses them to show how people differ.",
     meaningMr: "सज्जन माणूस पडला तरी चेंडूसारखा पुन्हा वर येतो. दुर्जन मात्र मातीच्या गोळ्यासारखा पडतो आणि तिथेच राहतो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. चेंडू आणि मातीचा गोळा या लहान मुलांच्याही ओळखीच्या वस्तू घेऊन कवी माणसांच्या स्वभावातला फरक दाखवतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. चेंडू आणि मातीचा गोळा या लहान मुलांच्याही ओळखीच्या वस्तू घेऊन कवी माणसांच्या स्वभावातला फरक दाखवतो.",
     source: "Nītiśataka, verse 4",
   },
   {
@@ -66,7 +66,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "With enough effort you might press oil out of sand. A thirsty man might drink from a mirage, and a wanderer might even find a hare’s horn. But nobody can win over a fool who has dug in his heels.",
     explanationEn: "Sand has no oil, a mirage has no water and a hare has no horn. The poet jokes that even these could happen sooner. He is not mocking people who know little, but the person who has decided he is right and will not budge. When an argument with such a person drags on, it is wise to stop.",
     meaningMr: "खूप प्रयत्न केला तर वाळू रगडून तेलही निघेल, तहानलेल्याला मृगजळातून पाणीही मिळेल आणि भटकता भटकता एखाद्याला सशाचे शिंगही सापडेल. पण हट्टाला पेटलेल्या मूर्खाची समजूत कोणालाच घालता येणार नाही.",
-    explanationMr: "वाळूत तेल नसते, मृगजळात पाणी नसते आणि सशाला शिंग नसते. या अशक्य गोष्टीही एक वेळ घडतील, असे कवी गमतीने म्हणतात. त्यांचा रोख कमी शिकलेल्या माणसावर नाही, तर आपलेच खरे मानून अडून बसलेल्या माणसावर आहे. अशा माणसाशी वाद लांबला, की थांबलेले बरे.",
+    explanationMr: "वाळूत तेल नसते, मृगजळात पाणी नसते आणि सशाला शिंग नसते. या अशक्य गोष्टीही एक वेळ घडतील, असे कवी गमतीने म्हणतो. त्याचा रोख कमी शिकलेल्या माणसावर नाही, तर आपलेच खरे मानून अडून बसलेल्या माणसावर आहे. अशा माणसाशी वाद लांबला, की थांबलेले बरे.",
     source: "Nītiśataka, verse 5",
   },
   {
@@ -77,7 +77,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Someone who hopes to lead the wicked to the right path with sweet, wise words is trying to tie up a raging elephant with lotus threads. He is trying to cut a diamond with the edge of a śirīṣa flower, or to sweeten the salt sea with one drop of honey.",
     explanationEn: "The śirīṣa is a very delicate flower and the diamond is the hardest of stones. The poet picks such mismatched pairs on purpose. He does not say that good words are useless, only that they fall short with a person who refuses to listen. Before giving advice, it helps to see whether the other person is ready to hear it.",
     meaningMr: "गोड उपदेशाने दुष्टांना सन्मार्गावर आणू पाहणारा माणूस जणू कोवळ्या कमळतंतूंनी पिसाळलेला हत्ती बांधायला निघतो. तो शिरीषाच्या फुलाच्या कडेने हिरा कापू पाहतो आणि मधाच्या एका थेंबाने खारा समुद्र गोड करू पाहतो.",
-    explanationMr: "शिरीषाचे फूल अतिशय नाजूक असते आणि हिरा सर्वांत कठीण. कवींनी मुद्दाम अशा विजोड जोड्या निवडल्या आहेत. ज्याला ऐकायचेच नाही, त्याच्यापुढे चांगले शब्दही अपुरे पडतात, असे त्यांना म्हणायचे आहे. उपदेश करण्याआधी समोरचा ऐकायला तयार आहे का, हे पाहावे.",
+    explanationMr: "शिरीषाचे फूल अतिशय नाजूक असते आणि हिरा सर्वांत कठीण. कवीने मुद्दाम अशा विजोड जोड्या निवडल्या आहेत. ज्याला ऐकायचेच नाही, त्याच्यापुढे चांगले शब्दही अपुरे पडतात, असे त्याला म्हणायचे आहे. उपदेश करण्याआधी समोरचा ऐकायला तयार आहे का, हे पाहावे.",
     source: "Nītiśataka, verse 6",
   },
   {
@@ -88,7 +88,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The Creator has given us one good cover for ignorance, and it is in our own hands: silence. In a gathering of the wise it is even an ornament for those who have not studied.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It is partly a joke and partly friendly advice. In the very next verse the poet admits that he too was once blind with pride.",
     meaningMr: "अज्ञान झाकण्यासाठी विधात्याने एक चांगले साधन दिले आहे, आणि ते आपल्याच हातात आहे. ते म्हणजे मौन. जाणत्यांच्या सभेत तर ते न शिकलेल्यांचा दागिनाच ठरते.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. त्यात थोडी थट्टा आहे आणि थोडा प्रेमाचा सल्लाही. यानंतरच्याच श्लोकात कवी ‘मीही कधी गर्वाने आंधळा झालो होतो’ अशी कबुली देतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. त्यात थोडी थट्टा आहे आणि थोडा प्रेमाचा सल्लाही. यानंतरच्याच श्लोकात कवी ‘मीही कधी गर्वाने आंधळा झालो होतो’ अशी कबुली देतो.",
     source: "Nītiśataka, verse 7",
   },
   {
@@ -99,7 +99,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When I knew a little, I was as blind with pride as a rutting elephant and thought I knew everything. When I had learned a little from the wise, I saw that I was a fool, and my pride left me like a fever.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. Here the poet is not giving advice to anyone else. He says “I”, and tells the story of his own pride.",
     meaningMr: "थोडेसे कळले तेव्हा मी हत्तीसारखा गर्वाने आंधळा झालो, आणि मला सगळे कळते असे वाटू लागले. जाणत्यांकडून थोडे थोडे शिकलो, तेव्हा आपण अडाणी आहोत हे कळले आणि ताप उतरावा तसा माझा गर्व उतरला.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. इथे कवी दुसऱ्याला उपदेश करत नाहीत. ‘मी’ असे म्हणून ते स्वतःच्याच गर्वाची गोष्ट सांगतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. इथे कवी दुसऱ्याला उपदेश करत नाही. ‘मी’ असे म्हणून तो स्वतःच्याच गर्वाची गोष्ट सांगतो.",
     source: "Nītiśataka, verse 8",
   },
   {
@@ -110,7 +110,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A dog happily gnaws a human bone that is full of worms, wet with spit, foul-smelling and bare of meat. Even if Indra himself is standing beside it, the dog feels no shame. A petty creature never sees how worthless its prize is.",
     explanationEn: "Indra is the king of the gods, yet the dog has eyes only for the bone. The poet is really talking about people. Someone wrapped up in a petty gain no longer notices what he is clinging to, or how it looks to others. The picture is disgusting, and it is meant to be.",
     meaningMr: "किडे पडलेले, लाळेने भिजलेले, दुर्गंधी सुटलेले आणि मांस नसलेले माणसाचे हाड कुत्रा आवडीने चघळतो. शेजारी इंद्र उभा असला तरी त्याला संकोच वाटत नाही. क्षुद्र जीवाला आपल्या हातातली वस्तू किती फालतू आहे, हे कळत नाही.",
-    explanationMr: "इंद्र हा देवांचा राजा, पण तो शेजारी उभा असतानाही कुत्र्याचे लक्ष हाडावरच असते. कुत्र्याच्या आडून कवी माणसाविषयीच बोलत आहेत. क्षुल्लक लाभात गुरफटलेल्या माणसाला आपण काय धरून बसलो आहोत आणि ते पाहून लोक काय म्हणतील, याचे भान उरत नाही. चित्र किळसवाणे आहे, आणि ते तसे मुद्दामच रंगवले आहे.",
+    explanationMr: "इंद्र हा देवांचा राजा, पण तो शेजारी उभा असतानाही कुत्र्याचे लक्ष हाडावरच असते. कुत्र्याच्या आडून कवी माणसाविषयीच बोलत आहे. क्षुल्लक लाभात गुरफटलेल्या माणसाला आपण काय धरून बसलो आहोत आणि ते पाहून लोक काय म्हणतील, याचे भान उरत नाही. चित्र किळसवाणे आहे, आणि ते तसे मुद्दामच रंगवले आहे.",
     source: "Nītiśataka, verse 9",
   },
   {
@@ -121,7 +121,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The Gaṅgā came from heaven to Śiva’s head, from there to the Himālaya, from the high mountain to the plains, and from the plains to the sea. She kept going lower and lower. Those who lose their good sense also fall, and in a hundred ways.",
     explanationEn: "In the old story, Śiva caught the Gaṅgā in his matted hair when she came down from heaven. The poet looks at that journey in a playful way and sees a picture of decline in it. People do not reach the bottom in one jump either. One wrong step makes the next one easier, so the first is the one to watch.",
     meaningMr: "गंगा स्वर्गातून शंकराच्या मस्तकावर, तिथून हिमालयावर, पर्वतावरून जमिनीवर आणि जमिनीवरून समुद्रात अशी खाली खालीच येत राहिली. ज्यांचा विवेक सुटतो, त्यांची घसरणही अशीच शेकडो वाटांनी होते.",
-    explanationMr: "गंगा स्वर्गातून पृथ्वीवर आली, तेव्हा शंकराने तिला आपल्या जटांत झेलले, अशी कथा आहे. कवींनी त्या प्रवासाकडे वेगळ्या नजरेने पाहिले आणि त्यात घसरणीचे चित्र शोधले. माणूसही एकदम तळाला जात नाही. एक चुकीची पायरी उतरली, की पुढची सोपी वाटते, म्हणून पहिल्याच पायरीवर सावध व्हावे.",
+    explanationMr: "गंगा स्वर्गातून पृथ्वीवर आली, तेव्हा शंकराने तिला आपल्या जटांत झेलले, अशी कथा आहे. कवीने त्या प्रवासाकडे वेगळ्या नजरेने पाहिले आणि त्यात घसरणीचे चित्र शोधले. माणूसही एकदम तळाला जात नाही. एक चुकीची पायरी उतरली, की पुढची सोपी वाटते, म्हणून पहिल्याच पायरीवर सावध व्हावे.",
     source: "Nītiśataka, verse 10",
   },
   {
@@ -132,7 +132,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Water puts out fire, an umbrella keeps off the sun, a goad controls a raging elephant and a stick controls cattle and donkeys. There are medicines for illness and chants for poison. The books have a remedy for everything, but none for a fool.",
     explanationEn: "The poet names one trouble after another and gives the cure for each, until he reaches the fool and gives up. Chants against poison were a custom of his time, which is why they appear here. For a snakebite today, go straight to a hospital.",
     meaningMr: "आग पाण्याने विझवता येते, ऊन छत्रीने अडवता येते, माजलेला हत्ती अंकुशाने आणि गुरे आणि गाढवे काठीने आवरता येतात. रोगावर औषधे आणि विषावर मंत्र आहेत. शास्त्रांनी सगळ्यावर उपाय सांगितला आहे, पण मूर्खपणावर औषध नाही.",
-    explanationMr: "कवी एकेक संकट घेतात आणि त्यावरचा उपाय सांगतात. जगात सगळ्यावर इलाज आहे असे वाटू लागते, तेवढ्यात ते मूर्खापाशी येऊन हात टेकतात. त्या काळी विषावर मंत्र म्हणण्याची रीत होती, म्हणून तिचा उल्लेख आला आहे. साप चावला, तर आज लगेच रुग्णालयातच जायला हवे.",
+    explanationMr: "कवी एकेक संकट घेतो आणि त्यावरचा उपाय सांगतो. जगात सगळ्यावर इलाज आहे असे वाटू लागते, तेवढ्यात तो मूर्खापाशी येऊन हात टेकतो. त्या काळी विषावर मंत्र म्हणण्याची रीत होती, म्हणून तिचा उल्लेख आला आहे. साप चावला, तर आज लगेच रुग्णालयातच जायला हवे.",
     source: "Nītiśataka, verse 11",
   },
   {
@@ -143,7 +143,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A person with no feeling for literature, music or art is simply an animal without a tail and horns. He manages to live without eating grass, and that is great good luck for the other animals.",
     explanationEn: "The fun of the verse is in its last pinch. If such a man ate grass too, the poor cattle would have none left! The words are harsh, since not everyone gets the chance to learn an art. Still, the poet is right to wish that our days should hold a song or a book as well as our meals.",
     meaningMr: "ज्याला साहित्य, संगीत आणि कला यांची काहीच ओढ नाही, तो शेपूट आणि शिंगे नसलेला पशूच आहे. तो गवत न खाता जगतो, हे इतर पशूंचे मोठे भाग्यच म्हणायचे.",
-    explanationMr: "शेवटच्या चिमट्यात या श्लोकाची गंमत आहे. असा माणूस गवतही खाऊ लागला असता, तर बिचाऱ्या जनावरांना चारा उरला नसता! हे बोलणे कठोर आहे, कारण सगळ्यांनाच कला शिकण्याची संधी मिळत नाही. पण पोट भरण्यापलीकडे एखादे गाणे, एखादे पुस्तक आपल्या दिवसात असावे, हा कवींचा आग्रह समजण्यासारखा आहे.",
+    explanationMr: "शेवटच्या चिमट्यात या श्लोकाची गंमत आहे. असा माणूस गवतही खाऊ लागला असता, तर बिचाऱ्या जनावरांना चारा उरला नसता! हे बोलणे कठोर आहे, कारण सगळ्यांनाच कला शिकण्याची संधी मिळत नाही. पण पोट भरण्यापलीकडे एखादे गाणे, एखादे पुस्तक आपल्या दिवसात असावे, हा कवीचा आग्रह समजण्यासारखा आहे.",
     source: "Nītiśataka, verse 12",
   },
   {
@@ -154,7 +154,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "People who have no learning, no self-discipline, no generosity, no knowledge, no character, no good qualities and no sense of what is right are a burden on the earth. They are animals walking about in human form.",
     explanationEn: "The poet does not think that a human body is enough to make us human. He lists seven things and scolds the person who has none of them. The language is severe. It is better used as a question to ourselves than as an insult to others: which of these seven do I have?",
     meaningMr: "ज्यांच्याकडे विद्या नाही, तप नाही, दानाची वृत्ती नाही, ज्ञान, शील, गुण आणि धर्मही नाही, ती माणसे पृथ्वीला भार आहेत. ती माणसाच्या रूपात फिरणारी जनावरेच आहेत.",
-    explanationMr: "माणसाचे शरीर मिळाले म्हणजे माणूसपण आलेच, असे कवी मानत नाहीत. त्यांनी सात गोष्टींची यादी दिली आहे आणि त्यांपैकी एकही नसलेल्या माणसाला ते फटकारतात. श्लोकाची भाषा कडक आहे. ती दुसऱ्याला हिणवण्यासाठी वापरण्यापेक्षा, या सातांपैकी आपल्याकडे काय आहे, हे स्वतःला विचारण्यासाठी वापरावी.",
+    explanationMr: "माणसाचे शरीर मिळाले म्हणजे माणूसपण आलेच, असे कवी मानत नाही. त्याने सात गोष्टींची यादी दिली आहे आणि त्यांपैकी एकही नसलेल्या माणसाला तो फटकारतो. श्लोकाची भाषा कडक आहे. ती दुसऱ्याला हिणवण्यासाठी वापरण्यापेक्षा, या सातांपैकी आपल्याकडे काय आहे, हे स्वतःला विचारण्यासाठी वापरावी.",
     source: "Nītiśataka, verse 13",
   },
   {
@@ -165,7 +165,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "It is better to wander through wild mountains with the creatures of the forest than to share the company of fools, even in Indra’s own palace.",
     explanationEn: "Indra’s palace stands for every comfort, and the wild mountains stand for hardship and fear. The poet still picks the mountains. Who is with us matters more to him than how fine the place is. It is a useful thought when we weigh up a well-paid job or a glittering party.",
     meaningMr: "दुर्गम डोंगरदऱ्यांत रानटी प्राण्यांबरोबर भटकणे एक वेळ परवडले. पण मूर्खांची संगत इंद्राच्या महालातही नको.",
-    explanationMr: "इंद्राचा महाल म्हणजे सुखसोयींची परिसीमा, आणि दुर्गम डोंगर म्हणजे कष्ट आणि भीती. तरीही कवी डोंगर निवडतात. जागा किती चांगली आहे, यापेक्षा सोबत कोणाची आहे, याला ते जास्त महत्त्व देतात. मोठ्या पगाराची नोकरी किंवा झगमगीत समारंभ यांबद्दलही हा विचार करून पाहण्यासारखा आहे.",
+    explanationMr: "इंद्राचा महाल म्हणजे सुखसोयींची परिसीमा, आणि दुर्गम डोंगर म्हणजे कष्ट आणि भीती. तरीही कवी डोंगर निवडतो. जागा किती चांगली आहे, यापेक्षा सोबत कोणाची आहे, याला तो जास्त महत्त्व देतो. मोठ्या पगाराची नोकरी किंवा झगमगीत समारंभ यांबद्दलही हा विचार करून पाहण्यासारखा आहे.",
     source: "Nītiśataka, verse 14",
   },
   {
@@ -176,7 +176,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When famous poets, with fine speech shaped by study and learning worth passing on to students, live in poverty, the ruler of that land is the dull one. Poets are rich even without money. If gems are priced too low, blame the bad appraiser and not the gems.",
     explanationEn: "When a learned person is poor, people tend to look down on him. The poet turns the blame around and puts it on the king. An ignorant jeweller may pay the price of glass for a diamond, but it is still a diamond. There is comfort here for anyone whose good work has gone unnoticed.",
     meaningMr: "शास्त्राने घडवलेली सुंदर वाणी आणि शिष्यांना देण्याजोगी विद्या असलेले नामवंत कवी ज्याच्या राज्यात गरीब राहतात, त्या राजालाच पारख नाही. कवी धनाशिवायही श्रीमंतच असतात. रत्नाची किंमत कमी ठरवली, तर दोष पारख्याचा असतो, रत्नाचा नव्हे.",
-    explanationMr: "विद्वान माणूस गरीब असेल, तर लोक त्यालाच नावे ठेवतात. कवी हा दोष उलटा फिरवतात आणि राजाला जबाबदार धरतात. अडाणी जवाहिऱ्याने हिऱ्याला काचेचा भाव दिला, तरी हिरा हिराच राहतो. आपल्या कामाची कदर झाली नाही, म्हणून ते काम कमी दर्जाचे ठरत नाही, हा दिलासा या चित्रात आहे.",
+    explanationMr: "विद्वान माणूस गरीब असेल, तर लोक त्यालाच नावे ठेवतात. कवी हा दोष उलटा फिरवतो आणि राजाला जबाबदार धरतो. अडाणी जवाहिऱ्याने हिऱ्याला काचेचा भाव दिला, तरी हिरा हिराच राहतो. आपल्या कामाची कदर झाली नाही, म्हणून ते काम कमी दर्जाचे ठरत नाही, हा दिलासा या चित्रात आहे.",
     source: "Nītiśataka, verse 15",
   },
   {
@@ -187,7 +187,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Learning is wealth that no thief can see. It always does good, it grows when you give it away, and it is not lost even at the end of an age. Kings, do not be proud before those who have it. Who can compete with them?",
     explanationEn: "In this verse of the Nītiśataka, Bhartṛhari speaks straight to kings. Scholars and poets often lived on a king’s support in those days. The poet tells the one who pays to respect the one who knows.",
     meaningMr: "विद्या हे असे धन आहे, जे चोराला दिसत नाही, जे नेहमी भले करते आणि दिल्याने वाढतच जाते. ते युगाच्या शेवटीही नष्ट होत नाही. राजांनो, असे धन असणाऱ्यांपुढे गर्व करू नका. त्यांची बरोबरी कोण करणार?",
-    explanationMr: "नीतिशतकातला हा श्लोक भर्तृहरी थेट राजांना उद्देशून म्हणतात. त्या काळी विद्वान आणि कवी अनेकदा राजाच्या आश्रयाने राहत. पैसा देणाऱ्याने विद्येचा मान राखावा, असे कवी सुनावतात.",
+    explanationMr: "नीतिशतकातला हा श्लोक भर्तृहरी थेट राजांना उद्देशून म्हणतो. त्या काळी विद्वान आणि कवी अनेकदा राजाच्या आश्रयाने राहत. पैसा देणाऱ्याने विद्येचा मान राखावा, असे कवी सुनावतो.",
     source: "Nītiśataka, verse 16",
   },
   {
@@ -198,7 +198,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Do not insult scholars who have understood the highest truth. Wealth is as light as a blade of grass to them, so it cannot hold them. A lotus thread cannot hold back elephants whose temples are dark with fresh musth.",
     explanationEn: "Musth is the dark fluid that runs from the temples of a bull elephant in his season of strength. Nobody could tie up such an animal with a fine lotus thread. The poet is warning a king or a rich patron. A man who thinks that money can buy anyone has no hold on a person who does not want it.",
     meaningMr: "ज्यांना खरे ज्ञान झाले आहे, त्या पंडितांचा अपमान करू नकोस. त्यांना संपत्ती गवताच्या काडीसारखी वाटते, म्हणून ती त्यांना अडकवू शकत नाही. मदाने गंडस्थळ काळे झालेल्या हत्तींना कमळाचा तंतू बांधून ठेवू शकत नाही.",
-    explanationMr: "जोमात आलेल्या हत्तीच्या गंडस्थळातून एक काळपट स्राव वाहतो, त्याला मद म्हणतात. अशा हत्तीला कमळाच्या नाजूक तंतूने कोण बांधणार? कवी हे राजाला किंवा धनवंताला सुनावतात. पैशाने सगळे विकत घेता येते, असे ज्याला वाटते, त्याला पैशाची ओढच नसलेला माणूस कसा धरून ठेवता येईल?",
+    explanationMr: "जोमात आलेल्या हत्तीच्या गंडस्थळातून एक काळपट स्राव वाहतो, त्याला मद म्हणतात. अशा हत्तीला कमळाच्या नाजूक तंतूने कोण बांधणार? कवी हे राजाला किंवा धनवंताला सुनावतो. पैशाने सगळे विकत घेता येते, असे ज्याला वाटते, त्याला पैशाची ओढच नसलेला माणूस कसा धरून ठेवता येईल?",
     source: "Nītiśataka, verse 17",
   },
   {
@@ -209,7 +209,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "If the Creator is angry, he can take away the swan’s joy of playing among the lotuses. But even he cannot take away its fame for the skill of separating milk from water.",
     explanationEn: "Old poets imagined that a swan could drink only the milk from a mixture of milk and water. The bird became a sign of the mind that can tell good from bad. Circumstances may cost us a home, a post or our money. The poet says that a real skill, and the good name it has earned, stay with us.",
     meaningMr: "ब्रह्मदेव रागावले, तर ते हंसाचे कमळांच्या वनात विहरण्याचे सुख पार हिरावून घेतील. पण दूध आणि पाणी वेगळे करण्याच्या कौशल्याबद्दल हंसाची जी कीर्ती आहे, ती त्यांनाही काढून घेता येणार नाही.",
-    explanationMr: "एकत्र मिसळलेल्या दूध आणि पाण्यातून हंस फक्त दूध पितो, अशी जुनी कविकल्पना आहे. म्हणून हंस हे चांगले आणि वाईट ओळखणाऱ्या बुद्धीचे प्रतीक झाले. घर, पद किंवा पैसा परिस्थितीमुळे जाऊ शकतो. अंगी असलेले कौशल्य आणि त्यातून मिळालेले नाव मात्र आपल्याबरोबर राहते, असे कवी सांगतात.",
+    explanationMr: "एकत्र मिसळलेल्या दूध आणि पाण्यातून हंस फक्त दूध पितो, अशी जुनी कविकल्पना आहे. म्हणून हंस हे चांगले आणि वाईट ओळखणाऱ्या बुद्धीचे प्रतीक झाले. घर, पद किंवा पैसा परिस्थितीमुळे जाऊ शकतो. अंगी असलेले कौशल्य आणि त्यातून मिळालेले नाव मात्र आपल्याबरोबर राहते, असे कवी सांगतो.",
     source: "Nītiśataka, verse 18",
   },
   {
@@ -220,7 +220,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Armlets, necklaces, perfumes, flowers and dressed hair do not truly adorn a person. Only refined speech does. Other ornaments wear away, and the ornament of speech remains.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet goes through the things a rich person puts on, one by one, and says no to each. Only then does he come to speech.",
     meaningMr: "बाजूबंद, हार, उटणे, फुले किंवा केशरचना यांनी माणूस खरा शोभत नाही. सुसंस्कृत बोलणेच त्याला शोभा देते. बाकी दागिने झिजून जातात, बोलण्याचा दागिना मात्र टिकतो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कवी आधी सजण्याच्या एकेका वस्तूचे नाव घेतात आणि तिने माणूस खरा शोभत नाही, असे सांगतात. मग शेवटी ते बोलण्याकडे वळतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कवी आधी सजण्याच्या एकेका वस्तूचे नाव घेतो आणि तिने माणूस खरा शोभत नाही, असे सांगतो. मग शेवटी तो बोलण्याकडे वळतो.",
     source: "Nītiśataka, verse 19",
   },
   {
@@ -231,7 +231,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Learning is a person’s finest beauty and a safely hidden treasure. It brings enjoyment and a good name, and it is the teacher of teachers, your family in a foreign land and the highest deity. Kings honour learning and not wealth, and without it a person is like an animal.",
     explanationEn: "The poet gives learning one role after another: treasure, teacher, relative and deity. In a strange town where nobody knows us, the work we can do is what introduces us. The last line is harsh. It is best heard as a strong push to keep learning, and not as a sneer at those who never had the chance.",
     meaningMr: "विद्या हे माणसाचे खरे सौंदर्य आणि लपवून ठेवलेले धन आहे. ती सुख आणि कीर्ती देते, गुरूंचीही गुरू असते, परदेशात नातलगासारखी साथ देते आणि श्रेष्ठ देवता असते. राजे विद्येचा मान राखतात, धनाचा नाही, आणि विद्या नसलेला माणूस पशूसारखा असतो.",
-    explanationMr: "कवींनी विद्येला एकामागून एक रूपे दिली आहेत. ती कधी धन होते, कधी गुरू, कधी नातलग आणि कधी देवता. अनोळखी गावात ओळखीचे कोणी नसते, तेव्हा आपल्याला येणारे कामच आपली ओळख करून देते. शेवटचे वाक्य कठोर आहे, पण ते शिकण्याचा आग्रह धरण्यासाठी आहे, न शिकलेल्यांना हिणवण्यासाठी नाही.",
+    explanationMr: "कवीने विद्येला एकामागून एक रूपे दिली आहेत. ती कधी धन होते, कधी गुरू, कधी नातलग आणि कधी देवता. अनोळखी गावात ओळखीचे कोणी नसते, तेव्हा आपल्याला येणारे कामच आपली ओळख करून देते. शेवटचे वाक्य कठोर आहे, पण ते शिकण्याचा आग्रह धरण्यासाठी आहे, न शिकलेल्यांना हिणवण्यासाठी नाही.",
     source: "Nītiśataka, verse 20",
   },
   {
@@ -242,7 +242,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "With patience, who needs armour, with anger, who needs enemies, and with jealous kin, who needs fire? With a friend, who needs healing herbs, with wicked people about, who needs snakes, and with sound learning, who needs wealth? With modesty, who needs jewels, and with the gift of poetry, who needs a kingdom?",
     explanationEn: "The poet takes one quality after another and sets an object beside it. Patience protects like armour, and anger harms us from within like an enemy. When he compares kinsmen to fire, he is probably thinking of family quarrels over property. Much of what guards us, and much of what hurts us, turns out to lie in our own nature.",
     meaningMr: "क्षमा असेल तर चिलखत कशाला, राग असेल तर वेगळे शत्रू कशाला आणि भाऊबंद असतील तर आग कशाला? मित्र असेल तर औषध कशाला, दुर्जन असतील तर साप कशाला आणि चांगली विद्या असेल तर धन कशाला? लाज असेल तर दागिने कशाला आणि कवित्व असेल तर राज्य कशाला?",
-    explanationMr: "कवी एकेक गुण किंवा दोष घेतात आणि त्याच्या जोडीला एक वस्तू ठेवतात. क्षमा चिलखतासारखी जपते आणि राग शत्रूसारखा आतून घात करतो. भाऊबंदांना आग म्हणताना कवींच्या मनात वाटणीवरून होणारी भांडणे असावीत. आपले रक्षण करणाऱ्या आणि आपला घात करणाऱ्या बऱ्याच गोष्टी आपल्या स्वभावातच असतात, असे यातून दिसते.",
+    explanationMr: "कवी एकेक गुण किंवा दोष घेतो आणि त्याच्या जोडीला एक वस्तू ठेवतो. क्षमा चिलखतासारखी जपते आणि राग शत्रूसारखा आतून घात करतो. भाऊबंदांना आग म्हणताना कवीच्या मनात वाटणीवरून होणारी भांडणे असावीत. आपले रक्षण करणाऱ्या आणि आपला घात करणाऱ्या बऱ्याच गोष्टी आपल्या स्वभावातच असतात, असे यातून दिसते.",
     source: "Nītiśataka, verse 21",
   },
   {
@@ -253,7 +253,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Be courteous to your own people, kind to strangers, wily with the wicked, loving to the good, tactful with kings, honest with scholars, brave before enemies, patient with elders and bold with women. The world rests on men skilled in these arts.",
     explanationEn: "The poet’s point is that we cannot treat everyone in the same way. He sees reading people well as an art. Not all of his list can be accepted today. The advice to be bold with women is a prejudice of the men of his time and not a truth about women, who deserve the same respect and honesty as anyone.",
     meaningMr: "आपल्या माणसांशी सौजन्य, परक्यांवर दया, दुष्टांशी चतुराई, सज्जनांवर प्रेम, राजाशी धोरण, विद्वानांशी सरळपणा, शत्रूपुढे शौर्य, वडीलधाऱ्यांशी सहनशीलता आणि स्त्रियांशी धीटपणा ज्यांना जमतो, त्यांच्यावर जग टिकून आहे.",
-    explanationMr: "एकाच पद्धतीने सगळ्यांशी वागता येत नाही, म्हणून माणूस ओळखून वागणे ही कवी एक कला मानतात. स्त्रियांशी धीटपणे वागावे, हा सल्ला त्या काळच्या पुरुषांच्या पूर्वग्रहातून आला आहे. त्यांच्याशीही आदराने आणि सरळपणेच वागायला हवे.",
+    explanationMr: "एकाच पद्धतीने सगळ्यांशी वागता येत नाही, म्हणून माणूस ओळखून वागणे ही कवी एक कला मानतो. स्त्रियांशी धीटपणे वागावे, हा सल्ला त्या काळच्या पुरुषांच्या पूर्वग्रहातून आला आहे. त्यांच्याशीही आदराने आणि सरळपणेच वागायला हवे.",
     source: "Nītiśataka, verse 22",
   },
   {
@@ -264,7 +264,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Good company sharpens the mind, brings truth into our speech, raises our honour, keeps us from wrong and makes the heart glad. Tell me, what does it not do for us?",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet counts the gifts of good company one by one, and then turns to the reader with a question: “Tell me, what is left?”",
     meaningMr: "चांगल्या माणसांची संगत बुद्धी तल्लख करते, बोलण्यात खरेपणा आणते, मान वाढवते, वाईटापासून दूर ठेवते आणि मन प्रसन्न करते. सांगा, ती आपल्यासाठी काय करत नाही?",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कवी संगतीचा एकेक फायदा सांगत जातात आणि शेवटी वाचणाऱ्यालाच प्रश्न विचारतात: ‘आता तूच सांग, काय राहिले?’",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कवी संगतीचा एकेक फायदा सांगत जातो आणि शेवटी वाचणाऱ्यालाच प्रश्न विचारतो: ‘आता तूच सांग, काय राहिले?’",
     source: "Nītiśataka, verse 23",
   },
   {
@@ -275,7 +275,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Glory to the blessed master poets who have perfected the art of rasa. Their body of fame has no fear of old age or death.",
     explanationEn: "Everyone’s body grows tired and ends one day. The verse imagines that poets are given a second body, made of fame. Rasa is the feeling that fills us as we read a poem. We are reading these lines many centuries later, and in that sense the poet is still talking to us.",
     meaningMr: "रसपूर्ण काव्य रचण्यात सिद्धी मिळवलेल्या पुण्यवान कवींचा जयजयकार असो. त्यांच्या कीर्तीरूपी शरीराला म्हातारपणाची किंवा मरणाची भीती नसते.",
-    explanationMr: "प्रत्येक माणसाचे शरीर थकते आणि एक दिवस संपते. कवींना मात्र कीर्तीचे दुसरे शरीर मिळते, अशी इथली कल्पना आहे. रस म्हणजे कविता वाचताना मनात दाटून येणारी भावना. कित्येक शतकांनंतर आपण हा श्लोक वाचतो आहोत, आणि तो लिहिणारे कवी त्या अर्थाने अजून आपल्याशी बोलत आहेत.",
+    explanationMr: "प्रत्येक माणसाचे शरीर थकते आणि एक दिवस संपते. कवींना मात्र कीर्तीचे दुसरे शरीर मिळते, अशी इथली कल्पना आहे. रस म्हणजे कविता वाचताना मनात दाटून येणारी भावना. कित्येक शतकांनंतर आपण हा श्लोक वाचतो आहोत, आणि तो लिहिणारा कवी त्या अर्थाने अजून आपल्याशी बोलत आहे.",
     source: "Nītiśataka, verse 24",
   },
   {
@@ -286,7 +286,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A son of good character, a loving and faithful wife, a kind master, a warm friend, honest servants, a mind free of worry, good looks, lasting wealth and a face bright with learning: a person gains all these when Viṣṇu, who removes the world’s sorrows, is pleased.",
     explanationEn: "This is a picture of a happy home, seen through the eyes of a householder of the poet’s time. It holds money, but also people one can trust and a quiet mind. The poet believes that effort alone cannot bring all of this to one person. We can look with thanks at whichever of these we do have.",
     meaningMr: "सदाचारी मुलगा, प्रेमळ पतिव्रता पत्नी, प्रसन्न मालक, जिवलग मित्र, प्रामाणिक नोकर, चिंता नसलेले मन, सुंदर रूप, टिकणारी संपत्ती आणि विद्येने उजळलेला चेहरा, हे सगळे जगाची दुःखे दूर करणारा विष्णू प्रसन्न झाला तरच मिळते.",
-    explanationMr: "सुखी घराचे हे चित्र कवींनी त्यांच्या काळातल्या गृहस्थाच्या नजरेतून काढले आहे. त्यात पैशाबरोबर विश्वासू माणसे आणि शांत मनही आहे. एवढ्या सगळ्या गोष्टी एकाच माणसाला मिळणे फक्त प्रयत्नांनी साधत नाही, अशी कवींची श्रद्धा आहे. यांतले जे आपल्याला मिळाले आहे, त्याबद्दल कृतज्ञ असावे.",
+    explanationMr: "सुखी घराचे हे चित्र कवीने त्याच्या काळातल्या गृहस्थाच्या नजरेतून काढले आहे. त्यात पैशाबरोबर विश्वासू माणसे आणि शांत मनही आहे. एवढ्या सगळ्या गोष्टी एकाच माणसाला मिळणे फक्त प्रयत्नांनी साधत नाही, अशी कवीची श्रद्धा आहे. यांतले जे आपल्याला मिळाले आहे, त्याबद्दल कृतज्ञ असावे.",
     source: "Nītiśataka, verse 25",
   },
   {
@@ -297,7 +297,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Do not kill, do not take what belongs to others, and speak the truth. Give on time and as you are able, stay silent when others gossip about women, check your craving, be humble before elders and be kind to all beings. Every scripture agrees on this path to well-being.",
     explanationEn: "There are many scriptures, and they differ on many things. The poet says that all of them accept these eight. None of them needs a grand ritual or a large sum of money. Staying silent when men gossip about women is on the list too, and it is still good advice in an office or a phone group.",
     meaningMr: "कोणाचा जीव घेऊ नये, परक्याचे धन घेऊ नये आणि खरे बोलावे. जमेल तसे वेळेवर दान द्यावे, परस्त्रियांविषयीच्या गप्पांत गप्प राहावे, हाव आवरावी, वडीलधाऱ्यांशी नम्र असावे आणि सर्व जिवांवर दया करावी. कल्याणाचा हाच मार्ग सर्व शास्त्रांना मान्य आहे.",
-    explanationMr: "शास्त्रांचे अनेक बाबतींत मतभेद आहेत, तरी या आठ गोष्टी सगळ्यांना मान्य आहेत, असे कवी म्हणतात. त्यासाठी मोठे विधी किंवा खर्च लागत नाही. परक्या स्त्रियांविषयी गप्पा रंगल्या असताना गप्प राहावे, हा सल्लाही यादीत आहे. ऑफिसात किंवा फोनवरच्या ग्रुपमध्ये तो आजही उपयोगी पडतो.",
+    explanationMr: "शास्त्रांचे अनेक बाबतींत मतभेद आहेत, तरी या आठ गोष्टी सगळ्यांना मान्य आहेत, असे कवी म्हणतो. त्यासाठी मोठे विधी किंवा खर्च लागत नाही. परक्या स्त्रियांविषयी गप्पा रंगल्या असताना गप्प राहावे, हा सल्लाही यादीत आहे. ऑफिसात किंवा फोनवरच्या ग्रुपमध्ये तो आजही उपयोगी पडतो.",
     source: "Nītiśataka, verse 26",
   },
   {
@@ -308,7 +308,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Some people are so afraid of obstacles that they never begin. Some begin and stop when an obstacle comes. The best are struck by obstacles again and again, and still do not give up what they have begun.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It is not spoken to any one person but to every reader. It also stands near the start of the Vetālapañcaviṃśati, the book of the Vikram and Vetāl stories.",
     meaningMr: "काही जण अडचणींच्या भीतीने कामाला सुरुवातच करत नाहीत. काही जण सुरुवात करतात, पण अडचण आली की थांबतात. उत्तम माणसे मात्र पुन्हा पुन्हा अडचणी आल्या तरी हाती घेतलेले काम सोडत नाहीत.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. हाती घेतलेल्या कामात प्रत्येकालाच अडचणी येतात, म्हणून तो सगळ्यांना लागू पडतो. विक्रम-वेताळाच्या गोष्टी सांगणाऱ्या ‘वेतालपंचविंशति’तही तो सुरुवातीलाच येतो.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. हाती घेतलेल्या कामात प्रत्येकालाच अडचणी येतात, म्हणून तो सगळ्यांना लागू पडतो. विक्रम-वेताळाच्या गोष्टी सांगणाऱ्या ‘वेतालपंचविंशति’तही तो सुरुवातीलाच येतो.",
     source: "Nītiśataka, verse 27",
   },
   {
@@ -330,7 +330,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A lion may be starving, wasted by age, weak, in misery, his splendour gone and his life slipping away. Will he, the first among the proud, eat dry grass? He still longs only for the great elephant he has brought down himself.",
     explanationEn: "The poet piles one misfortune after another on the lion and then asks a single question. The lion is a person with self-respect, and dry grass is the shameful compromise. Even in hardship there are things such a person cannot bring himself to do. Still, asking for help or doing humble work in time of need is nothing to be ashamed of.",
     meaningMr: "भुकेने व्याकूळ, म्हातारपणाने वाळलेला, थकलेला, तेज गेलेला आणि मरायला टेकलेला असला, तरी सिंह वाळके गवत खाईल का? मानी प्राण्यांत अग्रेसर असलेल्या सिंहाला मत्त हत्तीच्या मांसाचीच आस असते.",
-    explanationMr: "कवींनी सिंहावर एकामागून एक संकटे आलेली दाखवली आहेत आणि मग एकच प्रश्न विचारला आहे. इथे सिंह म्हणजे स्वाभिमानी माणूस, आणि वाळके गवत म्हणजे लाज सोडून केलेली तडजोड. हाल झाले तरी अशा माणसाला काही गोष्टी करवत नाहीत. मात्र गरजेच्या वेळी मदत मागणे किंवा साधे काम करणे यात कमीपणा नाही, हेही लक्षात ठेवावे.",
+    explanationMr: "कवीने सिंहावर एकामागून एक संकटे आलेली दाखवली आहेत आणि मग एकच प्रश्न विचारला आहे. इथे सिंह म्हणजे स्वाभिमानी माणूस, आणि वाळके गवत म्हणजे लाज सोडून केलेली तडजोड. हाल झाले तरी अशा माणसाला काही गोष्टी करवत नाहीत. मात्र गरजेच्या वेळी मदत मागणे किंवा साधे काम करणे यात कमीपणा नाही, हेही लक्षात ठेवावे.",
     source: "Nītiśataka, verse 29",
   },
   {
@@ -341,7 +341,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A dog is delighted with a dirty, meatless bone that has only a little sinew and fat on it, though it does nothing for his hunger. A lion lets go the jackal that has come within his reach and kills an elephant. Even in hard times, everyone seeks a reward that matches their spirit.",
     explanationEn: "A dog and a lion stand here for two kinds of people. One is content with whatever turns up, while the other passes over the easy catch and goes after something difficult. The poet says that our choices in hard times show our nature. We face the same question when we wonder whether to take the first offer or wait.",
     meaningMr: "थोडे स्नायू आणि चरबी चिकटलेले, घाणेरडे, मांस नसलेले हाड मिळाले तरी कुत्रा खूश होतो, पण त्याने त्याची भूक भागत नाही. सिंह मात्र जवळ आलेल्या कोल्ह्याला सोडून हत्तीलाच मारतो. संकटातही प्रत्येक जण आपल्या वकुबाला साजेसेच फळ शोधतो.",
-    explanationMr: "इथे कुत्रा आणि सिंह यांच्या रूपाने दोन प्रकारची माणसे दाखवली आहेत. एकाला मिळेल ते पुरते, तर दुसरा सहज हाती आलेले सोडून अवघड ध्येयामागे जातो. अडचणीच्या काळात आपण काय निवडतो, यावरून आपला स्वभाव दिसतो, असे कवी म्हणतात. हाताशी आलेली पहिली संधी घ्यायची की थांबायचे, हा प्रश्न आपल्यालाही पडतो.",
+    explanationMr: "इथे कुत्रा आणि सिंह यांच्या रूपाने दोन प्रकारची माणसे दाखवली आहेत. एकाला मिळेल ते पुरते, तर दुसरा सहज हाती आलेले सोडून अवघड ध्येयामागे जातो. अडचणीच्या काळात आपण काय निवडतो, यावरून आपला स्वभाव दिसतो, असे कवी म्हणतो. हाताशी आलेली पहिली संधी घ्यायची की थांबायचे, हा प्रश्न आपल्यालाही पडतो.",
     source: "Nītiśataka, verse 30",
   },
   {
@@ -352,7 +352,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A dog wags his tail before the person who feeds him, drops down at his feet, and rolls on the ground to show his mouth and belly. The noble elephant only looks on calmly, and eats after being coaxed a hundred times.",
     explanationEn: "Both animals get their food from people, but they take it differently. The grovelling dog is a picture of the flatterer, and the elephant is a picture of someone who keeps his dignity. The poet is hardly fair to the affection of dogs. Still, his point holds: we can accept something from others with our heads held high.",
     meaningMr: "कुत्रा अन्न देणाऱ्यापुढे शेपूट हलवतो, पायांशी लोळण घेतो आणि जमिनीवर पडून तोंड व पोट दाखवतो. गजराज मात्र धीरगंभीर नजरेने पाहतो आणि शंभर वेळा मनधरणी केल्यावरच खातो.",
-    explanationMr: "दोघांनाही अन्न माणसाकडूनच मिळते, पण ते घेण्याची रीत वेगळी आहे. कुत्र्याचे लोटांगण हे खुशामत करणाऱ्या माणसाचे चित्र आहे, आणि हत्ती स्वतःचा आब राखणाऱ्याचे. कुत्र्याच्या प्रेमळपणाला कवी इथे न्याय देत नाहीत, हे खरे. पण कोणाकडून काही घेताना ताठ मान ठेवता येते, हा त्यांचा मुद्दा पटतो.",
+    explanationMr: "दोघांनाही अन्न माणसाकडूनच मिळते, पण ते घेण्याची रीत वेगळी आहे. कुत्र्याचे लोटांगण हे खुशामत करणाऱ्या माणसाचे चित्र आहे, आणि हत्ती स्वतःचा आब राखणाऱ्याचे. कुत्र्याच्या प्रेमळपणाला कवी इथे न्याय देत नाही, हे खरे. पण कोणाकडून काही घेताना ताठ मान ठेवता येते, हा त्याचा मुद्दा पटतो.",
     source: "Nītiśataka, verse 31",
   },
   {
@@ -363,7 +363,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In this ever-turning world, who dies and is not born again? But only that person is truly born whose birth helps the family to rise.",
     explanationEn: "The verse rests on the traditional belief that birth and death keep turning like a wheel. Everyone gets to be born, says the poet, so there is nothing special in that. His question is whether others are better off because of us. He thinks of the family line, but we can think of our neighbourhood, school or village as well.",
     meaningMr: "या फिरत्या संसारात मेलेला कोण पुन्हा जन्माला येत नाही? पण ज्याच्या जन्मामुळे त्याच्या वंशाची भरभराट होते, त्याचाच जन्म खरा.",
-    explanationMr: "जन्म आणि मृत्यू यांचे चक्र सतत फिरत असते, या पारंपरिक समजुतीवर हा श्लोक आधारलेला आहे. जन्म सगळ्यांनाच मिळतो, म्हणून त्यात विशेष काही नाही, असे कवी म्हणतात. आपल्यामुळे इतरांचे काही भले झाले का, हा त्यांचा प्रश्न आहे. त्यांनी वंशाचा विचार केला, पण आपण शेजार, शाळा किंवा गाव यांचाही विचार करू शकतो.",
+    explanationMr: "जन्म आणि मृत्यू यांचे चक्र सतत फिरत असते, या पारंपरिक समजुतीवर हा श्लोक आधारलेला आहे. जन्म सगळ्यांनाच मिळतो, म्हणून त्यात विशेष काही नाही, असे कवी म्हणतो. आपल्यामुळे इतरांचे काही भले झाले का, हा त्याचा प्रश्न आहे. त्याने वंशाचा विचार केला, पण आपण शेजार, शाळा किंवा गाव यांचाही विचार करू शकतो.",
     source: "Nītiśataka, verse 32",
   },
   {
@@ -385,7 +385,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "There are five or six other honoured planets, such as Jupiter, but Rāhu loves a real test of strength and does not quarrel with them. Look, brother: this demon king, with only his head left, swallows just the blazing Sun and Moon on eclipse days.",
     explanationEn: "In the old story, Rāhu drank the nectar of the gods by a trick and Viṣṇu cut off his head. That head is said to swallow the Sun and the Moon, and this was how the tale explained eclipses. The poet admires the way Rāhu, with his body gone, still takes on only the mightiest. Bold people, he suggests, choose rivals who are their match.",
     meaningMr: "गुरूसारखे आणखी पाच-सहा मानाचे ग्रह आहेत, पण पराक्रमाची आवड असलेला राहू त्यांच्याशी वैर धरत नाही. मित्रा, बघ, नुसते डोके उरलेला हा दानवराज ग्रहणाच्या दिवशी तेजस्वी सूर्य आणि चंद्र यांनाच गिळतो.",
-    explanationMr: "राहूने कपटाने अमृत प्यायले, तेव्हा विष्णूने त्याचे डोके उडवले, अशी पुराणकथा आहे. तेच डोके सूर्य आणि चंद्र यांना गिळते, म्हणून ग्रहण लागते, असे त्या कथेत सांगितले आहे. शरीर गेले तरी राहू बलाढ्यांशीच झुंज घेतो, हे कवींना भावले आहे. पराक्रमी माणूस आपल्या तोडीचाच प्रतिस्पर्धी निवडतो, असे त्यांना सुचवायचे आहे.",
+    explanationMr: "राहूने कपटाने अमृत प्यायले, तेव्हा विष्णूने त्याचे डोके उडवले, अशी पुराणकथा आहे. तेच डोके सूर्य आणि चंद्र यांना गिळते, म्हणून ग्रहण लागते, असे त्या कथेत सांगितले आहे. शरीर गेले तरी राहू बलाढ्यांशीच झुंज घेतो, हे कवीला भावले आहे. पराक्रमी माणूस आपल्या तोडीचाच प्रतिस्पर्धी निवडतो, असे त्याला सुचवायचे आहे.",
     source: "Nītiśataka, verse 34",
   },
   {
@@ -396,7 +396,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The serpent Śeṣa carries all the worlds on his hoods, and the king of tortoises always holds Śeṣa on his back. The ocean holds even that tortoise in its lap, as if it were nothing. Truly, there is no limit to what the great can do.",
     explanationEn: "In the old stories the earth rests on the hoods of the serpent Śeṣa, and a giant tortoise supports him from below. The poet stacks one layer on another until he comes to the ocean, which bears it all without any fuss. People who do great work are often like that. We notice how much they carry only much later.",
     meaningMr: "शेषनाग आपल्या फण्यांवर सगळी भुवने पेलतो आणि त्या शेषाला कूर्मराज सतत आपल्या पाठीवर धरून असतो. त्या कूर्मालाही समुद्र सहज आपल्या कुशीत सामावून घेतो. खरेच, थोरांच्या सामर्थ्याला सीमा नसते.",
-    explanationMr: "पुराणांत पृथ्वी शेषनागाच्या फण्यांवर आहे आणि त्याच्याखाली एक प्रचंड कासव आहे, अशी कल्पना आहे. कवी असे थर रचत शेवटी समुद्रापाशी येतात, जो एवढा भार जराही गाजावाजा न करता वाहतो. मोठे काम करणारी माणसेही सहसा अशीच असतात. त्यांच्या कामाची जाणीव आपल्याला उशिरा होते.",
+    explanationMr: "पुराणांत पृथ्वी शेषनागाच्या फण्यांवर आहे आणि त्याच्याखाली एक प्रचंड कासव आहे, अशी कल्पना आहे. कवी असे थर रचत शेवटी समुद्रापाशी येतो, जो एवढा भार जराही गाजावाजा न करता वाहतो. मोठे काम करणारी माणसेही सहसा अशीच असतात. त्यांच्या कामाची जाणीव आपल्याला उशिरा होते.",
     source: "Nītiśataka, verse 35",
   },
   {
@@ -407,7 +407,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Better to have lost his wings to the fiery blows of proud Indra’s thunderbolt. It did not become Maināka, son of the Himālaya, to dive into the sea for safety while his father was helpless with pain.",
     explanationEn: "In the old story mountains once had wings, and Indra cut them off with his thunderbolt. Maināka, the son of the Himālaya, hid in the ocean and kept his. It troubles the poet that someone should save only himself while his own people suffer. He suggests that we stay close when our family needs us.",
     meaningMr: "मस्तवाल इंद्राच्या वज्राचे आग ओकणारे घाव सोसून मैनाकाचे पंख तुटले असते, तरी चालले असते. पण वडील हिमालय संकटात तळमळत असताना तो समुद्रात उडी घेऊन लपला, हे त्याला शोभले नाही.",
-    explanationMr: "पूर्वी पर्वतांना पंख होते आणि इंद्राने वज्राने ते कापले, अशी पुराणकथा आहे. हिमालयाचा मुलगा मैनाक समुद्रात लपला आणि त्याचे पंख वाचले. आपली माणसे संकटात असताना फक्त स्वतःला वाचवणे कवींना खटकते. जवळच्यांना गरज असेल तेव्हा सोबत राहावे, असे ते सुचवतात.",
+    explanationMr: "पूर्वी पर्वतांना पंख होते आणि इंद्राने वज्राने ते कापले, अशी पुराणकथा आहे. हिमालयाचा मुलगा मैनाक समुद्रात लपला आणि त्याचे पंख वाचले. आपली माणसे संकटात असताना फक्त स्वतःला वाचवणे कवीला खटकते. जवळच्यांना गरज असेल तेव्हा सोबत राहावे, असे तो सुचवतो.",
     source: "Nītiśataka, verse 36",
   },
   {
@@ -418,7 +418,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The sunstone has no life, yet it bursts into flame the moment the sun’s rays touch it. How, then, can a person of spirit put up with an insult from others?",
     explanationEn: "People once believed that the sunstone gives off fire when sunlight falls on it. The Sanskrit word pāda means both “ray” and “foot”, so the poet can joke that the sun has kicked the stone. He takes it as natural that an insult should make us burn. What we then do with that anger is still up to us.",
     meaningMr: "सूर्यकांत मणी निर्जीव असतो, तरी सूर्याच्या किरणांचा स्पर्श होताच तो पेट घेतो. मग तेजस्वी माणूस दुसऱ्याने केलेला अपमान कसा सहन करेल?",
-    explanationMr: "सूर्याचे किरण पडले की सूर्यकांत मण्यातून आग निघते, अशी जुनी समजूत आहे. संस्कृतमध्ये ‘पाद’ या शब्दाचे किरण आणि पाय असे दोन अर्थ होतात, त्यामुळे सूर्याने मण्याला जणू लाथ मारली, अशी गंमत इथे साधली आहे. अपमान झाल्यावर राग येणे स्वाभाविक आहे, असे कवी मानतात. त्या रागाचे काय करायचे, हे मात्र आपल्या हातात असते.",
+    explanationMr: "सूर्याचे किरण पडले की सूर्यकांत मण्यातून आग निघते, अशी जुनी समजूत आहे. संस्कृतमध्ये ‘पाद’ या शब्दाचे किरण आणि पाय असे दोन अर्थ होतात, त्यामुळे सूर्याने मण्याला जणू लाथ मारली, अशी गंमत इथे साधली आहे. अपमान झाल्यावर राग येणे स्वाभाविक आहे, असे कवी मानतो. त्या रागाचे काय करायचे, हे मात्र आपल्या हातात असते.",
     source: "Nītiśataka, verse 37",
   },
   {
@@ -429,7 +429,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Even a lion cub leaps at elephants whose cheeks are dark with musth. That is simply the nature of the brave. Spirit does not depend on age.",
     explanationEn: "Musth is the fluid that runs from the temples of a bull elephant in his most dangerous season. The little cub is not afraid of him. The poet is telling us not to judge what people can do by how old they are. When a child at home or a new colleague suggests something, it is worth listening.",
     meaningMr: "सिंहाचा छावाही मदाने गाल काळवंडलेल्या हत्तींवर झेप घेतो. धाडसी जिवांचा हा स्वभावच असतो. तेज वयावर अवलंबून नसते.",
-    explanationMr: "मद म्हणजे जोमात आलेल्या हत्तीच्या गंडस्थळातून वाहणारा स्राव, आणि असा हत्ती फार धोकादायक असतो. तरी छोटा छावा त्याला घाबरत नाही. कोणाचे वय पाहून त्याची कुवत ठरवू नये, असे कवींना सांगायचे आहे. घरातल्या लहान मुलाने किंवा नव्या सहकाऱ्याने काही सुचवले, तर ते ऐकून घ्यायला हरकत नाही.",
+    explanationMr: "मद म्हणजे जोमात आलेल्या हत्तीच्या गंडस्थळातून वाहणारा स्राव, आणि असा हत्ती फार धोकादायक असतो. तरी छोटा छावा त्याला घाबरत नाही. कोणाचे वय पाहून त्याची कुवत ठरवू नये, असे कवीला सांगायचे आहे. घरातल्या लहान मुलाने किंवा नव्या सहकाऱ्याने काही सुचवले, तर ते ऐकून घ्यायला हरकत नाही.",
     source: "Nītiśataka, verse 38",
   },
   {
@@ -440,7 +440,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Let caste sink to the underworld, and let all the virtues sink lower still. Let character fall off a cliff, let the family name burn, and let lightning strike that enemy called courage. Give us only money, for without it all these virtues are worth no more than a bit of straw.",
     explanationEn: "This is not the poet’s own creed. He speaks in the voice of a man who cares for nothing but money, and he mocks him. That society took great pride in caste, family, character and courage, yet it did not notice the virtues of the poor. The verse can also be read as anger at that pretence.",
     meaningMr: "जात पाताळात जावो आणि गुण त्याहूनही खाली जावोत. शील कड्यावरून कोसळो, घराणे आगीत जळून जावो आणि शौर्य नावाच्या त्या वैऱ्यावर वीज पडो. आम्हाला फक्त पैसा मिळो, कारण तो नसेल तर या सगळ्या गुणांची किंमत गवताच्या काडीएवढीच.",
-    explanationMr: "हे कवींचे स्वतःचे मत नाही. पैशापुढे सगळे तुच्छ मानणाऱ्या माणसाच्या तोंडून ते बोलत आहेत आणि त्याची टर उडवत आहेत. जात, घराणे, शील आणि शौर्य यांचा त्या समाजात मोठा अभिमान बाळगला जाई, पण तोच समाज गरिबाचे गुण पाहत नसे. कवींची चीड त्या ढोंगावरही असावी.",
+    explanationMr: "हे कवीचे स्वतःचे मत नाही. पैशापुढे सगळे तुच्छ मानणाऱ्या माणसाच्या तोंडून तो बोलत आहे आणि त्याची टर उडवत आहे. जात, घराणे, शील आणि शौर्य यांचा त्या समाजात मोठा अभिमान बाळगला जाई, पण तोच समाज गरिबाचे गुण पाहत नसे. कवीची चीड त्या ढोंगावरही असावी.",
     source: "Nītiśataka, verse 39",
   },
   {
@@ -451,7 +451,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The senses are as sound as before, the name is the same, the mind is as sharp and the speech has not changed. Yet once the warmth of money is gone, the same man becomes someone else in a moment. How strange that is!",
     explanationEn: "Nothing in the man has changed. What changes is the way people look at him, and sometimes his trust in himself. The poet calls money a warmth, and a person feels the cold when it goes. We might ask ourselves whether we still treat a friend who has lost a job or a business just as we did before.",
     meaningMr: "तीच धडधाकट इंद्रिये, तेच नाव, तीच तल्लख बुद्धी आणि तेच बोलणे. पण पैशाची ऊब गेली, की तोच माणूस एका क्षणात कोणी वेगळाच होतो. हे किती विचित्र आहे!",
-    explanationMr: "माणसात काहीच बदललेले नसते. बदलते ती लोकांची नजर आणि कधी कधी त्याचा स्वतःवरचा विश्वास. कवींनी पैशाला ऊब म्हटले आहे, आणि ती गेली की माणूस गारठतो. नोकरी किंवा धंदा गेलेल्या ओळखीच्या माणसाशी आपण पूर्वीसारखेच वागतो का, हा प्रश्न हा श्लोक वाचून स्वतःला विचारता येतो.",
+    explanationMr: "माणसात काहीच बदललेले नसते. बदलते ती लोकांची नजर आणि कधी कधी त्याचा स्वतःवरचा विश्वास. कवीने पैशाला ऊब म्हटले आहे, आणि ती गेली की माणूस गारठतो. नोकरी किंवा धंदा गेलेल्या ओळखीच्या माणसाशी आपण पूर्वीसारखेच वागतो का, हा प्रश्न हा श्लोक वाचून स्वतःला विचारता येतो.",
     source: "Nītiśataka, verse 40",
   },
   {
@@ -462,7 +462,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A man with money is well born, a scholar, well read and a judge of merit. He alone speaks well, and he alone is handsome. All the virtues go to live with gold.",
     explanationEn: "This is a jibe and not praise. When a rich man speaks, people nod, and they begin to see virtues in him that are not there. The poet is laughing at that habit. It is worth checking now and then whether we agree with someone because of the idea or because of the speaker’s wealth.",
     meaningMr: "ज्याच्याकडे पैसा आहे, तोच कुलीन, तोच पंडित, तोच बहुश्रुत आणि तोच गुणांचा जाणकार ठरतो. तोच उत्तम वक्ता आणि तोच देखणा असतो. सगळे गुण सोन्याच्या आश्रयाला जातात.",
-    explanationMr: "हे कौतुक नाही, हा टोमणा आहे. श्रीमंत माणूस काहीही बोलला तरी लोक माना डोलावतात, आणि त्याच्यात नसलेले गुणही त्यांना दिसू लागतात. कवी लोकांच्या या सवयीला हसतात. एखाद्याचे म्हणणे आपल्याला पटते, ते त्यातल्या विचारामुळे की बोलणाऱ्याच्या संपत्तीमुळे, हे कधी तरी तपासून पाहावे.",
+    explanationMr: "हे कौतुक नाही, हा टोमणा आहे. श्रीमंत माणूस काहीही बोलला तरी लोक माना डोलावतात, आणि त्याच्यात नसलेले गुणही त्यांना दिसू लागतात. कवी लोकांच्या या सवयीला हसतो. एखाद्याचे म्हणणे आपल्याला पटते, ते त्यातल्या विचारामुळे की बोलणाऱ्याच्या संपत्तीमुळे, हे कधी तरी तपासून पाहावे.",
     source: "Nītiśataka, verse 41",
   },
   {
@@ -473,7 +473,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Bad advice ruins a king, attachment an ascetic, pampering a son, and neglect of study a brāhmaṇa. A bad son ruins a family, wicked company ruins character, drink ruins modesty and neglect ruins a farm. Long absence ends affection, coldness ends friendship, injustice ends prosperity, and careless giving ends wealth.",
     explanationEn: "The poet shows that every good thing has its own way of going bad, with examples from the society of his time. Most of these causes do not strike suddenly. They build up little by little. A field needs care every day, and a friend who lives far away needs a call now and then.",
     meaningMr: "वाईट सल्ल्याने राजा, आसक्तीने संन्यासी, लाडाने मुलगा आणि अभ्यास सोडल्याने ब्राह्मण बिघडतो. कुपुत्राने कुळ, दुष्टांच्या संगतीने शील, दारूने लाज, दुर्लक्षाने शेती, दुराव्याने स्नेह, रुक्षपणाने मैत्री, अन्यायाने भरभराट आणि उधळपट्टीने धन जाते.",
-    explanationMr: "प्रत्येक चांगल्या गोष्टीला तिची स्वतःची कीड असते, असे कवी त्या काळच्या समाजातली उदाहरणे देऊन दाखवतात. यादीतली बरीच कारणे एकाएकी घडत नाहीत, ती हळूहळू साचत जातात. शेताकडे रोज लक्ष द्यावे लागते, तसेच दूर राहणाऱ्या मित्राला अधूनमधून फोन करावा लागतो.",
+    explanationMr: "प्रत्येक चांगल्या गोष्टीला तिची स्वतःची कीड असते, असे कवी त्या काळच्या समाजातली उदाहरणे देऊन दाखवतो. यादीतली बरीच कारणे एकाएकी घडत नाहीत, ती हळूहळू साचत जातात. शेताकडे रोज लक्ष द्यावे लागते, तसेच दूर राहणाऱ्या मित्राला अधूनमधून फोन करावा लागतो.",
     source: "Nītiśataka, verse 42",
   },
   {
@@ -484,7 +484,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Money goes in one of three ways: it is given, it is enjoyed, or it is lost. If you neither give it nor enjoy it, it goes the third way.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka, and it is found in the Pañcatantra too. It speaks most directly to someone who has saved a little and is afraid to spend any of it.",
     meaningMr: "पैशाच्या तीनच वाटा असतात: देणे, उपभोगणे आणि नाश. जो देतही नाही आणि उपभोगतही नाही, त्याच्या पैशाला तिसरी वाट मिळते.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. पंचतंत्रातही तो येतो. ज्याच्याकडे थोडेफार साठले आहे आणि जो ते खर्च करायला घाबरतो, त्याला तो जास्त लागू पडतो.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. पंचतंत्रातही तो येतो. ज्याच्याकडे थोडेफार साठले आहे आणि जो ते खर्च करायला घाबरतो, त्याला तो जास्त लागू पडतो.",
     source: "Nītiśataka, verse 43",
   },
   {
@@ -495,7 +495,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A gem ground on the whetstone, a wounded warrior who has won, an elephant thinned by musth, autumn rivers with their banks showing, the crescent moon, a young woman tired from love, and people who have spent their wealth on those in need: all of these look lovely because they are worn thin.",
     explanationEn: "We usually think that things lose value as they wear away. The poet offers seven beautiful examples of the opposite. Grinding is what makes a gem shine, and the thin crescent is as charming as the full moon. In the same way, someone who has emptied his purse for others does not look poor but glows.",
     meaningMr: "सहाणेवर घासलेले रत्न, जखमी विजयी वीर, मदाने कृश झालेला हत्ती, शरदातल्या आटलेल्या नद्या, चंद्राची कोर, प्रेमाने थकलेली तरुणी आणि याचकांना देऊन धन संपलेली माणसे, यांना त्यांचा कृशपणाच शोभून दिसतो.",
-    explanationMr: "झीज झाली की वस्तूचे मोल कमी होते, असे आपल्याला वाटते. कवी मात्र सात सुंदर उदाहरणे देऊन उलट सांगतात. रत्न घासल्यामुळेच चमकते आणि चंद्राची कोर पूर्ण चंद्राइतकीच मोहक दिसते. तसेच दुसऱ्यांना देऊन रिकामा झालेला माणूस गरीब दिसत नाही, तो उजळून दिसतो.",
+    explanationMr: "झीज झाली की वस्तूचे मोल कमी होते, असे आपल्याला वाटते. कवी मात्र सात सुंदर उदाहरणे देऊन उलट सांगतो. रत्न घासल्यामुळेच चमकते आणि चंद्राची कोर पूर्ण चंद्राइतकीच मोहक दिसते. तसेच दुसऱ्यांना देऊन रिकामा झालेला माणूस गरीब दिसत नाही, तो उजळून दिसतो.",
     source: "Nītiśataka, verse 44",
   },
   {
@@ -517,7 +517,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "O king, if you want to milk this cow that is the earth, first feed the people as you would feed her calf. When they are cared for well and without a break, the land bears every kind of fruit, like a wishing vine.",
     explanationEn: "A man who starves the calf to get more milk will lose both calf and cow in the end. The poet offers the king this homely picture, in which the milk is taxes and the calf is the people. The wishing vine is an imaginary plant that gives whatever is asked. It applies to anyone who runs a shop or an office too: look after the people first.",
     meaningMr: "राजा, तुला या पृथ्वीरूपी गाईचे दूध काढायचे असेल, तर आधी प्रजेला वासरासारखे पोस. प्रजेचे नीट आणि सतत पालनपोषण झाले, तर ही भूमी कल्पलतेसारखी नाना फळे देते.",
-    explanationMr: "वासरू उपाशी ठेवून गाईचे दूध काढणारा माणूस शेवटी दोन्ही गमावतो. कवींनी राजाला हेच घरगुती चित्र दाखवले आहे, ज्यात दूध म्हणजे कर आणि वासरू म्हणजे प्रजा. कल्पलता ही मागेल ते देणारी काल्पनिक वेल आहे. दुकान किंवा संस्था चालवणाऱ्यालाही आधी आपल्या माणसांची काळजी घ्यावी लागते.",
+    explanationMr: "वासरू उपाशी ठेवून गाईचे दूध काढणारा माणूस शेवटी दोन्ही गमावतो. कवीने राजाला हेच घरगुती चित्र दाखवले आहे, ज्यात दूध म्हणजे कर आणि वासरू म्हणजे प्रजा. कल्पलता ही मागेल ते देणारी काल्पनिक वेल आहे. दुकान किंवा संस्था चालवणाऱ्यालाही आधी आपल्या माणसांची काळजी घ्यावी लागते.",
     source: "Nītiśataka, verse 46",
   },
   {
@@ -528,7 +528,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The policy of kings is now true and now false, now harsh and now sweet-spoken, now cruel and now kind, now greedy and now generous. It is always spending and always taking in money. Like a courtesan, it has many faces.",
     explanationEn: "The poet describes the changing face of power as if he had watched it closely. He is telling us what statecraft is like, and he does not recommend it. The comparison with a courtesan comes from the prejudice of its time and is not a truth about women. What we can take from it is to watch what people in power do as well as what they say.",
     meaningMr: "राजनीती कधी खरी असते तर कधी खोटी, कधी कठोर तर कधी गोड बोलणारी, कधी क्रूर तर कधी दयाळू, कधी लोभी तर कधी उदार. ती सतत खर्च करते आणि सतत पैसाही मिळवते. गणिकेप्रमाणे ती अनेक रूपे घेते.",
-    explanationMr: "राज्यकारभाराचा चेहरा एकसारखा नसतो, हे कवींनी जवळून पाहिल्यासारखे मांडले आहे. ते राजनीतीची भलामण करत नाहीत, ती कशी असते ते सांगतात. गणिकेची उपमा त्या काळच्या पूर्वग्रहातून आली आहे आणि ती स्त्रियांविषयीचे सत्य नाही. सत्तेतल्या माणसांचे शब्द आणि कृती दोन्ही पाहावीत, एवढे यातून घेता येते.",
+    explanationMr: "राज्यकारभाराचा चेहरा एकसारखा नसतो, हे कवीने जवळून पाहिल्यासारखे मांडले आहे. तो राजनीतीची भलामण करत नाही, ती कशी असते ते सांगतो. गणिकेची उपमा त्या काळच्या पूर्वग्रहातून आली आहे आणि ती स्त्रियांविषयीचे सत्य नाही. सत्तेतल्या माणसांचे शब्द आणि कृती दोन्ही पाहावीत, एवढे यातून घेता येते.",
     source: "Nītiśataka, verse 47",
   },
   {
@@ -539,7 +539,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Authority, a good name, support for brāhmaṇas, giving, enjoyment and the protection of friends: if a person gains none of these six, what is the use of depending on a king?",
     explanationEn: "Scholars and officials once lived by serving a king. The poet names six things by which to judge whether such service was worth it. Supporting brāhmaṇas was seen as a duty in his time. The verse leaves us with a question: what is a high post for, if it does not let us help anyone?",
     meaningMr: "अधिकार, कीर्ती, ब्राह्मणांचे पालन, दान, सुखांचा उपभोग आणि मित्रांचे रक्षण या सहा गोष्टी ज्यांना साधत नाहीत, त्यांना राजाचा आश्रय घेऊन काय उपयोग?",
-    explanationMr: "पूर्वी विद्वान आणि कारभारी राजाच्या पदरी राहत असत. अशी चाकरी करून हाती काय आले, हे पाहण्यासाठी कवींनी सहा गोष्टी सांगितल्या आहेत. ब्राह्मणांचे पालन हे त्या काळी कर्तव्य मानले जाई. ज्या पदामुळे कोणाला मदत करता येत नाही, ते पद कशासाठी, असा प्रश्न यातून पडतो.",
+    explanationMr: "पूर्वी विद्वान आणि कारभारी राजाच्या पदरी राहत असत. अशी चाकरी करून हाती काय आले, हे पाहण्यासाठी कवीने सहा गोष्टी सांगितल्या आहेत. ब्राह्मणांचे पालन हे त्या काळी कर्तव्य मानले जाई. ज्या पदामुळे कोणाला मदत करता येत नाही, ते पद कशासाठी, असा प्रश्न यातून पडतो.",
     source: "Nītiśataka, verse 48",
   },
   {
@@ -550,7 +550,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The Creator has written on each forehead how much wealth, small or great, a person will have, and you will get that much even in a desert and no more on Mount Meru. So be steady, and do not grovel before the rich. See, a pot takes in the same water from a well or from the sea.",
     explanationEn: "Meru is the golden mountain of the old stories. The poet believes that fate decides wealth, and he uses that belief to defend self-respect. Not everyone will share his faith in fate. The picture of the pot still stays with us, because knowing how much is enough makes greed smaller.",
     meaningMr: "विधात्याने कपाळावर जेवढे धन लिहिले असेल, थोडे किंवा फार, तेवढे वाळवंटातही मिळते आणि मेरू पर्वतावरही त्याहून जास्त मिळत नाही. म्हणून धीर धर, श्रीमंतांपुढे उगाच दीन होऊ नकोस. घागर विहिरीत बुडवली काय किंवा समुद्रात, पाणी सारखेच भरते.",
-    explanationMr: "मेरू हा पुराणांतला सोन्याचा पर्वत आहे. धन नशिबाने ठरते, असे कवी मानतात आणि त्याचा उपयोग स्वाभिमान जपण्यासाठी करतात. ही श्रद्धा सगळ्यांना पटेलच असे नाही, पण घागरीचे चित्र लक्षात राहते. आपल्याला किती पुरते, हे ठाऊक असले की हाव कमी होते.",
+    explanationMr: "मेरू हा पुराणांतला सोन्याचा पर्वत आहे. धन नशिबाने ठरते, असे कवी मानतो आणि त्याचा उपयोग स्वाभिमान जपण्यासाठी करतो. ही श्रद्धा सगळ्यांना पटेलच असे नाही, पण घागरीचे चित्र लक्षात राहते. आपल्याला किती पुरते, हे ठाऊक असले की हाव कमी होते.",
     source: "Nītiśataka, verse 49",
   },
   {
@@ -572,7 +572,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Rain-bird, my friend, listen carefully for a moment. There are many clouds in the sky, but they are not all alike. Some soak the earth with rain, and some only thunder. So do not beg from every one you see.",
     explanationEn: "In Bhartṛhari’s Nītiśataka the poet says this to the cātaka, the rain-bird. In Sanskrit poetry this bird drinks only raindrops and is always waiting for a cloud. The words are really meant for a person who has to ask for help.",
     meaningMr: "अरे चातका, मित्रा, क्षणभर नीट ऐक. आकाशात ढग पुष्कळ आहेत, पण सगळे सारखे नसतात. काही पावसाने जमीन भिजवतात, तर काही नुसतेच गरजतात. म्हणून दिसेल त्याच्यापुढे दीनवाणे बोलू नकोस.",
-    explanationMr: "भर्तृहरींच्या नीतिशतकात कवी हे चातक पक्ष्याला सांगतात. चातक फक्त पावसाचे थेंब पितो आणि ढगाची वाट पाहत राहतो, असा कवींचा संकेत आहे. हा सल्ला खरे तर मदत मागायला निघालेल्या माणसासाठी आहे.",
+    explanationMr: "भर्तृहरीच्या नीतिशतकात कवी हे चातक पक्ष्याला सांगतो. चातक फक्त पावसाचे थेंब पितो आणि ढगाची वाट पाहत राहतो, असा कवींचा संकेत आहे. हा सल्ला खरे तर मदत मागायला निघालेल्या माणसासाठी आहे.",
     source: "Nītiśataka, verse 51",
   },
   {
@@ -583,7 +583,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "They have no pity and they pick quarrels without cause. They covet other men’s wealth and wives, and they cannot bear to see good people or their own relatives do well. These things come naturally to the wicked.",
     explanationEn: "This is a short list of signs by which to know a wicked person. Many of them are small and ordinary, such as resenting someone else’s good fortune or quarrelling over nothing. The poet thinks people are born this way. Yet one of these signs may show up in any of us now and then, and if we notice it in time we can check it.",
     meaningMr: "निर्दयपणा, कारण नसताना भांडण, दुसऱ्याच्या धनाची आणि पत्नीची अभिलाषा, सज्जनांचा आणि नातलगांचा मत्सर, हे दुष्ट माणसांचे जन्मजात स्वभावधर्म असतात.",
-    explanationMr: "दुष्टपणा कसा ओळखावा, याची ही छोटी यादी आहे. यांतली बरीच लक्षणे रोज दिसणारी आहेत, जसे कोणाचे चांगले झालेले न पाहवणे. कवी हा स्वभाव जन्मजात मानतात. पण यातले एखादे लक्षण आपल्यातही कधी डोकावते, आणि ते वेळीच ओळखले तर आवरता येते.",
+    explanationMr: "दुष्टपणा कसा ओळखावा, याची ही छोटी यादी आहे. यांतली बरीच लक्षणे रोज दिसणारी आहेत, जसे कोणाचे चांगले झालेले न पाहवणे. कवी हा स्वभाव जन्मजात मानतो. पण यातले एखादे लक्षण आपल्यातही कधी डोकावते, आणि ते वेळीच ओळखले तर आवरता येते.",
     source: "Nītiśataka, verse 52",
   },
   {
@@ -594,7 +594,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Keep away from a wicked person, even a learned one. Is a snake less dangerous because it wears a jewel?",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. Elsewhere in the same book he praises learning warmly. Here he warns the reader that learning alone does not tell you what a person is like.",
     meaningMr: "दुर्जन माणूस कितीही शिकलेला असला तरी त्याच्यापासून लांब राहावे. डोक्यावर मणी असला म्हणून साप धोकादायक नसतो का?",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. याच शतकात ते विद्येचे भरभरून कौतुक करतात. इथे मात्र ते वाचणाऱ्याला सावध करतात, की विद्या पाहून माणसाची पारख पूर्ण होत नाही.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. याच शतकात कवी विद्येचे भरभरून कौतुक करतो. इथे मात्र तो वाचणाऱ्याला सावध करतो, की विद्या पाहून माणसाची पारख पूर्ण होत नाही.",
     source: "Nītiśataka, verse 53",
   },
   {
@@ -605,7 +605,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "If there is greed, who needs other vices, and if there is slander, who needs other sins? With truth, why do penance, with a pure mind, why go on pilgrimage, with kindness, why seek other virtues, with greatness, why wear ornaments, and with learning, why want wealth? And if there is disgrace, what is left for death to do?",
     explanationEn: "The poet looks for the root of each thing. Greed brings the other vices with it, and kindness gathers the other virtues. He is not against pilgrimage, but a journey does little if the mind is not clean. Disgrace feels like death to him, but a lost good name can be earned again.",
     meaningMr: "लोभ असेल तर दुसरे दुर्गुण कशाला आणि चहाडी असेल तर पापे कशाला? सत्य असेल तर तप कशाला, मन शुद्ध असेल तर तीर्थ कशाला, सौजन्य असेल तर इतर गुण, थोरवी असेल तर दागिने आणि विद्या असेल तर धन कशाला? अपकीर्ती झाली तर वेगळे मरण कशाला?",
-    explanationMr: "कवींनी एकेका गोष्टीचे मूळ शोधले आहे. लोभातून बाकीचे दुर्गुण येतात, आणि सौजन्य असले की बाकीचे गुण आपोआप जमतात. तीर्थयात्रा करू नये असे ते म्हणत नाहीत, पण मन स्वच्छ नसेल तर यात्रेचा उपयोग नाही, हे त्यांना सुचवायचे आहे. अपकीर्ती त्यांना मरणासारखी वाटते, पण गेलेले नाव माणसाला पुन्हा मिळवता येते.",
+    explanationMr: "कवीने एकेका गोष्टीचे मूळ शोधले आहे. लोभातून बाकीचे दुर्गुण येतात, आणि सौजन्य असले की बाकीचे गुण आपोआप जमतात. तीर्थयात्रा करू नये असे तो म्हणत नाही, पण मन स्वच्छ नसेल तर यात्रेचा उपयोग नाही, हे त्याला सुचवायचे आहे. अपकीर्ती त्याला मरणासारखी वाटते, पण गेलेले नाव माणसाला पुन्हा मिळवता येते.",
     source: "Nītiśataka, verse 55",
   },
   {
@@ -616,7 +616,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The moon grown pale by day, a woman whose youth has passed, a lake without lotuses, a handsome man with no learning on his lips, a master who thinks only of money, a good man always in want, and a scoundrel at the king’s court: these seven thorns are lodged in my heart.",
     explanationEn: "The poet points to seven places where something lovely or just ought to be and is missing. The suffering of good people and the welcome given to a scoundrel at court probably hurt him the most. Measuring a woman by her youth is a prejudice of his time, and it is not a truth about women.",
     meaningMr: "दिवसा फिका पडलेला चंद्र, तारुण्य ओसरलेली स्त्री, कमळे नसलेले सरोवर, देखणा पण निरक्षर माणूस, पैशाच्या मागे लागलेला मालक, सतत हालात राहणारा सज्जन आणि राजाच्या दरबारात वावरणारा दुष्ट, हे सात काटे माझ्या मनात सलतात.",
-    explanationMr: "मूळ श्लोकात ‘शल्य’ हा शब्द आहे, म्हणजे आत रुतून बसलेला काटा. जिथे काहीतरी सुंदर किंवा न्याय्य असायला हवे होते आणि ते नाही, अशा सात जागा कवी दाखवतात. सज्जनाचे हाल आणि दुष्टाचा दरबारातला मान हे त्यांना सर्वांत जास्त टोचत असावेत. स्त्रीचे मोल तिच्या तारुण्यावर ठरवणे हा मात्र त्या काळचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही.",
+    explanationMr: "मूळ श्लोकात ‘शल्य’ हा शब्द आहे, म्हणजे आत रुतून बसलेला काटा. जिथे काहीतरी सुंदर किंवा न्याय्य असायला हवे होते आणि ते नाही, अशा सात जागा कवी दाखवतो. सज्जनाचे हाल आणि दुष्टाचा दरबारातला मान हे त्याला सर्वांत जास्त टोचत असावेत. स्त्रीचे मोल तिच्या तारुण्यावर ठरवणे हा मात्र त्या काळचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही.",
     source: "Nītiśataka, verse 56",
   },
   {
@@ -627,7 +627,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Kings with a fierce temper have nobody they call their own. Fire burns even the priest who feeds it with offerings, if he touches it.",
     explanationEn: "The priest serves the fire every day with ghee and wood. Yet if he touches it by mistake, the fire does not remember who he is. The poet says that a hot-tempered ruler is the same. However many years we have served such a person, it is wise to keep a little distance.",
     meaningMr: "अतिशय रागीट राजांना आपला असा कोणी नसतो. हवन करणाऱ्या पुरोहिताचाही हात लागला, तर अग्नी त्याला भाजतोच.",
-    explanationMr: "पुरोहित रोज अग्नीत तूप आणि समिधा अर्पण करतो, म्हणजे तो अग्नीची सेवाच करतो. तरी चुकून स्पर्श झाला, तर अग्नी त्याची ओळख ठेवत नाही. संतापी सत्ताधाऱ्याचेही तसेच असते, असे कवी म्हणतात. कितीही वर्षे सेवा केली असली, तरी अशा माणसाजवळ वावरताना थोडे अंतर ठेवावे.",
+    explanationMr: "पुरोहित रोज अग्नीत तूप आणि समिधा अर्पण करतो, म्हणजे तो अग्नीची सेवाच करतो. तरी चुकून स्पर्श झाला, तर अग्नी त्याची ओळख ठेवत नाही. संतापी सत्ताधाऱ्याचेही तसेच असते, असे कवी म्हणतो. कितीही वर्षे सेवा केली असली, तरी अशा माणसाजवळ वावरताना थोडे अंतर ठेवावे.",
     source: "Nītiśataka, verse 57",
   },
   {
@@ -649,7 +649,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "He brings every scoundrel into the light and nothing restrains him, and the vile deeds he began long ago have only spread. He grew rich by luck and he hates merit. Who could ever be happy in the power of such a base man?",
     explanationEn: "“Base” is best taken here as low in conduct and not in birth. When money and power suddenly come to such a man, others like him gather round, and people of merit become an eyesore to him. The poet offers no way to reform him. He says plainly that nobody will find happiness under his thumb.",
     meaningMr: "जो सगळ्या दुष्टांना पुढे आणतो, ज्याला कसलाच धरबंध नाही, ज्याचा जुना नीचपणा आता आणखी वाढला आहे, ज्याला दैवाने संपत्ती मिळाली आहे आणि जो गुणांचा द्वेष करतो, अशा नीच माणसाच्या तावडीत सापडून कोण सुखी होईल?",
-    explanationMr: "इथे नीच म्हणजे ज्याचे वागणे हलके आहे असा माणूस, असे समजावे. अशा माणसाच्या हाती अचानक पैसा आणि सत्ता आली, की त्याच्याभोवती त्याच्यासारखेच लोक जमतात आणि गुणी माणसे त्याला खुपू लागतात. त्याला सुधारण्याचा उपाय कवी सांगत नाहीत. अशा माणसाच्या हाताखाली सुख मिळणार नाही, हे ते स्पष्ट सांगतात.",
+    explanationMr: "इथे नीच म्हणजे ज्याचे वागणे हलके आहे असा माणूस, असे समजावे. अशा माणसाच्या हाती अचानक पैसा आणि सत्ता आली, की त्याच्याभोवती त्याच्यासारखेच लोक जमतात आणि गुणी माणसे त्याला खुपू लागतात. त्याला सुधारण्याचा उपाय कवी सांगत नाही. अशा माणसाच्या हाताखाली सुख मिळणार नाही, हे तो स्पष्ट सांगतो.",
     source: "Nītiśataka, verse 59",
   },
   {
@@ -660,7 +660,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A bad person’s friendship is like the morning shadow, which is long at first and keeps shrinking. A good person’s friendship is like the afternoon shadow, which is small at first and keeps growing.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It also appears in the second book of the Pañcatantra, which is about friendship, so we cannot be sure who first wrote it.",
     meaningMr: "दुष्टाची मैत्री सकाळच्या सावलीसारखी असते. ती सुरुवातीला मोठी असते आणि हळूहळू आखडत जाते. सज्जनाची मैत्री दुपारनंतरच्या सावलीसारखी असते. ती लहान असते आणि वाढत जाते.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. पंचतंत्राच्या मैत्रीविषयीच्या दुसऱ्या भागातही तो येतो, त्यामुळे तो मुळात कोणाचा हे नक्की सांगता येत नाही.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. पंचतंत्राच्या मैत्रीविषयीच्या दुसऱ्या भागातही तो येतो, त्यामुळे तो मुळात कोणाचा हे नक्की सांगता येत नाही.",
     source: "Nītiśataka, verse 60",
   },
   {
@@ -693,7 +693,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Courage in trouble, forgiveness in good times, good speech in an assembly, bravery in battle, love of a good name and a passion for learning. In great people these qualities come naturally.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka, and it is found in the Hitopadeśa too. Behind it lies the world of that time, with its kings, assemblies and battles.",
     meaningMr: "संकटात धीर, भरभराटीत क्षमाशीलता, सभेत चांगले बोलणे, युद्धात पराक्रम, चांगल्या नावाची ओढ आणि शिकण्याचा छंद. थोर माणसांमध्ये हे गुण मुळातच असतात.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे आणि हितोपदेशातही तो येतो. राजे, सभा आणि लढाया यांचा तो काळ होता, म्हणून सभेतले बोलणे आणि युद्धातला पराक्रम यांचा उल्लेख त्यात आला आहे.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे आणि हितोपदेशातही तो येतो. राजे, सभा आणि लढाया यांचा तो काळ होता, म्हणून सभेतले बोलणे आणि युद्धातला पराक्रम यांचा उल्लेख त्यात आला आहे.",
     source: "Nītiśataka, verse 63",
   },
   {
@@ -726,7 +726,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In good times the heart of a great person is as soft as a lotus. In trouble the same heart is as firm as the rock of a great mountain.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. Many verses in that book describe what great people are like, and this is one of the shortest.",
     meaningMr: "चांगल्या दिवसांत थोरांचे मन कमळासारखे कोमल असते. संकटात तेच मन मोठ्या पर्वताच्या खडकासारखे कणखर होते.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कमळ आणि खडक यांच्या उपमांनी तो एकाच मनाची दोन रूपे दाखवतो. थोर माणूस चांगल्या दिवसांत ताठत नाही आणि संकटात खचत नाही, असे कवींना म्हणायचे आहे.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कमळ आणि खडक यांच्या उपमांनी तो एकाच मनाची दोन रूपे दाखवतो. थोर माणूस चांगल्या दिवसांत ताठत नाही आणि संकटात खचत नाही, असे कवीला म्हणायचे आहे.",
     source: "Nītiśataka, verse 66",
   },
   {
@@ -781,7 +781,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Trees bend when they bear fruit, and clouds full of water hang low. Good people, too, do not become proud when they do well. It is the nature of those who help others.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It also comes, with a small difference, in Kālidāsa’s play Abhijñānaśākuntala. There a pupil from Kaṇva’s hermitage says it about the king’s courteous ways.",
     meaningMr: "फळे आली की झाडे खाली वाकतात आणि पाण्याने भरलेले ढग खाली उतरतात. चांगली माणसेही समृद्धी आली म्हणून ताठ होत नाहीत. इतरांना मदत करणाऱ्यांचा हा स्वभावच असतो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कालिदासांच्या ‘अभिज्ञानशाकुंतल’ नाटकातही तो थोड्या फरकाने येतो. तिथे कण्वांच्या आश्रमातून आलेला एक शिष्य राजाच्या नम्र वागण्याबद्दल तो म्हणतो.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कालिदासाच्या ‘अभिज्ञानशाकुंतल’ नाटकातही तो थोड्या फरकाने येतो. तिथे कण्वांच्या आश्रमातून आलेला एक शिष्य राजाच्या नम्र वागण्याबद्दल तो म्हणतो.",
     source: "Nītiśataka, verse 71",
   },
   {
@@ -792,7 +792,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Learning adorns the ear, not an earring. Giving adorns the hand, not a bracelet. Kind people shine through the help they give to others, not through sandalwood paste.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. In those days men too wore earrings and bracelets and put sandalwood paste on their skin, so the words are meant for everyone.",
     meaningMr: "कानाची शोभा कुंडलाने नाही, चांगले ऐकण्याने वाढते. हाताची शोभा कंकणाने नाही, दान देण्याने वाढते. दयाळू माणूस चंदनाने नाही, इतरांना मदत करण्याने शोभून दिसतो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. त्या काळी पुरुषही कुंडले आणि कडी घालत आणि अंगाला चंदन लावत. त्यामुळे हे बोल सगळ्यांसाठीच आहेत.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. त्या काळी पुरुषही कुंडले आणि कडी घालत आणि अंगाला चंदन लावत. त्यामुळे हे बोल सगळ्यांसाठीच आहेत.",
     source: "Nītiśataka, verse 72",
   },
   {
@@ -803,7 +803,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "He holds you back from wrong, sets you on a good path, keeps your secrets, tells others what is good in you, does not leave you in trouble, and gives when it is needed. Good people say these are the marks of a true friend.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. By ending with “so good people say”, he suggests that the wisdom is not his alone but comes from people who have lived and learned.",
     meaningMr: "चुकीच्या गोष्टीपासून अडवतो, भल्याच्या वाटेला लावतो, गुपित जपतो, चांगले गुण लोकांना सांगतो, संकटात सोडून जात नाही आणि वेळेला मदत करतो. खऱ्या मित्राची हीच लक्षणे आहेत, असे सज्जन सांगतात.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. ‘असे सज्जन सांगतात’ असे म्हणून ते हे शहाणपण फक्त स्वतःचे नाही, तर अनुभवी माणसांचे आहे, असे सुचवतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. ‘असे सज्जन सांगतात’ असे म्हणून कवी हे शहाणपण फक्त स्वतःचे नाही, तर अनुभवी माणसांचे आहे, असे सुचवतो.",
     source: "Nītiśataka, verse 73",
   },
   {
@@ -814,7 +814,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The sun opens the lotuses, the moon opens the night lilies, and the cloud gives rain without being asked. Good people also work for others without waiting to be told.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet first points to three things in the sky, and in the last line he turns to people.",
     meaningMr: "सूर्य कमळे फुलवतो, चंद्र कुमुदे उमलवतो आणि ढग न मागता पाऊस देतो. चांगली माणसेही कोणी सांगण्याची वाट न पाहता इतरांच्या भल्यासाठी झटतात.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कवी आधी आकाशातल्या तीन गोष्टी दाखवतात आणि मग शेवटच्या ओळीत माणसांकडे वळतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कवी आधी आकाशातल्या तीन गोष्टी दाखवतो आणि मग शेवटच्या ओळीत माणसांकडे वळतो.",
     source: "Nītiśataka, verse 74",
   },
   {
@@ -825,7 +825,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Some give up their own gain to help others: they are the good. Some help others while looking after themselves: they are ordinary people. Some harm others for their own gain: they are demons in human form. And some harm others for no reason at all: we do not know what to call them.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet has a name for the first three kinds. When he comes to the fourth he stops and says, “We do not know.”",
     meaningMr: "स्वतःचा फायदा सोडून इतरांचे भले करतात, ती सज्जन माणसे. स्वतःचे सांभाळून इतरांसाठी झटतात, ती सामान्य माणसे. स्वतःच्या फायद्यासाठी इतरांचे नुकसान करतात, ते माणसातले राक्षस. आणि विनाकारण इतरांचे नुकसान करतात, त्यांना काय म्हणावे ते आम्हाला कळत नाही.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. कवी तीन प्रकारांना नाव देतात. चौथ्यापाशी येऊन मात्र ते ‘आम्हाला कळत नाही’ असे म्हणून थांबतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. कवी तीन प्रकारांना नाव देतो. चौथ्यापाशी येऊन मात्र तो ‘आम्हाला कळत नाही’ असे म्हणून थांबतो.",
     source: "Nītiśataka, verse 75",
   },
   {
@@ -913,7 +913,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Kindness adorns power, few words adorn courage, calm adorns knowledge, humility adorns learning, and giving well adorns wealth. Freedom from anger adorns discipline, forgiveness adorns strength, and honesty adorns dharma. Good character, the root of them all, is the greatest ornament.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. The poet speaks to anyone who has something great, such as power, knowledge, or money, and says that one more thing must go with it.",
     meaningMr: "सत्ता चांगुलपणाने शोभते, शौर्य मोजक्या बोलण्याने, ज्ञान शांतपणाने, विद्या नम्रतेने आणि पैसा योग्य ठिकाणी दिल्याने. तप न रागावण्याने शोभते, सामर्थ्य क्षमेने आणि धर्म निष्कपटपणाने. या सगळ्यांचे मूळ असलेले चांगले शील हा सर्वांत मोठा दागिना आहे.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. ज्याच्याकडे सत्ता, ज्ञान, पैसा किंवा आणखी काही मोठे आहे, अशा प्रत्येकाला कवी सांगतात, की त्याबरोबर त्याला शोभा देणारा एक गुणही हवा.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. ज्याच्याकडे सत्ता, ज्ञान, पैसा किंवा आणखी काही मोठे आहे, अशा प्रत्येकाला कवी सांगतो, की त्याबरोबर त्याला शोभा देणारा एक गुणही हवा.",
     source: "Nītiśataka, verse 83",
   },
   {
@@ -924,7 +924,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "People may blame them or praise them, money may come or go, death may come today or after an age. Steady people do not move one step from the right path.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It gives no order to anyone. The poet simply says how steady people behave.",
     meaningMr: "लोक नावे ठेवोत किंवा कौतुक करोत, पैसा येवो किंवा जावो, मरण आज येवो किंवा युगानंतर येवो. धीराची माणसे न्यायाच्या वाटेवरून एक पाऊलही ढळत नाहीत.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. त्यात कोणाला आज्ञा केलेली नाही. धीराची माणसे कशी वागतात, एवढेच कवी सांगतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. त्यात कोणाला आज्ञा केलेली नाही. धीराची माणसे कशी वागतात, एवढेच कवी सांगतो.",
     source: "Nītiśataka, verse 84",
   },
   {
@@ -935,7 +935,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Strike a ball down with your hand and it bounces up again. In the same way, the troubles of good people seldom last long.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It is the kind of thing you might say to anyone in trouble. The poet is careful to say “usually”, and he does not promise more than that.",
     meaningMr: "हाताने खाली आपटला तरी चेंडू पुन्हा उसळून वर येतो. चांगल्या माणसांवरची संकटेही सहसा फार काळ टिकत नाहीत.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. संकटात सापडलेल्या कोणालाही त्याचे शब्द धीर देतात. मात्र कवी ‘सहसा’ असे म्हणतात, म्हणजे प्रत्येक संकट लवकर संपेलच, असे त्यांचे म्हणणे नाही.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. संकटात सापडलेल्या कोणालाही त्याचे शब्द धीर देतात. मात्र कवी ‘सहसा’ असे म्हणतो, म्हणजे प्रत्येक संकट लवकर संपेलच, असे त्याचे म्हणणे नाही.",
     source: "Nītiśataka, verse 85",
   },
   {
@@ -946,7 +946,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Laziness is a great enemy that lives in our own body. There is no friend like hard work, and whoever keeps working does not go under.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It is not aimed at one lazy person. The poet says that this enemy lives in all of us.",
     meaningMr: "आळस हा आपल्याच अंगात राहणारा मोठा शत्रू आहे. कष्टासारखा दुसरा सोबती नाही. जो काम करत राहतो, तो कधी खचत नाही.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. बाहेरचा शत्रू दिसतो, पण आळस हा आपल्याच अंगात लपलेला असतो. म्हणून कवी त्याला मोठा शत्रू म्हणतात आणि कष्टाला सोबती मानतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. बाहेरचा शत्रू दिसतो, पण आळस हा आपल्याच अंगात लपलेला असतो. म्हणून कवी त्याला मोठा शत्रू म्हणतो आणि कष्टाला सोबती मानतो.",
     source: "Nītiśataka, verse 86",
   },
   {
@@ -957,7 +957,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A tree that has been cut grows again, and the thin moon becomes full again. Good people remember this and do not lose heart.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. To show how people keep their courage in trouble, the poet points to two things anyone can see, a tree and the moon.",
     meaningMr: "तोडलेले झाड पुन्हा वाढते आणि क्षीण झालेला चंद्र पुन्हा पूर्ण होतो. हे ध्यानात ठेवणारी माणसे संकटात खचून जात नाहीत.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. संकटात धीर कसा ठेवावा, हे सांगताना कवी रोज दिसणारे झाड आणि चंद्र यांच्याकडे बोट दाखवतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. संकटात धीर कसा ठेवावा, हे सांगताना कवी रोज दिसणारे झाड आणि चंद्र यांच्याकडे बोट दाखवतो.",
     source: "Nītiśataka, verse 87",
   },
   {
@@ -990,7 +990,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "What we receive depends on our past actions, and even our thinking follows them. Still, a wise person acts only after thinking well.",
     explanationEn: "This verse stands near the verses on fate in Bhartṛhari’s Nītiśataka. It answers anyone who feels that everything is already settled and there is no use in thinking.",
     meaningMr: "माणसाला मिळणारे फळ त्याच्या कर्मावर अवलंबून असते आणि बुद्धीही कर्माप्रमाणे चालते. तरीही शहाण्या माणसाने नीट विचार करूनच काम करावे.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात दैवाविषयीच्या श्लोकांजवळ येतो. ‘सगळे आधीच ठरलेले आहे, मग विचार कशाला करायचा?’ असे वाटणाऱ्या प्रत्येकाला तो उत्तर देतो.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात दैवाविषयीच्या श्लोकांजवळ येतो. ‘सगळे आधीच ठरलेले आहे, मग विचार कशाला करायचा?’ असे वाटणाऱ्या प्रत्येकाला तो उत्तर देतो.",
     source: "Nītiśataka, verse 90",
   },
   {
@@ -1100,7 +1100,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Whether a task is good or bad, a wise person first thinks carefully about where it will lead. What we do in great haste can hurt the heart like a thorn for the rest of our life.",
     explanationEn: "This verse is from Bhartṛhari’s Nītiśataka. It is not addressed to any one person. The poet asks everyone who is about to act to wait a moment.",
     meaningMr: "काम चांगले असो किंवा वाईट, शहाण्या माणसाने त्याचा परिणाम काय होईल याचा आधी नीट विचार करावा. फार घाईने केलेल्या कामाचा परिणाम काट्यासारखा आयुष्यभर मनात सलत राहतो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या नीतिशतकात आहे. काहीही करायला निघालेल्या प्रत्येकाला कवी क्षणभर थांबून विचार करायला सांगतात.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या नीतिशतकात आहे. काहीही करायला निघालेल्या प्रत्येकाला कवी क्षणभर थांबून विचार करायला सांगतो.",
     source: "Nītiśataka, verse 100",
   },
   {
@@ -1364,7 +1364,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The god of love must surely be this lovely-browed woman’s servant. Wherever her eyes turn, he goes straight to work.",
     explanationEn: "Kāma is the god of love, and his banner carries a makara, a great sea creature. Everyone is supposed to be helpless before him, yet here the poet teases him by making him an errand boy. It is a playful way of saying that one look from her is enough to make someone fall in love.",
     meaningMr: "कामदेव त्या सुंदर भुवयांच्या स्त्रीचा आज्ञाधारक सेवकच असला पाहिजे. कारण तिची नजर जिकडे वळते, तिकडे तो लगेच आपल्या कामाला लागतो.",
-    explanationMr: "कामदेव म्हणजे प्रेमाचा देव. त्याच्या ध्वजावर मकर, म्हणजे मोठा जलचर प्राणी असतो, म्हणून त्याला मकरध्वज म्हणतात. त्याच्यापुढे सगळे हरतात असे मानले जाते, पण इथे कवी त्यालाच नोकर बनवून त्याची गंमत करतात. तिने नुसते पाहिले तरी समोरचा माणूस प्रेमात पडतो, एवढेच त्यांना सांगायचे आहे.",
+    explanationMr: "कामदेव म्हणजे प्रेमाचा देव. त्याच्या ध्वजावर मकर, म्हणजे मोठा जलचर प्राणी असतो, म्हणून त्याला मकरध्वज म्हणतात. त्याच्यापुढे सगळे हरतात असे मानले जाते, पण इथे कवी त्यालाच नोकर बनवून त्याची गंमत करतो. तिने नुसते पाहिले तरी समोरचा माणूस प्रेमात पडतो, एवढेच कवीला सांगायचे आहे.",
     source: "Śṛṅgāraśataka, verse 14",
   },
   {
@@ -1375,7 +1375,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Your hair is neatly bound, your eyes reach to your ears, your teeth are naturally white, and a string of pearls rests on your breast. Slender one, your form is all calm, and still it unsettles us.",
     explanationEn: "Almost every word here has two meanings. “Restrained” fits tied hair or a sage, śruti is the ear or the Veda, dvija is a tooth or a brahmin, and mukta is a pearl or a freed soul. So the woman sounds like a quiet hermitage. The poet smiles at the result, because all this calm leaves him anything but calm.",
     meaningMr: "तुझे केस नीट बांधलेले आहेत, डोळे कानांपर्यंत पोहोचले आहेत, दात स्वभावतःच शुभ्र आहेत आणि छातीवर मोत्यांची माळ रुळते आहे. हे सुंदरी, तुझे रूप इतके शांत असूनही आमचे मन मात्र अस्वस्थ करते.",
-    explanationMr: "इथे प्रत्येक शब्दाला दोन अर्थ आहेत. संयमी म्हणजे बांधलेले केस किंवा संयम पाळणारा मुनी, श्रुती म्हणजे कान किंवा वेद, द्विज म्हणजे दात किंवा ब्राह्मण, मुक्त म्हणजे मोती किंवा मुक्त झालेला जीव. त्यामुळे हे वर्णन एखाद्या शांत आश्रमासारखेही वाटते. अशा शांत रूपाने आपले मन मात्र ढवळून निघावे, याची कवींना गंमत वाटते.",
+    explanationMr: "इथे प्रत्येक शब्दाला दोन अर्थ आहेत. संयमी म्हणजे बांधलेले केस किंवा संयम पाळणारा मुनी, श्रुती म्हणजे कान किंवा वेद, द्विज म्हणजे दात किंवा ब्राह्मण, मुक्त म्हणजे मोती किंवा मुक्त झालेला जीव. त्यामुळे हे वर्णन एखाद्या शांत आश्रमासारखेही वाटते. अशा शांत रूपाने आपले मन मात्र ढवळून निघावे, याची कवीला गंमत वाटते.",
     source: "Śṛṅgāraśataka, verse 15",
   },
   {
@@ -1386,7 +1386,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "There are lamps, there is fire, and there are bright jewels of every kind. Yet without that girl with a fawn’s eyes, my whole world lies in darkness.",
     explanationEn: "The poet uses very plain words to say what it is like when someone we love is away. Every source of light is in its place, and still nothing looks bright. Many of us know a house that feels gloomy with all its lights on, because one person is not there.",
     meaningMr: "दिवा आहे, अग्नी आहे, तऱ्हेतऱ्हेची चमकणारी रत्नेही आहेत. तरीही हरिणीसारख्या डोळ्यांची ती जवळ नसेल, तर माझ्यासाठी हे सगळे जग अंधारात बुडालेले आहे.",
-    explanationMr: "प्रिय माणूस दूर असल्यावर घर कसे वाटते, ते कवी अगदी साध्या शब्दांत सांगतात. उजेडाची सगळी साधने जागच्या जागी आहेत, पण विरहात असलेल्या माणसाला काहीच उजळ दिसत नाही. जवळचे कोणी गावाला गेले की घरातले सगळे दिवे लावूनही घर उदास वाटते. हा अनुभव आजही आपल्या ओळखीचा आहे.",
+    explanationMr: "प्रिय माणूस दूर असल्यावर घर कसे वाटते, ते कवी अगदी साध्या शब्दांत सांगतो. उजेडाची सगळी साधने जागच्या जागी आहेत, पण विरहात असलेल्या माणसाला काहीच उजळ दिसत नाही. जवळचे कोणी गावाला गेले की घरातले सगळे दिवे लावूनही घर उदास वाटते. हा अनुभव आजही आपल्या ओळखीचा आहे.",
     source: "Śṛṅgāraśataka, verse 16",
   },
   {
@@ -1397,7 +1397,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Let her full figure, restless eyes, moving brows and red lips trouble me if they must. But why does the fine line of down on her belly, like letters of good fortune written by the god of love himself, trouble me more, though it stands in the middle?",
     explanationEn: "The verse turns on the word madhyastha, which means both “in the middle” and “taking no side”. We expect a neutral person to settle a quarrel, but this one causes the most trouble, the poet complains with a smile. He also hints that a small, delicate detail can stay in the mind longer than an obvious beauty.",
     meaningMr: "तिचे भरलेले रूप, चंचल डोळे, हलणाऱ्या भुवया आणि लालसर ओठ मनाला त्रास देतात, तर देऊ देत. पण कामदेवाने स्वतः लिहिलेल्या सौभाग्याच्या अक्षरांसारखी तिच्या पोटावरची नाजूक रोमरेषा मध्यस्थ असूनही जास्त का छळते?",
-    explanationMr: "‘मध्यस्थ’ या शब्दावर हा सगळा खेळ आहे. मध्यस्थ म्हणजे मधोमध असलेला, आणि कोणाचीच बाजू न घेणारा माणूसही. मध्यस्थाने भांडण मिटवावे अशी आपली अपेक्षा असते, इथे मात्र तोच जास्त त्रास देतो, अशी लाडिक तक्रार कवी करतात. ठळक सौंदर्यापेक्षा एखादी बारीकशी गोष्टही मनात जास्त रुतून बसते, असे त्यांना सुचवायचे आहे.",
+    explanationMr: "‘मध्यस्थ’ या शब्दावर हा सगळा खेळ आहे. मध्यस्थ म्हणजे मधोमध असलेला, आणि कोणाचीच बाजू न घेणारा माणूसही. मध्यस्थाने भांडण मिटवावे अशी आपली अपेक्षा असते, इथे मात्र तोच जास्त त्रास देतो, अशी लाडिक तक्रार कवी करतो. ठळक सौंदर्यापेक्षा एखादी बारीकशी गोष्टही मनात जास्त रुतून बसते, असे त्याला सुचवायचे आहे.",
     source: "Śṛṅgāraśataka, verse 17",
   },
   {
@@ -1408,7 +1408,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Her face was like moonstone, her hair like dark sapphires, and her hands like rubies. She shone as if she were made of jewels.",
     explanationEn: "Moonstone is a pale gem that was believed to melt in moonlight. With white, blue and red the poet paints her like a small picture. He never says that she is wearing jewels. Her own colours are the jewels, and she needs no others.",
     meaningMr: "तिचा चेहरा चंद्रकांत मण्यासारखा, केस गडद नीलमण्यांसारखे आणि हात लालसर माणकांसारखे होते. जणू ती रत्नांचीच घडवलेली असावी, अशी ती शोभत होती.",
-    explanationMr: "चंद्रकांत हा चंद्राच्या प्रकाशात पाझरतो असा मानला गेलेला पांढरा मणी आहे. पांढरा, निळा आणि लाल अशा तीन रंगांनी कवी तिचे चित्र रंगवतात. तिने दागिने घातले होते असे ते कुठेच म्हणत नाहीत. तिचे स्वतःचे रंगच रत्नांसारखे आहेत, त्यामुळे तिला वेगळ्या दागिन्यांची गरज नाही, असे त्यांना वाटते.",
+    explanationMr: "चंद्रकांत हा चंद्राच्या प्रकाशात पाझरतो असा मानला गेलेला पांढरा मणी आहे. पांढरा, निळा आणि लाल अशा तीन रंगांनी कवी तिचे चित्र रंगवतो. तिने दागिने घातले होते असे तो कुठेच म्हणत नाही. तिचे स्वतःचे रंगच रत्नांसारखे आहेत, त्यामुळे तिला वेगळ्या दागिन्यांची गरज नाही, असे त्याला वाटते.",
     source: "Śṛṅgāraśataka, verse 18",
   },
   {
@@ -1419,7 +1419,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "With her full figure, her shining moon of a face and her slow steps, she glowed as if she were made of planets.",
     explanationEn: "The poet has hidden the names of planets in his words. Guru means heavy and also Jupiter, bhāsvat means bright and also the sun, and śanaiścara means slow-moving and also Saturn. The moon is there in her face. People often fear the planets, but here they have all gathered happily in one person.",
     meaningMr: "भारदस्त बांधा, चंद्रासारखा तेजस्वी चेहरा आणि सावकाश पडणारी पावले, अशी ती चालत होती. जणू ती ग्रहांचीच बनलेली असावी, अशी ती शोभत होती.",
-    explanationMr: "कवींनी इथे ग्रहांची नावे शब्दांत लपवली आहेत. गुरू म्हणजे जड आणि बृहस्पती हा ग्रह, भास्वान म्हणजे तेजस्वी आणि सूर्य, शनैश्चर म्हणजे हळू चालणारा आणि शनी. चंद्र तर तिच्या चेहऱ्यातच आहे. एरवी लोक ग्रहांना घाबरतात, इथे मात्र ते सगळे तिच्या रूपात आनंदाने एकत्र आले आहेत.",
+    explanationMr: "कवीने इथे ग्रहांची नावे शब्दांत लपवली आहेत. गुरू म्हणजे जड आणि बृहस्पती हा ग्रह, भास्वान म्हणजे तेजस्वी आणि सूर्य, शनैश्चर म्हणजे हळू चालणारा आणि शनी. चंद्र तर तिच्या चेहऱ्यातच आहे. एरवी लोक ग्रहांना घाबरतात, इथे मात्र ते सगळे तिच्या रूपात आनंदाने एकत्र आले आहेत.",
     source: "Śṛṅgāraśataka, verse 19",
   },
   {
@@ -1430,7 +1430,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "She is lovely, my heart, but why does that upset you so? If you long for her company, go and do some good deeds. Without merit, wishes do not come true.",
     explanationEn: "The poet talks to his own heart as one talks to a stubborn child. Sighing will get you nowhere, he tells it. Behind this lies the belief of his time that happiness is the fruit of good deeds. The advice sounds solemn, but it is given to a heart in love, and that makes it funny.",
     meaningMr: "ती इतकी सुंदर आहे म्हणून, हे मना, तू एवढे व्याकूळ का होतोस? तिचा सहवास हवा असेल, तर पुण्य कर. पुण्याशिवाय मनातल्या इच्छा पूर्ण होत नाहीत.",
-    explanationMr: "कवी स्वतःच्या मनाला एखाद्या हट्टी मुलासारखे समजावतात. नुसते झुरत बसून काही मिळत नाही, असे ते त्याला सांगतात. चांगल्या कर्मांचे फळ म्हणून सुख मिळते, अशी त्या काळची समजूत त्यामागे आहे. उपदेश गंभीर असला, तरी तो प्रेमात पडलेल्या मनाला केला आहे, म्हणून त्यात मिस्कीलपणा आहे.",
+    explanationMr: "कवी स्वतःच्या मनाला एखाद्या हट्टी मुलासारखे समजावतो. नुसते झुरत बसून काही मिळत नाही, असे तो त्याला सांगतो. चांगल्या कर्मांचे फळ म्हणून सुख मिळते, अशी त्या काळची समजूत त्यामागे आहे. उपदेश गंभीर असला, तरी तो प्रेमात पडलेल्या मनाला केला आहे, म्हणून त्यात मिस्कीलपणा आहे.",
     source: "Śṛṅgāraśataka, verse 20",
   },
   {
@@ -1441,7 +1441,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "They charm, intoxicate, tease, scold, delight and sadden. Once these women with beautiful eyes have entered a man’s tender heart, what do they not do?",
     explanationEn: "Six verbs follow one another, and we feel how love throws the heart up and down. The same person can bring joy in the morning and a quarrel by evening. Putting all the blame on women is the male view of that time and not a truth about them. Women and men both know this tug of love.",
     meaningMr: "त्या मोहात पाडतात, धुंद करतात, थट्टा करतात, रागावतात, आनंद देतात आणि दुःखही देतात. पुरुषाच्या कोमल मनात एकदा शिरल्यावर या सुंदर डोळ्यांच्या स्त्रिया काय करत नाहीत?",
-    explanationMr: "कवी सहा क्रियापदे एकामागून एक ठेवतात, आणि प्रेमात मन कसे वरखाली होते ते आपल्याला जाणवते. एकाच माणसामुळे सकाळी आनंद आणि संध्याकाळी रुसवा, असा हा अनुभव आहे. सगळा दोष स्त्रियांवर टाकणे हा मात्र त्या काळचा पुरुषी दृष्टिकोन आहे, स्त्रियांविषयीचे सत्य नाही. प्रेमातली ही ओढाताण स्त्री आणि पुरुष दोघेही अनुभवतात.",
+    explanationMr: "कवी सहा क्रियापदे एकामागून एक ठेवतो, आणि प्रेमात मन कसे वरखाली होते ते आपल्याला जाणवते. एकाच माणसामुळे सकाळी आनंद आणि संध्याकाळी रुसवा, असा हा अनुभव आहे. सगळा दोष स्त्रियांवर टाकणे हा मात्र त्या काळचा पुरुषी दृष्टिकोन आहे, स्त्रियांविषयीचे सत्य नाही. प्रेमातली ही ओढाताण स्त्री आणि पुरुष दोघेही अनुभवतात.",
     source: "Śṛṅgāraśataka, verse 21",
   },
   {
@@ -1452,7 +1452,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The clear lamp of good sense burns in the hearts of wise men. It burns only until it is struck by the quick sidelong glances of doe-eyed women.",
     explanationEn: "Picture a lamp put out by the flick of a sari’s edge. The word añcala, used here for the corner of the eye, also means the end of a garment. The poet is gently pinching those who are proud of their wisdom. If the lamp goes out, though, the weakness is in the man who looks and not in the woman.",
     meaningMr: "जाणत्या माणसांच्या मनात विवेकाचा निर्मळ दिवा तेवत असतो. पण हरिणीसारख्या डोळ्यांच्या स्त्रियांच्या चंचल कटाक्षांचा फटका बसेपर्यंतच तो टिकतो.",
-    explanationMr: "पदराचा फटकारा लागून दिवा विझावा, तसे हे चित्र आहे. डोळ्यांच्या कोपऱ्यांसाठी कवींनी वापरलेल्या ‘अंचल’ या शब्दाचा अर्थ पदराचे टोक असाही होतो. आपण फार शहाणे आहोत असे समजणाऱ्यांना ते हळूच चिमटा काढतात. दिवा विझला याचा दोष मात्र बघणाऱ्याच्या मनाचा आहे, त्या स्त्रीचा नाही.",
+    explanationMr: "पदराचा फटकारा लागून दिवा विझावा, तसे हे चित्र आहे. डोळ्यांच्या कोपऱ्यांसाठी कवीने वापरलेल्या ‘अंचल’ या शब्दाचा अर्थ पदराचे टोक असाही होतो. आपण फार शहाणे आहोत असे समजणाऱ्यांना तो हळूच चिमटा काढतो. दिवा विझला याचा दोष मात्र बघणाऱ्याच्या मनाचा आहे, त्या स्त्रीचा नाही.",
     source: "Śṛṅgāraśataka, verse 22",
   },
   {
@@ -1463,7 +1463,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Giving up attachment is only talk on the lips of scholars who rattle off the scriptures. Who can really walk away from a lotus-eyed beauty with a girdle of red gems at her waist?",
     explanationEn: "The poet is making fun of talkative scholars. It is easy to lecture on detachment, and the real test comes when temptation is standing in front of you. We know this gap between words and deeds too. Most of us have struggled to follow the advice we give to others.",
     meaningMr: "आसक्ती सोडण्याच्या गोष्टी फक्त शास्त्रे घडाघडा बोलणाऱ्या पंडितांच्या तोंडी असतात. लाल रत्नांचा कमरपट्टा घातलेल्या कमळासारख्या डोळ्यांच्या सुंदरीला सोडून जाणे प्रत्यक्षात कोणाला जमते?",
-    explanationMr: "कवी इथे बोलक्या पंडितांची थट्टा करतात. वैराग्यावर भाषण देणे सोपे असते, पण समोर मोह उभा राहिला की खरी परीक्षा होते. बोलणे आणि वागणे यांतले हे अंतर आपल्यालाही ओळखीचे आहे. दुसऱ्याला सांगितलेला उपदेश स्वतः पाळताना आपलीही अशीच तारांबळ उडते.",
+    explanationMr: "कवी इथे बोलक्या पंडितांची थट्टा करतो. वैराग्यावर भाषण देणे सोपे असते, पण समोर मोह उभा राहिला की खरी परीक्षा होते. बोलणे आणि वागणे यांतले हे अंतर आपल्यालाही ओळखीचे आहे. दुसऱ्याला सांगितलेला उपदेश स्वतः पाळताना आपलीही अशीच तारांबळ उडते.",
     source: "Śṛṅgāraśataka, verse 23",
   },
   {
@@ -1474,7 +1474,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The sham scholar who runs down young women cheats himself and others. The reward of penance is heaven, and the reward of heaven is its nymphs.",
     explanationEn: "Apsarases are the beautiful dancers of heaven. The poet laughs at a man who calls desire wicked and then does penance to reach a place full of nymphs. His target is hypocrisy, not penance. He leaves us with an awkward question too: do we secretly want the very thing we criticise?",
     meaningMr: "जो ढोंगी पंडित तरुण स्त्रीची निंदा करतो, तो स्वतःलाही फसवतो आणि दुसऱ्यांनाही. कारण तपाचे फळ म्हणजे स्वर्ग, आणि स्वर्गात गेल्यावर मिळणारे फळ म्हणजे अप्सरा.",
-    explanationMr: "अप्सरा म्हणजे स्वर्गातल्या सुंदर नर्तकी. स्त्रीचा मोह वाईट म्हणायचे आणि तप मात्र अप्सरा असलेल्या स्वर्गासाठी करायचे, हा विरोध कवी हसत हसत दाखवतात. त्यांचा रोख तपावर नाही, ढोंगावर आहे. आपण ज्या गोष्टीला नावे ठेवतो, तीच गुपचूप हवी असते का, असा प्रश्न यातून आपल्यालाही पडतो.",
+    explanationMr: "अप्सरा म्हणजे स्वर्गातल्या सुंदर नर्तकी. स्त्रीचा मोह वाईट म्हणायचे आणि तप मात्र अप्सरा असलेल्या स्वर्गासाठी करायचे, हा विरोध कवी हसत हसत दाखवतो. त्याचा रोख तपावर नाही, ढोंगावर आहे. आपण ज्या गोष्टीला नावे ठेवतो, तीच गुपचूप हवी असते का, असा प्रश्न यातून आपल्यालाही पडतो.",
     source: "Śṛṅgāraśataka, verse 24",
   },
   {
@@ -1485,7 +1485,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The play of an eyebrow behaves like a wicked man. It clings to those who cannot control themselves and breaks their calm with its restlessness. It is as crooked as a snake, and stiff too.",
     explanationEn: "The poet hunts for likenesses between a raised eyebrow and a scoundrel. Both are bent, stiff and restless, and both trouble only those whose minds are weak. It is best read as a game with words. To treat a woman’s glance as something wicked is a prejudice of that time and not a truth about women.",
     meaningMr: "भुवईचा नखरा दुष्ट माणसासारखा वागतो. मनावर ताबा नसलेल्यांना तो धरून राहतो आणि आपल्या चंचलपणाने एकाग्रता मोडतो. तो सापासारखा वाकडा आणि ताठही असतो.",
-    explanationMr: "उडवलेली भुवई आणि दुष्ट माणूस यांच्यात कवी एकेक साम्य शोधतात. दोघेही वाकडे, ताठ आणि चंचल असतात, आणि ज्याचे मन कमकुवत असते त्यालाच त्यांचा त्रास होतो. ही तुलना शब्दांचा खेळ म्हणून वाचावी. स्त्रीचे नुसते पाहणे दुष्टपणाचे समजणे हा त्या काळचा पूर्वग्रह आहे, ते सत्य नाही.",
+    explanationMr: "उडवलेली भुवई आणि दुष्ट माणूस यांच्यात कवी एकेक साम्य शोधतो. दोघेही वाकडे, ताठ आणि चंचल असतात, आणि ज्याचे मन कमकुवत असते त्यालाच त्यांचा त्रास होतो. ही तुलना शब्दांचा खेळ म्हणून वाचावी. स्त्रीचे नुसते पाहणे दुष्टपणाचे समजणे हा त्या काळचा पूर्वग्रह आहे, ते सत्य नाही.",
     source: "Śṛṅgāraśataka, verse 25",
   },
   {
@@ -1496,7 +1496,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A man keeps to the right path, masters his senses, and stays modest and humble. All this lasts only until the glances of a playful woman, shot like arrows from the bow of her brow, strike his heart and steal its firmness.",
     explanationEn: "The brow is the bow, the glance is the arrow, and the dark lashes are its feathers. An archer draws the string to the ear, and her long eyes reach to the ears as well. The poet is showing how quickly our good resolutions shake. Blaming the woman’s glance for it is the male thinking of that time.",
     meaningMr: "माणूस सन्मार्गावर चालतो, इंद्रिये ताब्यात ठेवतो, लाज आणि नम्रता सांभाळतो. पण हे सगळे सुंदर स्त्रीच्या भुवईच्या धनुष्यातून सुटलेले, धीर हिरावणारे नजरेचे बाण काळजात घुसेपर्यंतच टिकते.",
-    explanationMr: "भुवई म्हणजे धनुष्य, नजर म्हणजे बाण आणि काळ्या पापण्या म्हणजे बाणाची पिसे, असे हे चित्र आहे. धनुष्याची दोरी कानापर्यंत ओढतात, आणि तिचे डोळेही कानांपर्यंत पोहोचलेले आहेत. चांगले वागण्याचा आपला निश्चय किती लवकर डळमळतो, हे कवी सांगतात. त्याचा दोष स्त्रीच्या नजरेला देणे हा मात्र त्या काळचा पुरुषी समज आहे.",
+    explanationMr: "भुवई म्हणजे धनुष्य, नजर म्हणजे बाण आणि काळ्या पापण्या म्हणजे बाणाची पिसे, असे हे चित्र आहे. धनुष्याची दोरी कानापर्यंत ओढतात, आणि तिचे डोळेही कानांपर्यंत पोहोचलेले आहेत. चांगले वागण्याचा आपला निश्चय किती लवकर डळमळतो, हे कवी सांगतो. त्याचा दोष स्त्रीच्या नजरेला देणे हा मात्र त्या काळचा पुरुषी समज आहे.",
     source: "Śṛṅgāraśataka, verse 26",
   },
   {
@@ -1507,7 +1507,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Even sages like Viśvāmitra and Parāśara, who lived on wind, water and leaves, lost their heads at the sight of a woman’s lovely face. If people who eat rice with ghee, milk and curds can master their senses, then the Vindhya mountains can swim the sea!",
     explanationEn: "Viśvāmitra fell in love with the nymph Menakā, and Śakuntalā was their daughter. Parāśara was charmed by Satyavatī, who rowed a ferry, and their son was Vyāsa. If this happened to such ascetics, the poet asks with a laugh, what hope is there for us? His hint is that no one should boast of self-control.",
     meaningMr: "वारा, पाणी आणि पाने यांवर जगणारे विश्वामित्र, पराशर यांसारखे ऋषीही स्त्रीचा सुंदर चेहरा पाहताच मोहात पडले. मग दूध, दही, तूप आणि भात जेवणाऱ्या माणसांना इंद्रिये आवरता आली, तर विंध्य पर्वतही समुद्र पोहून जाईल!",
-    explanationMr: "विश्वामित्र अप्सरा मेनकेच्या प्रेमात पडले आणि त्यांना शकुंतला ही मुलगी झाली. पराशर ऋषी नाव चालवणाऱ्या सत्यवतीवर मोहित झाले आणि त्यांना व्यास हा मुलगा झाला. एवढ्या तपस्व्यांचे हे झाले, तर आपली काय कथा, असे कवी हसत विचारतात. स्वतःच्या संयमाविषयी फार गर्व करू नये, हा त्यातला सूर आहे.",
+    explanationMr: "विश्वामित्र अप्सरा मेनकेच्या प्रेमात पडले आणि त्यांना शकुंतला ही मुलगी झाली. पराशर ऋषी नाव चालवणाऱ्या सत्यवतीवर मोहित झाले आणि त्यांना व्यास हा मुलगा झाला. एवढ्या तपस्व्यांचे हे झाले, तर आपली काय कथा, असे कवी हसत विचारतो. स्वतःच्या संयमाविषयी फार गर्व करू नये, हा त्यातला सूर आहे.",
     source: "Śṛṅgāraśataka, verse 27",
   },
   {
@@ -1518,7 +1518,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The moon is full of nectar and is known to bring the god of love back to life. Yet, to cure his own wasting illness, he seems to have become the pearl at the tip of your nose so that he can drink the nectar of your mouth.",
     explanationEn: "The pearl hanging near her lips looks to the poet like a tiny moon. In the old story Dakṣa cursed the moon with a wasting disease, and that is why he shrinks every month. Poets also say that moonlight revives Kāma, whom Śiva had burnt to ashes. The fun is that the healer comes to her for his own medicine.",
     meaningMr: "चंद्र स्वतः अमृताने भरलेला आहे आणि कामदेवाला पुन्हा जिवंत करण्याची शक्तीही त्याच्यात आहे. तरीही आपला क्षयरोग बरा व्हावा म्हणून तो तुझ्या नाकातल्या मोत्याचे रूप घेऊन तुझ्या मुखातले अमृत पितो आहे असे वाटते.",
-    explanationMr: "तिच्या ओठांजवळ लोंबणारा नथीचा मोती कवींना छोट्या चंद्रासारखा दिसतो. दक्षाने चंद्राला क्षयरोगाचा शाप दिला, म्हणून तो दर महिन्याला झिजतो, अशी पुराणकथा आहे. शिवाने जाळलेल्या कामदेवाला चंद्राचा प्रकाश पुन्हा जागवतो, असे कवी मानतात. दुसऱ्यांना बरे करणारा चंद्र स्वतःच्या औषधासाठी तिच्याकडे येतो, ही यातली गंमत आहे.",
+    explanationMr: "तिच्या ओठांजवळ लोंबणारा नथीचा मोती कवीला छोट्या चंद्रासारखा दिसतो. दक्षाने चंद्राला क्षयरोगाचा शाप दिला, म्हणून तो दर महिन्याला झिजतो, अशी पुराणकथा आहे. शिवाने जाळलेल्या कामदेवाला चंद्राचा प्रकाश पुन्हा जागवतो, असे कवी मानतात. दुसऱ्यांना बरे करणारा चंद्र स्वतःच्या औषधासाठी तिच्याकडे येतो, ही यातली गंमत आहे.",
     source: "Śṛṅgāraśataka, verse 28",
   },
   {
@@ -1529,7 +1529,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The pleasures of the senses may be hollow and quite tasteless, and people may despise them as the home of every fault. Even so, their power stirs in the hearts of those who are absorbed in the highest truth, and it is too strong for words.",
     explanationEn: "The poet accepts every charge against pleasure before anyone can argue. Then he admits honestly that its pull does not go away. We know the feeling. The head agrees that a thing is empty, and the heart keeps turning towards it.",
     meaningMr: "विषय निःसार आणि बेचव असतील, आणि सगळ्या दोषांचे घर म्हणून लोक त्यांचा तिटकाराही करोत. तरीही तत्त्वचिंतनात मन लावलेल्यांच्या हृदयातही त्यांचा प्रभाव जाणवतो, आणि तो शब्दांत सांगता येत नाही.",
-    explanationMr: "विषय म्हणजे डोळे, कान, जीभ अशा इंद्रियांना हवीहवीशी वाटणारी सुखे. त्यांच्यावरचे सगळे आरोप कवी आधीच मान्य करतात. तरीही त्यांची ओढ जात नाही, हे ते प्रामाणिकपणे सांगतात. एखादी गोष्ट फोल आहे हे डोक्याला पटते, पण मन तिच्याकडे वळतच राहते, हा अनुभव आपल्यालाही येतो.",
+    explanationMr: "विषय म्हणजे डोळे, कान, जीभ अशा इंद्रियांना हवीहवीशी वाटणारी सुखे. त्यांच्यावरचे सगळे आरोप कवी आधीच मान्य करतो. तरीही त्यांची ओढ जात नाही, हे तो प्रामाणिकपणे सांगतो. एखादी गोष्ट फोल आहे हे डोक्याला पटते, पण मन तिच्याकडे वळतच राहते, हा अनुभव आपल्यालाही येतो.",
     source: "Śṛṅgāraśataka, verse 29",
   },
   {
@@ -1540,7 +1540,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Kāma, the god of love, is a fisherman who has cast a hook called woman into the sea of worldly life. Men greedy for the bait of her lips are quickly pulled out like fish, and he cooks them in the fire of passion.",
     explanationEn: "The poet uses a plain fishing scene to show the danger of craving. A fish sees the bait and never the hook, and we do much the same when we rush after something. Calling a woman a hook, however, is a prejudice of that time and not a truth about women.",
     meaningMr: "कामदेव नावाच्या कोळ्याने संसाराच्या समुद्रात स्त्री नावाचा गळ टाकला आहे. तिच्या ओठांच्या आमिषाला भुललेल्या माणसांना तो माशांसारखे पटकन ओढून काढतो आणि प्रेमाच्या आगीत शिजवतो.",
-    explanationMr: "मासेमारीच्या साध्या चित्रातून कवी मोहाचा धोका दाखवतात. माशाला आमिष दिसते, त्यामागचा गळ दिसत नाही. घाईघाईने एखाद्या गोष्टीमागे धावताना आपलेही तसेच होते. स्त्रीला गळ म्हणणे हा मात्र त्या काळचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही.",
+    explanationMr: "मासेमारीच्या साध्या चित्रातून कवी मोहाचा धोका दाखवतो. माशाला आमिष दिसते, त्यामागचा गळ दिसत नाही. घाईघाईने एखाद्या गोष्टीमागे धावताना आपलेही तसेच होते. स्त्रीला गळ म्हणणे हा मात्र त्या काळचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही.",
     source: "Śṛṅgāraśataka, verse 30",
   },
   {
@@ -1551,7 +1551,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Wandering mind, do not stray into the forest of a woman’s body. Its hills make the way hard, and a thief called Love lies in wait there.",
     explanationEn: "Travellers in those days feared robbers in the forest. The poet treats his mind as one such traveller and warns it. This thief does not take money, he takes peace of mind. It is the voice of an ascetic warning himself, and it does not mean that women are dangerous.",
     meaningMr: "हे भटक्या मना, स्त्रीच्या देहाच्या अरण्यात फिरू नकोस. डोंगरांमुळे ती वाट अवघड आहे, आणि तिथे कामदेव नावाचा चोर दबा धरून बसला आहे.",
-    explanationMr: "पूर्वी रानातून जाणाऱ्या वाटसरूंना चोरांची भीती असे. कवी मनाला तसाच एक वाटसरू मानतात आणि त्याला सावध करतात. या चोराने लुटले तर पैसे जात नाहीत, मनाची शांती जाते. हे स्वतःला सावध करणाऱ्या विरक्त माणसाचे बोल आहेत, त्यावरून स्त्रिया धोकादायक असतात असे समजू नये.",
+    explanationMr: "पूर्वी रानातून जाणाऱ्या वाटसरूंना चोरांची भीती असे. कवी मनाला तसाच एक वाटसरू मानतो आणि त्याला सावध करतो. या चोराने लुटले तर पैसे जात नाहीत, मनाची शांती जाते. हे स्वतःला सावध करणाऱ्या विरक्त माणसाचे बोल आहेत, त्यावरून स्त्रिया धोकादायक असतात असे समजू नये.",
     source: "Śṛṅgāraśataka, verse 31",
   },
   {
@@ -1562,7 +1562,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Love is an illness like the falling sickness. No spell reaches it, no medicine works on it, and hundreds of rites do not drive it away. Again and again it racks the body, makes the eyes wander and sets the head spinning.",
     explanationEn: "The poet describes a person in love as a doctor might describe a patient. All the symptoms are there and no cure can be found, so it is half a joke and half a complaint. Epilepsy itself is a real illness that doctors can treat, and the comparison belongs only to the poem.",
     meaningMr: "प्रेम हा फेफऱ्यासारखा आजार आहे. त्यावर मंत्र चालत नाही, औषध लागू पडत नाही आणि शेकडो शांतिविधी करूनही तो जात नाही. तो शरीर पुन्हा पुन्हा पिळवटतो, नजर भिरभिरवतो आणि चक्कर आणतो.",
-    explanationMr: "प्रेमात पडलेल्या माणसाची अवस्था कवी वैद्याच्या भाषेत सांगतात. लक्षणे सगळी दिसतात, पण उपाय एकही सापडत नाही, अशी ही अर्धी गंमत आणि अर्धी तक्रार आहे. फेफरे म्हणजे अपस्मार किंवा मिरगी. तो खरा आजार आहे आणि त्यावर डॉक्टरांकडे उपचार मिळतात, म्हणून इथली तुलना फक्त कवितेपुरती घ्यावी.",
+    explanationMr: "प्रेमात पडलेल्या माणसाची अवस्था कवी वैद्याच्या भाषेत सांगतो. लक्षणे सगळी दिसतात, पण उपाय एकही सापडत नाही, अशी ही अर्धी गंमत आणि अर्धी तक्रार आहे. फेफरे म्हणजे अपस्मार किंवा मिरगी. तो खरा आजार आहे आणि त्यावर डॉक्टरांकडे उपचार मिळतात, म्हणून इथली तुलना फक्त कवितेपुरती घ्यावी.",
     source: "Śṛṅgāraśataka, verse 32",
   },
   {
@@ -1573,7 +1573,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Greatness, learning, good family and good sense last only until the fire of the god of love blazes up in the body. Alas!",
     explanationEn: "Kāma carries five arrows made of flowers, so he is called the five-arrowed one. The arrows are soft, but their fire is fierce. The poet is sorry to see that one strong impulse can make people forget everything they were proud of. We still see people in high places stumble in the same way.",
     meaningMr: "मोठेपणा, विद्वत्ता, चांगले कुळ आणि विवेक हे सगळे तोपर्यंतच टिकते, जोपर्यंत कामदेवाची आग अंगात भडकत नाही. अरेरे!",
-    explanationMr: "कामदेवाकडे फुलांचे पाच बाण असतात, म्हणून त्याला ‘पंचेषु’ म्हणतात. बाण फुलांचे असले, तरी त्यांची आग फार तीव्र असते. लोक ज्या गोष्टींचा अभिमान बाळगतात, त्या सगळ्या एका आवेगापुढे विसरल्या जातात, याची कवींना खंत वाटते. मोठ्या पदावरची माणसेही अशा क्षणी चुकतात, हे आपण आजही पाहतो.",
+    explanationMr: "कामदेवाकडे फुलांचे पाच बाण असतात, म्हणून त्याला ‘पंचेषु’ म्हणतात. बाण फुलांचे असले, तरी त्यांची आग फार तीव्र असते. लोक ज्या गोष्टींचा अभिमान बाळगतात, त्या सगळ्या एका आवेगापुढे विसरल्या जातात, याची कवीला खंत वाटते. मोठ्या पदावरची माणसेही अशा क्षणी चुकतात, हे आपण आजही पाहतो.",
     source: "Śṛṅgāraśataka, verse 33",
   },
   {
@@ -1584,7 +1584,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Woman is the royal seal of the god of love, and it grants every happiness. Fools who leave her to chase false rewards are punished by him without mercy. Some he strips naked, some he shaves, and others get five tufts, matted locks or a skull to carry.",
     explanationEn: "Whoever ignores a king’s seal is punished, and the poet builds his joke on that. Some ascetics of the time went naked, some shaved their heads, some grew matted hair, and the Kāpālikas carried a skull. He pretends that these vows are sentences handed down by Kāma. It is a love poet’s teasing and not a verdict on any faith.",
     meaningMr: "स्त्री ही कामदेवाची सर्व सुखे देणारी राजमुद्रा आहे. तिला सोडून जे मूर्ख खोट्या फळांच्या मागे जातात, त्यांना कामदेव निर्दयपणे शिक्षा करतो. तो कोणाला नग्न करतो, कोणाचे मुंडन करतो, तर कोणाला पाच शेंड्या, जटा किंवा कवटी देतो.",
-    explanationMr: "राजाची मुद्रा नाकारली की शिक्षा होते, त्यावरून कवींनी ही कल्पना रचली आहे. त्या काळी काही साधू नग्न राहत, काही मुंडन करत, काही जटा वाढवत, तर कापालिक हातात कवटी घेऊन फिरत. त्यांची ही व्रते म्हणजे कामदेवाने दिलेली शिक्षाच आहे, असे कवी चेष्टेने म्हणतात. ही प्रेमकवीची थट्टा आहे, तिच्यात कोणत्याही पंथाची निंदा नाही.",
+    explanationMr: "राजाची मुद्रा नाकारली की शिक्षा होते, त्यावरून कवीने ही कल्पना रचली आहे. त्या काळी काही साधू नग्न राहत, काही मुंडन करत, काही जटा वाढवत, तर कापालिक हातात कवटी घेऊन फिरत. त्यांची ही व्रते म्हणजे कामदेवाने दिलेली शिक्षाच आहे, असे कवी चेष्टेने म्हणतो. ही प्रेमकवीची थट्टा आहे, तिच्यात कोणत्याही पंथाची निंदा नाही.",
     source: "Śṛṅgāraśataka, verse 34",
   },
   {
@@ -1595,7 +1595,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "An old dog is starved, one-eyed, lame and deaf, its tail is gone, sores and worms cover its body, and the rim of a broken pot is stuck round its neck. Still it follows a female. Desire strikes even those who are already struck down!",
     explanationEn: "The picture is meant to disgust us and also to make us feel pity. The poet leaves flowers, moonlight and pretty faces aside and shows the other side of desire. The body may be finished, and craving still drags it along. We might ask whether some habit drives us in the same way.",
     meaningMr: "एक म्हातारा कुत्रा हडकुळा, काणा, लंगडा आणि बहिरा आहे, त्याचे शेपूट तुटले आहे, अंगभर जखमा आणि किडे आहेत आणि गळ्यात फुटक्या मडक्याचा काठ अडकला आहे. तरी तो कुत्रीच्या मागे जातो. मेलेल्यालाही मदन सोडत नाही!",
-    explanationMr: "हे वर्णन वाचताना किळस येते आणि कीवही येते, आणि कवींना नेमके तेच हवे आहे. फुले, चंद्र आणि सुंदर चेहरे बाजूला ठेवून ते वासनेची दुसरी बाजू दाखवतात. शरीर पूर्ण थकले तरी इच्छा माणसाला ओढत राहते, असे त्यांना म्हणायचे आहे. एखाद्या सवयीने आपलेही असेच हाल होतात का, हे पाहण्यासारखे आहे.",
+    explanationMr: "हे वर्णन वाचताना किळस येते आणि कीवही येते, आणि कवीला नेमके तेच हवे आहे. फुले, चंद्र आणि सुंदर चेहरे बाजूला ठेवून तो वासनेची दुसरी बाजू दाखवतो. शरीर पूर्ण थकले तरी इच्छा माणसाला ओढत राहते, असे त्याला म्हणायचे आहे. एखाद्या सवयीने आपलेही असेच हाल होतात का, हे पाहण्यासारखे आहे.",
     source: "Śṛṅgāraśataka, verse 35",
   },
   {
@@ -1606,7 +1606,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "There are heroes on this earth who can split the brow of a maddened elephant, and some can even kill a fierce lion. But I say it firmly in front of the strong: people who can break the pride of the god of love are rare.",
     explanationEn: "An elephant or a lion stands outside us, so it can be fought. Desire lives in our own mind, and that makes the fight harder. The poet throws this challenge at men who are proud of their strength. Anyone who has tried to control anger, greed or a bad habit will know what he means.",
     meaningMr: "मदमस्त हत्तीचे गंडस्थळ फोडणारे शूर या जगात आहेत. भयंकर सिंहाला मारणारेही काही आहेत. पण बलवानांसमोर मी ठामपणे सांगतो, कामदेवाचा गर्व उतरवणारी माणसे फार थोडी असतात.",
-    explanationMr: "हत्ती आणि सिंह बाहेर असतात, त्यामुळे त्यांच्याशी लढता येते. इच्छा मात्र आपल्या मनातच असते, म्हणून ती लढाई अवघड होते. ताकदीचा अभिमान असलेल्यांना कवी जाहीर आव्हान देतात. राग, लोभ किंवा एखादे व्यसन आवरताना हीच गोष्ट आपल्याही लक्षात येते.",
+    explanationMr: "हत्ती आणि सिंह बाहेर असतात, त्यामुळे त्यांच्याशी लढता येते. इच्छा मात्र आपल्या मनातच असते, म्हणून ती लढाई अवघड होते. ताकदीचा अभिमान असलेल्यांना कवी जाहीर आव्हान देतो. राग, लोभ किंवा एखादे व्यसन आवरताना हीच गोष्ट आपल्याही लक्षात येते.",
     source: "Śṛṅgāraśataka, verse 36",
   },
   {
@@ -1617,7 +1617,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The breeze is full of scent, the branches are covered in new shoots, and the sweet calls of the cuckoos fill us with longing. Drops of sweat shine on the moonlike faces of young women in love. When a spring night spreads out like this, whose heart does not bloom?",
     explanationEn: "The poet builds a spring night out of scent, touch, sound and sight. The trees blossom outside and the heart blossoms within. In Sanskrit poetry Spring is the friend of the god of love. Our own hearts grow lighter too, when we see the first blossom or hear a cuckoo call.",
     meaningMr: "सुगंधी वारा वाहतो आहे, फांद्यांना कोवळे अंकुर फुटले आहेत आणि कोकिळांचे गोड स्वर मनाला हुरहुर लावत आहेत. प्रेमात रमलेल्या तरुणींच्या चंद्रासारख्या चेहऱ्यांवर घामाचे थेंब चमकत आहेत. वसंताची रात्र अशी पसरली की कोणाचे मन फुलून येत नाही?",
-    explanationMr: "वसंत ऋतूची रात्र कवी गंध, स्पर्श, आवाज आणि रूप यांतून उभी करतात. बाहेर झाडे फुलतात आणि आत मन फुलते, असा हा मेळ आहे. संस्कृत कवितेत वसंत हा कामदेवाचा मित्र मानला जातो. पहिला मोहोर दिसला किंवा कोकिळा ऐकू आली की आपलेही मन क्षणभर हलके होते.",
+    explanationMr: "वसंत ऋतूची रात्र कवी गंध, स्पर्श, आवाज आणि रूप यांतून उभी करतो. बाहेर झाडे फुलतात आणि आत मन फुलते, असा हा मेळ आहे. संस्कृत कवितेत वसंत हा कामदेवाचा मित्र मानला जातो. पहिला मोहोर दिसला किंवा कोकिळा ऐकू आली की आपलेही मन क्षणभर हलके होते.",
     source: "Śṛṅgāraśataka, verse 37",
   },
   {
@@ -1639,7 +1639,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A beloved lazy with play at your side, the song of the cuckoo in your ear, a creeper bower in flower, talk with a few good poets, and moonlight all come together. Such many-coloured nights of Caitra bring joy to a fortunate few.",
     explanationEn: "The poet’s list of pleasures is worth a look. Along with his beloved, the cuckoo and the moon, he wants a chat with good poets. Good company matters to him almost as much as love. He knows that not everyone gets such nights, so when an evening like this comes our way it is worth treasuring.",
     meaningMr: "बाजूला लाडात आलेली प्रिया, कानावर येणारे कोकिळेचे कूजन, फुललेला लतामंडप, चांगल्या कवींशी गप्पा आणि चांदणे, हे सगळे एकत्र जुळून येते. चैत्रातल्या अशा रंगीबेरंगी रात्री काही भाग्यवंतांच्याच मनाला सुख देतात.",
-    explanationMr: "प्रिया, कोकिळा आणि चांदणे यांच्याबरोबर कवींना या सुखात चांगल्या कवींशी गप्पाही हव्या आहेत. म्हणजे मनासारखी माणसे भेटणे हेही त्यांना प्रेमाइतकेच मोलाचे वाटते. असे सुख सगळ्यांना मिळत नाही, हेही ते सांगतात. म्हणून एखाद्या संध्याकाळी असे काही जुळून आले, तर ते जपावे.",
+    explanationMr: "प्रिया, कोकिळा आणि चांदणे यांच्याबरोबर कवीला या सुखात चांगल्या कवींशी गप्पाही हव्या आहेत. म्हणजे मनासारखी माणसे भेटणे हेही त्याला प्रेमाइतकेच मोलाचे वाटते. असे सुख सगळ्यांना मिळत नाही, हेही तो सांगतो. म्हणून एखाद्या संध्याकाळी असे काही जुळून आले, तर ते जपावे.",
     source: "Śṛṅgāraśataka, verse 39",
   },
   {
@@ -1650,7 +1650,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The cuckoos gaze eagerly at the mango blossom, which makes the pain of parting burn more fiercely for the wives of travellers. Now the breezes from the sandalwood mountain are blowing too. They steal the scent of fresh pāṭalī flowers and ease our tiredness.",
     explanationEn: "Travellers in those days could be away for many months, and the spring blossom made their waiting wives miss them more. The same blossom delights the cuckoos. The pāṭalī is a tree with fragrant flowers. The poet playfully calls the breeze a thief because it runs off with their scent.",
     meaningMr: "वाटसरूंच्या बायकांचे विरहाचे दुःख वाढवणाऱ्या आंब्याच्या मोहोराकडे कोकिळा आतुरतेने पाहत आहेत. पाटलीच्या ताज्या फुलांचा सुगंध चोरून आणणारे, थकवा घालवणारे चंदनाच्या डोंगरावरचे वारेही वाहू लागले आहेत.",
-    explanationMr: "पूर्वी प्रवासाला गेलेली माणसे महिनोन् महिने परतत नसत. वसंतात मोहोर आला की वाट पाहणाऱ्या पत्नीला त्यांची आठवण जास्त छळत असे, कोकिळा मात्र त्याच मोहोराने खूश होतात. पाटली हे सुगंधी फुलांचे झाड आहे. फुलांचा वास पळवणाऱ्या वाऱ्याला कवी चक्क चोर म्हणतात, ही त्यातली गोड गंमत आहे.",
+    explanationMr: "पूर्वी प्रवासाला गेलेली माणसे महिनोन् महिने परतत नसत. वसंतात मोहोर आला की वाट पाहणाऱ्या पत्नीला त्यांची आठवण जास्त छळत असे, कोकिळा मात्र त्याच मोहोराने खूश होतात. पाटली हे सुगंधी फुलांचे झाड आहे. फुलांचा वास पळवणाऱ्या वाऱ्याला कवी चक्क चोर म्हणतो, ही त्यातली गोड गंमत आहे.",
     source: "Śṛṅgāraśataka, verse 40",
   },
   {
@@ -1661,7 +1661,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In front of her lover, a young woman’s sulk holds its place in her heart. It lasts only until a clear breeze begins to blow, sweet with the scent of sandalwood trees.",
     explanationEn: "Sanskrit has a word, māna, for the half-playful anger of lovers. The poet smiles as one puff of spring air melts what no pleading could. The hurt may be real, but the love behind it is greater. At home, too, a small pleasant thing is sometimes enough to break a silence.",
     meaningMr: "प्रियकरासमोर तरुणींचा रुसवा मनात घर करून राहतो. पण चंदनाच्या झाडांचा सुगंध घेऊन स्वच्छ वारा वाहू लागला की तो टिकत नाही.",
-    explanationMr: "प्रेमातल्या लटक्या रागाला संस्कृतमध्ये ‘मान’ म्हणतात. प्रियकराने कितीही समजूत काढली तरी न जाणारा हा रुसवा वसंतातल्या एका झुळुकीने विरघळतो, असे कवी गमतीने सांगतात. रुसवा खोटा नसतो, पण त्यामागचे प्रेम जास्त मोठे असते. घरातला अबोला मोडायलाही कधी कधी एखादी छोटी सुखद गोष्ट पुरते.",
+    explanationMr: "प्रेमातल्या लटक्या रागाला संस्कृतमध्ये ‘मान’ म्हणतात. प्रियकराने कितीही समजूत काढली तरी न जाणारा हा रुसवा वसंतातल्या एका झुळुकीने विरघळतो, असे कवी गमतीने सांगतो. रुसवा खोटा नसतो, पण त्यामागचे प्रेम जास्त मोठे असते. घरातला अबोला मोडायलाही कधी कधी एखादी छोटी सुखद गोष्ट पुरते.",
     source: "Śṛṅgāraśataka, verse 41",
   },
   {
@@ -1672,7 +1672,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The thick scent of mango blossom fills every direction, and the bees are giddy with sweet honey. In such a spring, whose heart would not be filled with longing?",
     explanationEn: "In Sanskrit madhu means both honey and spring. The poet keeps playing with the word, and in the sound of the verse we can almost hear the bees hum. He does not say what the longing is for. Perhaps it is like the smell of blossom that suddenly brings back an old home, a village or a person.",
     meaningMr: "आंब्याच्या मोहोराचा दाट सुगंध चारही दिशांना भरला आहे आणि गोड मध पिऊन भुंगे धुंद झाले आहेत. अशा वसंतात कोणाच्या मनाला हुरहुर लागणार नाही?",
-    explanationMr: "संस्कृतमध्ये ‘मधु’ म्हणजे मध आणि वसंतही. कवी या एका शब्दाशी खेळत राहतात, त्यामुळे श्लोक ऐकतानाच भुंग्यांची गुणगुण कानावर येते. ही हुरहुर नेमकी कशासाठी आहे, हे ते सांगत नाहीत. मोहोराचा वास आला की जुने घर, गाव किंवा एखादे माणूस आठवते, तशीच ती असावी.",
+    explanationMr: "संस्कृतमध्ये ‘मधु’ म्हणजे मध आणि वसंतही. कवी या एका शब्दाशी खेळत राहतो, त्यामुळे श्लोक ऐकतानाच भुंग्यांची गुणगुण कानावर येते. ही हुरहुर नेमकी कशासाठी आहे, हे तो सांगत नाही. मोहोराचा वास आला की जुने घर, गाव किंवा एखादे माणूस आठवते, तशीच ती असावी.",
     source: "Śṛṅgāraśataka, verse 42",
   },
   {
@@ -1683,7 +1683,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In summer many things deepen both delight and love. There are lovely women with hands moist with sandal paste, rooms cooled by fountains, flowers, moonlight, a soft breeze and a clean rooftop.",
     explanationEn: "The poet describes summer without a word about the sun. He only lists things that cool us, and from them we can guess how hot it is. A dhārāgṛha was a room where jets of water played, and it belonged to palaces. Moonlight and a breeze on the terrace, however, are pleasures many of us know.",
     meaningMr: "हातांना चंदनाचा ओला लेप लावलेल्या सुंदर स्त्रिया, कारंज्यांची दालने, फुले, चांदणे, मंद वारा आणि घराची स्वच्छ गच्ची या सगळ्या गोष्टी उन्हाळ्यात मनाची धुंदी आणि प्रेम वाढवतात.",
-    explanationMr: "ग्रीष्माच्या वर्णनात कवी उन्हाविषयी एक शब्दही बोलत नाहीत. ते फक्त गारवा देणाऱ्या गोष्टींची यादी करतात, आणि त्यावरूनच बाहेर किती उकडत असेल ते कळते. ‘धारागृह’ म्हणजे पाण्याच्या धारा उडणारे थंड दालन. ते राजवाड्यात असे, पण गच्चीवरचे चांदणे आणि मंद वारा यांचे सुख आपल्यालाही ठाऊक आहे.",
+    explanationMr: "ग्रीष्माच्या वर्णनात कवी उन्हाविषयी एक शब्दही बोलत नाही. तो फक्त गारवा देणाऱ्या गोष्टींची यादी करतो, आणि त्यावरूनच बाहेर किती उकडत असेल ते कळते. ‘धारागृह’ म्हणजे पाण्याच्या धारा उडणारे थंड दालन. ते राजवाड्यात असे, पण गच्चीवरचे चांदणे आणि मंद वारा यांचे सुख आपल्यालाही ठाऊक आहे.",
     source: "Śṛṅgāraśataka, verse 43",
   },
   {
@@ -1694,7 +1694,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When summer’s heat wears people down, those with merit still have their comforts. They enjoy fragrant garlands, the breeze of a fan, moonlight, flower pollen, a lake, sandal paste, clear wine, a white terrace, light clothes and lotus-eyed women.",
     explanationEn: "Summer scorches everyone, but only a few own the means to stay cool. Following the belief of his time, the poet calls such comfort the fruit of past good deeds. What he paints is really a rich household. It may also remind us of people who work in the sun, for whom shade and cold water are great joys.",
     meaningMr: "उन्हाने त्रासलेल्या पुण्यवंतांनाच काही सुखे मिळतात. त्यांच्याकडे सुगंधी माळा, पंख्याचा वारा, चांदणे, फुलांचा पराग, तळे, चंदनाचा लेप, स्वच्छ मद्य, शुभ्र गच्ची, तलम वस्त्रे आणि कमळासारख्या डोळ्यांच्या स्त्रिया असतात.",
-    explanationMr: "उन्हाळा सगळ्यांनाच भाजून काढतो, पण गारव्याची साधने मात्र थोड्यांकडेच असतात. त्या काळच्या समजुतीप्रमाणे कवी याला पूर्वीच्या पुण्याचे फळ म्हणतात. खरे तर हे श्रीमंत घरातले चित्र आहे. ते वाचताना उन्हात काम करणाऱ्यांचीही आठवण होते, कारण त्यांच्यासाठी सावली आणि थंड पाणी हेच मोठे सुख असते.",
+    explanationMr: "उन्हाळा सगळ्यांनाच भाजून काढतो, पण गारव्याची साधने मात्र थोड्यांकडेच असतात. त्या काळच्या समजुतीप्रमाणे कवी याला पूर्वीच्या पुण्याचे फळ म्हणतो. खरे तर हे श्रीमंत घरातले चित्र आहे. ते वाचताना उन्हात काम करणाऱ्यांचीही आठवण होते, कारण त्यांच्यासाठी सावली आणि थंड पाणी हेच मोठे सुख असते.",
     source: "Śṛṅgāraśataka, verse 44",
   },
   {
@@ -1705,7 +1705,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The rainy season arrives like a young woman. She is fragrant with open jasmine, stirs thoughts of love, and carries the weight of high, full clouds. Who is not glad to see her?",
     explanationEn: "The Sanskrit word payodhara means both a cloud and a breast, since one holds water and the other holds milk. The poet rests his whole comparison of the rains and a young woman on that word. Anyone who has watched the first rain fall on burning ground knows the joy he means.",
     meaningMr: "फुललेल्या जाईचा सुगंध, प्रेम जागवणारे रूप आणि उंच, भरलेल्या ढगांचा भार घेऊन वर्षा ऋतू एखाद्या तरुणीसारखा येतो. त्याला पाहून कोणाला आनंद होत नाही?",
-    explanationMr: "संस्कृतमध्ये ‘पयोधर’ या शब्दाचे ढग आणि स्त्रीचे वक्ष असे दोन अर्थ होतात. पाणी धरणारा तो ढग आणि दूध धरणारे ते वक्ष. या एका शब्दावर कवींनी पाऊस आणि तरुणी यांची तुलना उभी केली आहे. उन्हाने तापलेल्या जमिनीवर पहिला पाऊस पडतो, तेव्हा होणारा आनंद आपल्याला नव्याने सांगायला नको.",
+    explanationMr: "संस्कृतमध्ये ‘पयोधर’ या शब्दाचे ढग आणि स्त्रीचे वक्ष असे दोन अर्थ होतात. पाणी धरणारा तो ढग आणि दूध धरणारे ते वक्ष. या एका शब्दावर कवीने पाऊस आणि तरुणी यांची तुलना उभी केली आहे. उन्हाने तापलेल्या जमिनीवर पहिला पाऊस पडतो, तेव्हा होणारा आनंद आपल्याला नव्याने सांगायला नको.",
     source: "Śṛṅgāraśataka, verse 45",
   },
   {
@@ -1716,7 +1716,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The sky is heaped with clouds, the earth is putting out shoots, the wind smells of fresh kuṭaja and kadamba flowers, and the woods ring with the cries of peacocks. All this fills everyone with longing, happy or unhappy.",
     explanationEn: "Kuṭaja and kadamba are trees that flower in the rains. The poet moves from the sky to the earth, then to the wind and the forest. Rain reminds happy people of something, and unhappy people too. It is why we sometimes stand quietly at the window when the clouds gather.",
     meaningMr: "आकाश ढगांनी भरले आहे, जमिनीला कोंब फुटले आहेत, वाऱ्याला कुडा आणि कदंबाच्या ताज्या फुलांचा वास आहे आणि रानात मोर केकारव करत आहेत. हे सगळे सुखी आणि दुःखी, दोघांच्याही मनाला हुरहुर लावते.",
-    explanationMr: "कुडा आणि कदंब ही पावसाळ्यात फुलणारी झाडे आहेत, आणि मोरांच्या ओरडण्याला केका म्हणतात. कवी आधी आकाश दाखवतात, मग जमीन, वारा आणि रान. पावसात सुखी माणसालाही काहीतरी आठवते आणि दुःखी माणसालाही. ढग दाटून आले की आपणही काही न बोलता खिडकीपाशी उभे राहतो, तसेच हे आहे.",
+    explanationMr: "कुडा आणि कदंब ही पावसाळ्यात फुलणारी झाडे आहेत, आणि मोरांच्या ओरडण्याला केका म्हणतात. कवी आधी आकाश दाखवतो, मग जमीन, वारा आणि रान. पावसात सुखी माणसालाही काहीतरी आठवते आणि दुःखी माणसालाही. ढग दाटून आले की आपणही काही न बोलता खिडकीपाशी उभे राहतो, तसेच हे आहे.",
     source: "Śṛṅgāraśataka, verse 46",
   },
   {
@@ -1738,7 +1738,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Here lightning flashes, there the scent of ketaka drifts by. Here the clouds roar, there the peacocks cry out at play. How will women with lovely lashes get through these days of separation, so full of feeling?",
     explanationEn: "The poet says “here” again and again, and we feel memories closing in from every side. Shut your eyes and the scent still comes, cover your ears and the lightning still flashes. Roads were often closed in the rains, so there was little hope of an early return. He feels real sympathy for the woman who waits.",
     meaningMr: "इकडे वीज चमकते, तिकडे केवड्याचा सुगंध दरवळतो. इकडे ढग गडगडतात, तिकडे खेळणाऱ्या मोरांचा कलकलाट चालतो. भावनांनी भरलेले हे विरहाचे दिवस सुंदर पापण्यांच्या स्त्रिया कशा काढतील?",
-    explanationMr: "कवी पुन्हा पुन्हा ‘इकडे’ म्हणतात, आणि आठवणींनी सगळीकडून घेरल्यासारखे वाटते. डोळे मिटले तर केवड्याचा वास येतो, कान झाकले तर वीज दिसते. जुन्या काळी पावसाळ्यात रस्ते बंद होत, त्यामुळे गेलेला माणूस लवकर परतण्याची आशाही नसे. वाट पाहणाऱ्या स्त्रीविषयी कवींना इथे मनापासून वाईट वाटते.",
+    explanationMr: "कवी पुन्हा पुन्हा ‘इकडे’ म्हणतो, आणि आठवणींनी सगळीकडून घेरल्यासारखे वाटते. डोळे मिटले तर केवड्याचा वास येतो, कान झाकले तर वीज दिसते. जुन्या काळी पावसाळ्यात रस्ते बंद होत, त्यामुळे गेलेला माणूस लवकर परतण्याची आशाही नसे. वाट पाहणाऱ्या स्त्रीविषयी कवीला इथे मनापासून वाईट वाटते.",
     source: "Śṛṅgāraśataka, verse 48",
   },
   {
@@ -1749,7 +1749,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The darkness is so thick that a needle could not pass through it. Great clouds thunder in the sky, and rain pours down with hail. The lightning, lovely as gold, brings both joy and distress to the beautiful women out on the road.",
     explanationEn: "Sanskrit poems often show a woman who goes out alone at night to meet her lover. The lightning shows her the path, and that makes her glad. The same flash might let someone see her, and that may be her worry, though the poet does not tell us. A thing that helps us can also make us uneasy.",
     meaningMr: "सुईही शिरणार नाही असा दाट अंधार आहे, आकाशात मोठे ढग गडगडत आहेत आणि गारांसह पाऊस कोसळतो आहे. अशा वेळी सोन्यासारखी चमकणारी वीज वाटेवरच्या सुंदर स्त्रियांना आनंदही देते आणि कष्टीही करते.",
-    explanationMr: "संस्कृत कवितेत प्रियकराला भेटायला रात्री एकटी निघणारी नायिका वारंवार दिसते. विजेच्या उजेडात तिला वाट सापडते, म्हणून ती आनंदते. पण त्याच उजेडात कोणी आपल्याला पाहील, ही भीतीही तिला वाटत असावी, कवी मात्र कारण स्पष्ट सांगत नाहीत. मदत करणारी गोष्टच कधी कधी धास्तीही देते, हे त्यातून दिसते.",
+    explanationMr: "संस्कृत कवितेत प्रियकराला भेटायला रात्री एकटी निघणारी नायिका वारंवार दिसते. विजेच्या उजेडात तिला वाट सापडते, म्हणून ती आनंदते. पण त्याच उजेडात कोणी आपल्याला पाहील, ही भीतीही तिला वाटत असावी, कवी मात्र कारण स्पष्ट सांगत नाही. मदत करणारी गोष्टच कधी कधी धास्तीही देते, हे त्यातून दिसते.",
     source: "Śṛṅgāraśataka, verse 49",
   },
   {
@@ -1760,7 +1760,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In heavy rain a lover cannot leave the house. His long-eyed beloved, shivering with cold, holds him close, and breezes cooled by the spray take away their tiredness. For the fortunate, a bad day turns into a good one when the beloved is near.",
     explanationEn: "Sanskrit calls a dark, rainy day durdina, literally a bad day. The poet jokes that it has become a sudina, a good day. The rain is the same for all, but the company we have decides how the day feels. Many of us have had a plan washed out and then spent a happy day at home.",
     meaningMr: "मुसळधार पावसामुळे प्रियकराला घराबाहेर पडता येत नाही. थंडीने कापणारी प्रिया त्याला घट्ट मिठी मारते आणि पाण्याच्या तुषारांनी गार झालेला वारा थकवा घालवतो. प्रिया सोबत असली की भाग्यवंतांचा वाईट दिवसही चांगला होतो.",
-    explanationMr: "ढगाळ, पावसाळी दिवसाला संस्कृतमध्ये ‘दुर्दिन’ म्हणतात, म्हणजे शब्दशः वाईट दिवस. त्याचाच ‘सुदिन’ झाला, अशी कोटी कवी करतात. बाहेर पाऊस तोच असतो, सोबत कोण आहे यावर तो दिवस कसा जातो ते ठरते. पावसामुळे बेत फसला आणि घरच्यांबरोबर छान वेळ गेला, असे आपल्यालाही कधी अनुभवायला मिळते.",
+    explanationMr: "ढगाळ, पावसाळी दिवसाला संस्कृतमध्ये ‘दुर्दिन’ म्हणतात, म्हणजे शब्दशः वाईट दिवस. त्याचाच ‘सुदिन’ झाला, अशी कोटी कवी करतो. बाहेर पाऊस तोच असतो, सोबत कोण आहे यावर तो दिवस कसा जातो ते ठरते. पावसामुळे बेत फसला आणि घरच्यांबरोबर छान वेळ गेला, असे आपल्यालाही कधी अनुभवायला मिळते.",
     source: "Śṛṅgāraśataka, verse 50",
   },
   {
@@ -1771,7 +1771,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Half an autumn night has passed in love, and on the quiet rooftop he is terribly thirsty. Unlucky is the man who does not get to drink the cool water that his tired beloved pours from a jug, its clear stream bright with moonlight.",
     explanationEn: "After all the luxury in the scene, the poet comes to rest on plain water. In autumn the mud of the rains settles, streams run clear and the moon is bright. The water tastes sweeter because of the hand that pours it. A glass of water from someone we love, at the end of a tiring day, has the same sweetness.",
     meaningMr: "शरद ऋतूतली अर्धी रात्र प्रेमात सरली आहे आणि गच्चीवरच्या एकांतात प्रियकराला फार तहान लागली आहे. थकलेल्या प्रियेने सुरईतून ओतलेले, चांदण्यात चमकणारे गार पाणी ज्याला प्यायला मिळत नाही, तो अभागी आहे.",
-    explanationMr: "सगळ्या थाटामाटाच्या वर्णनानंतर कवी शेवटी साध्या पाण्यापाशी येऊन थांबतात. शरद ऋतूत पावसाचा गढूळपणा जातो, पाणी निवळते आणि चांदणे स्वच्छ पडते. त्या पाण्याची गोडी ते देणाऱ्या हातामुळे वाढते. दमून आल्यावर आपल्या माणसाने पुढे केलेला पाण्याचा पेला इतका गोड का लागतो, ते यातून कळते.",
+    explanationMr: "सगळ्या थाटामाटाच्या वर्णनानंतर कवी शेवटी साध्या पाण्यापाशी येऊन थांबतो. शरद ऋतूत पावसाचा गढूळपणा जातो, पाणी निवळते आणि चांदणे स्वच्छ पडते. त्या पाण्याची गोडी ते देणाऱ्या हातामुळे वाढते. दमून आल्यावर आपल्या माणसाने पुढे केलेला पाण्याचा पेला इतका गोड का लागतो, ते यातून कळते.",
     source: "Śṛṅgāraśataka, verse 51",
   },
   {
@@ -1782,7 +1782,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In early winter the fortunate sleep happily indoors. They have eaten curds, milk and ghee, they wear red clothes, and their bodies are covered with thick saffron paste. Betel is in their mouths, and a loving embrace keeps them warm.",
     explanationEn: "Hemanta is the cold season around December and January. One by one the poet names the things that give warmth. Saffron was thought to heat the body, and the red dye came from the madder plant. This is a wealthy home, but anyone can understand the pleasure of sleeping warm among one’s own people on a cold night.",
     meaningMr: "हेमंतात दही, दूध आणि तूप खाऊन, लाल रंगाची वस्त्रे घालून आणि अंगाला केशराचा दाट लेप लावून भाग्यवान माणसे घरात सुखाने झोपतात. तोंडात विडा असतो आणि प्रियेची मिठी त्यांना ऊब देते.",
-    explanationMr: "हेमंत म्हणजे मार्गशीर्ष आणि पौष या महिन्यांतला थंडीचा काळ. ऊब देणाऱ्या गोष्टी कवी एकेक करून सांगतात. केशर शरीराला ऊब देते असे मानले जाई, आणि मंजिष्ठा या वनस्पतीपासून लाल रंग मिळत असे. हे श्रीमंत घरातले चित्र असले, तरी बाहेर थंडी असताना आपल्या माणसांजवळ उबेत झोपण्याचे सुख कोणालाही समजेल.",
+    explanationMr: "हेमंत म्हणजे मार्गशीर्ष आणि पौष या महिन्यांतला थंडीचा काळ. ऊब देणाऱ्या गोष्टी कवी एकेक करून सांगतो. केशर शरीराला ऊब देते असे मानले जाई, आणि मंजिष्ठा या वनस्पतीपासून लाल रंग मिळत असे. हे श्रीमंत घरातले चित्र असले, तरी बाहेर थंडी असताना आपल्या माणसांजवळ उबेत झोपण्याचे सुख कोणालाही समजेल.",
     source: "Śṛṅgāraśataka, verse 52",
   },
   {
@@ -1804,7 +1804,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The winds of late winter touch the cheeks, make people draw in their breath with a hiss, raise goosebumps, set the legs trembling and tug at clothes. With women they behave just like a rake.",
     explanationEn: "Sanskrit plays have a stock figure called the viṭa, a smooth-talking man about town. The poet teases the cold wind by giving it his part. Cold cheeks, goosebumps and shivers are ordinary effects of winter, but here they look like the wind’s mischief. It is a joke about the weather, and no model for how a person should behave.",
     meaningMr: "शिशिरातले वारे गालांना स्पर्श करतात, थंडीने तोंडातून सी सी असा आवाज काढायला लावतात, अंगावर शहारे आणतात, पाय कापवतात आणि वस्त्रे उडवतात. स्त्रियांशी ते एखाद्या छचोर माणसासारखे वागतात.",
-    explanationMr: "संस्कृत नाटकांत ‘विट’ नावाचे एक गोडबोले आणि रंगेल पात्र असते. कवी थंड वाऱ्यालाच विट ठरवून त्याची चेष्टा करतात. थंडीने गाल गार पडणे, शहारे येणे, कापणे हे सगळे साधे परिणाम आहेत, पण ते वाऱ्याचे चाळे वाटतात. वाऱ्याच्या या गमतीला गंमत म्हणूनच घ्यावे, माणसाने तसे वागणे योग्य नाही.",
+    explanationMr: "संस्कृत नाटकांत ‘विट’ नावाचे एक गोडबोले आणि रंगेल पात्र असते. कवी थंड वाऱ्यालाच विट ठरवून त्याची चेष्टा करतो. थंडीने गाल गार पडणे, शहारे येणे, कापणे हे सगळे साधे परिणाम आहेत, पण ते वाऱ्याचे चाळे वाटतात. वाऱ्याच्या या गमतीला गंमत म्हणूनच घ्यावे, माणसाने तसे वागणे योग्य नाही.",
     source: "Śṛṅgāraśataka, verse 54",
   },
   {
@@ -1815,7 +1815,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "This late winter wind ruffles hair, makes eyes close, pulls at clothes, raises goosebumps and brings on shivers. It stings the lips and makes people gasp again and again. With women it behaves as if it were their lover.",
     explanationEn: "We cannot see the wind, only what it has done. The poet lists the signs one by one and then decides that it is acting like a lover. Even in a dry, biting season he finds some fun. Chapped lips and tangled hair on a cold day may remind us of his mischievous wind.",
     meaningMr: "हा शिशिरातला वारा केस विस्कटतो, डोळे मिटायला लावतो, वस्त्रे ओढतो, अंगावर शहारे आणतो आणि थरथर कापवतो. ओठांना झोंबून तो पुन्हा पुन्हा सीत्कार काढायला लावतो. जणू तो स्त्रियांचा प्रियकरच झाला आहे.",
-    explanationMr: "थंडीचा वारा दिसत नाही, पण त्याने काय केले ते दिसते. कवी त्या खुणा एकेक करून सांगतात आणि शेवटी म्हणतात, हा तर प्रियकरासारखाच वागतो. एका रुक्ष, बोचऱ्या ऋतूतही त्यांना प्रेमाची गंमत सापडते. थंडीत फुटलेले ओठ आणि विस्कटलेले केस पाहून आपल्यालाही हा खट्याळ वारा आठवेल.",
+    explanationMr: "थंडीचा वारा दिसत नाही, पण त्याने काय केले ते दिसते. कवी त्या खुणा एकेक करून सांगतो आणि शेवटी म्हणतो, हा तर प्रियकरासारखाच वागतो. एका रुक्ष, बोचऱ्या ऋतूतही त्याला प्रेमाची गंमत सापडते. थंडीत फुटलेले ओठ आणि विस्कटलेले केस पाहून आपल्यालाही हा खट्याळ वारा आठवेल.",
     source: "Śṛṅgāraśataka, verse 55",
   },
   {
@@ -1826,7 +1826,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A slender woman was walking through the forest, stopping again and again in the shade of the trees. She held up the end of her upper garment to keep off the rays of the moon.",
     explanationEn: "Moonlight is cool, so why does she hide from it? In Sanskrit poetry moonlight burns like the sun when lovers are apart. Perhaps her beloved is far away, and so she looks for shade as if it were noon. The poet gives no reason, he only shows us one picture and leaves us to finish the story.",
     meaningMr: "एक नाजूक स्त्री रानातल्या झाडांच्या सावलीत थांबत थांबत चालली होती. हाताने पदर वर धरून ती चंद्राचे किरण अडवत होती.",
-    explanationMr: "चंद्राचे किरण शीतल असतात, मग ती त्यांच्यापासून का लपते आहे? संस्कृत कवितेत विरहात असलेल्या माणसाला चांदणेही उन्हासारखे पोळते. तिचा प्रियकर दूर असावा, म्हणून ती उन्हात चालल्यासारखी सावली शोधते आहे. कवी कारण सांगत नाहीत, ते फक्त एक चित्र दाखवतात आणि गोष्ट पूर्ण करायचे काम आपल्यावर सोडतात.",
+    explanationMr: "चंद्राचे किरण शीतल असतात, मग ती त्यांच्यापासून का लपते आहे? संस्कृत कवितेत विरहात असलेल्या माणसाला चांदणेही उन्हासारखे पोळते. तिचा प्रियकर दूर असावा, म्हणून ती उन्हात चालल्यासारखी सावली शोधते आहे. कवी कारण सांगत नाही, तो फक्त एक चित्र दाखवतो आणि गोष्ट पूर्ण करायचे काम आपल्यावर सोडतो.",
     source: "Śṛṅgāraśataka, verse 56",
   },
   {
@@ -1837,7 +1837,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The free, private talk of doe-eyed women steals the heart. It is loving, sweet, unhurried, innocent and full of joy. It is born of trust, and it wakens love.",
     explanationEn: "Here the poet praises talk and not looks. Such talk need not be about anything in particular, but the trust between two people can be heard in it. He admits that he cannot say exactly what makes it so charming. A quiet chat with someone close, after a busy day, is just as welcome now.",
     meaningMr: "हरिणीसारख्या डोळ्यांच्या स्त्रियांचे एकांतातले मनमोकळे बोलणे मन हरून घेते. त्यात प्रेम, गोडवा, आळसावलेला निवांतपणा, भाबडेपणा आणि आनंद असतो. ते विश्वासाचे असते आणि मनात प्रेम जागवते.",
-    explanationMr: "इथे कवी रूपाचे वर्णन करत नाहीत, बोलण्याचे करतात. त्या गप्पांना विशेष विषय नसतो, पण दोघांमधला विश्वास त्यांत जाणवतो. त्यात नेमके काय आवडते, हे सांगता येत नाही, असेही ते कबूल करतात. दिवसभराच्या धावपळीनंतर आपल्या माणसाशी केलेल्या निवांत गप्पा आजही तितक्याच हव्याशा वाटतात.",
+    explanationMr: "इथे कवी रूपाचे वर्णन करत नाही, बोलण्याचे करतो. त्या गप्पांना विशेष विषय नसतो, पण दोघांमधला विश्वास त्यांत जाणवतो. त्यात नेमके काय आवडते, हे सांगता येत नाही, असेही तो कबूल करतो. दिवसभराच्या धावपळीनंतर आपल्या माणसाशी केलेल्या निवांत गप्पा आजही तितक्याच हव्याशा वाटतात.",
     source: "Śṛṅgāraśataka, verse 57",
   },
   {
@@ -1848,7 +1848,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When she is out of sight, we wish only to see her. When we see her, we long to hold her. And when we hold her, we wish that the two of us might never be apart.",
     explanationEn: "In three steps the poet shows how one wish makes way for the next. At first a glimpse seemed enough, but once it comes the heart runs ahead. Our minds do the same in other matters too. We say “just this much and I will be content”, and then we do not stop there.",
     meaningMr: "ती दिसत नाही तेव्हा फक्त एकदा दिसावी असे वाटते. दिसली की मिठीत घ्यावेसे वाटते. आणि मिठीत आल्यावर, आता आपण कधीच वेगळे होऊ नये, अशी इच्छा होते.",
-    explanationMr: "एक इच्छा पूर्ण झाली की लगेच दुसरी उभी राहते, हे कवींनी तीन पायऱ्यांत दाखवले आहे. सुरुवातीला नुसते दर्शन पुरेसे वाटत होते, पण ते मिळताच मन पुढे धावते. इतर बाबतींतही आपले मन असेच वागते. ‘एवढे मिळाले की पुरे’ असे म्हणणारे मन तिथे थांबत नाही.",
+    explanationMr: "एक इच्छा पूर्ण झाली की लगेच दुसरी उभी राहते, हे कवीने तीन पायऱ्यांत दाखवले आहे. सुरुवातीला नुसते दर्शन पुरेसे वाटत होते, पण ते मिळताच मन पुढे धावते. इतर बाबतींतही आपले मन असेच वागते. ‘एवढे मिळाले की पुरे’ असे म्हणणारे मन तिथे थांबत नाही.",
     source: "Śṛṅgāraśataka, verse 58",
   },
   {
@@ -1859,7 +1859,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Mālatī flowers just about to open in one’s hair, sandal paste mixed with saffron on the skin, and a lovely sweetheart held close. With these, heaven itself seems to have come here.",
     explanationEn: "People perform sacrifices and keep vows to reach heaven. The poet finds it here, in three simple things. Mālatī is a climbing jasmine with sweet-smelling flowers, and as its buds are only now opening it is probably evening. The verse reminds us not to miss the happiness at hand while we wait for a distant one.",
     meaningMr: "डोक्यावर उमलू लागलेली मालतीची फुले, अंगाला केशर घातलेले चंदन आणि हृदयाशी मनोहर प्रिया. एवढे असले की स्वर्गच इथे आल्यासारखा वाटतो.",
-    explanationMr: "लोक स्वर्गासाठी यज्ञ आणि व्रते करतात. कवींना मात्र तो तीन साध्या गोष्टींत इथेच सापडतो. मालती ही सुगंधी फुलांची वेल आहे, आणि तिच्या कळ्या नुकत्या उमलत आहेत, म्हणजे संध्याकाळ झाली असावी. दूरच्या सुखाची वाट पाहताना हातातले सुख निसटू नये, अशी आठवण हा श्लोक करून देतो.",
+    explanationMr: "लोक स्वर्गासाठी यज्ञ आणि व्रते करतात. कवीला मात्र तो तीन साध्या गोष्टींत इथेच सापडतो. मालती ही सुगंधी फुलांची वेल आहे, आणि तिच्या कळ्या नुकत्या उमलत आहेत, म्हणजे संध्याकाळ झाली असावी. दूरच्या सुखाची वाट पाहताना हातातले सुख निसटू नये, अशी आठवण हा श्लोक करून देतो.",
     source: "Śṛṅgāraśataka, verse 59",
   },
   {
@@ -1869,8 +1869,8 @@ export const SUBHASHITS: Subhashit[] = [
     translit: "prāṅmāmeti manāganāgatarasaṁ jātābhilāṣāṁ tataḥ\nsavrīḍaṁ tadanu ślathīkṛtatanu pradhvastadhairyaṁ punaḥ |\npremārdraṁ spṛhaṇīyanirbhararahaḥkrīḍāpragalbhaṁ tato\nniḥśaṅkāṅgavikarṣaṇādhikasukhaṁ ramyaṁ kulastrīratam ||",
     meaningEn: "The love of a well-bred woman unfolds slowly, and the poet finds it lovely. First she says no, then she begins to feel desire, yet she is shy. Her reserve melts, tenderness fills her, and at last she is free of all fear.",
     explanationEn: "Step by step the poet follows the way from shyness to trust. Love cannot be hurried, and closeness needs time. In the poetry of that age a heroine’s “no” was treated as a sign of modesty. In real life no means no, and love is beautiful only when both people truly wish for it.",
-    meaningMr: "कुलीन स्त्रीचे प्रेम हळूहळू फुलत जाते, आणि ते कवींना रम्य वाटते. आधी ती ‘नको’ म्हणते, मग ओढ वाटू लागते, तरी लाजते. पुढे संकोच गळतो, प्रेम दाटून येते आणि शेवटी ती निःशंक होते.",
-    explanationMr: "संकोचापासून विश्वासापर्यंतचा प्रवास कवी एकेका पायरीने दाखवतात. प्रेमाला घाई चालत नाही, जवळीक वाढायला वेळ लागतो, हे त्यातून लक्षात येते. त्या काळच्या कवितेत नायिकेचे ‘नको’ हे लाजेचे लक्षण मानले जाई. प्रत्यक्षात मात्र ‘नको’ म्हणजे नकोच, आणि दोघांची मनापासून इच्छा असेल तरच प्रेम सुंदर होते.",
+    meaningMr: "कुलीन स्त्रीचे प्रेम हळूहळू फुलत जाते, आणि ते कवीला रम्य वाटते. आधी ती ‘नको’ म्हणते, मग ओढ वाटू लागते, तरी लाजते. पुढे संकोच गळतो, प्रेम दाटून येते आणि शेवटी ती निःशंक होते.",
+    explanationMr: "संकोचापासून विश्वासापर्यंतचा प्रवास कवी एकेका पायरीने दाखवतो. प्रेमाला घाई चालत नाही, जवळीक वाढायला वेळ लागतो, हे त्यातून लक्षात येते. त्या काळच्या कवितेत नायिकेचे ‘नको’ हे लाजेचे लक्षण मानले जाई. प्रत्यक्षात मात्र ‘नको’ म्हणजे नकोच, आणि दोघांची मनापासून इच्छा असेल तरच प्रेम सुंदर होते.",
     source: "Śṛṅgāraśataka, verse 60",
   },
   {
@@ -1880,8 +1880,8 @@ export const SUBHASHITS: Subhashit[] = [
     translit: "urasi nipatitānāṁ srastadhammillakānāṁ\nmukulitanayanānāṁ kiñcidunmīlitānām |\nuparisuratakhedasvinnagaṇḍasthalīnāṁ\nadharamadhu vadhūnāṁ bhāgyavantaḥ pibanti ||",
     meaningEn: "Her hair has come loose, her eyes are half closed, and her cheeks are damp as she rests, tired, on her lover’s chest. Only the fortunate, says the poet, taste the honey of her lips.",
     explanationEn: "This is the quiet moment after love, when two people are at ease in each other’s company. Comparing lips to honey is an old habit of Sanskrit poets. He does not call such a man rich, he calls him fortunate. To have someone who rests against us in trust is good fortune indeed.",
-    meaningMr: "केस सुटलेले, डोळे अर्धवट मिटलेले आणि गालांवर घामाचे थेंब, अशी प्रिया थकून छातीवर विसावते. तिच्या ओठांचा मध भाग्यवंतांनाच मिळतो, असे कवी म्हणतात.",
-    explanationMr: "हे मीलनानंतरच्या शांत क्षणाचे चित्र आहे, आणि दोघेही एकमेकांच्या सहवासात निवांत आहेत. ओठांना मधाची उपमा देणे ही संस्कृत कवितेतली जुनी पद्धत आहे. कवी अशा माणसाला श्रीमंत म्हणत नाहीत, भाग्यवान म्हणतात. आपल्यावर विश्वासाने विसावणारे माणूस मिळणे हे खरोखरच भाग्याचे असते.",
+    meaningMr: "केस सुटलेले, डोळे अर्धवट मिटलेले आणि गालांवर घामाचे थेंब, अशी प्रिया थकून छातीवर विसावते. तिच्या ओठांचा मध भाग्यवंतांनाच मिळतो, असे कवी म्हणतो.",
+    explanationMr: "हे मीलनानंतरच्या शांत क्षणाचे चित्र आहे, आणि दोघेही एकमेकांच्या सहवासात निवांत आहेत. ओठांना मधाची उपमा देणे ही संस्कृत कवितेतली जुनी पद्धत आहे. कवी अशा माणसाला श्रीमंत म्हणत नाही, भाग्यवान म्हणतो. आपल्यावर विश्वासाने विसावणारे माणूस मिळणे हे खरोखरच भाग्याचे असते.",
     source: "Śṛṅgāraśataka, verse 61",
   },
   {
@@ -2420,7 +2420,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I wandered through many rough lands and set aside my family pride to serve others, and gained nothing. I ate in other people’s houses without honour, nervous as a crow. Still you keep growing, Craving, and even now you are not satisfied.",
     explanationEn: "A crow snatches its food while watching for whoever may chase it away. To the poet, living at someone else’s door feels like that. He speaks to Craving as if she stood before him, because she has driven him to all of it. We too can ask whether getting more will ever be enough.",
     meaningMr: "कठीण वाटा तुडवत मी देशोदेशी फिरलो आणि घराण्याचा अभिमान सोडून लोकांची चाकरी केली, पण हाती काहीच आले नाही. मान सोडून परक्या घरी कावळ्यासारखे भीत भीत खाल्ले. तरीही हे तृष्णे, तू वाढतेच आहेस आणि अजून तुझे समाधान झालेले नाही.",
-    explanationMr: "कावळा घास उचलतो, पण कोणी हाकलेल या भीतीने सारखा इकडेतिकडे पाहतो. दुसऱ्याच्या दारी जगणाऱ्याची अवस्था कवींना तशीच दिसते. हाव माणसाला वाईट कामांकडेही ढकलते, म्हणून ते तिलाच समोर उभे करून जाब विचारतात. इतके करूनही मन भरत नसेल, तर आणखी मिळवून ते भरेल का, हा प्रश्न आपल्यालाही विचारता येतो.",
+    explanationMr: "कावळा घास उचलतो, पण कोणी हाकलेल या भीतीने सारखा इकडेतिकडे पाहतो. दुसऱ्याच्या दारी जगणाऱ्याची अवस्था कवीला तशीच दिसते. हाव माणसाला वाईट कामांकडेही ढकलते, म्हणून तो तिलाच समोर उभे करून जाब विचारतो. इतके करूनही मन भरत नसेल, तर आणखी मिळवून ते भरेल का, हा प्रश्न आपल्यालाही विचारता येतो.",
     source: "Vairāgyaśataka, verse 2",
   },
   {
@@ -2431,7 +2431,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I dug the ground for treasure, smelted ores from the hills, crossed the sea, worked hard to please kings and spent nights in cremation grounds repeating mantras. I did not get even a broken cowrie. Craving, be satisfied now.",
     explanationEn: "Cowrie shells were once used as small change, and a broken one was worth nothing. The verse lists all the things people try in the hope of getting rich, including rites that some believed would bring wealth. The poet laughs a little at his own failures. Then, tired out, he asks his craving to stop.",
     meaningMr: "गुप्तधनासाठी मी जमीन खणली, डोंगरातले धातू वितळवले, समुद्र ओलांडला, राजांची मर्जी सांभाळली आणि मंत्र जपत स्मशानात रात्री काढल्या. तरी मला फुटकी कवडीसुद्धा मिळाली नाही. हे तृष्णे, आता तरी तृप्त हो.",
-    explanationMr: "पूर्वी कवड्या नाण्यांसारख्या वापरत, आणि फुटक्या कवडीला काहीच किंमत नसे. झटपट श्रीमंत होण्यासाठी माणूस काय काय करतो, याची ही यादी आहे. स्मशानातल्या मंत्रसाधनेने धन मिळते, असेही तेव्हा काही लोक मानत. कवी स्वतःच्या फजितीवर थोडे हसतात आणि दमलेल्या आवाजात हावेला आता थांबायला सांगतात.",
+    explanationMr: "पूर्वी कवड्या नाण्यांसारख्या वापरत, आणि फुटक्या कवडीला काहीच किंमत नसे. झटपट श्रीमंत होण्यासाठी माणूस काय काय करतो, याची ही यादी आहे. स्मशानातल्या मंत्रसाधनेने धन मिळते, असेही तेव्हा काही लोक मानत. कवी स्वतःच्या फजितीवर थोडे हसतो आणि दमलेल्या आवाजात हावेला आता थांबायला सांगतो.",
     source: "Vairāgyaśataka, verse 3",
   },
   {
@@ -2442,7 +2442,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "To please cruel people, we put up with their talk, held back our tears and smiled with empty hearts. We even folded our hands to those whose minds were dulled by the pride of money. False Hope, how much more will you make me dance?",
     explanationEn: "Hope is the dancing master here, and the man dances to her tune. He swallows insults and smiles without meaning it, because he may get something in return. The poet mocks the rich, but he also admits that he went along with it. Anyone who has had to force a smile at work will know the feeling.",
     meaningMr: "दुष्टांची मर्जी राखण्यासाठी आम्ही त्यांचे बोलणे कसेबसे सहन केले आणि डोळ्यांतले पाणी अडवून कोरड्या मनाने हसलो. पैशाच्या ताठ्याने बुद्धी गमावलेल्यांपुढे हातही जोडले. हे खोट्या आशे, आता मला आणखी किती नाचवणार आहेस?",
-    explanationMr: "आशा इथे नाचवणारी आहे आणि माणूस तिच्या तालावर नाचतो आहे. काहीतरी मिळेल म्हणून तो अपमान गिळतो आणि मनात नसताना हसतो. कवी त्या श्रीमंतांना टोमणा मारतात, पण आपणही हे चालवून घेतले, हे लपवत नाहीत. आजही नोकरी किंवा कामासाठी खोटे हसावे लागलेल्या माणसाला ही सल ओळखीची वाटेल.",
+    explanationMr: "आशा इथे नाचवणारी आहे आणि माणूस तिच्या तालावर नाचतो आहे. काहीतरी मिळेल म्हणून तो अपमान गिळतो आणि मनात नसताना हसतो. कवी त्या श्रीमंतांना टोमणा मारतो, पण आपणही हे चालवून घेतले, हे लपवत नाही. आजही नोकरी किंवा कामासाठी खोटे हसावे लागलेल्या माणसाला ही सल ओळखीची वाटेल.",
     source: "Vairāgyaśataka, verse 4",
   },
   {
@@ -2453,7 +2453,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "This life is as unsteady as water on a lotus leaf. What have we not done for its sake, once we lost our good sense? Before rich people dazed by the pride of wealth, we even committed the sin of singing our own praises without shame.",
     explanationEn: "A drop of water never settles on a lotus leaf and may roll off at any moment. The poet regrets how low he stooped for something so uncertain. Praising oneself was thought shameful, so he calls it a sin. Telling an employer honestly what you can do is, of course, nothing to be ashamed of.",
     meaningMr: "कमळाच्या पानावरच्या पाण्यासारखे हे प्राण अस्थिर आहेत. त्यांच्यासाठी विवेक सोडून आम्ही काय काय केले नाही? पैशाच्या धुंदीत शुद्ध हरपलेल्या श्रीमंतांपुढे लाज सोडून स्वतःचेच गुण गाण्याचे पापही केले.",
-    explanationMr: "कमळाच्या पानावर पाण्याचा थेंब ठरत नाही, तो कधीही घसरतो. जीव इतका अस्थिर असताना त्याच्यासाठी आपण किती खाली उतरलो, याची कवींना खंत वाटते. स्वतःची स्तुती स्वतः करणे तेव्हा कमीपणाचे मानत, म्हणून ते त्याला पाप म्हणतात. कामासाठी आपली ओळख करून देण्यात मात्र लाज वाटण्यासारखे काही नाही.",
+    explanationMr: "कमळाच्या पानावर पाण्याचा थेंब ठरत नाही, तो कधीही घसरतो. जीव इतका अस्थिर असताना त्याच्यासाठी आपण किती खाली उतरलो, याची कवीला खंत वाटते. स्वतःची स्तुती स्वतः करणे तेव्हा कमीपणाचे मानत, म्हणून तो त्याला पाप म्हणतो. कामासाठी आपली ओळख करून देण्यात मात्र लाज वाटण्यासारखे काही नाही.",
     source: "Vairāgyaśataka, verse 5",
   },
   {
@@ -2475,7 +2475,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "We did not consume our pleasures; they consumed us. We did not practise austerity; we were scorched. Time did not pass; we did. Our craving did not grow old; we did.",
     explanationEn: "This verse is from Bhartṛhari’s Vairāgyaśataka. The speaker is looking back over a life. He says “we” and never “you”, so he counts himself in.",
     meaningMr: "सुखे आपण भोगली नाहीत, सुखांनीच आपल्याला संपवले. तप आपण केले नाही, आपणच तापलो. काळ गेला नाही, आपणच गेलो. हाव म्हातारी झाली नाही, आपणच म्हातारे झालो.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या वैराग्यशतकात आहे. मागे वळून आयुष्याकडे पाहणारा माणूस इथे बोलतो आहे. तो ‘तुम्ही’ म्हणत नाही, ‘आम्ही’ म्हणतो, म्हणजे स्वतःलाही त्यात धरतो.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या वैराग्यशतकात आहे. मागे वळून आयुष्याकडे पाहणारा माणूस इथे बोलतो आहे. तो ‘तुम्ही’ म्हणत नाही, ‘आम्ही’ म्हणतो, म्हणजे स्वतःलाही त्यात धरतो.",
     source: "Vairāgyaśataka, verse 7",
   },
   {
@@ -2486,7 +2486,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The face is wrinkled, the hair is grey and the limbs are weak. Only craving grows younger.",
     explanationEn: "This verse is from Bhartṛhari’s Vairāgyaśataka. The poet looks at an ageing body as one looks into a mirror. He finds only one thing that has not grown tired, and that is craving.",
     meaningMr: "चेहऱ्यावर सुरकुत्या आल्या, केस पांढरे झाले आणि हातपाय थकले. हाव मात्र तरुण होत चालली आहे.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या वैराग्यशतकात आहे. आरशात स्वतःकडे पाहावे तसे कवी म्हाताऱ्या होणाऱ्या शरीराकडे पाहतात. न थकणारी एकच गोष्ट त्यांना दिसते, आणि ती म्हणजे हाव.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या वैराग्यशतकात आहे. आरशात स्वतःकडे पाहावे तसे कवी म्हाताऱ्या होणाऱ्या शरीराकडे पाहतो. न थकणारी एकच गोष्ट त्याला दिसते, आणि ती म्हणजे हाव.",
     source: "Vairāgyaśataka, verse 8",
   },
   {
@@ -2497,7 +2497,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The wish for pleasure has faded, people’s respect has gone, and friends as dear as life have gone to heaven. One rises slowly with a stick, and thick darkness covers the eyes. Even so, this foolish body starts with fear at the thought of death.",
     explanationEn: "The poet paints old age without hiding anything. The pleasures and the companions are gone, and still one does not want to let go of life. This deep wish to live surprises him and makes him smile a little. It gives no reason to mock anyone who is old.",
     meaningMr: "भोगांची इच्छा ओसरली, लोकांमधला मान गेला आणि जिवाभावाचे सोबतीही स्वर्गाला गेले. आता काठी टेकत हळूहळू उठावे लागते आणि डोळ्यांपुढे दाट अंधार असतो. तरीही हे वेडे शरीर मरणाच्या विचाराने दचकते.",
-    explanationMr: "म्हातारपणाचे हे चित्र कवी काही न लपवता रंगवतात. जगण्यातली गोडी आणि सोबत दोन्ही संपली, तरी जीव सुटू नये असेच वाटत राहते. जगण्याची ही ओढ पाहून त्यांना नवल वाटते आणि थोडे हसूही येते. त्यासाठी कोणा वृद्धाला हिणवावे, असा याचा अर्थ नाही.",
+    explanationMr: "म्हातारपणाचे हे चित्र कवी काही न लपवता रंगवतो. जगण्यातली गोडी आणि सोबत दोन्ही संपली, तरी जीव सुटू नये असेच वाटत राहते. जगण्याची ही ओढ पाहून त्याला नवल वाटते आणि थोडे हसूही येते. त्यासाठी कोणा वृद्धाला हिणवावे, असा याचा अर्थ नाही.",
     source: "Vairāgyaśataka, verse 9",
   },
   {
@@ -2508,7 +2508,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Hope is a river filled with the water of desire. It has waves of craving, crocodiles of attachment, whirlpools of delusion and high banks of worry, and it tears down the trees of courage. Yogis with pure minds cross it and live in joy.",
     explanationEn: "A river in flood carries off the trees on its banks. The poet feels that endless wanting wears away our courage in the same way. The birds above the river are the guesses and doubts that keep flying through the mind. By hope he means this hunger for more, not the simple trust that tomorrow may be better.",
     meaningMr: "आशा ही इच्छांच्या पाण्याने भरलेली नदी आहे. तिच्यात तृष्णेच्या लाटा, आसक्तीच्या मगरी आणि मोहाचे भोवरे आहेत, तिचे काठ चिंतेचे आहेत आणि ती धीराची झाडे उपटून टाकते. शुद्ध मनाचे योगी ही नदी पार करतात आणि आनंदात राहतात.",
-    explanationMr: "पूर आलेली नदी काठावरची झाडे वाहून नेते. अतोनात आशाही माणसाचा धीर तसाच खचवते, असे कवींना म्हणायचे आहे. या नदीवर उडणारे पक्षी म्हणजे मनात सतत येणारे तर्कवितर्क. इथे आशा म्हणजे न संपणारी हाव, उद्या बरे होईल हा साधा विश्वास त्यात येत नाही.",
+    explanationMr: "पूर आलेली नदी काठावरची झाडे वाहून नेते. अतोनात आशाही माणसाचा धीर तसाच खचवते, असे कवीला म्हणायचे आहे. या नदीवर उडणारे पक्षी म्हणजे मनात सतत येणारे तर्कवितर्क. इथे आशा म्हणजे न संपणारी हाव, उद्या बरे होईल हा साधा विश्वास त्यात येत नाही.",
     source: "Vairāgyaśataka, verse 10",
   },
   {
@@ -2519,7 +2519,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I see no real good in what we do for worldly ends. Even the rewards of merit frighten me when I think about them. Pleasures won by great merit and enjoyed for a long time grow large, as if only to bring trouble to those who are attached to them.",
     explanationEn: "An old belief holds that good deeds bring pleasure in heaven or in a later birth, and that is where the poet’s doubt begins. The greater the comfort, the more we get used to it, and the more it hurts to lose it. He is not against good deeds. He is showing that merit gathered out of greed can also tie us down.",
     meaningMr: "संसारातल्या कामांत मला खरे कल्याण दिसत नाही. पुण्याच्या फळाचा विचार केला, तरी भीतीच वाटते. खूप पुण्य करून मिळालेले आणि दीर्घकाळ भोगलेले सुखही वाढत जाते, ते जणू त्यात गुंतलेल्या माणसाला संकटात टाकण्यासाठीच.",
-    explanationMr: "पुण्य केले की स्वर्गातले किंवा पुढच्या जन्मातले सुख मिळते, अशी जुनी समजूत आहे, आणि कवींची शंका तिथेच सुरू होते. जितके मोठे सुख, तितकी त्याची सवय होते आणि ते सुटताना दुःखही मोठे होते. चांगले काम करू नये, असे ते म्हणत नाहीत. फळाच्या लोभाने केलेले पुण्यही माणसाला बांधून ठेवते, हे त्यांना दाखवायचे आहे.",
+    explanationMr: "पुण्य केले की स्वर्गातले किंवा पुढच्या जन्मातले सुख मिळते, अशी जुनी समजूत आहे, आणि कवीची शंका तिथेच सुरू होते. जितके मोठे सुख, तितकी त्याची सवय होते आणि ते सुटताना दुःखही मोठे होते. चांगले काम करू नये, असे तो म्हणत नाही. फळाच्या लोभाने केलेले पुण्यही माणसाला बांधून ठेवते, हे त्याला दाखवायचे आहे.",
     source: "Vairāgyaśataka, verse 11",
   },
   {
@@ -2541,7 +2541,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "People whose minds are made clear by knowledge of Brahman do a hard thing. They freely give up even the wealth they could enjoy. We cannot give up even the wish for things we never had, do not have now, and have no firm hope of getting.",
     explanationEn: "Brahman is the one reality that is said to lie beneath everything. Those who know it let go of what is in their hands. The rest of us cling to what was never in our hands at all, and the poet counts himself among us. A house we never bought or a post we never got can hold us in just this way.",
     meaningMr: "ब्रह्मज्ञानाने ज्यांची बुद्धी निर्मळ झाली आहे, ते सुख देणारे धनही मनापासून सोडून देतात. हे खरोखर अवघड काम आहे. आम्हाला मात्र जे पूर्वी मिळाले नाही, आज जवळ नाही आणि पुढे मिळेल याची खात्रीही नाही, त्याची नुसती इच्छाही सोडवत नाही.",
-    explanationMr: "ब्रह्मज्ञान म्हणजे सगळ्यांच्या मुळाशी असलेल्या एकाच तत्त्वाची ओळख. ते ज्यांना झाले, ते हातातले सोडतात. आपण मात्र हातात नसलेलेही घट्ट धरून बसतो, असे कवी स्वतःलाही धरून म्हणतात. कधी न घेतलेल्या घराची किंवा न मिळालेल्या पदाची स्वप्ने आपल्यालाही अशीच अडकवून ठेवतात.",
+    explanationMr: "ब्रह्मज्ञान म्हणजे सगळ्यांच्या मुळाशी असलेल्या एकाच तत्त्वाची ओळख. ते ज्यांना झाले, ते हातातले सोडतात. आपण मात्र हातात नसलेलेही घट्ट धरून बसतो, असे कवी स्वतःलाही धरून म्हणतो. कधी न घेतलेल्या घराची किंवा न मिळालेल्या पदाची स्वप्ने आपल्यालाही अशीच अडकवून ठेवतात.",
     source: "Vairāgyaśataka, verse 13",
   },
   {
@@ -2552,7 +2552,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Blessed are those who live in mountain caves and meditate on the highest light. Birds sit on their laps without fear and drink their tears of joy. Our own lives simply run out while we play in palaces, by pools and in gardens built of wishes.",
     explanationEn: "The birds settle on the sage’s lap because they sense no danger in him. That is how the poet shows a mind at peace. The palaces the rest of us build in our heads never stand, but the days are spent. We need not move to a cave to notice how much time goes into daydreams.",
     meaningMr: "डोंगरातल्या गुहेत राहून परम तेजाचे ध्यान करणारे लोक धन्य आहेत. पक्षी त्यांच्या मांडीवर निर्धास्त बसतात आणि त्यांचे आनंदाश्रू पितात. आमचे आयुष्य मात्र मनातल्या महालांत, तळ्याकाठी आणि बागांत रमण्यातच सरून जाते.",
-    explanationMr: "पक्षी माणसाच्या मांडीवर येऊन बसतात, कारण त्या माणसाकडून त्यांना कसलीच भीती वाटत नाही. त्याच्या मनातली शांतता कवींनी अशी दाखवली आहे. आपण मनात बांधलेले महाल कधी उभे राहत नाहीत, पण दिवस मात्र खर्च होतात. गुहेत न जाताही, स्वप्नरंजनात किती वेळ जातो, हे पाहता येते.",
+    explanationMr: "पक्षी माणसाच्या मांडीवर येऊन बसतात, कारण त्या माणसाकडून त्यांना कसलीच भीती वाटत नाही. त्याच्या मनातली शांतता कवीने अशी दाखवली आहे. आपण मनात बांधलेले महाल कधी उभे राहत नाहीत, पण दिवस मात्र खर्च होतात. गुहेत न जाताही, स्वप्नरंजनात किती वेळ जातो, हे पाहता येते.",
     source: "Vairāgyaśataka, verse 14",
   },
   {
@@ -2563,7 +2563,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "My food is begged, tasteless, and comes once a day, and the ground is my bed. My own body is my only servant, and I wear a quilt made of a hundred torn rags. Even so, alas, the pull of pleasure does not leave me.",
     explanationEn: "The speaker, perhaps a wandering monk, admits his trouble openly. He has given up home, bed and good clothes, but the wishes have stayed in his mind. Giving up outer things does not calm the mind by itself. Anyone who has tried to change a habit knows this, and there is no shame in it.",
     meaningMr: "भीक मागून आणलेले बेचव अन्न मी दिवसातून एकदाच खातो आणि जमिनीवर झोपतो. सोबतीला फक्त स्वतःचे शरीर आहे आणि अंगावर शंभर चिंध्यांची गोधडी आहे. इतके असूनही, अरेरे, भोगांची ओढ मला सोडत नाही.",
-    explanationMr: "कवी इथे स्वतःची किंवा एखाद्या संन्याशाची फजिती मोकळेपणाने सांगतात. त्याने घर, अंथरूण, चांगले कपडे असे सगळे सोडले, पण इच्छा मनातच राहिल्या. बाहेरच्या गोष्टी सोडल्या की मन आपोआप शांत होत नाही. सवय बदलू पाहणाऱ्या प्रत्येकाला हा अनुभव येतो, त्यामुळे त्यात लाज वाटण्यासारखे काही नाही.",
+    explanationMr: "कवी इथे स्वतःची किंवा एखाद्या संन्याशाची फजिती मोकळेपणाने सांगतो. त्याने घर, अंथरूण, चांगले कपडे असे सगळे सोडले, पण इच्छा मनातच राहिल्या. बाहेरच्या गोष्टी सोडल्या की मन आपोआप शांत होत नाही. सवय बदलू पाहणाऱ्या प्रत्येकाला हा अनुभव येतो, त्यामुळे त्यात लाज वाटण्यासारखे काही नाही.",
     source: "Vairāgyaśataka, verse 15",
   },
   {
@@ -2585,7 +2585,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Among lovers Śiva alone shines, for he shares half his body with his beloved. Among those free of passion, too, no one is above him. Everyone else is so dazed by the love god’s arrows that they can neither enjoy pleasure nor give it up.",
     explanationEn: "In the form called Ardhanārīśvara, Śiva is half himself and half Pārvatī. He is also the yogi who burned the god of love to ashes. He is complete in love and complete in letting go. The poet teases the rest of us for being stuck in between, numbed as if by a snake’s poison.",
     meaningMr: "प्रेमिकांमध्ये एकटा शंकर शोभतो, कारण प्रियेला त्याने आपले अर्धे शरीरच दिले आहे. विरक्तांमध्येही त्याच्यापुढे कोणी नाही. बाकीचे लोक मदनाच्या बाणांनी इतके भुलले आहेत की त्यांना धड सुख भोगता येत नाही आणि धड सोडताही येत नाही.",
-    explanationMr: "शंकराचे अर्धनारीश्वर रूप अर्धे शिव आणि अर्धे पार्वती असे आहे, आणि मदनाला जाळणारा योगीही तोच आहे. प्रेम आणि वैराग्य ही दोन्ही टोके त्याला साधली आहेत. आपण मात्र मध्येच लोंबकळतो, अशी थट्टा कवी करतात. मदनाचे बाण सापाच्या विषासारखे माणसाला गुंगवतात, असे त्यांचे म्हणणे आहे.",
+    explanationMr: "शंकराचे अर्धनारीश्वर रूप अर्धे शिव आणि अर्धे पार्वती असे आहे, आणि मदनाला जाळणारा योगीही तोच आहे. प्रेम आणि वैराग्य ही दोन्ही टोके त्याला साधली आहेत. आपण मात्र मध्येच लोंबकळतो, अशी थट्टा कवी करतो. मदनाचे बाण सापाच्या विषासारखे माणसाला गुंगवतात, असे त्याचे म्हणणे आहे.",
     source: "Vairāgyaśataka, verse 17",
   },
   {
@@ -2596,7 +2596,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A moth falls into the flame because it does not know that fire burns, and a fish takes the bait because it does not know about the hook. We know that pleasures come tangled in a net of troubles, and still we do not give them up. How strong delusion is!",
     explanationEn: "The moth and the fish are caught without knowing, so the poet does not blame them. The puzzle is us, because we make the same mistake with our eyes open. It happens whenever we know a habit is bad for our health and still cannot drop it. Knowing is often not enough, and the poet says so plainly.",
     meaningMr: "आग जाळते हे माहीत नसल्याने पतंग ज्वाळेत पडतो आणि गळ दिसत नसल्याने मासा आमिष खातो. भोगांमागे संकटांचे जाळे आहे हे आम्हाला माहीत असते, तरी आम्ही ते सोडत नाही. मोहाची ताकद किती मोठी आहे!",
-    explanationMr: "पतंग म्हणजे दिव्यावर झेप घेणारा किडा. तो आणि मासा अजाणतेपणी फसतात, म्हणून कवी त्यांना दोष देत नाहीत. प्रश्न आपला आहे, कारण आपण जाणूनबुजून तीच चूक करतो. तब्येतीला वाईट आहे हे कळूनही एखादी सवय सुटत नाही, तेव्हा नुसते कळणे पुरेसे नसते हे पटते.",
+    explanationMr: "पतंग म्हणजे दिव्यावर झेप घेणारा किडा. तो आणि मासा अजाणतेपणी फसतात, म्हणून कवी त्यांना दोष देत नाही. प्रश्न आपला आहे, कारण आपण जाणूनबुजून तीच चूक करतो. तब्येतीला वाईट आहे हे कळूनही एखादी सवय सुटत नाही, तेव्हा नुसते कळणे पुरेसे नसते हे पटते.",
     source: "Vairāgyaśataka, verse 18",
   },
   {
@@ -2607,7 +2607,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When his mouth is dry, a man drinks cool, sweet water, and when he is hungry, he eats rice cooked with meat. When desire burns, he holds his wife close. These are only remedies for an ailment, but people mistake them for happiness.",
     explanationEn: "The poet treats thirst, hunger and desire as illnesses. Water ends the discomfort of thirst, and we call that relief pleasure. This is an ascetic’s view, and not everyone will share it, since the joy of a simple meal is real too. Still, it is worth asking why we go on wanting more once the need is met.",
     meaningMr: "तहानेने घसा कोरडा पडला की माणूस थंड, गोड पाणी पितो आणि भूक लागली की मांस घालून भात खातो. कामवासनेची आग पेटली की पत्नीला जवळ घेतो. ही सगळी दुखण्यावरची औषधे आहेत, पण माणूस त्यांनाच सुख समजतो.",
-    explanationMr: "कवी तहान, भूक आणि वासना यांना आजार म्हणतात. पाणी प्यायल्याने तहानेचा त्रास थांबतो, आणि त्या सुटकेलाच आपण सुख म्हणतो. हा विरक्ताचा दृष्टिकोन आहे, आणि साध्या जेवणातला आनंदही खराच असतो. पण गरज भागल्यावरही आपण आणखी का मागतो, हा त्यांचा प्रश्न विचार करण्यासारखा आहे.",
+    explanationMr: "कवी तहान, भूक आणि वासना यांना आजार म्हणतो. पाणी प्यायल्याने तहानेचा त्रास थांबतो, आणि त्या सुटकेलाच आपण सुख म्हणतो. हा विरक्ताचा दृष्टिकोन आहे, आणि साध्या जेवणातला आनंदही खराच असतो. पण गरज भागल्यावरही आपण आणखी का मागतो, हा त्याचा प्रश्न विचार करण्यासारखा आहे.",
     source: "Vairāgyaśataka, verse 19",
   },
   {
@@ -2618,7 +2618,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "With a tall house, sons whom good people praise, endless wealth, a loving wife and youth, a man thinks it will all last and walks into the prison of worldly life. Blessed is the one who sees that it passes in a moment and gives it up.",
     explanationEn: "The man enters this prison gladly, because to him it looks like a palace. The poet does not say that home or family is bad. What worries him is the belief that nothing will change. Those who stay at home can still remember that these things pass, and value them more for it.",
     meaningMr: "उंच घर, चांगले म्हणून नावाजलेली मुले, अमाप संपत्ती, प्रेमळ पत्नी आणि तरुण वय मिळाले की माणूस हे सगळे कायमचे आहे असे समजतो आणि संसाराच्या तुरुंगात शिरतो. हे सारे क्षणभंगुर आहे हे ओळखून जो ते सोडतो, तो धन्य.",
-    explanationMr: "इथे तुरुंगाचे दार माणूस स्वतःच उघडतो आणि आनंदाने आत जातो, कारण तो त्याला महाल वाटतो. घर, मुले किंवा पत्नी वाईट आहेत, असे कवी म्हणत नाहीत. हे कधीच बदलणार नाही, ही समजूत त्यांना घातक वाटते. घरात राहणाऱ्यालाही, आहे ते कायमचे नाही हे लक्षात ठेवून त्याची किंमत करता येते.",
+    explanationMr: "इथे तुरुंगाचे दार माणूस स्वतःच उघडतो आणि आनंदाने आत जातो, कारण तो त्याला महाल वाटतो. घर, मुले किंवा पत्नी वाईट आहेत, असे कवी म्हणत नाही. हे कधीच बदलणार नाही, ही समजूत त्याला घातक वाटते. घरात राहणाऱ्यालाही, आहे ते कायमचे नाही हे लक्षात ठेवून त्याची किंमत करता येते.",
     source: "Vairāgyaśataka, verse 20",
   },
   {
@@ -2640,7 +2640,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "This pot of a belly can never be filled, and it loosens the knot of a man’s self-respect. His finest qualities close up before it, as lotuses close in moonlight. It takes an axe to the vine of modesty, and in the end it makes a fool of him.",
     explanationEn: "Day lotuses open in the sun and close when the moon comes up. In the same way, the poet says, hunger can hide a person’s good qualities. He calls the belly a pot because it is empty again the day after it is filled. Before we judge someone who begs, we might think of the hunger behind it.",
     meaningMr: "पोटाचे हे मडके कधीच भरत नाही आणि ते माणसाचा स्वाभिमान घालवते. चांदण्याने कमळे मिटतात, तसे त्याच्यापुढे मोठे मोठे गुण मिटून जातात. लाजेच्या वेलीवर ते कुऱ्हाड चालवते आणि शेवटी माणसाचे हसे करते.",
-    explanationMr: "काही कमळे दिवसा उमलतात आणि चंद्र उगवला की मिटतात. भुकेपुढे माणसाचे चांगले गुणही तसेच झाकले जातात, असे कवींना म्हणायचे आहे. त्यांनी पोटाला मडके म्हटले आहे, कारण ते आज भरले तरी उद्या पुन्हा रिकामे होते. भुकेमुळे कोणी लाज सोडून मागत असेल, तर त्याला नावे ठेवण्याआधी त्याची भूक समजून घ्यावी.",
+    explanationMr: "काही कमळे दिवसा उमलतात आणि चंद्र उगवला की मिटतात. भुकेपुढे माणसाचे चांगले गुणही तसेच झाकले जातात, असे कवीला म्हणायचे आहे. त्याने पोटाला मडके म्हटले आहे, कारण ते आज भरले तरी उद्या पुन्हा रिकामे होते. भुकेमुळे कोणी लाज सोडून मागत असेल, तर त्याला नावे ठेवण्याआधी त्याची भूक समजून घ्यावी.",
     source: "Vairāgyaśataka, verse 22",
   },
   {
@@ -2651,7 +2651,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Take a begging bowl covered with white cloth and go from door to door in a holy village or a great forest, where the air is grey with the smoke of sacred fires. For a hungry man of self-respect that is better than being pitiful every day before relatives who are his equals.",
     explanationEn: "The verse compares two kinds of asking. A monk begged at the doors of strangers, and that was an accepted way of life. Asking one’s own relatives day after day wears away both the bond and one’s pride, and this hurts the poet more. Even so, taking help from those close to us in a hard time is no disgrace.",
     meaningMr: "यज्ञाच्या धुराने काळवंडलेल्या पवित्र गावात किंवा मोठ्या वनात, पांढऱ्या कापडाने झाकलेले भिक्षापात्र घेऊन दारोदार फिरावे. स्वाभिमानी माणसाला भूक भागवायला तेच बरे. आपल्याच बरोबरीच्या नातलगांपुढे रोज लाचार होणे नको.",
-    explanationMr: "इथे दोन प्रकारचे मागणे समोर ठेवले आहे. संन्यासी अनोळखी दारी भिक्षा मागे, आणि ती त्याची जीवनपद्धती मानली जाई. नातलगांकडे रोज हात पसरताना मात्र नाते आणि मान दोन्ही झिजतात, म्हणून कवींना ते जास्त बोचते. तरी अडचणीत जवळच्या माणसांची मदत घेणे ही लाचारी नाही, हेही लक्षात ठेवावे.",
+    explanationMr: "इथे दोन प्रकारचे मागणे समोर ठेवले आहे. संन्यासी अनोळखी दारी भिक्षा मागे, आणि ती त्याची जीवनपद्धती मानली जाई. नातलगांकडे रोज हात पसरताना मात्र नाते आणि मान दोन्ही झिजतात, म्हणून कवीला ते जास्त बोचते. तरी अडचणीत जवळच्या माणसांची मदत घेणे ही लाचारी नाही, हेही लक्षात ठेवावे.",
     source: "Vairāgyaśataka, verse 23",
   },
   {
@@ -2662,7 +2662,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In the Himālaya there are places cooled by the spray of the Gaṅgā, with lovely rocks where the Vidyādharas live. Have they all been destroyed? Then why do people put up with insults to live on someone else’s food?",
     explanationEn: "Vidyādharas are heavenly beings who fly through the air and know magic. A place that even they love is open to everyone, and still people sit at a rich man’s door and bear his scorn. The poet’s question is a gentle jab. Not everyone can go to the mountains, but we can at least think of leaving a place that humiliates us.",
     meaningMr: "हिमालयात गंगेच्या तुषारांनी गार झालेल्या जागा आहेत आणि तिथल्या सुंदर शिळांवर विद्याधर राहतात. त्या जागा नष्ट झाल्या आहेत का? मग माणसे अपमान सोसून दुसऱ्याच्या अन्नावर का जगतात?",
-    explanationMr: "विद्याधर म्हणजे आकाशात फिरणारे, जादूची विद्या जाणणारे देवलोकीचे लोक. त्यांनाही आवडणारी जागा सगळ्यांसाठी मोकळी आहे, तरी माणूस श्रीमंताच्या दारी अपमान सोसत बसतो, याचे कवींना नवल वाटते. त्यांचा प्रश्न टोमण्यासारखा आहे. प्रत्येकाला हिमालयात जाता येत नाही, पण अपमानाची जागा सोडण्याचा विचार तरी करता येतो.",
+    explanationMr: "विद्याधर म्हणजे आकाशात फिरणारे, जादूची विद्या जाणणारे देवलोकीचे लोक. त्यांनाही आवडणारी जागा सगळ्यांसाठी मोकळी आहे, तरी माणूस श्रीमंताच्या दारी अपमान सोसत बसतो, याचे कवीला नवल वाटते. त्याचा प्रश्न टोमण्यासारखा आहे. प्रत्येकाला हिमालयात जाता येत नाही, पण अपमानाची जागा सोडण्याचा विचार तरी करता येतो.",
     source: "Vairāgyaśataka, verse 24",
   },
   {
@@ -2673,7 +2673,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Have the roots vanished from the caves and the streams from the hills? Have the branches that give juicy fruit and bark been broken? Then why look at the faces of rude people, whose eyebrows dance with pride over a little money earned with difficulty?",
     explanationEn: "Forest dwellers lived on fruit and roots and wore clothes made of bark. If nature gives this much, the poet asks, why stand before the arrogant? The eyebrows that sway like vines in the wind of pride make a funny picture of someone puffed up by a little money. The less we need, the less we depend on anyone’s favour.",
     meaningMr: "गुहांमधली कंदमुळे संपली का आणि डोंगरातले झरे आटले का? रसाळ फळे आणि साली देणाऱ्या फांद्या मोडून पडल्या का? मग कष्टाने मिळालेल्या थोड्याशा पैशाने ताठलेल्या, भुवया उडवणाऱ्या उद्धट लोकांची तोंडे का पाहावीत?",
-    explanationMr: "रानात राहणारे लोक फळे आणि कंद खात आणि झाडाच्या सालीची वस्त्रे नेसत. कवी म्हणतात, निसर्ग एवढे देतो, तर उद्धटांपुढे उभे राहायचे कशाला? गर्वाच्या वाऱ्याने वेलीसारख्या नाचणाऱ्या भुवया, हे थोड्या पैशाने फुगलेल्या माणसाचे मजेदार चित्र आहे. गरजा कमी असल्या की कोणाची मर्जी राखण्याची वेळही कमी येते.",
+    explanationMr: "रानात राहणारे लोक फळे आणि कंद खात आणि झाडाच्या सालीची वस्त्रे नेसत. कवी म्हणतो, निसर्ग एवढे देतो, तर उद्धटांपुढे उभे राहायचे कशाला? गर्वाच्या वाऱ्याने वेलीसारख्या नाचणाऱ्या भुवया, हे थोड्या पैशाने फुगलेल्या माणसाचे मजेदार चित्र आहे. गरजा कमी असल्या की कोणाची मर्जी राखण्याची वेळही कमी येते.",
     source: "Vairāgyaśataka, verse 25",
   },
   {
@@ -2684,7 +2684,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Live happily now on wholesome roots and fruit, and make your bed on the ground with plenty of fresh leaves. Get up, let us go to the forest. There we shall not hear even the names of those petty, thoughtless rich men who babble in the fever of wealth.",
     explanationEn: "The poet calls pride in wealth a disease, and such men talk the way a sick man rambles in a fever. So he longs for the forest more for its quiet than for its fruit. “Get up” may be said to a friend or to his own mind. We too sometimes need to step away from the noise for a while.",
     meaningMr: "आता पवित्र कंदमुळे आणि फळे खाऊन आनंदाने जग आणि कोवळी पालवी अंथरून जमिनीवर झोप. ऊठ, आपण वनात जाऊ. तिथे पैशाच्या रोगाने बरळणाऱ्या, अविचारी आणि क्षुद्र धनिकांचे नावसुद्धा ऐकू येत नाही.",
-    explanationMr: "कवी संपत्तीच्या गर्वाला आजार म्हणतात, आणि तापात माणूस बरळतो तसे हे धनिक त्यांना वाटतात. त्यामुळे वनाची ओढ तिथल्या फळांपेक्षा शांततेसाठी जास्त आहे. ‘ऊठ’ हा शब्द ते सोबत्याला किंवा स्वतःच्याच मनाला म्हणत असावेत. गोंगाटापासून थोडा वेळ लांब जाण्याची गरज आपल्यालाही वाटते.",
+    explanationMr: "कवी संपत्तीच्या गर्वाला आजार म्हणतो, आणि तापात माणूस बरळतो तसे हे धनिक त्याला वाटतात. त्यामुळे वनाची ओढ तिथल्या फळांपेक्षा शांततेसाठी जास्त आहे. ‘ऊठ’ हा शब्द तो सोबत्याला किंवा स्वतःच्याच मनाला म्हणत असावा. गोंगाटापासून थोडा वेळ लांब जाण्याची गरज आपल्यालाही वाटते.",
     source: "Vairāgyaśataka, verse 26",
   },
   {
@@ -2695,7 +2695,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In every forest the trees give fruit freely, whenever you want it. Everywhere there is cool, sweet water from holy rivers, and a soft bed of tender leaves and vines. Even so, wretched people suffer at the doors of the rich.",
     explanationEn: "Nature provides food, water and a place to sleep, says the poet. So what is a person really asking for at a rich man’s door? He paints forest life more sweetly than it is, for in truth it is hard. But the picture does help us ask where need ends and greed begins.",
     meaningMr: "प्रत्येक वनात झाडांची फळे हवी तेव्हा, कष्टांशिवाय मिळतात. जागोजागी पवित्र नद्यांचे थंड, गोड पाणी आहे आणि झोपायला वेलींच्या कोवळ्या पालवीचे मऊ अंथरूण आहे. तरीही लाचार माणसे श्रीमंतांच्या दारी हाल सोसतात.",
-    explanationMr: "जेवण, पाणी आणि झोपायची जागा या गरजा निसर्ग भागवतो, असे कवी म्हणतात. मग श्रीमंताच्या दारी माणूस नेमके काय मागतो, हा त्यांचा प्रश्न आहे. वनातले जगणे त्यांनी गोड करून रंगवले आहे, प्रत्यक्षात ते सोपे नसते. गरज कुठे संपते आणि हाव कुठे सुरू होते, हे मात्र या चित्रातून पाहता येते.",
+    explanationMr: "जेवण, पाणी आणि झोपायची जागा या गरजा निसर्ग भागवतो, असे कवी म्हणतो. मग श्रीमंताच्या दारी माणूस नेमके काय मागतो, हा त्याचा प्रश्न आहे. वनातले जगणे त्याने गोड करून रंगवले आहे, प्रत्यक्षात ते सोपे नसते. गरज कुठे संपते आणि हाव कुठे सुरू होते, हे मात्र या चित्रातून पाहता येते.",
     source: "Vairāgyaśataka, verse 27",
   },
   {
@@ -2706,7 +2706,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Some days were spent in the misery of begging before the rich. Others seemed short, because my mind was lost in pleasure. One day, seated on a rock in a mountain cave, I shall remember them between meditations and smile to myself.",
     explanationEn: "Time drags when we suffer and flies when we enjoy ourselves. The poet longs to look back at both kinds of days from a distance. He does not want anger or regret then, only a quiet smile. We too may smile in a few years at something that seems very large today.",
     meaningMr: "काही दिवस श्रीमंतांपुढे हात पसरण्याच्या दुःखात गेले. काही दिवस सुखाच्या मागे धावताना कधी संपले ते कळलेही नाही. डोंगरातल्या गुहेत दगडावर बसून, ध्यानातून जागे झाल्यावर, मी ते दिवस आठवून मनात हसेन.",
-    explanationMr: "दुःखात वेळ जाता जात नाही आणि सुखात तो उडून जातो, हा सगळ्यांचा अनुभव आहे. कवी अशा दोन्ही दिवसांकडे दुरून पाहण्याची इच्छा धरतात. तेव्हा त्यांना राग किंवा पश्चात्ताप नको, नुसते हसू हवे आहे. आज जी गोष्ट फार मोठी वाटते, तिच्याकडे काही वर्षांनी आपणही असेच हसून पाहू शकतो.",
+    explanationMr: "दुःखात वेळ जाता जात नाही आणि सुखात तो उडून जातो, हा सगळ्यांचा अनुभव आहे. कवी अशा दोन्ही दिवसांकडे दुरून पाहण्याची इच्छा धरतो. तेव्हा त्याला राग किंवा पश्चात्ताप नको, नुसते हसू हवे आहे. आज जी गोष्ट फार मोठी वाटते, तिच्याकडे काही वर्षांनी आपणही असेच हसून पाहू शकतो.",
     source: "Vairāgyaśataka, verse 28",
   },
   {
@@ -2717,7 +2717,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The joy of contented people is never broken, and the craving of the greedy never ends. Then for whom did the Creator make Mount Meru, with all its riches? Its golden glory serves only itself, and I do not care for it.",
     explanationEn: "Meru is the mountain of gold in the Purāṇas. The contented do not need it, and for the greedy even Meru would not be enough. So with all that gold it is of no use to anyone. Through the mountain the poet is poking fun at wealth that lies with its owner and never helps another person.",
     meaningMr: "समाधानी माणसांचा आनंद कधी खंडत नाही आणि धनाच्या लोभी माणसांची तृष्णा कधी संपत नाही. मग विधात्याने एवढ्या संपत्तीचा मेरू पर्वत केला तरी कोणासाठी? ज्याच्या सोन्याचा उपयोग त्याच्यापुरताच आहे, तो मेरू मला आवडत नाही.",
-    explanationMr: "मेरू हा पुराणांतला सोन्याचा पर्वत आहे. समाधानी माणसाला त्याची गरज नाही आणि लोभी माणसाला तोही पुरणार नाही, असा कवींचा हिशेब आहे. म्हणून एवढे सोने असूनही मेरू कोणाच्या कामाचा नाही. जी संपत्ती मालकापाशीच पडून राहते आणि कोणाच्या उपयोगी येत नाही, तिला ते या पर्वताचे उदाहरण देऊन नावे ठेवतात.",
+    explanationMr: "मेरू हा पुराणांतला सोन्याचा पर्वत आहे. समाधानी माणसाला त्याची गरज नाही आणि लोभी माणसाला तोही पुरणार नाही, असा कवीचा हिशेब आहे. म्हणून एवढे सोने असूनही मेरू कोणाच्या कामाचा नाही. जी संपत्ती मालकापाशीच पडून राहते आणि कोणाच्या उपयोगी येत नाही, तिला तो या पर्वताचे उदाहरण देऊन नावे ठेवतो.",
     source: "Vairāgyaśataka, verse 29",
   },
   {
@@ -2728,7 +2728,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Food received as alms brings no humiliation or fear, and it wears away envy, pride and sorrow. It is found everywhere, every day, without effort, and it makes the mind pure. Great yogis call it Śiva’s free kitchen, a store that never runs out.",
     explanationEn: "Stories tell of Śiva himself wandering with a begging bowl. A monk stores nothing, so he fears no thief and has nothing to show off. The poet is speaking of a life of renunciation that someone has chosen. The suffering of a person forced to beg by poverty is a different matter.",
     meaningMr: "भिक्षेच्या अन्नात लाचारी आणि भीती नसते, आणि ते मत्सर, गर्व आणि दुःख दूर करते. ते रोज, सगळीकडे, सहज मिळते आणि मन पवित्र करते. थोर योगी त्याला शंकराचे कधीही न संपणारे अन्नछत्र म्हणतात.",
-    explanationMr: "अन्नछत्र म्हणजे कोणालाही मोफत जेवण मिळण्याची जागा, आणि शंकर स्वतः भिक्षा मागत फिरतो, अशा कथा आहेत. संन्याशाकडे साठवलेले काही नसते, त्यामुळे चोरीची भीती नाही आणि मिरवायलाही काही नाही. कवी इथे स्वतःहून निवडलेल्या संन्यासाविषयी बोलतात. गरिबीमुळे ज्याला भीक मागावी लागते, त्याचे दुःख यापेक्षा वेगळे आहे.",
+    explanationMr: "अन्नछत्र म्हणजे कोणालाही मोफत जेवण मिळण्याची जागा, आणि शंकर स्वतः भिक्षा मागत फिरतो, अशा कथा आहेत. संन्याशाकडे साठवलेले काही नसते, त्यामुळे चोरीची भीती नाही आणि मिरवायलाही काही नाही. कवी इथे स्वतःहून निवडलेल्या संन्यासाविषयी बोलतो. गरिबीमुळे ज्याला भीक मागावी लागते, त्याचे दुःख यापेक्षा वेगळे आहे.",
     source: "Vairāgyaśataka, verse 30",
   },
   {
@@ -2739,7 +2739,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Pleasure brings fear of illness, wealth brings fear of the king, and beauty brings fear of old age. With honour comes fear of disgrace, with strength fear of enemies, and with the body fear of death. Fear clings to everything on earth, and only letting go is free of it.",
     explanationEn: "Whatever we have brings with it the fear of losing it. The poet adds that the scholar fears a rival in debate, the good fear slander, and a great family fears its fall. A king could seize a man’s money in those days, which is why wealth fears the king. If we hold things a little more loosely, we may fear a little less.",
     meaningMr: "भोगात रोगाची भीती असते, धनात राजाची आणि सौंदर्यात म्हातारपणाची. मान असला तर अपमानाची, बळ असले तर शत्रूची आणि शरीराला मृत्यूची भीती असते. जगात प्रत्येक गोष्टीला भीती चिकटलेली आहे, फक्त वैराग्यात ती नाही.",
-    explanationMr: "जे आपल्याकडे असते, ते जाईल अशी भीती त्याच्यासोबतच येते. विद्वानाला वादात हरण्याची, गुणी माणसाला दुष्टांच्या निंदेची आणि मोठ्या कुळाला नाव गमावण्याची भीती असते, असेही कवी सांगतात. पूर्वी राजा कधीही धन जप्त करू शके, म्हणून धनाला राजाचे भय म्हटले आहे. आहे ते धरून ठेवण्याचा हट्ट थोडा सोडला, तर भीतीही थोडी कमी होते, एवढे आपल्याला घेता येते.",
+    explanationMr: "जे आपल्याकडे असते, ते जाईल अशी भीती त्याच्यासोबतच येते. विद्वानाला वादात हरण्याची, गुणी माणसाला दुष्टांच्या निंदेची आणि मोठ्या कुळाला नाव गमावण्याची भीती असते, असेही कवी सांगतो. पूर्वी राजा कधीही धन जप्त करू शके, म्हणून धनाला राजाचे भय म्हटले आहे. आहे ते धरून ठेवण्याचा हट्ट थोडा सोडला, तर भीतीही थोडी कमी होते, एवढे आपल्याला घेता येते.",
     source: "Vairāgyaśataka, verse 31",
   },
   {
@@ -2750,7 +2750,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Birth is in the grip of death, youth of old age, and contentment of greed. Envious people beset the virtuous, wild beasts the forests and wicked men the kings, and even splendour does not last. Is there anything that is not in the grip of something else?",
     explanationEn: "The poet takes one good thing after another and sets beside it the thing that eats away at it. He also says that the charms of women disturb a man’s peace. That is the prejudice of an ascetic of his time and not a truth about women. Knowing that no happiness is wholly safe may soften the shock when it goes.",
     meaningMr: "जन्माला मरणाने, तारुण्याला म्हातारपणाने आणि समाधानाला पैशाच्या हावेने ग्रासले आहे. गुणांच्या मागे मत्सरी लोक, वनांत हिंस्र प्राणी आणि राजांभोवती दुष्ट माणसे असतात, आणि वैभवही टिकत नाही. कशानेच ग्रासलेले नाही, असे काय आहे?",
-    explanationMr: "कवी एकेक चांगली गोष्ट घेतात आणि तिला पोखरणारी गोष्ट तिच्याशेजारी ठेवतात. तरुण स्त्रियांच्या विभ्रमांनी मनाची शांती ढळते, असेही ते म्हणतात. तो त्या काळच्या विरक्त पुरुषाचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही. कोणतेच सुख निर्धोक नसते, हे कळले की ते गेल्यावर धक्का थोडा कमी बसतो.",
+    explanationMr: "कवी एकेक चांगली गोष्ट घेतो आणि तिला पोखरणारी गोष्ट तिच्याशेजारी ठेवतो. तरुण स्त्रियांच्या विभ्रमांनी मनाची शांती ढळते, असेही तो म्हणतो. तो त्या काळच्या विरक्त पुरुषाचा पूर्वग्रह आहे, स्त्रियांविषयीचे सत्य नाही. कोणतेच सुख निर्धोक नसते, हे कळले की ते गेल्यावर धक्का थोडा कमी बसतो.",
     source: "Vairāgyaśataka, verse 32",
   },
   {
@@ -2761,7 +2761,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Hundreds of troubles of mind and body wreck our health, and where wealth comes, misfortunes enter too, as if the doors stood open. Death soon takes everyone who is born. Then what has the wilful Creator made that will last?",
     explanationEn: "Lakṣmī, the goddess of fortune, stands here for wealth. She comes in, the door stays open, and troubles follow her inside. The poet calls the Creator unchecked, meaning no one can hold him back, and there is a complaint in his voice. We have our health and our people today, so today is the time to care for them.",
     meaningMr: "मनाच्या आणि शरीराच्या शेकडो दुखण्यांनी आरोग्य ढासळते, आणि जिथे लक्ष्मी येते तिथे संकटेही उघड्या दारातून शिरल्यासारखी येतात. जन्मलेल्या प्रत्येकाला मृत्यू लवकरच आपलासा करतो. मग लहरी विधात्याने टिकणारे असे काय निर्माण केले आहे?",
-    explanationMr: "लक्ष्मी म्हणजे संपत्ती, आणि ती आली की घराचे दार उघडे राहते आणि तिच्यामागोमाग संकटेही आत येतात, असे हे चित्र आहे. विधात्याला कवींनी निरंकुश म्हटले आहे, म्हणजे त्याला आवरणारा कोणी नाही, आणि या बोलण्यात तक्रार आहे. आरोग्य आणि माणसे आज आपल्याजवळ आहेत, तर त्यांची आजच काळजी घ्यावी, असे यावरून वाटते.",
+    explanationMr: "लक्ष्मी म्हणजे संपत्ती, आणि ती आली की घराचे दार उघडे राहते आणि तिच्यामागोमाग संकटेही आत येतात, असे हे चित्र आहे. विधात्याला कवीने निरंकुश म्हटले आहे, म्हणजे त्याला आवरणारा कोणी नाही, आणि या बोलण्यात तक्रार आहे. आरोग्य आणि माणसे आज आपल्याजवळ आहेत, तर त्यांची आजच काळजी घ्यावी, असे यावरून वाटते.",
     source: "Vairāgyaśataka, verse 33",
   },
   {
@@ -2772,7 +2772,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Pleasures are as unsteady as high waves breaking, and life can end in a moment. The joy of young love lasts only a few days. You who are wise and teach others, see how empty worldly life is, and work with a kind heart for the good of people.",
     explanationEn: "A wave rises high and breaks at once, and pleasures are like that. The poet does not stop there. He asks those who have understood this to work for others. That life is short is no reason to give up, and he would have us use the time that remains for someone’s good.",
     meaningMr: "भोग उंच लाटांसारखे चंचल आहेत आणि प्राण क्षणात जातात. तारुण्यातल्या प्रेमाचा आनंदही थोडेच दिवस टिकतो. शहाण्यांनो, हा सगळा संसार निःसार आहे हे ओळखा आणि लोकांचे भले करण्यासाठी मनापासून झटा.",
-    explanationMr: "लाट उंच उठते आणि लगेच फुटते, तशीच सुखे असतात. ज्यांना हे समजले आहे, त्या जाणत्या लोकांना कवी इतरांसाठी काम करायला सांगतात. आयुष्य थोडे आहे, म्हणून हातपाय गाळावेत असे त्यांना वाटत नाही. उरलेला वेळ कोणाच्या तरी भल्यासाठी वापरावा, असा त्यांचा सल्ला आहे.",
+    explanationMr: "लाट उंच उठते आणि लगेच फुटते, तशीच सुखे असतात. ज्यांना हे समजले आहे, त्या जाणत्या लोकांना कवी इतरांसाठी काम करायला सांगतो. आयुष्य थोडे आहे, म्हणून हातपाय गाळावेत असे त्याला वाटत नाही. उरलेला वेळ कोणाच्या तरी भल्यासाठी वापरावा, असा त्याचा सल्ला आहे.",
     source: "Vairāgyaśataka, verse 34",
   },
   {
@@ -2783,7 +2783,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Pleasures flicker like lightning among the clouds, and life is as fragile as water on a lotus shaken by the wind. The longings of youth do not last either. You who are wise, see this soon and turn your minds to yoga, which comes with patience and concentration.",
     explanationEn: "Lightning is gone in a moment, and a drop on a lotus slips off in one gust of wind. With these two pictures the poet shows how little time there is. Yoga here means training the mind to be steady, and he does not want it saved up for old age. Sitting quietly for a little while each day is one way to begin.",
     meaningMr: "भोग ढगांत चमकणाऱ्या विजेसारखे चंचल आहेत आणि आयुष्य वाऱ्याने हलणाऱ्या कमळावरच्या पाण्यासारखे नाजूक आहे. तारुण्यातल्या इच्छाही टिकत नाहीत. शहाण्यांनो, हे लवकर ओळखा आणि धीराने, एकाग्रतेने साधणाऱ्या योगाकडे मन वळवा.",
-    explanationMr: "वीज क्षणात नाहीशी होते आणि कमळावरचा थेंब वाऱ्याच्या एका झुळकीने घसरतो. या दोन चित्रांतून कवी वेळ किती थोडा आहे ते दाखवतात. योग म्हणजे इथे मन स्थिर करण्याचा अभ्यास, आणि तो म्हातारपणासाठी राखून ठेवू नये असे ते सांगतात. रोज थोडा वेळ शांत बसण्याने त्याची सुरुवात करता येते.",
+    explanationMr: "वीज क्षणात नाहीशी होते आणि कमळावरचा थेंब वाऱ्याच्या एका झुळकीने घसरतो. या दोन चित्रांतून कवी वेळ किती थोडा आहे ते दाखवतो. योग म्हणजे इथे मन स्थिर करण्याचा अभ्यास, आणि तो म्हातारपणासाठी राखून ठेवू नये असे तो सांगतो. रोज थोडा वेळ शांत बसण्याने त्याची सुरुवात करता येते.",
     source: "Vairāgyaśataka, verse 35",
   },
   {
@@ -2794,7 +2794,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Life is restless as a wave, the bloom of youth lasts a few days, and money comes and goes like a thought. Pleasures are like lightning in the rains, and even a beloved’s embrace does not last long. So fix your mind on Brahman, and cross the sea of worldly fear.",
     explanationEn: "Brahman is that which stays the same while all else changes. The poet first counts the things that slip from our hands, and then points to what remains. He does not call love’s embrace false, only brief. To cross a sea we need something firm to hold us up, and the mind needs that too.",
     meaningMr: "आयुष्य लाटेसारखे चंचल आहे, तारुण्य थोडे दिवस टिकते आणि पैसा मनातल्या विचारासारखा येतो आणि जातो. भोग पावसाळ्यातल्या विजेसारखे असतात आणि प्रियेची मिठीही फार काळ राहत नाही. म्हणून संसाराच्या भीतीचा समुद्र तरून जायला ब्रह्मात मन लावा.",
-    explanationMr: "ब्रह्म म्हणजे सगळे बदलत असताना न बदलणारे तत्त्व. कवी आधी हातातून निसटणाऱ्या गोष्टी एकेक करून सांगतात आणि मग टिकणाऱ्या गोष्टीकडे बोट दाखवतात. प्रेमाची मिठी खोटी आहे असे ते म्हणत नाहीत, ती थोडा वेळच असते एवढेच सांगतात. समुद्र ओलांडायला जसा भक्कम आधार लागतो, तसा मनालाही लागतो.",
+    explanationMr: "ब्रह्म म्हणजे सगळे बदलत असताना न बदलणारे तत्त्व. कवी आधी हातातून निसटणाऱ्या गोष्टी एकेक करून सांगतो आणि मग टिकणाऱ्या गोष्टीकडे बोट दाखवतो. प्रेमाची मिठी खोटी आहे असे तो म्हणत नाही, ती थोडा वेळच असते एवढेच सांगतो. समुद्र ओलांडायला जसा भक्कम आधार लागतो, तसा मनालाही लागतो.",
     source: "Vairāgyaśataka, verse 36",
   },
   {
@@ -2805,7 +2805,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "In the womb we lie cramped in an unclean place, and in youth pleasure is mixed with the pain of being parted from the one we love. In old age women laugh at us with scorn. Tell me, people, is there even a little happiness in this world?",
     explanationEn: "From before birth to old age, the poet sees sorrow at every stage. That women laugh at old men is a prejudice of the time and not a truth about women. This is an ascetic speaking, and he leaves out the happy side on purpose. We are free to answer his question differently from our own memories.",
     meaningMr: "गर्भात अंग आखडून अस्वच्छ जागी कष्टाने राहावे लागते आणि तारुण्यातल्या सुखात विरहाचे दुःख मिसळलेले असते. म्हातारपणी स्त्रिया तुच्छतेने हसतात. माणसांनो, सांगा, या संसारात थोडे तरी सुख आहे का?",
-    explanationMr: "जन्माआधीपासून म्हातारपणापर्यंत प्रत्येक टप्प्यावर कवींना दुःखच दिसते. म्हाताऱ्या पुरुषाला स्त्रिया हसतात, हा त्या काळचा पूर्वग्रह आहे, ते स्त्रियांविषयीचे सत्य नाही. हे विरक्ताचे बोलणे आहे, त्यात सुखाची बाजू मुद्दाम सोडून दिली आहे. त्यांच्या प्रश्नाला आपण आपल्या आठवणींतून वेगळे उत्तरही देऊ शकतो.",
+    explanationMr: "जन्माआधीपासून म्हातारपणापर्यंत प्रत्येक टप्प्यावर कवीला दुःखच दिसते. म्हाताऱ्या पुरुषाला स्त्रिया हसतात, हा त्या काळचा पूर्वग्रह आहे, ते स्त्रियांविषयीचे सत्य नाही. हे विरक्ताचे बोलणे आहे, त्यात सुखाची बाजू मुद्दाम सोडून दिली आहे. त्याच्या प्रश्नाला आपण आपल्या आठवणींतून वेगळे उत्तरही देऊ शकतो.",
     source: "Vairāgyaśataka, verse 37",
   },
   {
@@ -2816,7 +2816,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Old age stands before us growling like a tigress, and diseases strike the body like enemies. Life leaks away like water from a cracked pot. And still, strangely, people go on doing what harms them.",
     explanationEn: "A tigress and an enemy can at least be seen, but we hardly notice water leaking from a pot. Life grows less in the same silent way. The poet sounds more amazed than angry. If we think of our health, our quarrels or the things we keep putting off, we may find the same strangeness at home.",
     meaningMr: "म्हातारपण वाघिणीसारखे गुरगुरत समोर उभे आहे आणि रोग शत्रूंसारखे शरीरावर वार करतात. फुटक्या घड्यातून पाणी गळावे, तसे आयुष्य गळते आहे. तरीही लोक स्वतःचे नुकसान होईल असेच वागतात, याचे नवल वाटते.",
-    explanationMr: "वाघीण आणि शत्रू निदान दिसतात, पण घड्यातून गळणारे पाणी पटकन लक्षात येत नाही. आयुष्यही तसेच गुपचूप कमी होत असते. कवी लोकांना घाबरवत नाहीत, त्यांच्या वागण्याचे त्यांना आश्चर्य वाटते. तब्येत, भांडणे किंवा पुढे ढकललेली कामे यांकडे पाहिले, तर हे नवल आपल्याही घरात सापडेल.",
+    explanationMr: "वाघीण आणि शत्रू निदान दिसतात, पण घड्यातून गळणारे पाणी पटकन लक्षात येत नाही. आयुष्यही तसेच गुपचूप कमी होत असते. कवी लोकांना घाबरवत नाही, त्यांच्या वागण्याचे त्याला आश्चर्य वाटते. तब्येत, भांडणे किंवा पुढे ढकललेली कामे यांकडे पाहिले, तर हे नवल आपल्याही घरात सापडेल.",
     source: "Vairāgyaśataka, verse 38",
   },
   {
@@ -2827,7 +2827,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Pleasures are of many kinds, but they all perish, and this world is made of them. So for whom do you wander about, people? If you trust my words, stop this rushing, free the mind from the hundred snares of hope, and let it rest in its own home.",
     explanationEn: "A snare is a noose for catching animals. When one hope is met another is ready, so the poet speaks of hundreds of them. He feels that the mind’s true home is within, and that a mind tired of wandering should return there. By saying “if you trust my words” he leaves the choice to the listener.",
     meaningMr: "भोग नाना प्रकारचे असले तरी नाशवंत आहेत, आणि त्यांचाच हा संसार बनला आहे. मग लोकहो, कोणासाठी वणवण फिरता? माझ्या बोलण्यावर विश्वास असेल, तर ही धडपड थांबवा, आशेचे शेकडो पाश सोडा आणि शांत मन स्वतःच्या ठायी स्थिर करा.",
-    explanationMr: "पाश म्हणजे जनावर पकडण्याचा फास. एक आशा पुरी झाली की दुसरी तयार असते, म्हणून कवी शेकडो पाश म्हणतात. मनाचे खरे घर आतच आहे आणि बाहेर फिरून दमलेल्या मनाने तिथे परत यावे, असे त्यांना वाटते. ‘विश्वास असेल तर’ असे म्हणून ते निर्णय ऐकणाऱ्यावर सोडतात.",
+    explanationMr: "पाश म्हणजे जनावर पकडण्याचा फास. एक आशा पुरी झाली की दुसरी तयार असते, म्हणून कवी शेकडो पाश म्हणतो. मनाचे खरे घर आतच आहे आणि बाहेर फिरून दमलेल्या मनाने तिथे परत यावे, असे त्याला वाटते. ‘विश्वास असेल तर’ असे म्हणून तो निर्णय ऐकणाऱ्यावर सोडतो.",
     source: "Vairāgyaśataka, verse 39",
   },
   {
@@ -2838,7 +2838,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "There is one highest joy, always fresh, beside which Brahmā, Indra and the other gods seem no more than blades of grass. Once it is tasted, even rule over the three worlds loses its flavour. Good man, do not lose yourself in other joys that last a moment.",
     explanationEn: "Commentators take this as the joy of Brahman, found within oneself. After something very sweet, ordinary sugar tastes of little, and beside this joy even power in heaven seems dull. The poet does not mean to insult the gods. He believes that happiness from outside comes and goes, while the happiness within stays.",
     meaningMr: "एक असा परम आनंद आहे, जो नेहमी नवा राहतो आणि ज्याच्यापुढे ब्रह्मा, इंद्र आणि इतर देव गवताच्या काडीएवढे वाटतात. त्याची चव घेतल्यावर तिन्ही लोकांचे राज्यही बेचव लागते. म्हणून सज्जना, क्षणभराच्या दुसऱ्या सुखांत रमू नको.",
-    explanationMr: "हा आनंद म्हणजे स्वतःच्या आत अनुभवाला येणारे ब्रह्मसुख, असे टीकाकार सांगतात. एकदा फार गोड पदार्थ खाल्ला की साधी साखर फिकी लागते, तशी या सुखापुढे स्वर्गाची सत्ताही फिकी पडते. देवांना कमी लेखणे हा कवींचा हेतू नाही. बाहेरून मिळणारे सुख येते आणि जाते, आतले मात्र टिकते, असा त्यांचा विश्वास आहे.",
+    explanationMr: "हा आनंद म्हणजे स्वतःच्या आत अनुभवाला येणारे ब्रह्मसुख, असे टीकाकार सांगतात. एकदा फार गोड पदार्थ खाल्ला की साधी साखर फिकी लागते, तशी या सुखापुढे स्वर्गाची सत्ताही फिकी पडते. देवांना कमी लेखणे हा कवीचा हेतू नाही. बाहेरून मिळणारे सुख येते आणि जाते, आतले मात्र टिकते, असा त्याचा विश्वास आहे.",
     source: "Vairāgyaśataka, verse 40",
   },
   {
@@ -2849,7 +2849,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "That lovely city is gone, with its great king, his ring of vassals and the clever scholars at his side. Gone too are the women with faces like the moon, the headstrong princes, the bards and their tales. I bow to Time, who has turned them all into memories.",
     explanationEn: "Vassals were lesser kings under a great one, and bards sang the king’s praises. The poet builds up a crowded court and then wipes it away in one line. His bow to Time holds respect, sadness and surrender together. We may feel something like it before a ruined fort or an old photograph.",
     meaningMr: "ती सुंदर नगरी, तो मोठा राजा, त्याचे मांडलिक आणि दरबारातले चतुर विद्वान आता नाहीत. त्या चंद्रमुखी स्त्रिया, ते मस्तवाल राजपुत्र, ते भाट आणि त्या कथाही गेल्या. हे सारे ज्याच्यामुळे फक्त आठवणीत उरले, त्या काळाला नमस्कार असो.",
-    explanationMr: "मांडलिक म्हणजे मोठ्या राजाच्या हाताखालचे राजे, आणि भाट म्हणजे राजाची स्तुती गाणारे. कवी एका गजबजलेल्या दरबाराचे चित्र उभे करतात आणि एका ओळीत ते पुसून टाकतात. त्यांच्या नमस्कारात आदर, हळहळ आणि शरणागती एकत्र आहे. एखादा पडका किल्ला किंवा जुना फोटो पाहताना आपल्यालाही असेच वाटते.",
+    explanationMr: "मांडलिक म्हणजे मोठ्या राजाच्या हाताखालचे राजे, आणि भाट म्हणजे राजाची स्तुती गाणारे. कवी एका गजबजलेल्या दरबाराचे चित्र उभे करतो आणि एका ओळीत ते पुसून टाकतो. त्याच्या नमस्कारात आदर, हळहळ आणि शरणागती एकत्र आहे. एखादा पडका किल्ला किंवा जुना फोटो पाहताना आपल्यालाही असेच वाटते.",
     source: "Vairāgyaśataka, verse 41",
   },
   {
@@ -2871,7 +2871,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "The sun comes and goes and life grows shorter, but under the weight of many tasks we do not notice time passing. We see birth, old age, misfortune and death, and feel no alarm. The world has drunk the wine of delusion and gone mad.",
     explanationEn: "We watch the sun set each day and forget that one of our own days has ended with it. To the poet, this carelessness of busy people looks like drunkenness. A drunk man loses track of things, and we lose track of time. There is nothing wrong with work, but it helps to stop now and then and see where our days are going.",
     meaningMr: "सूर्य उगवतो आणि मावळतो, तसे आयुष्य रोज कमी होते, पण कामांच्या ओझ्याखाली वेळ कसा गेला ते कळतही नाही. जन्म, म्हातारपण, संकटे आणि मरण पाहूनही भीती वाटत नाही. मोहाची दारू पिऊन सगळे जग वेडे झाले आहे.",
-    explanationMr: "सूर्यास्त आपण रोज पाहतो, पण त्याबरोबर आपलाही एक दिवस संपला हे ध्यानात येत नाही. कामात बुडालेल्या माणसाची ही बेफिकिरी कवींना नशेसारखी वाटते. दारू प्यायलेल्याला जसे भान नसते, तसे आपल्याला वेळेचे नसते. काम करणे वाईट नाही, पण अधूनमधून थांबून आपले दिवस कशात जातात ते पाहावे.",
+    explanationMr: "सूर्यास्त आपण रोज पाहतो, पण त्याबरोबर आपलाही एक दिवस संपला हे ध्यानात येत नाही. कामात बुडालेल्या माणसाची ही बेफिकिरी कवीला नशेसारखी वाटते. दारू प्यायलेल्याला जसे भान नसते, तसे आपल्याला वेळेचे नसते. काम करणे वाईट नाही, पण अधूनमधून थांबून आपले दिवस कशात जातात ते पाहावे.",
     source: "Vairāgyaśataka, verse 43",
   },
   {
@@ -2882,7 +2882,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "We know that the same night and the same day come round again, and still people rush about, quietly busy with the same tasks. This worldly life torments us with the same old pursuits. How strange that we are too deluded to feel ashamed!",
     explanationEn: "An ox tied to an oil press walks in circles and arrives nowhere. The poet sees our daily rush in much the same way, and by saying “we” he includes himself. Everyday work is not worthless, though. If we remember what we are doing it for, even the same kind of day can feel different.",
     meaningMr: "तीच रात्र आणि तोच दिवस पुन्हा येतो, हे माहीत असूनही लोक तीच कामे मुकाट्याने करत धावत राहतात. त्याच त्या गोष्टींच्या मागे लावून हा संसार आम्हाला छळतो. तरी मोहामुळे आम्हाला त्याची लाज वाटत नाही, हे केवढे नवल!",
-    explanationMr: "घाण्याला बांधलेला बैल गोल फिरत राहतो आणि कुठेच पोहोचत नाही. रोजच्या धावपळीचे तसेच झाले आहे, असे कवींना वाटते. ते ‘आम्ही’ म्हणतात, म्हणजे स्वतःलाही त्यात धरतात. मात्र रोजचे काम कशासाठी करतो हे आठवत असेल, तर तोच दिवसही वेगळा वाटू शकतो.",
+    explanationMr: "घाण्याला बांधलेला बैल गोल फिरत राहतो आणि कुठेच पोहोचत नाही. रोजच्या धावपळीचे तसेच झाले आहे, असे कवीला वाटते. तो ‘आम्ही’ म्हणतो, म्हणजे स्वतःलाही त्यात धरतो. मात्र रोजचे काम कशासाठी करतो हे आठवत असेल, तर तोच दिवसही वेगळा वाटू शकतो.",
     source: "Vairāgyaśataka, verse 44",
   },
   {
@@ -2893,7 +2893,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I never meditated properly on God to be free of worldly bonds, and I never earned the merit that opens the doors of heaven. I never knew a woman’s love, even in a dream. We were only an axe that cut down the grove of our mother’s youth.",
     explanationEn: "Older thought named duty, pleasure and liberation among the aims of life, and the speaker has reached none of them. A mother spends her youth in bearing and raising a child, and he feels that even this was wasted on him. These are words from a moment of despair. No one’s life can really be measured by such a list.",
     meaningMr: "संसाराच्या बंधनातून सुटण्यासाठी मी देवाचे नीट ध्यान केले नाही आणि स्वर्गाचे दार उघडणारे पुण्यही मिळवले नाही. स्वप्नातही कोणा स्त्रीचे प्रेम अनुभवले नाही. आईच्या तारुण्याचे वन तोडणारी कुऱ्हाड, एवढेच मी ठरलो.",
-    explanationMr: "जुन्या विचारात धर्म, सुख आणि मोक्ष ही आयुष्याची ध्येये मानत. यांतले एकही साधले नाही, अशी खंत इथे आहे. मुलाला जन्म देताना आणि वाढवताना आईचे तारुण्य खर्ची पडते, आणि तेही वाया गेले असे कवींना वाटते. हे निराशेच्या क्षणाचे बोलणे आहे, अशा यादीवरून कोणाच्याही आयुष्याची किंमत ठरवता येत नाही.",
+    explanationMr: "जुन्या विचारात धर्म, सुख आणि मोक्ष ही आयुष्याची ध्येये मानत. यांतले एकही साधले नाही, अशी खंत इथे आहे. मुलाला जन्म देताना आणि वाढवताना आईचे तारुण्य खर्ची पडते, आणि तेही वाया गेले असे कवीला वाटते. हे निराशेच्या क्षणाचे बोलणे आहे, अशा यादीवरून कोणाच्याही आयुष्याची किंमत ठरवता येत नाही.",
     source: "Vairāgyaśataka, verse 45",
   },
   {
@@ -2904,7 +2904,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I never gained the learning that silences rivals and suits a modest person, and I never fought war elephants and sent my fame up to heaven. I never knew my beloved’s love as the moon rose. My youth has gone to waste, like a lamp in an empty house.",
     explanationEn: "A lamp in an empty house burns, but no one is there to see by its light. The poet sees a youth full of strength that was never used in the same way. He grieves that he missed learning, courage and love alike. But no one is too old to ask whom their lamp could give light to today.",
     meaningMr: "वादात समोरच्यांना गप्प करणारी, नम्र माणसाला शोभणारी विद्या मी शिकलो नाही आणि रणांगणात हत्तींशी लढून स्वर्गापर्यंत कीर्ती नेली नाही. चांदण्या रात्री प्रियेचे प्रेमही अनुभवले नाही. रिकाम्या घरातल्या दिव्यासारखे तारुण्य वाया गेले.",
-    explanationMr: "रिकाम्या घरातला दिवा जळत असतो, पण त्याच्या उजेडात पाहणारे कोणी नसते. ताकद आणि उमेद असूनही ती कुठेच वापरली नाही, असे तारुण्य कवींना तसे दिसते. विद्या, पराक्रम आणि प्रेम यांपैकी एक तरी साधायला हवे होते, ही त्यांची हळहळ आहे. आपली ताकद कोणाच्या तरी उपयोगी पाडायला मात्र वय आड येत नाही.",
+    explanationMr: "रिकाम्या घरातला दिवा जळत असतो, पण त्याच्या उजेडात पाहणारे कोणी नसते. ताकद आणि उमेद असूनही ती कुठेच वापरली नाही, असे तारुण्य कवीला तसे दिसते. विद्या, पराक्रम आणि प्रेम यांपैकी एक तरी साधायला हवे होते, ही त्याची हळहळ आहे. आपली ताकद कोणाच्या तरी उपयोगी पाडायला मात्र वय आड येत नाही.",
     source: "Vairāgyaśataka, verse 46",
   },
   {
@@ -2915,7 +2915,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "I did not master sound learning or earn any money, and I did not serve my parents with a full heart. Even in dreams I never knew the love of a woman with lovely eyes. I have only passed my days like a crow, greedy for food that others give.",
     explanationEn: "A crow keeps its eye on the scraps others throw away. The poet regrets a life spent waiting for what someone else might give. Care for one’s parents is among the things he left undone, and many readers will feel that one most. We can still do one such thing today, even if it is only a phone call home.",
     meaningMr: "निर्दोष विद्या शिकलो नाही, पैसा मिळवला नाही आणि मन लावून आईवडिलांची सेवाही केली नाही. सुंदर डोळ्यांच्या प्रियेचे प्रेम स्वप्नातही अनुभवले नाही. दुसऱ्याच्या अन्नाच्या लोभाने कावळ्यांसारखे दिवस मात्र घालवले.",
-    explanationMr: "कावळा दुसऱ्याने टाकलेल्या घासावर लक्ष ठेवून असतो. दुसरा काय देईल, याची वाट पाहण्यात आपला काळ गेला, अशी खंत कवी व्यक्त करतात. राहून गेलेल्या गोष्टींत आईवडिलांची सेवाही आहे, आणि ती अनेकांना जास्त बोचेल. हा पश्चात्ताप ऐकून आपण आजच एखादी राहिलेली गोष्ट करू शकतो, निदान घरी एक फोन तरी.",
+    explanationMr: "कावळा दुसऱ्याने टाकलेल्या घासावर लक्ष ठेवून असतो. दुसरा काय देईल, याची वाट पाहण्यात आपला काळ गेला, अशी खंत कवी व्यक्त करतो. राहून गेलेल्या गोष्टींत आईवडिलांची सेवाही आहे, आणि ती अनेकांना जास्त बोचेल. हा पश्चात्ताप ऐकून आपण आजच एखादी राहिलेली गोष्ट करू शकतो, निदान घरी एक फोन तरी.",
     source: "Vairāgyaśataka, verse 47",
   },
   {
@@ -2926,7 +2926,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Those who gave us birth are long gone, and those we grew up with are now only memories. Our own fall comes closer every day. We have become like trees on the sandy bank of a river.",
     explanationEn: "A river carries off a little of its sandy bank every day and lays bare the roots of a tree that still stands. A person can feel like this when parents and old friends are gone. The poet gives no advice here and simply shares his loneliness. It makes one want to sit with an old person at home and talk about the past.",
     meaningMr: "ज्यांनी आम्हाला जन्म दिला ते केव्हाच गेले, आणि ज्यांच्याबरोबर वाढलो तेही आता आठवणीतच आहेत. आता आमचीही पडण्याची वेळ रोज जवळ येते आहे. वाळूच्या नदीकाठावरच्या झाडांसारखी आमची अवस्था झाली आहे.",
-    explanationMr: "नदी काठाची वाळू रोज थोडी वाहून नेते आणि उभ्या झाडाची मुळे उघडी पडत जातात. आधीची पिढी आणि सोबतचे मित्र गेल्यावर माणसाला असेच वाटते. कवी इथे उपदेश करत नाहीत, नुसते आपले एकटेपण सांगतात. घरातल्या वृद्ध माणसाशी जुन्या आठवणी बोलायला बसावे, असे हे वाचून वाटते.",
+    explanationMr: "नदी काठाची वाळू रोज थोडी वाहून नेते आणि उभ्या झाडाची मुळे उघडी पडत जातात. आधीची पिढी आणि सोबतचे मित्र गेल्यावर माणसाला असेच वाटते. कवी इथे उपदेश करत नाही, नुसते आपले एकटेपण सांगतो. घरातल्या वृद्ध माणसाशी जुन्या आठवणी बोलायला बसावे, असे हे वाचून वाटते.",
     source: "Vairāgyaśataka, verse 48",
   },
   {
@@ -2937,7 +2937,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Of a life of a hundred years at most, half goes in the night, and half of the rest in childhood and old age. What is left passes in illness, parting, sorrow and serving others. Where is happiness in a life as unsteady as a wave?",
     explanationEn: "The poet does the sum of a life. Take away fifty years for the nights and twenty-five for childhood and old age, and only twenty-five remain. The sum is harsh on purpose, for children and old people know joy too. But it shows at a glance how much less free time we have than we think.",
     meaningMr: "माणसाच्या शंभर वर्षांच्या आयुष्यातले अर्धे रात्रीत जाते आणि उरलेल्यातले अर्धे बालपण आणि म्हातारपण घेते. बाकीचे आजार, विरह, दुःख आणि दुसऱ्याची चाकरी यांत सरते. पाण्याच्या लाटेसारख्या चंचल आयुष्यात सुख कुठून येणार?",
-    explanationMr: "कवी आयुष्याचा हिशेब मांडतात. शंभरातली पन्नास वर्षे झोपेत आणि पंचवीस बालपण आणि म्हातारपणात गेली, तर हाती पंचवीसच राहतात. हा हिशेब मुद्दाम कडक ठेवला आहे, कारण बालपणात आणि म्हातारपणातही आनंद असतो. आपल्याला वाटते त्यापेक्षा मोकळा वेळ फार कमी आहे, हे मात्र त्यातून चटकन कळते.",
+    explanationMr: "कवी आयुष्याचा हिशेब मांडतो. शंभरातली पन्नास वर्षे झोपेत आणि पंचवीस बालपण आणि म्हातारपणात गेली, तर हाती पंचवीसच राहतात. हा हिशेब मुद्दाम कडक ठेवला आहे, कारण बालपणात आणि म्हातारपणातही आनंद असतो. आपल्याला वाटते त्यापेक्षा मोकळा वेळ फार कमी आहे, हे मात्र त्यातून चटकन कळते.",
     source: "Vairāgyaśataka, verse 49",
   },
   {
@@ -2981,7 +2981,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "We are content in clothes of bark, and you in silk. The contentment is the same. The poor man is the one whose craving is great. When the mind is content, who is rich and who is poor?",
     explanationEn: "This verse is from Bhartṛhari’s Vairāgyaśataka. Someone who has given up worldly life speaks to a rich man in silk, probably a king. He asks him for nothing, and he does not look down on him either.",
     meaningMr: "आम्ही झाडाच्या सालीच्या वस्त्रांत समाधानी आहोत आणि तू रेशमी वस्त्रांत. समाधान दोघांचे सारखेच आहे. ज्याची हाव मोठी, तोच खरा गरीब. मन समाधानी असेल, तर श्रीमंत कोण आणि गरीब कोण?",
-    explanationMr: "हा श्लोक भर्तृहरींच्या वैराग्यशतकात आहे. वनात साधेपणाने राहणारा एक विरक्त माणूस रेशीम नेसणाऱ्या श्रीमंताशी, बहुधा राजाशी, बोलतो आहे. तो त्याच्याकडे काही मागत नाही आणि त्याला कमीही लेखत नाही.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या वैराग्यशतकात आहे. वनात साधेपणाने राहणारा एक विरक्त माणूस रेशीम नेसणाऱ्या श्रीमंताशी, बहुधा राजाशी, बोलतो आहे. तो त्याच्याकडे काही मागत नाही आणि त्याला कमीही लेखत नाही.",
     source: "Vairāgyaśataka, verse 53",
   },
   {
@@ -3410,7 +3410,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "To a great mind the whole universe is only a small circle, so what is there to be greedy for? The sea does not become rough because a small fish jumps.",
     explanationEn: "This verse is from Bhartṛhari’s Vairāgyaśataka. The poet uses a picture of the sea to show what a person with a large mind is like. It is not addressed to anyone in particular.",
     meaningMr: "मोठ्या मनाच्या माणसाला सगळे जगही लहानशा वर्तुळासारखे वाटते, मग त्याला मोह कसला पडणार? लहानशा माशाने उडी मारली म्हणून समुद्र खवळत नाही.",
-    explanationMr: "हा श्लोक भर्तृहरींच्या वैराग्यशतकात आहे. कवी मोठ्या मनाच्या माणसाची तुलना समुद्राशी करतात. लहानशा माशाच्या उडीने समुद्र ढवळत नाही, तसे लहानमोठ्या मोहांनी अशा माणसाचे मन हलत नाही.",
+    explanationMr: "हा श्लोक भर्तृहरीच्या वैराग्यशतकात आहे. कवी मोठ्या मनाच्या माणसाची तुलना समुद्राशी करतो. लहानशा माशाच्या उडीने समुद्र ढवळत नाही, तसे लहानमोठ्या मोहांनी अशा माणसाचे मन हलत नाही.",
     source: "Vairāgyaśataka, verse 92",
   },
   {
