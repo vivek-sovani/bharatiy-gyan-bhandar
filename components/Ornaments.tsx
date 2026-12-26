@@ -1,5 +1,9 @@
 // SVG ornaments: corner glyph, seal, mandala, yantra, flourish.
 
+// Node and the browser can differ in the last digit of Math.cos/sin, which breaks hydration.
+const polar = (centre: number, unit: number, radius: number) =>
+  Math.round((centre + unit * radius) * 1000) / 1000;
+
 export function CornerOrn({ className = '', size = 24 }: { className?: string; size?: number }) {
   return (
     <svg className={`corner-orn ${className}`} width={size} height={size}
@@ -43,8 +47,8 @@ export function Mandala({ className = '', size = 80 }: { className?: string; siz
           const a = (i * 22.5 * Math.PI) / 180;
           return (
             <line key={i}
-              x1={50 + Math.cos(a) * 22} y1={50 + Math.sin(a) * 22}
-              x2={50 + Math.cos(a) * 38} y2={50 + Math.sin(a) * 38} />
+              x1={polar(50, Math.cos(a), 22)} y1={polar(50, Math.sin(a), 22)}
+              x2={polar(50, Math.cos(a), 38)} y2={polar(50, Math.sin(a), 38)} />
           );
         })}
         {Array.from({ length: 8 }).map((_, i) => {
@@ -159,8 +163,8 @@ export function Emblem({
           {[-42, -21, 0, 21, 42].map((d, i) => {
             const a = ((d - 90) * Math.PI) / 180;
             return (
-              <line key={i} x1={50 + Math.cos(a) * 26} y1={64 + Math.sin(a) * 26}
-                    x2={50 + Math.cos(a) * 34} y2={64 + Math.sin(a) * 34} {...o} />
+              <line key={i} x1={polar(50, Math.cos(a), 26)} y1={polar(64, Math.sin(a), 26)}
+                    x2={polar(50, Math.cos(a), 34)} y2={polar(64, Math.sin(a), 34)} {...o} />
             );
           })}
         </>
@@ -232,8 +236,8 @@ export function Emblem({
           {Array.from({ length: 8 }).map((_, i) => {
             const a = (i * 45 * Math.PI) / 180;
             return (
-              <line key={i} x1={50 + Math.cos(a) * 6} y1={50 + Math.sin(a) * 6}
-                    x2={50 + Math.cos(a) * 28} y2={50 + Math.sin(a) * 28} {...o} />
+              <line key={i} x1={polar(50, Math.cos(a), 6)} y1={polar(50, Math.sin(a), 6)}
+                    x2={polar(50, Math.cos(a), 28)} y2={polar(50, Math.sin(a), 28)} {...o} />
             );
           })}
         </>
