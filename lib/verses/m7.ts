@@ -129,7 +129,7 @@ export const M7: Verse[] = [
         'वर्ग शांत होतो. बाईंना उत्तर नक्की माहीत नसते. ‘हे परीक्षेला नाही,’ असे म्हणून त्या विषय टाळू शकल्या असत्या.',
         ['बाई', 'मला माहीत नाही. पण प्रश्न छान आहे. आज रात्री मी वाचते, तूही शोध. उद्या दोघी मिळून वर्गाला सांगू.'],
         'दुसऱ्या दिवशी दोघी फळ्यापाशी उभ्या राहतात. त्यानंतर मुले बाईंना जास्तच प्रश्न विचारू लागतात.',
-        'काही महिन्यांनी शाळेला प्रयोगशाळेसाठी देणगी मिळते. ती कोणाच्या हाती द्यावी, यावर फारशी चर्चा होत नाही. ‘बाईंना जे कळत नाही ते त्या विचारतील,’ असे मुख्याध्यापक म्हणतात, आणि सगळ्यांना ते पटते.',
+        'काही महिन्यांनी शाळेला प्रयोगशाळेसाठी देणगी मिळते. ते पैसे खर्च करण्याची जबाबदारी कोणाकडे द्यायची, असा प्रश्न येतो. मुख्याध्यापक म्हणतात, ‘ही जबाबदारी बाईंकडेच देऊ. एखादी गोष्ट माहीत नसेल, तर त्या तसे मोकळेपणाने सांगतात आणि जाणकारांना विचारून घेतात. त्यामुळे पैसे योग्य कामासाठीच खर्च होतील.’ सगळ्यांना हे पटते.',
       ],
       wheel: {
         ask: 'या साखळीतली कोणती कडी तुमच्याकडे सैल आहे? ती निवडा.',
@@ -169,7 +169,7 @@ export const M7: Verse[] = [
         'The class goes quiet. The teacher is not sure of the answer. She could say that it will not be in the exam and move on.',
         ['Teacher', 'I don’t know, but it is a good question. I will read about it tonight, and you look too. Tomorrow we will tell the class together.'],
         'The next day the two of them stand at the blackboard. After that the children ask her more questions than ever.',
-        'Some months later the school is given money for a laboratory. There is little debate about who should look after it. “If she doesn’t know something, she will ask,” says the headteacher, and everyone agrees.',
+        'Some months later the school is given money for a laboratory, and someone has to be responsible for spending it. “Let us give this to her,” says the headteacher. “When she doesn’t know something, she says so openly and asks people who do. So the money will be spent on the right things.” Everyone agrees.',
       ],
       wheel: {
         ask: 'Which link in this chain is loose for you? Choose it.',
