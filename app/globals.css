@@ -4448,7 +4448,7 @@ html[lang="mr"] .concept-ref-tag {
   .vx-approx { margin-left: 0; }
   .vx-lane-m { display: block; margin-top: 0.9rem; }
   .vx-pinned-lane { display: none; }
-  .vx-pinned .vx-chips { display: flex; overflow-x: auto; flex-wrap: nowrap; }
+  .vx-pinned .vx-chips { display: flex; overflow-x: auto; flex-wrap: nowrap; flex: 0 1 auto; min-width: 0; max-width: 100%; }
   .vx-card { padding: 1.2rem 1.1rem 1.3rem; }
   .vx-medal-lg { width: 50px; height: 50px; font-size: 1.4rem; }
 }
