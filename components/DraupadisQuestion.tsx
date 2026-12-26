@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['The game', 'He loses everything', 'Gold, cattle, kingdom. One throw after another.'],
-    mr: ['खेळ', 'तो सगळे हरतो', 'सोने, गाई, राज्य. एकामागून एक डाव.'] },
+    mr: ['खेळ', 'युधिष्ठिर सगळे हरतो', 'सोने, गाई, राज्य. एकामागून एक डाव.'] },
   { en: ['And then', 'The brothers, one by one. Then himself.', 'Yudhiṣṭhira stakes himself, and loses.'],
     mr: ['आणि मग', 'एकेक भाऊ. मग स्वतः.', 'युधिष्ठिर स्वतःलाच पणाला लावतो, आणि हरतो.'] },
   { en: ['Last of all', 'Draupadī', '“You still have your wife,” says Śakuni.'],
@@ -32,7 +32,7 @@ export default function DraupadisQuestion() {
           {selected >= 3 && <g><path className="fg-line" d="M8 194H272" />{[20, 48, 76, 204, 232, 260].map((x) => <g key={x} className="dyut-old" transform={`translate(${x} 194)`}><circle cy="-66" r="10" /><path d="M-13 0V-34C-13 -50 -8 -54 0 -54S13 -50 13 -34V0Z" />{selected === 4 && <path className="dyut-band" d="M-9 -69H9V-64H-9Z" />}</g>)}<g className="fg-red"><circle cx="140" cy="88" r="14" /><path d="M110 194C118 130 126 106 140 106S162 130 170 194ZM126 80C124 100 118 120 112 136C108 118 114 82 140 72Z" /></g>{selected === 3 && <text className="fg-ask" x="140" y="56" textAnchor="middle">?</text>}</g>}
         </svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'द्यूताची सभा, पाहणारा अख्खा दरबार, आणि कोणीच उत्तर न दिलेला एक प्रश्न.' : 'A gaming hall, a whole court looking on, and a question that nobody answers.'}</p>
+          <p className="begam-ask">{mr ? 'द्यूताची सभा, पाहणारा अख्खा दरबार, आणि ज्याचे उत्तर कोणीच दिले नाही, असा एक प्रश्न.' : 'A gaming hall, a whole court looking on, and a question that nobody answers.'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'डाव पाहा' : 'Follow the game'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>

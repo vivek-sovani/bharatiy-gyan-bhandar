@@ -334,7 +334,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     source: "पतञ्जलि योगसूत्र १.२",
     meaningEn: "Yoga is the stilling of the movements that keep rising in the mind.",
     explanationEn: "This is the second sūtra of Patañjali’s Yogasūtra. The first says, “Now, the teaching of yoga,” and this one says at once what yoga is. It is not part of a conversation but a definition for every student.",
-    meaningMr: "मनात सतत उठणाऱ्या हालचाली शांत होणे, थांबणे, म्हणजे योग.",
+    meaningMr: "मनात सतत उठणाऱ्या विचारांच्या लहरी शांत होणे, थांबणे, म्हणजे योग.",
     explanationMr: "हे पतंजलींच्या योगसूत्रातले दुसरे सूत्र आहे. ‘आता योगाची शिकवण’ असे पहिल्या सूत्रात म्हणून ते लगेच योग म्हणजे काय ते सांगतात. इथे कोणाचा संवाद नाही, शिकणाऱ्या प्रत्येकासाठी दिलेली ही व्याख्या आहे.",
     page: "when-the-mind-settles",
   },
@@ -395,7 +395,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Now, therefore, comes the wish to know dharma. Careful thinking about what ought to be done starts here.",
     explanationEn: "This is the first line of Jaimini’s Mīmāṃsāsūtra. The old commentator Śabara explains that it has in mind a student who has learned the Veda by heart but has not yet examined what it means.",
     meaningMr: "म्हणून आता धर्म म्हणजे काय, ते जाणून घेण्याची इच्छा धरावी. काय करायला हवे, याचा नीट विचार इथून सुरू होतो.",
-    explanationMr: "जैमिनींच्या मीमांसासूत्रांचे हे पहिले सूत्र आहे. ज्याने वेद पाठ केले आहेत, पण त्यांचा अर्थ अजून तपासलेला नाही, अशा विद्यार्थ्यासाठी ते सांगितले आहे, असे जुने भाष्यकार शबर समजावतात.",
+    explanationMr: "जैमिनींच्या मीमांसासूत्रांचे हे पहिले सूत्र आहे. ज्याने वेद पाठ केले आहेत, पण त्यांच्या अर्थाचा अजून विचार केलेला नाही, अशा विद्यार्थ्यासाठी ते सांगितले आहे, असे जुने भाष्यकार शबर समजावतात.",
     page: "now-the-question-of-dharma",
   },
   {
@@ -407,7 +407,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Dharma is that which brings well-being in this life and also leads to the highest good.",
     explanationEn: "This comes at the very start of the Vaiśeṣika Sūtra, a work credited to Kaṇāda. The first line says, “Now we shall explain dharma,” and the second gives this definition.",
     meaningMr: "ज्यामुळे या आयुष्यात भरभराट होते आणि सर्वांत मोठे कल्याणही साधते, तो धर्म.",
-    explanationMr: "हे सूत्र कणाद यांच्या नावावर असलेल्या वैशेषिक सूत्रांत अगदी सुरुवातीला येते. ‘आता आम्ही धर्म समजावून सांगू,’ असे पहिले सूत्र म्हणते, आणि दुसऱ्यात ही व्याख्या येते.",
+    explanationMr: "हे सूत्र कणाद यांच्या नावावर असलेल्या वैशेषिक सूत्रांत अगदी सुरुवातीला येते. ‘आता आम्ही धर्म समजावून सांगू,’ असे पहिल्या सूत्रात म्हटले आहे, आणि दुसऱ्यात ही व्याख्या येते.",
     page: "good-for-life-and-beyond",
   },
   {
@@ -515,7 +515,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "May we both be protected. May we both be nourished. May we work together with energy. May our learning be bright. May we never hate each other.",
     explanationEn: "A teacher and a student say this together as they begin to study. It stands at the start of the second part of the Taittirīya Upaniṣad and is also recited with the Kaṭha. The prayer does not name the one who protects. Tradition takes it to be God, or Brahman.",
     meaningMr: "आम्हा दोघांचे रक्षण होवो. आम्हा दोघांचे पोषण होवो. आम्ही दोघे मिळून जोमाने काम करू. आमचे शिकणे तेजस्वी होवो. आम्ही एकमेकांचा कधी द्वेष करू नये.",
-    explanationMr: "गुरू आणि शिष्य अभ्यास सुरू करताना हा मंत्र बरोबर म्हणतात. तैत्तिरीय उपनिषदाच्या दुसऱ्या भागाच्या सुरुवातीला तो येतो, आणि कठ उपनिषदाबरोबरही म्हटला जातो. रक्षण करणाऱ्याचे नाव मंत्रात नाही. परंपरेत तो परमेश्वर किंवा ब्रह्म मानतात.",
+    explanationMr: "गुरू आणि शिष्य अभ्यास सुरू करताना हा मंत्र एकत्र म्हणतात. तैत्तिरीय उपनिषदाच्या दुसऱ्या भागाच्या सुरुवातीला तो येतो, आणि कठ उपनिषदाबरोबरही म्हटला जातो. रक्षण करणाऱ्याचे नाव मंत्रात नाही. परंपरेत तो परमेश्वर किंवा ब्रह्म मानतात.",
     page: "let-us-learn-together",
   },
   {

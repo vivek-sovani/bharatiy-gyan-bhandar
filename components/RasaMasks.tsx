@@ -33,7 +33,7 @@ const RASAS: { id: string; name: Text; feeling: Text; color: Text; deity: Text; 
   },
   {
     id: 'vira', name: { en: 'Vīra', mr: 'वीर' }, feeling: { en: 'Courage', mr: 'उत्साह' }, color: { en: 'golden fair', mr: 'गौर' }, deity: { en: 'Indra', mr: 'महेंद्र' },
-    scene: { en: 'Candanadāsa the jeweller is told to give up his friend’s family or die. He chooses to walk to his execution.', mr: 'मित्राच्या कुटुंबाचा पत्ता सांग, नाहीतर मरायला तयार हो, असे रत्नपारखी चंदनदासाला सांगतात. तो वधस्तंभाकडे चालू लागतो.' },
+    scene: { en: 'Candanadāsa the jeweller is told to give up his friend’s family or die. He chooses to walk to his execution.', mr: 'मित्राच्या कुटुंबाचा पत्ता सांग, नाहीतर मरायला तयार हो, असे चंदनदास या रत्नपारख्याला सांगतात. तो वधस्तंभाकडे चालू लागतो.' },
     play: { en: 'Mudrārākṣasa, Viśākhadatta', mr: 'मुद्राराक्षस, विशाखदत्त' },
     face: { brow: 'M56 76 L90 74 M110 74 L144 76', eye: 'M60 96 Q75 86 90 96 Q75 106 60 96 M110 96 Q125 86 140 96 Q125 106 110 96', mouth: 'M78 142 Q100 148 122 142' },
   },

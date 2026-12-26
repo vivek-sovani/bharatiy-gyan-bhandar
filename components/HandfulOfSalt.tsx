@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { n: 1, en: ['A letter', 'March 2: “Dear Friend”', 'That is how he addresses the Viceroy, and tells him exactly what he is going to do. No secrets. Salt was taxed, and even the poorest needs it.'],
-    mr: ['पत्र', '२ मार्च: ‘प्रिय मित्र’', 'व्हाइसरॉयला त्यांनी असेच लिहिले, आणि आपण नेमके काय करणार तेही सांगून टाकले. काहीच लपवले नाही. मिठावर कर होता, आणि मीठ तर सर्वांत गरिबालाही लागतेच.'] },
+    mr: ['पत्र', '२ मार्च: ‘प्रिय मित्र’', 'गांधीजींनी व्हाइसरॉयला असेच लिहिले, आणि आपण नेमके काय करणार तेही सांगून टाकले. काहीच लपवले नाही. मिठावर कर होता, आणि मीठ तर सर्वांत गरिबालाही लागतेच.'] },
   { n: 3, en: ['Departure', 'March 12: seventy-eight people', 'At half past six in the morning they set out from Sabarmati. He is sixty, has a stick, and walks faster than many of the younger ones.'],
     mr: ['प्रस्थान', '१२ मार्च: अठ्ठ्याहत्तर जण', 'सकाळी साडेसहाला साबरमतीहून निघाले. वय साठ, हातात काठी, आणि चाल तरुणांनाही मागे टाकणारी!'] },
   { n: 6, en: ['On the road', 'Twenty-four days, some 385 kilometres', 'In every village he speaks, spins, and asks the headmen to resign. The procession grows and grows. The world’s newspapers follow.'],

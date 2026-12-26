@@ -12,7 +12,7 @@ const RIVERS = [
 ];
 const ITEMS = [
   { x: 128, y: 218, en: ['Narsī', 'The boy who fed the god', 'Many hold Narsī near Hiṅgolī to be his birthplace, others Pandharpur. As a child, says the legend, he begged Viṭṭhal to eat, until the god ate.'],
-    mr: ['नरसी', 'देवाला जेवू घालणारा मुलगा', 'हिंगोलीजवळचे नरसी हे त्यांचे जन्मगाव, असे अनेक जण मानतात. काही जण पंढरपूर म्हणतात. लहानपणी ‘देवा, जेव ना’ म्हणत ते हटून बसले, आणि देव जेवला, अशी कथा आहे.'] },
+    mr: ['नरसी', 'देवाला जेवू घालणारा मुलगा', 'हिंगोलीजवळचे नरसी हे नामदेवांचे जन्मगाव, असे अनेक जण मानतात. काही जण पंढरपूर म्हणतात. लहानपणी ‘देवा, जेव ना’ म्हणत ते हटून बसले, आणि देव जेवला, अशी कथा आहे.'] },
   { x: 72, y: 286, en: ['Pandharpur', 'The half-baked pot', 'Gorā the potter tapped the heads of the sants like pots. Nāmdev’s turned out to be still unbaked! In Maharashtra everyone knows this story.'],
     mr: ['पंढरपूर', 'कच्चे मडके', 'गोरोबाकाकांनी संतांच्या डोक्यावर थापटण्याने मडक्यासारखे थापटून पाहिले. नामदेवांचे मडके कच्चे निघाले! ही गोष्ट आजही सगळे सांगतात.'] },
   { x: 112, y: 206, en: ['Auṇḍhā', 'The feet on the liṅga', 'There sat Visobā Khecar with his feet on the liṅga. “Then put them where God is not!” he said. Nāmdev found no such place, and had found his guru.'],

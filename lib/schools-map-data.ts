@@ -38,7 +38,7 @@ export const SCHOOL_EDGES: SchoolEdge[] = [
   {
     a: 'nyaya', b: 'vaisheshika', kind: 'pair',
     en: 'Sister schools: Nyāya supplies the logic and debate, Vaiśeṣika the atomist physics; later fused as Navya-Nyāya.',
-    mr: 'ही दोन्ही जोडीची दर्शने आहेत. न्याय तर्क आणि वाद कसा करायचा ते सांगते, वैशेषिक जग परमाणूंचे आहे असे मांडते. पुढे ती नव्य-न्यायात एकत्र आली.',
+    mr: 'ही दोन्ही जोडीची दर्शने आहेत. न्याय तर्क आणि वाद कसा करायचा ते सांगते, तर जग परमाणूंचे बनलेले आहे, असे वैशेषिक मांडते. पुढे ती नव्य-न्यायात एकत्र आली.',
   },
   {
     a: 'sankhya', b: 'yoga', kind: 'pair',

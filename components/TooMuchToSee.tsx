@@ -37,7 +37,7 @@ export default function TooMuchToSee() {
           <g className="fg-red" transform="translate(52 204)"><circle cy="-34" r="8" /><path d="M-13 0C-13 -18 -8 -24 0 -24S13 -18 13 0Z" /></g>
         </svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'काय पाहायला मागतो, ते जपून ठरवा.' : 'Be careful what you ask to see.'}</p>
+          <p className="begam-ask">{mr ? 'काय पाहायचे आहे, ते विचार करूनच मागा.' : 'Be careful what you ask to see.'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'अकरावा अध्याय' : 'Follow chapter 11'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>

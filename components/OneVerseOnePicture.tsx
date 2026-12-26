@@ -34,7 +34,7 @@ export default function OneVerseOnePicture() {
           {selected === 3 && <g><circle className="fg-water" cx="140" cy="96" r="70" /><path className="fg-leaf" d="M92 60C116 40 136 52 128 74C118 96 96 98 88 84ZM146 84C174 66 202 80 196 108C184 136 154 134 150 116ZM104 122C122 116 134 130 124 146C112 150 102 138 104 122Z" /><path className="fg-redline" d="M82 170C100 186 180 186 198 170" /></g>}
         </svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'दोन ओळी, एक चित्र, आणि ते कधीच विसरत नाही.' : 'Two lines, one picture, and you never forget it.'}</p>
+          <p className="begam-ask">{mr ? 'दोन ओळी, एक चित्र, आणि ते कधीच विसरले जात नाही.' : 'Two lines, one picture, and you never forget it.'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'श्लोक निवडा' : 'Choose a verse'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>

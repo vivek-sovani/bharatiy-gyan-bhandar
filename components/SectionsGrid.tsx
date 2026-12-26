@@ -61,7 +61,7 @@ export const ERAS_META: EraMeta[] = [
   {
     id: 'all',
     label: 'Across All Eras',
-    deva: 'सर्व कालखंडात',
+    deva: 'सर्व कालखंडांत',
     period: 'Timeless · ongoing',
     periodDeva: 'प्राचीन काळापासून आजपर्यंत',
     gloss: 'Field guides, living disciplines, and traditions that span the full chronological arc — texts and practices that do not belong to one period alone.',

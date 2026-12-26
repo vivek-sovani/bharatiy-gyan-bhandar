@@ -5,13 +5,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { digits: [3, 5], en: ['35', 'Three tens, five ones', 'No column is empty, so there is no problem. Any way of writing can manage this.'],
-    mr: ['३५', 'तीन दहा, पाच एक', 'एकही रकाना रिकामा नाही, म्हणून अडचणच नाही. हे कोणत्याही पद्धतीत लिहिता येते.'] },
+    mr: ['३५', 'तीन दशक, पाच एकक', 'एकही रकाना रिकामा नाही, म्हणून अडचणच नाही. हे कोणत्याही पद्धतीत लिहिता येते.'] },
   { digits: [3, 0, 5], en: ['305', 'The tens are empty', 'Leave the gap out and you get 35. Someone owes you 305 and wants to pay 35! So a dot is put there: “nothing here, but keep the place.”'],
     mr: ['३०५', 'दहाचा रकाना रिकामा', 'ती जागा वगळली, तर उरतात ३५. म्हणजे ३०५ रुपयांऐवजी समोरचा ३५ च देणार! म्हणून तिथे ठिपका: ‘इथे काही नाही, पण जागा राखून ठेवा.’'] },
   { digits: [3, 5, 0], en: ['350', 'Empty at the end', 'Here you do not even see the gap. Does 35 mean thirty-five or three hundred and fifty? Without a sign you have to guess.'],
     mr: ['३५०', 'शेवटी रिकामी जागा', 'इथे तर रिकामी जागा दिसतही नाही. ३५ म्हणजे पस्तीस, की साडेतीनशे? खूण नसेल, तर अंदाजच करावा लागेल.'] },
   { digits: [3, 0, 0, 5], en: ['3005', 'Two gaps side by side', 'Is that one gap or two? With the eye it is hard to say. With two dots every child can read it.'],
-    mr: ['३००५', 'शेजारी-शेजारी दोन रिकाम्या जागा', 'जागा एक सुटली आहे की दोन? डोळ्यांनी सांगणे कठीण. दोन ठिपके दिले, की लहान मूलही वाचते.'] },
+    mr: ['३००५', 'शेजारी-शेजारी दोन रिकाम्या जागा', 'जागा एक सुटली आहे की दोन? नुसते पाहून सांगणे कठीण. दोन ठिपके दिले, की लहान मूलही वाचते.'] },
   { digits: [0], en: ['5 − 5', 'The dot stands alone', 'Now it no longer keeps a place for anyone. It is the answer itself. With this step the sign turns into a number.'],
     mr: ['५ − ५', 'ठिपका एकटाच उभा', 'आता तो कोणाची जागा राखत नाही. तो स्वतःच उत्तर आहे! या एका पावलाने खुणेची संख्या झाली.'] },
 ];

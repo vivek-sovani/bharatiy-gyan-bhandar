@@ -929,7 +929,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "spanda",
     "title": "स्पन्दकारिका",
-    "epithet": "धडधडणारी शांतता"
+    "epithet": "शांततेतले स्पंदन"
    },
    {
     "id": "vijnana-bhairava",
@@ -985,7 +985,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "rangoli",
     "title": "रांगोळी",
-    "epithet": "चिमटीतून उमलणारी"
+    "epithet": "चिमटीतून उमलणारी नक्षी"
    },
    {
     "id": "kolam",
@@ -1054,7 +1054,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "carvaka",
     "title": "चार्वाक",
-    "epithet": "दिसेल त्यावर विश्वास ठेवा"
+    "epithet": "डोळ्यांना दिसते, तेवढेच खरे"
    },
    {
     "id": "bauddha",

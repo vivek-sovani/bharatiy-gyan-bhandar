@@ -122,7 +122,7 @@ export default function KnownByOneImage() {
       </div>
       <figcaption>
         {mr
-          ? 'एका श्लोकातल्या प्रतिमेवरून कवीला टोपणनाव देण्याची जुनी प्रथा होती: दीपशिखा-कालिदास, आतपत्र-भारवी, घंटा-माघ. विज्जकेची ओळख मात्र तिची स्वतःची. चित्रे आणि मराठी भावार्थ आमचे.'
+          ? 'एका श्लोकातल्या प्रतिमेवरून कवीला टोपणनाव देण्याची जुनी प्रथा होती: दीपशिखा-कालिदास, आतपत्र-भारवी, घंटा-माघ. विज्जकेने मात्र आपली ओळख स्वतःच करून दिली. चित्रे आणि मराठी भावार्थ आमचे.'
           : 'Tradition gave poets nicknames from a single verse: Lamp Kālidāsa, Parasol Bhāravi, Bell Māgha. Vijjakā’s description is her own. The drawings and the free translations are ours.'}
       </figcaption>
     </figure>

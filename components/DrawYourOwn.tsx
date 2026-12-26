@@ -48,7 +48,7 @@ export default function DrawYourOwn() {
             <p className="sakhi-text">{now.text[lang]}</p>
           </div>
           <button type="button" className="cipher-back" onClick={() => setFold(FOLDS[(FOLDS.indexOf(fold) + 1) % FOLDS.length])}>
-            {mr ? `आता ${n(fold)} घड्या. बदला` : `${fold} repeats now. Change`}
+            {mr ? `आता ${n(fold)} वेळा काढले जाते. बदला` : `${fold} repeats now. Change`}
           </button>
         </div>
       </div>

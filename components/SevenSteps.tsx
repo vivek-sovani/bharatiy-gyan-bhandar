@@ -17,7 +17,7 @@ const ITEMS = [
   { en: ['6. For the seasons', 'The seasons', 'Summer, rain, winter: may we go through all of them together, year after year.'],
     mr: ['६. ऋतूंसाठी', 'ऋतू', 'उन्हाळा, पाऊस, थंडी. वर्षामागून वर्षे सगळे ऋतू आपण बरोबर पाहू.'] },
   { en: ['7. Be my friend!', 'Friendship', 'After six wishes comes something else. Not “be obedient”, not “be mine”, but: “With this seventh step, be my friend.”'],
-    mr: ['७. माझा सखा हो!', 'मैत्री', 'सहा इच्छा झाल्या, आणि आता काहीतरी वेगळेच. ‘माझे ऐक’ नाही, ‘माझी हो’ नाही, तर ‘या सातव्या पावलाने माझी सखी हो.’'] },
+    mr: ['७. माझी सखी हो!', 'मैत्री', 'सहा इच्छा झाल्या, आणि आता काहीतरी वेगळेच. ‘माझे ऐक’ नाही, ‘माझी हो’ नाही, तर ‘या सातव्या पावलाने माझी सखी हो.’'] },
 ];
 const STEPS = [[46, 186], [30, 140], [46, 92], [88, 58], [140, 50], [190, 72], [222, 116]];
 

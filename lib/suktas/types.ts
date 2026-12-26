@@ -21,14 +21,14 @@ export type SuktaText = {
 };
 
 export const SUKTA_GROUPS = {
-  creation: { mr: 'विश्व आणि मोठे प्रश्न', en: 'The universe and the big questions' },
+  creation: { mr: 'विश्वाची उत्पत्ती आणि गूढ प्रश्न', en: 'The universe and the big questions' },
   deity: { mr: 'देवता', en: 'The gods' },
   goddess: { mr: 'देवी', en: 'The goddesses' },
   life: { mr: 'रोजचे जगणे', en: 'Everyday life' },
   daily: { mr: 'पूजेत आणि संध्येत म्हटले जाणारे', en: 'Said in worship and daily prayer' },
   prayer: { mr: 'प्रार्थना आणि शांती', en: 'Prayer and peace' },
   atharva: { mr: 'अथर्ववेदातली सूक्ते', en: 'Hymns of the Atharvaveda' },
-  stotra: { mr: 'वेदांच्या बाहेरचे, पण रोज म्हटले जाणारे', en: 'Not from the Vedas, but recited every day' },
+  stotra: { mr: 'वेदांत नसलेले, पण रोज म्हटले जाणारे', en: 'Not from the Vedas, but recited every day' },
 } as const;
 
 export type SuktaGroup = keyof typeof SUKTA_GROUPS;

@@ -7,7 +7,7 @@ const ITEMS = [
   { en: ['Daytime', '“The sun”', '“By what light does a person live?” asks King Janaka. “By the sun,” says Yājñavalkya. By it we sit, walk, work and come home.'],
     mr: ['दिवस', '‘सूर्य’', '‘माणूस कोणत्या प्रकाशात जगतो?’ राजा जनक विचारतात. ‘सूर्याच्या,’ याज्ञवल्क्य म्हणतात. त्याच्याच प्रकाशात आपण बसतो, चालतो, काम करतो, घरी येतो.'] },
   { en: ['The sun sets', '“Then the moon”', '“And when the sun has set?” The king doesn’t let go.'],
-    mr: ['सूर्य मावळला', '‘मग चंद्र’', '‘आणि सूर्य मावळल्यावर?’ राजा सोडायला तयार नाही.'] },
+    mr: ['सूर्य मावळला', '‘मग चंद्र’', '‘आणि सूर्य मावळल्यावर?’ राजा एवढ्यावर थांबत नाही, पुढे विचारतोच.'] },
   { en: ['The moon sets', '“Then the fire”', 'A small light, but enough for one room.'],
     mr: ['चंद्रही मावळला', '‘मग अग्नी’', 'छोटासाच उजेड, पण एका खोलीपुरता पुरेसा.'] },
   { en: ['The fire goes out', '“Then the voice”', 'When you can’t see your own hand, somebody calls, and you go towards the voice.'],

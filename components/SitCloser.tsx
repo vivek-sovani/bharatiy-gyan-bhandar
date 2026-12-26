@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['What is left when someone dies?', 'Kaṭha', 'A boy asks Death himself. Death would rather give him elephants than an answer.'],
     mr: ['माणूस गेल्यावर काय उरते?', 'कठ', 'एक मुलगा थेट यमालाच विचारतो. यम म्हणतो, हत्ती घे, घोडे घे, पण हे विचारू नकोस!'] },
   { en: ['Will wealth make me immortal?', 'Bṛhadāraṇyaka', 'Maitreyī asks this when her husband wants to divide his property. His answer: no. Then what shall I do with it? she says.'],
-    mr: ['संपत्तीने अमर होता येईल का?', 'बृहदारण्यक', 'याज्ञवल्क्य संपत्ती वाटायला निघतात, तेव्हा मैत्रेयी हे विचारतात. उत्तर येते: नाही. मग मी ती घेऊन काय करू? त्या म्हणतात.'] },
+    mr: ['संपत्तीने अमर होता येईल का?', 'बृहदारण्यक', 'याज्ञवल्क्य संपत्ती वाटायला निघतात, तेव्हा मैत्रेयी हे विचारतात. उत्तर येते, ‘नाही.’ तेव्हा त्या म्हणतात, ‘मग मी ती घेऊन काय करू?’'] },
   { en: ['Who am I?', 'Chāndogya', '“You are that, Śvetaketu,” says a father to his son. Nine times, each time with a new example.'],
     mr: ['मी कोण?', 'छांदोग्य', '‘ते तूच आहेस, श्वेतकेतू,’ वडील मुलाला सांगतात. नऊ वेळा, आणि प्रत्येक वेळी नवे उदाहरण देऊन.'] },
 ];

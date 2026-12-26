@@ -227,7 +227,7 @@ function PrimerLayout() {
             <div className="row"><div>शब्दाचा अर्थ</div><div className="with-de"><span>“जे ऐकले गेले”</span><span className="deva">श्रुति</span></div><div className="with-de"><span>“जे आठवले गेले”</span><span className="deva">स्मृति</span></div></div>
             <div className="row"><div>कोणते ग्रंथ?</div><div>४ वेद · १० (१०८) उपनिषदे</div><div>वेदांगे · उपवेद · इतिहास · पुराणे · दर्शने · धर्मशास्त्रे</div></div>
             <div className="row"><div>अधिकार</div><div>सर्वांत वरचा</div><div>श्रुतीवर अवलंबून</div></div>
-            <div className="row"><div>मतभेद झाला, तर</div><div>हिचेच मानायचे</div><div>माघार घेते</div></div>
+            <div className="row"><div>मतभेद झाला, तर</div><div>हिचेच मानायचे</div><div>श्रुतीपुढे बाजूला ठेवायची</div></div>
             <div className="row"><div>कशी जपली?</div><div>ऐकून आणि म्हणून</div><div>लिहून, वाचून, नकला करून</div></div>
           </>
         ) : (

@@ -11,7 +11,7 @@ const ITEMS = [
   { word: ['a + knopana', 'अ + क्नोपन'], en: ['The one who dries', 'He makes nothing wet', 'So says the teacher Sthaulāṣṭhīvi. Water wets, fire does not. Quite right, but does a word come about like that?'],
     mr: ['कोरडे करणारा', 'जो भिजवत नाही', 'हे मत आचार्य स्थौलाष्ठीवींचे. पाणी भिजवते, आग भिजवत नाही. खरेच की! पण शब्द असा तयार होतो का?'] },
   { word: ['i + añj/dah + nī', 'इ + अञ्ज्/दह् + नी'], en: ['Three verbs', 'Go, shine or burn, lead', 'Śākapūṇi takes one sound from each of three verbs: a, g, ni. Clever! Perhaps a little too clever.'],
-    mr: ['तीन क्रियापदे', 'जाणे, उजळणे किंवा जाळणे, नेणे', 'शाकपूणी तीन क्रियापदांतून एकेक अक्षर घेतात: अ, ग, नि. हुशारी आहे! जरा जास्तच, कदाचित.'] },
+    mr: ['तीन क्रियापदे', 'जाणे, उजळणे किंवा जाळणे, नेणे', 'शाकपूणी तीन क्रियापदांतून एकेक अक्षर घेतात: अ, ग, नि. युक्ती छान आहे, पण जरा ओढूनताणून केलेली वाटते.'] },
   { word: ['ignis · ugnis · ogn’', 'इग्निस · उग्निस · अगोन्य'], en: ['And today?', 'Relatives far away', 'In Latin fire is ignis, in Lithuanian ugnis, in Russian ogon’. The word is older than Sanskrit itself. Yāska could not know that.'],
     mr: ['आणि आज?', 'दूरदेशीचे नातेवाईक', 'लॅटिनमध्ये आग म्हणजे इग्निस, लिथुएनियनमध्ये उग्निस, रशियनमध्ये अगोन्य. म्हणजे हा शब्द संस्कृतहूनही जुना! हे यास्कांना कळणे शक्यच नव्हते.'] },
 ];

@@ -515,7 +515,7 @@ export const BRAHMANAS_DATA: Record<string, VedicText[]> = {
       role: 'Udgātṛ (Chanter)',
       roleDeva: 'उद्गाता (गायन करणारा)',
       structure: '5 Chapters (serves as 26th book)',
-      structureDeva: '५ अध्याय (सव्विसावा भाग मानतात)',
+      structureDeva: '५ अध्याय (पंचविंश ब्राह्मणाचा सव्विसावा भाग मानतात)',
       desc: 'An appendix to the Pancavimsha. Its final part (Adbhuta Brahmana) is an early Indic text on bad omens such as earthquakes, meteors and dreams, and on the rites to counter them.',
       descDeva: 'हा पंचविंश ब्राह्मणाला जोडलेला भाग आहे. भूकंप, उल्का किंवा वाईट स्वप्ने असे अपशकुन झाले, तर कोणते शांतिविधी करायचे, हे त्याच्या शेवटच्या भागात सांगितले आहे.'
     },
@@ -749,7 +749,7 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'PB 8.3',
       citationDeva: 'पंचविंश ८.३',
       summary: 'On the power given to the Sāman chants: when the gods and the asuras were fighting over the worlds, Prajāpati gave the gods a sāman, the Kāleya, and with it they drove the asuras out.',
-      summaryDeva: 'देव आणि असुर यांच्यात लोकांसाठी स्पर्धा चालू होती. तेव्हा प्रजापतीने देवांना ‘कालेय’ नावाचे साम दिले, आणि ते गाऊन देवांनी असुरांना हाकलून लावले. सामगानात मोठे बळ आहे, असे त्या काळी मानत.',
+      summaryDeva: 'स्वर्ग, पृथ्वी अशा लोकांवर ताबा मिळवण्यासाठी देव आणि असुर यांच्यात लढा चालू होता. तेव्हा प्रजापतीने देवांना ‘कालेय’ नावाचे साम दिले, आणि ते गाऊन देवांनी असुरांना हाकलून लावले. सामगानात मोठे बळ आहे, असे त्या काळी मानत.',
       verse: {
         deva: 'देवाश्च वा असुराश्चैषु लोकेष्वस्पर्धन्त ।\nते देवाः प्रजापतिमुपाधावन् । तेभ्य एतत्साम प्रायच्छत् ॥',
         trans: 'devāś ca vā asurāś caiṣu lokeṣv aspardhanta |\nte devāḥ prajāpatim upādhāvan | tebhya etat sāma prāyacchat ||',
@@ -829,7 +829,7 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'GB 1.1.16-22',
       citationDeva: 'गोपथ १.१.१६–२२',
       summary: 'The Gopatha Brāhmaṇa tells how Brahmā, newly created, wondered by which single syllable he could know all the worlds, gods and Vedas. He lived in restraint and saw the syllable Om, and through its parts he came to know them all.',
-      summaryDeva: 'सगळे लोक, देव आणि वेद एकाच अक्षरातून कसे अनुभवता येतील, असा प्रश्न ब्रह्मदेवाला पडला. त्याने ब्रह्मचर्य पाळले, आणि त्याला ॐ हे अक्षर दिसले. त्यातूनच त्याला हे सगळे अनुभवता आले, असे गोपथ ब्राह्मण सांगतो.',
+      summaryDeva: 'पृथ्वी, स्वर्ग असे सगळे लोक, सगळे देव आणि वेद एकाच अक्षरातून कसे अनुभवता येतील, असा प्रश्न ब्रह्मदेवाला पडला. त्याने ब्रह्मचर्य पाळले, आणि त्याला ॐ हे अक्षर दिसले. त्यातूनच त्याला हे सगळे अनुभवता आले, असे गोपथ ब्राह्मण सांगतो.',
       verse: {
         deva: 'स ब्रह्मचर्यमचरत् ।\nस ओमित्येतदक्षरमपश्यत् ॥',
         trans: 'sa brahmacaryam acarat |\nsa om ity etad akṣaram apaśyat ||',
@@ -907,7 +907,7 @@ export const ARANYAKAS_DATA: Record<string, VedicText[]> = {
       structure: 'Forms initial part of Chandogya Upanishad',
       structureDeva: 'छान्दोग्य उपनिषदाचा सुरुवातीचा भाग',
       desc: 'Not a separate book. The opening of the Chandogya Upanishad teaches meditation on Om (Pranava) and links the parts of the Sāman chant with the seasons, the rain and the worlds.',
-      descDeva: 'हा वेगळा ग्रंथ नाही. छान्दोग्य उपनिषदाच्या सुरुवातीला ॐ चे ध्यान सांगितले आहे. सामगानाचे भाग आणि ऋतू, पाऊस व लोक यांची जोडीही तिथे लावली आहे.'
+      descDeva: 'हा वेगळा ग्रंथ नाही. छान्दोग्य उपनिषदाच्या सुरुवातीला ॐ चे ध्यान सांगितले आहे. सामगानाच्या भागांचे नाते ऋतू, पाऊस आणि पृथ्वी, स्वर्ग अशा लोकांशी कसे आहे, हेही तिथे सांगितले आहे.'
     },
     {
       name: 'Talavakāra Āraṇyaka (Jaiminīya Upaniṣad Brāhmaṇa)',

@@ -32,7 +32,7 @@ export default function FourFeetOfATrial() {
         </svg>
         <div className="lotus-side">
           <p className="begam-ask">{mr ? 'खटला चार पायांवर चालतो, असे धर्मशास्त्र म्हणते. एक पाय नसेल, तर लंगडतो.' : 'A lawsuit goes on four feet, say the law books. If one is missing, it limps.'}</p>
-          <div className="lotus-keys" role="group" aria-label={mr ? 'चालवा' : 'Let it walk'}>
+          <div className="lotus-keys" role="group" aria-label={mr ? 'खटल्याची पायरी निवडा' : 'Let it walk'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>
             ))}

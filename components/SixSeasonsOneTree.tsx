@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['Vasanta', 'Spring · Caitra, Vaiśākha', 'Everything blossoms, and noses run. The old rule: light, dry, a little bitter. Neem leaves on Guḍhī Pāḍvā fit in well.'],
-    mr: ['वसंत', 'चैत्र, वैशाख', 'सगळे फुलते, आणि नाकही वाहते. जुना नियम: हलके, कोरडे, थोडे कडू. गुढीपाडव्याचा कडुनिंब इथे नेमका बसतो.'] },
+    mr: ['वसंत', 'चैत्र, वैशाख', 'सगळे फुलते, आणि नाकही वाहते. जुना नियम: हलके, कोरडे, थोडे कडू. गुढीपाडव्याला कडुनिंब खातात, ते या नियमाला धरूनच आहे.'] },
   { en: ['Grīṣma', 'Summer · Jyeṣṭha, Āṣāḍha', 'The sun takes away strength. Sweet, cool, liquid things, little exercise, and even a midday nap is allowed.'],
     mr: ['ग्रीष्म', 'ज्येष्ठ, आषाढ', 'सूर्य ताकद ओढून घेतो. गोड, गार, पातळ खा, व्यायाम कमी, आणि दुपारची झोपही चालते.'] },
   { en: ['Varṣā', 'Rains · Śrāvaṇa, Bhādrapada', 'Digestion is at its weakest. Boiled water, old grain, sour and warm food. And many fasting days, as it happens.'],

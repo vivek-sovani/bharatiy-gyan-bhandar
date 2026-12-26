@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['Ayodhyā', 'A crown for tomorrow. Exile today.', 'He goes calmly. Sītā: “I’m coming along.” Lakṣmaṇa: “So am I.”'],
-    mr: ['अयोध्या', 'उद्या राज्याभिषेक. आज वनवास.', 'तो शांतपणे निघतो. सीता म्हणते, ‘मीही येते.’ लक्ष्मण म्हणतो, ‘मीही.’'] },
+    mr: ['अयोध्या', 'उद्या राज्याभिषेक. आज वनवास.', 'राम शांतपणे निघतो. सीता म्हणते, ‘मीही येते.’ लक्ष्मण म्हणतो, ‘मीही.’'] },
   { en: ['Citrakūṭa', 'Two sandals', 'Bharata doesn’t want a stolen throne. He puts Rāma’s sandals on it and waits.'],
     mr: ['चित्रकूट', 'दोन पादुका', 'भरताला असे राज्य नको असते. तो सिंहासनावर रामाच्या पादुका ठेवतो आणि वाट पाहतो.'] },
   { en: ['Pañcavaṭī', 'A golden deer', 'Too beautiful to be true. Sītā is carried off.'],

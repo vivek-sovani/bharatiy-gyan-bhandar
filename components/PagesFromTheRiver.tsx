@@ -53,7 +53,7 @@ export default function PagesFromTheRiver() {
       </div>
       <figcaption>
         {mr
-          ? 'गाथेतल्या पाच सुरुवातीच्या ओळी. या चमत्काराचा एक सुंदर अर्थ सांगतात: अभंग लोकांना पाठच होते.'
+          ? 'गाथेतल्या पाच अभंगांच्या सुरुवातीच्या ओळी. या चमत्काराचा एक सुंदर अर्थ सांगतात: अभंग लोकांना पाठच होते.'
           : 'Five opening lines from the Gāthā. The best-known explanation of the miracle: people knew the songs by heart.'}
       </figcaption>
     </figure>

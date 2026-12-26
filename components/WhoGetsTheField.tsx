@@ -9,7 +9,7 @@ const ITEMS = [
   { en: ['Dāyabhāga', 'Only after father’s death', 'Bengal and Assam. As long as he lives, everything belongs to him. A widow without sons inherits.'],
     mr: ['दायभाग', 'वडिलांच्या मृत्यूनंतरच', 'बंगाल आणि आसाममधली पद्धत. वडील हयात असेपर्यंत सगळे त्यांचे. मुलगा नसलेल्या विधवेला वारसा मिळतो.'] },
   { en: ['1956', 'Daughters too, partly', 'The Hindu Succession Act gives them a share in what their father leaves. By birth the sons are still ahead.'],
-    mr: ['१९५६', 'मुलीही, थोड्या', 'हिंदू उत्तराधिकार कायद्याने वडिलांनी मागे ठेवलेल्या वाट्यात मुलींना हक्क दिला. जन्मसिद्ध हक्क मात्र अजून मुलांनाच.'] },
+    mr: ['१९५६', 'मुलींनाही थोडा वाटा', 'हिंदू उत्तराधिकार कायद्याने वडिलांनी मागे ठेवलेल्या वाट्यात मुलींना हक्क दिला. जन्मसिद्ध हक्क मात्र अजून मुलांनाच.'] },
   { en: ['2005', 'Equal, from birth', 'Daughters have the same share as sons, even if they’re married.'],
     mr: ['२००५', 'समान, जन्मापासून', 'मुलीला मुलाइतकाच वाटा, लग्न झाले असले तरी.'] },
 ];

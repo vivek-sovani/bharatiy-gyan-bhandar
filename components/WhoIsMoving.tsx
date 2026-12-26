@@ -11,7 +11,7 @@ const VIEWS = [
   { id: 'ground', en: ['From the ground', 'The stars are moving', 'Lie on the roof for an hour at night. The stars all drift westward together, exactly like those trees.'],
     mr: ['जमिनीवरून', 'तारे सरकताहेत', 'रात्री तासभर गच्चीवर पडून राहा. सगळे तारे एकदमच पश्चिमेकडे सरकतात. अगदी त्या झाडांसारखे!'] },
   { id: 'space', en: ['From outside', 'We are the boat', 'Seen from out here the stars stand still. The earth turns eastward and takes everyone along, and nobody feels a thing.'],
-    mr: ['बाहेरून', 'नाव म्हणजे आपणच!', 'इथून पाहिले, तर तारे जागचे हलत नाहीत. फिरते आहे ती पृथ्वी. ती आपल्याला पूर्वेकडे नेते आहे, आणि कोणाला पत्ताही नाही.'] },
+    mr: ['बाहेरून', 'नाव म्हणजे आपली पृथ्वीच!', 'इथून पाहिले, तर तारे जागचे हलत नाहीत. फिरते आहे ती पृथ्वी. ती आपल्याला पूर्वेकडे नेते आहे, आणि कोणाला पत्ताही नाही.'] },
 ];
 const STARS = [[18, 30], [52, 58], [84, 22], [118, 46], [150, 18], [182, 62], [214, 34], [240, 70], [36, 92], [100, 84], [164, 98]];
 const TREES = [0, 70, 140, 210, 280];

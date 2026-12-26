@@ -11,7 +11,7 @@ const ITEMS = [
   { en: ['M', 'Deep sleep', 'The lips close. No wish, no dream. Everything flows together into one.'],
     mr: ['म्', 'गाढ झोप', 'ओठ मिटतात. इच्छा नाही, स्वप्नही नाही. सगळे एकात मिसळून गेलेले.'] },
   { en: ['…', 'And then?', 'No sound any more. The text calls this only “the fourth”. It isn’t another state beside the three, but that in which all three come and go.'],
-    mr: ['…', 'आणि मग?', 'आता आवाजच नाही. ग्रंथ त्याला फक्त ‘चौथे’ म्हणतो. ही त्या तिन्हींसारखी आणखी एक अवस्था नाही. त्या तिन्ही अवस्था जिच्यात येतात आणि जातात, ती ही.'] },
+    mr: ['…', 'आणि मग?', 'आता आवाजच नाही. ग्रंथ त्याला फक्त ‘चौथे’ म्हणतो. ही त्या तिन्हींसारखी आणखी एक अवस्था नाही. त्या तिन्ही अवस्था ज्यात येतात आणि जातात, ते हे ‘चौथे’.'] },
 ];
 
 export default function MouthAndSilence() {

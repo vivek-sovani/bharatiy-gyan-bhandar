@@ -1351,7 +1351,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'AĀ 1, 5 · PB 5',
       citationDeva: 'ऐतरेय आरण्यक १, ५ · पंचविंश ब्राह्मण ५',
       summary: 'The “Great Vow”, held on the last day but one of a year-long sattra and usually linked with the winter solstice. In the Aitareya school it is explained in the Āraṇyaka rather than the Brāhmaṇa. The Sāmavedic Pañcaviṃśa describes its music, the hotṛ seated on a swing, and a mock contest between an ārya and a śūdra over a hide. Some accounts also include ritual abuse and sexual acts.',
-      summaryDeva: 'वर्षभर चालणाऱ्या सत्राच्या अखेरीस महाव्रत हा विधी होई. त्याचा संबंध बहुधा हिवाळ्यातल्या संक्रमणाशी जोडतात. ऐतरेय परंपरेत त्याचे वर्णन आरण्यकात आहे. पंचविंश ब्राह्मणात त्यातले संगीत, झोपाळ्यावर बसलेला होता पुरोहित आणि कातड्यासाठी आर्य व शूद्र यांची लुटुपुटीची झटापट यांचे वर्णन आहे.'
+      summaryDeva: 'वर्षभर चालणाऱ्या सत्राच्या अखेरीस महाव्रत हा विधी होई. त्याचा संबंध बहुधा हिवाळ्यातल्या संक्रमणाशी जोडतात. ऐतरेय परंपरेत त्याचे वर्णन आरण्यकात आहे. पंचविंश ब्राह्मणात त्यातले संगीत, झोपाळ्यावर बसलेला ‘होता’ नावाचा पुरोहित आणि कातड्यासाठी आर्य व शूद्र यांची लुटुपुटीची झटापट यांचे वर्णन आहे.'
     },
     {
       name: 'The Rājasūya consecration',
@@ -1474,7 +1474,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'GB Pūrva 3',
       citationDeva: 'गोपथ ब्राह्मण पूर्व ३',
       summary: 'The Gopatha’s argument for the Atharvaveda. The Brahman priest watches the whole sacrifice in silence and corrects the mistakes of the other three. The Gopatha says that he should therefore know the Atharvaveda, and it ranks that Veda and its priest above the rest.',
-      summaryDeva: 'चार पुरोहितांपैकी ब्रह्मा गप्प बसून सगळ्या यज्ञावर लक्ष ठेवतो आणि इतर तिघांच्या चुका सुधारतो. म्हणून त्याला अथर्ववेद यायलाच हवा, असे गोपथ सांगतो. यावरून तो अथर्ववेद सर्वांत श्रेष्ठ ठरवतो. ही त्या शाखेची स्वतःची बाजू आहे.'
+      summaryDeva: 'चार पुरोहितांपैकी ब्रह्मा गप्प बसून सगळ्या यज्ञावर लक्ष ठेवतो आणि इतर तिघांच्या चुका सुधारतो. म्हणून त्याला अथर्ववेद यायलाच हवा, असे गोपथ सांगतो. यावरून तो अथर्ववेद सर्वांत श्रेष्ठ ठरवतो. हे त्या वेदाच्या परंपरेचे स्वतःचे मत आहे.'
     },
     {
       name: 'On the syllable Aum',
@@ -1490,7 +1490,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'GB Pūrva 1.32–37',
       citationDeva: 'गोपथ ब्राह्मण पूर्व १.३२–३७',
       summary: 'Maitreya learns from Maudgalya what the Gāyatrī (Sāvitrī) verse means. Savitṛ and Sāvitrī are explained as pairs that belong together: mind and speech, fire and earth, wind and mid-air, sun and sky, and so on through twelve pairs.',
-      summaryDeva: 'गायत्री मंत्राचा अर्थ मैत्रेय हे मौद्गल्यांकडून शिकतात. सविता आणि सावित्री म्हणजे एकमेकांशिवाय नसणाऱ्या जोड्या आहेत, असे मौद्गल्य सांगतात. मन आणि वाणी, अग्नी आणि पृथ्वी, वारा आणि अंतरिक्ष, अशा बारा जोड्या ते सांगतात.'
+      summaryDeva: 'गायत्री मंत्राचा अर्थ मैत्रेय हे मौद्गल्यांकडून शिकतात. सविता आणि सावित्री म्हणजे एकमेकांशिवाय राहू न शकणाऱ्या जोड्या आहेत, असे मौद्गल्य सांगतात. मन आणि वाणी, अग्नी आणि पृथ्वी, वारा आणि अंतरिक्ष, अशा बारा जोड्या ते सांगतात.'
     },
     {
       name: 'The Soma rite from the Atharvan angle',
@@ -1652,7 +1652,7 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
   rig: [
     {
       name: 'The Mahāvrata in the forest',
-      nameDeva: 'अरण्यात वाचलेले महाव्रत',
+      nameDeva: 'अरण्यात अभ्यासायचे महाव्रत',
       citation: 'AĀ 1.1–5',
       citationDeva: 'ऐतरेय आरण्यक १.१–५',
       summary: 'The Mahāvrata, a public rite held near the close of the year-long sacrifice, is here explained for those who study it away from the village. The chants and acts of the rite are matched with speech, breath and the parts of the body.',

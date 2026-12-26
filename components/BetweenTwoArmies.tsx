@@ -7,7 +7,7 @@ const ITEMS = [
   { en: ['1. The bow slips', '“I will not fight”', 'Arjuna has the chariot driven between the armies, and there he sees them: uncles, teachers, cousins. His hands tremble. He sits down.'],
     mr: ['१. धनुष्य गळते', '‘मी लढणार नाही’', 'अर्जुन रथ दोन्ही सैन्यांच्या मध्ये नेतो, आणि त्याला दिसतात ते काका, गुरू, भाऊ. हात थरथरतात. तो खाली बसतो.'] },
   { en: ['2. “Teach me”', 'He asks', 'This is where it turns: “I am your pupil. Teach me” (2.7). Until then he only had arguments.'],
-    mr: ['२. ‘मला शिकवा’', 'तो विचारतो', 'इथे सगळे बदलते: ‘मी तुमचा शिष्य आहे. मला शिकवा’ (२.७). तोवर त्याच्याकडे फक्त युक्तिवाद होते.'] },
+    mr: ['२. ‘मला शिकवा’', 'तो विचारतो', 'इथे सगळे बदलते: ‘मी तुमचा शिष्य आहे. मला शिकवा’ (२.७). तोवर तो फक्त आपलीच बाजू मांडत होता.'] },
   { en: ['3. Three paths', 'Act, love, understand', 'For eighteen chapters Kṛṣṇa goes on answering. Work without clinging. Trust. Know who you are.'],
     mr: ['३. तीन वाटा', 'कर्म, प्रेम, ज्ञान', 'अठरा अध्याय श्रीकृष्ण उत्तरे देत राहतात. काम करा, पण फळात गुंतू नका. विश्वास ठेवा. आपण कोण, ते जाणा.'] },
   { en: ['4. “Now decide”', 'No order', '“Think it over fully, and then do as you wish” (18.63). After seven hundred verses, that is what he says.'],

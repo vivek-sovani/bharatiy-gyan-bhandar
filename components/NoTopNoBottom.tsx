@@ -7,13 +7,13 @@ const ITEMS = [
   { en: ['The quarrel', '“I am the greatest!” “No, I am!”', 'Brahmā and Viṣṇu quarrel. Suddenly a pillar of light stands between them.'],
     mr: ['भांडण', '‘मी मोठा!’ ‘नाही, मी!’', 'ब्रह्मा आणि विष्णू भांडतात. तेवढ्यात मध्ये उभा राहतो एक प्रकाशाचा स्तंभ.'] },
   { en: ['Up', 'Brahmā flies, as a goose', 'A thousand years, says the story. No top in sight.'],
-    mr: ['वर', 'ब्रह्मा हंस होऊन उडतो', 'हजार वर्षे, गोष्ट सांगते. वरचे टोक दिसतच नाही.'] },
+    mr: ['वर', 'ब्रह्मा हंस होऊन उडतो', 'तो हजार वर्षे उडत राहतो, असे गोष्टीत सांगितले आहे. वरचे टोक दिसतच नाही.'] },
   { en: ['Down', 'Viṣṇu digs, as a boar', 'Just as long. No bottom.'],
     mr: ['खाली', 'विष्णू वराह होऊन खणतो', 'तेवढाच काळ. खालचे टोकही नाही.'] },
   { en: ['Two answers', '“I’ve found nothing.” “I’ve seen the top!”', 'Viṣṇu is honest. Brahmā tells a lie. That, some versions say, is why he has hardly any temples.'],
     mr: ['दोन उत्तरे', '‘मला सापडले नाही.’ ‘मी टोक पाहिले!’', 'विष्णू खरे सांगतो. ब्रह्मा खोटे बोलतो. म्हणूनच त्याची मंदिरे इतकी कमी, असे काही ठिकाणी सांगतात.'] },
   { en: ['The night', 'Mahāśivarātri', 'One night awake, in memory of the light that couldn’t be measured.'],
-    mr: ['ती रात्र', 'महाशिवरात्र', 'न मोजता आलेल्या प्रकाशाची आठवण म्हणून एक रात्र जागे राहायचे.'] },
+    mr: ['ती रात्र', 'महाशिवरात्र', 'ज्याचा अंत लागला नाही त्या प्रकाशाची आठवण म्हणून एक रात्र जागे राहायचे.'] },
 ];
 
 export default function NoTopNoBottom() {

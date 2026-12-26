@@ -9,7 +9,7 @@ const ITEMS = [
   { en: ['2. Dull', 'Mūḍha', 'Heavy, sleepy, muddy. The water is still enough, but nothing is reflected.'],
     mr: ['२. सुस्त', 'मूढ', 'जड, झोपाळू, गढूळ. पाणी हलत नाही, पण काही दिसतही नाही.'] },
   { en: ['3. Now and then', 'Vikṣipta', 'For a moment it succeeds, then the wind returns. Here practice begins.'],
-    mr: ['३. मध्येच', 'विक्षिप्त', 'क्षणभर जमते, मग पुन्हा वारा. साधना इथून सुरू होते.'] },
+    mr: ['३. अधूनमधून स्थिर', 'विक्षिप्त', 'क्षणभर जमते, मग पुन्हा वारा. साधना इथून सुरू होते.'] },
   { en: ['4. On one point', 'Ekāgra', 'A single wave, always the same. The picture is clear.'],
     mr: ['४. एकाच ठिकाणी', 'एकाग्र', 'एकच लाट, सारखी. चित्र स्पष्ट दिसते.'] },
   { en: ['5. Still', 'Niruddha', 'No wave. “Then the seer rests in his own nature” (1.3).'],

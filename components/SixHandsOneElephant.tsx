@@ -15,7 +15,7 @@ const ITEMS = [
   { en: ['The belly', '“A wall!”', 'Big and warm.'],
     mr: ['पोट', '‘भिंत!’', 'मोठी आणि उबदार.'] },
   { en: ['Step back', 'An elephant', 'All were right, and all were wrong when they said “only”. That is anekānta: many sides.'],
-    mr: ['मागे या', 'हत्ती', 'सगळे बरोबर होते. चुकले ते ‘फक्त’ म्हणाले तेव्हा. हाच अनेकांत: एका गोष्टीला अनेक बाजू.'] },
+    mr: ['थोडे मागे सरा', 'हत्ती', 'सगळे बरोबर होते. चूक झाली ती ‘हत्ती म्हणजे फक्त एवढेच’ असे म्हणण्यात. हाच अनेकांत: एका गोष्टीला अनेक बाजू.'] },
 ];
 
 export default function SixHandsOneElephant() {
