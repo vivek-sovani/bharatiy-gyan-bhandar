@@ -56,7 +56,7 @@ export default function CircleFromSquare() {
       </div>
       <figcaption>
         {mr
-          ? 'बौधायनाच्या कृतीप्रमाणे, प्रत्यक्ष मापाने काढलेले चित्र. फरक १.७ टक्के येतो.'
+          ? 'बौधायनांच्या कृतीप्रमाणे, प्रत्यक्ष मापाने काढलेले चित्र. फरक १.७ टक्के येतो.'
           : 'Drawn to scale, following Baudhāyana’s instructions. The circle comes out 1.7 per cent too large.'}
       </figcaption>
     </figure>

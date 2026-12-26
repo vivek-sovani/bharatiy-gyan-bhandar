@@ -1230,12 +1230,12 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "aryabhata",
     "title": "आर्यभट",
-    "epithet": "पृथ्वीला फिरवणारा"
+    "epithet": "पृथ्वी फिरते असे सांगणारे"
    },
    {
     "id": "brahmagupta",
     "title": "ब्रह्मगुप्त",
-    "epithet": "शून्याशी हिशेब करणारा"
+    "epithet": "शून्याचे नियम लिहिणारे"
    },
    {
     "id": "bhaskara",
@@ -1250,7 +1250,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "pingala",
     "title": "पिंगल",
-    "epithet": "चाली मोजणारा"
+    "epithet": "चाली मोजणारे"
    }
   ],
   "subhashita": [

@@ -90,7 +90,7 @@ export default function CloudRoute() {
       </div>
       <figcaption>
         {mr
-          ? 'मेघदूतातले काही मोजके थांबे, साधारण जागी दाखवलेले. नद्या ढोबळ रेघांनी काढल्या आहेत. काही ठिकाणे नेमकी कोणती, यावर मतभेद आहेत. मल्लिनाथाच्या मते रामगिरी म्हणजे चित्रकूट.'
+          ? 'मेघदूतातले काही मोजके थांबे, साधारण जागी दाखवलेले. नद्या ढोबळ रेघांनी काढल्या आहेत. काही ठिकाणे नेमकी कोणती, यावर मतभेद आहेत. मल्लिनाथांच्या मते रामगिरी म्हणजे चित्रकूट.'
           : 'A few stops from the Meghadūta, at roughly their real positions, with rivers sketched in. Some identifications are disputed: the commentator Mallinātha took Rāmagiri to be Citrakūṭa.'}
       </figcaption>
     </figure>

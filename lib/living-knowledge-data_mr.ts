@@ -380,7 +380,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'charaka-medicine',
     n: 25,
-    name: 'चरकाचे वैद्यक',
+    name: 'चरकांचे वैद्यक',
     deva: 'चरक',
     seal: 'च',
     domain: 'medicine',
@@ -738,7 +738,7 @@ export const LIVING_KNOWLEDGE: Gift[] = [
   {
     id: 'panini-grammar',
     n: 54,
-    name: 'पाणिनीची अष्टाध्यायी',
+    name: 'पाणिनींची अष्टाध्यायी',
     deva: 'अष्टाध्यायी',
     seal: 'पा',
     domain: 'language',

@@ -9,9 +9,9 @@ const ITEMS = [
   { en: ['2. “Teach me”', 'He asks', 'This is where it turns: “I am your pupil. Teach me” (2.7). Until then he only had arguments.'],
     mr: ['२. ‘मला शिकवा’', 'तो विचारतो', 'इथे सगळे बदलते: ‘मी तुमचा शिष्य आहे. मला शिकवा’ (२.७). तोवर त्याच्याकडे फक्त युक्तिवाद होते.'] },
   { en: ['3. Three paths', 'Act, love, understand', 'For eighteen chapters Kṛṣṇa goes on answering. Work without clinging. Trust. Know who you are.'],
-    mr: ['३. तीन वाटा', 'कर्म, प्रेम, ज्ञान', 'अठरा अध्याय कृष्ण उत्तरे देत राहतात. काम करा, पण फळात गुंतू नका. विश्वास ठेवा. आपण कोण, ते जाणा.'] },
+    mr: ['३. तीन वाटा', 'कर्म, प्रेम, ज्ञान', 'अठरा अध्याय कृष्ण उत्तरे देत राहतो. काम करा, पण फळात गुंतू नका. विश्वास ठेवा. आपण कोण, ते जाणा.'] },
   { en: ['4. “Now decide”', 'No order', '“Think it over fully, and then do as you wish” (18.63). After seven hundred verses, that is what he says.'],
-    mr: ['४. ‘आता तू ठरव’', 'हुकूम नाही', '‘याचा पूर्ण विचार कर, आणि मग तुला वाटेल तसे कर’ (१८.६३). सातशे श्लोकांनंतर ते असे म्हणतात!'] },
+    mr: ['४. ‘आता तू ठरव’', 'हुकूम नाही', '‘याचा पूर्ण विचार कर, आणि मग तुला वाटेल तसे कर’ (१८.६३). सातशे श्लोकांनंतर तो असे म्हणतो!'] },
   { en: ['5. He gets up', '“My doubt is gone”', 'Arjuna picks up the bow. Whether the war was right, the Mahābhārata goes on asking to the very end.'],
     mr: ['५. तो उठतो', '‘माझा संशय गेला’', 'अर्जुन धनुष्य उचलतो. युद्ध योग्य होते का, हा प्रश्न मात्र महाभारतात शेवटपर्यंत येत राहतो.'] },
 ];

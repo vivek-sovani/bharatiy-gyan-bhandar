@@ -217,7 +217,7 @@ const VEDAS_MR: Veda[] = [
     deva: 'ऋग्वेद',
     epithet: 'स्तुतीचा वेद',
     meta: ['१,०२८ सूक्ते', '१० मंडळे', '१०,५५२ ऋचा'],
-    summary: 'हा भारतातील सर्वांत जुना उपलब्ध ग्रंथ आहे. देवतांची स्तुती करणारी ही सूक्ते पिढ्यान्‌पिढ्या तोंडपाठ करून अचूक जपली गेली. याची भाषा पाणिनीच्या संस्कृतपेक्षा जुनी आहे. अग्नी, उषा, पाणी आणि रथ यांची वर्णने त्यात वारंवार येतात.',
+    summary: 'हा भारतातील सर्वांत जुना उपलब्ध ग्रंथ आहे. देवतांची स्तुती करणारी ही सूक्ते पिढ्यान्‌पिढ्या तोंडपाठ करून अचूक जपली गेली. याची भाषा पाणिनींच्या संस्कृतपेक्षा जुनी आहे. अग्नी, उषा, पाणी आणि रथ यांची वर्णने त्यात वारंवार येतात.',
     opening: { deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥', trans: 'मी अग्नीची स्तुती करतो. तो यज्ञाचा पुरोहित आहे, देव आहे आणि ऋत्विज आहे. तोच देवांना बोलावतो आणि उत्तम धन देतो.', cite: 'ऋग्वेद · १.१.१' },
     priests: 'होता (मंत्र पठण करणारा)',
     strataDetails: {
@@ -927,7 +927,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'SV Gāna Tradition',
       citationDeva: 'सामवेद गान परंपरा',
       summary: 'A grand melody sung in the great Soma rites and linked in the Brāhmaṇas with the sky. In the Bhagavad Gita (10.35) Krishna says: “Of sāmans I am the Bṛhat-sāman.” The verse below is Gita 10.22, where he calls himself the Sāmaveda among the Vedas.',
-      summaryDeva: 'मोठ्या सोमयज्ञात हे साम गातात. ब्राह्मण ग्रंथ त्याचे नाते आकाशाशी जोडतात. ‘सामांमध्ये मी बृहत्साम आहे,’ असे श्रीकृष्ण गीतेत (१०.३५) म्हणतात. खालचा श्लोक मात्र गीता १०.२२ आहे.',
+      summaryDeva: 'मोठ्या सोमयज्ञात हे साम गातात. ब्राह्मण ग्रंथ त्याचे नाते आकाशाशी जोडतात. ‘सामांमध्ये मी बृहत्साम आहे,’ असे श्रीकृष्ण गीतेत (१०.३५) म्हणतो. खालचा श्लोक मात्र गीता १०.२२ आहे.',
       verse: {
         deva: 'वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।\nइन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥',
         trans: 'vedānāṃ sāmavedo\'smi devānāmasmi vāsavaḥ |\nindriyāṇāṃ manaścāsmi bhūtānāmasmi cetanā ||',
@@ -1448,7 +1448,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'JB 1.42–44',
       citationDeva: 'जैमिनीय ब्राह्मण १.४२–४४',
       summary: 'Bhṛgu, proud of his learning, is sent by his father Varuṇa to see the other world. He sees people cutting up and eating other people, some of whom scream while others are silent. Varuṇa explains that these are the trees, animals and grains that people consumed here without the proper offering. It is one of the early Indic stories in which a deed returns to the doer.',
-      summaryDeva: 'भृगूला आपल्या ज्ञानाचा गर्व झाला होता. वडील वरुण यांनी त्याला परलोक पाहायला पाठवले. तिथे माणसे माणसांना कापून खाताना त्याने पाहिली. वरुण म्हणाले, ‘इथे ज्यांनी योग्य आहुती न देता झाडे तोडली, प्राणी आणि धान्य खाल्ले, त्यांना तिथे तीच झाडे, तेच प्राणी आणि तेच धान्य माणसांच्या रूपात खातात.’ कर्माचे फळ सांगणाऱ्या जुन्या कथांपैकी ही एक आहे.'
+      summaryDeva: 'भृगूला आपल्या ज्ञानाचा गर्व झाला होता. त्याच्या वडिलांनी, म्हणजे वरुणाने, त्याला परलोक पाहायला पाठवले. तिथे माणसे माणसांना कापून खाताना त्याने पाहिली. वरुण म्हणाला, ‘इथे ज्यांनी योग्य आहुती न देता झाडे तोडली, प्राणी आणि धान्य खाल्ले, त्यांना तिथे तीच झाडे, तेच प्राणी आणि तेच धान्य माणसांच्या रूपात खातात.’ कर्माचे फळ सांगणाऱ्या जुन्या कथांपैकी ही एक आहे.'
     },
     {
       name: 'The long sacrificial sessions (sattras)',
@@ -1490,7 +1490,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'GB Pūrva 1.32–37',
       citationDeva: 'गोपथ ब्राह्मण पूर्व १.३२–३७',
       summary: 'Maitreya learns from Maudgalya what the Gāyatrī (Sāvitrī) verse means. Savitṛ and Sāvitrī are explained as pairs that belong together: mind and speech, fire and earth, wind and mid-air, sun and sky, and so on through twelve pairs.',
-      summaryDeva: 'गायत्री मंत्राचा अर्थ मैत्रेय हा मौद्गल्याकडून शिकतो. सविता आणि सावित्री म्हणजे एकमेकांशिवाय नसणाऱ्या जोड्या आहेत, असे मौद्गल्य सांगतो. मन आणि वाणी, अग्नी आणि पृथ्वी, वारा आणि अंतरिक्ष, अशा बारा जोड्या तो सांगतो.'
+      summaryDeva: 'गायत्री मंत्राचा अर्थ मैत्रेय हे मौद्गल्यांकडून शिकतात. सविता आणि सावित्री म्हणजे एकमेकांशिवाय नसणाऱ्या जोड्या आहेत, असे मौद्गल्य सांगतात. मन आणि वाणी, अग्नी आणि पृथ्वी, वारा आणि अंतरिक्ष, अशा बारा जोड्या ते सांगतात.'
     },
     {
       name: 'The Soma rite from the Atharvan angle',
@@ -1939,7 +1939,7 @@ const UPANISHADS_DATA: Record<string, Shakha[]> = {
       region: 'Pan-Indian',
       regionDeva: 'संपूर्ण भारतात',
       desc: 'Long and full of stories. Uddālaka teaches his son Śvetaketu (the mahāvākya tat tvam asi, “you are that”) with a banyan seed and with salt in water. It also has the meditation on Aum as udgītha, and Sanatkumāra’s teaching to Nārada that bhūman, the vast, is the highest. It is quoted very often in Vedānta.',
-      descDeva: 'हे मोठे उपनिषद कथांनी भरलेले आहे. उद्दालक आपल्या मुलाला, श्वेतकेतूला, वडाचे बी आणि पाण्यातले मीठ दाखवून ‘तत्त्वमसि’ (ते तूच आहेस) हे समजावतात. ‘जे अमर्याद आहे त्यातच सुख आहे,’ ही सनत्कुमारांनी नारदाला दिलेली शिकवणही यातच आहे.'
+      descDeva: 'हे मोठे उपनिषद कथांनी भरलेले आहे. उद्दालक आपल्या मुलाला, श्वेतकेतूला, वडाचे बी आणि पाण्यातले मीठ दाखवून ‘तत्त्वमसि’ (ते तूच आहेस) हे समजावतात. ‘जे अमर्याद आहे त्यातच सुख आहे,’ ही सनत्कुमारांनी नारदांना दिलेली शिकवणही यातच आहे.'
     },
     {
       name: 'Kena Upaniṣad',

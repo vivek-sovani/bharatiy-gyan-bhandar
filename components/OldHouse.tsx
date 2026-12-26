@@ -15,7 +15,7 @@ const ITEMS = [
   { add: 'M122 146H146V178H122ZM226 160A16 16 0 1 0 226.1 160M226 160V192M210 176H242M196 192H250M30 178L44 140M24 192L36 174L42 192Z', en: ['Gandhi', 'He picks up the broom', 'He cleans the latrine himself and sits down in the courtyard with a spinning wheel. Whoever wants to change the house begins with their own hands.'],
     mr: ['गांधी', 'झाडू हातात घेतात', 'संडास स्वतः साफ करतात, आणि अंगणात चरखा घेऊन बसतात. घर बदलायचे, तर सुरुवात स्वतःच्या हातांपासून.'] },
   { add: 'M40 192H228V206H40ZM64 192V206M94 192V206M124 192V206M154 192V206M184 192V206M212 192V206', en: ['Ambedkar', 'He asks who was never let in', 'What use is a coat of paint if the foundation is unequal? He lays a new one: the Constitution. In the end he moves out, to the Buddha.'],
-    mr: ['आंबेडकर', 'विचारतात: आत कोणाला येऊ दिले नाही?', 'पायाच असमान असेल, तर रंग लावून काय उपयोग? ते नवा पाया घालतात: संविधान. आणि शेवटी हे घर सोडून बुद्धाकडे जातात.'] },
+    mr: ['आंबेडकर', 'विचारतात: आत कोणाला येऊ दिले नाही?', 'पायाच असमान असेल, तर रंग लावून काय उपयोग? ते नवा पाया घालतात: संविधान. आणि शेवटी हे घर सोडून बुद्धांकडे जातात.'] },
   { add: 'M232 44A14 14 0 1 0 232.1 44M232 20V12M260 58H268M212 38L206 32M252 38L258 32M224 192L240 176M240 150A6 6 0 1 0 240.1 150M240 162V178L250 192M230 170H250', en: ['Krishnamurti', 'He walks outside', 'Leave the house, he says, this one and every other. Look at the sky without asking what it is called.'],
     mr: ['कृष्णमूर्ती', 'बाहेर पडतात', 'घर सोडा, हेही आणि दुसरे कोणतेही, असे ते म्हणतात. आकाशाकडे पाहा, पण त्याचे नाव विचारू नका.'] },
 ];

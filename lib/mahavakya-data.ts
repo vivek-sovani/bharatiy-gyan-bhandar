@@ -143,7 +143,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "You have a claim on the work alone, and never on its fruits. Do not work only for the sake of the fruit, and do not grow fond of doing nothing either.",
     explanationEn: "Kṛṣṇa says this to Arjuna, who has seen his own people on the other side and put down his bow. He does not know what to do. The teaching on karma-yoga begins around here.",
     meaningMr: "तुझा अधिकार काम करण्यावर आहे, त्याच्या फळावर कधीच नाही. फळ मिळावे एवढ्याचसाठी काम करू नकोस, आणि काम न करण्याचीही ओढ लागू देऊ नकोस.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. समोर आपलीच माणसे पाहून अर्जुनाने धनुष्य खाली ठेवले आहे, आणि काय करावे ते त्याला कळत नाही. कर्मयोगाची शिकवण इथून सुरू होते.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. समोर आपलीच माणसे पाहून अर्जुनाने धनुष्य खाली ठेवले आहे, आणि काय करावे ते त्याला कळत नाही. कर्मयोगाची शिकवण इथून सुरू होते.",
     page: "do-the-work",
   },
   {
@@ -155,7 +155,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Arjuna, whenever dharma grows weak and wrong rises up, I bring myself into the world.",
     explanationEn: "Kṛṣṇa says this to Arjuna. The word “Bhārata” here does not address the country. He calls Arjuna by that name because Arjuna is a descendant of Bharata.",
     meaningMr: "अर्जुना, जेव्हा जेव्हा धर्म क्षीण होतो आणि अधर्म वाढतो, तेव्हा तेव्हा मी स्वतः जन्म घेतो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. ‘भारत’ हा शब्द इथे देशाला उद्देशून नाही. भरताच्या वंशातला म्हणून ते अर्जुनाला ‘भारत’ अशी हाक मारतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. ‘भारत’ हा शब्द इथे देशाला उद्देशून नाही. भरताच्या वंशातला म्हणून तो अर्जुनाला ‘भारत’ अशी हाक मारतो.",
     page: "whenever-dharma-fades",
   },
   {
@@ -167,7 +167,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Set aside all dharmas and come to me alone for shelter. I will free you from all wrongs. Do not grieve.",
     explanationEn: "Kṛṣṇa says this to Arjuna near the very end of the Gītā. Just before it he says, “I have told you everything. Think it over fully, and then do as you wish.” Then he tells Arjuna that he is dear to him, and says this.",
     meaningMr: "सगळे धर्म बाजूला ठेव आणि एका मलाच शरण ये. मी तुला सगळ्या पापांतून सोडवीन. दुःख करू नकोस.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला गीतेच्या अगदी शेवटी सांगतात. त्याआधी ते म्हणतात, ‘मी सगळे सांगितले. आता नीट विचार कर, आणि तुला वाटेल तसे कर.’ मग तू मला प्रिय आहेस, असे म्हणून ते हे सांगतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला गीतेच्या अगदी शेवटी सांगतो. त्याआधी तो म्हणतो, ‘मी सगळे सांगितले. आता नीट विचार कर, आणि तुला वाटेल तसे कर.’ मग तू मला प्रिय आहेस, असे म्हणून तो हे सांगतो.",
     page: "take-refuge",
   },
   {
@@ -179,7 +179,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Weapons do not cut the self and fire does not burn it. Water does not wet it and wind does not dry it.",
     explanationEn: "Kṛṣṇa says this to Arjuna, who is crushed by the thought that Bhīṣma, Droṇa, and his own relatives will die. The famous example of the self changing bodies, as a person puts off worn clothes and takes new ones, is in the verse just before.",
     meaningMr: "आत्म्याला शस्त्रे तोडू शकत नाहीत आणि आग जाळू शकत नाही. पाणी त्याला भिजवत नाही आणि वारा सुकवत नाही.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. भीष्म, द्रोण आणि आपले नातेवाईक मरतील, या विचाराने अर्जुन खचला आहे. जुने कपडे टाकून नवे घालावेत तसा आत्मा शरीर बदलतो, हे प्रसिद्ध उदाहरण याच्या आधीच्याच श्लोकात आहे.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. भीष्म, द्रोण आणि आपले नातेवाईक मरतील, या विचाराने अर्जुन खचला आहे. जुने कपडे टाकून नवे घालावेत तसा आत्मा शरीर बदलतो, हे प्रसिद्ध उदाहरण याच्या आधीच्याच श्लोकात आहे.",
     page: "what-cannot-be-cut",
   },
   {
@@ -191,7 +191,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Lift yourself up by yourself, and do not let yourself sink. For you are your own friend, and you are your own enemy.",
     explanationEn: "Kṛṣṇa says this to Arjuna in the sixth chapter, which teaches how to meditate and how to steady the mind.",
     meaningMr: "माणसाने स्वतःच स्वतःला वर काढावे, स्वतःला खचू देऊ नये. कारण आपणच आपले मित्र असतो आणि आपणच आपले शत्रू असतो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सहाव्या अध्यायात सांगतात. या अध्यायात ध्यान कसे करावे आणि मन कसे आवरावे, याची शिकवण आहे.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सहाव्या अध्यायात सांगतो. या अध्यायात ध्यान कसे करावे आणि मन कसे आवरावे, याची शिकवण आहे.",
     page: "lift-yourself",
   },
   {
@@ -203,7 +203,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "A person puts aside worn-out clothes and takes other, new ones. In the same way the self that lives in the body leaves worn-out bodies and goes on to new ones.",
     explanationEn: "Kṛṣṇa says this to Arjuna just before the war. Arjuna sees Bhīṣma and Droṇa standing on the other side, and the thought of their death breaks his spirit. Kṛṣṇa tells him that the self does not end when the body does.",
     meaningMr: "माणूस जुने, झिजलेले कपडे टाकून नवे कपडे घालतो. त्याचप्रमाणे शरीरात राहणारा आत्मा झिजलेले शरीर सोडून दुसऱ्या नव्या शरीरात जातो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. युद्ध सुरू होण्याआधी भीष्म आणि द्रोण समोर उभे दिसतात, आणि त्यांच्या मरणाच्या विचाराने अर्जुन खचून जातो. तेव्हा शरीर संपले तरी आत्मा संपत नाही, हे श्रीकृष्ण त्याला समजावतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. युद्ध सुरू होण्याआधी भीष्म आणि द्रोण समोर उभे दिसतात, आणि त्यांच्या मरणाच्या विचाराने अर्जुन खचून जातो. तेव्हा शरीर संपले तरी आत्मा संपत नाही, हे श्रीकृष्ण त्याला समजावतो.",
     page: "worn-out-clothes",
   },
   {
@@ -215,7 +215,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Arjuna, stay settled in yoga, let go of clinging, and do your work. Keep an even mind whether it succeeds or fails. This evenness is called yoga.",
     explanationEn: "Kṛṣṇa says this to Arjuna. The famous verse “your claim is to the work, not to its fruits” comes just before it. Here he explains what the mind should be like while the work is being done.",
     meaningMr: "अर्जुना, योगात स्थिर राहून आणि फळाची ओढ सोडून आपली कामे कर. काम साधले किंवा फसले तरी मनाचा तोल सारखा ठेव. या समतोलालाच योग म्हणतात.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. ‘तुझा अधिकार कर्मावर आहे, फळावर नाही’ हा प्रसिद्ध श्लोक याच्या लगेच आधी येतो. मग काम करताना मन कसे असावे, ते इथे सांगितले आहे.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. ‘तुझा अधिकार कर्मावर आहे, फळावर नाही’ हा प्रसिद्ध श्लोक याच्या लगेच आधी येतो. मग काम करताना मन कसे असावे, ते इथे सांगितले आहे.",
     page: "steady-in-gain-and-loss",
   },
   {
@@ -227,7 +227,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "It is better to follow your own dharma with flaws than to follow another’s dharma well. Even death in your own dharma is better, while another’s dharma brings fear.",
     explanationEn: "Kṛṣṇa says this to Arjuna, who had thought of leaving the war and living on alms. Here “dharma” means the duty that falls to a person. For Arjuna it means the duty of a warrior.",
     meaningMr: "दुसऱ्याचा धर्म उत्तम रीतीने पाळण्यापेक्षा स्वतःचा धर्म उणीव ठेवून पाळलेलाही बरा. स्वतःच्या धर्मात मरण आले तरी ते चांगले, पण दुसऱ्याचा धर्म भीती निर्माण करणारा आहे.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. युद्ध सोडून भिक्षा मागून जगावे, असे अर्जुनाला वाटत होते. इथे ‘धर्म’ म्हणजे आपल्या वाट्याला आलेले कर्तव्य. अर्जुनासाठी ते क्षत्रियाचे कर्तव्य आहे.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. युद्ध सोडून भिक्षा मागून जगावे, असे अर्जुनाला वाटत होते. इथे ‘धर्म’ म्हणजे आपल्या वाट्याला आलेले कर्तव्य. अर्जुनासाठी ते क्षत्रियाचे कर्तव्य आहे.",
     page: "your-own-dharma",
   },
   {
@@ -239,7 +239,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "One who hates no living being, who is friendly and kind, who is free of “mine” and “me”, who stays the same in pain and pleasure, and who forgives: such a devotee is dear to me.",
     explanationEn: "Kṛṣṇa says this to Arjuna in the twelfth chapter, on devotion. It opens his description of the devotee he loves. The words “is dear to me” come in the next verse.",
     meaningMr: "जो कोणत्याही जीवाचा द्वेष करत नाही, सगळ्यांशी मैत्रीने आणि दयेने वागतो, ज्याला ‘माझे माझे’ आणि ‘मी मी’ नसते, जो सुखात आणि दुःखात सारखा राहतो आणि क्षमा करतो, असा भक्त मला आवडतो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला बाराव्या अध्यायात, म्हणजे भक्तियोगात सांगतात. देवाला कोणता भक्त आवडतो, याचे वर्णन इथे सुरू होते. ‘तो मला प्रिय आहे’ हे शब्द पुढच्या श्लोकात येतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला बाराव्या अध्यायात, म्हणजे भक्तियोगात सांगतो. देवाला कोणता भक्त आवडतो, याचे वर्णन इथे सुरू होते. ‘तो मला प्रिय आहे’ हे शब्द पुढच्या श्लोकात येतात.",
     page: "ill-will-towards-none",
   },
   {
@@ -251,7 +251,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "To those who stay joined to me always and worship me with love, I give the understanding by which they come to me.",
     explanationEn: "Kṛṣṇa says this to Arjuna in the tenth chapter. Just before it he speaks of devotees who delight in telling one another about him. In the next verse he says that he drives away the darkness within them with the lamp of knowledge.",
     meaningMr: "जे सतत माझ्याशी जोडलेले राहतात आणि प्रेमाने माझी भक्ती करतात, त्यांना मी अशी समज देतो, की तिच्या साहाय्याने ते माझ्यापर्यंत येतात.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला दहाव्या अध्यायात सांगतात. याच्या आधी ते अशा भक्तांविषयी बोलतात, जे एकमेकांना देवाच्या गोष्टी सांगण्यात रमतात. पुढच्या श्लोकात ते म्हणतात, की त्यांच्या मनातला अंधार मी ज्ञानाच्या दिव्याने दूर करतो.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला दहाव्या अध्यायात सांगतो. याच्या आधी तो अशा भक्तांविषयी बोलतो, जे एकमेकांना देवाच्या गोष्टी सांगण्यात रमतात. पुढच्या श्लोकात तो म्हणतो, की त्यांच्या मनातला अंधार मी ज्ञानाच्या दिव्याने दूर करतो.",
     page: "the-understanding-to-reach-me",
   },
   {
@@ -263,7 +263,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "He understood that joy is Brahman, because it is from joy that all these beings are born.",
     explanationEn: "This is the answer Bhṛgu found for himself. His father Varuṇa did not simply tell him, but kept sending him back to search. The passage goes on to say that beings live by joy once they are born, and enter into joy at the end.",
     meaningMr: "आनंद हेच ब्रह्म आहे, हे त्याला कळले. कारण हे सगळे जीव आनंदातूनच जन्माला येतात.",
-    explanationMr: "हे भृगूला स्वतः शोधून कळलेले उत्तर आहे. वडील वरुण यांनी त्याला थेट उत्तर न देता पुन्हा पुन्हा शोध घ्यायला लावले. ‘जन्मलेले जीव आनंदाने जगतात आणि शेवटी आनंदातच जातात,’ असे हे वाक्य पुढे सांगते.",
+    explanationMr: "हे भृगूला स्वतः शोधून कळलेले उत्तर आहे. पिता वरुणाने त्याला थेट उत्तर न देता पुन्हा पुन्हा शोध घ्यायला लावले. ‘जन्मलेले जीव आनंदाने जगतात आणि शेवटी आनंदातच जातात,’ असे हे वाक्य पुढे सांगते.",
     page: "born-from-joy",
   },
   {
@@ -443,7 +443,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "I have made this art of drama, which is full of many feelings, shows people in many states of life, and follows the ways of the world.",
     explanationEn: "In the story told by the Nāṭyaśāstra, these are the words of the god Brahmā. He is calming the demons, who were angered by the very first play. The sage Bharata tells the story to other sages.",
     meaningMr: "अनेक भावभावनांनी भरलेले, माणसाच्या वेगवेगळ्या अवस्था दाखवणारे आणि जगाच्या वागण्याचे अनुकरण करणारे असे हे नाट्य मी निर्माण केले आहे.",
-    explanationMr: "नाट्यशास्त्रातल्या कथेत हे शब्द ब्रह्मदेवांचे आहेत. पहिल्याच नाटकाने चिडलेल्या दैत्यांना ते समजावत आहेत. भरतमुनी ही कथा ऋषींना सांगतात.",
+    explanationMr: "नाट्यशास्त्रातल्या कथेत हे शब्द ब्रह्मदेवाचे आहेत. पहिल्याच नाटकाने चिडलेल्या दैत्यांना तो समजावत आहे. भरतमुनी ही कथा ऋषींना सांगतात.",
     page: "the-world-on-a-stage",
   },
   {
@@ -467,7 +467,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Those who have trust, who give themselves to learning, and who have their senses in hand gain knowledge. Once they have it, they soon come to the deepest peace.",
     explanationEn: "Kṛṣṇa says this to Arjuna on the field of Kurukṣetra. A few verses earlier he has told him to go humbly to people who know, to ask them questions, and to learn by serving them.",
     meaningMr: "ज्याच्या मनात श्रद्धा आहे, जो शिकण्यात मन लावतो आणि ज्याचा आपल्या इंद्रियांवर ताबा आहे, त्याला ज्ञान मिळते. ज्ञान मिळाल्यावर त्याला लवकरच मोठी शांती लाभते.",
-    explanationMr: "कुरुक्षेत्रावर श्रीकृष्ण हे अर्जुनाला सांगतात. याच्या थोडे आधी त्यांनी सांगितले आहे, की ज्ञानी माणसांकडे नम्रपणे जा, त्यांना प्रश्न विचारा आणि त्यांची सेवा करून शिका.",
+    explanationMr: "कुरुक्षेत्रावर श्रीकृष्ण हे अर्जुनाला सांगतो. याच्या थोडे आधी त्याने सांगितले आहे, की ज्ञानी माणसांकडे नम्रपणे जा, त्यांना प्रश्न विचारा आणि त्यांची सेवा करून शिका.",
     page: "trust-and-keep-learning",
   },
   {
@@ -527,7 +527,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Arise, awake, go to those who know, and understand. This path is as sharp as the edge of a razor. The wise say it is hard to cross.",
     explanationEn: "In the Kaṭha Upaniṣad, Yama is teaching Naciketas about the self, and this verse comes in the middle of that teaching. Its verbs are addressed to many people and not to one, so the call is to everyone who hears it.",
     meaningMr: "उठा, जागे व्हा, जाणत्या माणसांकडे जा आणि समजून घ्या. ही वाट वस्तऱ्याच्या धारेसारखी तीक्ष्ण आहे. ती पार करणे कठीण आहे, असे ज्ञानी सांगतात.",
-    explanationMr: "कठ उपनिषदात यम नचिकेत्याला आत्म्याविषयी सांगत आहेत. त्या उपदेशातच हा मंत्र येतो. इथली क्रियापदे एकासाठी नाहीत, अनेकांसाठी आहेत, म्हणून ही हाक ऐकणाऱ्या सगळ्यांना आहे.",
+    explanationMr: "कठ उपनिषदात यम नचिकेत्याला आत्म्याविषयी सांगत आहे. त्या उपदेशातच हा मंत्र येतो. इथली क्रियापदे एकासाठी नाहीत, अनेकांसाठी आहेत, म्हणून ही हाक ऐकणाऱ्या सगळ्यांना आहे.",
     page: "arise-and-awake",
   },
   {
@@ -539,7 +539,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "Whatever a respected person does, others do too. Whatever that person treats as right, people follow.",
     explanationEn: "Kṛṣṇa says this to Arjuna on the field of Kurukṣetra. Arjuna wants to walk away from his work, and Kṛṣṇa reminds him that others will look at him and do the same.",
     meaningMr: "ज्याला लोक मोठे मानतात तो जसा वागतो, तसेच बाकीचेही वागतात. तो जे योग्य म्हणून ठरवतो, त्याच्यामागे लोक जातात.",
-    explanationMr: "कुरुक्षेत्रावर श्रीकृष्ण अर्जुनाला हे सांगतात. आपले काम सोडून द्यावे, असे अर्जुनाला वाटत होते. तुझ्याकडे पाहून इतरही तसेच करतील, याची आठवण श्रीकृष्ण त्याला करून देतात.",
+    explanationMr: "कुरुक्षेत्रावर श्रीकृष्ण अर्जुनाला हे सांगतो. आपले काम सोडून द्यावे, असे अर्जुनाला वाटत होते. तुझ्याकडे पाहून इतरही तसेच करतील, याची आठवण श्रीकृष्ण त्याला करून देतो.",
     page: "people-do-what-they-see",
   },
   {
@@ -575,7 +575,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "I become the fire called Vaiśvānara and live in the bodies of all that breathe. Together with prāṇa and apāna, I digest the four kinds of food.",
     explanationEn: "Kṛṣṇa says this to Arjuna. In the two verses before it he says that he is the light of the sun, the strength that holds up the earth, and the sap in the plants. Then he turns from the world outside to our own bodies.",
     meaningMr: "मी वैश्वानर नावाचा अग्नी होऊन सगळ्या प्राण्यांच्या शरीरात राहतो. प्राण आणि अपान यांच्या सोबतीने मी चार प्रकारचे अन्न पचवतो.",
-    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतात. याच्या आधीच्या दोन श्लोकांत ते म्हणतात की सूर्याचे तेज, पृथ्वीचा आधार आणि वनस्पतींचा रस हेही मीच आहे. बाहेरच्या जगाविषयी सांगून झाल्यावर ते या श्लोकात आपल्या शरीराकडे वळतात.",
+    explanationMr: "हे श्रीकृष्ण अर्जुनाला सांगतो. याच्या आधीच्या दोन श्लोकांत तो म्हणतो की सूर्याचे तेज, पृथ्वीचा आधार आणि वनस्पतींचा रस हेही मीच आहे. बाहेरच्या जगाविषयी सांगून झाल्यावर तो या श्लोकात आपल्या शरीराकडे वळतो.",
     page: "the-fire-that-digests-food",
   },
   {
@@ -599,7 +599,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "One should not speak ill of food, and that is a vow. One should not push food away, and that too is a vow.",
     explanationEn: "These two sentences are in the Bhṛguvallī of the Taittirīya Upaniṣad. Varuṇa has taught his son Bhṛgu how to search for Brahman. The Upaniṣad then gives some simple vows for daily life, and these are the first two.",
     meaningMr: "अन्नाची निंदा करू नये, हे व्रत आहे. अन्न झिडकारू नये, हेही व्रत आहे.",
-    explanationMr: "ही दोन वाक्ये तैत्तिरीय उपनिषदाच्या भृगुवल्लीत येतात. वरुणांनी आपल्या मुलाला, भृगूला, ब्रह्म कसे शोधावे ते शिकवले. त्यानंतर उपनिषद रोज पाळायची काही साधी व्रते सांगते, आणि त्यांतली ही पहिली दोन आहेत.",
+    explanationMr: "ही दोन वाक्ये तैत्तिरीय उपनिषदाच्या भृगुवल्लीत येतात. वरुणाने आपल्या मुलाला, भृगूला, ब्रह्म कसे शोधावे ते शिकवले. त्यानंतर उपनिषद रोज पाळायची काही साधी व्रते सांगते, आणि त्यांतली ही पहिली दोन आहेत.",
     page: "do-not-speak-ill-of-food",
   },
   {

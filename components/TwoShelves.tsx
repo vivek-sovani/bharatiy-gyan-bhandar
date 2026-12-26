@@ -9,7 +9,7 @@ const ITEMS = [
   { x: 96, y: 28, en: ['Kaṭha Upaniṣad', 'Upper shelf: heard', 'A boy talks with Death. It reads like a story, but it belongs to the Veda, and so it stands up here.'],
     mr: ['कठोपनिषद', 'वरची फळी: ऐकलेले', 'एक मुलगा यमाशी बोलतो. वाटते गोष्टीसारखे, पण ते वेदाचा भाग आहे. म्हणून जागा वर.'] },
   { x: 96, y: 118, en: ['Manusmṛti', 'Lower shelf: remembered', 'A book of rules, linked with the name of Manu. Rules belong to their time. Later authors said other things, and people challenged it.'],
-    mr: ['मनुस्मृती', 'खालची फळी: आठवलेले', 'मनूच्या नावाने ओळखला जाणारा नियमांचा ग्रंथ. नियम त्या त्या काळाचे असतात. पुढच्या लेखकांनी वेगळे सांगितले, आणि लोकांनी त्याला विरोधही केला.'] },
+    mr: ['मनुस्मृती', 'खालची फळी: आठवलेले', 'मनूंच्या नावाने ओळखला जाणारा नियमांचा ग्रंथ. नियम त्या त्या काळाचे असतात. पुढच्या लेखकांनी वेगळे सांगितले, आणि लोकांनी त्याला विरोधही केला.'] },
   { x: 148, y: 118, en: ['Rāmāyaṇa', 'Lower shelf: remembered', 'Vālmīki’s poem was told anew in every language. Nobody minded: this shelf is meant for retelling.'],
     mr: ['रामायण', 'खालची फळी: आठवलेले', 'वाल्मीकींची ही कथा प्रत्येक भाषेत नव्याने सांगितली गेली. त्याला कोणाची हरकत नव्हती. ही फळी पुन्हा पुन्हा सांगण्यासाठीच आहे.'] },
   { x: 200, y: 64, en: ['Bhagavad-gītā', 'Lower shelf, but with one hand on the upper', 'It is part of the Mahābhārata, so it is smṛti. Yet each chapter calls itself an Upaniṣad, and people honour it like one.'],

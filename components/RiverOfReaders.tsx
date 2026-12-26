@@ -15,7 +15,7 @@ const ITEMS = [
   { en: ['17th–18th c.', 'Bhaṭṭoji Dīkṣita, Nāgeśa', 'Rearrange everything for students. Nāgeśa was from a Marathi family and taught in Varanasi.'],
     mr: ['१७वे–१८वे शतक', 'भट्टोजी दीक्षित, नागेश भट्ट', 'विद्यार्थ्यांसाठी सगळे नव्याने लावतात. नागेश भट्ट मराठी घराण्यातले, काशीत शिकवत.'] },
   { en: ['19th–20th c.', 'Franz Bopp, Saussure, Bloomfield', 'Europe’s linguists learn Sanskrit. Bloomfield calls Pāṇini’s grammar one of the greatest monuments of human intelligence.'],
-    mr: ['१९वे–२०वे शतक', 'बॉप, सोस्यूर, ब्लूमफील्ड', 'युरोपचे भाषाशास्त्रज्ञ संस्कृत शिकतात. ब्लूमफील्ड पाणिनीच्या व्याकरणाला मानवी बुद्धीच्या सर्वांत मोठ्या स्मारकांपैकी एक म्हणतात.'] },
+    mr: ['१९वे–२०वे शतक', 'बॉप, सोस्यूर, ब्लूमफील्ड', 'युरोपचे भाषाशास्त्रज्ञ संस्कृत शिकतात. ब्लूमफील्ड पाणिनींच्या व्याकरणाला मानवी बुद्धीच्या सर्वांत मोठ्या स्मारकांपैकी एक म्हणतात.'] },
 ];
 
 export default function RiverOfReaders() {

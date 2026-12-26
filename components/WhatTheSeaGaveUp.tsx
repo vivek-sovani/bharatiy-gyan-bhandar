@@ -5,13 +5,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['1. First of all', 'Poison', 'Nobody wants it. Śiva drinks it and keeps it in his throat.'],
-    mr: ['१. सर्वांत आधी', 'विष', 'ते कोणालाच नको असते. शिव ते पितात, आणि गळ्यातच धरून ठेवतात.'] },
+    mr: ['१. सर्वांत आधी', 'विष', 'ते कोणालाच नको असते. शिव ते पितो, आणि गळ्यातच धरून ठेवतो.'] },
   { en: ['2. Then', 'A cow, a horse, an elephant, a tree', 'Kāmadhenu, Uccaiḥśravas, Airāvata, Pārijāta. Everyone grabs something.'],
     mr: ['२. मग', 'गाय, घोडा, हत्ती, झाड', 'कामधेनू, उच्चैःश्रवा, ऐरावत, पारिजात. ज्याला जे हवे, ते तो उचलतो.'] },
   { en: ['3. And then', 'Lakṣmī', 'She looks round, and chooses for herself.'],
     mr: ['३. आणि मग', 'लक्ष्मी', 'ती सगळीकडे पाहते, आणि स्वतःच निवड करते.'] },
   { en: ['4. Last of all', 'Amṛta', 'Dhanvantari brings it. The quarrel begins at once.'],
-    mr: ['४. शेवटी', 'अमृत', 'धन्वंतरी ते घेऊन येतात. आणि लगेच भांडण सुरू!'] },
+    mr: ['४. शेवटी', 'अमृत', 'धन्वंतरी ते घेऊन येतो. आणि लगेच भांडण सुरू!'] },
   { en: ['And today?', 'Whoever churns gets poison first', 'That’s how people use the story: in every big undertaking the bitter comes before the good.'],
     mr: ['आणि आज?', 'घुसळले, की आधी विषच येते', 'लोक आजही या गोष्टीचा असा दाखला देतात: मोठ्या कामात आधी कडू अनुभव येतात, चांगले फळ नंतर मिळते.'] },
 ];

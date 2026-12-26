@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['4. The answer', 'He tells the truth', 'He points to the wood. The people are found and killed.'],
     mr: ['४. उत्तर', 'तो खरे सांगतो', 'तो झाडीकडे बोट दाखवतो. ते लोक सापडतात, आणि मारले जातात.'] },
   { en: ['5. And dharma?', '“Dharma is subtle”', 'Kṛṣṇa tells this story to Arjuna and says: Kauśika had kept his vow and yet missed dharma. What sustains beings, that is dharma.'],
-    mr: ['५. आणि धर्म?', '‘धर्म सूक्ष्म आहे’', 'ही गोष्ट कृष्ण अर्जुनाला सांगतात: कौशिकाने व्रत पाळले, तरी धर्म हुकला. जो प्राण्यांना धरून ठेवतो, तो धर्म.'] },
+    mr: ['५. आणि धर्म?', '‘धर्म सूक्ष्म आहे’', 'ही गोष्ट कृष्ण अर्जुनाला सांगतो: कौशिकाने व्रत पाळले, तरी धर्म हुकला. जो प्राण्यांना धरून ठेवतो, तो धर्म.'] },
 ];
 
 export default function TruthAtTheCrossroads() {

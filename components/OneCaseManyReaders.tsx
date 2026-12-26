@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { script: 'शास्त्र', en: ['The pandits', 'In Sanskrit and Bengali: “Show me the verse!”', 'He quotes their own books back at them. Manu asks the widow to live simply, not to die. In 1818 and 1820 he published dialogues on this.'],
-    mr: ['पंडित', 'संस्कृत आणि बंगालीत: ‘वचन दाखवा!’', 'ते त्यांचेच ग्रंथ त्यांच्यापुढे ठेवतात. मनू विधवेला साधेपणाने जगायला सांगतो, मरायला नाही. १८१८ आणि १८२० मध्ये त्यांनी यावर संवाद छापले.'] },
+    mr: ['पंडित', 'संस्कृत आणि बंगालीत: ‘वचन दाखवा!’', 'ते त्यांचेच ग्रंथ त्यांच्यापुढे ठेवतात. मनू विधवेला साधेपणाने जगायला सांगतात, मरायला नाही. १८१८ आणि १८२० मध्ये त्यांनी यावर संवाद छापले.'] },
   { script: 'সংবাদ', en: ['Neighbours', 'In Bengali: a newspaper', 'From 1821 the Sambād Kaumudī spoke in the language of Calcutta’s streets. A reform nobody can read reaches nobody.'],
     mr: ['शेजारी', 'बंगालीत: वर्तमानपत्र', '१८२१ पासून ‘संवाद कौमुदी’ कोलकात्याच्या लोकांच्या भाषेत निघू लागली. जी सुधारणा कोणाला वाचताच येत नाही, ती कोणापर्यंत पोहोचणार?'] },
   { script: 'مرآت', en: ['Muslim scholars', 'In Persian and Arabic: one God', 'His first book was in Persian, with an Arabic preface. In 1822 came a Persian paper. He closed it in 1823 in protest against the new press rules.'],

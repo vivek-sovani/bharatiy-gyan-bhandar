@@ -76,7 +76,7 @@ export default function WhoIsMoving() {
       </div>
       <figcaption>
         {mr
-          ? 'नावेचा दृष्टांत आर्यभटाचा, गोलपाद ९ मधला. गच्ची आमची.'
+          ? 'नावेचा दृष्टांत आर्यभटांचा, गोलपाद ९ मधला. गच्ची आमची.'
           : 'The boat is Āryabhaṭa’s own comparison, from Golapāda 9. The rooftop is ours.'}
       </figcaption>
     </figure>

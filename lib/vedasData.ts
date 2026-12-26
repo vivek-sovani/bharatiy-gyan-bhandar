@@ -161,7 +161,7 @@ export const SHAKHAS_DATA: Record<string, VedicText[]> = {
       region: 'Historically from Kashmir & Punjab',
       regionDeva: 'पूर्वी काश्मीर व पंजाबात',
       desc: 'Originally flourished in Kashmir. It preserves old forms of prose commentary, and Pāṇini’s grammar mentions the Kaṭha school by name.',
-      descDeva: 'ही शाखा पूर्वी काश्मीरमध्ये प्रचलित होती. यज्ञाविषयीचे जुने गद्य तिच्यात टिकून आहे. कठ शाखेचा उल्लेख पाणिनीच्या व्याकरणातही आहे.'
+      descDeva: 'ही शाखा पूर्वी काश्मीरमध्ये प्रचलित होती. यज्ञाविषयीचे जुने गद्य तिच्यात टिकून आहे. कठ शाखेचा उल्लेख पाणिनींच्या व्याकरणातही आहे.'
     },
     {
       name: 'Kapiṣṭhala-Kaṭha',
@@ -360,7 +360,7 @@ export const SUKTAS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'SV Gāna Tradition',
       citationDeva: 'सामवेद गान परंपरा',
       summary: 'A grand melody sung in the great Soma rites and linked in the Brāhmaṇas with the sky. In the Bhagavad Gita (10.35) Krishna says: “Of sāmans I am the Bṛhat-sāman.” The verse below is Gita 10.22, where he calls himself the Sāmaveda among the Vedas.',
-      summaryDeva: 'मोठ्या सोमयज्ञात हे साम गातात. ब्राह्मण ग्रंथ त्याचे नाते आकाशाशी जोडतात. ‘सामांमध्ये मी बृहत्साम आहे,’ असे श्रीकृष्ण गीतेत (१०.३५) म्हणतात. खालचा श्लोक मात्र गीता १०.२२ आहे.',
+      summaryDeva: 'मोठ्या सोमयज्ञात हे साम गातात. ब्राह्मण ग्रंथ त्याचे नाते आकाशाशी जोडतात. ‘सामांमध्ये मी बृहत्साम आहे,’ असे श्रीकृष्ण गीतेत (१०.३५) म्हणतो. खालचा श्लोक मात्र गीता १०.२२ आहे.',
       verse: {
         deva: 'वेदानां सामवेदोऽस्मि देवानामस्मि वासवः ।\nइन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥',
         trans: 'vedānāṃ sāmavedo\'smi devānāmasmi vāsavaḥ |\nindriyāṇāṃ manaścāsmi bhūtānāmasmi cetanā ||',
@@ -654,7 +654,7 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'AB 5.32',
       citationDeva: 'ऐतरेय ५.३२',
       summary: 'Prajāpati tells the gods how to mend a fault in the sacrifice: offer in the Gārhapatya (household) fire with the word bhūḥ, in the southern fire (called Anvāhāryapacana here) with bhuvaḥ, and in the Āhavanīya (offering) fire with svaḥ. The three words stand for earth, air and heaven.',
-      summaryDeva: 'यज्ञात चूक झाली तर ती कशी सुधारायची, हे प्रजापती देवांना सांगतात. गार्हपत्य अग्नीत ‘भूः’ म्हणून, दक्षिण अग्नीत ‘भुवः’ म्हणून आणि आहवनीय अग्नीत ‘स्वः’ म्हणून आहुती द्यायची. हे तीन शब्द म्हणजे पृथ्वी, अंतरिक्ष आणि स्वर्ग.',
+      summaryDeva: 'यज्ञात चूक झाली तर ती कशी सुधारायची, हे प्रजापती देवांना सांगतो. गार्हपत्य अग्नीत ‘भूः’ म्हणून, दक्षिण अग्नीत ‘भुवः’ म्हणून आणि आहवनीय अग्नीत ‘स्वः’ म्हणून आहुती द्यायची. हे तीन शब्द म्हणजे पृथ्वी, अंतरिक्ष आणि स्वर्ग.',
       verse: {
         deva: 'यदि वो यज्ञ ऋक्त आर्तिर्भवति भूरिति गार्हपत्ये जुहवाथ ।\nयदि यजुष्टो भुव इत्याग्नीध्रीयेऽन्वाहार्यपचने वा हविर्यज्ञेषु ।\nयदि सामतः स्वरित्याहवनीये ॥',
         trans: 'yadi vo yajña ṛkta ārtir bhavati bhūr iti gārhapatye juhavātha |\nyadi yajuṣṭo bhuva ity āgnīdhrīye \'nvāhāryapacane vā haviryajñeṣu |\nyadi sāmataḥ svar ity āhavanīye ||',

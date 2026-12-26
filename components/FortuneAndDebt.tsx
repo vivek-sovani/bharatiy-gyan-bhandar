@@ -59,7 +59,7 @@ export default function FortuneAndDebt() {
       </div>
       <figcaption>
         {mr
-          ? 'धन आणि ऋण हे शब्द ब्रह्मगुप्ताचे. नाणी आणि खड्डे ही आमची कल्पना.'
+          ? 'धन आणि ऋण हे शब्द ब्रह्मगुप्तांचे. नाणी आणि खड्डे ही आमची कल्पना.'
           : '“Fortune” (dhana) and “debt” (ṛṇa) are Brahmagupta’s words. The coins and holes are our picture.'}
       </figcaption>
     </figure>

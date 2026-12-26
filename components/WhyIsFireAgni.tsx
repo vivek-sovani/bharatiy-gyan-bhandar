@@ -13,7 +13,7 @@ const ITEMS = [
   { word: ['i + añj/dah + nī', 'इ + अञ्ज्/दह् + नी'], en: ['Three verbs', 'Go, shine or burn, lead', 'Śākapūṇi takes one sound from each of three verbs: a, g, ni. Clever! Perhaps a little too clever.'],
     mr: ['तीन क्रियापदे', 'जाणे, उजळणे किंवा जाळणे, नेणे', 'शाकपूणी तीन क्रियापदांतून एकेक अक्षर घेतात: अ, ग, नि. हुशारी आहे! जरा जास्तच, कदाचित.'] },
   { word: ['ignis · ugnis · ogn’', 'इग्निस · उग्निस · अगोन्य'], en: ['And today?', 'Relatives far away', 'In Latin fire is ignis, in Lithuanian ugnis, in Russian ogon’. The word is older than Sanskrit itself. Yāska could not know that.'],
-    mr: ['आणि आज?', 'दूरदेशीचे नातेवाईक', 'लॅटिनमध्ये आग म्हणजे इग्निस, लिथुएनियनमध्ये उग्निस, रशियनमध्ये अगोन्य. म्हणजे हा शब्द संस्कृतहूनही जुना! हे यास्काला कळणे शक्यच नव्हते.'] },
+    mr: ['आणि आज?', 'दूरदेशीचे नातेवाईक', 'लॅटिनमध्ये आग म्हणजे इग्निस, लिथुएनियनमध्ये उग्निस, रशियनमध्ये अगोन्य. म्हणजे हा शब्द संस्कृतहूनही जुना! हे यास्कांना कळणे शक्यच नव्हते.'] },
 ];
 
 export default function WhyIsFireAgni() {
@@ -36,7 +36,7 @@ export default function WhyIsFireAgni() {
           </g>
         </svg>
         <div className="lotus-side">
-          <p className="begam-ask">{mr ? 'अग्नीला ‘अग्नी’ का म्हणतात? यास्काकडे एक नाही, अनेक उत्तरे आहेत. तुम्हाला कोणते पटते?' : 'Why is fire called agni? Yāska offers several answers. Which one convinces you?'}</p>
+          <p className="begam-ask">{mr ? 'अग्नीला ‘अग्नी’ का म्हणतात? यास्कांकडे एक नाही, अनेक उत्तरे आहेत. तुम्हाला कोणते पटते?' : 'Why is fire called agni? Yāska offers several answers. Which one convinces you?'}</p>
           <div className="lotus-keys" role="group" aria-label={mr ? 'उत्तर निवडा' : 'Choose an explanation'}>
             {ITEMS.map((it, i) => (
               <button key={i} type="button" className="lotus-key wheel-key" aria-pressed={i === selected} onClick={() => setSelected(i)}>{(mr ? it.mr : it.en)[0]}</button>

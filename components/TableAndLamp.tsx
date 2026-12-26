@@ -51,7 +51,7 @@ export default function TableAndLamp() {
       </div>
       <figcaption>
         {mr
-          ? 'टेबल हे आमचे चित्र. कौटिल्याचे शब्द: अर्थशास्त्र १.७.'
+          ? 'टेबल हे आमचे चित्र. कौटिल्यांचे शब्द: अर्थशास्त्र १.७.'
           : 'The table is our picture. Kauṭilya’s words: Arthaśāstra 1.7.'}
       </figcaption>
     </figure>

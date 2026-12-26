@@ -67,7 +67,7 @@ export default function KnottedRope() {
       </div>
       <figcaption>
         {mr
-          ? 'पहिले चारही त्रिकोण बौधायनाच्या उदाहरणांत येतात. शेवटचे दोन आम्ही मुद्दाम घातले आहेत.'
+          ? 'पहिले चारही त्रिकोण बौधायनांच्या उदाहरणांत येतात. शेवटचे दोन आम्ही मुद्दाम घातले आहेत.'
           : 'The first four appear among Baudhāyana’s examples. The last two we have slipped in on purpose.'}
       </figcaption>
     </figure>

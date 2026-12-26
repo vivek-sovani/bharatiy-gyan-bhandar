@@ -83,7 +83,7 @@ export default function TwentyTwoSteps() {
       </div>
       <figcaption>
         {mr
-          ? 'श्रुती भरताच्या जुन्या षड्जग्रामाप्रमाणे, प्राणी संगीतरत्नाकराप्रमाणे. आवाज बावीस समान पायऱ्यांनी काढला आहे, म्हणजे तो फक्त जवळपासचा.'
+          ? 'श्रुती भरतांच्या जुन्या षड्जग्रामाप्रमाणे, प्राणी संगीतरत्नाकराप्रमाणे. आवाज बावीस समान पायऱ्यांनी काढला आहे, म्हणजे तो फक्त जवळपासचा.'
           : 'Steps after Bharata’s old scale, animals after the Saṅgīta-ratnākara. The sound uses twenty-two equal steps, which is only an approximation.'}
       </figcaption>
     </figure>

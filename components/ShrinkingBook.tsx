@@ -21,7 +21,7 @@ const STAGES: Stage[] = [
     who: { en: 'Śvetaketu', mr: 'श्वेतकेतू' },
     note: {
       en: 'Uddālaka’s son cuts it to half. The same name belongs to the pupil in the Chāndogya Upaniṣad who is taught “tat tvam asi”.',
-      mr: 'उद्दालकाच्या या मुलाने ग्रंथ निम्म्यावर आणला. छांदोग्य उपनिषदात ‘तत्त्वमसि’ हा उपदेश ऐकणाऱ्या शिष्याचे नावही हेच.',
+      mr: 'उद्दालकांच्या या मुलाने ग्रंथ निम्म्यावर आणला. छांदोग्य उपनिषदात ‘तत्त्वमसि’ हा उपदेश ऐकणाऱ्या शिष्याचे नावही हेच.',
     },
   },
   {
@@ -29,7 +29,7 @@ const STAGES: Stage[] = [
     who: { en: 'Bābhravya', mr: 'बाभ्रव्य' },
     note: {
       en: 'A scholar of Pañcāla arranges the subject in seven parts. Specialists then write on one part each. Dattaka does so at the request of the courtesans of Pāṭaliputra.',
-      mr: 'पांचाल देशातल्या या पंडिताने विषयाचे सात भाग पाडले. पुढे एकेका भागावर एकेका जाणकाराने लिहिले. पाटलिपुत्रच्या गणिकांच्या विनंतीवरून दत्तकाने त्यांच्याविषयीचा भाग लिहिला.',
+      mr: 'पांचाल देशातल्या या पंडितांनी विषयाचे सात भाग पाडले. पुढे एकेका भागावर एकेका जाणकाराने लिहिले. पाटलिपुत्रच्या गणिकांच्या विनंतीवरून दत्तकांनी त्यांच्याविषयीचा भाग लिहिला.',
     },
   },
   {
@@ -37,7 +37,7 @@ const STAGES: Stage[] = [
     who: { en: 'Vātsyāyana', mr: 'वात्स्यायन' },
     note: {
       en: 'The single parts were too narrow and Bābhravya’s book too long to study. So Vātsyāyana put the whole subject into one small book. It is the one we still have.',
-      mr: 'सुटे ग्रंथ एकेका भागापुरतेच होते, आणि बाभ्रव्याचा ग्रंथ अभ्यासायला फार मोठा. म्हणून वात्स्यायनांनी सगळा विषय एका छोट्या ग्रंथात आणला. आज आपल्या हाती आहे तो हाच.',
+      mr: 'सुटे ग्रंथ एकेका भागापुरतेच होते, आणि बाभ्रव्यांचा ग्रंथ अभ्यासायला फार मोठा. म्हणून वात्स्यायनांनी सगळा विषय एका छोट्या ग्रंथात आणला. आज आपल्या हाती आहे तो हाच.',
     },
   },
 ];
