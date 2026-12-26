@@ -489,7 +489,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     translit: "kurvann eveha karmāṇi jijīviṣec chataṃ samāḥ |\nevaṃ tvayi nānyatheto 'sti na karma lipyate nare ||",
     source: "ईशावास्य उपनिषद २",
     meaningEn: "Hope to live a hundred years in this world, doing your work all the while. Action does not cling to a person who lives like this. There is no other way.",
-    explanationEn: "This is the second verse of the Īśāvāsya Upaniṣad. The speaker is not named, but the words “for you” address the listener directly. The first verse has just said not to covet anyone’s wealth.",
+    explanationEn: "This is the second verse of the Īśāvāsya Upaniṣad. The speaker is not named, but the Sanskrit has the words “for you”, which address the listener directly. The first verse has just said not to covet anyone’s wealth.",
     meaningMr: "या जगात आपली कामे करत करतच शंभर वर्षे जगण्याची इच्छा धरावी. असे जगणाऱ्या माणसाला कर्म चिकटत नाही. याशिवाय दुसरी वाट नाही.",
     explanationMr: "हा ईशावास्य उपनिषदाचा दुसरा मंत्र आहे. बोलणाऱ्याचे नाव दिलेले नाही, पण ‘तुझ्यासाठी’ असे म्हणून तो थेट ऐकणाऱ्याशी बोलतो. पहिल्या मंत्रात कोणाच्याही धनाची हाव धरू नकोस, असे सांगितले आहे.",
     page: "a-hundred-years-of-work",
