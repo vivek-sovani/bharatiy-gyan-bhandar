@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['Tamas', '“Five more minutes …”', 'Heavy, dark, sluggish. Sleep pulls the blanket over the head. And the rope? Laziness, not wanting to look.'],
-    mr: ['तम', '‘आणखी पाच मिनिटे …’', 'जड, अंधुक, सुस्त. झोप डोक्यावर पांघरूण ओढून घेते. आणि दोरी कोणती? आळसाची, न बघण्याची.'] },
+    mr: ['तम', '‘आणखी पाच मिनिटे …’', 'जड, अंधुक, सुस्त. पांघरूण डोक्यावर ओढून पुन्हा झोपावेसे वाटते. आणि दोरी कोणती? आळसाची, न बघण्याची.'] },
   { en: ['Rajas', '“Where’s my phone?!”', 'Up at once, three things at a time, already annoyed. The rope: wanting and more wanting.'],
     mr: ['रज', '‘फोन कुठे आहे?!’', 'झटक्यात उठणे, एका वेळी तीन कामे, आणि चिडचिड सुरू. दोरी: हे हवे, आणखी हवे.'] },
   { en: ['Sattva', '“How bright it is today”', 'Clear, light, calm. But this too is a rope, says the Gītā: one clings to feeling good and to knowing.'],

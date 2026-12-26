@@ -217,7 +217,7 @@ const VEDAS_MR: Veda[] = [
     deva: 'ऋग्वेद',
     epithet: 'स्तुतीचा वेद',
     meta: ['१,०२८ सूक्ते', '१० मंडळे', '१०,५५२ ऋचा'],
-    summary: 'हा भारतातील सर्वांत जुना उपलब्ध ग्रंथ आहे. देवतांची स्तुती करणारी ही सूक्ते पिढ्यान्‌पिढ्या तोंडपाठ करून अचूक जपली गेली. याची भाषा पाणिनीच्या संस्कृतपेक्षा जुनी आहे. अग्नी, उषा, पाणी आणि रथ यांचे जग त्यात दिसते.',
+    summary: 'हा भारतातील सर्वांत जुना उपलब्ध ग्रंथ आहे. देवतांची स्तुती करणारी ही सूक्ते पिढ्यान्‌पिढ्या तोंडपाठ करून अचूक जपली गेली. याची भाषा पाणिनीच्या संस्कृतपेक्षा जुनी आहे. अग्नी, उषा, पाणी आणि रथ यांची वर्णने त्यात वारंवार येतात.',
     opening: { deva: 'अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥', trans: 'मी अग्नीची स्तुती करतो. तो यज्ञाचा पुरोहित आहे, देव आहे आणि ऋत्विज आहे. तोच देवांना बोलावतो आणि उत्तम धन देतो.', cite: 'ऋग्वेद · १.१.१' },
     priests: 'होता (मंत्र पठण करणारा)',
     strataDetails: {
@@ -358,7 +358,7 @@ const VEDAS_MR: Veda[] = [
     deva: 'अथर्ववेद',
     epithet: 'गृहस्थाचा वेद',
     meta: ['७३० सूक्ते', '२० कांडे', 'घर आणि आरोग्य'],
-    summary: 'घर, आरोग्य आणि संरक्षण यांसाठीचे अनेक मंत्र या वेदात आहेत. पृथ्वी, काळ आणि प्राण यांच्यावरची सूक्तेही आहेत. वेदांमध्ये त्याला इतर तिघांनंतर स्थान मिळाले. पुढे आयुर्वेदाच्या ग्रंथकारांनी आपले नाते याच वेदाशी जोडले.',
+    summary: 'घर, आरोग्य आणि संरक्षण यांसाठीचे अनेक मंत्र या वेदात आहेत. पृथ्वी, काळ आणि प्राण यांच्यावरची सूक्तेही आहेत. वेदांमध्ये त्याला इतर तीन वेदांनंतर स्थान मिळाले. पुढे आयुर्वेदाच्या ग्रंथकारांनी आपले नाते याच वेदाशी जोडले.',
     opening: { deva: 'ये त्रिषप्ताः परियन्ति विश्वा रूपाणि बिभ्रतः ।', trans: 'एकवीस शक्ती सगळी रूपे धारण करून सर्वत्र फिरतात. वाणीच्या देवाने त्यांचे बळ आज माझ्यात ठेवावे.', cite: 'अथर्ववेद · १.१.१' },
     priests: 'ब्रह्मा (यज्ञावर देखरेख करणारा)',
     strataDetails: {
@@ -995,7 +995,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'AV 12.1',
       citationDeva: 'अथर्ववेद १२.१',
       summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
-      summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो, अशी प्रार्थनाही आहे.',
+      summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. ‘आम्ही तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो,’ अशी प्रार्थनाही आहे.',
       verse: {
         deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता धृता ।\nतस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
         trans: 'śilā bhūmir aśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā dhṛtā |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
@@ -1050,7 +1050,7 @@ const SUKTAS_DATA: Record<string, KeySukta[]> = {
       citation: 'AV 1.2',
       citationDeva: 'अथर्ववेद १.२',
       summary: 'One of the many healing hymns of the Atharvaveda. This one uses the reed, called the son of the Rain and the Earth, as a remedy. Later āyurvedic authors linked their own tradition with this Veda.',
-      summaryDeva: 'अथर्ववेदात आजार बरे करण्यासाठी अनेक सूक्ते आहेत, त्यांतले हे एक आहे. पाऊस आणि पृथ्वी यांचे मूल मानलेल्या बोरूचा उपाय म्हणून त्यात उपयोग केला आहे.',
+      summaryDeva: 'अथर्ववेदात आजार बरे करण्यासाठी अनेक सूक्ते आहेत, त्यांतले हे एक आहे. त्यात बोरू या वनस्पतीचा उपाय म्हणून उपयोग केला आहे. पाऊस आणि पृथ्वी हे बोरूचे आईवडील आहेत, असे त्यात म्हटले आहे.',
       verse: {
         deva: 'विद्मा शरस्य पितरं पर्जन्यं भूरिधायसम् ।\nविद्मो ष्वस्य मातरं पृथिवीं भूरिवर्पसम् ॥',
         trans: 'vidmā śarasya pitaraṃ parjanyaṃ bhūridhāyasam |\nvidmo ṣvasya mātaraṃ pṛthivīṃ bhūrivarpasam ||',
@@ -1343,7 +1343,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'AB 7.13–18',
       citationDeva: 'ऐतरेय ब्राह्मण ७.१३–१८',
       summary: 'The childless king Hariścandra asks Varuṇa for a son and promises to offer him in sacrifice. When the time comes, the prince buys a substitute: Śunaḥśepa, a brahmin’s son sold by his father for a hundred cows. Bound to the stake, Śunaḥśepa prays with verses of the Ṛgveda, and his bonds fall away. The story is prescribed for recitation at the Rājasūya, and is one of the early extended narratives in Indic literature.',
-      summaryDeva: 'राजा हरिश्चंद्राला मूल नव्हते. ‘मुलगा झाला तर तो तुलाच अर्पण करीन,’ असे वचन त्याने वरुणाला दिले. पुढे त्या राजपुत्राने स्वतःऐवजी शुनःशेपाला विकत घेतले. त्याच्या वडिलांनीच त्याला शंभर गाईंसाठी विकले होते. खांबाला बांधलेल्या शुनःशेपाने ऋचा म्हणत देवांची प्रार्थना केली आणि त्याची बंधने गळून पडली. राजसूय यज्ञात ही कथा सांगितली जाते.'
+      summaryDeva: 'राजा हरिश्चंद्राला मूल नव्हते. ‘मुलगा झाला तर तो तुलाच अर्पण करीन,’ असे वचन त्याने वरुणाला दिले. पुढे त्या राजपुत्राने स्वतःऐवजी बळी देण्यासाठी शुनःशेप नावाच्या मुलाला विकत घेतले. त्याच्या वडिलांनीच त्याला शंभर गाईंसाठी विकले होते. खांबाला बांधलेल्या शुनःशेपाने ऋचा म्हणत देवांची प्रार्थना केली आणि त्याची बंधने गळून पडली. राजसूय यज्ञात ही कथा सांगितली जाते.'
     },
     {
       name: 'The Mahāvrata winter rite',
@@ -1432,7 +1432,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'PB 17.1–4',
       citationDeva: 'पञ्चविंश ब्राह्मण १७.१–४',
       summary: 'The Pañcaviṃśa’s seventeenth book gives the rite by which Vrātyas, people living outside the Vedic ritual order, are admitted or taken back into it. It shows that the boundary could be crossed.',
-      summaryDeva: 'व्रात्य म्हणजे वैदिक विधींच्या चौकटीबाहेर राहणारे लोक. त्यांना त्या परंपरेत घेण्याचा विधी सतराव्या अध्यायात दिला आहे. आतले आणि बाहेरचे यांतली सीमा ओलांडता येत होती, हे यावरून दिसते.'
+      summaryDeva: 'व्रात्य म्हणजे वैदिक विधींच्या चौकटीबाहेर राहणारे लोक. त्यांना त्या परंपरेत घेण्याचा विधी सतराव्या अध्यायात दिला आहे. बाहेरच्या लोकांनाही या परंपरेत येता येत होते, हे यावरून दिसते.'
     },
     {
       name: 'Cyavana and Sukanyā',
@@ -1440,7 +1440,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'JB 3.120–129',
       citationDeva: 'जैमिनीय ब्राह्मण ३.१२०–१२९',
       summary: 'One of the Jaiminīya’s best-known stories. The aged sage Cyavana is pelted with dung and clods by the young men of Śaryāta’s people. To make amends, Śaryāta gives him his daughter Sukanyā in marriage; she stays loyal, and the Aśvins restore his youth. In the Mahābhārata’s version it is Sukanyā herself who pierces his eyes, taking him for an ant-hill.',
-      summaryDeva: 'म्हाताऱ्या च्यवन ऋषींना शर्यात राजाच्या लोकांपैकी काही तरुणांनी शेण आणि ढेकळे मारली. भरपाई म्हणून राजाने आपली मुलगी सुकन्या त्यांना दिली. ती त्यांच्याशी एकनिष्ठ राहिली, आणि अश्विनीकुमारांनी त्यांना पुन्हा तरुण केले. महाभारतात मात्र सुकन्याच वारूळ समजून काट्याने त्यांचे डोळे टोचते.'
+      summaryDeva: 'म्हाताऱ्या च्यवन ऋषींना शर्यात राजाच्या लोकांपैकी काही तरुणांनी शेण आणि ढेकळे मारली. भरपाई म्हणून राजाने आपली मुलगी सुकन्या त्यांना दिली. ती त्यांच्याशी एकनिष्ठ राहिली, आणि अश्विनीकुमारांनी त्यांना पुन्हा तरुण केले. महाभारतात मात्र च्यवनांच्या अंगावर वारूळ वाढलेले असते, आणि आत ऋषी आहेत हे न कळल्याने सुकन्याच काट्याने त्यांचे डोळे टोचते.'
     },
     {
       name: 'Bhṛgu’s vision of the world to come',
@@ -1448,7 +1448,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'JB 1.42–44',
       citationDeva: 'जैमिनीय ब्राह्मण १.४२–४४',
       summary: 'Bhṛgu, proud of his learning, is sent by his father Varuṇa to see the other world. He sees people cutting up and eating other people, some of whom scream while others are silent. Varuṇa explains that these are the trees, animals and grains that people consumed here without the proper offering. It is one of the early Indic stories in which a deed returns to the doer.',
-      summaryDeva: 'भृगूला आपल्या ज्ञानाचा गर्व झाला होता. वडील वरुण यांनी त्याला परलोक पाहायला पाठवले. तिथे माणसे माणसांना कापून खाताना त्याने पाहिली. वरुण म्हणाले, ‘इथे ज्यांनी योग्य आहुती न देता झाडे तोडली, प्राणी आणि धान्य खाल्ले, त्यांना तिथे तेच परत मिळते.’ कर्माचे फळ सांगणाऱ्या जुन्या कथांपैकी ही एक आहे.'
+      summaryDeva: 'भृगूला आपल्या ज्ञानाचा गर्व झाला होता. वडील वरुण यांनी त्याला परलोक पाहायला पाठवले. तिथे माणसे माणसांना कापून खाताना त्याने पाहिली. वरुण म्हणाले, ‘इथे ज्यांनी योग्य आहुती न देता झाडे तोडली, प्राणी आणि धान्य खाल्ले, त्यांना तिथे तीच झाडे, तेच प्राणी आणि तेच धान्य माणसांच्या रूपात खातात.’ कर्माचे फळ सांगणाऱ्या जुन्या कथांपैकी ही एक आहे.'
     },
     {
       name: 'The long sacrificial sessions (sattras)',
@@ -1464,7 +1464,7 @@ const PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'PB 2–3',
       citationDeva: 'पंचविंश ब्राह्मण २–३',
       summary: 'On the Stomas, the numbered patterns (9, 15, 17, 21, 27, 33 and more) in which a few verses are repeated to make up a chant of fixed length. The text sets out the order of the repetitions for each.',
-      summaryDeva: 'स्तोम म्हणजे ठरलेल्या संख्येत ऋचा पुन्हा पुन्हा गाण्याची रचना. मोजक्या ऋचा ९, १५, १७, २१, २७ किंवा ३३ वेळा होतील अशा बसवतात. कोणती ऋचा कधी आणि किती वेळा म्हणायची, हे इथे दिले आहे.'
+      summaryDeva: 'स्तोम म्हणजे ठरलेल्या संख्येत ऋचा पुन्हा पुन्हा गाण्याची रचना. मोजक्याच ऋचा अशा प्रकारे पुन्हा पुन्हा गातात, की त्यांची एकूण संख्या ९, १५, १७, २१, २७ किंवा ३३ होते. कोणती ऋचा कधी आणि किती वेळा म्हणायची, हे इथे दिले आहे.'
     }
   ],
   atharva: [
@@ -1750,7 +1750,7 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: 'JUB 1.1',
       citationDeva: 'जैमिनीय उपनिषद ब्राह्मण १.१',
       summary: 'The Talavakāra opens with the syllable Aum. Prajāpati draws the essence out of the three Vedas and the three worlds, but one syllable he cannot press any further: Aum. The Chāndogya also begins with Aum as the Udgītha, the main part of the chant.',
-      summaryDeva: 'तलवकार आरण्यक ॐ या अक्षरापासून सुरू होते. प्रजापती तिन्ही वेदांचा रस काढतो, पण ॐ या एका अक्षराचा रस त्याला काढता येत नाही, कारण तेच सर्वांचा रस आहे. छान्दोग्य उपनिषदाची सुरुवातही ॐ म्हणजे उद्गीथ, सामगानाचा मुख्य भाग, अशीच होते.'
+      summaryDeva: 'तलवकार आरण्यक ॐ या अक्षरापासून सुरू होते. प्रजापती तिन्ही वेदांचा रस काढतो, पण ॐ या एका अक्षराचा रस त्याला काढता येत नाही, कारण तेच सर्वांचा रस आहे. छान्दोग्य उपनिषदाच्या सुरुवातीलाही ॐ म्हणजेच उद्गीथ, म्हणजे सामगानाचा मुख्य भाग, असे म्हटले आहे.'
     },
     {
       name: 'The inner singer',
@@ -1776,7 +1776,7 @@ const ARANYAKA_PASSAGES_DATA: Record<string, KeySukta[]> = {
       citation: '—',
       citationDeva: '—',
       summary: 'The Atharvaveda is the only one of the four for which no Āraṇyaka has come down to us. On one side stands the Gopatha Brāhmaṇa, on the other the Muṇḍaka, Māṇḍūkya and Praśna Upaniṣads. Whether there never was one, or it was lost, cannot be said with certainty.',
-      summaryDeva: 'चार वेदांपैकी फक्त अथर्ववेदाचे आरण्यक आपल्यापर्यंत आलेले नाही. एका बाजूला गोपथ ब्राह्मण आहे आणि दुसऱ्या बाजूला मुंडक, मांडूक्य व प्रश्न ही उपनिषदे आहेत. आरण्यक मुळातच नव्हते की ते हरवले, हे नक्की सांगता येत नाही.'
+      summaryDeva: 'चार वेदांपैकी फक्त अथर्ववेदाचे आरण्यक आपल्यापर्यंत आलेले नाही. गोपथ ब्राह्मणानंतर थेट मुंडक, मांडूक्य व प्रश्न ही उपनिषदे येतात. आरण्यक मुळातच नव्हते की ते हरवले, हे नक्की सांगता येत नाही.'
     }
   ]
 };

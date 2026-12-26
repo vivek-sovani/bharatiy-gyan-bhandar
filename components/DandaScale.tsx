@@ -40,7 +40,7 @@ const CASES: Case[] = [
     ],
     note: {
       en: 'The guilt doubles with each step up in rank. Those who know better are blamed more.',
-      mr: 'वर्ण जितका वरचा, तितका दोष दुप्पट. ज्याला जास्त कळते, त्याची चूकही मोठी.',
+      mr: 'वर्ण एक पायरी वर गेला, की दोष दुप्पट. ज्याला जास्त कळते, त्याची चूकही मोठी.',
     },
   },
   {

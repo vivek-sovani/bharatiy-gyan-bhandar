@@ -9,7 +9,7 @@ const ITEMS = [
   { x: 196, y: 64, r: 38, en: ['Arjan', 'The one who gathered', 'The fifth Gurū collected the hymns, arranged them by rāga and completed the book in 1604. More than two thousand are his own.'],
     mr: ['अर्जन', 'ज्यांनी सगळे गोळा केले', 'पाचव्या गुरूंनी रचना गोळा केल्या, रागाप्रमाणे लावल्या, आणि १६०४ मध्ये ग्रंथ पुरा केला. त्यांतल्या दोन हजारांहून जास्त त्यांच्या स्वतःच्या.'] },
   { x: 134, y: 110, r: 22, en: ['Kabīr', 'A weaver from Kāśī', 'More than five hundred pieces, more than any other saint who was not a Gurū. He spares neither priest nor mullah.'],
-    mr: ['कबीर', 'काशीचे विणकर', 'गुरू नसलेल्या संतांपैकी सर्वांत जास्त, पाचशेहून अधिक रचना. पंडित असो की मुल्ला, ते कोणालाच सोडत नाहीत!'] },
+    mr: ['कबीर', 'काशीचे विणकर', 'शीख गुरूंखेरीज इतर संतांपैकी सर्वांत जास्त रचना यांच्या, पाचशेहून अधिक. पंडित असो की मुल्ला, ते कोणालाच सोडत नाहीत!'] },
   { x: 54, y: 142, r: 14, en: ['Farīd', 'A Sufi from Pakpattan', 'A Muslim saint of the 12th to 13th century. His couplets about age and death are among the earliest poetry in Punjabi.'],
     mr: ['फरीद', 'पाकपट्टणचे सूफी', 'बाराव्या-तेराव्या शतकातले मुस्लिम संत. म्हातारपण आणि मृत्यू यांवरचे त्यांचे दोहे पंजाबीतल्या सर्वांत जुन्या कवितांपैकी आहेत.'] },
   { x: 210, y: 144, r: 12, en: ['Nāmdev', 'A tailor from Maharashtra', 'About sixty hymns by the friend of Jñāneśvar. In Ghuman in Punjab a shrine still honours him.'],

@@ -6,13 +6,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 const LEGS = [{ x: 62, en: 'physician', mr: 'वैद्य' }, { x: 106, en: 'medicine', mr: 'औषध' }, { x: 154, en: 'nurse', mr: 'सेवक' }, { x: 198, en: 'patient', mr: 'रोगी' }];
 const ITEMS = [
   { missing: -1, tilt: 0, en: ['All four', 'The bed stands', 'Physician, medicine, nurse and patient, each with four good qualities: sixteen in all. Then, says Caraka, an illness that can be cured will be cured.'],
-    mr: ['चौघेही आहेत', 'खाट उभी आहे', 'वैद्य, औषध, सेवक आणि रोगी. प्रत्येकाचे चार गुण, मिळून सोळा. मग बरा होण्यासारखा रोग बरा होतोच, असे चरक म्हणतो.'] },
+    mr: ['चौघेही आहेत', 'खाट उभी आहे', 'वैद्य, औषध, सेवक आणि रोगी. प्रत्येकाचे चार गुण, मिळून सोळा. मग बरा होण्यासारखा रोग बरा होतोच, असे चरक म्हणतात.'] },
   { missing: 0, tilt: -9, en: ['No good physician', 'Who is in charge?', 'He should have learnt well, seen much, be skilful and clean. Without him the other three are like clay, stick and wheel without a potter.'],
     mr: ['चांगला वैद्य नाही', 'मग ठरवणार कोण?', 'त्याचे शिक्षण पक्के हवे, अनुभव दांडगा हवा, हात कुशल आणि स्वच्छ हवा. तो नसेल, तर बाकीचे तिघे म्हणजे कुंभाराशिवाय माती, काठी आणि चाक!'] },
   { missing: 1, tilt: -5, en: ['No good medicine', 'Bare hands', 'It should be available in plenty, fit the illness, be usable in many forms and not be spoilt.'],
     mr: ['चांगले औषध नाही', 'रिकामे हात', 'औषध भरपूर मिळायला हवे, रोगाला लागू पडायला हवे, अनेक प्रकारे देता यायला हवे, आणि खराब झालेले नको.'] },
   { missing: 2, tilt: 5, en: ['No good nurse', 'And at night?', 'The physician goes home. The nurse stays. Knowing how to care, being handy, fond of the patient and clean: so important was this to Caraka.'],
-    mr: ['चांगला सेवक नाही', 'आणि रात्री काय?', 'वैद्य घरी जातो, सेवक थांबतो. त्याला सेवा कळायला हवी, हात चलाख हवा, रोग्याबद्दल माया हवी, आणि स्वच्छता हवी. चरक सेवकालाही इतके महत्त्व देतो.'] },
+    mr: ['चांगला सेवक नाही', 'आणि रात्री काय?', 'वैद्य घरी जातो, सेवक थांबतो. त्याला सेवा कळायला हवी, हात चलाख हवा, रोग्याबद्दल माया हवी, आणि स्वच्छता हवी. चरक सेवकालाही इतके महत्त्व देतात.'] },
   { missing: 3, tilt: 9, en: ['The patient won’t join in', 'You are the fourth leg', 'Remember what was said, stick to it, don’t lose heart, and describe the complaint honestly. No one else can do that for you.'],
     mr: ['रोगीच साथ देत नाही', 'चौथा पाय तुम्हीच', 'सांगितलेले लक्षात ठेवा, ते पाळा, धीर सोडू नका, आणि त्रास मोकळेपणाने सांगा. हे तुमच्यासाठी दुसरे कोणी करू शकत नाही.'] },
 ];
@@ -57,7 +57,7 @@ export default function FourLegsOfTreatment() {
       </div>
       <figcaption>
         {mr
-          ? 'चरकाच्या ‘चतुष्पाद’ उपचारांच्या अध्यायातून. खाटेचे चित्र आमचे.'
+          ? 'चरकांच्या ‘चतुष्पाद’ उपचारांच्या अध्यायातून. खाटेचे चित्र आमचे.'
           : 'From Caraka’s chapter on the “four-footed” treatment. The bed is our picture for it.'}
       </figcaption>
     </figure>

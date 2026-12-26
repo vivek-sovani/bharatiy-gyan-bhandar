@@ -123,7 +123,7 @@ export const VEDAS_EXPLORER: ExplorerItem[] = [
 ];
 
 export const STRATUM_LABEL_MR: Record<StratumKey, { en: string; role: string }> = {
-  samhita: { en: 'संहिता', role: 'मंत्र आणि सूत्रे' },
+  samhita: { en: 'संहिता', role: 'मंत्र आणि सूक्ते' },
   brahmana: { en: 'ब्राह्मण', role: 'यज्ञाचे विवेचन' },
   aranyaka: { en: 'आरण्यक', role: 'अरण्यातले ग्रंथ' },
   upanishad: { en: 'उपनिषद', role: 'आत्मचिंतन' },

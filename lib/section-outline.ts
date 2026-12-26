@@ -764,7 +764,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "katha",
     "title": "कठ",
-    "epithet": "नचिकेत आणि यमराज संवाद"
+    "epithet": "नचिकेता आणि यमराज यांचा संवाद"
    },
    {
     "id": "prashna",
@@ -858,7 +858,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "bhedabheda",
     "title": "भेदाभेद",
-    "epithet": "वेगळे, आणि तरी नाही"
+    "epithet": "वेगळे आहेत, आणि एकही आहेत"
    }
   ],
   "language-philosophy": [
@@ -897,7 +897,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "sri-yantra",
     "title": "श्रीयंत्र",
-    "epithet": "नऊ त्रिकोण, त्रेचाळीस लेकरे"
+    "epithet": "नऊ त्रिकोणांतून तयार होणारे त्रेचाळीस त्रिकोण"
    },
    {
     "id": "bindu-trikona",
@@ -990,7 +990,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "kolam",
     "title": "कोलम",
-    "epithet": "घरी परत येणारी रेघ"
+    "epithet": "निघाली तिथेच परत येणारी रेघ"
    },
    {
     "id": "alpana",
@@ -1042,7 +1042,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "yoga",
     "title": "योग",
-    "epithet": "शरीर आणि मन जुंपणे"
+    "epithet": "शरीर आणि मन जोडणे"
    },
    {
     "id": "ayurveda",
@@ -1198,7 +1198,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "bana",
     "title": "बाणभट्ट",
-    "epithet": "गद्यात संगीत आणणारा भटक्या"
+    "epithet": "गद्यात संगीत आणणारे लेखक"
    },
    {
     "id": "mahakavya",
@@ -1208,7 +1208,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "dandin",
     "title": "दंडी आणि गद्यकथा",
-    "epithet": "एका पुस्तकात बदमाश, दुसऱ्यात नियम"
+    "epithet": "एका पुस्तकात बदमाशांच्या गोष्टी, दुसऱ्यात काव्याचे नियम"
    },
    {
     "id": "jayadeva",
@@ -1294,7 +1294,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "tukaram",
     "title": "तुकाराम",
-    "epithet": "दिवाळखोर वाणी, पण घरात शब्दांची रत्ने"
+    "epithet": "व्यापारात दिवाळे निघाले, पण घरी शब्दांची रत्ने होती"
    },
    {
     "id": "ramdas",
@@ -1304,7 +1304,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "sant-mandali",
     "title": "संतमंडळी",
-    "epithet": "दारातून, जात्यावरून आणि कुंभारवाड्यातून आलेले अभंग"
+    "epithet": "मंदिराच्या दाराबाहेरून, जात्यावरून आणि कुंभारवाड्यातून आलेले अभंग"
    }
   ],
   "parallel": [
@@ -1328,7 +1328,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "rammohan",
     "title": "राममोहन रॉय",
-    "epithet": "प्रत्येक भाषेत वाद घालणारे"
+    "epithet": "अनेक भाषांत युक्तिवाद करणारे"
    },
    {
     "id": "vivekananda",

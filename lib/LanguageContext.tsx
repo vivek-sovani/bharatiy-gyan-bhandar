@@ -501,7 +501,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'contrib.eyebrow': 'योगदाते',
     'contrib.title': 'ऋषी, आचार्य, संत आणि शास्त्रज्ञ, काळाच्या क्रमाने',
     'contrib.meta': '{count} योगदाते · चार कालखंड',
-    'contrib.prompt': 'एखाद्याबद्दल सविस्तर वाचण्यासाठी त्यांच्या कार्डावर क्लिक करा',
+    'contrib.prompt': 'एखाद्या व्यक्तीबद्दल सविस्तर वाचण्यासाठी तिच्या कार्डावर क्लिक करा',
     'contrib.detail.tag': 'सविस्तर माहिती',
     'contrib.detail.contributions': 'प्रमुख योगदान',
     'contrib.detail.legacy': 'पुढच्या काळावरचा प्रभाव',

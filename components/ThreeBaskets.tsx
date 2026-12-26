@@ -13,7 +13,7 @@ const ITEMS = [
   { basket: 2, en: ['What is a moment of anger made of?', 'Abhidhamma: the analysis', 'Here the mind is taken apart like a clock: feeling, attention, intention, and dozens of other small parts.'],
     mr: ['रागाचा एक क्षण कशाचा बनतो?', 'अभिधम्म: विश्लेषण', 'इथे मनाचे घड्याळासारखे सुटे भाग करतात: वेदना, लक्ष, हेतू, आणि असे कित्येक छोटे तुकडे.'] },
   { basket: 1, en: ['What do I say to a grieving mother?', 'Sutta: the mustard seed', 'Kisā Gotamī is to fetch mustard seed from a house where nobody has died. She finds none, and understands. The full story is in the commentary.'],
-    mr: ['मूल गमावलेल्या आईला काय सांगू?', 'सुत्त: मोहरी', 'किसा गोतमीला सांगितले: ज्या घरात कोणी गेले नाही, तिथून मोहरी आण. तसे घर सापडले नाही, आणि तिला समजले. ही पूर्ण गोष्ट अट्ठकथेत आहे.'] },
+    mr: ['मूल गमावलेल्या आईला काय सांगू?', 'सुत्त: मोहरी', 'किसा गोतमीला सांगितले: ज्या घरात कधी कोणाचा मृत्यू झाला नाही, तिथून मोहरी आण. तसे घर सापडले नाही, आणि तिला समजले. ही पूर्ण गोष्ट अट्ठकथेत आहे.'] },
 ];
 const NAMES = { en: ['Vinaya', 'Sutta', 'Abhidhamma'], mr: ['विनय', 'सुत्त', 'अभिधम्म'] };
 

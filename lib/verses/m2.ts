@@ -40,7 +40,7 @@ export const M2: Verse[] = [
           ['घेऊन चल', 'एकट्याने जमत नाही तेव्हा', 'तिन्ही वाक्यांत ‘ने’ अशी विनंती आहे. मदत मागणे हा या प्रार्थनेचाच भाग आहे. आज कोणाकडे मदत मागता येईल?'],
         ],
       },
-      point: 'या प्रार्थनेत कोणतीही वस्तू मागितलेली नाही. योग्य दिशेला नेण्याची विनंती आहे. गोष्टीतही वाणी आणि डोळे स्वतःसाठी राखून ठेवतात तिथे अडकतात, आणि जो सगळ्यांसाठी गातो तो प्राण सगळ्यांना पार नेतो.',
+      point: 'या प्रार्थनेत कोणतीही वस्तू मागितलेली नाही. योग्य दिशेला नेण्याची विनंती आहे. गोष्टीतही वाणी आणि डोळे चांगले ते स्वतःसाठी राखून ठेवतात, म्हणून त्यांच्यात दोष शिरतो, पण जो सगळ्यांसाठी गातो तो प्राण सगळ्यांना पार नेतो.',
       today: 'आज रात्री दिवा मालवण्याआधी तिन्ही ओळी सावकाश म्हणा. प्रत्येक ओळीनंतर एक श्वास थांबा आणि आजच्या दिवसातली कोणती गोष्ट आठवते ते पाहा.',
       note: 'उपनिषद स्वतःच याचा अर्थ सांगते: असत् आणि तम म्हणजे मृत्यू, सत् आणि ज्योती म्हणजे अमृत. म्हणजे तिन्ही वाक्यांचे मागणे एकच आहे. शंकराचार्यांच्या मते असत् म्हणजे चुकीची कर्मे आणि स्वाभाविक अज्ञान. आज ही सर्वसाधारण प्रार्थना म्हणून म्हटली जाते, पण मुळात ती यज्ञातल्या एका विधीचा भाग आहे.',
       more: [
@@ -81,7 +81,7 @@ export const M2: Verse[] = [
           ['Lead me', 'When I cannot do it alone', 'All three lines ask to be led. Asking for help is part of the prayer itself. Whom could you ask today?'],
         ],
       },
-      point: 'The prayer does not ask for any object. It asks to be taken in the right direction. In the story, speech and sight get stuck where they keep something back for themselves, and the breath that sings for all carries all of them across.',
+      point: 'The prayer does not ask for any object. It asks to be taken in the right direction. In the story, speech and sight keep the best for themselves, and so a fault enters them. The breath that sings for all carries all of them across.',
       today: 'Before you put out the light tonight, say the three lines slowly. Pause for one breath after each, and notice what comes to mind from your day.',
       note: 'The Upaniṣad explains the lines itself: the unreal and the darkness both mean death, and the real and the light both mean the deathless. So all three ask for one thing. Śaṅkara takes “the unreal” as wrong action and our natural ignorance. People now say this as a general prayer, but it began as part of a ritual.',
       more: [
@@ -197,7 +197,7 @@ export const M2: Verse[] = [
         'महाभारताच्या वनपर्वात पांडव राज्य गमावून अरण्यात राहत आहेत. द्रौपदीचे मन दुखावलेले आहे. ती युधिष्ठिराला विचारते की तुम्ही धर्म कधी सोडला नाहीत, मग आपल्या वाट्याला हे दुःख का आले?',
         ['युधिष्ठिर', 'मी फळावर डोळा ठेवून धर्माने वागत नाही. द्यायला हवे म्हणून मी देतो, आणि यज्ञ करायला हवा म्हणून करतो.'],
         'द्रौपदीला एवढ्याने पटत नाही. नुसते बसून राहणेही बरे नाही, असे ती सांगते, आणि शेतकऱ्याचे उदाहरण देते.',
-        ['द्रौपदी', 'शेतकरी नांगराने जमीन फोडतो आणि बी पेरतो. मग तो शांत बसतो, कारण पुढचे काम पावसाचे असते. पाऊस आला नाही, तर दोष त्याचा नसतो. कोणीही जे केले असते, ते सगळे त्याने केलेले असते.'],
+        ['द्रौपदी', 'शेतकरी नांगराने जमीन फोडतो आणि बी पेरतो. मग तो शांत बसतो, कारण पुढचे काम पावसाचे असते. पाऊस आला नाही, तर दोष त्याचा नसतो. माणसाच्या हातात जेवढे असते, तेवढे सगळे त्याने केलेले असते.'],
       ],
       wheel: {
         ask: 'तुमचे काम कुठे अडते आहे?',

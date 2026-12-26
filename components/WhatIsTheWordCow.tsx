@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['What all cows share?', 'Cow-ness?', 'No. That is the form, the class.'],
     mr: ['सगळ्या गायींत सारखे असते ते?', 'गाय-पण?', 'नाही. ती आकृती, जात.'] },
   { en: ['What then?', '“That by whose utterance we grasp the thing with dewlap and tail”', 'Or simply: the sound that means something.'],
-    mr: ['मग काय?', '‘जे उच्चारताच पोळी आणि शेपूट असलेली वस्तू कळते, ते’', 'किंवा सरळ सांगायचे, तर अर्थ देणारा ध्वनी.'] },
+    mr: ['मग काय?', '‘जे उच्चारताच गळ्याखालची पोळी आणि शेपूट असलेली वस्तू कळते, ते’', 'किंवा सरळ सांगायचे, तर अर्थ देणारा ध्वनी.'] },
 ];
 
 export default function WhatIsTheWordCow() {

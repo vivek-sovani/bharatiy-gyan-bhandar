@@ -401,7 +401,7 @@ export const SUKTAS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'AV 12.1',
       citationDeva: 'अथर्ववेद १२.१',
       summary: 'A 63-verse hymn to the Earth as mother. It praises her mountains, rivers, plants and peoples, and asks that whatever is dug from her may quickly grow again.',
-      summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो, अशी प्रार्थनाही आहे.',
+      summaryDeva: 'या सूक्तात ६३ मंत्र आहेत आणि त्यांत पृथ्वीला आई म्हटले आहे. तिचे डोंगर, नद्या, वनस्पती आणि माणसे यांची त्यात स्तुती आहे. ‘आम्ही तुझ्यातून जे खणून काढतो ते पुन्हा लवकर उगवो,’ अशी प्रार्थनाही आहे.',
       verse: {
         deva: 'शिला भूमिरश्मा पांसुः सा भूमिः संधृता धृता ।\nतस्यै हिरण्यवक्षसे पृथिव्या अकरं नमः ॥\nमाता भूमिः पुत्रो अहं पृथिव्याः ॥',
         trans: 'śilā bhūmir aśmā pāṃsuḥ sā bhūmiḥ saṃdhṛtā dhṛtā |\ntasyai hiraṇyavakṣase pṛthivyā akaraṃ namaḥ ||\nmātā bhūmiḥ putro ahaṃ pṛthivyāḥ ||',
@@ -695,7 +695,7 @@ export const BRAHMANAS_TEACHINGS_DATA: Record<string, VedicTeaching[]> = {
       citation: 'SB 11.5.1 / RV 10.95',
       citationDeva: 'शतपथ ११.५.१ / ऋग्वेद १०.९५',
       summary: 'The love story of the mortal king Purūravas and the celestial nymph Urvaśī. A dialogue between them is already in the Ṛgveda (10.95); the Śatapatha tells the story around it, and Kālidāsa later made a play of it. The line below opens the Ṛgveda dialogue: the king begs her to stay and talk.',
-      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासाने याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले. खालची ओळ ऋग्वेदातल्या संवादाची सुरुवात आहे. राजा तिला थांबून बोलण्याची विनंती करतो.',
+      summaryDeva: 'राजा पुरूरवा आणि अप्सरा उर्वशी यांची ही प्रेमकथा आहे. त्यांचा संवाद ऋग्वेदातही (१०.९५) आहे. शतपथ ब्राह्मणात त्यामागची पूर्ण गोष्ट सांगितली आहे. कालिदासांनी याच कथेवर ‘विक्रमोर्वशीय’ हे नाटक लिहिले. खालची ओळ ऋग्वेदातल्या संवादाची सुरुवात आहे. राजा तिला थांबून बोलण्याची विनंती करतो.',
       verse: {
         deva: 'हये जाये मनसा तिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु ।',
         trans: 'haye jāye manasā tiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu |',

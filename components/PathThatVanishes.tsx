@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['With a guru?', 'Then you follow, and don’t look', 'He had been groomed as a “World Teacher” himself. On 3 August 1929 he dissolved the Order founded for him: “I do not want followers.”'],
-    mr: ['गुरूबरोबर?', 'मग तुम्ही मागे चालता, पाहत नाही', '‘जगद्गुरू’ म्हणून त्यांनाच घडवले जात होते. ३ ऑगस्ट १९२९ ला त्यांनी त्यांच्यासाठी स्थापन केलेला संघच विसर्जित केला: ‘मला अनुयायी नकोत.’'] },
+    mr: ['गुरूबरोबर?', 'मग तुम्ही मागे चालता, पाहत नाही', '‘जगद्गुरू’ म्हणून त्यांनाच घडवले जात होते. त्यांच्यासाठी स्थापन झालेला संघ त्यांनी ३ ऑगस्ट १९२९ ला स्वतःच विसर्जित केला: ‘मला अनुयायी नकोत.’'] },
   { en: ['With a book?', 'Then you know the words', 'The word “tree” is not the tree. Whoever has the word ready often no longer looks up.'],
     mr: ['पुस्तकाने?', 'मग तुम्हाला शब्द कळतात', '‘झाड’ हा शब्द म्हणजे झाड नाही. शब्द तयार असला, की वर बघायचेच राहून जाते.'] },
   { en: ['With a method?', 'Then you practise what you expect', 'Ten steps to silence? What you find at the end is what the method promised at the beginning.'],

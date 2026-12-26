@@ -5,11 +5,11 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { en: ['1. Friends', '“Have some jamun”', 'The monkey sits on his tree and throws down sweet fruit. The crocodile takes some home for his wife.'],
-    mr: ['१. मैत्री', '‘घे, जांभळे खा’', 'माकड झाडावरून गोड जांभळे टाकते. मगर ती बायकोसाठी घरी नेते.'] },
+    mr: ['१. मैत्री', '‘घे, जांभळे खा’', 'माकड झाडावरून गोड जांभळे टाकते. मगर ती बायकोसाठी घरी नेतो.'] },
   { en: ['2. The wish', '“His heart must be even sweeter”', 'Someone who eats such fruit every day … The wife won’t let go of the idea.'],
     mr: ['२. हट्ट', '‘त्याचे काळीज किती गोड असेल!’', 'रोज एवढी गोड फळे खाणारा … बायको हट्टच धरते.'] },
   { en: ['3. On his back', '“Come and visit us!”', 'In the middle of the river the crocodile tells him the truth. He has a bad conscience.'],
-    mr: ['३. पाठीवर', '‘चल, आमच्या घरी!’', 'नदीच्या मध्यावर मगर खरे सांगते. तिलाही वाईट वाटत असते.'] },
+    mr: ['३. पाठीवर', '‘चल, आमच्या घरी!’', 'नदीच्या मध्यावर मगर खरे सांगतो. त्यालाही वाईट वाटत असते.'] },
   { en: ['4. A cool head', '“Oh! I left it on the tree”', '“Why didn’t you say so? We monkeys keep our hearts up there. Quick, let’s go back!”'],
     mr: ['४. शांत डोके', '‘अरेरे! काळीज झाडावरच राहिले’', '‘आधी सांगायचे ना! आम्ही माकडे काळीज झाडावरच ठेवतो. चल लवकर, घेऊन येऊ!’'] },
   { en: ['5. One jump', '“Whoever has two hearts?”', 'The monkey is back on his tree. The friendship is gone. Keeping your wits in trouble gets you across, says the text. Losing what you have gained is the title of this book.'],

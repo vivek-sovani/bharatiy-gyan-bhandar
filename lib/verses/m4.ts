@@ -207,7 +207,7 @@ export const M4: Verse[] = [
           ['इंद्र', 'पाऊस आणि बळ', 'इंद्र वृत्राला मारून अडलेले पाणी मोकळे करतो. आज एखादी अडकलेली गोष्ट सुटली असेल, तर ती आठवा.'],
           ['मित्र', 'दिलेला शब्द', 'हा मैत्रीचा आणि कराराचा देव आहे. आज कोणी तुम्हाला दिलेला शब्द पाळला का? तुम्ही कोणाला दिलेला पाळला का?'],
           ['वरुण', 'जगाची शिस्त', 'वरुण ऋत, म्हणजे जगाचा नियम सांभाळतो. ठरल्या वेळी उगवणारा सूर्य आणि आपल्या चुकीची मनाला लागणारी टोचणी, दोन्ही त्याची आठवण देतात.'],
-          ['यम', 'गेलेल्यांची आठवण', 'ऋग्वेदात यम हा मृत्यूची वाट पहिल्यांदा चाललेला, पितरांचा राजा आहे. आज कोणी गेलेले माणूस आठवले असेल, तर ते नावही या यादीत आहे.'],
+          ['यम', 'गेलेल्यांची आठवण', 'ऋग्वेदात यम हा मृत्यूची वाट पहिल्यांदा चाललेला, पितरांचा राजा आहे. आज कोणी गेलेले माणूस आठवले असेल, तर त्या आठवणीशी जोडलेले यमाचे नावही या यादीत आहे.'],
           ['मातरिश्वा', 'वारा आणि श्वास', 'तो दुरून अग्नी घेऊन आला, असे ऋग्वेद सांगतो. पुढे हे वाऱ्याचे नाव झाले. एक सावकाश श्वास घ्या आणि सोडा.'],
         ],
       },
@@ -292,7 +292,7 @@ export const M4: Verse[] = [
         items: [
           ['बोलण्यातली', 'लागणारा शब्द', 'ज्या माणसावर आपण पटकन चिडतो, त्याला आज एक टोचणारे वाक्य कमी बोला. मुद्दा सांगता येतो, टोमणा गाळता येतो.'],
           ['सगळ्यांना एकच माप', 'एकाचा राग दुसऱ्यावर', 'रुरू एका सापाचा राग सगळ्या सापांवर काढत होता. ‘ही माणसे अशीच असतात’ असे मनात आले, तर समोरच्या माणसाने स्वतः काय केले ते आठवा.'],
-          ['मुक्या प्राण्यांना', 'सवयीने होणारी', 'कुत्र्याला मारलेला दगड, पाण्याविना राहिलेली कुंडीतली झाडे. यात राग नसतो, फक्त लक्ष नसते.'],
+          ['मुक्या प्राण्यांना', 'सवयीने होणारी', 'कुत्र्याला सहज म्हणून मारलेला दगड, पाण्याविना राहिलेली कुंडीतली झाडे. यात राग नसतो, पण आपल्यामुळे इजा होते आहे, हे लक्षात येत नाही.'],
           ['गमतीतली', 'थट्टेची जखम', 'गवताचा साप ही फक्त थट्टा होती, पण मित्र बेशुद्ध पडला. ज्या थट्टेत समोरचा हसत नाही, ती थांबवा.'],
           ['स्वतःला', 'आपणही प्राणीच आहोत', 'श्लोकात सर्व प्राणी म्हटले आहे, त्यात आपणही आलो. झोप मोडून, उपाशी राहून किंवा स्वतःला दूषणे देऊन आपण किती त्रास देतो ते पाहा.'],
         ],
@@ -331,7 +331,7 @@ export const M4: Verse[] = [
         items: [
           ['In words', 'The remark that stings', 'Think of the person you snap at most easily, and say one sharp thing less today. You can still make your point and leave out the jab.'],
           ['In judging a group', 'One person’s blame on another', 'Ruru was angry with one snake and punished them all. If you catch yourself thinking “those people are always like that”, ask what this one person has actually done.'],
-          ['To animals and plants', 'Harm by habit', 'Someone throws a stone at a dog, or a potted plant goes without water. Often there is no anger in it, only a lack of attention.'],
+          ['To animals and plants', 'Harm by habit', 'Someone throws a stone at a dog, or a potted plant goes without water. Often there is no anger in it. We simply do not notice that we are causing harm.'],
           ['In jokes', 'Fun that hurts', 'The grass snake was only a joke, but the friend fainted from fear. If the other person is not laughing, stop there.'],
           ['To yourself', 'You breathe too', 'The verse says all that live, and that includes you. Notice how you treat yourself when you skip sleep, skip meals, or call yourself names.'],
         ],
@@ -457,7 +457,7 @@ export const M4: Verse[] = [
         ['कोल्हा', 'हरणाला पहिल्यांदा भेटलास, तेव्हा तूही अनोळखीच होतास ना? हा आपला, तो परका, असा हिशोब कोत्या मनाचे करतात. मोठ्या मनाला सगळी पृथ्वीच कुटुंब असते.'],
         'हरणाला हे पटते आणि तिघे एकत्र राहू लागतात. काही दिवसांनी कोल्हा हरणाला पिकाने भरलेले एक शेत दाखवतो. तिथे हरीण शेतकऱ्याच्या फासात अडकते, आणि आता याचे मांस मिळेल म्हणून कोल्हा आनंदतो.',
         ['हरीण', 'मित्रा, लवकर हा फास तोड.'],
-        ['कोल्हा', 'हा फास स्नायूंचा आहे. आज माझे व्रत आहे, त्याला दात कसा लावू?'],
+        ['कोल्हा', 'हा फास प्राण्यांच्या स्नायूंपासून केलेला आहे. आज माझे व्रत आहे, त्याला दात कसा लावू?'],
         'संध्याकाळी कावळा शोधत येतो. त्याच्या सांगण्यावरून हरीण मेल्यासारखे पडून राहते. शेतकरी फास सोडतो, आणि कावळ्याची हाक येताच हरीण पळून जाते. शेतकऱ्याने फेकलेली काठी झुडपात लपलेल्या कोल्ह्याला लागते.',
       ],
       wheel: {
@@ -499,7 +499,7 @@ export const M4: Verse[] = [
         ['Jackal', 'Were you not a stranger too on the day you first met the deer? Small minds count who is ours and who is not. For a large heart the whole earth is a family.'],
         'The deer is won over, and the three live together. Some days later the jackal shows the deer a field full of grain. There the deer is caught in the farmer’s snare, and the jackal is glad, because now he will have meat.',
         ['Deer', 'Friend, cut this snare quickly.'],
-        ['Jackal', 'It is made of sinew, and I am keeping a vow today. How can I put my teeth to it?'],
+        ['Jackal', 'It is made from animal sinew, and I am keeping a vow today. How can I put my teeth to it?'],
         'In the evening the crow comes looking for his friend. On his advice the deer lies as if dead. The farmer loosens the snare, the crow calls out, and the deer runs. The stick the farmer throws hits the jackal, who is hiding in the bushes.',
       ],
       wheel: {
@@ -530,14 +530,14 @@ export const M4: Verse[] = [
     mr: {
       title: 'न्याय जपला, तर तो आपल्याला जपतो',
       source: 'मनुस्मृती ८.१५',
-      meaning: 'धर्म मारला, तर तोच मारणाऱ्याचा नाश करतो. धर्माचे रक्षण केले, तर तो रक्षण करतो. म्हणून धर्म मारू नये, नाहीतर मारला गेलेला धर्म आपलाच नाश करेल.',
+      meaning: 'जो धर्माचा घात करतो, त्याचा नाश धर्मच करतो. जो धर्माचे रक्षण करतो, त्याचे रक्षण धर्म करतो. म्हणून धर्माचा घात करू नये, नाहीतर तोच आपला नाश करेल.',
       who: 'मनुस्मृतीच्या आठव्या अध्यायात राजाने न्यायनिवाडा कसा करावा हे सांगितले आहे. हा श्लोक न्यायसभेत बसणाऱ्यांसाठी आहे. इथे धर्म म्हणजे मुख्यतः न्याय.',
       words: [
         ['धर्मः एव हतः', 'मारला गेलेला धर्मच'],
         ['हन्ति', 'नाश करतो'],
         ['धर्मः रक्षति रक्षितः', 'जपलेला धर्म आपल्याला जपतो'],
         ['तस्मात्', 'म्हणून'],
-        ['धर्मः न हन्तव्यः', 'धर्म मारू नये'],
+        ['धर्मः न हन्तव्यः', 'धर्माचा घात करू नये'],
         ['मा नः अवधीत्', 'आपला नाश न करो'],
         ['धर्मः हतः', 'मारला गेलेला धर्म'],
       ],

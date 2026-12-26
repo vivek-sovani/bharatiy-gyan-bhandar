@@ -131,7 +131,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     meaningEn: "As a person’s resolve is in this world, so that person becomes after leaving it.",
     explanationEn: "This is from the teaching of the sage Śāṇḍilya. It opens by saying that all this is Brahman and that one should meditate on it with a quiet mind. Right after our sentence it adds, “So let a person form a resolve.”",
     meaningMr: "या जगात माणसाचा जसा निश्चय असतो, तसाच तो इथून गेल्यावर होतो.",
-    explanationMr: "हे शांडिल्य ऋषींच्या शिकवणीतले वाक्य आहे. ‘हे सगळे ब्रह्मच आहे, शांत मनाने त्याचे ध्यान करावे,’ असे सांगून ती सुरू होते. या वाक्याच्या लगेच पुढे ‘म्हणून माणसाने निश्चय करावा’ असे म्हटले आहे.",
+    explanationMr: "हे शांडिल्य ऋषींच्या शिकवणीतले वाक्य आहे. ‘हे सगळे ब्रह्मच आहे, शांत मनाने त्याचे ध्यान करावे,’ असे सांगून ही शिकवण सुरू होते. या वाक्याच्या लगेच पुढे ‘म्हणून माणसाने निश्चय करावा’ असे म्हटले आहे.",
     page: "what-you-dwell-on",
   },
   {
@@ -358,7 +358,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     source: "मनुस्मृति ८.१५",
     meaningEn: "When dharma is destroyed, it destroys. When dharma is protected, it protects. So dharma must not be destroyed, or the dharma we have destroyed may destroy us.",
     explanationEn: "The eighth chapter of the Manusmṛti tells a king how to judge disputes. This verse is meant for those who sit in the court. Dharma here chiefly means justice.",
-    meaningMr: "धर्म मारला, तर तोच मारणाऱ्याचा नाश करतो. धर्माचे रक्षण केले, तर तो रक्षण करतो. म्हणून धर्म मारू नये, नाहीतर मारला गेलेला धर्म आपलाच नाश करेल.",
+    meaningMr: "जो धर्माचा घात करतो, त्याचा नाश धर्मच करतो. जो धर्माचे रक्षण करतो, त्याचे रक्षण धर्म करतो. म्हणून धर्माचा घात करू नये, नाहीतर तोच आपला नाश करेल.",
     explanationMr: "मनुस्मृतीच्या आठव्या अध्यायात राजाने न्यायनिवाडा कसा करावा हे सांगितले आहे. हा श्लोक न्यायसभेत बसणाऱ्यांसाठी आहे. इथे धर्म म्हणजे मुख्यतः न्याय.",
     page: "protect-what-is-just",
   },
