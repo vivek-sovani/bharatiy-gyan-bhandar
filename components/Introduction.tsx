@@ -141,14 +141,14 @@ export default function Introduction() {
               <>
                 <li>
                   रोज एक <a href="#hero"><strong>महावाक्य</strong></a> आणि एक <a href="#daily"><strong>सुभाषित</strong></a> वाचा. अर्थ हवा असेल, तर{' '}
-                  <strong>“विवेचन पहा”</strong> दाबा. दुसरे हवे असेल, तर <strong>“↻ दुसरे वचन”</strong>.
+                  <strong>“विवेचन पाहा”</strong> दाबा. दुसरे हवे असेल, तर <strong>“↻ दुसरे वचन”</strong>.
                 </li>
                 <li>
                   <a href="#sections"><strong>संपूर्ण संग्रह</strong></a> चाळा. वैदिक काळापासून आजपर्यंतचे सगळे २८ विभाग त्यात
                   कालक्रमाने आहेत.
                 </li>
                 <li>
-                  हे ग्रंथ कोणी घडवले? त्या ऋषी, आचार्य आणि संतांना <a href="#contributors"><strong>योगदानकर्ते</strong></a> या
+                  हे ग्रंथ कोणी घडवले? त्या ऋषी, आचार्य आणि संतांना <a href="#contributors"><strong>योगदाते</strong></a> या
                   भागात भेटा.
                 </li>
                 <li>

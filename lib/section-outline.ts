@@ -885,14 +885,14 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "vaiyakarana-legacy",
     "title": "व्याकरणकारांचा वारसा",
-    "epithet": "छोटे पुस्तक, न संपणारे वाचक"
+    "epithet": "ग्रंथ छोटा, पण अभ्यास पिढ्यान् पिढ्यांचा"
    }
   ],
   "yantra": [
    {
     "id": "yantra",
     "title": "यंत्र",
-    "epithet": "हलणारे भाग नसलेले यंत्र"
+    "epithet": "पूजेसाठी आणि ध्यानासाठी काढलेली आकृती"
    },
    {
     "id": "sri-yantra",
@@ -1181,7 +1181,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "gaudiya",
     "title": "गौडीय आणि वारकरी",
-    "epithet": "पायांनी केलेली प्रार्थना"
+    "epithet": "चालत आणि नाचत केलेली भक्ती"
    }
   ],
   "kavya-poets": [
@@ -1250,7 +1250,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "pingala",
     "title": "पिंगल",
-    "epithet": "चाली मोजणारे"
+    "epithet": "छंदांतल्या रचना मोजणारे"
    }
   ],
   "subhashita": [
@@ -1353,7 +1353,7 @@ export const SECTION_OUTLINE: Record<'en' | 'mr', Record<string, OutlineItem[]>>
    {
     "id": "ambedkar",
     "title": "डॉ. बाबासाहेब आंबेडकर",
-    "epithet": "ज्यांनी नवा पाया घातला"
+    "epithet": "समतेचा नवा पाया घालणारे"
    },
    {
     "id": "krishnamurti",

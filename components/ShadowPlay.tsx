@@ -5,7 +5,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 
 const ITEMS = [
   { moon: [212, 100], seen: 'red', en: ['Full moon, in the shadow', 'Eclipse of the moon', 'The earth stands between them and its shadow falls on the moon. Whoever has night can see it, half the world at once.'],
-    mr: ['पौर्णिमा, सावलीत', 'चंद्रग्रहण', 'पृथ्वी मधे येते आणि तिची सावली चंद्रावर पडते. जिथे रात्र असते तिथल्या, म्हणजे निम्म्या जगातल्या, सगळ्यांना ते एकाच वेळी दिसते.'] },
+    mr: ['पौर्णिमा, सावलीत', 'चंद्रग्रहण', 'पृथ्वी मध्ये येते आणि तिची सावली चंद्रावर पडते. जिथे रात्र असते तिथल्या, म्हणजे निम्म्या जगातल्या, सगळ्यांना ते एकाच वेळी दिसते.'] },
   { moon: [212, 58], seen: 'full', en: ['Full moon, above it', 'Just a full moon', 'The moon’s path is a little tilted. Most months it slips past above or below the shadow, and nothing happens.'],
     mr: ['पौर्णिमा, सावलीच्या वर', 'नुसतीच पौर्णिमा', 'चंद्राची वाट थोडी कललेली आहे. म्हणून बहुतेक महिन्यांत तो सावलीच्या वरून किंवा खालून निघून जातो, आणि काहीच घडत नाही.'] },
   { moon: [118, 100], seen: 'ring', en: ['New moon, in line', 'Eclipse of the sun', 'Now the moon is in front of the sun. Its shadow is small and touches only a narrow strip of the earth. Day turns to dusk there for a few minutes.'],

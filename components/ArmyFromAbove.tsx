@@ -7,7 +7,7 @@ const line = (n: number, f: (i: number) => [number, number]) => Array.from({ len
 const ITEMS = [
   { danger: ['all'], dots: [...line(11, (i) => [40 + i * 18, 92] as [number, number]), ...line(11, (i) => [40 + i * 18, 108] as [number, number]), ...line(11, (i) => [40 + i * 18, 124] as [number, number])],
     en: ['Danger everywhere', 'Daṇḍa, the staff', 'A long even column, equally strong all along. The king is in the middle, elephants and horsemen on both sides.'],
-    mr: ['सगळीकडून धोका', 'दंड', 'लांब, सरळ रांग. पुढे, मागे, मधे सारखीच मजबूत. राजा मध्यभागी, आणि दोन्ही बाजूंना हत्ती नि घोडेस्वार.'] },
+    mr: ['सगळीकडून धोका', 'दंड', 'लांब, सरळ रांग. पुढे, मागे, मध्ये सारखीच मजबूत. राजा मध्यभागी, आणि दोन्ही बाजूंना हत्ती नि घोडेस्वार.'] },
   { danger: ['left'], dots: [...line(6, (i) => [200 + i * 6, 108] as [number, number]), ...line(9, (i) => [40 + i * 17, 108 - (9 - i) * 5.5] as [number, number]), ...line(9, (i) => [40 + i * 17, 108 + (9 - i) * 5.5] as [number, number]), ...line(7, (i) => [40, 76 + i * 11] as [number, number])],
     en: ['Danger from behind', 'Śakaṭa, the cart', 'Narrow in front, broad at the back. Whoever attacks from the rear runs into the thickest part.'],
     mr: ['मागून धोका', 'शकट, म्हणजे गाडा', 'पुढे निमुळता, मागे रुंद. मागून येणारा थेट सर्वांत दाट भागावरच आदळतो.'] },

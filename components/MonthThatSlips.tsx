@@ -11,7 +11,7 @@ const ITEMS = [
   { years: 3, en: ['After nearly 3 years', 'A whole month!', 'Now the gap is as wide as a full month. Time to do something.'],
     mr: ['जवळजवळ ३ वर्षांनंतर', 'अख्खा महिना!', 'आता अंतर झाले एका पूर्ण महिन्याएवढे. काहीतरी करायलाच हवे.'] },
   { years: 3, extra: true, en: ['Add a month', 'Both level again', 'An extra month, adhika māsa, is slipped in, and sun and moon start side by side once more. We still do it today.'],
-    mr: ['एक महिना घाला', 'पुन्हा दोघे बरोबर', 'मधे एक अधिक महिना घातला, की सूर्य आणि चंद्र पुन्हा खांद्याला खांदा लावून निघतात. अधिक मास आपण आजही पाळतो!'] },
+    mr: ['एक महिना घाला', 'पुन्हा दोघे बरोबर', 'मध्ये एक अधिक महिना घातला, की सूर्य आणि चंद्र पुन्हा खांद्याला खांदा लावून निघतात. अधिक मास आपण आजही पाळतो!'] },
   { years: 16, en: ['If nobody did anything', 'Diwali in summer', 'After about sixteen years the festivals would have slipped by half a year. That is why months were being added even in Vedic times.'],
     mr: ['काहीच केले नाही, तर?', 'दिवाळी ऐन उन्हाळ्यात', 'साधारण सोळा वर्षांत सण अर्ध्या वर्षाने सरकले असते. म्हणूनच वेदकाळापासून महिना वाढवत आले आहेत.'] },
 ];

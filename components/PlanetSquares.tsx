@@ -6,7 +6,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 type Text = { en: string; mr: string };
 
 const PLANETS: { id: string; name: Text; text: Text }[] = [
-  { id: 'sun', name: { en: 'Sun', mr: 'सूर्य' }, text: { en: 'The Sun starts with 1 to 9. Every line gives fifteen.', mr: 'सूर्याची सुरुवात १ ते ९ ने. कोणतीही ओळ घ्या, बेरीज पंधरा.' } },
+  { id: 'sun', name: { en: 'Sun', mr: 'सूर्य' }, text: { en: 'The Sun starts with 1 to 9. Every line gives fifteen.', mr: 'सूर्याच्या चौकोनात १ ते ९ हे आकडे असतात. कोणतीही ओळ घ्या, बेरीज पंधरा.' } },
   { id: 'moon', name: { en: 'Moon', mr: 'चंद्र' }, text: { en: 'Add one to each number, and there is the Moon. The sum grows by three.', mr: 'प्रत्येक आकड्यात एक मिळवा, की झाला चंद्र. बेरीज तीनने वाढते.' } },
   { id: 'mars', name: { en: 'Mars', mr: 'मंगळ' }, text: { en: 'One more again. The numbers have changed, but the pattern has not.', mr: 'पुन्हा एक मिळवा. आकडे बदलले, रचना तीच राहिली.' } },
   { id: 'mercury', name: { en: 'Mercury', mr: 'बुध' }, text: { en: 'The middle number is eight now. Multiply it by three, and you have the sum.', mr: 'आता मधला आकडा आठ. त्याची तिप्पट म्हणजेच बेरीज.' } },

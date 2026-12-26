@@ -83,7 +83,7 @@ export default function OneLineOrMany() {
       </div>
       <figcaption>
         {mr
-          ? 'रेषा इथे प्रत्यक्ष मोजून काढल्या आहेत. हा नियम साध्या आयताकृती जाळीचा आहे. खऱ्या कोलममध्ये बायका मधे रेघ वळवून हवे ते घडवतात.'
+          ? 'रेषा इथे प्रत्यक्ष मोजून काढल्या आहेत. हा नियम साध्या आयताकृती जाळीचा आहे. खऱ्या कोलममध्ये बायका मध्ये रेघ वळवून हवे ते घडवतात.'
           : 'The lines are really traced here, not painted in advance. The rule holds for plain rectangular grids. In real kolams the women turn the line in between and get whatever they want.'}
       </figcaption>
     </figure>

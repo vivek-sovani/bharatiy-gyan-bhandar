@@ -179,7 +179,7 @@ export default function UpavedaDetail({ id, contexts }: { id: string; contexts: 
               <div className="sec-panel">
                 <div className="sec-panel-l">
                   <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                    <Glyph /> {lang === 'mr' ? 'उपवेद परिचय' : 'Upaveda Profile'}
+                    <Glyph /> {lang === 'mr' ? 'उपवेदाचा परिचय' : 'Upaveda Profile'}
                   </div>
               
                   <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -217,7 +217,7 @@ export default function UpavedaDetail({ id, contexts }: { id: string; contexts: 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर उपवेद पहा' : 'Explore Other Upavedas'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर उपवेद पाहा' : 'Explore Other Upavedas'}</h4>
           <div className="see-grid">
             {otherUpavedas.map((u) => (
               <Link key={u.id} className="see-link" href={`/upavedas/${u.id}/`}>

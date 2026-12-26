@@ -68,7 +68,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
       <section className="frame">
         <div className="shell">
           <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Glyph /> {lang === 'mr' ? 'पुराणांच्या वर्गीकरणाचा परिचय' : 'Purāṇa Group Profile'}
+            <Glyph /> {lang === 'mr' ? 'या गटाचा परिचय' : 'Purāṇa Group Profile'}
           </div>
           
           <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -77,11 +77,11 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
               <dd>{data.deity}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'वैश्विक गुण' : 'Predominant Guṇa'}</dt>
+              <dt>{lang === 'mr' ? 'प्रमुख गुण' : 'Predominant Guṇa'}</dt>
               <dd>{data.guna}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'ग्रंथ संख्या' : 'Included Purāṇas'}</dt>
+              <dt>{lang === 'mr' ? 'पुराणांची संख्या' : 'Included Purāṇas'}</dt>
               <dd>{lang === 'mr' ? '६ प्रमुख पुराणे' : '6 Major Purāṇas'}</dd>
             </div>
           </dl>
@@ -93,7 +93,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'समाविष्ट पुराणे' : 'Included Texts'}</div>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'या गटातील पुराणे' : 'Included Texts'}</div>
               <h2>{lang === 'mr' ? `सहा ${data.title}` : `The 6 Purāṇas of ${data.title}`}</h2>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
                   {text.name}
                 </h4>
                 <div className="byline" style={{ fontSize: '0.85rem', color: 'var(--maroon)', margin: '0.2rem 0 0.5rem 0' }}>
-                  {lang === 'mr' ? 'अंदाजे श्लोक संख्या: ' : 'Approx. Verse Count: '} {text.verses}
+                  {lang === 'mr' ? 'श्लोकसंख्या (अंदाजे): ' : 'Approx. Verse Count: '} {text.verses}
                 </div>
                 <p style={{ fontSize: '0.94rem', color: 'var(--ink-soft)', marginTop: '0.2rem', marginBottom: 0, flex: 1 }}>
                   {text.desc}
@@ -167,7 +167,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
               <span>{lang === 'mr' ? 'मुख्य देव: ' : 'Primary Deity: '}</span>
               <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.deity}</span>
               <span style={{ color: 'var(--ink-soft)' }}>—</span>
-              <span>{lang === 'mr' ? 'प्राधान्य गुण: ' : 'Predominant Guṇa: '} {data.guna}</span>
+              <span>{lang === 'mr' ? 'प्रमुख गुण: ' : 'Predominant Guṇa: '} {data.guna}</span>
             </div>
             {data.explanation.map((para, i) => (
               <p key={i} className="lede" style={{ marginTop: i ? '0.9rem' : '1.5rem', maxWidth: '64ch' }}>{para}</p>
@@ -198,7 +198,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर पुराणे पहा' : 'Explore Other Purāṇa Groups'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर पुराणे पाहा' : 'Explore Other Purāṇa Groups'}</h4>
           <div className="see-grid">
             {otherPuranaGroups.map((p) => (
               <Link key={p.id} className="see-link" href={`/puranas/${p.id}/`}>

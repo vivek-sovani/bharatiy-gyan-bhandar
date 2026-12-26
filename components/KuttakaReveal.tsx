@@ -17,7 +17,7 @@ export default function KuttakaReveal() {
       <button type="button" className="kuttaka-toggle" onClick={() => setRevealed((v) => !v)}>
         {revealed
           ? (isMr ? '← पायऱ्या लपवा' : '← Hide the steps')
-          : (isMr ? 'पायऱ्या पहा →' : 'Reveal the steps →')}
+          : (isMr ? 'पायऱ्या पाहा →' : 'Reveal the steps →')}
       </button>
 
       {revealed && (

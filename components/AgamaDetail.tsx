@@ -99,7 +99,7 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
           <div className="frame-hd">
             <div className="title-block">
               <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'मूलभूत संकल्पना' : 'Key Concepts'}</div>
-              <h2>{lang === 'mr' ? 'महत्त्वाच्या संकल्पना व व्याख्या' : 'Core Esoteric & Philosophical Concepts'}</h2>
+              <h2>{lang === 'mr' ? 'महत्त्वाच्या संकल्पना आणि त्यांचे अर्थ' : 'Core Esoteric & Philosophical Concepts'}</h2>
             </div>
           </div>
 
@@ -177,7 +177,7 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
               <div className="sec-panel">
                 <div className="sec-panel-l">
                   <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                    <Glyph /> {lang === 'mr' ? 'आगम प्रवाहांचा परिचय' : 'Āgama Stream Profile'}
+                    <Glyph /> {lang === 'mr' ? 'या आगम परंपरेचा परिचय' : 'Āgama Stream Profile'}
                   </div>
               
                   <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -186,11 +186,11 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
                       <dd>{data.deity}</dd>
                     </div>
                     <div className="sec-kv-row">
-                      <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Canonical Literature'}</dt>
+                      <dt>{lang === 'mr' ? 'प्रमाण ग्रंथ' : 'Canonical Literature'}</dt>
                       <dd>{data.texts}</dd>
                     </div>
                     <div className="sec-kv-row">
-                      <dt>{lang === 'mr' ? 'उपासना गाभा' : 'Core Focus'}</dt>
+                      <dt>{lang === 'mr' ? 'मुख्य विचार' : 'Core Focus'}</dt>
                       <dd>{data.focus}</dd>
                     </div>
                   </dl>
@@ -215,7 +215,7 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर आगम प्रवाह पहा' : 'Explore Other Āgama Streams'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर आगम परंपरा पाहा' : 'Explore Other Āgama Streams'}</h4>
           <div className="see-grid">
             {otherAgamas.map((a) => (
               <Link key={a.id} className="see-link" href={`/agamas/${a.id}/`}>

@@ -68,7 +68,7 @@ export default function NastikaDetail({ id, contexts }: { id: string; contexts: 
       <section className="frame">
         <div className="shell">
           <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Glyph /> {lang === 'mr' ? 'दर्शन परिचय' : 'School Profile'}
+            <Glyph /> {lang === 'mr' ? 'दर्शनाचा परिचय' : 'School Profile'}
           </div>
           
           <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -77,7 +77,7 @@ export default function NastikaDetail({ id, contexts }: { id: string; contexts: 
               <dd>{data.founder}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'प्रामाणिक ग्रंथ' : 'Key Literature'}</dt>
+              <dt>{lang === 'mr' ? 'प्रमाण ग्रंथ' : 'Key Literature'}</dt>
               <dd>{data.texts}</dd>
             </div>
             <div className="sec-kv-row">
@@ -197,7 +197,7 @@ export default function NastikaDetail({ id, contexts }: { id: string; contexts: 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर नास्तिक दर्शने पहा' : 'Explore Other Nāstika Darśanas'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर नास्तिक दर्शने पाहा' : 'Explore Other Nāstika Darśanas'}</h4>
           <div className="see-grid">
             {otherNastikas.map((n) => (
               <Link key={n.id} className="see-link" href={`/nastika-darshanas/${n.id}/`}>

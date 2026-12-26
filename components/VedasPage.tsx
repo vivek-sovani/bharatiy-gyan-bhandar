@@ -2774,10 +2774,10 @@ function VedaTabs() {
             type="button"
             className="stratum-back"
             onClick={handleBackToStrata}
-            aria-label={lang === 'mr' ? 'स्तरांकडे परत' : 'Back to strata'}
+            aria-label={lang === 'mr' ? 'वेदांच्या चार स्तरांकडे परत' : 'Back to strata'}
           >
             <span aria-hidden="true">←</span>{' '}
-            {lang === 'mr' ? 'स्तरांकडे परत' : 'Back to strata'}
+            {lang === 'mr' ? 'वेदांच्या चार स्तरांकडे परत' : 'Back to strata'}
           </button>
           <div className="panel-header">
             <span className="eyebrow" style={{ color: 'var(--maroon)' }}>

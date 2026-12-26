@@ -11,7 +11,7 @@ const ITEMS = [
   { feet: [8, 8, 8, 8], en: ['Anuṣṭubh · 32', 'Four equal steps', 'From this grew the śloka, in which the Rāmāyaṇa and most of the Mahābhārata and Gītā are composed.'],
     mr: ['अनुष्टुभ् · ३२', 'चार सारखी पावले', 'यातूनच पुढे श्लोक आला. रामायण, आणि महाभारत नि गीतेचा बराचसा भाग याच चालीत आहे.'] },
   { feet: [8, 8, 12, 8], en: ['Bṛhatī · 36', 'A long step in the middle', 'The third foot stretches to twelve. The name means “the great one”.'],
-    mr: ['बृहती · ३६', 'मधेच एक लांब पाऊल', 'तिसरा पाद बारा अक्षरांचा. बृहती म्हणजे मोठी.'] },
+    mr: ['बृहती · ३६', 'मध्येच एक लांब पाऊल', 'तिसरा पाद बारा अक्षरांचा. बृहती म्हणजे मोठी.'] },
   { feet: [8, 8, 8, 8, 8], en: ['Paṅkti · 40', 'Five in a row', 'Five feet of eight. Today paṅkti also means a row, for instance of people sitting down to a meal.'],
     mr: ['पंक्ती · ४०', 'एका ओळीत पाच', 'आठ-आठचे पाच पाद. आज आपण पंक्ती म्हणतो ती जेवणाची. तीही ओळच!'] },
   { feet: [11, 11, 11, 11], en: ['Triṣṭubh · 44', 'The poets’ favourite', 'Eleven syllables to a foot, broad and strong. About four in ten verses of the Ṛgveda are in this metre.'],

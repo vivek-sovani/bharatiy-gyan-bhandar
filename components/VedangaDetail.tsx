@@ -176,7 +176,7 @@ export default function VedangaDetail({ id, contexts }: { id: string; contexts: 
           <div className="sec-panel">
             <div className="sec-panel-l">
               <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'अंग परिचय' : 'Limb Profile'}
+                <Glyph /> {lang === 'mr' ? 'वेदांगाचा परिचय' : 'Limb Profile'}
               </div>
               
               <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -214,7 +214,7 @@ export default function VedangaDetail({ id, contexts }: { id: string; contexts: 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर वेदांगे पहा' : 'Explore Other Vedāṅgas'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर वेदांगे पाहा' : 'Explore Other Vedāṅgas'}</h4>
           <div className="see-grid">
             {otherVedangas.map((v) => (
               <Link key={v.id} className="see-link" href={`/vedangas/${v.id}/`}>

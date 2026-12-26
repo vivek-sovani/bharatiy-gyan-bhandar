@@ -74,7 +74,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
       <section className="frame">
         <div className="shell">
           <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Glyph /> {lang === 'mr' ? 'दर्शन परिचय' : 'Darśana Profile'}
+            <Glyph /> {lang === 'mr' ? 'दर्शनाचा परिचय' : 'Darśana Profile'}
           </div>
           
           <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
@@ -92,7 +92,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
             </div>
             {data.pairedSchool && (
               <div className="sec-kv-row">
-                <dt>{lang === 'mr' ? 'सहयोगी दर्शन' : 'Paired School'}</dt>
+                <dt>{lang === 'mr' ? 'जोडीचे दर्शन' : 'Paired School'}</dt>
                 <dd>
                   <Link href={`/darshanas/${data.pairedSchoolId}/`} style={{ color: 'var(--maroon)', textDecoration: 'underline' }}>
                     {data.pairedSchool}
@@ -212,7 +212,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर दर्शने पहा' : 'Explore Other Darśanas'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर दर्शने पाहा' : 'Explore Other Darśanas'}</h4>
           <div className="see-grid">
             {otherDarshanas.map((d) => (
               <Link key={d.id} className="see-link" href={`/darshanas/${d.id}/`}>

@@ -374,7 +374,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "A person of high spirit has only two ways open, like a bunch of flowers. Either it rests on everyone’s head, or it withers away in the forest.",
     explanationEn: "If someone picks a cluster of wild flowers, it is worn in the hair, and if not, it quietly drops its petals where it grew. The proud person welcomes honour, but otherwise he would rather be alone than bow to anyone. Most of us live somewhere between these two ends, and there is nothing wrong with that.",
     meaningMr: "फुलांच्या गुच्छासारखे मानी माणसाचेही दोनच मार्ग असतात. एक तर तो सगळ्यांच्या मस्तकावर विराजतो, नाही तर रानातच सुकून जातो.",
-    explanationMr: "रानात फुललेला गुच्छ कोणी खुडला, तर तो डोक्यात माळला जातो, नाही तर तो झाडावरच शांतपणे गळून जातो. स्वाभिमानी माणसाला मान मिळाला तर ठीक, नाही तर तो एकटा राहणे पसंत करतो, पण कोणापुढे वाकत नाही. आपल्यापैकी बहुतेक जण या दोन टोकांच्या मधे जगतात आणि त्यातही काही वाईट नाही.",
+    explanationMr: "रानात फुललेला गुच्छ कोणी खुडला, तर तो डोक्यात माळला जातो, नाही तर तो झाडावरच शांतपणे गळून जातो. स्वाभिमानी माणसाला मान मिळाला तर ठीक, नाही तर तो एकटा राहणे पसंत करतो, पण कोणापुढे वाकत नाही. आपल्यापैकी बहुतेक जण या दोन टोकांच्या मध्ये जगतात आणि त्यातही काही वाईट नाही.",
     source: "Nītiśataka, verse 33",
   },
   {
@@ -891,7 +891,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "When the gods churned the ocean, precious jewels did not satisfy them, and the terrible poison did not frighten them. They did not rest until they had the nectar. Steady people do not stop before they reach what they set out to do.",
     explanationEn: "In the old story the gods and the asuras churned the ocean for the nectar of immortality, and jewels and a deadly poison came up on the way. The verse shows two things that make us stop halfway: a small early success, and fear. If some work of ours has stalled, we can ask which of the two it was.",
     meaningMr: "समुद्रमंथनात अनमोल रत्ने मिळाली, तरी देव तेवढ्यावर समाधान मानून थांबले नाहीत आणि भयंकर विषालाही घाबरले नाहीत. अमृत मिळेपर्यंत त्यांनी विश्रांती घेतली नाही. धीराची माणसे ठरवलेले काम पुरे झाल्याशिवाय सोडत नाहीत.",
-    explanationMr: "देव आणि असुरांनी अमृतासाठी समुद्र घुसळला, तेव्हा आधी रत्ने आणि हालाहल विष बाहेर आले, अशी पुराणकथा आहे. काम अर्धवट सुटण्याची दोन कारणे त्यात दिसतात. एक म्हणजे मधेच मिळालेले छोटे यश, आणि दुसरे म्हणजे भीती. आपण हातात घेतलेले काम यातल्या कशामुळे थांबले आहे, हे स्वतःला विचारून पाहता येईल.",
+    explanationMr: "देव आणि असुरांनी अमृतासाठी समुद्र घुसळला, तेव्हा आधी रत्ने आणि हालाहल विष बाहेर आले, अशी पुराणकथा आहे. काम अर्धवट सुटण्याची दोन कारणे त्यात दिसतात. एक म्हणजे मध्येच मिळालेले छोटे यश, आणि दुसरे म्हणजे भीती. आपण हातात घेतलेले काम यातल्या कशामुळे थांबले आहे, हे स्वतःला विचारून पाहता येईल.",
     source: "Nītiśataka, verse 81",
   },
   {
@@ -1297,7 +1297,7 @@ export const SUBHASHITS: Subhashit[] = [
     translit: "bhrūcāturyākuñcitākṣāḥ kaṭākṣāḥ\nsnigdhā vāco lajjitāścaiva hāsāḥ |\nlīlāmandaṁ prasthitaṁ ca sthitaṁ ca\nstrīṇāmetad bhūṣaṇaṁ cāyudhaṁ ca ||",
     meaningEn: "Eyes half closed by a clever play of the brows, sidelong glances, tender words, bashful laughter, a slow and graceful walk and a pause in it. These are a woman’s ornaments, and they are her weapons too.",
     explanationEn: "An ornament is worn for beauty and a weapon is used to win. In love, the poet says, the two become one. He does not mention gold at all, and finds all the beauty in a look, a word, a smile and a way of walking. He says “weapons” in fun, and quietly admits that they have defeated him.",
-    meaningMr: "भुवयांच्या चतुर हालचालीने किंचित मिटलेले डोळे आणि तिरपे कटाक्ष, प्रेमळ बोलणे, लाजरे हसू, हळूच डौलात चालणे आणि मधेच थांबणे. हे स्त्रियांचे दागिनेही आहेत आणि शस्त्रेही.",
+    meaningMr: "भुवयांच्या चतुर हालचालीने किंचित मिटलेले डोळे आणि तिरपे कटाक्ष, प्रेमळ बोलणे, लाजरे हसू, हळूच डौलात चालणे आणि मध्येच थांबणे. हे स्त्रियांचे दागिनेही आहेत आणि शस्त्रेही.",
     explanationMr: "दागिना शोभेसाठी असतो आणि शस्त्र जिंकण्यासाठी. कवीच्या मते प्रेमात या दोन्ही गोष्टी एकच होतात. त्याने सोन्याच्या दागिन्यांचा उल्लेखही केलेला नाही, कारण नजर, बोलणे, हसू आणि चाल यांतच त्याला सगळे सौंदर्य दिसते. ‘शस्त्र’ हा शब्द थट्टेने आला आहे, आणि त्या शस्त्रापुढे आपण हरलो याची कबुलीही त्यात आहे.",
     source: "Śṛṅgāraśataka, verse 8",
   },
@@ -2002,7 +2002,7 @@ export const SUBHASHITS: Subhashit[] = [
     meaningEn: "Why so much senseless chatter? A man should turn to one of two things: the youth of beautiful women in the first flush of love, or the forest.",
     explanationEn: "In Sanskrit “yauvana”, youth, rhymes with “vana”, forest, and the poet enjoys the echo. Either give yourself to love, he says, or leave it all for the woods. He is teasing people who stay in between and only argue. We too can spend more time discussing a thing than doing it.",
     meaningMr: "अर्थ नसलेली बडबड कशाला हवी? पुरुषाने दोनच गोष्टींचा आश्रय घ्यावा. एक म्हणजे प्रेमाच्या नव्या धुंदीत असलेल्या सुंदर स्त्रियांचे तारुण्य आणि दुसरी म्हणजे वन.",
-    explanationMr: "संस्कृतात ‘यौवन’ आणि ‘वन’ हे शब्द एकमेकांशी जुळतात, आणि कवीने त्यातून गंमत साधली आहे. त्याच्या मते माणसाने एकतर संसारात मनापासून रमावे, नाहीतर सगळे सोडून रानात जावे. मधेच अडकून नुसते वाद घालणाऱ्या लोकांना तो चिमटा काढतो. आजही एखादी गोष्ट करण्यापेक्षा तिच्यावर चर्चा करण्यातच आपला वेळ जातो.",
+    explanationMr: "संस्कृतात ‘यौवन’ आणि ‘वन’ हे शब्द एकमेकांशी जुळतात, आणि कवीने त्यातून गंमत साधली आहे. त्याच्या मते माणसाने एकतर संसारात मनापासून रमावे, नाहीतर सगळे सोडून रानात जावे. मध्येच अडकून नुसते वाद घालणाऱ्या लोकांना तो चिमटा काढतो. आजही एखादी गोष्ट करण्यापेक्षा तिच्यावर चर्चा करण्यातच आपला वेळ जातो.",
     source: "Śṛṅgāraśataka, verse 72",
   },
   {
@@ -2100,8 +2100,8 @@ export const SUBHASHITS: Subhashit[] = [
     translit: "saṁsārodadhinistārapadavī na davīyasī |\nantarā dustarā na syuryadi re madirekṣaṇāḥ ||",
     meaningEn: "The way across the ocean of worldly life would not be long, if women with intoxicating eyes did not stand in between, so hard to get past.",
     explanationEn: "Calling worldly life an ocean is an old Indian image, and crossing it means reaching liberation. An ascetic admits that the way is short but that his mind gets caught. He blames women, but the obstacle is his own longing. It is not a truth about women.",
-    meaningMr: "मधेच मादक नजरेच्या स्त्रिया आडव्या आल्या नसत्या, तर संसाराचा समुद्र पार करण्याची वाट फार लांब नव्हती.",
-    explanationMr: "संसाराला समुद्र म्हणणे ही भारतीय साहित्यातली जुनी उपमा आहे आणि तो पार करणे म्हणजे मोक्ष मिळवणे. ही वाट सोपी आहे, पण आपले मन मधेच अडकते, अशी कबुली एक विरक्त माणूस देतो आहे. त्याने दोष स्त्रियांना दिला असला, तरी ते खरे नाही, कारण अडथळा त्याच्या स्वतःच्या ओढीचा आहे.",
+    meaningMr: "मध्येच मादक नजरेच्या स्त्रिया आडव्या आल्या नसत्या, तर संसाराचा समुद्र पार करण्याची वाट फार लांब नव्हती.",
+    explanationMr: "संसाराला समुद्र म्हणणे ही भारतीय साहित्यातली जुनी उपमा आहे आणि तो पार करणे म्हणजे मोक्ष मिळवणे. ही वाट सोपी आहे, पण आपले मन मध्येच अडकते, अशी कबुली एक विरक्त माणूस देतो आहे. त्याने दोष स्त्रियांना दिला असला, तरी ते खरे नाही, कारण अडथळा त्याच्या स्वतःच्या ओढीचा आहे.",
     source: "Śṛṅgāraśataka, verse 81",
   },
   {

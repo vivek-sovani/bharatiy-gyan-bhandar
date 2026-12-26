@@ -66,24 +66,24 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
       <section className="frame">
         <div className="shell">
           <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Glyph /> {lang === 'mr' ? 'ग्रंथ परिचय' : 'Epic Profile'}
+            <Glyph /> {lang === 'mr' ? 'ग्रंथाचा परिचय' : 'Epic Profile'}
           </div>
           
           <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'रचनाकार ऋषी' : 'Author'}</dt>
+              <dt>{lang === 'mr' ? 'रचनाकार' : 'Author'}</dt>
               <dd>{data.author}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'एकूण श्लोक संख्या' : 'Verse Count'}</dt>
+              <dt>{lang === 'mr' ? 'एकूण श्लोक' : 'Verse Count'}</dt>
               <dd>{data.verses}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'रचना विभाग' : 'Structure'}</dt>
+              <dt>{lang === 'mr' ? 'रचना' : 'Structure'}</dt>
               <dd>{data.structure}</dd>
             </div>
             <div className="sec-kv-row">
-              <dt>{lang === 'mr' ? 'मुख्य सूत्र / संदेश' : 'Central Message'}</dt>
+              <dt>{lang === 'mr' ? 'मुख्य संदेश' : 'Central Message'}</dt>
               <dd>{data.message}</dd>
             </div>
           </dl>
@@ -122,8 +122,8 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'प्रमुख सिद्धांत आणि संकल्पना' : 'Key Ethical Concepts'}</div>
-              <h2>{lang === 'mr' ? 'महाकाव्याचे मुख्य सिद्धांत' : 'Core Philosophical & Moral Tenets'}</h2>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'महत्त्वाच्या कल्पना' : 'Key Ethical Concepts'}</div>
+              <h2>{lang === 'mr' ? 'या महाकाव्यातील मुख्य विचार' : 'Core Philosophical & Moral Tenets'}</h2>
             </div>
           </div>
 
@@ -163,7 +163,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
             </span>
             <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
             <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span>{lang === 'mr' ? 'कर्ते ऋषी: ' : 'Author Sage: '}</span>
+              <span>{lang === 'mr' ? 'रचनाकार: ' : 'Author Sage: '}</span>
               <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.author}</span>
             </div>
             {data.explanation.map((para, i) => (
@@ -195,7 +195,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर इतिहास ग्रंथ पहा' : 'Explore Other Epics'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर इतिहासग्रंथ पाहा' : 'Explore Other Epics'}</h4>
           <div className="see-grid">
             {otherEpics.map((e) => (
               <Link key={e.id} className="see-link" href={`/itihasa/${e.id}/`}>

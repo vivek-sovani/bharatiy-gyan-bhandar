@@ -13,7 +13,7 @@ const ITEMS = [
   { en: ['10.63', '“Non-violence, truth, no theft, purity, self-control: dharma for all.”', 'And this for everybody, whatever their birth.'],
     mr: ['१०.६३', '‘अहिंसा, सत्य, अस्तेय, शौच, इंद्रियनिग्रह: सर्वांचा धर्म.’', 'आणि हे मात्र सगळ्यांसाठी, जन्म कोणताही असो.'] },
   { en: ['1927', 'A fire in Mahāḍ', 'On 25 December, at a gathering led by B. R. Ambedkar, the book was burnt, as a sign against untouchability.'],
-    mr: ['१९२७', 'महाडची होळी', '२५ डिसेंबरला डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील परिषदेत हा ग्रंथ जाळण्यात आला, अस्पृश्यतेचा निषेध म्हणून.'] },
+    mr: ['१९२७', 'महाड येथे मनुस्मृतीचे दहन', '२५ डिसेंबरला डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील परिषदेत हा ग्रंथ जाळण्यात आला, अस्पृश्यतेचा निषेध म्हणून.'] },
 ];
 
 export default function OneBookManyVoices() {

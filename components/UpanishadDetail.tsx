@@ -152,7 +152,7 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
             </span>
             <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
             <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span>{lang === 'mr' ? 'संबंधित मुख्य वेद: ' : 'Veda Association: '}</span>
+              <span>{lang === 'mr' ? 'वेद: ' : 'Veda Association: '}</span>
               <span style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaAssociation}</span>
             </div>
             <p className="lede" style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
@@ -185,20 +185,20 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
           <div className="sec-panel">
             <div className="sec-panel-l">
               <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Glyph /> {lang === 'mr' ? 'उपनिषद परिचय' : 'Upaniṣad Profile'}
+                <Glyph /> {lang === 'mr' ? 'उपनिषदाचा परिचय' : 'Upaniṣad Profile'}
               </div>
               
               <dl className="sec-kv" style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
                 <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'वेद संबंध' : 'Associated Veda'}</dt>
+                  <dt>{lang === 'mr' ? 'कोणत्या वेदातील' : 'Associated Veda'}</dt>
                   <dd style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)' }}>{data.vedaAssociation}</dd>
                 </div>
                 <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'श्लोक / खंड संख्या' : 'Size / Verses'}</dt>
+                  <dt>{lang === 'mr' ? 'श्लोक / खंड' : 'Size / Verses'}</dt>
                   <dd>{data.versesCount}</dd>
                 </div>
                 <div className="sec-kv-row">
-                  <dt>{lang === 'mr' ? 'मुख्य गाभा' : 'Core Focus'}</dt>
+                  <dt>{lang === 'mr' ? 'मुख्य विचार' : 'Core Focus'}</dt>
                   <dd>{data.focus}</dd>
                 </div>
               </dl>
@@ -223,7 +223,7 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
       {/* See Also / Cross-Navigation */}
       <section className="see-also" style={{ background: 'var(--paper-deep)' }}>
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'इतर उपनिषदे पहा' : 'Explore Other Upaniṣads'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'इतर उपनिषदे पाहा' : 'Explore Other Upaniṣads'}</h4>
           <div className="see-grid">
             {otherUpanishads.map((u) => (
               <Link key={u.id} className="see-link" href={`/upanishads/${u.id}/`}>

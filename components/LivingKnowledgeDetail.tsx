@@ -291,7 +291,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
       {/* ── Back link ────────────────────────────────── */}
       <section className="see-also">
         <div className="shell">
-          <h4 aria-level={3}>{lang === 'mr' ? 'नेव्हिगेशन' : 'Navigation'}</h4>
+          <h4 aria-level={3}>{lang === 'mr' ? 'पुढे काय पाहायचे?' : 'Navigation'}</h4>
           <div className="see-grid">
             <Link className="see-link" href={domainHref} onClick={enterLibrary}>
               <span>
