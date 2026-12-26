@@ -95,8 +95,8 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
         <div className="shell">
           <div className="frame-hd">
             <div className="title-block">
-              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'मुख्य विभाग व रचना' : 'Structure & Key Sections'}</div>
-              <h2>{lang === 'mr' ? `${data.title} मधील प्रमुख विभाग` : `Key Books of ${data.title}`}</h2>
+              <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'ग्रंथाची रचना' : 'Structure & Key Sections'}</div>
+              <h2>{lang === 'mr' ? (data.id === 'ramayana' ? 'रामायणातील सात कांडे' : 'महाभारतातील प्रमुख पर्वे') : `Key Books of ${data.title}`}</h2>
             </div>
           </div>
           <div className="sec-grid" style={{ marginTop: '1.5rem' }}>

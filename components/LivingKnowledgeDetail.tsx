@@ -297,7 +297,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
               <span>
                 <span className="ttl">
                   {lang === 'mr'
-                    ? `← ${domain?.deva ?? t('lk.title_short')} मधील इतर योगदाने पाहा`
+                    ? '← या क्षेत्रातील इतर योगदाने पाहा'
                     : `← Explore more in ${domain?.label ?? t('lk.title_short')}`}
                 </span>
               </span>

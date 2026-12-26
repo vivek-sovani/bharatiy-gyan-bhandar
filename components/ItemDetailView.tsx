@@ -513,7 +513,7 @@ export default function ItemDetailView({
           <div className="shell">
             <h4 aria-level={3}>
               {lang === 'mr'
-                ? `${sectionTitle} मधील इतर विषय`
+                ? `${sectionTitle}: इतर विषय`
                 : `More in ${sectionTitle}`}
             </h4>
             <div className="see-grid">

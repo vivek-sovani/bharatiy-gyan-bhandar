@@ -98,7 +98,7 @@ export default function NastikaDetail({ id, contexts }: { id: string; contexts: 
           <div className="frame-hd">
             <div className="title-block">
               <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'संप्रदाय व शाखा' : 'Sub-schools & Traditions'}</div>
-              <h2>{lang === 'mr' ? `${data.title} मधील मुख्य संप्रदाय` : `Key Sub-schools of ${data.title}`}</h2>
+              <h2>{lang === 'mr' ? `${data.title} दर्शनातील मुख्य संप्रदाय` : `Key Sub-schools of ${data.title}`}</h2>
             </div>
           </div>
           <div className="sec-grid" style={{ marginTop: '1.5rem' }}>

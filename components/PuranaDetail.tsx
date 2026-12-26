@@ -94,7 +94,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
           <div className="frame-hd">
             <div className="title-block">
               <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'समाविष्ट पुराणे' : 'Included Texts'}</div>
-              <h2>{lang === 'mr' ? `${data.title} मधील ६ पुराणे` : `The 6 Purāṇas of ${data.title}`}</h2>
+              <h2>{lang === 'mr' ? `सहा ${data.title}` : `The 6 Purāṇas of ${data.title}`}</h2>
             </div>
           </div>
           <div className="sec-grid" style={{ marginTop: '1.5rem' }}>

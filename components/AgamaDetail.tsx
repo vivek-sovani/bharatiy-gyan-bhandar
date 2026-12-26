@@ -72,7 +72,7 @@ export default function AgamaDetail({ id, contexts }: { id: string; contexts: To
           <div className="frame-hd">
             <div className="title-block">
               <div className="eyebrow"><Glyph /> {lang === 'mr' ? 'शाखा व संप्रदाय' : 'Subdivisions & Sects'}</div>
-              <h2>{lang === 'mr' ? `${data.title} मधील प्रमुख संप्रदाय` : `Key Schools of ${data.title}`}</h2>
+              <h2>{lang === 'mr' ? `${data.title}ांतील प्रमुख संप्रदाय` : `Key Schools of ${data.title}`}</h2>
             </div>
           </div>
           <div className="sec-grid" style={{ marginTop: '1.5rem' }}>
