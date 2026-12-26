@@ -208,7 +208,7 @@ export const SUBHASHITS: Subhashit[] = [
     translit: "ambhojinīvanavihāravilāsameva\nhaṁsasya hanti nitarāṁ kupito vidhātā |\nna tvasya dugdhajalabhedavidhau prasiddhāṁ\nvaidagdhyakīrtimapahartumasau samarthaḥ ||",
     meaningEn: "If the Creator is angry, he can take away the swan’s joy of playing among the lotuses. But even he cannot take away its fame for the skill of separating milk from water.",
     explanationEn: "Old poets imagined that a swan could drink only the milk from a mixture of milk and water. The bird became a sign of the mind that can tell good from bad. Circumstances may cost us a home, a post or our money. The poet says that a real skill, and the good name it has earned, stay with us.",
-    meaningMr: "ब्रह्मदेव रागावला, तर तो हंसाचे कमळांच्या वनात विहरण्याचे सुख पार हिरावून घेईल. पण दूध आणि पाणी वेगळे करण्याच्या कौशल्याबद्दल हंसाची जी कीर्ती आहे, ती त्यालाही काढून घेता येणार नाही.",
+    meaningMr: "ब्रह्मदेव रागावले, तर ते हंसाचे कमळांच्या वनात विहरण्याचे सुख पार हिरावून घेतील. पण दूध आणि पाणी वेगळे करण्याच्या कौशल्याबद्दल हंसाची जी कीर्ती आहे, ती त्यांनाही काढून घेता येणार नाही.",
     explanationMr: "एकत्र मिसळलेल्या दूध आणि पाण्यातून हंस फक्त दूध पितो, अशी जुनी कविकल्पना आहे. म्हणून हंस हे चांगले आणि वाईट ओळखणाऱ्या बुद्धीचे प्रतीक झाले. घर, पद किंवा पैसा परिस्थितीमुळे जाऊ शकतो. अंगी असलेले कौशल्य आणि त्यातून मिळालेले नाव मात्र आपल्याबरोबर राहते, असे कवी सांगतात.",
     source: "Nītiśataka, verse 18",
   },

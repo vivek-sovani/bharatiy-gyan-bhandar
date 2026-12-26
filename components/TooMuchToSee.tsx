@@ -7,7 +7,7 @@ const ITEMS = [
   { en: ['1. “Show me”', 'A wish', '“I would like to see your form, Lord.” So far Arjuna has only heard.'],
     mr: ['१. ‘दाखवा ना’', 'एक इच्छा', '‘देवा, मला तुमचे रूप पाहायचे आहे.’ आतापर्यंत अर्जुनाने फक्त ऐकले आहे.'] },
   { en: ['2. Other eyes', '“Not with these eyes”', 'Kṛṣṇa gives him divine sight. With ordinary eyes one would see only the charioteer.'],
-    mr: ['२. वेगळे डोळे', '‘या डोळ्यांनी नाही’', 'कृष्ण त्याला दिव्य दृष्टी देतो. साध्या डोळ्यांनी दिसतो तो फक्त सारथी.'] },
+    mr: ['२. वेगळे डोळे', '‘या डोळ्यांनी नाही’', 'श्रीकृष्ण त्याला दिव्य दृष्टी देतात. साध्या डोळ्यांनी दिसतो तो फक्त सारथी.'] },
   { en: ['3. Everything at once', '“A thousand suns”', 'Gods, worlds, all beings in one body, without beginning, middle or end.'],
     mr: ['३. सगळे एकदम', '‘हजार सूर्य’', 'देव, लोक, सगळे जीव एकाच शरीरात. सुरुवात नाही, मध्य नाही, शेवट नाही.'] },
   { en: ['4. Time', '“I am Time”', 'Then come the mouths. Friend and enemy stream into them, like moths into a flame.'],
