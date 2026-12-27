@@ -5,10 +5,10 @@ import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import type { Essay, EssayBlock } from '@/lib/essays';
 import minutes from '@/lib/reading-minutes.json';
+import AskAgain from './AskAgain';
 import CountTheWord from './CountTheWord';
-import ReadAloud from './ReadAloud';
 
-const PICTURES: Record<string, ReactNode> = { 'count-the-word': <CountTheWord /> };
+const PICTURES: Record<string, ReactNode> = { 'count-the-word': <CountTheWord />, 'ask-again': <AskAgain /> };
 
 function Block({ b, mr }: { b: EssayBlock; mr: boolean }) {
   if (typeof b === 'string') return <p>{b}</p>;
@@ -34,7 +34,6 @@ export default function EssayPage({ essay }: { essay: Essay }) {
       <p className="verse-kind">{mr ? 'निबंध' : 'Essay'}{time ? (mr ? ` · ${time.toLocaleString('mr-IN-u-nu-deva')} मिनिटांचे वाचन` : ` · ${time} min read`) : ''}</p>
       <h1>{x.title}</h1>
       <p className="essay-dek">{x.dek}</p>
-      <ReadAloud />
       {x.opening.map((b, i) => <Block key={i} b={b} mr={mr} />)}
       {x.sections.map((s) => (
         <section key={s.head}>
