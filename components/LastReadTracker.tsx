@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useLanguage } from '@/lib/LanguageContext';
 import { saveLastRead } from '@/lib/last-read';
 
-const NOT_READING = /^\/(daily|journeys|map|privacy|quiz|search|verses)?(\/|$)/;
+const NOT_READING = /^\/(concepts|contributors|daily|introduction|journeys|library|living-knowledge\/?$|map|privacy|quiz|search|stories|today|verses)?(\/|$)/;
 
 export default function LastReadTracker() {
   const pathname = usePathname();

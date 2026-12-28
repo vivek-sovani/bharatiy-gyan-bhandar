@@ -2,7 +2,6 @@
 
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { enterLibrary } from '@/lib/home-mode';
 import { plain, prepare, search, type Prepared, type SearchEntry, type SearchText } from '@/lib/search';
 import { useQuizText } from './TodayCards';
 
@@ -82,7 +81,7 @@ export default function Search() {
           const why = reason(text, deferred);
           return (
             <li key={e.path}>
-              <Link href={e.path} onClick={() => { if (e.kind === 'concept' || e.kind === 'person') enterLibrary(); }}>
+              <Link href={e.path}>
                 <span className="search-kind">{t(`search.kind_${e.kind}`)}</span>
                 <span className="search-title">{text.title}</span>
                 <span className="search-about">{text.about}</span>

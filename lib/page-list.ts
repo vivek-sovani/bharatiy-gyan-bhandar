@@ -106,7 +106,7 @@ export function pageEntries(): SearchEntry[] {
   return out;
 }
 
-// Concepts and contributors open as cards on the home page rather than as pages of their own.
+// Concepts and contributors open as cards on their list page rather than as pages of their own.
 export function cardEntries(): SearchEntry[] {
   const conceptsMr = byId(CONCEPTS_MR);
   const contribMr = byId(CONTRIB_MR);
@@ -114,7 +114,7 @@ export function cardEntries(): SearchEntry[] {
     ...CONCEPTS_EN.map((c): SearchEntry => {
       const m = conceptsMr.get(c.id) ?? c;
       return {
-        kind: 'concept', path: `/?open=${c.id}#concepts`,
+        kind: 'concept', path: `/concepts/?open=${c.id}`,
         en: { title: c.name, about: c.gloss, more: words(c.deva, ...(c.tags ?? [])) },
         mr: { title: m.name, about: m.blurb, more: words(m.deva, m.gloss, ...(m.tags ?? [])) },
       };
@@ -122,7 +122,7 @@ export function cardEntries(): SearchEntry[] {
     ...CONTRIB_EN.map((c): SearchEntry => {
       const m = contribMr.get(c.id) ?? c;
       return {
-        kind: 'person', path: `/?open=${c.id}#contributors`,
+        kind: 'person', path: `/contributors/?open=${c.id}`,
         en: { title: c.name, about: c.blurb, more: words(c.deva, c.epithet, c.tradition, ...c.works) },
         mr: { title: m.name, about: m.blurb, more: words(m.deva, m.epithet, m.tradition, ...m.works) },
       };

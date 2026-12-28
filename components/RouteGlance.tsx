@@ -83,20 +83,3 @@ export default function RouteGlance({ journey, startIndex, started }: { journey:
     </div>
   );
 }
-
-// A row of small dots, one per step, coloured by era: the route in miniature for path cards.
-// The names show as text under the dots, so a phone (no hover) gets the same information.
-export function MiniRoute({ journey }: { journey: Journey }) {
-  const steps = journey.steps;
-  return (
-    <>
-      <ul className="mini-route" aria-hidden>
-        {steps.map((s) => {
-          const era = ERAS.find((e) => e.id === eraOfPath(s.path))!;
-          return <li key={s.path} title={s.title} style={{ '--c': era.color } as React.CSSProperties} />;
-        })}
-      </ul>
-      <p className="mini-route-ends">{steps[0].title} → {steps[steps.length - 1].title}</p>
-    </>
-  );
-}

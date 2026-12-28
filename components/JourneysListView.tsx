@@ -22,7 +22,7 @@ export default function JourneysListView() {
     <section className="frame">
       <div className="shell">
         <div className="sec-crumb">
-          <Link href="/">{t('detail.library')}</Link>
+          <Link href="/library/">{t('detail.library')}</Link>
           <span className="sep">→</span>
           <span className="cur">{t('jrn.crumb')}</span>
         </div>
@@ -36,39 +36,6 @@ export default function JourneysListView() {
           </div>
           <div className="meta">{t('jrn.meta').replace('{count}', num(JOURNEYS.length, lang === 'mr'))}</div>
         </div>
-
-        {spine && (() => {
-          const stats = mounted ? journeyStats(spine) : null;
-          const cta = !stats || !stats.isStarted
-            ? t('spine.begin')
-            : stats.isComplete
-              ? t('jrn.complete_badge')
-              : t('spine.continue').replace('{n}', num(stats.nextIndex + 1, lang === 'mr'));
-          return (
-            <Link
-              className="jrn-spine-feature"
-              href={`/journeys/${spine.id}/`}
-              style={{ '--accent': `var(--${spine.accent})` } as React.CSSProperties}
-            >
-              <div className="jrn-spine-feature-body">
-                <div className="eyebrow"><Glyph /> {t('spine.eyebrow')}</div>
-                <h2>{spine.title}</h2>
-                <p>{spine.tagline}</p>
-                <div className="jrn-card-meta">
-                  {t('jrn.steps_min')
-                    .replace('{steps}', num(spine.steps.length, lang === 'mr'))
-                    .replace('{minutes}', duration(spine.steps.reduce((s, x) => s + x.minutes, 0), lang === 'mr'))}
-                </div>
-                {stats && stats.isStarted && (
-                  <div className="jrn-progress" aria-hidden>
-                    <span className="jrn-progress-fill" style={{ width: `${stats.percent}%` }} />
-                  </div>
-                )}
-              </div>
-              <div className="jrn-card-cta">{cta}</div>
-            </Link>
-          );
-        })()}
 
         <div className="jrn-cards">
           {JOURNEYS.map((j) => {
@@ -106,6 +73,39 @@ export default function JourneysListView() {
             );
           })}
         </div>
+
+        {spine && (() => {
+          const stats = mounted ? journeyStats(spine) : null;
+          const cta = !stats || !stats.isStarted
+            ? t('spine.begin')
+            : stats.isComplete
+              ? t('jrn.complete_badge')
+              : t('spine.continue').replace('{n}', num(stats.nextIndex + 1, lang === 'mr'));
+          return (
+            <Link
+              className="jrn-spine-feature"
+              href={`/journeys/${spine.id}/`}
+              style={{ '--accent': `var(--${spine.accent})` } as React.CSSProperties}
+            >
+              <div className="jrn-spine-feature-body">
+                <div className="eyebrow"><Glyph /> {t('spine.eyebrow')}</div>
+                <h2>{spine.title}</h2>
+                <p>{spine.tagline}</p>
+                <div className="jrn-card-meta">
+                  {t('jrn.steps_min')
+                    .replace('{steps}', num(spine.steps.length, lang === 'mr'))
+                    .replace('{minutes}', duration(spine.steps.reduce((s, x) => s + x.minutes, 0), lang === 'mr'))}
+                </div>
+                {stats && stats.isStarted && (
+                  <div className="jrn-progress" aria-hidden>
+                    <span className="jrn-progress-fill" style={{ width: `${stats.percent}%` }} />
+                  </div>
+                )}
+              </div>
+              <div className="jrn-card-cta">{cta}</div>
+            </Link>
+          );
+        })()}
       </div>
     </section>
   );

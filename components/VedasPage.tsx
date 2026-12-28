@@ -2838,7 +2838,7 @@ export default function VedasView({ contexts }: { contexts: TopicContexts }) {
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/" style={{ color: 'inherit', borderBottom: 0 }}>{t('detail.library')}</Link>
+              <Link href="/library/" style={{ color: 'inherit', borderBottom: 0 }}>{t('detail.library')}</Link>
               <span className="sep">→</span>
               <span>{lang === 'mr' ? 'श्रुती' : 'Śruti'}</span>
               <span className="sep">→</span>

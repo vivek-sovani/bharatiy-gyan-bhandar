@@ -149,7 +149,7 @@ export default function Concepts() {
   const CONCEPTS = lang === 'mr' ? CONCEPTS_MR : CONCEPTS_EN;
   const total = CONCEPTS.length;
   const [selected, setSelected] = useState<Concept | null>(null);
-  useOpenFromLink('concepts', CONCEPTS, setSelected);
+  useOpenFromLink(CONCEPTS, setSelected);
   // Looked up again so that an open card follows a change of language.
   const shown = selected && (CONCEPTS.find((c) => c.id === selected.id) ?? selected);
 

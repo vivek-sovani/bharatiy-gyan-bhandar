@@ -121,13 +121,19 @@ cd android && ./gradlew bundleRelease
 `lib/panchanga.ts` computes live Vikram Saṃvat calendar using `mhah-panchang`:
 - Anchored to **Ujjain coordinates** (23.1765°N, 75.7885°E)
 - Returns bilingual `{ en, mr }` for tithi, paksha, masa, vara, samvat year
-- Used in `components/Panchanga.tsx` (Hero eyebrow) and `Footer`
+- Used in `components/Panchanga.tsx` (on `/today/`) and `Footer`
+
+---
+
+## Home Page and Menu
+
+The home page is kept short on purpose (`components/HomeStart.tsx`): today's story, four doors, one introduction link. The menu has five items. Put new sections and pages under `/library/`, not on the home page or in the menu.
 
 ---
 
 ## Verse Rotation
 
-`lib/useRandomVerse.ts` — picks random verse post-mount (SSR-safe, avoids hydration mismatch). Used by Hero (Mahāvākyas) and DailyStrip (Subhāṣitas). Both open a `VerseModal`, which links to the verse's own page.
+`lib/useRandomVerse.ts` — picks random verse post-mount (SSR-safe, avoids hydration mismatch). Used by TodayMahavakya and DailyStrip (Subhāṣitas), both on `/today/`. Both open a `VerseModal`, which links to the verse's own page.
 
 Hymn pages (`/vedas/suktas/`) live in `lib/suktas/`, in the order set by `lib/suktas.ts`; their Sanskrit is in `lib/suktas/texts.ts`, and their cards and previews work like those of the verses.
 

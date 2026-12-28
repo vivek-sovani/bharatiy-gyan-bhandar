@@ -166,6 +166,6 @@ export const INTRO: IntroContent = {
 
   closing: 'This library is an invitation. It is not a museum of something finished. People asked the largest questions they could, were not content with easy answers, and handed the conversation on. Now it has reached us.',
 
-  guideBridge: 'The reading paths below take you through the texts in order. Here is what else there is to see along the way.',
+  guideBridge: 'The reading paths take you through the texts in order. Here is what else there is to see along the way.',
   guideEyebrow: 'Beyond the reading path',
 };

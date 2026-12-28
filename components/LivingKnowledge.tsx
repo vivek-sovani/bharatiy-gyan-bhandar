@@ -62,7 +62,7 @@ export default function LivingKnowledge() {
 
   const activeGifts = activeDomain ? gifts.filter((g) => g.domain === activeDomain) : [];
 
-  // Auto-open domain when arriving from a detail-page back-link (/#lk-domain-<id>)
+  // Auto-open domain when arriving from a detail-page back-link (/living-knowledge/#lk-domain-<id>)
   useEffect(() => {
     const hash = window.location.hash;
     if (hash.startsWith('#lk-domain-')) {

@@ -66,19 +66,18 @@ bharatiy-gyan-bhandar/
 
 ## 4. Home Page Structure (`app/page.tsx`)
 
-The home page composes these sections in order:
+The home page is kept short on purpose: `<Header />`, `<HomeStart />` and `<Footer />`.
 
-1. **`<Header />`** — sticky top nav with logo, nav links, theme toggle, language toggle, share button, mobile hamburger
-2. **`<Hero />`** — headline, live Panchanga strip, rotating Mahāvākya verse with modal
-3. **`<About />`** — editorial intro
-4. **`<Introduction />`** — extended about text
-5. **`<DailyStrip />`** — rotating Subhāṣita strip (Bhartṛhari verse) with share
-6. **`<SectionsGrid />`** — the main corpus browser (28 sections, filterable, era-grouped)
-7. **`<Contributors />`** — ṛṣis, ācāryas, scientists, saints — click for detail modal
-8. **`<Concepts />`** — core philosophical concepts — click for detail modal
-9. **`<LivingKnowledge />`** — India's contributions to the world (9 domains)
-10. **`<Dinacharya />`** — Āyurvedic daily schedule (6 segments)
-11. **`<Footer />`** — colophon, navigation, live samvat year
+`<HomeStart />` shows today's story with one button (returning readers get "Continue reading" instead), then four doors:
+
+| Door | Page |
+|---|---|
+| I have two minutes | `/today/`: today's subhāṣita, five questions, mahāvākya |
+| I want to read stories | `/stories/` |
+| I want to learn step by step | `/journeys/` |
+| I am looking for a topic | `/library/`: search box, 28 sections, links to everything else |
+
+The parts that used to be on the home page have their own pages: `/introduction/`, `/concepts/`, `/contributors/`, `/living-knowledge/`; the day's routine is on `/lifestyle/`. `HomeStart` sends old links such as `/#sections` or `/?open=karma#concepts` to the new pages.
 
 ---
 
@@ -117,7 +116,7 @@ All content lives in `lib/` as plain TypeScript. Pattern: every data module has 
 | `lib/living-knowledge-data.ts` | 9 domains, contributions, debated-claim flags |
 | `lib/concepts-data.ts` | Core concepts (7 domains) |
 | `lib/contributors-data.ts` | Ṛṣis, ācāryas, saints, scientists across 4 eras |
-| `lib/mahavakya-data.ts` | Mahāvākya verses (rotating in Hero) |
+| `lib/mahavakya-data.ts` | Mahāvākya verses (rotating on `/today/`) |
 | `lib/subhashit-data.ts` | Subhāṣita verses (rotating in DailyStrip) |
 | `lib/intro-data.ts` | Introduction section content |
 | `lib/vedasData.ts` | Vedas page data |
@@ -189,7 +188,7 @@ Era groups and concept domains each get a CSS accent colour:
   - **Masa** (lunar month, with leap month / adhika detection)
   - **Vāra** (day of week)
   - **Samvat** (Vikram Saṃvat year — Gregorian + 56 before Mar 22, + 57 after)
-- **`components/Panchanga.tsx`** — renders the strip in Hero: `Caturdaśī · Śukla Pakṣa · Vaiśākha · Guruvāra · Vikram Saṃvat 2083`
+- **`components/Panchanga.tsx`** — renders the strip on `/today/`: `Caturdaśī · Śukla Pakṣa · Vaiśākha · Guruvāra · Vikram Saṃvat 2083`
 - Footer also shows samvat + masa via the same `getPanchanga()` call
 
 ---
@@ -203,7 +202,7 @@ Era groups and concept domains each get a CSS accent colour:
 - `next()` re-rolls to a *different* index
 
 Used by:
-- **Hero** → rotates through `MAHAVAKYAS` (mahāvākya verses)
+- **TodayMahavakya** → rotates through `MAHAVAKYAS` (mahāvākya verses)
 - **DailyStrip** → rotates through `SUBHASHITS` (Bhartṛhari subhāṣitas)
 
 Both have a `VerseModal` that opens on "Show explanation →" with full meaning + explanation.
@@ -213,7 +212,7 @@ Both have a `VerseModal` that opens on "Show explanation →" with full meaning 
 ## 11. Key Components
 
 ### `components/Header.tsx`
-- Sticky header with: logo seal + name, nav links (`/#sections`, `/#concepts`, `/#contributors`, `/#living-knowledge`, `/lifestyle/`), share button, language toggle, theme toggle, hamburger (mobile)
+- Sticky header with: logo seal + name, five nav links (`/today/`, `/stories/`, `/journeys/`, `/library/`, `/search/`), share button, language toggle, hamburger (mobile). The theme choice is in the mobile menu and in the footer
 - Mobile menu closes on `Escape` key
 - Logo shows Marathi name in Devanāgarī when `lang === 'mr'`
 

@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useGuided } from '@/lib/guided';
-import { enterLibrary } from '@/lib/home-mode';
 import { num } from '@/lib/numbers';
 import { useLanguage } from '@/lib/LanguageContext';
 import LangControl from './LangControl';
@@ -152,7 +151,7 @@ export function GuidedNext() {
             </span>
             <span className="guided-done-actions">
               <Link href="/journeys/" className="chip" onClick={() => g.exit(false)}>{t('gd.paths')}</Link>
-              <button type="button" className="chip" onClick={() => { g.exit(false); enterLibrary(); router.push('/#sections'); }}>{t('gd.library')}</button>
+              <button type="button" className="chip" onClick={() => { g.exit(false); router.push('/library/'); }}>{t('gd.library')}</button>
             </span>
           </div>
         )}

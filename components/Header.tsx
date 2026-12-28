@@ -2,16 +2,26 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { HeaderSeal } from './Ornaments';
 import ThemeControl from './ThemeControl';
 import LangControl from './LangControl';
 import SiteShareButton from './SiteShareButton';
 import NotifySettings from './NotifySettings';
 import BackButtonHandler from './BackButtonHandler';
-import { enterLibrary } from '@/lib/home-mode';
 import { useLanguage } from '@/lib/LanguageContext';
 
+const NAV = [
+  ['/today/', 'nav.today'],
+  ['/stories/', 'nav.stories'],
+  ['/journeys/', 'nav.learn'],
+  ['/library/', 'nav.library'],
+  ['/search/', 'nav.search'],
+] as const;
+
 export default function Header() {
+  const pathname = usePathname();
+  const here = (href: string) => `${pathname.replace(/\/$/, '')}/` === href;
   const { t, lang } = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -51,16 +61,9 @@ export default function Header() {
             className={`hdr-nav${menuOpen ? ' is-open' : ''}`}
             aria-label="Primary"
           >
-            <Link href="/#sections" onClick={() => { enterLibrary(); close(); }}>{t('nav.library')}</Link>
-            <Link href="/journeys/" onClick={close}>{t('nav.journeys')}</Link>
-            <Link href="/map/" onClick={close}>{t('nav.map')}</Link>
-            <Link href="/quiz/" onClick={close}>{t('nav.quiz')}</Link>
-            <Link href="/verses/" onClick={close}>{t('nav.verses')}</Link>
-            <Link href="/vedas/suktas/" onClick={close}>{t('nav.suktas')}</Link>
-            <Link href="/#concepts" onClick={() => { enterLibrary(); close(); }}>{t('nav.concepts')}</Link>
-            <Link href="/#contributors" onClick={() => { enterLibrary(); close(); }}>{t('nav.contrib')}</Link>
-            <Link href="/#living-knowledge" onClick={() => { enterLibrary(); close(); }}>{t('nav.lk')}</Link>
-            <Link href="/lifestyle/" onClick={close}>{t('nav.lifestyle')}</Link>
+            {NAV.map(([href, key]) => (
+              <Link key={href} href={href} aria-current={here(href) ? 'page' : undefined} onClick={close}>{t(key)}</Link>
+            ))}
 
             <div className="hdr-nav-prefs">
               <span className="hdr-nav-prefs-label">{lang === 'mr' ? 'रंगसंगती' : 'Theme'}</span>
@@ -71,14 +74,13 @@ export default function Header() {
           </nav>
 
           <div className="hdr-tools">
-            <Link href="/search/" className="hdr-share-btn" aria-label={t('search.title')} title={t('search.title')} onClick={close}>
+            <Link href="/search/" className="hdr-share-btn hdr-search" aria-label={t('search.title')} title={t('search.title')} onClick={close}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
                 <circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" />
               </svg>
             </Link>
             <SiteShareButton variant="icon" />
             <LangControl />
-            <ThemeControl />
             <button
               type="button"
               className="hdr-burger"

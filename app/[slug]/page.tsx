@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import Dinacharya from '@/components/Dinacharya';
 import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
 import SectionDetailView from '@/components/SectionDetail';
@@ -55,6 +56,7 @@ export default async function SectionPage({
     <>
       <Header />
       <SectionDetailView id={slug} data={{ en: data, mr: SECTION_DETAILS_MR[slug] ?? data }} contexts={contextsFor(slug)} />
+      {slug === 'lifestyle' && <Dinacharya />}
       <Footer />
     </>
   );

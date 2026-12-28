@@ -62,7 +62,7 @@ export const AGNI: Sukta = {
     ],
     more: [
       { label: 'चार वेद', path: '/vedas/' },
-      { label: 'यज्ञ म्हणजे काय?', path: '/?open=yajna#concepts' },
+      { label: 'यज्ञ म्हणजे काय?', path: '/concepts/?open=yajna' },
     ],
   },
   en: {
@@ -122,7 +122,7 @@ export const AGNI: Sukta = {
     ],
     more: [
       { label: 'The four Vedas', path: '/vedas/' },
-      { label: 'What is yajña?', path: '/?open=yajna#concepts' },
+      { label: 'What is yajña?', path: '/concepts/?open=yajna' },
     ],
   },
 };

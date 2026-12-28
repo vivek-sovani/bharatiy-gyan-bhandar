@@ -14,7 +14,7 @@ export default function NotFound() {
       <section className="sec-hero">
         <div className="shell">
           <div className="sec-crumb">
-            <Link href="/">{t('detail.library')}</Link>
+            <Link href="/library/">{t('detail.library')}</Link>
             <span className="sep">→</span>
             <span className="cur">{lang === 'mr' ? 'मजकूर सापडला नाही' : 'Not found'}</span>
           </div>

@@ -80,7 +80,7 @@ export default function Privacy() {
       <section className="sec-hero">
         <div className="shell">
           <div className="sec-crumb">
-            <Link href="/">{t('detail.library')}</Link>
+            <Link href="/library/">{t('detail.library')}</Link>
             <span className="sep">→</span>
             <span className="cur">{mr ? 'गोपनीयता धोरण' : 'Privacy Policy'}</span>
           </div>

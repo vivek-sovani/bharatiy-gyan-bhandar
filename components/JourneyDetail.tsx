@@ -52,7 +52,7 @@ export default function JourneyDetail({ id }: { id: string }) {
       <section className="frame" style={{ '--accent': `var(--${journey.accent})` } as React.CSSProperties}>
         <div className="shell">
           <div className="sec-crumb">
-            <Link href="/">{t('detail.library')}</Link>
+            <Link href="/library/">{t('detail.library')}</Link>
             <span className="sep">→</span>
             <Link href="/journeys/">{t('jrn.crumb')}</Link>
             <span className="sep">→</span>

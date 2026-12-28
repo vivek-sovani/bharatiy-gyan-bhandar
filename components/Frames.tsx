@@ -2,12 +2,12 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { enterLibrary } from '@/lib/home-mode';
 import { Glyph } from './Ornaments';
 import { ESSAYS as ESSAYS_EN } from '@/lib/data';
 import { ESSAYS as ESSAYS_MR } from '@/lib/data_mr';
 import { useLanguage } from '@/lib/LanguageContext';
 import { getPanchanga, type PanchangaInfo } from '@/lib/panchanga';
+import ThemeControl from './ThemeControl';
 import SiteShareButton from './SiteShareButton';
 
 export function Essays() {
@@ -74,15 +74,19 @@ export function Footer() {
           <p className="ftr-credit">{t('footer.compiled_by')}</p>
           <p className="ftr-version">{lang === 'mr' ? 'आवृत्ती' : 'Version'} {(process.env.NEXT_PUBLIC_BUILD_ID ?? 'dev').slice(0, 7)}</p>
           <SiteShareButton variant="footer" />
+          <div className="ftr-theme">
+            <span>{lang === 'mr' ? 'रंगसंगती' : 'Theme'}</span>
+            <ThemeControl variant="menu" />
+          </div>
         </div>
         <div>
           <h5>{lang === 'mr' ? 'मार्गदर्शन' : 'Navigate'}</h5>
           <ul>
-            <li><Link href="/#sections" onClick={enterLibrary}>{t('nav.library')}</Link></li>
+            <li><Link href="/library/">{t('nav.library')}</Link></li>
             <li><Link href="/journeys/">{t('nav.journeys')}</Link></li>
-            <li><Link href="/#contributors" onClick={enterLibrary}>{t('nav.contrib')}</Link></li>
-            <li><Link href="/#concepts" onClick={enterLibrary}>{t('nav.concepts')}</Link></li>
-            <li><Link href="/#living-knowledge" onClick={enterLibrary}>{t('nav.lk')}</Link></li>
+            <li><Link href="/contributors/">{t('nav.contrib')}</Link></li>
+            <li><Link href="/concepts/">{t('nav.concepts')}</Link></li>
+            <li><Link href="/living-knowledge/">{t('nav.lk')}</Link></li>
             <li><Link href="/lifestyle/">{t('nav.lifestyle')}</Link></li>
             <li><Link href="/privacy/">{lang === 'mr' ? 'गोपनीयता धोरण' : 'Privacy Policy'}</Link></li>
           </ul>

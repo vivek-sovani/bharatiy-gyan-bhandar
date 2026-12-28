@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { CornerOrn, Glyph, Emblem } from './Ornaments';
+import { CornerOrn, Emblem } from './Ornaments';
 import { SECTIONS as SECTIONS_EN, FILTERS as FILTERS_EN, type FilterOption } from '@/lib/data';
 import { SECTIONS as SECTIONS_MR, FILTERS as FILTERS_MR } from '@/lib/data_mr';
 import { sectionPath } from '@/lib/routes';
@@ -157,7 +157,6 @@ export default function SectionsGrid() {
         {/* Section header */}
         <div className="frame-hd">
           <div className="title-block">
-            <div className="eyebrow"><Glyph /> {t('grid.eyebrow')}</div>
             <h2>{t('grid.title')}</h2>
             <p className="grid-lede">{t('grid.lede')}</p>
           </div>
@@ -169,13 +168,16 @@ export default function SectionsGrid() {
         </div>
 
         {/* Filter chips — type + topic only */}
-        <div className="filter-stack">
-          <div className="filter-row">
-            <ChipGroup label={t('grid.tag_canon')} value={type} options={FILTERS.type} onChange={setType} />
-            <span className="lk-filter-spacer" style={{ flex: 1 }} />
-            <ChipGroup label={t('grid.tag_topic')} value={topic} options={FILTERS.topic} onChange={setTopic} />
+        <details className="grid-filter">
+          <summary>{lang === 'mr' ? 'ठरावीक प्रकारचे विभाग दाखवा' : 'Show only some kinds of sections'}</summary>
+          <div className="filter-stack">
+            <div className="filter-row">
+              <ChipGroup label={t('grid.tag_canon')} value={type} options={FILTERS.type} onChange={setType} />
+              <span className="lk-filter-spacer" style={{ flex: 1 }} />
+              <ChipGroup label={t('grid.tag_topic')} value={topic} options={FILTERS.topic} onChange={setTopic} />
+            </div>
           </div>
-        </div>
+        </details>
 
         {/* Era-grouped cards */}
         {ERAS_META.map((era) => {

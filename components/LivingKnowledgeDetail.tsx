@@ -40,7 +40,6 @@ import TruthAtTheCrossroads from './TruthAtTheCrossroads';
 import LivingTry from './LivingTry';
 import type { TopicContexts } from '@/lib/topic-contexts';
 import { useLanguage } from '@/lib/LanguageContext';
-import { enterLibrary } from '@/lib/home-mode';
 
 const GLANCE: Record<string, React.ReactNode> = {
   chess: <SamePieceThenAndNow />,
@@ -89,7 +88,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
 }) {
   const { lang, t } = useLanguage();
   const { gift, domain } = data[lang];
-  const domainHref = `/#lk-domain-${gift.domain}`;
+  const domainHref = `/living-knowledge/#lk-domain-${gift.domain}`;
   const isPlaceholder = gift.what.includes('Phase II') || gift.what.includes('लवकरच');
 
   const twin = LIVING_TWINS[id];
@@ -141,9 +140,9 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
-              <Link href={domainHref} onClick={enterLibrary}>{t('lk.title_short')}</Link>
+              <Link href={domainHref}>{t('lk.title_short')}</Link>
               <span className="sep">→</span>
               <span className="cur">{gift.name}</span>
             </div>
@@ -293,7 +292,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
         <div className="shell">
           <h4 aria-level={3}>{lang === 'mr' ? 'पुढे काय पाहायचे?' : 'Navigation'}</h4>
           <div className="see-grid">
-            <Link className="see-link" href={domainHref} onClick={enterLibrary}>
+            <Link className="see-link" href={domainHref}>
               <span>
                 <span className="ttl">
                   {lang === 'mr'

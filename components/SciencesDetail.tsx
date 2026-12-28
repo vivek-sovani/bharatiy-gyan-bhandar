@@ -107,7 +107,7 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
               <Link href="/sciences/">{lang === 'mr' ? 'भारतीय विज्ञान आणि गणित' : 'Sciences & Mathematics'}</Link>
               <span className="sep">→</span>

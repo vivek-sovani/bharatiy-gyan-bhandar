@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { Glyph } from './Ornaments';
 import { useLanguage } from '@/lib/LanguageContext';
 import { ERAS_META } from './SectionsGrid';
@@ -45,10 +46,10 @@ export default function About() {
         <ol className="era-ribbon" aria-label={isMr ? 'कालखंड' : 'Eras'}>
           {eras.map((era) => (
             <li key={era.id} className="era-tick">
-              <a className="era-tick-link" href={`#era-${era.id}`}>
+              <Link className="era-tick-link" href={`/library/#era-${era.id}`}>
                 <span className="era-tick-label">{isMr ? era.deva : era.label}</span>
                 <span className="era-tick-period mono">{isMr ? era.periodDeva : era.period}</span>
-              </a>
+              </Link>
             </li>
           ))}
         </ol>

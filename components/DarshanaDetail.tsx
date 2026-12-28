@@ -169,7 +169,7 @@ export default function DarshanaDetail({ id, contexts }: { id: string; contexts:
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
               <Link href="/darshanas/">{lang === 'mr' ? 'षड्दर्शन' : 'The Six Darśanas'}</Link>
               <span className="sep">→</span>

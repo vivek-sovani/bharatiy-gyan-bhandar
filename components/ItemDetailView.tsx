@@ -348,7 +348,7 @@ export default function ItemDetailView({
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
               <Link href={`/${slug}/`}>{sectionTitle}</Link>
               <span className="sep">→</span>

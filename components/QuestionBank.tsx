@@ -108,7 +108,7 @@ export default function QuestionBank({ topics }: { topics: TopicNames }) {
     <section className="frame">
       <div className="shell dp">
         <div className="sec-crumb">
-          <Link href="/">Collection</Link><span className="sep">→</span>
+          <Link href="/library/">Collection</Link><span className="sep">→</span>
           <Link href="/daily/">Daily WhatsApp post</Link><span className="sep">→</span><span className="cur">Question and answer</span>
         </div>
         <div className="frame-hd" style={{ marginTop: '1.5rem' }}>

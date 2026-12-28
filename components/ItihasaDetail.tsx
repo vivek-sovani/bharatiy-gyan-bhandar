@@ -152,7 +152,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
               <Link href="/itihasa/">{lang === 'mr' ? 'इतिहास ग्रंथ' : 'Itihāsa'}</Link>
               <span className="sep">→</span>

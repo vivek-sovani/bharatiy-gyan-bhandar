@@ -79,10 +79,7 @@ const themeInit = `(function(){try{
 }catch(e){}})();`;
 
 // Hides the site chrome before first paint when a link opens inside a reading path (no flash of the full site).
-const guidedInit = `(function(){try{if(/\\/(daily|quiz|search|verses(\\/[a-z-]+)?)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
-
-// A visitor who opted into the full library gets it straight away; everyone else starts path-first.
-const homeInit = `(function(){try{var r=document.documentElement;if(localStorage.getItem('bgb-home')==='library')r.setAttribute('data-home','library');if(localStorage.getItem('bgb-preface')==='read')r.setAttribute('data-preface','read');}catch(e){}})();`;
+const guidedInit = `(function(){try{if(/\\/(daily|quiz|search|today|stories|library|introduction|concepts|contributors|verses(\\/[a-z-]+)?)\\/?$/.test(location.pathname))return;var q=location.search;var on=/[?&]j=[^&]+/.test(q)&&/[?&]s=\\d+/.test(q);if(!on)on=!!sessionStorage.getItem('bgb-guided');if(on)document.documentElement.setAttribute('data-guided','step');}catch(e){}})();`;
 
 const swInit = `(function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('${basePath}/sw.js').catch(function(e){console.warn('SW registration failed:',e)})})}})();`;
 
@@ -101,7 +98,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
         <script dangerouslySetInnerHTML={{ __html: guidedInit }} />
-        <script dangerouslySetInnerHTML={{ __html: homeInit }} />
         <script dangerouslySetInnerHTML={{ __html: swInit }} />
       </head>
       <body>

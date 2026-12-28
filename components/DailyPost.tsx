@@ -90,7 +90,7 @@ export default function DailyPost() {
     <section className="frame">
       <div className="shell dp">
         <div className="sec-crumb">
-          <Link href="/">Collection</Link><span className="sep">→</span><span className="cur">Daily WhatsApp post</span>
+          <Link href="/library/">Collection</Link><span className="sep">→</span><span className="cur">Daily WhatsApp post</span>
         </div>
         <div className="frame-hd" style={{ marginTop: '1.5rem' }}>
           <div className="title-block">

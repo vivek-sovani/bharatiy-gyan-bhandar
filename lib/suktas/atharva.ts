@@ -224,7 +224,7 @@ export const PRANA: Sukta = {
     text: 'या सूक्तात २६ मंत्र आहेत. इथे त्यांतले ११ मूळ क्रमांकांसह दिले आहेत. पाठ अथर्ववेदाच्या शौनक शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. काही आवृत्त्यांत याचा क्रमांक ११.६ असा येतो.',
     more: [
       { label: 'प्राणायाम', path: '/living-knowledge/pranayama/' },
-      { label: 'प्राण ही संकल्पना', path: '/?open=prana#concepts' },
+      { label: 'प्राण ही संकल्पना', path: '/concepts/?open=prana' },
     ],
   },
   en: {
@@ -288,7 +288,7 @@ export const PRANA: Sukta = {
     text: 'The hymn has 26 mantras. Here are 11 of them with their original numbers. The text is that of the Śaunaka school of the Atharvaveda, taken from Sanskrit Wikisource. Some editions number it 11.6.',
     more: [
       { label: 'Prāṇāyāma', path: '/living-knowledge/pranayama/' },
-      { label: 'The concept of prāṇa', path: '/?open=prana#concepts' },
+      { label: 'The concept of prāṇa', path: '/concepts/?open=prana' },
     ],
   },
 };

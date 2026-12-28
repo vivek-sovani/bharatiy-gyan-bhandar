@@ -139,7 +139,7 @@ export default function Contributors() {
   const CONTRIBUTORS = lang === 'mr' ? CONTRIB_MR : CONTRIB_EN;
   const total = CONTRIBUTORS.length;
   const [selected, setSelected] = useState<Contributor | null>(null);
-  useOpenFromLink('contributors', CONTRIBUTORS, setSelected);
+  useOpenFromLink(CONTRIBUTORS, setSelected);
   // Looked up again so that an open card follows a change of language.
   const shown = selected && (CONTRIBUTORS.find((c) => c.id === selected.id) ?? selected);
 

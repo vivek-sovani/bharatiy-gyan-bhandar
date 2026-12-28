@@ -54,7 +54,7 @@ function Crumb({ items }: { items: string[] }) {
       {items.map((it, i) => (
         <span key={i}>
           {i === 0 ? (
-            <Link href="/">{t('detail.library')}</Link>
+            <Link href="/library/">{t('detail.library')}</Link>
           ) : i < items.length - 1 ? (
             <span>{it}</span>
           ) : (

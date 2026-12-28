@@ -339,7 +339,7 @@ export const DANA: Sukta = {
       ['आठवी ऋचा म्हणजे कोडे आहे का?', 'एक, दोन, तीन आणि चार पायांचे कोण, यावर वेगवेगळी उत्तरे आहेत. एक पाय असलेला म्हणजे सूर्य, दोन पाय असलेला म्हणजे माणूस, तीन पाय असलेला म्हणजे काठी घेतलेला म्हातारा आणि चार पाय असलेला म्हणजे कुत्रा, असा एक प्रचलित अर्थ आहे. पण तो नक्की नाही.'],
     ],
     more: [
-      { label: 'दान ही संकल्पना', path: '/?open=dana#concepts' },
+      { label: 'दान ही संकल्पना', path: '/concepts/?open=dana' },
       { label: 'दिल्याने वाढणारे धन', path: '/verses/wealth-that-grows-when-you-give-it/' },
     ],
   },
@@ -401,7 +401,7 @@ export const DANA: Sukta = {
       ['Is verse 8 a riddle?', 'People have given different answers about who has one, two, three and four feet. In one common reading they are the sun, a man, an old man with a stick, and a dog. It is not certain.'],
     ],
     more: [
-      { label: 'The concept of dāna', path: '/?open=dana#concepts' },
+      { label: 'The concept of dāna', path: '/concepts/?open=dana' },
       { label: 'Wealth that grows when you give it', path: '/verses/wealth-that-grows-when-you-give-it/' },
     ],
   },

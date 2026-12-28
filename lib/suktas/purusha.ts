@@ -99,7 +99,7 @@ export const PURUSHA: Sukta = {
     more: [
       { label: 'श्रीसूक्त', path: '/vedas/suktas/shri-sukta/' },
       { label: 'चार वेद', path: '/vedas/' },
-      { label: 'यज्ञाची संकल्पना', path: '/?open=yajna#concepts' },
+      { label: 'यज्ञाची संकल्पना', path: '/concepts/?open=yajna' },
     ],
   },
   en: {
@@ -178,7 +178,7 @@ export const PURUSHA: Sukta = {
     more: [
       { label: 'Śrī Sūkta', path: '/vedas/suktas/shri-sukta/' },
       { label: 'The four Vedas', path: '/vedas/' },
-      { label: 'The idea of yajña', path: '/?open=yajna#concepts' },
+      { label: 'The idea of yajña', path: '/concepts/?open=yajna' },
     ],
   },
 };

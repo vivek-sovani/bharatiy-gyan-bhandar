@@ -141,7 +141,7 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
         <div className="shell sec-hero-inner">
           <div className="sec-hero-copy">
             <div className="sec-crumb">
-              <Link href="/">{t('detail.library')}</Link>
+              <Link href="/library/">{t('detail.library')}</Link>
               <span className="sep">→</span>
               <Link href="/upanishads/">{lang === 'mr' ? 'मुख्य उपनिषदे' : 'The Upaniṣads'}</Link>
               <span className="sep">→</span>

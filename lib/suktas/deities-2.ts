@@ -320,7 +320,7 @@ export const VARUNA: Sukta = {
       ['या सूक्तात पापाची कल्पना ख्रिस्ती धर्मासारखी आहे का?', 'काही युरोपीय अभ्यासकांनी त्याची तुलना बायबलमधल्या क्षमेच्या स्तोत्रांशी केली. दोन्हींत चूक मान्य केली आहे. पण इथे सगळ्या मानवजातीचे मूळ पाप अशी कल्पना नाही. नियम मोडला आणि मित्र दुखावला, असा विचार आहे.'],
     ],
     more: [
-      { label: 'ऋत म्हणजे काय?', path: '/?open=rta#concepts' },
+      { label: 'ऋत म्हणजे काय?', path: '/concepts/?open=rta' },
       { label: 'अक्षसूक्त', path: '/vedas/suktas/aksha-sukta/' },
     ],
   },
@@ -379,7 +379,7 @@ export const VARUNA: Sukta = {
       ['Is sin here the same as in Christianity?', 'Some European scholars compared this hymn with the psalms of forgiveness in the Bible. Both admit a fault. But the hymn has no idea of an original sin shared by all humankind. Its thought is that a law was broken and a friend was hurt.'],
     ],
     more: [
-      { label: 'What is ṛta?', path: '/?open=rta#concepts' },
+      { label: 'What is ṛta?', path: '/concepts/?open=rta' },
       { label: 'Akṣa Sūkta', path: '/vedas/suktas/aksha-sukta/' },
     ],
   },
@@ -452,7 +452,7 @@ export const SOMA: Sukta = {
     ],
     text: 'इथे सूक्तातल्या सगळ्या १५ ऋचा दिल्या आहेत. पाठ ऋग्वेदाच्या शाकल शाखेचा असून तो संस्कृत विकिस्रोतावरून घेतला आहे. ही त्या काळातल्या विधीची माहिती आहे. कोणतीही वनस्पती सोम समजून घेऊ नये, कारण ती विषारी असू शकते.',
     more: [
-      { label: 'यज्ञ म्हणजे काय?', path: '/?open=yajna#concepts' },
+      { label: 'यज्ञ म्हणजे काय?', path: '/concepts/?open=yajna' },
       { label: 'वरुणसूक्त', path: '/vedas/suktas/varuna-sukta/' },
     ],
   },
@@ -519,7 +519,7 @@ export const SOMA: Sukta = {
     ],
     text: 'All 15 verses of the hymn are given here. The text is that of the Śākala school of the Ṛgveda, taken from Sanskrit Wikisource. This is information about a ritual of that time. Do not take any plant as soma, because it may be poisonous.',
     more: [
-      { label: 'What is yajña?', path: '/?open=yajna#concepts' },
+      { label: 'What is yajña?', path: '/concepts/?open=yajna' },
       { label: 'Varuṇa Sūkta', path: '/vedas/suktas/varuna-sukta/' },
     ],
   },
