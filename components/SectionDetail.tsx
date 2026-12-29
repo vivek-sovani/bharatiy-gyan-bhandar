@@ -165,7 +165,7 @@ function PrimerLayout() {
           <div className="primer-col">
             <div className="marker">श्</div>
             <h2>श्रुती</h2>
-            <div className="gloss">“जे ऐकले गेले”</div>
+            <div className="gloss">“श्रवणातून जपलेले ज्ञान”</div>
             <p>ऋषींना खोल ध्यानात जे ऐकू आले, ते. परंपरेनुसार त्याला कोणी लेखक नाही, ते <em>अपौरुषेय</em> आहे. म्हणूनच तेच अंतिम प्रमाण मानतात.</p>
             <ul>
               <li><b>चार वेद</b>: ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद. प्रत्येकात संहिता, ब्राह्मणे आणि आरण्यके.</li>
@@ -192,7 +192,7 @@ function PrimerLayout() {
           <div className="primer-col">
             <div className="marker">स्म्</div>
             <h2>स्मृती</h2>
-            <div className="gloss">“जे आठवले गेले”</div>
+            <div className="gloss">“स्मरणातून रचलेले ग्रंथ”</div>
             <p>श्रुतीच्या आधाराने माणसांनी रचलेले ग्रंथ. रोजच्या जगण्याला लागणारे सगळे इथे येते: व्याकरण, वैद्यक, महाकाव्ये, आचार आणि तत्त्वज्ञान.</p>
             <ul>
               <li><b>सहा वेदांगे</b>: शिक्षा, कल्प, व्याकरण, निरुक्त, छंद, ज्योतिष.</li>
@@ -223,7 +223,7 @@ function PrimerLayout() {
           <>
             <div className="row"><div>परंपरा काय म्हणते?</div><div>श्रुती</div><div>स्मृती</div></div>
             <div className="row"><div>स्वरूप</div><div>लेखक नाही · कायमची</div><div>माणसांनी रचलेली · त्या त्या काळाची</div></div>
-            <div className="row"><div>शब्दाचा अर्थ</div><div className="with-de"><span>“जे ऐकले गेले”</span><span className="deva">श्रुति</span></div><div className="with-de"><span>“जे आठवले गेले”</span><span className="deva">स्मृति</span></div></div>
+            <div className="row"><div>शब्दाचा अर्थ</div><div className="with-de"><span>“श्रवणातून जपलेले ज्ञान”</span><span className="deva">श्रुति</span></div><div className="with-de"><span>“स्मरणातून रचलेले ग्रंथ”</span><span className="deva">स्मृति</span></div></div>
             <div className="row"><div>कोणते ग्रंथ?</div><div>४ वेद · १० (१०८) उपनिषदे</div><div>वेदांगे · उपवेद · इतिहास · पुराणे · दर्शने · धर्मशास्त्रे</div></div>
             <div className="row"><div>अधिकार</div><div>सर्वांत वरचा</div><div>श्रुतीवर अवलंबून</div></div>
             <div className="row"><div>मतभेद झाला, तर</div><div>हिचेच मानायचे</div><div>श्रुतीपुढे बाजूला ठेवायची</div></div>
