@@ -7,7 +7,7 @@ const ITEMS = [
   { en: ['1. The Veda', 'Śruti', 'Ask here first. But the Veda says little about how to divide a field.'],
     mr: ['१. वेद', 'श्रुती', 'आधी इथे विचारा. पण शेत कसे वाटायचे, हे वेद फारसे सांगत नाही.'] },
   { en: ['2. The law books', 'Smṛti', 'What the sages remembered: Manu, Yājñavalkya, Nārada. They don’t always agree.'],
-    mr: ['२. धर्मग्रंथ', 'स्मृती', 'ऋषींनी आठवलेले: मनू, याज्ञवल्क्य, नारद. त्यांचे नेहमीच पटते असे नाही.'] },
+    mr: ['२. धर्मग्रंथ', 'स्मृती', 'ऋषींनी स्मरणातून रचलेले ग्रंथ: मनू, याज्ञवल्क्य आणि नारद यांच्या स्मृती. त्यांचे नेहमीच पटते असे नाही.'] },
   { en: ['3. Good people', 'Sadācāra', 'How do decent people around you do it? Custom counts, and it varies by region.'],
     mr: ['३. चांगली माणसे', 'सदाचार', 'आजूबाजूची सज्जन माणसे काय करतात? रीतीलाही मान असतो, आणि ती प्रदेशानुसार बदलते.'] },
   { en: ['4. Your own heart', 'Ātmanas tuṣṭi', 'What leaves you at peace with yourself. Only if the first three say nothing, many commentators add.'],
