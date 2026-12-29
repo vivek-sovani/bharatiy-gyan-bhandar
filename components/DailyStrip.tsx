@@ -7,6 +7,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 import { useDailyVerse } from '@/lib/useRandomVerse';
 import VerseModal from './VerseModal';
 import ShareButton from './ShareButton';
+import { aboutShatakas, subhashitSource } from '@/lib/subhashit-source';
 import type { Card } from '@/lib/verse-cards';
 
 type Shown = Subhashit & { card?: Card };
@@ -23,6 +24,7 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
   const [showModal, setShowModal] = useState(false);
   const { verse: sub, next, isToday } = useDailyVerse<Shown>(first, loadAll);
   const meaning = lang === 'mr' ? sub.meaningMr : sub.meaningEn;
+  const source = subhashitSource(sub, lang);
   const verseLabel = isToday
     ? `${t('verse.today_subhashit')} · ${new Date().toLocaleDateString(
         lang === 'mr' ? 'mr-IN' : 'en-GB',
@@ -49,7 +51,7 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
           <span>{meaning}</span>
         </div>
         <div className="strip-meta">
-          <div className="attrib">{sub.source}</div>
+          <div className="attrib">{source}</div>
           <div className="strip-actions">
             <button className="trans-btn" onClick={() => setShowModal(true)}>
               {t('verse.show_explanation')} →
@@ -62,7 +64,7 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
               translit={sub.translit}
               meaning={meaning}
               explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
-              source={sub.source}
+              source={source}
               label={t('verse.subhashit_label')}
               card={sub.card}
             />
@@ -77,8 +79,9 @@ export default function DailyStrip({ first }: { first: Subhashit }) {
         translit={sub.translit}
         meaning={meaning}
         explanation={lang === 'mr' ? sub.explanationMr : sub.explanationEn}
-        source={sub.source}
+        source={source}
         page={sub.card?.id}
+        more={aboutShatakas(lang)}
         card={sub.card}
       />
     </section>

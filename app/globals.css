@@ -1056,8 +1056,9 @@ a:hover { color: var(--gold-deep); }
   animation: verse-rise 0.2s ease;
 }
 .verse-modal-close {
-  position: absolute; top: 0.8rem; right: 1rem;
-  appearance: none; background: transparent; border: 0;
+  position: sticky; top: -2rem; z-index: 1; float: right;
+  width: 44px; height: 44px; margin: -2rem -2rem -12px 0;
+  appearance: none; background: var(--paper, #fbf6ec); border: 0;
   font-size: 1.7rem; line-height: 1;
   color: var(--ink-faint); cursor: pointer;
 }
@@ -1096,6 +1097,7 @@ a:hover { color: var(--gold-deep); }
 }
 .verse-modal-body h4:first-child { margin-top: 0; }
 .verse-modal-page { font-weight: 600; }
+.verse-modal-footer .share-wrap, .verse-modal-share { white-space: nowrap; flex-shrink: 0; }
 .verse-modal-body p {
   color: var(--ink-soft);
   line-height: 1.7;

@@ -6,6 +6,7 @@ import { mahavakyaCard } from '@/lib/mahavakya-card';
 import { CARDS } from '@/lib/verse-cards';
 import { dailyIndex } from '@/lib/useRandomVerse';
 import { OPEN_VERSE_EVENT, consumePendingOpen, initNotifications, isNativeApp, loadVerses } from '@/lib/notifications';
+import { aboutShatakas, subhashitSource } from '@/lib/subhashit-source';
 import VerseModal from './VerseModal';
 
 type Target = 'daily-mahavakya' | 'daily-subhashita';
@@ -51,6 +52,6 @@ export default function NotificationVerse() {
   const card = CARDS.find((c) => c.subhashit === v.id);
   return (
     <VerseModal open onClose={close} deva={v.deva} translit={v.translit}
-      meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={v.source} page={card?.id} card={card} />
+      meaning={mr ? v.meaningMr : v.meaningEn} explanation={mr ? v.explanationMr : v.explanationEn} source={subhashitSource(v, lang)} page={card?.id} more={aboutShatakas(lang)} card={card} />
   );
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import ShareButton from './ShareButton';
@@ -16,6 +17,8 @@ type VerseModalProps = {
   explanation: string;
   source?: string;
   page?: string;
+  // Where to read on when the verse has no page of its own.
+  more?: { label: string; path: string };
   card?: CardVerse;
 };
 
@@ -29,6 +32,7 @@ export default function VerseModal({
   explanation,
   source,
   page,
+  more,
   card,
 }: VerseModalProps) {
   const { lang, t } = useLanguage();
@@ -49,7 +53,8 @@ export default function VerseModal({
 
   if (!open) return null;
 
-  return (
+  // Drawn straight under <body>: a parent with its own z-index would put the footer over it.
+  return createPortal(
     <div
       className="verse-modal-backdrop"
       onClick={onClose}
@@ -98,6 +103,9 @@ export default function VerseModal({
           {page && (
             <p><Link className="verse-modal-page" href={`/verses/${page}/`}>{t('verse.full_page')} →</Link></p>
           )}
+          {!page && more && (
+            <p><Link className="verse-modal-page" href={more.path}>{more.label} →</Link></p>
+          )}
         </div>
 
         <div className="verse-modal-footer">
@@ -114,6 +122,7 @@ export default function VerseModal({
           />
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
