@@ -562,7 +562,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'nav.quiz': 'प्रश्न',
     'verse.full_page': 'गोष्ट आणि शब्दांचे अर्थ वाचा',
     'nav.verses': 'श्लोक',
-    'nav.suktas': 'सूक्ते आणि ऋचा',
+    'nav.suktas': 'मंत्र आणि सूक्ते',
     'search.title': 'शोधा',
     'search.placeholder': 'नाव, ग्रंथ किंवा कल्पना…',
     'search.hint': 'मराठीत किंवा इंग्रजीत शोधा. स्पेलिंग अगदी अचूक नसले तरी चालेल.',

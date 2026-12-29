@@ -135,7 +135,7 @@ Compose every Marathi sentence in Marathi, from the meaning. Never carry an Engl
 
 ## Home Page and Menu
 
-The home page is kept short on purpose (`components/HomeStart.tsx`): today's story, four doors, one introduction link. The menu has five items. Put new sections and pages under `/library/`, not on the home page or in the menu.
+The home page is kept short on purpose (`components/HomeStart.tsx`): today's story, four doors, one introduction link. The menu has six items; the hymns page (`/vedas/suktas/`, "मंत्र आणि सूक्ते") stays in it at the user's request. Put new sections and pages under `/library/`, not on the home page or in the menu.
 
 ---
 

@@ -14,6 +14,7 @@ import { useLanguage } from '@/lib/LanguageContext';
 const NAV = [
   ['/today/', 'nav.today'],
   ['/stories/', 'nav.stories'],
+  ['/vedas/suktas/', 'nav.suktas'],
   ['/journeys/', 'nav.learn'],
   ['/library/', 'nav.library'],
   ['/search/', 'nav.search'],

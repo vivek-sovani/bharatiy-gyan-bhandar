@@ -27,7 +27,7 @@ export function LibraryTop() {
 
 const MORE = [
   ['/verses/', 'श्लोक', 'सुभाषिते आणि महावाक्ये, त्यांच्या गोष्टींसह', 'Verses', 'Wise sayings, each with its story'],
-  ['/vedas/suktas/', 'सूक्ते आणि ऋचा', 'वेदांतली निवडक सूक्ते आणि प्रार्थना', 'Hymns', 'Chosen hymns and prayers from the Vedas'],
+  ['/vedas/suktas/', 'मंत्र आणि सूक्ते', 'वेदांतली निवडक सूक्ते आणि प्रार्थना', 'Hymns', 'Chosen hymns and prayers from the Vedas'],
   ['/concepts/', 'संकल्पना', 'धर्म, कर्म, मोक्ष अशा मूळ कल्पना', 'Concepts', 'Dharma, karma, mokṣa and other key ideas'],
   ['/contributors/', 'योगदाते', 'ऋषी, आचार्य, कवी आणि संत', 'Contributors', 'Sages, teachers, poets and saints'],
   ['/living-knowledge/', 'जिवंत ज्ञान', 'शून्यापासून योगापर्यंत, आजही उपयोगी पडणाऱ्या गोष्टी', 'Living Knowledge', 'Things still in use today, from zero to yoga'],
