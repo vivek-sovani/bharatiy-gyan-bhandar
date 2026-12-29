@@ -59,6 +59,14 @@ cd android && ./gradlew bundleRelease
 - `t(key)` looks up string in `TRANSLATIONS[lang]` with English fallback
 - Stored in `localStorage` under key `'bgb-lang'`
 
+### Writing Marathi
+Compose every Marathi sentence in Marathi, from the meaning. Never carry an English sentence over word by word. Read it aloud: if a Marathi speaker would not say it, rewrite it.
+- Full connected sentences, each with its verb. No clipped tags such as `पण नेहमीच नाही` or `कितीतरी चांगले`
+- Say who or what did it; no vague `ते`, `त्यांना`, `त्याची` without a clear noun nearby
+- No translated idioms: `किंमत मोजली` for "paid the price", things that "speak", "travel" or "tell a story"
+- ✗ त्यांना माहीत होते ते अनेकदा चांगले होते, पण नेहमीच नाही. ✓ त्यांचे अनेक घरगुती उपाय गुणकारी होते, पण प्रत्येक उपायाचा उपयोग होतोच असे नाही.
+- ✗ त्यांची लागवड करणे कितीतरी चांगले. ✓ अशा वनस्पती रानातून खोदून आणण्यापेक्षा त्यांची लागवड केलेली बरी.
+
 ### Theme
 - Three themes: `cream` (default), `dark`, `saffron`
 - Applied via `data-theme` on `<html>` — set before first paint in `layout.tsx` (no flash)
