@@ -11561,7 +11561,7 @@ export const TOPIC_CONTEXT: Record<string, TopicContext> = {
     ],
   },
   'lifestyle/dinacharya': {
-    hook: 'Fifteen hundred years ago a physician wrote down a whole day, from getting up to going to sleep. Some of it is on your bathroom shelf.',
+    hook: 'Fourteen hundred years ago a physician wrote down a whole day, from getting up to going to sleep. Some of it is on your bathroom shelf.',
     intro: {
       title: 'What was a morning like fourteen hundred years ago?',
       paras: [
