@@ -6209,7 +6209,7 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .verse-lines { margin: 1.8rem 0; padding: 1.6rem 1rem; border-block: 1px solid var(--rule-strong); text-align: center; }
 .verse-lines p { margin: 0; font-family: var(--font-deva); font-size: clamp(1.15rem, 4.6vw, 1.8rem); line-height: 1.8; color: var(--maroon); }
 .verse-lines span { display: block; }
-.verse-lines .verse-translit { font-family: var(--font-body); font-style: italic; font-size: 1.02rem; color: var(--ink-soft); margin-top: 0.8rem; }
+.verse-lines .verse-translit { overflow-wrap: anywhere; font-family: var(--font-body); font-style: italic; font-size: 1.02rem; color: var(--ink-soft); margin-top: 0.8rem; }
 .verse-lines footer { margin-top: 0.8rem; font-size: 0.95rem; color: var(--ink-soft); }
 .verse-meaning { font-size: 1.25rem; line-height: 1.7; margin: 0; max-width: 42rem; }
 .verse-words { margin: 0; }
