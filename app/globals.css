@@ -6312,6 +6312,7 @@ html[lang="mr"] :is(.tw-hd, .tw-story, .tw-claims, .lotus-panel) :is(h2, h3) { l
 .stories .door-grid { margin: 1.8rem 0 3rem; }
 .library-find { display: flex; align-items: center; min-height: 52px; max-width: 34rem; margin-top: 1.4rem; padding: 0 1.2rem; background: var(--paper-elev); border: 1px solid var(--rule-strong); color: var(--ink-soft); }
 .library-find:hover { border-color: var(--maroon); }
+.today-more { margin-block: 1.6rem 3rem; font-size: 1.1rem; }
 .library-more { padding-bottom: 3.5rem; }
 .library-more ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
 .library-more a { display: block; padding: 0.8rem 0; border-top: 1px solid var(--rule); color: var(--ink); }

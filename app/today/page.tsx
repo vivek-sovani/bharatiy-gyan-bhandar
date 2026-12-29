@@ -3,7 +3,7 @@ import { withOg } from '@/lib/og';
 import Header from '@/components/Header';
 import { Footer } from '@/components/Frames';
 import DailyStrip from '@/components/DailyStrip';
-import { TodayTop } from '@/components/PageTop';
+import { TodayMore, TodayTop } from '@/components/PageTop';
 import TodayCards from '@/components/TodayCards';
 import TodayMahavakya from '@/components/TodayMahavakya';
 import { MAHAVAKYAS } from '@/lib/mahavakya-data';
@@ -23,6 +23,7 @@ export default function Page() {
         <DailyStrip first={SUBHASHITS[0]} />
         <TodayCards />
         <TodayMahavakya first={MAHAVAKYAS[0]} />
+        <TodayMore />
       </main>
       <Footer />
     </>
