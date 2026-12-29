@@ -135,7 +135,7 @@ export default function StateCircle() {
       </div>
       <figcaption>
         {mr
-          ? 'अर्थशास्त्र ६.२ मधले बारा राजे: एक तुम्ही, म्हणजे विजयाची आस धरणारा ‘विजिगीषू’, आणि बाकीचे अकरा. कल्पना यावी म्हणून हे सोपे करून काढले आहे; खरा नकाशा नव्हे. राजा कोणाची बाजू घेईल, हे त्याच्या मनसुब्यांवर आणि ताकदीवरही ठरते.'
+          ? 'अर्थशास्त्र ६.२ मधले बारा राजे: एक तुम्ही, म्हणजे विजयाची आस धरणारा ‘विजिगीषू’, आणि बाकीचे अकरा. कल्पना यावी म्हणून हे सोपे करून काढले आहे; राज्ये प्रत्यक्षात अशी गोलात मांडलेली नसत. राजा कोणाची बाजू घेईल, हे त्याच्या मनसुब्यांवर आणि ताकदीवरही ठरते.'
           : 'The twelve kings of Arthaśāstra 6.2: you, the would-be conqueror (vijigīṣu), and eleven others. This is a simplified diagram, not a map. How a king really acts also depends on his aims and strength.'}
       </figcaption>
     </figure>

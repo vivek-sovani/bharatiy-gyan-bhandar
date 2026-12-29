@@ -43,7 +43,7 @@ const MORE = [
   ['/concepts/', 'संकल्पना', 'धर्म, कर्म, मोक्ष अशा मूळ कल्पना', 'Concepts', 'Dharma, karma, mokṣa and other key ideas'],
   ['/contributors/', 'योगदाते', 'ऋषी, आचार्य, कवी आणि संत', 'Contributors', 'Sages, teachers, poets and saints'],
   ['/lifestyle/', 'दिनचर्या', 'पहाटेपासून रात्रीपर्यंतचा दिवस', 'Daily routine', 'A day from dawn to night'],
-  ['/map/', 'नकाशा', 'सगळे विभाग एकमेकांशी कसे जोडलेले आहेत', 'Map', 'How the sections are connected'],
+  ['/map/', 'एका नजरेत', 'सगळे २८ विभाग काळानुसार पाहा', 'At a glance', 'All 28 sections in order of time'],
   ['/introduction/', 'प्रस्तावना', 'ही ज्ञानपरंपरा कशी वाढली', 'Introduction', 'How this tradition of knowledge grew'],
 ];
 

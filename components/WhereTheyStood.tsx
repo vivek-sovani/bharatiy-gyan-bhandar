@@ -54,7 +54,7 @@ export default function WhereTheyStood() {
       </div>
       <figcaption>
         {mr
-          ? 'ही कल्पना आहे, पंढरपूरच्या मंदिराचा नकाशा नाही. जीवनकथा बहुतांशी परंपरेतून आलेल्या.'
+          ? 'ही कल्पना आहे, पंढरपूरच्या मंदिराचा आराखडा नाही. जीवनकथा बहुतांशी परंपरेतून आलेल्या.'
           : 'A sketch of an idea, not a plan of the temple in Pandharpur. The life stories come largely from tradition.'}
       </figcaption>
     </figure>
