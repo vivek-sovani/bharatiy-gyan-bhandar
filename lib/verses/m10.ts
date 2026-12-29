@@ -235,8 +235,8 @@ export const M10: Verse[] = [
       story: [
         'तमिळ परंपरेत पारी नावाच्या राजाची गोष्ट प्रसिद्ध आहे. परंबू डोंगराच्या आसपासची गावे त्याची होती. तो त्याच्या उदारपणासाठी ओळखला जात असे.',
         'एकदा तो रथातून रानातून जात होता. वाटेत त्याला मोगऱ्यासारख्या फुलांची एक वेल दिसली. तिला चढायला आधार नव्हता. वाऱ्याने ती जमिनीवर लोळत होती.',
-        'पारीने रथ थांबवला. घोडे सोडले, रथ वेलीजवळ नेऊन उभा केला आणि वेल त्यावर चढवली.',
-        'मग तो पायी घरी गेला. त्याच्यासाठी आपली माणसे फक्त माणसेच नव्हती. कवी कपिलर हे त्याचे जिवलग मित्र होते, आणि त्यांनी त्याची आठवण कवितांत जपली.',
+        'पारीने रथ थांबवला. वेलीला चढता यावे म्हणून त्याने आपला रथ तिथेच तिच्याजवळ सोडून दिला.',
+        'त्याच्यासाठी आपली माणसे फक्त माणसेच नव्हती. कवी कपिलर हे त्याचे जिवलग मित्र होते, आणि त्यांनी त्याची आठवण कवितांत जपली.',
       ],
       wheel: {
         ask: 'तुम्ही कुठे परके वाटता?',
@@ -266,8 +266,8 @@ export const M10: Verse[] = [
       story: [
         'The Tamil tradition tells a famous story about a chief named Pāri. The villages around Mount Paṟampu were his, and he was known for his generosity.',
         'Once he was driving through the forest. By the road he saw a jasmine vine. It had nothing to climb on, and the wind was tossing it on the ground.',
-        'Pāri stopped the chariot. He unyoked the horses, drew the chariot up beside the vine and trained the vine upon it.',
-        'Then he walked home. For him, his own people were not only people. The poet Kapilar was his dearest friend, and he kept his memory alive in poems.',
+        'Pāri stopped. He gave up his chariot and left it there beside the vine, so that it would have something to climb.',
+        'For him, his own people were not only people. The poet Kapilar was his dearest friend, and he kept his memory alive in poems.',
       ],
       wheel: {
         ask: 'Where do you feel like an outsider?',

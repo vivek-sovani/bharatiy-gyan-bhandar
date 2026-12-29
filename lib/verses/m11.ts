@@ -228,7 +228,7 @@ export const M11: Verse[] = [
     translit: ['daśakūpasamā vāpī daśavāpīsamo hradaḥ', 'daśahradasamaḥ putro daśaputrasamo drumaḥ'],
     mr: {
       title: 'एक झाड, दहा मुलांएवढे',
-      source: 'मत्स्यपुराण १५४.५१२',
+      source: 'मत्स्यपुराण १५४.५१२–५१३',
       meaning: 'दहा विहिरींएवढी एक पायविहीर, दहा पायविहिरींएवढे एक तळे, दहा तळ्यांएवढा एक मुलगा आणि दहा मुलांएवढे एक झाड.',
       who: 'मत्स्यपुराणात हे पार्वती देवांना आणि ऋषींना सांगते. तिने अशोकाचे एक झाड लावले होते आणि ती त्याला मुलासारखे वाढवत होती.',
       words: [
@@ -257,12 +257,12 @@ export const M11: Verse[] = [
       },
       point: 'पार्वतीने मुलाची किंमत कमी केली नाही. तिने झाडाची किंमत लोकांना कळेल अशा मापाने सांगितली. त्या काळातही पाणी आणि झाडे यांची काळजी घ्यायला लोकांना आठवण करून द्यावी लागत होती.',
       today: 'आज एका झाडाला पाणी घाला, किंवा एक बी मातीत रुजवा.',
-      note: 'संस्कृतात ‘पुत्र’ असे आहे. आज आपण तो शब्द मुलगा आणि मुलगी दोघांसाठी वाचू या. प्रत्येक ठिकाणी कोणतेही झाड लावून चालत नाही. तिथले देशी झाड निवडावे.',
+      note: 'मत्स्यपुराणात ‘पुत्र’ म्हणजे मुलगा असा शब्द आहे. पद्मपुराणात हीच गोष्ट येते, पण तिथे पार्वती मुलीचे नाव घेते: ‘दशह्रदसमा कन्या दशकन्यासमो द्रुमः’, म्हणजे दहा तळ्यांएवढी एक मुलगी आणि दहा मुलींएवढे एक झाड (सृष्टिखंड ४३.४४२). प्रत्येक ठिकाणी कोणतेही झाड लावून चालत नाही. तिथले देशी झाड निवडावे.',
       more: [{ label: 'वृक्षायुर्वेद', path: '/living-knowledge/vrikshayurveda/' }, { label: 'शैव पुराणे', path: '/puranas/shaiva/' }],
     },
     en: {
       title: 'One tree is worth ten children',
-      source: 'Matsya Purāṇa 154.512',
+      source: 'Matsya Purāṇa 154.512–513',
       meaning: 'One stepwell equals ten wells, one lake equals ten stepwells, one child equals ten lakes, and one tree equals ten children.',
       who: 'In the Matsya Purāṇa Pārvatī says this to the gods and sages. She had planted an aśoka tree and was raising it like a child.',
       words: [
@@ -291,7 +291,7 @@ export const M11: Verse[] = [
       },
       point: 'Pārvatī did not make a child less precious. She gave the worth of a tree in a measure that people would understand. Even then, people had to be reminded to care for water and trees.',
       today: 'Water one tree today, or put one seed in the soil.',
-      note: 'The Sanskrit word is putra, a son. Let us read it today for daughters and sons alike. Not every tree suits every place, so choose one that is native to the area.',
+      note: 'The Matsya Purāṇa says putra, a son. The Padma Purāṇa tells the same story, but there Pārvatī speaks of a daughter: “daśahradasamā kanyā daśakanyāsamo drumaḥ”, one daughter equals ten lakes, and one tree equals ten daughters (Sṛṣṭikhaṇḍa 43.442). Not every tree suits every place, so choose one that is native to the area.',
       more: [{ label: 'Vṛkṣāyurveda', path: '/living-knowledge/vrikshayurveda/' }, { label: 'Śaiva Purāṇas', path: '/puranas/shaiva/' }],
     },
   },

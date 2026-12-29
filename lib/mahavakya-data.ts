@@ -907,7 +907,7 @@ export const MAHAVAKYAS: Mahavakya[] = [
     title: "दशपुत्रसमो द्रुमः",
     deva: "दशकूपसमा वापी दशवापीसमो ह्रदः ।\nदशह्रदसमः पुत्रो दशपुत्रसमो द्रुमः ॥",
     translit: "daśakūpasamā vāpī daśavāpīsamo hradaḥ\ndaśahradasamaḥ putro daśaputrasamo drumaḥ",
-    source: "मत्स्यपुराण १५४.५१२",
+    source: "मत्स्यपुराण १५४.५१२–५१३",
     meaningEn: "One stepwell equals ten wells, one lake equals ten stepwells, one child equals ten lakes, and one tree equals ten children.",
     explanationEn: "In the Matsya Purāṇa Pārvatī says this to the gods and sages. She had planted an aśoka tree and was raising it like a child.",
     meaningMr: "दहा विहिरींएवढी एक पायविहीर, दहा पायविहिरींएवढे एक तळे, दहा तळ्यांएवढा एक मुलगा आणि दहा मुलांएवढे एक झाड.",
