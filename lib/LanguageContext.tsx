@@ -197,7 +197,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.sec_tools': 'Tools',
     'footer.sec_about': 'About',
     'footer.samvat': '© Vikram Saṃvat 2083',
-    'footer.setin': 'Set in Cormorant, Lora & Tiro Devanagari Sanskrit',
+    'footer.setin': 'Set in Cormorant, Lora, Tiro Devanagari Sanskrit & Noto Serif Devanagari',
     'footer.license': 'An open archive · CC BY-SA 4.0',
     // Details
     'detail.back': '← Back to the collection',
@@ -502,7 +502,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.sec_tools': 'साधने',
     'footer.sec_about': 'माहिती',
     'footer.samvat': '© विक्रम संवत् २०८३',
-    'footer.setin': 'अक्षरे: कॉर्मोरंट, लोरा आणि तिरो देवनागरी संस्कृत',
+    'footer.setin': 'अक्षरे: कॉर्मोरंट, लोरा, तिरो देवनागरी संस्कृत आणि नोटो सेरिफ देवनागरी',
     'footer.license': 'एक खुला संग्रह · CC BY-SA 4.0',
     // Details
     'detail.back': '← संग्रहाकडे परत',
