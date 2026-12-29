@@ -13,8 +13,13 @@ import { S1 } from './verses/s1';
 import { S2 } from './verses/s2';
 import { S3 } from './verses/s3';
 import { S4 } from './verses/s4';
+import { S5 } from './verses/s5';
+import { S6 } from './verses/s6';
+import { S7 } from './verses/s7';
+import { S8 } from './verses/s8';
+import { S9 } from './verses/s9';
 import { SAMPLES } from './verses/samples';
 
 export type { Verse, VerseText } from './verses/types';
 
-export const VERSES: Verse[] = [...SAMPLES, ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7, ...N1, ...N2, ...N3, ...S1, ...S2, ...S3, ...S4];
+export const VERSES: Verse[] = [...SAMPLES, ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7, ...N1, ...N2, ...N3, ...S1, ...S2, ...S3, ...S4, ...S5, ...S6, ...S7, ...S8, ...S9];

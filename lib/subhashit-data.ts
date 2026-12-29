@@ -875,8 +875,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 79,
     shataka: "Nītiśataka",
-    deva: "किं तेन हेमगिरिणा रजताद्रिणा वा\nयत्राश्रिताश्च तरवस्तरवन्त एव ।\nमन्यामहे मलयमेव यदाश्रयेण\nकङ्कोलनिम्बकुटजा अपि चन्दनाः स्युः ॥",
-    translit: "kiṁ tena hemagiriṇā rajatādriṇā vā\nyatrāśritāśca taravastaravanta eva |\nmanyāmahe malayameva yadāśrayeṇa\nkaṅkolanimbakuṭajā api candanāḥ syuḥ ||",
+    deva: "किं तेन हेमगिरिणा रजताद्रिणा वा\nयत्राश्रिताश्च तरवस्तरवस्त एव ।\nमन्यामहे मलयमेव यदाश्रयेण\nकङ्कोलनिम्बकुटजा अपि चन्दनाः स्युः ॥",
+    translit: "kiṁ tena hemagiriṇā rajatādriṇā vā\nyatrāśritāśca taravastaravasta eva |\nmanyāmahe malayameva yadāśrayeṇa\nkaṅkolanimbakuṭajā api candanāḥ syuḥ ||",
     meaningEn: "What use is the mountain of gold, or the mountain of silver, if the trees that live there stay just as they were? We honour Mount Malaya alone, for in its shelter even kaṅkola, neem and kuṭaja trees turn into sandalwood.",
     explanationEn: "Malaya is a mountain range in the south known for its sandalwood. Poets imagined that its breeze gave the scent of sandal to all the other trees. The jab is at rich and powerful people whose dependants never gain anything from them. For the poet, a great person is one in whose company ordinary people grow better.",
     meaningMr: "तो सोन्याचा मेरू किंवा चांदीचा कैलास काय कामाचा? तिथली झाडे शेवटी साधी झाडेच राहतात. आम्ही मलय पर्वतालाच मोठे मानतो, कारण त्याच्या आश्रयाने कंकोळ, कडुनिंब आणि कुडा ही झाडेही चंदन होतात.",
@@ -2921,8 +2921,8 @@ export const SUBHASHITS: Subhashit[] = [
   {
     id: 265,
     shataka: "Vairāgyaśataka",
-    deva: "वयं येभ्यो जाताश्चिरपरिचिता एव खलु ते\nसमं यैः संवृद्धाः स्मृतिविषयतां तेऽपि गमिताः ।\nइदानीमेते स्मः प्रतिदिवसमासन्नपतना\nगतास्तुल्यावस्थां सिकतिलनदीतीरतरुभिः ॥",
-    translit: "vayaṁ yebhyo jātāściraparicitā eva khalu te\nsamaṁ yaiḥ saṁvṛddhāḥ smṛtiviṣayatāṁ te’pi gamitāḥ |\nidānīmete smaḥ pratidivasamāsannapatanā\ngatāstulyāvasthāṁ sikatilanadītīratarubhiḥ ||",
+    deva: "वयं येभ्यो जाताश्चिरपरिगता एव खलु ते\nसमं यैः संवृद्धाः स्मृतिविषयतां तेऽपि गमिताः ।\nइदानीमेते स्मः प्रतिदिवसमासन्नपतना\nगतास्तुल्यावस्थां सिकतिलनदीतीरतरुभिः ॥",
+    translit: "vayaṁ yebhyo jātāściraparigatā eva khalu te\nsamaṁ yaiḥ saṁvṛddhāḥ smṛtiviṣayatāṁ te’pi gamitāḥ |\nidānīmete smaḥ pratidivasamāsannapatanā\ngatāstulyāvasthāṁ sikatilanadītīratarubhiḥ ||",
     meaningEn: "Those who gave us birth are long gone, and those we grew up with are now only memories. Our own fall comes closer every day. We have become like trees on the sandy bank of a river.",
     explanationEn: "A river carries off a little of its sandy bank every day and lays bare the roots of a tree that still stands. A person can feel like this when parents and old friends are gone. The poet gives no advice here and simply shares his loneliness. It makes one want to sit with an old person at home and talk about the past.",
     meaningMr: "ज्यांनी आम्हाला जन्म दिला ते केव्हाच गेले, आणि ज्यांच्याबरोबर वाढलो तेही आता आठवणीतच आहेत. आता आमचीही पडण्याची वेळ रोज जवळ येते आहे. वाळूच्या नदीकाठावरच्या झाडांसारखी आमची अवस्था झाली आहे.",
