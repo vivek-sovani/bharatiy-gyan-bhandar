@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect, useState } from 'react';
 import { Glyph } from './Ornaments';
 import { DINACHARYA as DINACHARYA_EN } from '@/lib/data';
@@ -49,7 +50,7 @@ export default function Dinacharya() {
               )}
               <div className="hr">{d.hr}</div>
               <div className="ph">{d.ph}</div>
-              <div className="de deva-only">{d.de}</div>
+              {distinctDeva(d.de, d.ph) && <div className="de deva-only">{d.de}</div>}
               <p className="act">{d.act}</p>
             </div>
           ))}

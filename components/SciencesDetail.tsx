@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { SCIENCES as SCIENCES_EN } from '@/lib/sciences-data';
@@ -113,7 +114,7 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
               <span className="sep">→</span>
               <span className="cur">{item.title}</span>
             </div>
-            {item.deva !== item.title && (
+            {distinctDeva(item.deva, item.title) && (
               <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
                 {item.deva}
               </span>
@@ -177,10 +178,10 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
                 <Link key={other.id} className="see-link" href={`/sciences/${other.id}/`}>
                   <span>
                     <span className="ttl">{other.title}</span>
-                    {other.deva !== other.title && (
+                    {distinctDeva(other.deva, other.title) && (
                       <>
-                        <br />
-                        <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{other.deva}</span>
+                        {distinctDeva(other.deva, other.title) && (<><br />
+                        <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{other.deva}</span></>)}
                       </>
                     )}
                   </span>

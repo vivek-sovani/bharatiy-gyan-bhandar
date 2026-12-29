@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { PURANAS_DETAILS as DETAILS_EN } from '@/lib/puranas-data';
@@ -159,9 +160,9 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
               <span className="sep">→</span>
               <span className="cur">{data.title}</span>
             </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+            {distinctDeva(data.deva, data.title) && (<span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
               {data.deva}
-            </span>
+            </span>)}
             <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
             <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
               <span>{lang === 'mr' ? 'मुख्य देव: ' : 'Primary Deity: '}</span>
@@ -204,8 +205,8 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
               <Link key={p.id} className="see-link" href={`/puranas/${p.id}/`}>
                 <span>
                   <span className="ttl">{p.title}</span>
-                  <br />
-                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{p.deva}</span>
+                  {distinctDeva(p.deva, p.title) && (<><br />
+                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{p.deva}</span></>)}
                 </span>
                 <span className="arrow">→</span>
               </Link>

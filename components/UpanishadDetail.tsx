@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { UPANISHADS_DETAILS as DETAILS_EN } from '@/lib/upanishads-data';
@@ -120,7 +121,7 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
             {data.concepts.map((concept, i) => (
               <div key={i} style={{ borderLeft: '3px solid var(--gold-deep)', paddingLeft: '1.25rem' }}>
                 <div className="eyebrow" style={{ color: 'var(--gold-deep)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <span className="deva-only" style={{ fontSize: '0.95rem', color: 'var(--maroon)' }}>{concept.deva}</span>
+                  {distinctDeva(concept.deva, concept.name) && (<span className="deva-only" style={{ fontSize: '0.95rem', color: 'var(--maroon)' }}>{concept.deva}</span>)}
                   <span>{concept.name}</span>
                 </div>
                 <p style={{ marginTop: '0.5rem', color: 'var(--ink-soft)', fontSize: '0.96rem', lineHeight: '1.5', marginBottom: 0 }}>
@@ -147,9 +148,9 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
               <span className="sep">→</span>
               <span className="cur">{data.title}</span>
             </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+            {distinctDeva(data.deva, data.title) && (<span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
               {data.deva}
-            </span>
+            </span>)}
             <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
             <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
               <span>{lang === 'mr' ? 'वेद: ' : 'Veda Association: '}</span>
@@ -229,8 +230,8 @@ export default function UpanishadDetail({ id, contexts }: { id: string; contexts
               <Link key={u.id} className="see-link" href={`/upanishads/${u.id}/`}>
                 <span>
                   <span className="ttl">{u.title}</span>
-                  <br />
-                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{u.deva}</span>
+                  {distinctDeva(u.deva, u.title) && (<><br />
+                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{u.deva}</span></>)}
                 </span>
                 <span className="arrow">→</span>
               </Link>

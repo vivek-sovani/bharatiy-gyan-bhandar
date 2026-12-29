@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -34,7 +35,7 @@ export default function MapNodePanel({ color, eyebrow, title, deva, blurb, tags,
       <button type="button" className="tl-panel-x" aria-label={t('map.close')} onClick={onClose}>×</button>
       {eyebrow && <div className="eyebrow">{eyebrow}</div>}
       <h2>{title}</h2>
-      {deva && <div className="deva-only tl-panel-deva">{deva}</div>}
+      {distinctDeva(deva, title) && <div className="deva-only tl-panel-deva">{deva}</div>}
       {blurb && <p>{blurb}</p>}
       {tags && tags.length > 0 && (
         <ul className="tl-tags">

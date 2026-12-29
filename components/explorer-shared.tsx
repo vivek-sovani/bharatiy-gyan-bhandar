@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { CONTRIBUTORS as CONTRIBUTORS_EN } from '@/lib/contributors-data';
@@ -258,7 +259,7 @@ export function SeerDetail({ seer, onClose }: { seer: Seer; onClose: () => void 
         <span className="vx-medal">{seer.seal}</span>
         <div>
           <div className="eyebrow">{t('vx.seer')} · {seer.dates}</div>
-          <h3>{seer.name} {seer.deva && <span className="deva-only">{seer.deva}</span>}</h3>
+          <h3>{seer.name} {distinctDeva(seer.deva, seer.name) && <span className="deva-only">{seer.deva}</span>}</h3>
         </div>
       </div>
       <p>{seer.blurb}</p>

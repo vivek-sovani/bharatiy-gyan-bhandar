@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import { ITIHASA_DETAILS as DETAILS_EN } from '@/lib/itihasa-data';
@@ -158,9 +159,9 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
               <span className="sep">→</span>
               <span className="cur">{data.title}</span>
             </div>
-            <span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
+            {distinctDeva(data.deva, data.title) && (<span className="deva-only" style={{ fontSize: '2.5rem', color: 'var(--maroon)', marginTop: '1.2rem', display: 'block' }}>
               {data.deva}
-            </span>
+            </span>)}
             <h1 style={{ marginTop: '0.2rem' }}>{data.title}</h1>
             <div className="epithet" style={{ fontSize: '1.25rem', marginTop: '0.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
               <span>{lang === 'mr' ? 'रचनाकार: ' : 'Author Sage: '}</span>
@@ -201,8 +202,8 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
               <Link key={e.id} className="see-link" href={`/itihasa/${e.id}/`}>
                 <span>
                   <span className="ttl">{e.title}</span>
-                  <br />
-                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{e.deva}</span>
+                  {distinctDeva(e.deva, e.title) && (<><br />
+                  <span className="ttl-de deva-only" style={{ color: 'var(--maroon)', fontSize: '0.92rem' }}>{e.deva}</span></>)}
                 </span>
                 <span className="arrow">→</span>
               </Link>

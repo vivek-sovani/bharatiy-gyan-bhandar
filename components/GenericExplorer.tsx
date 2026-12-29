@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useCallback, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
@@ -183,7 +184,7 @@ export default function GenericExplorer({ sectionId, detail }: { sectionId: stri
                       <li key={gi2.id}>
                         <button type="button" className={`up-item${open ? ' is-open' : ''}`}
                           onClick={() => setSels((p) => ({ ...p, [g.id]: { kind: 'item', id: gi2.id } }))}>
-                          <span className="up-item-name">{it.title} {!mr && it.deva !== it.title && <span className="deva-only">{it.deva}</span>}</span>
+                          <span className="up-item-name">{it.title} {!mr && distinctDeva(it.deva, it.title) && <span className="deva-only">{it.deva}</span>}</span>
                           <span className="up-item-date">{date}</span>
                           <span className="up-item-focus">{it.epithet}</span>
                         </button>
@@ -219,7 +220,7 @@ export default function GenericExplorer({ sectionId, detail }: { sectionId: stri
                 {selItem && (
                   <DetailModal onClose={() => setSels((p) => ({ ...p, [g.id]: null }))}>
                     <div className="eyebrow">{selItem.meta.slice(0, 2).join(' · ')}</div>
-                    <h3>{selItem.title} {!mr && selItem.deva !== selItem.title && <span className="deva-only">{selItem.deva}</span>}</h3>
+                    <h3>{selItem.title} {!mr && distinctDeva(selItem.deva, selItem.title) && <span className="deva-only">{selItem.deva}</span>}</h3>
                     <p>{selItem.summary}</p>
                     {selItem.opening && (
                       <blockquote className="ge-quote">

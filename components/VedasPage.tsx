@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import SectionExplorer from './SectionExplorer';
@@ -2689,7 +2690,7 @@ function VedaTabs() {
             className={`veda-tab ${active === v.id ? 'is-active' : ''}`}
             onClick={() => handleVedaChange(v.id)}
           >
-            <span className="veda-tab-de deva-only">{v.deva}</span>
+            {distinctDeva(v.deva, v.title) && (<span className="veda-tab-de deva-only">{v.deva}</span>)}
             <span className="veda-tab-en">{v.title}</span>
             <span className="veda-tab-ep">{v.epithet}</span>
           </button>
@@ -2704,7 +2705,7 @@ function VedaTabs() {
               : `№ 0${VEDAS.findIndex((v) => v.id === active) + 1} of 4 · Veda`}
           </div>
           <h2 style={{ fontSize: 'clamp(2.4rem, 4vw, 3.4rem)', fontStyle: 'italic', fontWeight: 500, margin: '0.7rem 0 0.4rem' }}>{veda.title}</h2>
-          <div className="deva-only" style={{ fontFamily: 'var(--font-deva)', fontSize: '1.8rem', color: 'var(--maroon)', lineHeight: 1.4 }}>{veda.deva}</div>
+          {distinctDeva(veda.deva, veda.title) && (<div className="deva-only" style={{ fontFamily: 'var(--font-deva)', fontSize: '1.8rem', color: 'var(--maroon)', lineHeight: 1.4 }}>{veda.deva}</div>)}
           <p style={{ marginTop: '1rem', color: 'var(--ink-soft)', fontSize: '1.05rem' }}>{veda.summary}</p>
 
           <dl className="kv">
@@ -2756,7 +2757,7 @@ function VedaTabs() {
               <div className="stratum-no">{['I', 'II', 'III', 'IV'][i]}</div>
               <div>
                 <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', fontWeight: 600, margin: 0 }}>{s.name}</h4>
-                <div className="deva-only" style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', marginTop: 2 }}>{s.deva}</div>
+                {distinctDeva(s.deva, s.name) && (<div className="deva-only" style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', marginTop: 2 }}>{s.deva}</div>)}
                 <p style={{ marginTop: '0.6rem', fontSize: '0.94rem', color: 'var(--ink-soft)' }}>{s.gloss}</p>
               </div>
             </button>
@@ -2784,7 +2785,7 @@ function VedaTabs() {
               {t('detail.strata')} · {STRATA.find(s => s.id === activeStratum)?.name}
             </span>
             <h3>
-              {veda.strataDetails[activeStratum].deva && (
+              {distinctDeva(veda.strataDetails[activeStratum].deva, veda.strataDetails[activeStratum].title) && (
                 <span className="deva-only" style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', marginRight: '0.6em' }}>
                   {veda.strataDetails[activeStratum].deva}
                 </span>

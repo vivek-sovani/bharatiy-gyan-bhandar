@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { CornerOrn, Glyph } from './Ornaments';
 import type { DomainMeta, Gift } from '@/lib/living-knowledge-data';
@@ -147,7 +148,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
               <span className="cur">{gift.name}</span>
             </div>
 
-            <span
+            {distinctDeva(gift.deva, gift.name) && (<span
               className="deva-only"
               style={{
                 fontFamily: 'var(--font-deva)',
@@ -158,7 +159,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
               }}
             >
               {gift.deva}
-            </span>
+            </span>)}
 
             <h1 style={{ marginTop: '0.2rem', fontStyle: 'italic', fontWeight: 500 }}>
               {gift.name}

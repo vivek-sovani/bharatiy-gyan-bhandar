@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useState } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -40,7 +41,7 @@ export default function VerseList({ verses }: { verses: ListedVerse[] }) {
                 {group.map((v) => (
                   <li key={v.id}>
                     <Link href={`/verses/${v.id}/`}>
-                      <span className="verse-list-deva deva-only" lang="sa">{v.deva}</span>
+                      {distinctDeva(v.deva, v[lang].title) && (<span className="verse-list-deva deva-only" lang="sa">{v.deva}</span>)}
                       <span className="verse-list-title">{v[lang].title}</span>
                       <span className="verse-list-about">{v[lang].meaning}</span>
                     </Link>

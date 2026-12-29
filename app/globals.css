@@ -135,6 +135,9 @@ h1, h2, h3, h4 {
   color: var(--ink);
 }
 :lang(mr) :is(h1, h2, h3, h4) { letter-spacing: 0; }
+/* Devanāgarī has no italic; browsers only tilt the letters. */
+html:lang(mr) body, html:lang(mr) body * { font-style: normal !important; }
+.sec-crumb + h1 { margin-top: 1.2rem !important; }
 h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 500; }
 h2 { font-size: clamp(2rem, 3vw, 2.8rem); }
 h3 { font-size: 1.5rem; font-weight: 600; }

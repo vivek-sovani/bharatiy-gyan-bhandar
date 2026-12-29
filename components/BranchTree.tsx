@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -66,10 +67,10 @@ export default function BranchTree({ branchId }: { branchId: string }) {
           style={isActive ? { fill: 'var(--paper)' } : undefined}>
           {c.label}
         </text>
-        <text x={pos.x} y={pos.y + 12} textAnchor="middle" className="deva-t deva-only" fontSize="11"
+        {distinctDeva(c.deva, c.label) && <text x={pos.x} y={pos.y + 12} textAnchor="middle" className="deva-t deva-only" fontSize="11"
           style={isActive ? { fill: 'var(--paper)' } : undefined}>
           {c.deva}
-        </text>
+        </text>}
       </g>
     );
   }
@@ -85,7 +86,7 @@ export default function BranchTree({ branchId }: { branchId: string }) {
         <div className="branch-meta">
           <div className="eyebrow"><Glyph /> {t('tree.branch')} · {n} {t('tree.streams')}</div>
           <h3>
-            <span className="deva-only" style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', marginRight: '0.6em' }}>{primary.deva}</span>
+            {distinctDeva(primary.deva, primary.label) && (<span className="deva-only" style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', marginRight: '0.6em' }}>{primary.deva}</span>)}
             {primary.label}
           </h3>
           <p>{primary.gloss}</p>
@@ -112,9 +113,9 @@ export default function BranchTree({ branchId }: { branchId: string }) {
             <text x={cx} y={cy - 3} textAnchor="middle" className="label" fontSize="15" style={{ fontWeight: 600 }}>
               {primary.label}
             </text>
-            <text x={cx} y={cy + 13} textAnchor="middle" className="deva-t deva-only" fontSize="13">
+            {distinctDeva(primary.deva, primary.label) && <text x={cx} y={cy + 13} textAnchor="middle" className="deva-t deva-only" fontSize="13">
               {primary.deva}
-            </text>
+            </text>}
           </g>
 
           {childPositions.map((p) => (
@@ -127,7 +128,7 @@ export default function BranchTree({ branchId }: { branchId: string }) {
             <>
               <div className="ttl">
                 <span className="en">{active.label}</span>
-                <span className="de deva-only">{active.deva}</span>
+                {distinctDeva(active.deva, active.label) && (<span className="de deva-only">{active.deva}</span>)}
               </div>
               <p>{active.gloss}</p>
               {treeNodePath(active.id) && (
@@ -147,7 +148,7 @@ export default function BranchTree({ branchId }: { branchId: string }) {
               {interactive ? (
                 <Link className="branch-card is-link" href={href!}>
                   <span className="ord">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="de deva-only">{c.deva}</span>
+                  {distinctDeva(c.deva, c.label) && (<span className="de deva-only">{c.deva}</span>)}
                   <span className="en">{c.label}</span>
                   <p>{c.gloss}</p>
                   <span className="cta">{t('tree.open_page')}</span>
@@ -155,7 +156,7 @@ export default function BranchTree({ branchId }: { branchId: string }) {
               ) : (
                 <div className="branch-card">
                   <span className="ord">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="de deva-only">{c.deva}</span>
+                  {distinctDeva(c.deva, c.label) && (<span className="de deva-only">{c.deva}</span>)}
                   <span className="en">{c.label}</span>
                   <p>{c.gloss}</p>
                 </div>

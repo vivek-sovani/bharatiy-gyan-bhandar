@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import type { SectionItem } from '@/lib/section-data';
@@ -309,7 +310,7 @@ export default function ItemDetailView({
                     flexWrap: 'wrap',
                   }}
                 >
-                  {a.deva && a.deva !== a.name && (
+                  {a.deva && distinctDeva(a.deva, a.name) && (
                     <span
                       className="deva-only"
                       style={{
@@ -355,7 +356,7 @@ export default function ItemDetailView({
               <span className="cur">{item.title}</span>
             </div>
 
-            {item.deva !== item.title && (
+            {distinctDeva(item.deva, item.title) && (
               <span
                 className="deva-only"
                 style={{
@@ -525,7 +526,7 @@ export default function ItemDetailView({
                 >
                   <span>
                     <span className="ttl">{other.title}</span>
-                    {other.deva !== other.title && (
+                    {distinctDeva(other.deva, other.title) && (
                       <>
                         <br />
                         <span

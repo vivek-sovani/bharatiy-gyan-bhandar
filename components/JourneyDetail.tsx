@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Glyph } from './Ornaments';
@@ -60,12 +61,12 @@ export default function JourneyDetail({ id }: { id: string }) {
           </div>
 
           <div style={{ marginTop: '1.5rem', maxWidth: '64ch' }}>
-            {journey.deva !== journey.title && (
+            {distinctDeva(journey.deva, journey.title) && (
               <span className="deva-only" style={{ fontSize: '2rem', color: 'var(--accent, var(--maroon))', display: 'block' }}>
                 {journey.deva}
               </span>
             )}
-            <h1 style={{ marginTop: journey.deva !== journey.title ? '0.2rem' : 0 }}>{journey.title}</h1>
+            <h1 style={{ marginTop: distinctDeva(journey.deva, journey.title) ? '0.2rem' : 0 }}>{journey.title}</h1>
             <p className="lede" style={{ marginTop: '1rem' }}>{journey.tagline}</p>
             <p style={{ color: 'var(--ink-faint)', fontStyle: 'italic', marginTop: '0.5rem' }}>{journey.audience}</p>
             <div className="jrn-card-meta" style={{ marginTop: '1rem' }}>

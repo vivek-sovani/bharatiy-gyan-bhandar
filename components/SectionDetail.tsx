@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import type { ReactNode } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
@@ -76,7 +77,7 @@ function SecHero({ data, id }: { data: SectionDetail; id: string }) {
       <div className="shell sec-hero-inner">
         <div className="sec-hero-copy">
           <Crumb items={data.crumb} />
-          <span className="deva-only">{data.deva}</span>
+          {distinctDeva(data.deva, data.title) && (<span className="deva-only">{data.deva}</span>)}
           <h1>{data.title}</h1>
           <p className="lede">{data.lede}</p>
         </div>
@@ -116,7 +117,7 @@ function GridLayout({ items, sectionId }: { items: SectionItem[]; sectionId: str
               {isLink && <span className="arrow" style={{ color: 'var(--maroon)' }}>→</span>}
             </div>
             <h3>{it.title}</h3>
-            {it.title !== it.deva && <div className="deva-name deva-only">{it.deva}</div>}
+            {distinctDeva(it.deva, it.title) && <div className="deva-name deva-only">{it.deva}</div>}
             {it.epithet && <div className="epithet">{it.epithet}</div>}
             <p>{it.summary}</p>
             {it.facets && (
@@ -163,7 +164,6 @@ function PrimerLayout() {
         {lang === 'mr' ? (
           <div className="primer-col">
             <div className="marker">श्</div>
-            <span className="deva-only">श्रुति</span>
             <h2>श्रुती</h2>
             <div className="gloss">“जे ऐकले गेले”</div>
             <p>ऋषींना खोल ध्यानात जे ऐकू आले, ते. परंपरेनुसार त्याला कोणी लेखक नाही, ते <em>अपौरुषेय</em> आहे. म्हणूनच तेच अंतिम प्रमाण मानतात.</p>
@@ -191,7 +191,6 @@ function PrimerLayout() {
         {lang === 'mr' ? (
           <div className="primer-col">
             <div className="marker">स्म्</div>
-            <span className="deva-only">स्मृति</span>
             <h2>स्मृती</h2>
             <div className="gloss">“जे आठवले गेले”</div>
             <p>श्रुतीच्या आधाराने माणसांनी रचलेले ग्रंथ. रोजच्या जगण्याला लागणारे सगळे इथे येते: व्याकरण, वैद्यक, महाकाव्ये, आचार आणि तत्त्वज्ञान.</p>
@@ -260,8 +259,8 @@ function SeeAlso({ currentId }: { currentId: string }) {
             <Link key={s.id} className="see-link" href={sectionPath(s)}>
               <span>
                 <span className="ttl">{s.title}</span>
-                <br />
-                <span className="ttl-de deva-only">{s.deva}</span>
+                {distinctDeva(s.deva, s.title) && (<><br />
+                <span className="ttl-de deva-only">{s.deva}</span></>)}
               </span>
               <span className="arrow">→</span>
             </Link>

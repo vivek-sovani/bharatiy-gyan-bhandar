@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import { SUKTA_GROUPS, type SuktaGroup } from '@/lib/suktas/types';
@@ -21,7 +22,7 @@ export default function SuktaList({ suktas }: { suktas: Item[] }) {
         {suktas.filter((s) => s.group === g).map((s) => (
           <li key={s.id}>
             <Link href={`/vedas/suktas/${s.id}/`}>
-              <span className="verse-list-deva deva-only" lang="sa">{s.deva}</span>
+              {distinctDeva(s.deva, s[lang].title) && (<span className="verse-list-deva deva-only" lang="sa">{s.deva}</span>)}
               <span className="verse-list-title">{s[lang].title}</span>
               <span className="verse-list-about">{s[lang].source}. {s[lang].gist}</span>
             </Link>

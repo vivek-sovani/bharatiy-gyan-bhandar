@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useState, useRef, useCallback, useEffect } from 'react';
 import Link from 'next/link';
 import { CornerOrn, Glyph, Emblem } from './Ornaments';
@@ -222,14 +223,14 @@ export default function LivingKnowledge() {
                     )}
                   </div>
 
-                  <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
+                  {distinctDeva(gift.deva, gift.name) && (<div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
                     <span
                       className="deva-only"
                       style={{ fontFamily: 'var(--font-deva)', color: 'var(--maroon)', fontSize: '1.3rem' }}
                     >
                       {gift.deva}
                     </span>
-                  </div>
+                  </div>)}
 
                   <h3 style={{ marginTop: '0.25rem' }}>{gift.name}</h3>
 

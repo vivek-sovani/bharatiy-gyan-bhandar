@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import type { SectionItem } from '@/lib/section-data';
@@ -55,7 +56,7 @@ export default function SectionTabs({ items, sectionId }: { items: SectionItem[]
             className={`sec-tab ${active === it.id ? 'is-active' : ''}`}
             onClick={() => setActive(it.id)}
           >
-            <span className="de deva-only">{it.deva}</span>
+            {distinctDeva(it.deva, it.title) && (<span className="de deva-only">{it.deva}</span>)}
             <span className="en">{it.title}</span>
             <span className="ep">{it.epithet}</span>
           </button>
@@ -66,7 +67,7 @@ export default function SectionTabs({ items, sectionId }: { items: SectionItem[]
         <div className="sec-panel-l">
           <div className="eyebrow">№ 0{idx + 1} of {items.length}</div>
           <h2>{item.title}</h2>
-          {item.title !== item.deva && <div className="deva-name deva-only">{item.deva}</div>}
+          {distinctDeva(item.deva, item.title) && <div className="deva-name deva-only">{item.deva}</div>}
           <div className="epithet">{item.epithet}</div>
           <p className="summary">{item.summary}</p>
 

@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Glyph } from './Ornaments';
@@ -54,7 +55,7 @@ export default function JourneysListView() {
                 href={`/journeys/${j.id}/`}
                 style={{ '--accent': `var(--${j.accent})` } as React.CSSProperties}
               >
-                {j.deva !== j.title && <span className="deva-only jrn-card-deva">{j.deva}</span>}
+                {distinctDeva(j.deva, j.title) && <span className="deva-only jrn-card-deva">{j.deva}</span>}
                 <h3>{j.title}</h3>
                 <p>{j.tagline}</p>
                 <div className="jrn-card-audience">{j.audience}</div>

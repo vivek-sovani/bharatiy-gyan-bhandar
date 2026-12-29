@@ -1,5 +1,6 @@
 'use client';
 
+import { distinctDeva } from '@/lib/deva';
 import { useState } from 'react';
 import Link from 'next/link';
 import { CornerOrn, Emblem } from './Ornaments';
@@ -224,7 +225,7 @@ export default function SectionsGrid() {
                         <span className="tag">{s.tag}</span>
                       </div>
                       <h3>{s.title}</h3>
-                      {s.title !== s.deva && (
+                      {distinctDeva(s.deva, s.title) && (
                         <div className="deva-name deva-only">{s.deva}</div>
                       )}
                       <p>{s.blurb}</p>
