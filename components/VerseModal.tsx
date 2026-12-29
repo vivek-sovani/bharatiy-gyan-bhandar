@@ -101,10 +101,10 @@ export default function VerseModal({
             </>
           )}
           {page && (
-            <p><Link className="verse-modal-page" href={`/verses/${page}/`}>{t('verse.full_page')} →</Link></p>
+            <p><Link className="verse-modal-page" onClick={onClose} href={`/verses/${page}/`}>{t('verse.full_page')} →</Link></p>
           )}
           {!page && more && (
-            <p><Link className="verse-modal-page" href={more.path}>{more.label} →</Link></p>
+            <p><Link className="verse-modal-page" onClick={onClose} href={more.path}>{more.label} →</Link></p>
           )}
         </div>
 
