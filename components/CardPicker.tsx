@@ -31,8 +31,8 @@ export default function CardPicker() {
 
   return (
     <main className="verse shell">
-      <h1>{mr ? 'शेअर करण्यासाठी सुभाषिते' : 'Verses to share'}</h1>
-      <p className="verse-lede">{mr ? 'एक सुभाषित निवडा. त्याचे चित्र लगेच तयार होते.' : 'Choose a verse and its picture is ready at once.'}</p>
+      <h1>{mr ? 'चित्ररूपी सुभाषिते' : 'Verses to share'}</h1>
+      <p className="verse-lede">{mr ? 'तुम्हाला आवडलेले सुभाषित निवडा. ते चित्ररूपात लगेच शेअर करता येईल.' : 'Choose a verse and its picture is ready at once.'}</p>
       <div ref={top} className="verse-card-top">
         <VerseCard key={`${id}-${lang}`} verse={card} />
       </div>

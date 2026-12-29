@@ -39,7 +39,7 @@ const MORE = [
   ['/verses/', 'श्लोक', 'सुभाषिते आणि महावाक्ये, त्यांच्या गोष्टींसह', 'Verses', 'Wise sayings, each with its story'],
   ['/vedas/suktas/', 'मंत्र आणि सूक्ते', 'वेदांतली निवडक सूक्ते आणि प्रार्थना', 'Hymns', 'Chosen hymns and prayers from the Vedas'],
   ['/quiz/', 'आजचे पाच प्रश्न', 'रोज पाच छोटे प्रश्न सोडवा', 'Five questions a day', 'Five short questions, new every day'],
-  ['/verses/cards/', 'सुभाषितांची चित्रे', 'आवडलेले सुभाषित चित्राच्या रूपात शेअर करा', 'Verse pictures', 'Share a verse you like as a picture'],
+  ['/verses/cards/', 'चित्ररूपी सुभाषिते', 'आवडलेले सुभाषित निवडा आणि शेअर करा', 'Verse pictures', 'Share a verse you like as a picture'],
   ['/concepts/', 'संकल्पना', 'धर्म, कर्म, मोक्ष अशा मूळ कल्पना', 'Concepts', 'Dharma, karma, mokṣa and other key ideas'],
   ['/contributors/', 'योगदाते', 'ऋषी, आचार्य, कवी आणि संत', 'Contributors', 'Sages, teachers, poets and saints'],
   ['/lifestyle/', 'दिनचर्या', 'पहाटेपासून रात्रीपर्यंतचा दिवस', 'Daily routine', 'A day from dawn to night'],
