@@ -4794,7 +4794,7 @@ html[data-theme="dark"] .dp-bubble { background: oklch(0.34 0.06 160); color: ok
 .page-pics figure { margin: 0; }
 .page-pics img { display: block; width: 100%; height: auto; }
 .page-pics figcaption { font-size: 0.95rem; line-height: 1.6; color: var(--ink-soft); margin-top: 0.6rem; }
-.page-pics figcaption span { font-size: 0.85rem; }
+.page-pics figcaption span { display: block; font-size: 0.85rem; }
 .tw-intro { max-width: 44rem; margin: 2rem 0 0; }
 .tw-intro p, .force-read p, .tw-sum p { font-size: 1.05rem; line-height: 1.8; color: var(--ink-soft); margin: 0.9rem 0 0; }
 .force-read { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; margin-top: 3rem; }
