@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import { UPAVEDAS_DETAILS as DETAILS_EN } from '@/lib/upavedas-data';
 import { UPAVEDAS_DETAILS as DETAILS_MR } from '@/lib/upavedas-data_mr';
@@ -148,20 +149,7 @@ export default function UpavedaDetail({ id, contexts }: { id: string; contexts: 
               {data.focus}
             </p>
           </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${id === 'ayurveda' ? 'lk-medicine' : 'corpus-upavedas'}.webp`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                objectPosition: 'center 30%',
-                display: 'block',
-              }}
-            />
-          </div>
+          <HeroPicture src={`/${id === 'ayurveda' ? 'lk-medicine' : 'corpus-upavedas'}.webp`} alt={data.title} position="center 30%" />
         </div>
       </section>
 

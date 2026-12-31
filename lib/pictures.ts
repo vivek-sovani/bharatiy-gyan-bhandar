@@ -1,4 +1,5 @@
 // Paintings shown on the pages listed in `on`. Made with Gemini, which each caption says.
+// A page's first painting in this list is its top picture; later ones follow its story.
 export type Picture = { id: string; h: number; on: string[]; mr: string; en: string };
 
 export const PICTURES: Picture[] = [
@@ -23,9 +24,6 @@ export const PICTURES: Picture[] = [
   { id: 'nachiketa', h: 1023, on: ['/upanishads/katha/'],
     mr: 'यमाच्या दारात वाट पाहत बसलेला नचिकेता',
     en: 'Naciketas waits at the door of Yama, the god of death.' },
-  { id: 'chariot', h: 675, on: ['/upanishads/katha/'],
-    mr: 'कठोपनिषदातला रथ. मालक म्हणजे आत्मा, सारथी म्हणजे बुद्धी, लगाम म्हणजे मन आणि घोडे म्हणजे इंद्रिये.',
-    en: 'The chariot of the Kaṭha Upaniṣad: the owner is the self, the driver the intellect, the reins the mind and the horses the senses.' },
   { id: 'shvetaketu', h: 900, on: ['/upanishads/chandogya/', '/verses/tat-tvam-asi/'],
     mr: 'श्वेतकेतू मीठ विरघळलेले पाणी चाखतो आहे आणि त्याचे वडील उद्दालक त्याच्याकडे पाहत आहेत.',
     en: 'Śvetaketu tastes water in which salt has dissolved, while his father Uddālaka looks on.' },

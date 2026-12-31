@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import { SCIENCES as SCIENCES_EN } from '@/lib/sciences-data';
 import { SCIENCES as SCIENCES_MR } from '@/lib/sciences-data_mr';
@@ -43,7 +44,6 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
   }
 
   const otherItems = SCIENCES.filter((s) => s.id !== item.id);
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
   const context = contexts[lang];
 
@@ -126,14 +126,7 @@ export default function SciencesDetail({ id, contexts }: { id: string; contexts:
               <span className="facet">{item.era}</span>
             </div>
           </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${basePath}/corpus-sciences.webp`}
-              alt={item.title}
-              fetchPriority="high"
-              style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-            />
-          </div>
+          <HeroPicture src="/corpus-sciences.webp" alt={item.title} />
         </div>
       </section>
 

@@ -58,7 +58,6 @@ export default function TopicWorld({
               {ctx.intro.paras.map((p) => <p key={p}>{p}</p>)}
             </div>
           )}
-          <PagePictures />
           <p className="tw-hook">{ctx.hook}</p>
           {glance}
         </div>
@@ -82,6 +81,7 @@ export default function TopicWorld({
               );
             })}
           </ol>
+          <PagePictures rest />
         </div>
       </section>
 

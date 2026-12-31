@@ -7,6 +7,7 @@ import type { SectionItem } from '@/lib/section-data';
 import type { TopicContexts } from '@/lib/topic-contexts';
 import { transliterate } from '@/lib/transliterate';
 import { useLanguage } from '@/lib/LanguageContext';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import CantoClimb from './CantoClimb';
 import CityDay from './CityDay';
@@ -200,7 +201,6 @@ export default function ItemDetailView({
 
   const { sectionTitle, item, others: otherItems } = data[lang];
 
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
   const topic = `${slug}/${id}`;
   const context = contexts[lang];
@@ -394,27 +394,7 @@ export default function ItemDetailView({
             )}
           </div>
 
-          <div
-            className="sec-hero-img-wrap"
-            style={{
-              display: 'flex',
-              justifyContent: 'center',
-              alignItems: 'center',
-              background: 'var(--paper-deep)',
-            }}
-          >
-            <img
-              src={`${basePath}/corpus-${slug}.webp`}
-              alt={item.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
+          <HeroPicture src={`/corpus-${slug}.webp`} alt={item.title} />
         </div>
       </section>
 

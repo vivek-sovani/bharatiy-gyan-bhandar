@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import { ITIHASA_DETAILS as DETAILS_EN } from '@/lib/itihasa-data';
 import { ITIHASA_DETAILS as DETAILS_MR } from '@/lib/itihasa-data_mr';
@@ -171,19 +172,7 @@ export default function ItihasaDetail({ id, contexts }: { id: string; contexts: 
               <p key={i} className="lede" style={{ marginTop: i ? '0.9rem' : '1.5rem', maxWidth: '64ch' }}>{para}</p>
             ))}
           </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-itihasa.webp`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
+          <HeroPicture src="/corpus-itihasa.webp" alt={data.title} />
         </div>
       </section>
 

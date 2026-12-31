@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import type { DomainMeta, Gift } from '@/lib/living-knowledge-data';
 import { LIVING_TWINS } from '@/lib/living-twins';
@@ -182,10 +183,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
             )}
           </div>
 
-          <div
-            className="sec-hero-img-wrap"
-            style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--paper-deep)' }}
-          >
+          <HeroPicture alt={gift.name}>
             {/* Domain seal shown as a large ornamental glyph — no image asset needed */}
             <div
               style={{
@@ -200,7 +198,7 @@ export default function LivingKnowledgeDetail({ id, data, contexts, tryWords }: 
             >
               {gift.seal}
             </div>
-          </div>
+          </HeroPicture>
         </div>
       </section>
 
