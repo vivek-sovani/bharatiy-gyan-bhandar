@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import { VEDANGAS_DETAILS as DETAILS_EN } from '@/lib/vedangas-data';
 import { VEDANGAS_DETAILS as DETAILS_MR } from '@/lib/vedangas-data_mr';
@@ -152,19 +153,7 @@ export default function VedangaDetail({ id, contexts }: { id: string; contexts: 
               {data.scope}
             </p>
           </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-vedangas.webp`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
+          <HeroPicture src="/corpus-vedangas.webp" alt={data.title} />
         </div>
       </section>
 

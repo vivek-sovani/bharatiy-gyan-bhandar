@@ -3,6 +3,7 @@
 import { distinctDeva } from '@/lib/deva';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import SectionExplorer from './SectionExplorer';
 import { GuidedDeeper } from './Guided';
 import OneFireFourPriests from './OneFireFourPriests';
@@ -2823,7 +2824,6 @@ function VedaTabs() {
 }
 
 export default function VedasView({ contexts }: { contexts: TopicContexts }) {
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
   const { lang, t } = useLanguage();
 
   const deepDive = (id: string) => {
@@ -2860,19 +2860,7 @@ export default function VedasView({ contexts }: { contexts: TopicContexts }) {
               <Link href="/vedas/suktas/">{lang === 'mr' ? 'महत्त्वाची सूक्ते, प्रत्येक ऋचेच्या अर्थासह →' : 'Major hymns, with the meaning of every verse →'}</Link>
             </p>
           </div>
-          <div className="sec-hero-img-wrap">
-            <img
-              src={`${basePath}/corpus-vedas.webp`}
-              alt="The Four Vedas"
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block'
-              }}
-            />
-          </div>
+          <HeroPicture src="/corpus-vedas.webp" alt="The Four Vedas" />
         </div>
       </section>
 

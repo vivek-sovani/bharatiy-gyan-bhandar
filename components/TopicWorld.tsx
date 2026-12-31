@@ -2,6 +2,7 @@
 
 import type { ReactNode } from 'react';
 import { Glyph } from './Ornaments';
+import PagePictures from './PagePictures';
 import InfluenceLotus, { EvidenceTag } from './InfluenceLotus';
 import { STORY_FIGURES } from './figures/StoryFigures';
 import type { TopicContext } from '@/lib/topic-context';
@@ -80,6 +81,7 @@ export default function TopicWorld({
               );
             })}
           </ol>
+          <PagePictures rest />
         </div>
       </section>
 

@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useRef, useState } from 'react';
+import PagePictures from './PagePictures';
 import { Glyph } from './Ornaments';
 import { useLanguage } from '@/lib/LanguageContext';
 import { INTRO as INTRO_EN } from '@/lib/intro-data';
@@ -48,6 +49,8 @@ export default function Introduction() {
             <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
           ))}
         </div>
+
+        <PagePictures />
 
         {/* Tab strip — reuses the section-tabs styling */}
         <nav

@@ -9,6 +9,7 @@ import { SECTIONS as SECTIONS_MR } from '@/lib/data_mr';
 import { sectionPath } from '@/lib/routes';
 import type { SectionDetail, SectionItem } from '@/lib/section-data';
 import type { TopicContexts } from '@/lib/topic-contexts';
+import HeroPicture from './HeroPicture';
 import SectionTabs from './SectionTabs';
 import KnownByOneImage from './KnownByOneImage';
 import SaintsAtWork from './SaintsAtWork';
@@ -69,9 +70,6 @@ function Crumb({ items }: { items: string[] }) {
 }
 
 function SecHero({ data, id }: { data: SectionDetail; id: string }) {
-  const imgPath = `/corpus-${id}.webp`;
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-
   return (
     <section className="sec-hero">
       <div className="shell sec-hero-inner">
@@ -81,19 +79,7 @@ function SecHero({ data, id }: { data: SectionDetail; id: string }) {
           <h1>{data.title}</h1>
           <p className="lede">{data.lede}</p>
         </div>
-        <div className="sec-hero-img-wrap">
-          <img
-            src={`${basePath}${imgPath}`}
-            alt={data.title}
-            fetchPriority="high"
-            style={{
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              display: 'block',
-            }}
-          />
-        </div>
+        <HeroPicture src={`/corpus-${id}.webp`} alt={data.title} />
       </div>
     </section>
   );

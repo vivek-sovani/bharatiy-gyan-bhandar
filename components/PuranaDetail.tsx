@@ -2,6 +2,7 @@
 
 import { distinctDeva } from '@/lib/deva';
 import Link from 'next/link';
+import HeroPicture from './HeroPicture';
 import { CornerOrn, Glyph } from './Ornaments';
 import { PURANAS_DETAILS as DETAILS_EN } from '@/lib/puranas-data';
 import { PURANAS_DETAILS as DETAILS_MR } from '@/lib/puranas-data_mr';
@@ -174,19 +175,7 @@ export default function PuranaDetail({ id, contexts }: { id: string; contexts: T
               <p key={i} className="lede" style={{ marginTop: i ? '0.9rem' : '1.5rem', maxWidth: '64ch' }}>{para}</p>
             ))}
           </div>
-          <div className="sec-hero-img-wrap" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', background: 'var(--paper-deep)' }}>
-            <img
-              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/corpus-puranas.webp`}
-              alt={data.title}
-              fetchPriority="high"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                display: 'block',
-              }}
-            />
-          </div>
+          <HeroPicture src="/corpus-puranas.webp" alt={data.title} />
         </div>
       </section>
 

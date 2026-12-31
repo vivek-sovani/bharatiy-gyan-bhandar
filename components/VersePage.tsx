@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import type { Verse } from '@/lib/verses';
+import PagePictures from './PagePictures';
 import SaltInWater from './SaltInWater';
 import VerseCard from './VerseCard';
 import WhichOfThree from './WhichOfThree';
@@ -51,6 +52,8 @@ export default function VersePage({ verse, next }: { verse: Verse; next: { id: s
           ? <p key={i}>{s}</p>
           : <p key={i} className="verse-said"><strong>{s[0]}</strong><span>{s[1]}</span></p>)}
       </section>
+
+      <PagePictures />
 
       {(PICTURES[verse.id] || x.wheel) && (
         <section className="verse-picture">{PICTURES[verse.id] ?? <VerseWheel key={lang} wheel={x.wheel!} name={x.title} />}</section>
