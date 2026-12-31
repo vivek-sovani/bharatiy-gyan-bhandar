@@ -7,6 +7,7 @@ import { transliterate } from '@/lib/transliterate';
 import type { Sukta } from '@/lib/suktas';
 import { LISTEN } from '@/lib/suktas/listen';
 import { suktaCard } from '@/lib/verse-message';
+import PagePictures from './PagePictures';
 import VerseCard from './VerseCard';
 import VerseWheel from './VerseWheel';
 
@@ -46,6 +47,7 @@ export default function SuktaPage({ sukta, next }: { sukta: Sukta; next: { id: s
       {recordings && <p className="sukta-hear"><a href="#listen">{mr ? 'पठण ऐका' : 'Listen to the recitation'}</a></p>}
       <p className="sukta-source">{x.source}</p>
       <p className="verse-meaning">{x.gist}</p>
+      <PagePictures />
       <dl className="verse-words sukta-facts">
         {x.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
       </dl>

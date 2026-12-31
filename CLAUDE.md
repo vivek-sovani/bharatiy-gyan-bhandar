@@ -82,6 +82,7 @@ Compose every Marathi sentence in Marathi, from the meaning. Never carry an Engl
 ### Images
 - Corpus card thumbnails: `/corpus-{section-id}.webp` (in `public/`)
 - Always prefix with `process.env.NEXT_PUBLIC_BASE_PATH || ''` for GitHub Pages compatibility
+- Story paintings: `public/pictures/`, listed in `lib/pictures.ts` with the pages they appear on and a caption in both languages; `PagePictures` draws them and says they were made with Gemini
 
 ### CSS
 - Single file: `app/globals.css` — do not create CSS modules or component CSS files

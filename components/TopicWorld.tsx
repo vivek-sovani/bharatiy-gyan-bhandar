@@ -2,6 +2,7 @@
 
 import type { ReactNode } from 'react';
 import { Glyph } from './Ornaments';
+import PagePictures from './PagePictures';
 import InfluenceLotus, { EvidenceTag } from './InfluenceLotus';
 import { STORY_FIGURES } from './figures/StoryFigures';
 import type { TopicContext } from '@/lib/topic-context';
@@ -57,6 +58,7 @@ export default function TopicWorld({
               {ctx.intro.paras.map((p) => <p key={p}>{p}</p>)}
             </div>
           )}
+          <PagePictures />
           <p className="tw-hook">{ctx.hook}</p>
           {glance}
         </div>

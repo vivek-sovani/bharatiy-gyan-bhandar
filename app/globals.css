@@ -4789,6 +4789,12 @@ html[data-theme="dark"] .dp-bubble { background: oklch(0.34 0.06 160); color: ok
 .pi-digits mark { background: none; color: var(--maroon); font-weight: 600; border-bottom: 2px solid var(--gold); }
 .pi-fig figcaption { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.6rem; }
 
+.page-pics { max-width: 44rem; margin: 2rem 0 0; }
+.page-pics-two { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.6rem 2rem; align-items: start; }
+.page-pics figure { margin: 0; }
+.page-pics img { display: block; width: 100%; height: auto; }
+.page-pics figcaption { font-size: 0.95rem; line-height: 1.6; color: var(--ink-soft); margin-top: 0.6rem; }
+.page-pics figcaption span { font-size: 0.85rem; }
 .tw-intro { max-width: 44rem; margin: 2rem 0 0; }
 .tw-intro p, .force-read p, .tw-sum p { font-size: 1.05rem; line-height: 1.8; color: var(--ink-soft); margin: 0.9rem 0 0; }
 .force-read { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; margin-top: 3rem; }
